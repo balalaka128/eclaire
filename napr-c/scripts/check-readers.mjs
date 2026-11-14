@@ -24,6 +24,7 @@ try {
  assert.equal(await page.locator('#print-sheet li').count(),3,'Unknown diagnosis excludes previous questions');
  assert.equal(await page.locator('#print-sheet .print-criteria').count(),0);
  await click('questions','unknown');assert.equal(await page.locator('.doctor-question').count(),3);
+ assert.equal(await page.locator('.questions-block h2').count(),0,'Questions-only screen has one heading');
  assert.equal(await page.locator('.letter,.passport,.saved-study').count(),0);
  await page.locator('#new-question').fill('Question du diagnostic');await page.locator('#question-form button').click();
  await click('print');assert.equal(await page.locator('#print-sheet li').count(),4);
@@ -31,6 +32,7 @@ try {
  await click('start','close');
  for(const v of ['type2','55–64','Brest','observe'])await click('answer',v);
  await click('questions','distance');assert.equal(await page.locator('.doctor-question').count(),3);
+ assert.equal(await page.locator('.questions-block h2').count(),0);
  await click('print');assert.equal(await page.locator('#print-sheet li').count(),3);
  assert.equal(await page.locator('#print-sheet .print-criteria').count(),0);
  // Find a real empty result in the currently published dataset.
@@ -58,8 +60,8 @@ try {
  await click('copy');assert.equal(await stamp.getAttribute('aria-pressed'),'false');
  if(await page.locator('dialog[open]').count())await click('close');
  // Prevent opening an external mail client, but let the real click bubble.
- await page.locator('a[href^="mailto:"]').first().evaluate(el=>el.addEventListener('click',e=>e.preventDefault()));
- await page.locator('a[href^="mailto:"]').first().click();assert.equal(await stamp.getAttribute('aria-pressed'),'false');
+ await page.locator('.letter-actions a[href^="mailto:"]').first().evaluate(el=>el.addEventListener('click',e=>e.preventDefault()));
+ await page.locator('.letter-actions a[href^="mailto:"]').first().click();assert.equal(await stamp.getAttribute('aria-pressed'),'false');
  await click('stamp','3');assert.equal(await stamp.getAttribute('aria-pressed'),'true');
  await click('route','0');assert.equal(await page.locator('.answers button').count(),2);
  await click('answer','close');await click('route','3');
@@ -102,6 +104,68 @@ try {
    if(/(?<!\u202f)[?!:;»]|«(?!\u202f)/u.test(t))out.push(t);
   }return out;
  });assert.deepEqual(wrong,[]);
+
+ // Round 2: each empty-result context has its own approved questions, including print.
+ await page.unroute('**/studies.json');
+ for(const who of ['me','close']) {
+  await page.reload({waitUntil:'networkidle'});await click('route','0');await click('answer',who);
+  for(const value of ['type1','18–39','Paris','observe'])await click('answer',value);
+  assert.equal(await page.locator('.study-card,.waiting').count(),0,'No empty waiting disclosure');
+  await page.locator('.selection-note>summary').click();
+  const expectedSelection=(who==='close'?copy.copy.verifiedSelectionClose:copy.copy.verifiedSelection).replace('{tranche}','18–39 ans');
+  assert.equal(clean(await page.locator('.selection-note p').innerText()),expectedSelection);
+  await click('questions','empty');
+  const expected=who==='close'?copy.copy.emptyQuestionsClose:copy.copy.emptyQuestionsMe;
+  assert.deepEqual((await page.locator('.doctor-question label span').allTextContents()).map(clean),expected);
+  assert.equal(await page.locator('.questions-block h2').count(),0);
+  await click('print');
+  assert.deepEqual((await page.locator('#print-sheet li').allTextContents()).map(clean),expected);
+  assert.ok(!(await page.locator('.questions-list').innerText()).includes('mon diagnostic'));
+ }
+ // Declining age removes only the age sentence, for both people.
+ for(const who of ['me','close']) {
+  await page.reload({waitUntil:'networkidle'});await click('route','0');await click('answer',who);
+  for(const value of ['type2','unknown','Paris','any'])await click('answer',value);
+  await page.locator('.selection-note>summary').click();
+  const expected=(who==='close'?copy.copy.verifiedSelectionClose:copy.copy.verifiedSelection).replace("Une étude peut avoir sa propre limite d'âge dans la tranche {tranche}. ",'');
+  assert.equal(clean(await page.locator('.selection-note p').innerText()),expected,'No age sentence when age is withheld: '+who);
+ }
+ // Synthetic contacts prove links, phone-only fallback, and the no-contact copy message.
+ await page.evaluate(()=>Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:async()=>{}}}));
+ for(const kind of ['full','phone','none']) {
+  const contactsData=structuredClone(data), record=contactsData.studies.find(s=>s.id==='NCT05651919');
+  const contact={name:'Test contact',role:'',email:kind==='full'?'contact@example.test':'',phone:'+33 1 00 00 00 00'};
+  record.contacts=[];record.locations.forEach(l=>l.contacts=[]);record.centralContacts=kind==='none'?[]:[contact];
+  await page.route('**/studies.json',route=>route.fulfill({json:contactsData}));
+  await page.reload({waitUntil:'networkidle'});
+  await page.evaluate(()=>Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:async()=>{}}}));
+  await click('study',record.id);await click('prepare-study');
+  const block=page.locator('.letter-contacts');
+  assert.equal(await block.count(),kind==='none'?0:1);
+  if(kind!=='none') {
+   assert.equal(await block.evaluate(el=>el.previousElementSibling.className),'letter-text');
+   assert.ok((await block.innerText()).includes(contact.name));
+   assert.equal(await block.locator('a[href^="mailto:"]').count(),kind==='full'?1:0);
+   if(kind==='full')assert.equal(await block.locator('a[href^="mailto:"]').getAttribute('href'),'mailto:'+contact.email);
+   assert.equal(await block.locator('a[href^="tel:"]').getAttribute('href'),'tel:+33100000000');
+   await click('print');assert.ok((await page.locator('#print-sheet').innerText()).includes(contact.name));
+  }
+  await click('copy');
+  assert.equal(clean((await page.locator('[data-action="copy"]').innerText()).trim()),kind==='none'?'Message copié.':copy.copy.messageCopied);
+  await page.unroute('**/studies.json');
+ }
+ await page.reload({waitUntil:'networkidle'});
+ for(const width of [390,820,1440]) {
+  await page.setViewportSize({width,height:844});
+  const layout=await page.evaluate(()=>{
+   const r=s=>document.querySelector(s).getBoundingClientRect();
+   const header=r('.header'),brand=r('.brand'),note=r('.header-note'),about=r('.header-about'),route=r('.route');
+   const text=document.querySelector('.header-note'),range=document.createRange();range.selectNodeContents(text);
+   return {oneLine:range.getClientRects().length===1,inside:note.left>=0&&note.right<=about.left&&note.bottom<=header.bottom,below:route.top>=header.bottom,overlap:!(note.top>=brand.bottom||note.left>=brand.right),overflow:document.documentElement.scrollWidth>innerWidth};
+  });
+  assert.deepEqual(layout,{oneLine:true,inside:true,below:true,overlap:false,overflow:false},'Header at '+width);
+  await page.screenshot({path:'.tmp/round2-header-'+width+'.png'});
+ }
  assert.deepEqual(errors,[]);
  console.log('Reader regressions: passed (WebKit 390×844)');
 } finally {await browser.close();}

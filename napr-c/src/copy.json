@@ -28,7 +28,7 @@
     "nextBody": "Un message pour le centre, des questions pour le médecin, un document imprimable.",
     "prepareTitleMe": "Préparez la prochaine étape, sans vous presser",
     "prepareTitleClose": "Préparer la prochaine étape pour votre proche",
-    "prepareIntro": "Votre carnet de route pour préparer la consultation.",
+    "prepareIntro": "Tout pour préparer votre rendez-vous avec le médecin.",
     "completeTitle": "Tout est coché",
     "completeBody": "La suite se décide avec votre médecin et l'équipe de l'étude.",
     "questionsEyebrow": "À emporter chez le médecin",
@@ -48,7 +48,7 @@
     "aboutTitle": "À propos d'Eclaire",
     "aboutBody": "Eclaire vous aide à trouver des études cliniques, à les comprendre et à préparer l’échange avec votre médecin.",
     "memoryBody": "Pas de compte, pas de cookies, pas de statistiques de visite. Vos réponses s'effacent quand vous rechargez ou fermez la page.",
-    "preparedBody": "Les explications des études ont été écrites à l'avance par une intelligence artificielle (IA), à partir du registre officiel ClinicalTrials.gov. Chaque phrase est reliée au passage du registre d'où elle vient. Aucune IA ne vous répond en direct.",
+    "preparedBody": "Les explications des études sur le diabète ont été écrites à l'avance par une intelligence artificielle (IA), à partir du registre officiel ClinicalTrials.gov. Chaque phrase est reliée à sa source. Les exemples d'autres maladies ont été écrits par Nadia, spécialiste des études cliniques. Aucune IA ne vous répond en direct.",
     "dataBody": "Les informations ont été copiées du registre officiel le 14 novembre 2026. Pour savoir si une étude recrute vraiment aujourd'hui, il faut le demander au centre.",
     "otherReply": "Eclaire répond seulement sur les études cliniques. Choisissez une réponse juste au-dessus.",
     "loading": "Votre carnet s’ouvre",
@@ -72,7 +72,7 @@
     "questionAdded": "Question ajoutée",
     "studySaved": "Étude ajoutée à votre carnet",
     "studyRemoved": "Étude retirée de votre carnet",
-    "messageCopied": "Message copié. Pour trouver à qui l'envoyer, ouvrez la fiche de l'étude, bouton « Contacts du registre ».",
+    "messageCopied": "Message copié : les contacts du registre sont juste en dessous.",
     "copyHelp": "Copie automatique impossible. Sélectionnez le texte, puis copiez-le.",
     "dictationUnavailable": "La dictée n'est pas disponible. Vous pouvez écrire votre question.",
     "dictationNotice": "Votre voix peut être envoyée au service de reconnaissance du navigateur. Évitez de dicter des informations personnelles.",
@@ -111,7 +111,7 @@
     "nearClose": "Près de chez mon proche",
     "brandNote": "Études cliniques, en clair",
     "dialogEyebrow": "Eclaire",
-    "verifiedSelection": "Seule l'équipe de l'étude peut dire si vous pouvez participer. Eclaire a vérifié votre diagnostic, votre âge, le recrutement en France et la distance depuis votre ville.",
+    "verifiedSelection": "Eclaire a trié les études selon vos réponses. Une étude peut avoir sa propre limite d'âge dans la tranche {tranche}. Seule l'équipe de l'étude peut dire si vous pouvez participer. Les distances sont à vol d'oiseau.",
     "emptyButton": "3 questions pour le médecin",
     "unknownIntroMe": "La recherche d'études dépend du diagnostic. Voici 3 questions à poser à votre médecin.",
     "unknownIntroClose": "La recherche d'études dépend du diagnostic. Voici 3 questions que votre proche peut poser à son médecin.",
@@ -139,7 +139,21 @@
       "Résultats",
       "Comprendre",
       "Préparer"
-    ]
+    ],
+    "emptyQuestionsMe": [
+      "Connaissez-vous des études à l'hôpital qui pourraient me convenir ?",
+      "Où puis-je chercher d'autres études ?",
+      "Une étude plus loin, avec des trajets, serait-elle possible pour moi ?"
+    ],
+    "emptyQuestionsClose": [
+      "Connaissez-vous des études à l'hôpital qui pourraient convenir à mon proche ?",
+      "Où pouvons-nous chercher d'autres études ?",
+      "Une étude plus loin, avec des trajets, serait-elle possible pour mon proche ?"
+    ],
+    "prepareIntroClose": "Tout pour préparer le rendez-vous de votre proche avec son médecin.",
+    "selectionTitle": "Comment ces études ont été triées",
+    "verifiedSelectionClose": "Eclaire a trié les études selon les réponses que vous avez données pour votre proche. Une étude peut avoir sa propre limite d'âge dans la tranche {tranche}. Seule l'équipe de l'étude peut dire si votre proche peut participer. Les distances sont à vol d'oiseau.",
+    "recruitingLabel": "Recrute selon le registre"
   },
   "glossary": {
     "placebo": [
@@ -274,7 +288,7 @@
     "otherDiseases": "Autres maladies",
     "seeStudy": "Voir l'étude",
     "seeRegistry": "Voir le registre",
-    "seeContacts": "Contacts du registre",
+    "seeContacts": "Contacts indiqués au registre",
     "addQuestion": "Ajouter une question",
     "newQuestionPlaceholder": "Votre question…",
     "dictation": "Dicter ma question",
