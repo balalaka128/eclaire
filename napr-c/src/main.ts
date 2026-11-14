@@ -56,9 +56,35 @@ function terms(text: string) {
     return key ? action('term', esc(t), glossaryAliases[key]||key, 'term') : esc(t.replace(/ (?=[?!:;])/g,'\u00a0'));
   }).join('');
 }
+// Normalize only typography; source wording and citation records stay intact.
+function readingText(text: string) {
+  return text.replace(/\.{3,}/g,'…').replace(/\.{2}/g,'.')
+    .replace(/[ \t\r\n]+/g,' ').replace(/[ \u00a0\u202f]+([.,])/g,'$1')
+    .replace(/ (?=[?!:;])/g,'\u00a0').trim();
+}
 function phrase(p: Phrase, cls = '') {
   const id = String(++citationId); citations.set(id,p);
-  return `<div class="verified-phrase ${cls}" ${p.original.length ? `data-cite="${id}"` : ''}><p>${terms(p.text)}</p>${p.original.length ? action('cite',icon('shield'),id,'cite-button','aria-label="Voir la citation du registre"') : ''}</div>`;
+  return `<span class="verified-phrase ${cls}" ${p.original.length ? `data-cite="${id}" data-action="cite" data-value="${id}" role="button" tabindex="0" aria-label="Voir la citation du registre" aria-haspopup="dialog" aria-expanded="false"` : ''}>${terms(readingText(p.text))}</span>`;
+}
+function phraseList(phrases: Phrase[]) {
+  return phrases.length ? `<ul class="phrase-list">${phrases.map(p=>`<li>${phrase(p)}</li>`).join('')}</ul>` : '';
+}
+function paragraphs(phrases: Phrase[]) {
+  if (!phrases.length) return '';
+  // Keep explicit bullet lists as lists, including the original human-written texts.
+  if (phrases.some(p=>/^•/m.test(p.text))) {
+    let html = '', prose: Phrase[] = [], bullets: Phrase[] = [];
+    const flushProse = () => { html += paragraphs(prose); prose = []; };
+    const flushBullets = () => { html += phraseList(bullets); bullets = []; };
+    for (const p of phrases) for (const text of p.text.split(/\n(?=•)/)) {
+      if (/^•/.test(text)) { flushProse(); bullets.push({...p,text:text.replace(/^•\s*/, '')}); }
+      else { flushBullets(); prose.push({...p,text}); }
+    }
+    flushProse(); flushBullets(); return html;
+  }
+  const middle = phrases.length > 5 ? Math.ceil(phrases.length / 2) : phrases.length;
+  return [phrases.slice(0,middle),phrases.slice(middle)].filter(group=>group.length)
+    .map(group=>`<p class="phrase-paragraph">${group.map(p=>phrase(p)).join(' ')}</p>`).join('');
 }
 function stage() { return ({ home:0,talk:0,unknown:0,results:1,library:1,study:2,prepare:3 })[state.screen]; }
 function route() {
@@ -115,7 +141,8 @@ function sectionContents(section: Section|undefined) {
   if(!section) return `<p>${esc(c.askTeam)}</p>`;
   const adapted = adaptSection(section);
   const {simple:first,detailed:rest} = sectionLevels(adapted) as {simple:Phrase[];detailed:Phrase[]};
-  return `${first.map(p=>phrase(p)).join('')}${rest.length?`<details class="more"><summary>En savoir plus ${icon('plus')}</summary>${rest.map(p=>phrase(p)).join('')}</details>`:''}`;
+  const renderLevel = /^Que demander/i.test(section.heading) ? phraseList : paragraphs;
+  return `${renderLevel(first)}${rest.length?`<details class="more"><summary>En savoir plus ${icon('plus')}</summary>${renderLevel(rest)}</details>`:''}`;
 }
 function locationContents(s: Study) {
   if(!s.locations.length) return `<p>${esc(c.noFrenchCenter)}</p><p>${esc(s.otherCountries.join(', '))}</p>`;
@@ -214,13 +241,13 @@ function handleText(text: string, questionOnly=false) {
 }
 function printSheet(unknownOnly = false) {
   const saved=[...state.selected].map(id=>studies.find(s=>s.id===id)!);
-  document.querySelector('#print-sheet')!.innerHTML=`<header><h1>Eclaire · Pour ${close()?'le médecin de mon proche':'mon médecin'}</h1><p>Carnet préparé le ${new Intl.DateTimeFormat('fr-FR').format(new Date())}. ${esc(c.printPrivacy)}</p></header>${unknownOnly?'':saved.map(s=>`<section><h2>${esc(patientText(s.title.text))}</h2><p><strong>${s.id}</strong> · ${statusLabel(s)} · ${s.registryUrl}</p><h3>${esc(c.printSimple)}</h3>${sectionBy(s,/Pour qui|Qui peut/)?.simple.map(p=>`<p>${esc(patientText(p.text))}</p>`).join('') || `<p>${esc(c.askTeam)}</p>`}<p>${typeText(s,true)} ${s.placebo?'Placebo possible.':''}</p><h3>${esc(c.printOriginal)}</h3><div class="print-criteria">${esc(s.criteria)}</div><h3>${esc(c.printContact)}</h3>${contactFor(s)?[contactFor(s)!].map(c=>`<p>${esc(c.name)} ${esc(c.role)} · ${esc(c.email)} ${esc(c.phone)}</p>`).join(''):`<p>${esc(ui.seeContacts)} · ClinicalTrials.gov</p>`}</section>`).join('')}<section><h2>${esc(c.printQuestions)}</h2><ul>${doctorQuestions(unknownOnly?'unknown':state.questionContext).map(q=>`<li>${esc(q)}</li>`).join('')}</ul></section><p>${esc(c.printEligibility)} Données du registre : instantané du 14 novembre 2026.</p>`;
+  document.querySelector('#print-sheet')!.innerHTML=`<header><h1>Eclaire · Pour ${close()?'le médecin de mon proche':'mon médecin'}</h1><p>Carnet préparé le ${new Intl.DateTimeFormat('fr-FR').format(new Date())}. ${esc(c.printPrivacy)}</p></header>${unknownOnly?'':saved.map(s=>`<section><h2>${esc(patientText(s.title.text))}</h2><p><strong>${s.id}</strong> · ${statusLabel(s)} · ${s.registryUrl}</p><h3>${esc(c.printSimple)}</h3>${(sectionBy(s,/Pour qui|Qui peut/)?.simple.length ? `<p class="print-summary">${sectionBy(s,/Pour qui|Qui peut/)!.simple.map(p=>esc(readingText(patientText(p.text)))).join(' ')}</p>` : '') || `<p>${esc(c.askTeam)}</p>`}<p>${typeText(s,true)} ${s.placebo?'Placebo possible.':''}</p><h3>${esc(c.printOriginal)}</h3><div class="print-criteria">${esc(s.criteria)}</div><h3>${esc(c.printContact)}</h3>${contactFor(s)?[contactFor(s)!].map(c=>`<p>${esc(c.name)} ${esc(c.role)} · ${esc(c.email)} ${esc(c.phone)}</p>`).join(''):`<p>${esc(ui.seeContacts)} · ClinicalTrials.gov</p>`}</section>`).join('')}<section><h2>${esc(c.printQuestions)}</h2><ul>${doctorQuestions(unknownOnly?'unknown':state.questionContext).map(q=>`<li>${esc(q)}</li>`).join('')}</ul></section><p>${esc(c.printEligibility)} Données du registre : instantané du 14 novembre 2026.</p>`;
   window.print();
 }
 document.addEventListener('click', async e=>{
   const button=(e.target as HTMLElement).closest<HTMLElement>('[data-action]');
   const cite=(e.target as HTMLElement).closest<HTMLElement>('[data-cite]');
-  if(!button && cite) { const p=citations.get(cite.dataset.cite!); if(p) showCitation(p); return; }
+  if(!button && cite) { const p=citations.get(cite.dataset.cite!); if(p) showCitation(p,cite); return; }
   if(!button) return;
   const a=button.dataset.action, v=button.dataset.value || '';
   if(a==='close') {overlay.querySelector('dialog')?.close();return;}
@@ -257,16 +284,32 @@ document.addEventListener('click', async e=>{
   if(a==='remove-question') {state.removedQuestions.add(doctorQuestions()[Number(v)]);render(false);return;}
   if(a==='copy') {try {await navigator.clipboard.writeText(emailText(studies.find(s=>s.id===v)!));button.innerHTML=icon('check')+' '+esc(c.messageCopied);announce(c.messageCopied);}catch {dialog('Copier',`<label for="copy-message">${esc(c.copyHelp)}</label><textarea id="copy-message" readonly>${esc(emailText(studies.find(s=>s.id===v)!))}</textarea>`);overlay.querySelector('textarea')?.select();}return;}
   if(a==='print'||a==='print-unknown') {printSheet(a==='print-unknown');return;}
-  if(a==='cite') {const p=citations.get(v);if(p) showCitation(p);return;}
+  if(a==='cite') {const p=citations.get(v);if(p) showCitation(p,button);return;}
   if(a==='term') {const entry=glossary[v];if(entry)dialog(esc(v),`<p>${esc(patientText(entry[0]))}</p><h3>${close()?esc(c.glossaryImpactClose):"Ce que ça change pour vous"}</h3><p>${esc(patientText(entry[1]))}</p>`);return;}
   if(a==='glossary') {dialog(esc(c.glossaryTitle),Object.keys(glossary).map(t=>action('term',t,t,'glossary-item')).join(''));return;}
   if(a==='trust') {const s=current();dialog(s.human?'Un texte relu par un humain.':esc(c.trustTitle),`<p>${s.human?esc(close()?c.humanAuthor:c.humanTrust):esc(c.evidenceBody)}</p><p>${esc(c.trustLimit)}</p><p>Source : ClinicalTrials.gov. Instantané du 14 novembre 2026.</p><a class="secondary" href="${s.registryUrl}" target="_blank" rel="noopener noreferrer">${esc(ui.seeRegistry)} ${icon('external')}</a>`);return;}
-  if(a==='listen') {if(speaking){speechSynthesis.cancel();speaking=false;button.innerHTML=icon('sound')+' Écouter';return;}const s=current();const utterance=new SpeechSynthesisUtterance([patientText(s.title.text),...s.sections.flatMap(x=>sectionLevels(adaptSection(x)).simple.map((p:Phrase)=>p.text))].join('. '));utterance.lang='fr-FR';utterance.rate=.9;utterance.onend=()=>{speaking=false;button.innerHTML=icon('sound')+' Écouter';};speaking=true;button.innerHTML=icon('sound')+' '+esc(ui.stopListening);speechSynthesis.speak(utterance);return;}
+  if(a==='listen') {if(speaking){speechSynthesis.cancel();speaking=false;button.innerHTML=icon('sound')+' Écouter';return;}const s=current();const utterance=new SpeechSynthesisUtterance([patientText(s.title.text),...s.sections.flatMap(x=>sectionLevels(adaptSection(x)).simple.map((p:Phrase)=>p.text))].map(text=>{const cleaned=readingText(text);return /[.!?…]$/.test(cleaned)?cleaned:cleaned+'.';}).join(' '));utterance.lang='fr-FR';utterance.rate=.9;utterance.onend=()=>{speaking=false;button.innerHTML=icon('sound')+' Écouter';};speaking=true;button.innerHTML=icon('sound')+' '+esc(ui.stopListening);speechSynthesis.speak(utterance);return;}
   if(a==='mic') {const w=window as unknown as {SpeechRecognition?:new()=>any;webkitSpeechRecognition?:new()=>any};const Recognition=w.SpeechRecognition||w.webkitSpeechRecognition;if(!Recognition)return;const recognition=new Recognition();recognition.lang='fr-FR';recognition.interimResults=false;recognition.onresult=(event:any)=>{const input=document.querySelector<HTMLInputElement>('#message');if(input){input.value=event.results[0][0].transcript;handleText(input.value);input.value='';}};recognition.onerror=()=>{announce(c.dictationUnavailable);};dialog(esc(ui.dictation),`<p>${esc(c.dictationNotice)}</p>${action('start-mic',esc(ui.beginDictation),'','primary')}`);const micButton=overlay.querySelector('[data-action="start-mic"]');micButton?.addEventListener('click',()=>{overlay.querySelector('dialog')?.close();recognition.start();},{once:true});return;}
   if(a==='intro') {dialog("Une étude clinique, c'est quoi ?",`<p>${esc(c.introBody)}</p><p>${esc(c.introChoice)}</p>`+action('restart','Chercher une étude '+arrow,'','primary'));return;}
   if(a==='about') {dialog(esc(c.aboutTitle),`<p>${esc(c.aboutBody)}</p><p>${esc(c.memoryBody)}</p><p>${esc(c.preparedBody)}</p><p>${esc(c.dataBody)}</p>`);return;}
 });
-function showCitation(p: Phrase) {dialog(esc(c.citationTitle),`<div class="citation-fr">${esc(patientText(p.text))}</div><span class="eyebrow">${esc(ui.sourceOriginal)}</span>${p.original.map(q=>`<blockquote lang="en">${esc(q.quote)}</blockquote><p class="source-label">${esc(sourceLabel(q.source_path,approvedCopy.sourceLabels))}</p>`).join('')}${state.current?`<a class="secondary" href="${current().registryUrl}" target="_blank" rel="noopener noreferrer">${esc(ui.seeRegistry)} ${icon('external')}</a>`:''}`);}
+function showCitation(p: Phrase, trigger?: HTMLElement) {
+  trigger?.setAttribute('aria-expanded','true');
+  dialog(esc(c.citationTitle),`<div class="citation-fr">${esc(patientText(p.text))}</div><span class="eyebrow">${esc(ui.sourceOriginal)}</span>${p.original.map(q=>`<blockquote lang="en">${esc(q.quote)}</blockquote><p class="source-label">${esc(sourceLabel(q.source_path,approvedCopy.sourceLabels))}</p>`).join('')}${state.current?`<a class="secondary" href="${current().registryUrl}" target="_blank" rel="noopener noreferrer">${esc(ui.seeRegistry)} ${icon('external')}</a>`:''}`);
+  const modal = overlay.querySelector('dialog')!;
+  modal.addEventListener('close',()=>{
+    trigger?.setAttribute('aria-expanded','false');
+    if(trigger?.isConnected) trigger.focus({preventScroll:true});
+  },{once:true});
+}
+// Inline phrase controls need native-button-equivalent Enter/Space activation.
+// Nested glossary buttons keep their own keyboard and click behavior.
+document.addEventListener('keydown', e=>{
+  if ((e.key==='Enter'||e.key===' ') && (e.target as HTMLElement).matches('.verified-phrase[role="button"]')) {
+    e.preventDefault();
+    if (!e.repeat) (e.target as HTMLElement).click();
+  }
+});
 document.addEventListener('submit',e=>{
   const form=e.target as HTMLFormElement;e.preventDefault();
   if(form.id==='composer'){const input=form.querySelector('input')!;handleText(input.value);input.value='';}

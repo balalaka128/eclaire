@@ -42,7 +42,8 @@ for(const name of ['webkit','chromium']){
  const placebo=await page.locator('.dialog-content').innerText();assert.ok(placebo.includes('votre proche'));assert.ok(!/Vous pourriez|vos soins habituels/.test(placebo));
  await page.waitForTimeout(700);await page.screenshot({path:`.tmp/${name}-round1-relative.png`,scale:'css'});await page.locator('dialog [data-action="close"]').click();
  const doctorSection=page.locator('.section-accordion').filter({has:page.locator('summary',{hasText:'Que demander'})});
- await doctorSection.locator(':scope>summary').click();assert.ok((await doctorSection.innerText()).includes('mon proche'));
+ await doctorSection.locator(':scope>summary').click();
+ await doctorSection.locator('.more>summary').click();assert.ok((await doctorSection.innerText()).includes('mon proche'));
  assert.ok(!/\bma charge\b|\bpuis-je\b/i.test(await doctorSection.innerText()));
  const why=page.locator('.section-accordion').filter({has:page.locator('summary',{hasText:'Pourquoi participer'})});
  await why.locator(':scope>summary').click();if(await why.locator('.more>summary').count())await why.locator('.more>summary').click();
@@ -54,6 +55,7 @@ for(const name of ['webkit','chromium']){
  // 6 and 11: operation names and sponsor are actionable; question mark stays with the last word.
  await journey();await page.locator('.card-open[data-value="NCT06600555"]').click();
  await page.locator('#tile-test>summary').click();assert.equal(await page.locator('#tile-test .keep-question').count(),1);
+ await page.locator('#tile-test .more>summary').click();
  for(const term of ['sleeve','bypass']){await page.locator(`#tile-test [data-action="term"][data-value="${term}"]`).first().click();assert.ok((await page.locator('.dialog-content').innerText()).includes(term==='sleeve'?'estomac':'intestin'));await page.locator('dialog [data-action="close"]').click();}
  await page.locator('#tile-cost>summary').click();await page.locator('#tile-cost [data-action="term"][data-value="promoteur"]').click();await page.locator('dialog [data-action="close"]').click();
  await page.locator('#tile-test').scrollIntoViewIfNeeded();await page.waitForTimeout(700);await page.screenshot({path:`.tmp/${name}-round1-surgery.png`,scale:'css'});
@@ -66,9 +68,9 @@ for(const name of ['webkit','chromium']){
  await page.waitForTimeout(700);await page.screenshot({path:`.tmp/${name}-round1-phase.png`,scale:'css'});await page.locator('dialog [data-action="close"]').click();
  // Fran 1–4: short simple level, closed detail, legible labels, complete counter sentence and blue backdrop.
  await fresh();await page.locator('.card-open[data-value="NCT05651919"]').click();await page.locator('#tile-test>summary').click();
- const simple=page.locator('#tile-test .tile-content>.verified-phrase');assert.ok(await simple.count()<=2);assert.ok(!/PBMC|mononuclé|cardiomyopath/.test((await simple.allTextContents()).join(' ')));
+ const simple=page.locator('#tile-test .tile-content>.phrase-paragraph>.verified-phrase');assert.ok(await simple.count()<=2);assert.ok(!/PBMC|mononuclé|cardiomyopath/.test((await simple.allTextContents()).join(' ')));
  assert.equal(await page.locator('#tile-test .more[open]').count(),0);
- await page.locator('#tile-test .cite-button').first().click();assert.equal(await page.locator('dialog').evaluate(e=>getComputedStyle(e,'::backdrop').backgroundColor),'rgb(247, 245, 237)');assert.ok((await page.locator('dialog').evaluate(e=>getComputedStyle(e,'::backdrop').backgroundImage)).includes('rgba(25, 48, 78, 0.45)'));
+ await page.locator('#tile-test .verified-phrase[data-cite]').first().click();assert.equal(await page.locator('dialog').evaluate(e=>getComputedStyle(e,'::backdrop').backgroundColor),'rgb(247, 245, 237)');assert.ok((await page.locator('dialog').evaluate(e=>getComputedStyle(e,'::backdrop').backgroundImage)).includes('rgba(25, 48, 78, 0.45)'));
  await page.waitForTimeout(700);await page.screenshot({path:`.tmp/${name}-round1-source.png`,scale:'css'});await page.locator('dialog [data-action="close"]').click();
  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
  await fresh();await page.locator('[data-action="start"][data-value="type2"]').click();await answer('me');await answer('type2');
@@ -78,7 +80,7 @@ for(const name of ['webkit','chromium']){
  // Nadia's original bullet lists also disclose at most two short items; relative questions stay in the third person.
  await journey('close');await page.locator('[data-action="library"]').click();await page.locator('.card-open[data-value="NCT04133311"]').click();
  await page.locator('#tile-participation>summary').click();
- const nadiaSimple=await page.locator('#tile-participation .tile-content>.verified-phrase').allTextContents();
+ const nadiaSimple=await page.locator('#tile-participation .tile-content>.phrase-paragraph>.verified-phrase, #tile-participation .tile-content>.phrase-list>li>.verified-phrase').allTextContents();
  assert.ok(nadiaSimple.length<=2);assert.ok(nadiaSimple.join(' ').trim().split(/\s+/).length<=40);
  await page.locator('[data-action="prepare-study"]').click();
  assert.ok(!/recevrais-je|dois-je|ma charge|mon traitement/i.test(await page.locator('.questions-list').innerText()));

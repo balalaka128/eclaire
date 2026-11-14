@@ -1,39 +1,40 @@
 {
   "title": {
-    "text": "Dapan-Dia : étudier le dapansutrile dans le diabète de type 2",
+    "text": "Le dapansutrile, une nouvelle option pour le diabète de type 2 ?",
     "fact_ids": [
       "f1",
-      "f3"
+      "f10"
     ],
     "kind": "fact",
     "audience": null,
     "status": "validated",
     "reasons": [],
-    "display_text": "Dapan-Dia : étudier le dapansutrile dans le diabète de type 2",
+    "display_text": "Le dapansutrile, une nouvelle option pour le diabète de type 2 ?",
     "original": [
       {
         "fact_id": "f1",
-        "quote": "Dapansutrile in Diabetes and Diabetes-Related Complications - Dapan-Dia",
-        "source_path": "protocolSection.identificationModule.briefTitle"
+        "quote": "The aim of the study is to determine whether NLRP3 inhibition with dapansutrile represents a new pharmacological option for diabetes management with potential as an anti-inflammatory agent to also address micro- and macro-vascular risk and complications from diabetes.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
       },
       {
-        "fact_id": "f3",
-        "quote": "A Multi-Centre, Randomised, Double-Blind, Placebo-Controlled Trial of the Safety and Efficacy of the Oral NLRP3 Inhibitor Dapansutrile in Subjects With Type 2 Diabetes Mellitus",
-        "source_path": "protocolSection.identificationModule.officialTitle"
+        "fact_id": "f10",
+        "quote": "Diabetes Mellitus, Type 2",
+        "source_path": "protocolSection.conditionsModule.conditions[0]"
       }
     ]
   },
   "summary": {
-    "text": "Cette étude compare le dapansutrile pris par la bouche à un placebo pour évaluer son efficacité et sa sécurité chez des personnes ayant un diabète de type 2.",
+    "text": "Une étude compare le dapansutrile à un faux médicament pendant 26 semaines.",
     "fact_ids": [
       "f2",
-      "f3"
+      "f11",
+      "f12"
     ],
     "kind": "fact",
     "audience": null,
     "status": "validated",
     "reasons": [],
-    "display_text": "Cette étude compare le dapansutrile pris par la bouche à un placebo pour évaluer son efficacité et sa sécurité chez des personnes ayant un diabète de type 2.",
+    "display_text": "Une étude compare le dapansutrile à un faux médicament pendant 26 semaines.",
     "original": [
       {
         "fact_id": "f2",
@@ -41,15 +42,20 @@
         "source_path": "protocolSection.identificationModule.officialTitle"
       },
       {
-        "fact_id": "f3",
-        "quote": "A Multi-Centre, Randomised, Double-Blind, Placebo-Controlled Trial of the Safety and Efficacy of the Oral NLRP3 Inhibitor Dapansutrile in Subjects With Type 2 Diabetes Mellitus",
-        "source_path": "protocolSection.identificationModule.officialTitle"
+        "fact_id": "f11",
+        "quote": "1000 mg dapansutrile (2 × 500mg tablets) administered twice a day from day 1 through the week 26 visit, inclusive. All tablets will be self-administered by mouth with water, with or without food.",
+        "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+      },
+      {
+        "fact_id": "f12",
+        "quote": "Matching placebo (2 tablets) administered twice a day from day 1 through the Week 26 visit, inclusive. All tablets will be self-administered by mouth with water, with or without food.",
+        "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
       }
     ]
   },
-  "correction_attempted": true,
-  "corrected_sentences": 1,
-  "initially_flagged_sentences": 1,
+  "correction_attempted": false,
+  "corrected_sentences": 0,
+  "initially_flagged_sentences": 0,
   "correction_error": null,
   "status": "validated",
   "sections": [
@@ -57,96 +63,193 @@
       "heading": "Explique-moi ce projet",
       "simple": [
         {
-          "text": "Cette étude cherche à évaluer l'efficacité et la sécurité du dapansutrile dans le diabète de type 2.",
+          "text": "Cette étude cherche à savoir si le dapansutrile peut devenir un nouveau médicament du diabète de type 2.",
           "fact_ids": [
-            "f3"
+            "f1",
+            "f10"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Cette étude cherche à évaluer l'efficacité et la sécurité du dapansutrile dans le diabète de type 2.",
+          "display_text": "Cette étude cherche à savoir si le dapansutrile peut devenir un nouveau médicament du diabète de type 2.",
           "original": [
             {
-              "fact_id": "f3",
-              "quote": "A Multi-Centre, Randomised, Double-Blind, Placebo-Controlled Trial of the Safety and Efficacy of the Oral NLRP3 Inhibitor Dapansutrile in Subjects With Type 2 Diabetes Mellitus",
-              "source_path": "protocolSection.identificationModule.officialTitle"
+              "fact_id": "f1",
+              "quote": "The aim of the study is to determine whether NLRP3 inhibition with dapansutrile represents a new pharmacological option for diabetes management with potential as an anti-inflammatory agent to also address micro- and macro-vascular risk and complications from diabetes.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f10",
+              "quote": "Diabetes Mellitus, Type 2",
+              "source_path": "protocolSection.conditionsModule.conditions[0]"
             }
           ]
         },
         {
-          "text": "Elle compare le dapansutrile à un placebo.",
+          "text": "Ce comprimé bloque NLRP3, une protéine du corps qui participe à l'inflammation.",
           "fact_ids": [
-            "f2"
+            "f1"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Elle compare le dapansutrile à un placebo.",
+          "display_text": "Ce comprimé bloque NLRP3, une protéine du corps qui participe à l'inflammation.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "The aim of the study is to determine whether NLRP3 inhibition with dapansutrile represents a new pharmacological option for diabetes management with potential as an anti-inflammatory agent to also address micro- and macro-vascular risk and complications from diabetes.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Il est comparé à un placebo, c'est-à-dire un faux médicament sans produit actif.",
+          "fact_ids": [
+            "f2",
+            "f12"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il est comparé à un placebo, c'est-à-dire un faux médicament sans produit actif.",
           "original": [
             {
               "fact_id": "f2",
               "quote": "A Multi-Centre, Randomised, Double-Blind, Placebo-Controlled Trial of the Safety and Efficacy of the Oral NLRP3 Inhibitor Dapansutrile in Subjects With Type 2 Diabetes Mellitus",
               "source_path": "protocolSection.identificationModule.officialTitle"
+            },
+            {
+              "fact_id": "f12",
+              "quote": "Matching placebo (2 tablets) administered twice a day from day 1 through the Week 26 visit, inclusive. All tablets will be self-administered by mouth with water, with or without food.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
             }
           ]
         },
         {
-          "text": "Elle prévoit de comparer les changements de l'HbA1c dans le sang entre les groupes.",
+          "text": "Les groupes sont formés par tirage au sort, et personne ne sait qui reçoit quel comprimé.",
           "fact_ids": [
-            "f44"
+            "f5",
+            "f6",
+            "f7",
+            "f8"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Elle prévoit de comparer les changements de l'HbA1c dans le sang entre les groupes.",
+          "display_text": "Les groupes sont formés par tirage au sort, et personne ne sait qui reçoit quel comprimé.",
           "original": [
             {
-              "fact_id": "f44",
+              "fact_id": "f5",
+              "quote": "RANDOMIZED",
+              "source_path": "protocolSection.designModule.designInfo.allocation"
+            },
+            {
+              "fact_id": "f6",
+              "quote": "DOUBLE",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+            },
+            {
+              "fact_id": "f7",
+              "quote": "PARTICIPANT",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[0]"
+            },
+            {
+              "fact_id": "f8",
+              "quote": "INVESTIGATOR",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[1]"
+            }
+          ]
+        },
+        {
+          "text": "Les chercheurs suivent surtout l'HbA1c, la moyenne du sucre dans le sang, entre le départ et la semaine 26.",
+          "fact_ids": [
+            "f15",
+            "f16"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les chercheurs suivent surtout l'HbA1c, la moyenne du sucre dans le sang, entre le départ et la semaine 26.",
+          "original": [
+            {
+              "fact_id": "f15",
               "quote": "Change in HbA1c in blood of patients for dapansutrile compared to placebo",
               "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f16",
+              "quote": "two time assessment at baseline and week 26",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
             }
           ]
         }
       ],
       "detailed": [
         {
-          "text": "Dapan-Dia vise à évaluer l'efficacité et la sécurité du dapansutrile pris par la bouche chez des personnes ayant un diabète de type 2.",
+          "text": "L'étude veut déterminer si le dapansutrile, qui bloque une protéine appelée NLRP3 liée à l'inflammation, représente une nouvelle option médicamenteuse pour la prise en charge du diabète de type 2.",
           "fact_ids": [
             "f1",
-            "f3"
+            "f10"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Dapan-Dia vise à évaluer l'efficacité et la sécurité du dapansutrile pris par la bouche chez des personnes ayant un diabète de type 2.",
+          "display_text": "L'étude veut déterminer si le dapansutrile, qui bloque une protéine appelée NLRP3 liée à l'inflammation, représente une nouvelle option médicamenteuse pour la prise en charge du diabète de type 2.",
           "original": [
             {
               "fact_id": "f1",
-              "quote": "Dapansutrile in Diabetes and Diabetes-Related Complications - Dapan-Dia",
-              "source_path": "protocolSection.identificationModule.briefTitle"
+              "quote": "The aim of the study is to determine whether NLRP3 inhibition with dapansutrile represents a new pharmacological option for diabetes management with potential as an anti-inflammatory agent to also address micro- and macro-vascular risk and complications from diabetes.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
             },
             {
-              "fact_id": "f3",
-              "quote": "A Multi-Centre, Randomised, Double-Blind, Placebo-Controlled Trial of the Safety and Efficacy of the Oral NLRP3 Inhibitor Dapansutrile in Subjects With Type 2 Diabetes Mellitus",
-              "source_path": "protocolSection.identificationModule.officialTitle"
+              "fact_id": "f10",
+              "quote": "Diabetes Mellitus, Type 2",
+              "source_path": "protocolSection.conditionsModule.conditions[0]"
             }
           ]
         },
         {
-          "text": "Il s'agit d'une étude de phase 2 menée dans plusieurs centres, avec une comparaison à un placebo.",
+          "text": "Selon les informations publiques, le dapansutrile, aussi appelé OLT1177, est l'inhibiteur de NLRP3 à prendre par la bouche le plus avancé en développement.",
           "fact_ids": [
-            "f2",
-            "f24"
+            "f47",
+            "f13"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Il s'agit d'une étude de phase 2 menée dans plusieurs centres, avec une comparaison à un placebo.",
+          "display_text": "Selon les informations publiques, le dapansutrile, aussi appelé OLT1177, est l'inhibiteur de NLRP3 à prendre par la bouche le plus avancé en développement.",
+          "original": [
+            {
+              "fact_id": "f47",
+              "quote": "Based on the publicly available information, dapansutrile is the most advanced oral NLRP3 inhibitor in development.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "OLT1177",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].otherNames[1]"
+            }
+          ]
+        },
+        {
+          "text": "Il s'agit d'une étude de phase 2, menée dans plusieurs centres, dont le but principal est le traitement.",
+          "fact_ids": [
+            "f2",
+            "f3",
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il s'agit d'une étude de phase 2, menée dans plusieurs centres, dont le but principal est le traitement.",
           "original": [
             {
               "fact_id": "f2",
@@ -154,60 +257,148 @@
               "source_path": "protocolSection.identificationModule.officialTitle"
             },
             {
-              "fact_id": "f24",
+              "fact_id": "f3",
               "quote": "PHASE2",
               "source_path": "protocolSection.designModule.phases[0]"
+            },
+            {
+              "fact_id": "f9",
+              "quote": "TREATMENT",
+              "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
             }
           ]
         },
         {
-          "text": "La principale mesure prévue est le changement de l'HbA1c dans le sang, comparé entre les groupes au début de l'étude et à la semaine 26.",
+          "text": "Les participants sont répartis par tirage au sort en deux groupes suivis en parallèle : l'un reçoit le dapansutrile, l'autre un placebo d'apparence identique, sans produit actif.",
           "fact_ids": [
-            "f44",
-            "f45"
+            "f4",
+            "f5",
+            "f11",
+            "f12"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "La principale mesure prévue est le changement de l'HbA1c dans le sang, comparé entre les groupes au début de l'étude et à la semaine 26.",
+          "display_text": "Les participants sont répartis par tirage au sort en deux groupes suivis en parallèle : l'un reçoit le dapansutrile, l'autre un placebo d'apparence identique, sans produit actif.",
           "original": [
             {
-              "fact_id": "f44",
+              "fact_id": "f4",
+              "quote": "PARALLEL",
+              "source_path": "protocolSection.designModule.designInfo.interventionModel"
+            },
+            {
+              "fact_id": "f5",
+              "quote": "RANDOMIZED",
+              "source_path": "protocolSection.designModule.designInfo.allocation"
+            },
+            {
+              "fact_id": "f11",
+              "quote": "1000 mg dapansutrile (2 × 500mg tablets) administered twice a day from day 1 through the week 26 visit, inclusive. All tablets will be self-administered by mouth with water, with or without food.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            },
+            {
+              "fact_id": "f12",
+              "quote": "Matching placebo (2 tablets) administered twice a day from day 1 through the Week 26 visit, inclusive. All tablets will be self-administered by mouth with water, with or without food.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+            }
+          ]
+        },
+        {
+          "text": "L'étude est en double aveugle : ni les participants ni les médecins investigateurs ne savent qui reçoit quel traitement.",
+          "fact_ids": [
+            "f6",
+            "f7",
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude est en double aveugle : ni les participants ni les médecins investigateurs ne savent qui reçoit quel traitement.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "DOUBLE",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+            },
+            {
+              "fact_id": "f7",
+              "quote": "PARTICIPANT",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[0]"
+            },
+            {
+              "fact_id": "f8",
+              "quote": "INVESTIGATOR",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[1]"
+            }
+          ]
+        },
+        {
+          "text": "Le critère principal est la variation de l'HbA1c dans le sang, comparée entre dapansutrile et placebo, mesurée au départ et à la semaine 26.",
+          "fact_ids": [
+            "f15",
+            "f16"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le critère principal est la variation de l'HbA1c dans le sang, comparée entre dapansutrile et placebo, mesurée au départ et à la semaine 26.",
+          "original": [
+            {
+              "fact_id": "f15",
               "quote": "Change in HbA1c in blood of patients for dapansutrile compared to placebo",
               "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
             },
             {
-              "fact_id": "f45",
+              "fact_id": "f16",
               "quote": "two time assessment at baseline and week 26",
               "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
             }
           ]
         },
         {
-          "text": "L'étude prévoit aussi de comparer les changements du glucose dans le sang à jeun.",
+          "text": "Les chercheurs suivent aussi l'HbA1c au départ et aux semaines 4, 8, 12, 16 et 20, ainsi que la glycémie à jeun au départ et aux semaines 4, 8, 12, 16, 20 et 26.",
           "fact_ids": [
-            "f48"
+            "f17",
+            "f18",
+            "f19"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "L'étude prévoit aussi de comparer les changements du glucose dans le sang à jeun.",
+          "display_text": "Les chercheurs suivent aussi l'HbA1c au départ et aux semaines 4, 8, 12, 16 et 20, ainsi que la glycémie à jeun au départ et aux semaines 4, 8, 12, 16, 20 et 26.",
           "original": [
             {
-              "fact_id": "f48",
+              "fact_id": "f17",
+              "quote": "six time assessment at baseline and week 4, 8, 12, 16, 20",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].timeFrame"
+            },
+            {
+              "fact_id": "f18",
               "quote": "Change in fasting plasma glucose for dapansutrile compared to placebo",
               "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "seven time assessement at baseline and week 4, 8, 12, 16, 20, 26",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
             }
           ]
         }
       ],
       "original": [
         {
-          "fact_id": "f3",
-          "quote": "A Multi-Centre, Randomised, Double-Blind, Placebo-Controlled Trial of the Safety and Efficacy of the Oral NLRP3 Inhibitor Dapansutrile in Subjects With Type 2 Diabetes Mellitus",
-          "source_path": "protocolSection.identificationModule.officialTitle"
+          "fact_id": "f1",
+          "quote": "The aim of the study is to determine whether NLRP3 inhibition with dapansutrile represents a new pharmacological option for diabetes management with potential as an anti-inflammatory agent to also address micro- and macro-vascular risk and complications from diabetes.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f10",
+          "quote": "Diabetes Mellitus, Type 2",
+          "source_path": "protocolSection.conditionsModule.conditions[0]"
         },
         {
           "fact_id": "f2",
@@ -215,29 +406,84 @@
           "source_path": "protocolSection.identificationModule.officialTitle"
         },
         {
-          "fact_id": "f44",
+          "fact_id": "f12",
+          "quote": "Matching placebo (2 tablets) administered twice a day from day 1 through the Week 26 visit, inclusive. All tablets will be self-administered by mouth with water, with or without food.",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+        },
+        {
+          "fact_id": "f5",
+          "quote": "RANDOMIZED",
+          "source_path": "protocolSection.designModule.designInfo.allocation"
+        },
+        {
+          "fact_id": "f6",
+          "quote": "DOUBLE",
+          "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+        },
+        {
+          "fact_id": "f7",
+          "quote": "PARTICIPANT",
+          "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[0]"
+        },
+        {
+          "fact_id": "f8",
+          "quote": "INVESTIGATOR",
+          "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[1]"
+        },
+        {
+          "fact_id": "f15",
           "quote": "Change in HbA1c in blood of patients for dapansutrile compared to placebo",
           "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
         },
         {
-          "fact_id": "f1",
-          "quote": "Dapansutrile in Diabetes and Diabetes-Related Complications - Dapan-Dia",
-          "source_path": "protocolSection.identificationModule.briefTitle"
-        },
-        {
-          "fact_id": "f24",
-          "quote": "PHASE2",
-          "source_path": "protocolSection.designModule.phases[0]"
-        },
-        {
-          "fact_id": "f45",
+          "fact_id": "f16",
           "quote": "two time assessment at baseline and week 26",
           "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
         },
         {
-          "fact_id": "f48",
+          "fact_id": "f47",
+          "quote": "Based on the publicly available information, dapansutrile is the most advanced oral NLRP3 inhibitor in development.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "OLT1177",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].otherNames[1]"
+        },
+        {
+          "fact_id": "f3",
+          "quote": "PHASE2",
+          "source_path": "protocolSection.designModule.phases[0]"
+        },
+        {
+          "fact_id": "f9",
+          "quote": "TREATMENT",
+          "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+        },
+        {
+          "fact_id": "f4",
+          "quote": "PARALLEL",
+          "source_path": "protocolSection.designModule.designInfo.interventionModel"
+        },
+        {
+          "fact_id": "f11",
+          "quote": "1000 mg dapansutrile (2 × 500mg tablets) administered twice a day from day 1 through the week 26 visit, inclusive. All tablets will be self-administered by mouth with water, with or without food.",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "six time assessment at baseline and week 4, 8, 12, 16, 20",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f18",
           "quote": "Change in fasting plasma glucose for dapansutrile compared to placebo",
           "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "seven time assessement at baseline and week 4, 8, 12, 16, 20, 26",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
         }
       ]
     },
@@ -245,265 +491,321 @@
       "heading": "Pour qui est-ce fait ?",
       "simple": [
         {
-          "text": "L'étude concerne les personnes de 18 à 75 ans ayant un diabète de type 2 diagnostiqué depuis au moins 3 mois.",
+          "text": "L'étude concerne des femmes et des hommes de 18 à 75 ans avec un diabète de type 2.",
           "fact_ids": [
-            "f50",
-            "f66",
-            "f67"
+            "f10",
+            "f25",
+            "f26",
+            "f27"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "L'étude concerne les personnes de 18 à 75 ans ayant un diabète de type 2 diagnostiqué depuis au moins 3 mois.",
+          "display_text": "L'étude concerne des femmes et des hommes de 18 à 75 ans avec un diabète de type 2.",
           "original": [
             {
-              "fact_id": "f50",
-              "quote": "* Diagnosis of type 2, Diabetes mellitus as defined by the criteria of the American Diabetes Association (ADA) Expert Committee on the Diagnosis and Classification of Diabetes Mellitus (see Appendix 1) and recognized by the World Health Organization (WHO, 2019), for at least 3 months prior to the Baseline Visit/Day 1",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+              "fact_id": "f10",
+              "quote": "Diabetes Mellitus, Type 2",
+              "source_path": "protocolSection.conditionsModule.conditions[0]"
             },
             {
-              "fact_id": "f66",
+              "fact_id": "f25",
               "quote": "18 Years",
               "source_path": "protocolSection.eligibilityModule.minimumAge"
             },
             {
-              "fact_id": "f67",
+              "fact_id": "f26",
               "quote": "75 Years",
               "source_path": "protocolSection.eligibilityModule.maximumAge"
+            },
+            {
+              "fact_id": "f27",
+              "quote": "ALL",
+              "source_path": "protocolSection.eligibilityModule.sex"
             }
           ]
         },
         {
-          "text": "Le diabète de type 1, un ancien infarctus ou une opération du cœur empêchent la participation.",
+          "text": "Le diabète doit être diagnostiqué au moins 3 mois avant la première visite de l'étude.",
           "fact_ids": [
-            "f55",
-            "f63",
-            "f64"
+            "f20"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Le diabète de type 1, un ancien infarctus ou une opération du cœur empêchent la participation.",
+          "display_text": "Le diabète doit être diagnostiqué au moins 3 mois avant la première visite de l'étude.",
           "original": [
             {
-              "fact_id": "f55",
-              "quote": "* Diagnosis of type 1 diabetes mellitus",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            },
-            {
-              "fact_id": "f63",
-              "quote": "* Previous myocardial infarction, any cardiac surgery",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            },
-            {
-              "fact_id": "f64",
-              "quote": "* Previous myocardial infarction, any cardiac surgery",
+              "fact_id": "f20",
+              "quote": "Diagnosis of type 2, Diabetes mellitus as defined by the criteria of the American Diabetes Association (ADA) Expert Committee on the Diagnosis and Classification of Diabetes Mellitus (see Appendix 1) and recognized by the World Health Organization (WHO, 2019), for at least 3 months prior to the Baseline Visit/Day 1",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             }
           ]
         },
         {
-          "text": "Certains traitements récents du diabète empêchent aussi la participation.",
+          "text": "L'IMC, le rapport entre le poids et la taille, doit être compris entre 25 et 40 kg/m2.",
           "fact_ids": [
-            "f57"
+            "f23"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Certains traitements récents du diabète empêchent aussi la participation.",
+          "display_text": "L'IMC, le rapport entre le poids et la taille, doit être compris entre 25 et 40 kg/m2.",
           "original": [
             {
-              "fact_id": "f57",
-              "quote": "* Use of thiazolidinediones (glitazones), pramlintide, or short-acting insulin/insulin analogues (as bolus or premixed insulin) within 12 weeks prior to the Screening Visit",
+              "fact_id": "f23",
+              "quote": "Body mass index (BMI) ≥25 to ≤ 40 kg/m2 at the Screening Visit",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             }
           ]
         },
         {
-          "text": "D'autres critères existent, le centre les vérifiera.",
-          "fact_ids": [],
-          "kind": "guidance",
-          "audience": "centre",
+          "text": "Une prise de sang doit montrer une CRP, un signe d'inflammation, d'au moins 1,5 mg/L, soit milligramme par litre.",
+          "fact_ids": [
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "D'autres critères existent, le centre les vérifiera.",
-          "original": []
+          "display_text": "Une prise de sang doit montrer une CRP, un signe d'inflammation, d'au moins 1,5 mg/L, soit milligramme par litre.",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "High-sensitivity C-reactive protein (hsCRP) ≥ 1.5 mg/L at the Screening Visit.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ne peuvent pas participer les personnes avec : un diabète de type 1, une HbA1c de 7,5 % ou moins, ou de 10,5 % ou plus.",
+          "fact_ids": [
+            "f28",
+            "f29"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ne peuvent pas participer les personnes avec : un diabète de type 1, une HbA1c de 7,5 % ou moins, ou de 10,5 % ou plus.",
+          "original": [
+            {
+              "fact_id": "f28",
+              "quote": "Diagnosis of type 1 diabetes mellitus",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f29",
+              "quote": "HbA1c value of ≤ 7.5% or ≥ 10.5% at the Baseline Visit/Day 1, as determined at point of care (local laboratory)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Sont exclues les personnes avec : un ancien infarctus (crise cardiaque), une opération du cœur, ou plus de 5 kg perdus en 12 semaines.",
+          "fact_ids": [
+            "f32",
+            "f34"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sont exclues les personnes avec : un ancien infarctus (crise cardiaque), une opération du cœur, ou plus de 5 kg perdus en 12 semaines.",
+          "original": [
+            {
+              "fact_id": "f32",
+              "quote": "Significant weight loss (\\> 5 kg) in the 12 weeks prior to the Screening Visit",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "Previous myocardial infarction, any cardiac surgery",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Une tension haute (160 ou 100 mmHg ou plus), un pouls au repos d'au moins 100 par minute, ou certains traitements récents, comme l'insuline rapide, empêchent de participer.",
+          "fact_ids": [
+            "f30",
+            "f33"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une tension haute (160 ou 100 mmHg ou plus), un pouls au repos d'au moins 100 par minute, ou certains traitements récents, comme l'insuline rapide, empêchent de participer.",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "Use of thiazolidinediones (glitazones), pramlintide, or short-acting insulin/insulin analogues (as bolus or premixed insulin) within 12 weeks prior to the Screening Visit",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f33",
+              "quote": "Systolic blood pressure (BP) ≥ 160 mmHg, diastolic BP ≥ 100 mmHg, or resting heart rate (HR) ≥ 100 beats/minute at the Screening Visit",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
         }
       ],
       "detailed": [
         {
-          "text": "L'étude concerne les personnes de tous sexes, âgées de 18 à 75 ans, dont le diabète de type 2 a été diagnostiqué selon les critères prévus depuis au moins 3 mois avant le jour 1.",
+          "text": "L'étude s'adresse aux adultes de 18 à 75 ans, de tout sexe, ayant un diabète de type 2 diagnostiqué selon les critères de l'ADA et de l'OMS depuis au moins 3 mois avant la visite de départ.",
           "fact_ids": [
-            "f50",
-            "f65",
-            "f66",
-            "f67"
+            "f10",
+            "f20",
+            "f25",
+            "f26",
+            "f27"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "L'étude concerne les personnes de tous sexes, âgées de 18 à 75 ans, dont le diabète de type 2 a été diagnostiqué selon les critères prévus depuis au moins 3 mois avant le jour 1.",
+          "display_text": "L'étude s'adresse aux adultes de 18 à 75 ans, de tout sexe, ayant un diabète de type 2 diagnostiqué selon les critères de l'ADA et de l'OMS depuis au moins 3 mois avant la visite de départ.",
           "original": [
             {
-              "fact_id": "f50",
-              "quote": "* Diagnosis of type 2, Diabetes mellitus as defined by the criteria of the American Diabetes Association (ADA) Expert Committee on the Diagnosis and Classification of Diabetes Mellitus (see Appendix 1) and recognized by the World Health Organization (WHO, 2019), for at least 3 months prior to the Baseline Visit/Day 1",
+              "fact_id": "f10",
+              "quote": "Diabetes Mellitus, Type 2",
+              "source_path": "protocolSection.conditionsModule.conditions[0]"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "Diagnosis of type 2, Diabetes mellitus as defined by the criteria of the American Diabetes Association (ADA) Expert Committee on the Diagnosis and Classification of Diabetes Mellitus (see Appendix 1) and recognized by the World Health Organization (WHO, 2019), for at least 3 months prior to the Baseline Visit/Day 1",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             },
             {
-              "fact_id": "f65",
-              "quote": "ALL",
-              "source_path": "protocolSection.eligibilityModule.sex"
-            },
-            {
-              "fact_id": "f66",
+              "fact_id": "f25",
               "quote": "18 Years",
               "source_path": "protocolSection.eligibilityModule.minimumAge"
             },
             {
-              "fact_id": "f67",
+              "fact_id": "f26",
               "quote": "75 Years",
               "source_path": "protocolSection.eligibilityModule.maximumAge"
+            },
+            {
+              "fact_id": "f27",
+              "quote": "ALL",
+              "source_path": "protocolSection.eligibilityModule.sex"
             }
           ]
         },
         {
-          "text": "À la visite de sélection, l'HbA1c doit être ≥ 7.7 % et ≤ 11.0 %, la hsCRP ≥ 1.5 mg/L et l'indice de masse corporelle ≥ 25 et ≤ 40 kg/m².",
+          "text": "Lors de la visite de sélection, l'IMC doit être compris entre 25 et 40 kg/m2 et la CRP ultrasensible, un marqueur d'inflammation dans le sang, doit être d'au moins 1,5 mg/L.",
           "fact_ids": [
-            "f51",
-            "f52",
-            "f53"
+            "f22",
+            "f23"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "À la visite de sélection, l'HbA1c doit être ≥ 7.7 % et ≤ 11.0 %, la hsCRP ≥ 1.5 mg/L et l'indice de masse corporelle ≥ 25 et ≤ 40 kg/m².",
+          "display_text": "Lors de la visite de sélection, l'IMC doit être compris entre 25 et 40 kg/m2 et la CRP ultrasensible, un marqueur d'inflammation dans le sang, doit être d'au moins 1,5 mg/L.",
           "original": [
             {
-              "fact_id": "f51",
-              "quote": "* HbA1c value of ≥ 7.7% to ≤ 11.0% at the Screening Visit.",
+              "fact_id": "f22",
+              "quote": "High-sensitivity C-reactive protein (hsCRP) ≥ 1.5 mg/L at the Screening Visit.",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             },
             {
-              "fact_id": "f52",
-              "quote": "* High-sensitivity C-reactive protein (hsCRP) ≥ 1.5 mg/L at the Screening Visit.",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            },
-            {
-              "fact_id": "f53",
-              "quote": "* Body mass index (BMI) ≥25 to ≤ 40 kg/m2 at the Screening Visit",
+              "fact_id": "f23",
+              "quote": "Body mass index (BMI) ≥25 to ≤ 40 kg/m2 at the Screening Visit",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             }
           ]
         },
         {
-          "text": "Le médecin de l'étude doit juger l'état de santé compatible avec la participation, notamment pour le cœur, les reins et le foie.",
+          "text": "Le médecin investigateur doit juger l'état de santé général suffisant pour participer sans danger, notamment pour le cœur, les reins et le foie.",
           "fact_ids": [
-            "f54"
+            "f24"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Le médecin de l'étude doit juger l'état de santé compatible avec la participation, notamment pour le cœur, les reins et le foie.",
+          "display_text": "Le médecin investigateur doit juger l'état de santé général suffisant pour participer sans danger, notamment pour le cœur, les reins et le foie.",
           "original": [
             {
-              "fact_id": "f54",
-              "quote": "* Acceptable overall medical condition to safely participate in the study and complete all study procedures (particularly with regard to cardiovascular, renal, and hepatic conditions), in the opinion of the Investigator",
+              "fact_id": "f24",
+              "quote": "Acceptable overall medical condition to safely participate in the study and complete all study procedures (particularly with regard to cardiovascular, renal, and hepatic conditions), in the opinion of the Investigator",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             }
           ]
         },
         {
-          "text": "Le diabète de type 1, un antécédent d'infarctus ou une opération du cœur sont des motifs d'exclusion, tout comme une HbA1c ≤ 7.5 % ou ≥ 10.5 % mesurée par le laboratoire local au jour 1.",
+          "text": "Ne peuvent pas participer les personnes ayant un diabète de type 1, ou une HbA1c de 7,5 % ou moins, ou de 10,5 % ou plus, mesurée au laboratoire local à la visite de départ.",
           "fact_ids": [
-            "f55",
-            "f56",
-            "f63",
-            "f64"
+            "f28",
+            "f29"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Le diabète de type 1, un antécédent d'infarctus ou une opération du cœur sont des motifs d'exclusion, tout comme une HbA1c ≤ 7.5 % ou ≥ 10.5 % mesurée par le laboratoire local au jour 1.",
+          "display_text": "Ne peuvent pas participer les personnes ayant un diabète de type 1, ou une HbA1c de 7,5 % ou moins, ou de 10,5 % ou plus, mesurée au laboratoire local à la visite de départ.",
           "original": [
             {
-              "fact_id": "f55",
-              "quote": "* Diagnosis of type 1 diabetes mellitus",
+              "fact_id": "f28",
+              "quote": "Diagnosis of type 1 diabetes mellitus",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             },
             {
-              "fact_id": "f56",
-              "quote": "* HbA1c value of ≤ 7.5% or ≥ 10.5% at the Baseline Visit/Day 1, as determined at point of care (local laboratory)",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            },
-            {
-              "fact_id": "f63",
-              "quote": "* Previous myocardial infarction, any cardiac surgery",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            },
-            {
-              "fact_id": "f64",
-              "quote": "* Previous myocardial infarction, any cardiac surgery",
+              "fact_id": "f29",
+              "quote": "HbA1c value of ≤ 7.5% or ≥ 10.5% at the Baseline Visit/Day 1, as determined at point of care (local laboratory)",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             }
           ]
         },
         {
-          "text": "La prise de glitazones, de pramlintide ou d'insuline à action courte ou de ses analogues en bolus ou en mélange dans les 12 semaines avant la sélection exclut la participation, ainsi qu'une perte de poids > 5 kg pendant cette période.",
+          "text": "Sont aussi exclues les personnes ayant pris des glitazones, du pramlintide ou de l'insuline rapide ou prémélangée dans les 12 semaines avant la visite de sélection, ou ayant perdu plus de 5 kg pendant cette période.",
           "fact_ids": [
-            "f57",
-            "f59"
+            "f30",
+            "f32"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "La prise de glitazones, de pramlintide ou d'insuline à action courte ou de ses analogues en bolus ou en mélange dans les 12 semaines avant la sélection exclut la participation, ainsi qu'une perte de poids > 5 kg pendant cette période.",
+          "display_text": "Sont aussi exclues les personnes ayant pris des glitazones, du pramlintide ou de l'insuline rapide ou prémélangée dans les 12 semaines avant la visite de sélection, ou ayant perdu plus de 5 kg pendant cette période.",
           "original": [
             {
-              "fact_id": "f57",
-              "quote": "* Use of thiazolidinediones (glitazones), pramlintide, or short-acting insulin/insulin analogues (as bolus or premixed insulin) within 12 weeks prior to the Screening Visit",
+              "fact_id": "f30",
+              "quote": "Use of thiazolidinediones (glitazones), pramlintide, or short-acting insulin/insulin analogues (as bolus or premixed insulin) within 12 weeks prior to the Screening Visit",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             },
             {
-              "fact_id": "f59",
-              "quote": "* Significant weight loss (\\> 5 kg) in the 12 weeks prior to the Screening Visit",
+              "fact_id": "f32",
+              "quote": "Significant weight loss (\\> 5 kg) in the 12 weeks prior to the Screening Visit",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             }
           ]
         },
         {
-          "text": "Une pression systolique ≥ 160 mmHg, une pression diastolique ≥ 100 mmHg ou une fréquence cardiaque au repos ≥ 100 battements/minute à la sélection excluent aussi la participation.",
+          "text": "Une tension systolique d'au moins 160 mmHg, une tension diastolique d'au moins 100 mmHg, un pouls au repos d'au moins 100 battements par minute, un ancien infarctus du myocarde ou toute chirurgie cardiaque empêchent également de participer.",
           "fact_ids": [
-            "f60",
-            "f61",
-            "f62"
+            "f33",
+            "f34"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Une pression systolique ≥ 160 mmHg, une pression diastolique ≥ 100 mmHg ou une fréquence cardiaque au repos ≥ 100 battements/minute à la sélection excluent aussi la participation.",
+          "display_text": "Une tension systolique d'au moins 160 mmHg, une tension diastolique d'au moins 100 mmHg, un pouls au repos d'au moins 100 battements par minute, un ancien infarctus du myocarde ou toute chirurgie cardiaque empêchent également de participer.",
           "original": [
             {
-              "fact_id": "f60",
-              "quote": "* Systolic blood pressure (BP) ≥ 160 mmHg, diastolic BP ≥ 100 mmHg, or resting heart rate (HR) ≥ 100 beats/minute at the Screening Visit",
+              "fact_id": "f33",
+              "quote": "Systolic blood pressure (BP) ≥ 160 mmHg, diastolic BP ≥ 100 mmHg, or resting heart rate (HR) ≥ 100 beats/minute at the Screening Visit",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             },
             {
-              "fact_id": "f61",
-              "quote": "* Systolic blood pressure (BP) ≥ 160 mmHg, diastolic BP ≥ 100 mmHg, or resting heart rate (HR) ≥ 100 beats/minute at the Screening Visit",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            },
-            {
-              "fact_id": "f62",
-              "quote": "* Systolic blood pressure (BP) ≥ 160 mmHg, diastolic BP ≥ 100 mmHg, or resting heart rate (HR) ≥ 100 beats/minute at the Screening Visit",
+              "fact_id": "f34",
+              "quote": "Previous myocardial infarction, any cardiac surgery",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             }
           ]
@@ -512,7 +814,7 @@
           "text": "D'autres critères existent, le centre les vérifiera.",
           "fact_ids": [],
           "kind": "guidance",
-          "audience": "centre",
+          "audience": null,
           "status": "validated",
           "reasons": [],
           "display_text": "D'autres critères existent, le centre les vérifiera.",
@@ -521,88 +823,73 @@
       ],
       "original": [
         {
-          "fact_id": "f50",
-          "quote": "* Diagnosis of type 2, Diabetes mellitus as defined by the criteria of the American Diabetes Association (ADA) Expert Committee on the Diagnosis and Classification of Diabetes Mellitus (see Appendix 1) and recognized by the World Health Organization (WHO, 2019), for at least 3 months prior to the Baseline Visit/Day 1",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+          "fact_id": "f10",
+          "quote": "Diabetes Mellitus, Type 2",
+          "source_path": "protocolSection.conditionsModule.conditions[0]"
         },
         {
-          "fact_id": "f66",
+          "fact_id": "f25",
           "quote": "18 Years",
           "source_path": "protocolSection.eligibilityModule.minimumAge"
         },
         {
-          "fact_id": "f67",
+          "fact_id": "f26",
           "quote": "75 Years",
           "source_path": "protocolSection.eligibilityModule.maximumAge"
         },
         {
-          "fact_id": "f55",
-          "quote": "* Diagnosis of type 1 diabetes mellitus",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f63",
-          "quote": "* Previous myocardial infarction, any cardiac surgery",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f64",
-          "quote": "* Previous myocardial infarction, any cardiac surgery",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f57",
-          "quote": "* Use of thiazolidinediones (glitazones), pramlintide, or short-acting insulin/insulin analogues (as bolus or premixed insulin) within 12 weeks prior to the Screening Visit",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f65",
+          "fact_id": "f27",
           "quote": "ALL",
           "source_path": "protocolSection.eligibilityModule.sex"
         },
         {
-          "fact_id": "f51",
-          "quote": "* HbA1c value of ≥ 7.7% to ≤ 11.0% at the Screening Visit.",
+          "fact_id": "f20",
+          "quote": "Diagnosis of type 2, Diabetes mellitus as defined by the criteria of the American Diabetes Association (ADA) Expert Committee on the Diagnosis and Classification of Diabetes Mellitus (see Appendix 1) and recognized by the World Health Organization (WHO, 2019), for at least 3 months prior to the Baseline Visit/Day 1",
           "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
         },
         {
-          "fact_id": "f52",
-          "quote": "* High-sensitivity C-reactive protein (hsCRP) ≥ 1.5 mg/L at the Screening Visit.",
+          "fact_id": "f23",
+          "quote": "Body mass index (BMI) ≥25 to ≤ 40 kg/m2 at the Screening Visit",
           "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
         },
         {
-          "fact_id": "f53",
-          "quote": "* Body mass index (BMI) ≥25 to ≤ 40 kg/m2 at the Screening Visit",
+          "fact_id": "f22",
+          "quote": "High-sensitivity C-reactive protein (hsCRP) ≥ 1.5 mg/L at the Screening Visit.",
           "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
         },
         {
-          "fact_id": "f54",
-          "quote": "* Acceptable overall medical condition to safely participate in the study and complete all study procedures (particularly with regard to cardiovascular, renal, and hepatic conditions), in the opinion of the Investigator",
+          "fact_id": "f28",
+          "quote": "Diagnosis of type 1 diabetes mellitus",
           "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
         },
         {
-          "fact_id": "f56",
-          "quote": "* HbA1c value of ≤ 7.5% or ≥ 10.5% at the Baseline Visit/Day 1, as determined at point of care (local laboratory)",
+          "fact_id": "f29",
+          "quote": "HbA1c value of ≤ 7.5% or ≥ 10.5% at the Baseline Visit/Day 1, as determined at point of care (local laboratory)",
           "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
         },
         {
-          "fact_id": "f59",
-          "quote": "* Significant weight loss (\\> 5 kg) in the 12 weeks prior to the Screening Visit",
+          "fact_id": "f32",
+          "quote": "Significant weight loss (\\> 5 kg) in the 12 weeks prior to the Screening Visit",
           "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
         },
         {
-          "fact_id": "f60",
-          "quote": "* Systolic blood pressure (BP) ≥ 160 mmHg, diastolic BP ≥ 100 mmHg, or resting heart rate (HR) ≥ 100 beats/minute at the Screening Visit",
+          "fact_id": "f34",
+          "quote": "Previous myocardial infarction, any cardiac surgery",
           "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
         },
         {
-          "fact_id": "f61",
-          "quote": "* Systolic blood pressure (BP) ≥ 160 mmHg, diastolic BP ≥ 100 mmHg, or resting heart rate (HR) ≥ 100 beats/minute at the Screening Visit",
+          "fact_id": "f30",
+          "quote": "Use of thiazolidinediones (glitazones), pramlintide, or short-acting insulin/insulin analogues (as bolus or premixed insulin) within 12 weeks prior to the Screening Visit",
           "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
         },
         {
-          "fact_id": "f62",
-          "quote": "* Systolic blood pressure (BP) ≥ 160 mmHg, diastolic BP ≥ 100 mmHg, or resting heart rate (HR) ≥ 100 beats/minute at the Screening Visit",
+          "fact_id": "f33",
+          "quote": "Systolic blood pressure (BP) ≥ 160 mmHg, diastolic BP ≥ 100 mmHg, or resting heart rate (HR) ≥ 100 beats/minute at the Screening Visit",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "Acceptable overall medical condition to safely participate in the study and complete all study procedures (particularly with regard to cardiovascular, renal, and hepatic conditions), in the opinion of the Investigator",
           "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
         }
       ]
@@ -611,325 +898,374 @@
       "heading": "À quoi ressemblera ma participation ?",
       "simple": [
         {
-          "text": "Le groupe est choisi au hasard : dapansutrile ou placebo.",
+          "text": "Chaque participant reçoit, par tirage au sort, soit le dapansutrile, soit le placebo.",
           "fact_ids": [
-            "f25",
-            "f34",
-            "f39"
+            "f5",
+            "f11",
+            "f12"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Le groupe est choisi au hasard : dapansutrile ou placebo.",
+          "display_text": "Chaque participant reçoit, par tirage au sort, soit le dapansutrile, soit le placebo.",
           "original": [
             {
-              "fact_id": "f25",
+              "fact_id": "f5",
               "quote": "RANDOMIZED",
               "source_path": "protocolSection.designModule.designInfo.allocation"
             },
             {
-              "fact_id": "f34",
-              "quote": "1000 mg dapansutrile (2 × 500mg tablets) administered twice a day from day 1 through the week 26 visit, inclusive.",
+              "fact_id": "f11",
+              "quote": "1000 mg dapansutrile (2 × 500mg tablets) administered twice a day from day 1 through the week 26 visit, inclusive. All tablets will be self-administered by mouth with water, with or without food.",
               "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
             },
             {
-              "fact_id": "f39",
-              "quote": "Matching placebo (2 tablets) administered twice a day from day 1 through the Week 26 visit, inclusive.",
+              "fact_id": "f12",
+              "quote": "Matching placebo (2 tablets) administered twice a day from day 1 through the Week 26 visit, inclusive. All tablets will be self-administered by mouth with water, with or without food.",
               "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
             }
           ]
         },
         {
-          "text": "Le groupe dapansutrile prend 2 comprimés de 500 mg, soit 1000 mg par prise, 2 fois par jour.",
+          "text": "Il faut avaler 2 comprimés, 2 fois par jour, avec de l'eau, pendant ou en dehors des repas.",
           "fact_ids": [
-            "f34"
+            "f11",
+            "f12"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Le groupe dapansutrile prend 2 comprimés de 500 mg, soit 1000 mg par prise, 2 fois par jour.",
+          "display_text": "Il faut avaler 2 comprimés, 2 fois par jour, avec de l'eau, pendant ou en dehors des repas.",
           "original": [
             {
-              "fact_id": "f34",
-              "quote": "1000 mg dapansutrile (2 × 500mg tablets) administered twice a day from day 1 through the week 26 visit, inclusive.",
-              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
-            }
-          ]
-        },
-        {
-          "text": "L'autre groupe prend 2 comprimés de placebo, 2 fois par jour.",
-          "fact_ids": [
-            "f39"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "L'autre groupe prend 2 comprimés de placebo, 2 fois par jour.",
-          "original": [
-            {
-              "fact_id": "f39",
-              "quote": "Matching placebo (2 tablets) administered twice a day from day 1 through the Week 26 visit, inclusive.",
-              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
-            }
-          ]
-        },
-        {
-          "text": "Dans les 2 groupes, les prises vont du jour 1 jusqu'à la visite de la semaine 26 incluse.",
-          "fact_ids": [
-            "f35",
-            "f40"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Dans les 2 groupes, les prises vont du jour 1 jusqu'à la visite de la semaine 26 incluse.",
-          "original": [
-            {
-              "fact_id": "f35",
-              "quote": "1000 mg dapansutrile (2 × 500mg tablets) administered twice a day from day 1 through the week 26 visit, inclusive.",
+              "fact_id": "f11",
+              "quote": "1000 mg dapansutrile (2 × 500mg tablets) administered twice a day from day 1 through the week 26 visit, inclusive. All tablets will be self-administered by mouth with water, with or without food.",
               "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
             },
             {
-              "fact_id": "f40",
-              "quote": "Matching placebo (2 tablets) administered twice a day from day 1 through the Week 26 visit, inclusive.",
+              "fact_id": "f12",
+              "quote": "Matching placebo (2 tablets) administered twice a day from day 1 through the Week 26 visit, inclusive. All tablets will be self-administered by mouth with water, with or without food.",
               "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Ce traitement dure du premier jour jusqu'à la visite de la semaine 26.",
+          "fact_ids": [
+            "f11",
+            "f12"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ce traitement dure du premier jour jusqu'à la visite de la semaine 26.",
+          "original": [
+            {
+              "fact_id": "f11",
+              "quote": "1000 mg dapansutrile (2 × 500mg tablets) administered twice a day from day 1 through the week 26 visit, inclusive. All tablets will be self-administered by mouth with water, with or without food.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            },
+            {
+              "fact_id": "f12",
+              "quote": "Matching placebo (2 tablets) administered twice a day from day 1 through the Week 26 visit, inclusive. All tablets will be self-administered by mouth with water, with or without food.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Avant le début, une période de préparation vérifie la prise des comprimés en comptant ceux qui restent.",
+          "fact_ids": [
+            "f31"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Avant le début, une période de préparation vérifie la prise des comprimés en comptant ceux qui restent.",
+          "original": [
+            {
+              "fact_id": "f31",
+              "quote": "Less than 80% compliance in taking investigational medicinal product by pill count during the Run-In Period, as assessed at the Baseline Visit/Day 1",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les personnes ayant pris moins de 80 % des comprimés prévus pendant cette préparation ne peuvent pas continuer.",
+          "fact_ids": [
+            "f31"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les personnes ayant pris moins de 80 % des comprimés prévus pendant cette préparation ne peuvent pas continuer.",
+          "original": [
+            {
+              "fact_id": "f31",
+              "quote": "Less than 80% compliance in taking investigational medicinal product by pill count during the Run-In Period, as assessed at the Baseline Visit/Day 1",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ensuite, des prises de sang mesurent le sucre au départ, puis aux semaines 4, 8, 12, 16, 20 et 26.",
+          "fact_ids": [
+            "f16",
+            "f17",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ensuite, des prises de sang mesurent le sucre au départ, puis aux semaines 4, 8, 12, 16, 20 et 26.",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "two time assessment at baseline and week 26",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "six time assessment at baseline and week 4, 8, 12, 16, 20",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].timeFrame"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "seven time assessement at baseline and week 4, 8, 12, 16, 20, 26",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
             }
           ]
         }
       ],
       "detailed": [
         {
-          "text": "Les participants sont répartis au hasard entre le groupe dapansutrile et le groupe placebo.",
+          "text": "Dans le groupe dapansutrile, chaque prise correspond à 1000 mg, soit 2 comprimés de 500 mg, 2 fois par jour, du jour 1 jusqu'à la visite de la semaine 26 incluse.",
           "fact_ids": [
-            "f25",
-            "f34",
-            "f39"
+            "f11"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Les participants sont répartis au hasard entre le groupe dapansutrile et le groupe placebo.",
+          "display_text": "Dans le groupe dapansutrile, chaque prise correspond à 1000 mg, soit 2 comprimés de 500 mg, 2 fois par jour, du jour 1 jusqu'à la visite de la semaine 26 incluse.",
           "original": [
             {
-              "fact_id": "f25",
-              "quote": "RANDOMIZED",
-              "source_path": "protocolSection.designModule.designInfo.allocation"
-            },
-            {
-              "fact_id": "f34",
-              "quote": "1000 mg dapansutrile (2 × 500mg tablets) administered twice a day from day 1 through the week 26 visit, inclusive.",
+              "fact_id": "f11",
+              "quote": "1000 mg dapansutrile (2 × 500mg tablets) administered twice a day from day 1 through the week 26 visit, inclusive. All tablets will be self-administered by mouth with water, with or without food.",
               "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
-            },
+            }
+          ]
+        },
+        {
+          "text": "Dans le groupe placebo, les participants prennent 2 comprimés identiques sans produit actif, 2 fois par jour, sur la même durée.",
+          "fact_ids": [
+            "f12"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Dans le groupe placebo, les participants prennent 2 comprimés identiques sans produit actif, 2 fois par jour, sur la même durée.",
+          "original": [
             {
-              "fact_id": "f39",
-              "quote": "Matching placebo (2 tablets) administered twice a day from day 1 through the Week 26 visit, inclusive.",
+              "fact_id": "f12",
+              "quote": "Matching placebo (2 tablets) administered twice a day from day 1 through the Week 26 visit, inclusive. All tablets will be self-administered by mouth with water, with or without food.",
               "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
             }
           ]
         },
         {
-          "text": "Les participants et les médecins qui conduisent l'étude ne savent pas quel produit est attribué.",
+          "text": "Les comprimés se prennent soi-même, par la bouche, avec de l'eau, avec ou sans nourriture.",
           "fact_ids": [
-            "f28",
-            "f29",
-            "f30"
+            "f11",
+            "f12"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Les participants et les médecins qui conduisent l'étude ne savent pas quel produit est attribué.",
+          "display_text": "Les comprimés se prennent soi-même, par la bouche, avec de l'eau, avec ou sans nourriture.",
           "original": [
             {
-              "fact_id": "f28",
+              "fact_id": "f11",
+              "quote": "1000 mg dapansutrile (2 × 500mg tablets) administered twice a day from day 1 through the week 26 visit, inclusive. All tablets will be self-administered by mouth with water, with or without food.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            },
+            {
+              "fact_id": "f12",
+              "quote": "Matching placebo (2 tablets) administered twice a day from day 1 through the Week 26 visit, inclusive. All tablets will be self-administered by mouth with water, with or without food.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Comme l'étude est en double aveugle, ni vous ni l'équipe ne savez quel comprimé vous recevez.",
+          "fact_ids": [
+            "f6",
+            "f7",
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comme l'étude est en double aveugle, ni vous ni l'équipe ne savez quel comprimé vous recevez.",
+          "original": [
+            {
+              "fact_id": "f6",
               "quote": "DOUBLE",
               "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
             },
             {
-              "fact_id": "f29",
+              "fact_id": "f7",
               "quote": "PARTICIPANT",
               "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[0]"
             },
             {
-              "fact_id": "f30",
+              "fact_id": "f8",
               "quote": "INVESTIGATOR",
               "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[1]"
             }
           ]
         },
         {
-          "text": "Le groupe dapansutrile prend 1000 mg par prise, sous forme de 2 comprimés de 500 mg, 2 fois par jour.",
+          "text": "Une période de préparation a lieu avant le début : les comprimés restants sont comptés, et une prise inférieure à 80 % constatée à la visite de départ empêche de poursuivre.",
           "fact_ids": [
-            "f34"
+            "f31"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Le groupe dapansutrile prend 1000 mg par prise, sous forme de 2 comprimés de 500 mg, 2 fois par jour.",
+          "display_text": "Une période de préparation a lieu avant le début : les comprimés restants sont comptés, et une prise inférieure à 80 % constatée à la visite de départ empêche de poursuivre.",
           "original": [
             {
-              "fact_id": "f34",
-              "quote": "1000 mg dapansutrile (2 × 500mg tablets) administered twice a day from day 1 through the week 26 visit, inclusive.",
-              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
-            }
-          ]
-        },
-        {
-          "text": "Le groupe placebo prend 2 comprimés d'aspect correspondant, 2 fois par jour.",
-          "fact_ids": [
-            "f39"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Le groupe placebo prend 2 comprimés d'aspect correspondant, 2 fois par jour.",
-          "original": [
-            {
-              "fact_id": "f39",
-              "quote": "Matching placebo (2 tablets) administered twice a day from day 1 through the Week 26 visit, inclusive.",
-              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
-            }
-          ]
-        },
-        {
-          "text": "Dans les 2 groupes, ces prises sont prévues du jour 1 jusqu'à la visite de la semaine 26 incluse.",
-          "fact_ids": [
-            "f35",
-            "f40"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Dans les 2 groupes, ces prises sont prévues du jour 1 jusqu'à la visite de la semaine 26 incluse.",
-          "original": [
-            {
-              "fact_id": "f35",
-              "quote": "1000 mg dapansutrile (2 × 500mg tablets) administered twice a day from day 1 through the week 26 visit, inclusive.",
-              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
-            },
-            {
-              "fact_id": "f40",
-              "quote": "Matching placebo (2 tablets) administered twice a day from day 1 through the Week 26 visit, inclusive.",
-              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
-            }
-          ]
-        },
-        {
-          "text": "Les participants prennent eux-mêmes les comprimés par la bouche avec de l'eau, avec ou sans nourriture.",
-          "fact_ids": [
-            "f36",
-            "f41"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Les participants prennent eux-mêmes les comprimés par la bouche avec de l'eau, avec ou sans nourriture.",
-          "original": [
-            {
-              "fact_id": "f36",
-              "quote": "All tablets will be self-administered by mouth with water, with or without food.",
-              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
-            },
-            {
-              "fact_id": "f41",
-              "quote": "All tablets will be self-administered by mouth with water, with or without food.",
-              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
-            }
-          ]
-        },
-        {
-          "text": "Pendant la période préparatoire, une prise de moins de 80 % du produit de l'étude, évaluée par comptage des comprimés au jour 1, exclut la participation.",
-          "fact_ids": [
-            "f58"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Pendant la période préparatoire, une prise de moins de 80 % du produit de l'étude, évaluée par comptage des comprimés au jour 1, exclut la participation.",
-          "original": [
-            {
-              "fact_id": "f58",
-              "quote": "* Less than 80% compliance in taking investigational medicinal product by pill count during the Run-In Period, as assessed at the Baseline Visit/Day 1",
+              "fact_id": "f31",
+              "quote": "Less than 80% compliance in taking investigational medicinal product by pill count during the Run-In Period, as assessed at the Baseline Visit/Day 1",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             }
           ]
         },
         {
-          "text": "Quelle est la durée du suivi ?",
-          "fact_ids": [],
-          "kind": "guidance",
-          "audience": "centre",
+          "text": "L'HbA1c est mesurée au départ et aux semaines 4, 8, 12, 16, 20 et 26.",
+          "fact_ids": [
+            "f15",
+            "f16",
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Quelle est la durée du suivi ?",
-          "original": []
+          "display_text": "L'HbA1c est mesurée au départ et aux semaines 4, 8, 12, 16, 20 et 26.",
+          "original": [
+            {
+              "fact_id": "f15",
+              "quote": "Change in HbA1c in blood of patients for dapansutrile compared to placebo",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f16",
+              "quote": "two time assessment at baseline and week 26",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "six time assessment at baseline and week 4, 8, 12, 16, 20",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "La glycémie à jeun, c'est-à-dire le sucre dans le sang avant de manger, est mesurée aux mêmes moments.",
+          "fact_ids": [
+            "f18",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La glycémie à jeun, c'est-à-dire le sucre dans le sang avant de manger, est mesurée aux mêmes moments.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "Change in fasting plasma glucose for dapansutrile compared to placebo",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "seven time assessement at baseline and week 4, 8, 12, 16, 20, 26",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
+            }
+          ]
         }
       ],
       "original": [
         {
-          "fact_id": "f25",
+          "fact_id": "f5",
           "quote": "RANDOMIZED",
           "source_path": "protocolSection.designModule.designInfo.allocation"
         },
         {
-          "fact_id": "f34",
-          "quote": "1000 mg dapansutrile (2 × 500mg tablets) administered twice a day from day 1 through the week 26 visit, inclusive.",
+          "fact_id": "f11",
+          "quote": "1000 mg dapansutrile (2 × 500mg tablets) administered twice a day from day 1 through the week 26 visit, inclusive. All tablets will be self-administered by mouth with water, with or without food.",
           "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
         },
         {
-          "fact_id": "f39",
-          "quote": "Matching placebo (2 tablets) administered twice a day from day 1 through the Week 26 visit, inclusive.",
+          "fact_id": "f12",
+          "quote": "Matching placebo (2 tablets) administered twice a day from day 1 through the Week 26 visit, inclusive. All tablets will be self-administered by mouth with water, with or without food.",
           "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
         },
         {
-          "fact_id": "f35",
-          "quote": "1000 mg dapansutrile (2 × 500mg tablets) administered twice a day from day 1 through the week 26 visit, inclusive.",
-          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+          "fact_id": "f31",
+          "quote": "Less than 80% compliance in taking investigational medicinal product by pill count during the Run-In Period, as assessed at the Baseline Visit/Day 1",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
         },
         {
-          "fact_id": "f40",
-          "quote": "Matching placebo (2 tablets) administered twice a day from day 1 through the Week 26 visit, inclusive.",
-          "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+          "fact_id": "f16",
+          "quote": "two time assessment at baseline and week 26",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
         },
         {
-          "fact_id": "f28",
+          "fact_id": "f17",
+          "quote": "six time assessment at baseline and week 4, 8, 12, 16, 20",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "seven time assessement at baseline and week 4, 8, 12, 16, 20, 26",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
+        },
+        {
+          "fact_id": "f6",
           "quote": "DOUBLE",
           "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
         },
         {
-          "fact_id": "f29",
+          "fact_id": "f7",
           "quote": "PARTICIPANT",
           "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[0]"
         },
         {
-          "fact_id": "f30",
+          "fact_id": "f8",
           "quote": "INVESTIGATOR",
           "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[1]"
         },
         {
-          "fact_id": "f36",
-          "quote": "All tablets will be self-administered by mouth with water, with or without food.",
-          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+          "fact_id": "f15",
+          "quote": "Change in HbA1c in blood of patients for dapansutrile compared to placebo",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
         },
         {
-          "fact_id": "f41",
-          "quote": "All tablets will be self-administered by mouth with water, with or without food.",
-          "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
-        },
-        {
-          "fact_id": "f58",
-          "quote": "* Less than 80% compliance in taking investigational medicinal product by pill count during the Run-In Period, as assessed at the Baseline Visit/Day 1",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+          "fact_id": "f18",
+          "quote": "Change in fasting plasma glucose for dapansutrile compared to placebo",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
         }
       ]
     },
@@ -937,38 +1273,86 @@
       "heading": "Pourquoi participer ?",
       "simple": [
         {
-          "text": "L’étude cherche à savoir si le dapansutrile pourrait aider à prendre en charge le diabète.",
+          "text": "L'étude aide à savoir si le dapansutrile peut devenir une nouvelle option contre le diabète de type 2.",
           "fact_ids": [
-            "f19"
+            "f1",
+            "f10"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "L’étude cherche à savoir si le dapansutrile pourrait aider à prendre en charge le diabète.",
+          "display_text": "L'étude aide à savoir si le dapansutrile peut devenir une nouvelle option contre le diabète de type 2.",
           "original": [
             {
-              "fact_id": "f19",
+              "fact_id": "f1",
+              "quote": "The aim of the study is to determine whether NLRP3 inhibition with dapansutrile represents a new pharmacological option for diabetes management with potential as an anti-inflammatory agent to also address micro- and macro-vascular risk and complications from diabetes.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f10",
+              "quote": "Diabetes Mellitus, Type 2",
+              "source_path": "protocolSection.conditionsModule.conditions[0]"
+            }
+          ]
+        },
+        {
+          "text": "Les chercheurs espèrent qu'en agissant contre l'inflammation, il pourrait réduire les risques du diabète pour les vaisseaux sanguins.",
+          "fact_ids": [
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les chercheurs espèrent qu'en agissant contre l'inflammation, il pourrait réduire les risques du diabète pour les vaisseaux sanguins.",
+          "original": [
+            {
+              "fact_id": "f1",
               "quote": "The aim of the study is to determine whether NLRP3 inhibition with dapansutrile represents a new pharmacological option for diabetes management with potential as an anti-inflammatory agent to also address micro- and macro-vascular risk and complications from diabetes.",
               "source_path": "protocolSection.descriptionModule.briefSummary"
             }
           ]
         },
         {
-          "text": "Elle évalue aussi la sécurité de ce médicament.",
+          "text": "Mais l'étude est en cours, donc on ne sait pas encore si ce médicament fonctionne.",
           "fact_ids": [
-            "f3"
+            "f3",
+            "f35"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Elle évalue aussi la sécurité de ce médicament.",
+          "display_text": "Mais l'étude est en cours, donc on ne sait pas encore si ce médicament fonctionne.",
           "original": [
             {
               "fact_id": "f3",
-              "quote": "A Multi-Centre, Randomised, Double-Blind, Placebo-Controlled Trial of the Safety and Efficacy of the Oral NLRP3 Inhibitor Dapansutrile in Subjects With Type 2 Diabetes Mellitus",
-              "source_path": "protocolSection.identificationModule.officialTitle"
+              "quote": "PHASE2",
+              "source_path": "protocolSection.designModule.phases[0]"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            }
+          ]
+        },
+        {
+          "text": "Les participants du groupe placebo prennent des comprimés sans produit actif pendant 26 semaines.",
+          "fact_ids": [
+            "f12"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participants du groupe placebo prennent des comprimés sans produit actif pendant 26 semaines.",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "Matching placebo (2 tablets) administered twice a day from day 1 through the Week 26 visit, inclusive. All tablets will be self-administered by mouth with water, with or without food.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
             }
           ]
         },
@@ -985,56 +1369,110 @@
       ],
       "detailed": [
         {
-          "text": "L'étude cherche à déterminer si le dapansutrile pourrait constituer une nouvelle option pour la prise en charge du diabète.",
+          "text": "Participer contribue à déterminer si le dapansutrile représente une nouvelle option médicamenteuse pour la prise en charge du diabète de type 2.",
           "fact_ids": [
-            "f19"
+            "f1",
+            "f10"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "L'étude cherche à déterminer si le dapansutrile pourrait constituer une nouvelle option pour la prise en charge du diabète.",
+          "display_text": "Participer contribue à déterminer si le dapansutrile représente une nouvelle option médicamenteuse pour la prise en charge du diabète de type 2.",
           "original": [
             {
-              "fact_id": "f19",
+              "fact_id": "f1",
+              "quote": "The aim of the study is to determine whether NLRP3 inhibition with dapansutrile represents a new pharmacological option for diabetes management with potential as an anti-inflammatory agent to also address micro- and macro-vascular risk and complications from diabetes.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f10",
+              "quote": "Diabetes Mellitus, Type 2",
+              "source_path": "protocolSection.conditionsModule.conditions[0]"
+            }
+          ]
+        },
+        {
+          "text": "Les chercheurs étudient aussi son potentiel comme anti-inflammatoire pour agir sur les risques et les complications du diabète touchant les petits et les gros vaisseaux sanguins.",
+          "fact_ids": [
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les chercheurs étudient aussi son potentiel comme anti-inflammatoire pour agir sur les risques et les complications du diabète touchant les petits et les gros vaisseaux sanguins.",
+          "original": [
+            {
+              "fact_id": "f1",
               "quote": "The aim of the study is to determine whether NLRP3 inhibition with dapansutrile represents a new pharmacological option for diabetes management with potential as an anti-inflammatory agent to also address micro- and macro-vascular risk and complications from diabetes.",
               "source_path": "protocolSection.descriptionModule.briefSummary"
             }
           ]
         },
         {
-          "text": "Elle explore l'intérêt potentiel de son action contre l'inflammation pour les risques et complications touchant les petits et les grands vaisseaux.",
+          "text": "Le dapansutrile est décrit comme l'inhibiteur oral de NLRP3 le plus avancé en développement, d'après les informations publiques, mais il reste à l'étude.",
           "fact_ids": [
-            "f19"
+            "f47"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Elle explore l'intérêt potentiel de son action contre l'inflammation pour les risques et complications touchant les petits et les grands vaisseaux.",
+          "display_text": "Le dapansutrile est décrit comme l'inhibiteur oral de NLRP3 le plus avancé en développement, d'après les informations publiques, mais il reste à l'étude.",
           "original": [
             {
-              "fact_id": "f19",
-              "quote": "The aim of the study is to determine whether NLRP3 inhibition with dapansutrile represents a new pharmacological option for diabetes management with potential as an anti-inflammatory agent to also address micro- and macro-vascular risk and complications from diabetes.",
-              "source_path": "protocolSection.descriptionModule.briefSummary"
-            }
-          ]
-        },
-        {
-          "text": "Cette recherche s'appuie sur des travaux antérieurs chez l'humain et chez l'animal, qui ne constituent pas des résultats de cette étude.",
-          "fact_ids": [
-            "f21"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Cette recherche s'appuie sur des travaux antérieurs chez l'humain et chez l'animal, qui ne constituent pas des résultats de cette étude.",
-          "original": [
-            {
-              "fact_id": "f21",
-              "quote": "The rationale is built upon dapansutrile's clinical and extensive preclinical and safety findings, and from data in chronic animal toxicology studies to date, which together enable and support its investigation in select chronic low-grade inflammatory diseases.",
+              "fact_id": "f47",
+              "quote": "Based on the publicly available information, dapansutrile is the most advanced oral NLRP3 inhibitor in development.",
               "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Cette étude de phase 2 est en cours, et ses résultats principaux sont attendus vers le 31 juillet 2028, date estimée.",
+          "fact_ids": [
+            "f3",
+            "f35",
+            "f37"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Cette étude de phase 2 est en cours, et ses résultats principaux sont attendus vers le 31 juillet 2028, date estimée.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "PHASE2",
+              "source_path": "protocolSection.designModule.phases[0]"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            },
+            {
+              "fact_id": "f37",
+              "quote": "2028-07-31",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "Les participants du groupe placebo reçoivent des comprimés sans produit actif du jour 1 jusqu'à la visite de la semaine 26.",
+          "fact_ids": [
+            "f12"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participants du groupe placebo reçoivent des comprimés sans produit actif du jour 1 jusqu'à la visite de la semaine 26.",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "Matching placebo (2 tablets) administered twice a day from day 1 through the Week 26 visit, inclusive. All tablets will be self-administered by mouth with water, with or without food.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
             }
           ]
         },
@@ -1051,19 +1489,39 @@
       ],
       "original": [
         {
-          "fact_id": "f19",
+          "fact_id": "f1",
           "quote": "The aim of the study is to determine whether NLRP3 inhibition with dapansutrile represents a new pharmacological option for diabetes management with potential as an anti-inflammatory agent to also address micro- and macro-vascular risk and complications from diabetes.",
           "source_path": "protocolSection.descriptionModule.briefSummary"
         },
         {
-          "fact_id": "f3",
-          "quote": "A Multi-Centre, Randomised, Double-Blind, Placebo-Controlled Trial of the Safety and Efficacy of the Oral NLRP3 Inhibitor Dapansutrile in Subjects With Type 2 Diabetes Mellitus",
-          "source_path": "protocolSection.identificationModule.officialTitle"
+          "fact_id": "f10",
+          "quote": "Diabetes Mellitus, Type 2",
+          "source_path": "protocolSection.conditionsModule.conditions[0]"
         },
         {
-          "fact_id": "f21",
-          "quote": "The rationale is built upon dapansutrile's clinical and extensive preclinical and safety findings, and from data in chronic animal toxicology studies to date, which together enable and support its investigation in select chronic low-grade inflammatory diseases.",
+          "fact_id": "f3",
+          "quote": "PHASE2",
+          "source_path": "protocolSection.designModule.phases[0]"
+        },
+        {
+          "fact_id": "f35",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.statusModule.overallStatus"
+        },
+        {
+          "fact_id": "f12",
+          "quote": "Matching placebo (2 tablets) administered twice a day from day 1 through the Week 26 visit, inclusive. All tablets will be self-administered by mouth with water, with or without food.",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+        },
+        {
+          "fact_id": "f47",
+          "quote": "Based on the publicly available information, dapansutrile is the most advanced oral NLRP3 inhibitor in development.",
           "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f37",
+          "quote": "2028-07-31",
+          "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
         }
       ]
     },
@@ -1071,37 +1529,209 @@
       "heading": "Que demander à votre médecin ?",
       "simple": [
         {
-          "text": "Mon diabète de type 2 a-t-il été diagnostiqué depuis au moins 3 mois selon les critères prévus ?",
+          "text": "Mes résultats d'HbA1c, d'IMC et de CRP correspondent-ils aux valeurs demandées par l'étude ?",
           "fact_ids": [
-            "f50"
+            "f22",
+            "f23",
+            "f29"
           ],
           "kind": "fact",
           "audience": "doctor",
           "status": "validated",
           "reasons": [],
-          "display_text": "Mon diabète de type 2 a-t-il été diagnostiqué depuis au moins 3 mois selon les critères prévus ?",
+          "display_text": "Mes résultats d'HbA1c, d'IMC et de CRP correspondent-ils aux valeurs demandées par l'étude ?",
           "original": [
             {
-              "fact_id": "f50",
-              "quote": "* Diagnosis of type 2, Diabetes mellitus as defined by the criteria of the American Diabetes Association (ADA) Expert Committee on the Diagnosis and Classification of Diabetes Mellitus (see Appendix 1) and recognized by the World Health Organization (WHO, 2019), for at least 3 months prior to the Baseline Visit/Day 1",
+              "fact_id": "f22",
+              "quote": "High-sensitivity C-reactive protein (hsCRP) ≥ 1.5 mg/L at the Screening Visit.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "Body mass index (BMI) ≥25 to ≤ 40 kg/m2 at the Screening Visit",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f29",
+              "quote": "HbA1c value of ≤ 7.5% or ≥ 10.5% at the Baseline Visit/Day 1, as determined at point of care (local laboratory)",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             }
           ]
         },
         {
-          "text": "Mes traitements récents font-ils partie de ceux qui empêchent la participation ?",
+          "text": "Mon traitement actuel du diabète, par exemple l'insuline rapide, est-il compatible avec l'étude ?",
           "fact_ids": [
-            "f57"
+            "f30"
           ],
           "kind": "fact",
           "audience": "doctor",
           "status": "validated",
           "reasons": [],
-          "display_text": "Mes traitements récents font-ils partie de ceux qui empêchent la participation ?",
+          "display_text": "Mon traitement actuel du diabète, par exemple l'insuline rapide, est-il compatible avec l'étude ?",
           "original": [
             {
-              "fact_id": "f57",
-              "quote": "* Use of thiazolidinediones (glitazones), pramlintide, or short-acting insulin/insulin analogues (as bolus or premixed insulin) within 12 weeks prior to the Screening Visit",
+              "fact_id": "f30",
+              "quote": "Use of thiazolidinediones (glitazones), pramlintide, or short-acting insulin/insulin analogues (as bolus or premixed insulin) within 12 weeks prior to the Screening Visit",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Combien de prises de sang sont prévues pendant les 26 semaines de traitement ?",
+          "fact_ids": [
+            "f11",
+            "f17",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Combien de prises de sang sont prévues pendant les 26 semaines de traitement ?",
+          "original": [
+            {
+              "fact_id": "f11",
+              "quote": "1000 mg dapansutrile (2 × 500mg tablets) administered twice a day from day 1 through the week 26 visit, inclusive. All tablets will be self-administered by mouth with water, with or without food.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "six time assessment at baseline and week 4, 8, 12, 16, 20",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].timeFrame"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "seven time assessement at baseline and week 4, 8, 12, 16, 20, 26",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        },
+        {
+          "text": "Comment organiser les déplacements et les rendez-vous ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "La date du diagnostic de mon diabète de type 2 et mon HbA1c actuelle correspondent-elles aux critères de l'étude ?",
+          "fact_ids": [
+            "f20",
+            "f29"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La date du diagnostic de mon diabète de type 2 et mon HbA1c actuelle correspondent-elles aux critères de l'étude ?",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "Diagnosis of type 2, Diabetes mellitus as defined by the criteria of the American Diabetes Association (ADA) Expert Committee on the Diagnosis and Classification of Diabetes Mellitus (see Appendix 1) and recognized by the World Health Organization (WHO, 2019), for at least 3 months prior to the Baseline Visit/Day 1",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f29",
+              "quote": "HbA1c value of ≤ 7.5% or ≥ 10.5% at the Baseline Visit/Day 1, as determined at point of care (local laboratory)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Mon IMC et ma CRP ultrasensible se situent-ils dans les valeurs demandées ?",
+          "fact_ids": [
+            "f22",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mon IMC et ma CRP ultrasensible se situent-ils dans les valeurs demandées ?",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "High-sensitivity C-reactive protein (hsCRP) ≥ 1.5 mg/L at the Screening Visit.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "Body mass index (BMI) ≥25 to ≤ 40 kg/m2 at the Screening Visit",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les médicaments que j'ai pris dans les 12 dernières semaines, comme les glitazones, le pramlintide ou l'insuline rapide, posent-ils problème pour l'étude ?",
+          "fact_ids": [
+            "f30"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les médicaments que j'ai pris dans les 12 dernières semaines, comme les glitazones, le pramlintide ou l'insuline rapide, posent-ils problème pour l'étude ?",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "Use of thiazolidinediones (glitazones), pramlintide, or short-acting insulin/insulin analogues (as bolus or premixed insulin) within 12 weeks prior to the Screening Visit",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Mes antécédents cardiaques, ma tension et mon pouls au repos sont-ils compatibles avec les critères de l'étude ?",
+          "fact_ids": [
+            "f33",
+            "f34"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mes antécédents cardiaques, ma tension et mon pouls au repos sont-ils compatibles avec les critères de l'étude ?",
+          "original": [
+            {
+              "fact_id": "f33",
+              "quote": "Systolic blood pressure (BP) ≥ 160 mmHg, diastolic BP ≥ 100 mmHg, or resting heart rate (HR) ≥ 100 beats/minute at the Screening Visit",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "Previous myocardial infarction, any cardiac surgery",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Comment se déroule la période de préparation pendant laquelle les comprimés pris sont comptés ?",
+          "fact_ids": [
+            "f31"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment se déroule la période de préparation pendant laquelle les comprimés pris sont comptés ?",
+          "original": [
+            {
+              "fact_id": "f31",
+              "quote": "Less than 80% compliance in taking investigational medicinal product by pill count during the Run-In Period, as assessed at the Baseline Visit/Day 1",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             }
           ]
@@ -1117,136 +1747,6 @@
           "original": []
         },
         {
-          "text": "Comment organiser les déplacements et les rendez-vous ?",
-          "fact_ids": [],
-          "kind": "guidance",
-          "audience": "centre",
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
-          "original": []
-        }
-      ],
-      "detailed": [
-        {
-          "text": "Mon diagnostic de diabète de type 2 et son ancienneté correspondent-ils aux critères prévus avant le jour 1 ?",
-          "fact_ids": [
-            "f50"
-          ],
-          "kind": "fact",
-          "audience": "doctor",
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Mon diagnostic de diabète de type 2 et son ancienneté correspondent-ils aux critères prévus avant le jour 1 ?",
-          "original": [
-            {
-              "fact_id": "f50",
-              "quote": "* Diagnosis of type 2, Diabetes mellitus as defined by the criteria of the American Diabetes Association (ADA) Expert Committee on the Diagnosis and Classification of Diabetes Mellitus (see Appendix 1) and recognized by the World Health Organization (WHO, 2019), for at least 3 months prior to the Baseline Visit/Day 1",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            }
-          ]
-        },
-        {
-          "text": "Comment mes mesures d'HbA1c à la sélection et au jour 1 se situent-elles par rapport aux seuils prévus pour chacune de ces visites ?",
-          "fact_ids": [
-            "f51",
-            "f56"
-          ],
-          "kind": "fact",
-          "audience": "doctor",
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Comment mes mesures d'HbA1c à la sélection et au jour 1 se situent-elles par rapport aux seuils prévus pour chacune de ces visites ?",
-          "original": [
-            {
-              "fact_id": "f51",
-              "quote": "* HbA1c value of ≥ 7.7% to ≤ 11.0% at the Screening Visit.",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            },
-            {
-              "fact_id": "f56",
-              "quote": "* HbA1c value of ≤ 7.5% or ≥ 10.5% at the Baseline Visit/Day 1, as determined at point of care (local laboratory)",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            }
-          ]
-        },
-        {
-          "text": "Mes traitements des 12 semaines précédant la sélection ou mes antécédents cardiaques font-ils partie des motifs d'exclusion ?",
-          "fact_ids": [
-            "f57",
-            "f63",
-            "f64"
-          ],
-          "kind": "fact",
-          "audience": "doctor",
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Mes traitements des 12 semaines précédant la sélection ou mes antécédents cardiaques font-ils partie des motifs d'exclusion ?",
-          "original": [
-            {
-              "fact_id": "f57",
-              "quote": "* Use of thiazolidinediones (glitazones), pramlintide, or short-acting insulin/insulin analogues (as bolus or premixed insulin) within 12 weeks prior to the Screening Visit",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            },
-            {
-              "fact_id": "f63",
-              "quote": "* Previous myocardial infarction, any cardiac surgery",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            },
-            {
-              "fact_id": "f64",
-              "quote": "* Previous myocardial infarction, any cardiac surgery",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            }
-          ]
-        },
-        {
-          "text": "Comment s'organisent les prises de comprimés 2 fois par jour jusqu'à la visite de la semaine 26 incluse ?",
-          "fact_ids": [
-            "f34",
-            "f35",
-            "f39",
-            "f40"
-          ],
-          "kind": "fact",
-          "audience": "centre",
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Comment s'organisent les prises de comprimés 2 fois par jour jusqu'à la visite de la semaine 26 incluse ?",
-          "original": [
-            {
-              "fact_id": "f34",
-              "quote": "1000 mg dapansutrile (2 × 500mg tablets) administered twice a day from day 1 through the week 26 visit, inclusive.",
-              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
-            },
-            {
-              "fact_id": "f35",
-              "quote": "1000 mg dapansutrile (2 × 500mg tablets) administered twice a day from day 1 through the week 26 visit, inclusive.",
-              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
-            },
-            {
-              "fact_id": "f39",
-              "quote": "Matching placebo (2 tablets) administered twice a day from day 1 through the Week 26 visit, inclusive.",
-              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
-            },
-            {
-              "fact_id": "f40",
-              "quote": "Matching placebo (2 tablets) administered twice a day from day 1 through the Week 26 visit, inclusive.",
-              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
-            }
-          ]
-        },
-        {
-          "text": "Comment organiser les déplacements et les rendez-vous ?",
-          "fact_ids": [],
-          "kind": "guidance",
-          "audience": "centre",
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
-          "original": []
-        },
-        {
           "text": "Quels frais resteraient à ma charge ?",
           "fact_ids": [],
           "kind": "guidance",
@@ -1257,66 +1757,71 @@
           "original": []
         },
         {
-          "text": "Qui contacter en cas de problème pendant l'étude ?",
+          "text": "Comment organiser les déplacements et les rendez-vous ?",
           "fact_ids": [],
           "kind": "guidance",
           "audience": "centre",
           "status": "validated",
           "reasons": [],
-          "display_text": "Qui contacter en cas de problème pendant l'étude ?",
+          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
           "original": []
         }
       ],
       "original": [
         {
-          "fact_id": "f50",
-          "quote": "* Diagnosis of type 2, Diabetes mellitus as defined by the criteria of the American Diabetes Association (ADA) Expert Committee on the Diagnosis and Classification of Diabetes Mellitus (see Appendix 1) and recognized by the World Health Organization (WHO, 2019), for at least 3 months prior to the Baseline Visit/Day 1",
+          "fact_id": "f22",
+          "quote": "High-sensitivity C-reactive protein (hsCRP) ≥ 1.5 mg/L at the Screening Visit.",
           "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
         },
         {
-          "fact_id": "f57",
-          "quote": "* Use of thiazolidinediones (glitazones), pramlintide, or short-acting insulin/insulin analogues (as bolus or premixed insulin) within 12 weeks prior to the Screening Visit",
+          "fact_id": "f23",
+          "quote": "Body mass index (BMI) ≥25 to ≤ 40 kg/m2 at the Screening Visit",
           "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
         },
         {
-          "fact_id": "f51",
-          "quote": "* HbA1c value of ≥ 7.7% to ≤ 11.0% at the Screening Visit.",
+          "fact_id": "f29",
+          "quote": "HbA1c value of ≤ 7.5% or ≥ 10.5% at the Baseline Visit/Day 1, as determined at point of care (local laboratory)",
           "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
         },
         {
-          "fact_id": "f56",
-          "quote": "* HbA1c value of ≤ 7.5% or ≥ 10.5% at the Baseline Visit/Day 1, as determined at point of care (local laboratory)",
+          "fact_id": "f30",
+          "quote": "Use of thiazolidinediones (glitazones), pramlintide, or short-acting insulin/insulin analogues (as bolus or premixed insulin) within 12 weeks prior to the Screening Visit",
           "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
         },
         {
-          "fact_id": "f63",
-          "quote": "* Previous myocardial infarction, any cardiac surgery",
+          "fact_id": "f11",
+          "quote": "1000 mg dapansutrile (2 × 500mg tablets) administered twice a day from day 1 through the week 26 visit, inclusive. All tablets will be self-administered by mouth with water, with or without food.",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "six time assessment at baseline and week 4, 8, 12, 16, 20",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "seven time assessement at baseline and week 4, 8, 12, 16, 20, 26",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "Diagnosis of type 2, Diabetes mellitus as defined by the criteria of the American Diabetes Association (ADA) Expert Committee on the Diagnosis and Classification of Diabetes Mellitus (see Appendix 1) and recognized by the World Health Organization (WHO, 2019), for at least 3 months prior to the Baseline Visit/Day 1",
           "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
         },
         {
-          "fact_id": "f64",
-          "quote": "* Previous myocardial infarction, any cardiac surgery",
+          "fact_id": "f33",
+          "quote": "Systolic blood pressure (BP) ≥ 160 mmHg, diastolic BP ≥ 100 mmHg, or resting heart rate (HR) ≥ 100 beats/minute at the Screening Visit",
           "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
         },
         {
           "fact_id": "f34",
-          "quote": "1000 mg dapansutrile (2 × 500mg tablets) administered twice a day from day 1 through the week 26 visit, inclusive.",
-          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+          "quote": "Previous myocardial infarction, any cardiac surgery",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
         },
         {
-          "fact_id": "f35",
-          "quote": "1000 mg dapansutrile (2 × 500mg tablets) administered twice a day from day 1 through the week 26 visit, inclusive.",
-          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
-        },
-        {
-          "fact_id": "f39",
-          "quote": "Matching placebo (2 tablets) administered twice a day from day 1 through the Week 26 visit, inclusive.",
-          "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
-        },
-        {
-          "fact_id": "f40",
-          "quote": "Matching placebo (2 tablets) administered twice a day from day 1 through the Week 26 visit, inclusive.",
-          "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+          "fact_id": "f31",
+          "quote": "Less than 80% compliance in taking investigational medicinal product by pill count during the Run-In Period, as assessed at the Baseline Visit/Day 1",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
         }
       ]
     },
@@ -1324,556 +1829,327 @@
       "heading": "Où ?",
       "simple": [
         {
-          "text": "Des centres recrutent à Liège en Belgique, à Paris en France, à Düsseldorf en Allemagne et à Olten en Suisse.",
+          "text": "L'étude recrute actuellement des participants.",
           "fact_ids": [
-            "f69",
-            "f70",
-            "f71",
-            "f73",
-            "f74",
-            "f76",
-            "f78",
-            "f83",
-            "f84",
-            "f86",
-            "f93",
-            "f94",
-            "f96"
+            "f35"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Des centres recrutent à Liège en Belgique, à Paris en France, à Düsseldorf en Allemagne et à Olten en Suisse.",
+          "display_text": "L'étude recrute actuellement des participants.",
           "original": [
             {
-              "fact_id": "f69",
+              "fact_id": "f35",
               "quote": "RECRUITING",
-              "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
-            },
-            {
-              "fact_id": "f70",
-              "quote": "Liège",
-              "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
-            },
-            {
-              "fact_id": "f71",
-              "quote": "Belgium",
-              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
-            },
-            {
-              "fact_id": "f73",
-              "quote": "RECRUITING",
-              "source_path": "protocolSection.contactsLocationsModule.locations[1].status"
-            },
-            {
-              "fact_id": "f74",
-              "quote": "Paris",
-              "source_path": "protocolSection.contactsLocationsModule.locations[1].city"
-            },
-            {
-              "fact_id": "f76",
-              "quote": "France",
-              "source_path": "protocolSection.contactsLocationsModule.locations[1].country"
-            },
-            {
-              "fact_id": "f78",
-              "quote": "RECRUITING",
-              "source_path": "protocolSection.contactsLocationsModule.locations[2].status"
-            },
-            {
-              "fact_id": "f83",
-              "quote": "RECRUITING",
-              "source_path": "protocolSection.contactsLocationsModule.locations[3].status"
-            },
-            {
-              "fact_id": "f84",
-              "quote": "Düsseldorf",
-              "source_path": "protocolSection.contactsLocationsModule.locations[3].city"
-            },
-            {
-              "fact_id": "f86",
-              "quote": "Germany",
-              "source_path": "protocolSection.contactsLocationsModule.locations[3].country"
-            },
-            {
-              "fact_id": "f93",
-              "quote": "RECRUITING",
-              "source_path": "protocolSection.contactsLocationsModule.locations[5].status"
-            },
-            {
-              "fact_id": "f94",
-              "quote": "Olten",
-              "source_path": "protocolSection.contactsLocationsModule.locations[5].city"
-            },
-            {
-              "fact_id": "f96",
-              "quote": "Switzerland",
-              "source_path": "protocolSection.contactsLocationsModule.locations[5].country"
+              "source_path": "protocolSection.statusModule.overallStatus"
             }
           ]
         },
         {
-          "text": "À Paris, les centres sont les hôpitaux Lariboisière et Bichat.",
+          "text": "Elle a lieu à Liège en Belgique, à Paris en France, à Düsseldorf en Allemagne et à Olten en Suisse.",
           "fact_ids": [
-            "f72",
-            "f74",
-            "f77",
-            "f79"
+            "f40",
+            "f41",
+            "f42",
+            "f43",
+            "f46"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "À Paris, les centres sont les hôpitaux Lariboisière et Bichat.",
+          "display_text": "Elle a lieu à Liège en Belgique, à Paris en France, à Düsseldorf en Allemagne et à Olten en Suisse.",
           "original": [
             {
-              "fact_id": "f72",
-              "quote": "Hopital Lariboisiere",
-              "source_path": "protocolSection.contactsLocationsModule.locations[1].facility"
-            },
-            {
-              "fact_id": "f74",
-              "quote": "Paris",
-              "source_path": "protocolSection.contactsLocationsModule.locations[1].city"
-            },
-            {
-              "fact_id": "f77",
-              "quote": "Hopital Bichat",
-              "source_path": "protocolSection.contactsLocationsModule.locations[2].facility"
-            },
-            {
-              "fact_id": "f79",
-              "quote": "Paris",
-              "source_path": "protocolSection.contactsLocationsModule.locations[2].city"
-            }
-          ]
-        },
-        {
-          "text": "La participation de l'hôpital universitaire de Bâle, en Suisse, a été arrêtée.",
-          "fact_ids": [
-            "f87",
-            "f88",
-            "f89",
-            "f91"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "La participation de l'hôpital universitaire de Bâle, en Suisse, a été arrêtée.",
-          "original": [
-            {
-              "fact_id": "f87",
-              "quote": "University Hospital Basel",
-              "source_path": "protocolSection.contactsLocationsModule.locations[4].facility"
-            },
-            {
-              "fact_id": "f88",
-              "quote": "TERMINATED",
-              "source_path": "protocolSection.contactsLocationsModule.locations[4].status"
-            },
-            {
-              "fact_id": "f89",
-              "quote": "Basel",
-              "source_path": "protocolSection.contactsLocationsModule.locations[4].city"
-            },
-            {
-              "fact_id": "f91",
-              "quote": "Switzerland",
-              "source_path": "protocolSection.contactsLocationsModule.locations[4].country"
-            }
-          ]
-        },
-        {
-          "text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
-          "fact_ids": [],
-          "kind": "guidance",
-          "audience": "centre",
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
-          "original": []
-        }
-      ],
-      "detailed": [
-        {
-          "text": "Les centres de Liège, de Paris, de Düsseldorf et d'Olten recrutent des participants.",
-          "fact_ids": [
-            "f69",
-            "f70",
-            "f73",
-            "f74",
-            "f78",
-            "f79",
-            "f83",
-            "f84",
-            "f93",
-            "f94"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Les centres de Liège, de Paris, de Düsseldorf et d'Olten recrutent des participants.",
-          "original": [
-            {
-              "fact_id": "f69",
-              "quote": "RECRUITING",
-              "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
-            },
-            {
-              "fact_id": "f70",
-              "quote": "Liège",
-              "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
-            },
-            {
-              "fact_id": "f73",
-              "quote": "RECRUITING",
-              "source_path": "protocolSection.contactsLocationsModule.locations[1].status"
-            },
-            {
-              "fact_id": "f74",
-              "quote": "Paris",
-              "source_path": "protocolSection.contactsLocationsModule.locations[1].city"
-            },
-            {
-              "fact_id": "f78",
-              "quote": "RECRUITING",
-              "source_path": "protocolSection.contactsLocationsModule.locations[2].status"
-            },
-            {
-              "fact_id": "f79",
-              "quote": "Paris",
-              "source_path": "protocolSection.contactsLocationsModule.locations[2].city"
-            },
-            {
-              "fact_id": "f83",
-              "quote": "RECRUITING",
-              "source_path": "protocolSection.contactsLocationsModule.locations[3].status"
-            },
-            {
-              "fact_id": "f84",
-              "quote": "Düsseldorf",
-              "source_path": "protocolSection.contactsLocationsModule.locations[3].city"
-            },
-            {
-              "fact_id": "f93",
-              "quote": "RECRUITING",
-              "source_path": "protocolSection.contactsLocationsModule.locations[5].status"
-            },
-            {
-              "fact_id": "f94",
-              "quote": "Olten",
-              "source_path": "protocolSection.contactsLocationsModule.locations[5].city"
-            }
-          ]
-        },
-        {
-          "text": "En Belgique, l'étude se déroule au CHU de Liège.",
-          "fact_ids": [
-            "f68",
-            "f70",
-            "f71"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "En Belgique, l'étude se déroule au CHU de Liège.",
-          "original": [
-            {
-              "fact_id": "f68",
+              "fact_id": "f40",
               "quote": "CHU de Liege",
               "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
             },
             {
-              "fact_id": "f70",
-              "quote": "Liège",
-              "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
-            },
-            {
-              "fact_id": "f71",
-              "quote": "Belgium",
-              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
-            }
-          ]
-        },
-        {
-          "text": "En France, les centres sont les hôpitaux Lariboisière et Bichat, à Paris.",
-          "fact_ids": [
-            "f72",
-            "f74",
-            "f76",
-            "f77",
-            "f79",
-            "f81"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "En France, les centres sont les hôpitaux Lariboisière et Bichat, à Paris.",
-          "original": [
-            {
-              "fact_id": "f72",
+              "fact_id": "f41",
               "quote": "Hopital Lariboisiere",
               "source_path": "protocolSection.contactsLocationsModule.locations[1].facility"
             },
             {
-              "fact_id": "f74",
-              "quote": "Paris",
-              "source_path": "protocolSection.contactsLocationsModule.locations[1].city"
-            },
-            {
-              "fact_id": "f76",
-              "quote": "France",
-              "source_path": "protocolSection.contactsLocationsModule.locations[1].country"
-            },
-            {
-              "fact_id": "f77",
+              "fact_id": "f42",
               "quote": "Hopital Bichat",
               "source_path": "protocolSection.contactsLocationsModule.locations[2].facility"
             },
             {
-              "fact_id": "f79",
-              "quote": "Paris",
-              "source_path": "protocolSection.contactsLocationsModule.locations[2].city"
-            },
-            {
-              "fact_id": "f81",
-              "quote": "France",
-              "source_path": "protocolSection.contactsLocationsModule.locations[2].country"
-            }
-          ]
-        },
-        {
-          "text": "En Allemagne, le centre est le Deutsches Zentrum für Diabetesforschung Düsseldorf, à Düsseldorf.",
-          "fact_ids": [
-            "f82",
-            "f84",
-            "f86"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "En Allemagne, le centre est le Deutsches Zentrum für Diabetesforschung Düsseldorf, à Düsseldorf.",
-          "original": [
-            {
-              "fact_id": "f82",
+              "fact_id": "f43",
               "quote": "Deutsches Zentrum für Diabetesforschung Düsseldorf",
               "source_path": "protocolSection.contactsLocationsModule.locations[3].facility"
             },
             {
-              "fact_id": "f84",
-              "quote": "Düsseldorf",
-              "source_path": "protocolSection.contactsLocationsModule.locations[3].city"
-            },
-            {
-              "fact_id": "f86",
-              "quote": "Germany",
-              "source_path": "protocolSection.contactsLocationsModule.locations[3].country"
-            }
-          ]
-        },
-        {
-          "text": "En Suisse, l'étude se déroule au Kantonsspital Olten, à Olten.",
-          "fact_ids": [
-            "f92",
-            "f94",
-            "f96"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "En Suisse, l'étude se déroule au Kantonsspital Olten, à Olten.",
-          "original": [
-            {
-              "fact_id": "f92",
+              "fact_id": "f46",
               "quote": "Kantonsspital Olten",
               "source_path": "protocolSection.contactsLocationsModule.locations[5].facility"
-            },
-            {
-              "fact_id": "f94",
-              "quote": "Olten",
-              "source_path": "protocolSection.contactsLocationsModule.locations[5].city"
-            },
-            {
-              "fact_id": "f96",
-              "quote": "Switzerland",
-              "source_path": "protocolSection.contactsLocationsModule.locations[5].country"
             }
           ]
         },
         {
-          "text": "La participation de l'hôpital universitaire de Bâle, en Suisse, a été arrêtée.",
+          "text": "Le centre de Bâle, en Suisse, ne participe plus à l'étude.",
           "fact_ids": [
-            "f87",
-            "f88",
-            "f89",
-            "f91"
+            "f44",
+            "f45"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "La participation de l'hôpital universitaire de Bâle, en Suisse, a été arrêtée.",
+          "display_text": "Le centre de Bâle, en Suisse, ne participe plus à l'étude.",
           "original": [
             {
-              "fact_id": "f87",
+              "fact_id": "f44",
               "quote": "University Hospital Basel",
               "source_path": "protocolSection.contactsLocationsModule.locations[4].facility"
             },
             {
-              "fact_id": "f88",
+              "fact_id": "f45",
               "quote": "TERMINATED",
               "source_path": "protocolSection.contactsLocationsModule.locations[4].status"
-            },
-            {
-              "fact_id": "f89",
-              "quote": "Basel",
-              "source_path": "protocolSection.contactsLocationsModule.locations[4].city"
-            },
-            {
-              "fact_id": "f91",
-              "quote": "Switzerland",
-              "source_path": "protocolSection.contactsLocationsModule.locations[4].country"
             }
           ]
         },
         {
-          "text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
-          "fact_ids": [],
-          "kind": "guidance",
-          "audience": "centre",
+          "text": "L'étude a commencé le 9 juillet 2024.",
+          "fact_ids": [
+            "f36"
+          ],
+          "kind": "fact",
+          "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
-          "original": []
+          "display_text": "L'étude a commencé le 9 juillet 2024.",
+          "original": [
+            {
+              "fact_id": "f36",
+              "quote": "2024-07-09",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "Sa fin est prévue vers le 31 juillet 2028.",
+          "fact_ids": [
+            "f37",
+            "f38"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sa fin est prévue vers le 31 juillet 2028.",
+          "original": [
+            {
+              "fact_id": "f37",
+              "quote": "2028-07-31",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f38",
+              "quote": "2028-07-31",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude recrute actuellement des participants.",
+          "fact_ids": [
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude recrute actuellement des participants.",
+          "original": [
+            {
+              "fact_id": "f35",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            }
+          ]
+        },
+        {
+          "text": "En Belgique, elle se déroule au CHU de Liège.",
+          "fact_ids": [
+            "f40"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "En Belgique, elle se déroule au CHU de Liège.",
+          "original": [
+            {
+              "fact_id": "f40",
+              "quote": "CHU de Liege",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            }
+          ]
+        },
+        {
+          "text": "En France, deux hôpitaux de Paris participent : l'hôpital Lariboisière et l'hôpital Bichat.",
+          "fact_ids": [
+            "f41",
+            "f42"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "En France, deux hôpitaux de Paris participent : l'hôpital Lariboisière et l'hôpital Bichat.",
+          "original": [
+            {
+              "fact_id": "f41",
+              "quote": "Hopital Lariboisiere",
+              "source_path": "protocolSection.contactsLocationsModule.locations[1].facility"
+            },
+            {
+              "fact_id": "f42",
+              "quote": "Hopital Bichat",
+              "source_path": "protocolSection.contactsLocationsModule.locations[2].facility"
+            }
+          ]
+        },
+        {
+          "text": "En Allemagne, elle a lieu au Centre allemand de recherche sur le diabète, à Düsseldorf.",
+          "fact_ids": [
+            "f43"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "En Allemagne, elle a lieu au Centre allemand de recherche sur le diabète, à Düsseldorf.",
+          "original": [
+            {
+              "fact_id": "f43",
+              "quote": "Deutsches Zentrum für Diabetesforschung Düsseldorf",
+              "source_path": "protocolSection.contactsLocationsModule.locations[3].facility"
+            }
+          ]
+        },
+        {
+          "text": "En Suisse, le Kantonsspital Olten participe, tandis que la participation de l'hôpital universitaire de Bâle a pris fin.",
+          "fact_ids": [
+            "f44",
+            "f45",
+            "f46"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "En Suisse, le Kantonsspital Olten participe, tandis que la participation de l'hôpital universitaire de Bâle a pris fin.",
+          "original": [
+            {
+              "fact_id": "f44",
+              "quote": "University Hospital Basel",
+              "source_path": "protocolSection.contactsLocationsModule.locations[4].facility"
+            },
+            {
+              "fact_id": "f45",
+              "quote": "TERMINATED",
+              "source_path": "protocolSection.contactsLocationsModule.locations[4].status"
+            },
+            {
+              "fact_id": "f46",
+              "quote": "Kantonsspital Olten",
+              "source_path": "protocolSection.contactsLocationsModule.locations[5].facility"
+            }
+          ]
+        },
+        {
+          "text": "L'étude a commencé le 9 juillet 2024 et sa fin est estimée au 31 juillet 2028.",
+          "fact_ids": [
+            "f36",
+            "f37",
+            "f38"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude a commencé le 9 juillet 2024 et sa fin est estimée au 31 juillet 2028.",
+          "original": [
+            {
+              "fact_id": "f36",
+              "quote": "2024-07-09",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            },
+            {
+              "fact_id": "f37",
+              "quote": "2028-07-31",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f38",
+              "quote": "2028-07-31",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
         }
       ],
       "original": [
         {
-          "fact_id": "f69",
+          "fact_id": "f35",
           "quote": "RECRUITING",
-          "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
+          "source_path": "protocolSection.statusModule.overallStatus"
         },
         {
-          "fact_id": "f70",
-          "quote": "Liège",
-          "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
-        },
-        {
-          "fact_id": "f71",
-          "quote": "Belgium",
-          "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
-        },
-        {
-          "fact_id": "f73",
-          "quote": "RECRUITING",
-          "source_path": "protocolSection.contactsLocationsModule.locations[1].status"
-        },
-        {
-          "fact_id": "f74",
-          "quote": "Paris",
-          "source_path": "protocolSection.contactsLocationsModule.locations[1].city"
-        },
-        {
-          "fact_id": "f76",
-          "quote": "France",
-          "source_path": "protocolSection.contactsLocationsModule.locations[1].country"
-        },
-        {
-          "fact_id": "f78",
-          "quote": "RECRUITING",
-          "source_path": "protocolSection.contactsLocationsModule.locations[2].status"
-        },
-        {
-          "fact_id": "f83",
-          "quote": "RECRUITING",
-          "source_path": "protocolSection.contactsLocationsModule.locations[3].status"
-        },
-        {
-          "fact_id": "f84",
-          "quote": "Düsseldorf",
-          "source_path": "protocolSection.contactsLocationsModule.locations[3].city"
-        },
-        {
-          "fact_id": "f86",
-          "quote": "Germany",
-          "source_path": "protocolSection.contactsLocationsModule.locations[3].country"
-        },
-        {
-          "fact_id": "f93",
-          "quote": "RECRUITING",
-          "source_path": "protocolSection.contactsLocationsModule.locations[5].status"
-        },
-        {
-          "fact_id": "f94",
-          "quote": "Olten",
-          "source_path": "protocolSection.contactsLocationsModule.locations[5].city"
-        },
-        {
-          "fact_id": "f96",
-          "quote": "Switzerland",
-          "source_path": "protocolSection.contactsLocationsModule.locations[5].country"
-        },
-        {
-          "fact_id": "f72",
-          "quote": "Hopital Lariboisiere",
-          "source_path": "protocolSection.contactsLocationsModule.locations[1].facility"
-        },
-        {
-          "fact_id": "f77",
-          "quote": "Hopital Bichat",
-          "source_path": "protocolSection.contactsLocationsModule.locations[2].facility"
-        },
-        {
-          "fact_id": "f79",
-          "quote": "Paris",
-          "source_path": "protocolSection.contactsLocationsModule.locations[2].city"
-        },
-        {
-          "fact_id": "f87",
-          "quote": "University Hospital Basel",
-          "source_path": "protocolSection.contactsLocationsModule.locations[4].facility"
-        },
-        {
-          "fact_id": "f88",
-          "quote": "TERMINATED",
-          "source_path": "protocolSection.contactsLocationsModule.locations[4].status"
-        },
-        {
-          "fact_id": "f89",
-          "quote": "Basel",
-          "source_path": "protocolSection.contactsLocationsModule.locations[4].city"
-        },
-        {
-          "fact_id": "f91",
-          "quote": "Switzerland",
-          "source_path": "protocolSection.contactsLocationsModule.locations[4].country"
-        },
-        {
-          "fact_id": "f68",
+          "fact_id": "f40",
           "quote": "CHU de Liege",
           "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
         },
         {
-          "fact_id": "f81",
-          "quote": "France",
-          "source_path": "protocolSection.contactsLocationsModule.locations[2].country"
+          "fact_id": "f41",
+          "quote": "Hopital Lariboisiere",
+          "source_path": "protocolSection.contactsLocationsModule.locations[1].facility"
         },
         {
-          "fact_id": "f82",
+          "fact_id": "f42",
+          "quote": "Hopital Bichat",
+          "source_path": "protocolSection.contactsLocationsModule.locations[2].facility"
+        },
+        {
+          "fact_id": "f43",
           "quote": "Deutsches Zentrum für Diabetesforschung Düsseldorf",
           "source_path": "protocolSection.contactsLocationsModule.locations[3].facility"
         },
         {
-          "fact_id": "f92",
+          "fact_id": "f46",
           "quote": "Kantonsspital Olten",
           "source_path": "protocolSection.contactsLocationsModule.locations[5].facility"
+        },
+        {
+          "fact_id": "f44",
+          "quote": "University Hospital Basel",
+          "source_path": "protocolSection.contactsLocationsModule.locations[4].facility"
+        },
+        {
+          "fact_id": "f45",
+          "quote": "TERMINATED",
+          "source_path": "protocolSection.contactsLocationsModule.locations[4].status"
+        },
+        {
+          "fact_id": "f36",
+          "quote": "2024-07-09",
+          "source_path": "protocolSection.statusModule.startDateStruct.date"
+        },
+        {
+          "fact_id": "f37",
+          "quote": "2028-07-31",
+          "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+        },
+        {
+          "fact_id": "f38",
+          "quote": "2028-07-31",
+          "source_path": "protocolSection.statusModule.completionDateStruct.date"
         }
       ]
     }
@@ -1884,789 +2160,449 @@
   "registry_url": "https://clinicaltrials.gov/study/NCT06047262",
   "official_title": "Dapansutrile in Diabetes and Diabetes-Related Complications - Dapan-Dia",
   "content_hash": "sha256:4613244fc4598deb6f04986ebfffa195e648524acf91300222724e6984e315d1",
-  "version": "explanation-v2",
+  "version": "explanation-v3",
   "label": "Résumé généré par IA — voir l'original",
   "safety_notice": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude. Discutez de toute décision avec votre médecin.",
   "facts": [
     {
       "id": "f1",
-      "category": "identification",
-      "statement": "Study title: Dapansutrile in Diabetes and Diabetes-Related Complications - Dapan-Dia.",
-      "value": "Dapan-Dia",
-      "quote": "Dapansutrile in Diabetes and Diabetes-Related Complications - Dapan-Dia",
-      "source_path": "protocolSection.identificationModule.briefTitle"
+      "category": "purpose",
+      "statement": "Study aims to determine whether NLRP3 inhibition with dapansutrile is a new pharmacological option for diabetes management.",
+      "value": null,
+      "quote": "The aim of the study is to determine whether NLRP3 inhibition with dapansutrile represents a new pharmacological option for diabetes management with potential as an anti-inflammatory agent to also address micro- and macro-vascular risk and complications from diabetes.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
     },
     {
       "id": "f2",
       "category": "design",
-      "statement": "Multicentre, randomised, double-blind, placebo-controlled trial.",
+      "statement": "Multi-centre, randomised, double-blind, placebo-controlled trial in type 2 diabetes.",
       "value": null,
       "quote": "A Multi-Centre, Randomised, Double-Blind, Placebo-Controlled Trial of the Safety and Efficacy of the Oral NLRP3 Inhibitor Dapansutrile in Subjects With Type 2 Diabetes Mellitus",
       "source_path": "protocolSection.identificationModule.officialTitle"
     },
     {
       "id": "f3",
-      "category": "purpose",
-      "statement": "Evaluate the safety and efficacy of oral NLRP3 inhibitor dapansutrile in type 2 diabetes mellitus.",
-      "value": null,
-      "quote": "A Multi-Centre, Randomised, Double-Blind, Placebo-Controlled Trial of the Safety and Efficacy of the Oral NLRP3 Inhibitor Dapansutrile in Subjects With Type 2 Diabetes Mellitus",
-      "source_path": "protocolSection.identificationModule.officialTitle"
-    },
-    {
-      "id": "f4",
-      "category": "registry_date",
-      "statement": "Status verification date.",
-      "value": "2026-02",
-      "quote": "2026-02",
-      "source_path": "protocolSection.statusModule.statusVerifiedDate"
-    },
-    {
-      "id": "f5",
-      "category": "recruitment_status",
-      "statement": "The study is recruiting.",
-      "value": "RECRUITING",
-      "quote": "RECRUITING",
-      "source_path": "protocolSection.statusModule.overallStatus"
-    },
-    {
-      "id": "f6",
-      "category": "study_date",
-      "statement": "Study start date.",
-      "value": "2024-07-09",
-      "quote": "2024-07-09",
-      "source_path": "protocolSection.statusModule.startDateStruct.date"
-    },
-    {
-      "id": "f7",
-      "category": "study_date",
-      "statement": "The study start date is actual.",
-      "value": "ACTUAL",
-      "quote": "ACTUAL",
-      "source_path": "protocolSection.statusModule.startDateStruct.type"
-    },
-    {
-      "id": "f8",
-      "category": "study_date",
-      "statement": "Primary completion date.",
-      "value": "2028-07-31",
-      "quote": "2028-07-31",
-      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
-    },
-    {
-      "id": "f9",
-      "category": "study_date",
-      "statement": "The primary completion date is estimated.",
-      "value": "ESTIMATED",
-      "quote": "ESTIMATED",
-      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.type"
-    },
-    {
-      "id": "f10",
-      "category": "study_date",
-      "statement": "Study completion date.",
-      "value": "2028-07-31",
-      "quote": "2028-07-31",
-      "source_path": "protocolSection.statusModule.completionDateStruct.date"
-    },
-    {
-      "id": "f11",
-      "category": "study_date",
-      "statement": "The study completion date is estimated.",
-      "value": "ESTIMATED",
-      "quote": "ESTIMATED",
-      "source_path": "protocolSection.statusModule.completionDateStruct.type"
-    },
-    {
-      "id": "f12",
-      "category": "registry_date",
-      "statement": "Study first submitted.",
-      "value": "2023-09-14",
-      "quote": "2023-09-14",
-      "source_path": "protocolSection.statusModule.studyFirstSubmitDate"
-    },
-    {
-      "id": "f13",
-      "category": "registry_date",
-      "statement": "First submission meeting quality control criteria.",
-      "value": "2023-09-14",
-      "quote": "2023-09-14",
-      "source_path": "protocolSection.statusModule.studyFirstSubmitQcDate"
-    },
-    {
-      "id": "f14",
-      "category": "registry_date",
-      "statement": "Study first posted.",
-      "value": "2023-09-21",
-      "quote": "2023-09-21",
-      "source_path": "protocolSection.statusModule.studyFirstPostDateStruct.date"
-    },
-    {
-      "id": "f15",
-      "category": "registry_date",
-      "statement": "First posting date is actual.",
-      "value": "ACTUAL",
-      "quote": "ACTUAL",
-      "source_path": "protocolSection.statusModule.studyFirstPostDateStruct.type"
-    },
-    {
-      "id": "f16",
-      "category": "registry_date",
-      "statement": "Last update submitted.",
-      "value": "2026-02-23",
-      "quote": "2026-02-23",
-      "source_path": "protocolSection.statusModule.lastUpdateSubmitDate"
-    },
-    {
-      "id": "f17",
-      "category": "registry_date",
-      "statement": "Last update posted.",
-      "value": "2026-02-25",
-      "quote": "2026-02-25",
-      "source_path": "protocolSection.statusModule.lastUpdatePostDateStruct.date"
-    },
-    {
-      "id": "f18",
-      "category": "registry_date",
-      "statement": "Last update posting date is actual.",
-      "value": "ACTUAL",
-      "quote": "ACTUAL",
-      "source_path": "protocolSection.statusModule.lastUpdatePostDateStruct.type"
-    },
-    {
-      "id": "f19",
-      "category": "purpose",
-      "statement": "Determine whether dapansutrile-mediated NLRP3 inhibition could support diabetes management and address microvascular and macrovascular risk and complications through potential anti-inflammatory activity.",
-      "value": null,
-      "quote": "The aim of the study is to determine whether NLRP3 inhibition with dapansutrile represents a new pharmacological option for diabetes management with potential as an anti-inflammatory agent to also address micro- and macro-vascular risk and complications from diabetes.",
-      "source_path": "protocolSection.descriptionModule.briefSummary"
-    },
-    {
-      "id": "f20",
-      "category": "duration",
-      "statement": "The detailed description proposes a 3 to 4 month investigation period.",
-      "value": "3 to 4 months",
-      "quote": "To date, no other oral NLRP3 inhibitor has sufficiently advanced in development to be tested in a chronic low-grade inflammatory disease such as type 2 diabetes mellitus over a period of 3 to 4 months as proposed in this trial.",
-      "source_path": "protocolSection.descriptionModule.detailedDescription"
-    },
-    {
-      "id": "f21",
-      "category": "rationale",
-      "statement": "The stated rationale relies on prior clinical, preclinical, safety and chronic animal toxicology findings; these are supporting evidence rather than results of this trial.",
-      "value": null,
-      "quote": "The rationale is built upon dapansutrile's clinical and extensive preclinical and safety findings, and from data in chronic animal toxicology studies to date, which together enable and support its investigation in select chronic low-grade inflammatory diseases.",
-      "source_path": "protocolSection.descriptionModule.detailedDescription"
-    },
-    {
-      "id": "f22",
-      "category": "population",
-      "statement": "The condition studied is type 2 diabetes mellitus.",
-      "value": "Diabetes Mellitus, Type 2",
-      "quote": "Diabetes Mellitus, Type 2",
-      "source_path": "protocolSection.conditionsModule.conditions[0]"
-    },
-    {
-      "id": "f23",
       "category": "design",
-      "statement": "Interventional study.",
-      "value": "INTERVENTIONAL",
-      "quote": "INTERVENTIONAL",
-      "source_path": "protocolSection.designModule.studyType"
-    },
-    {
-      "id": "f24",
-      "category": "design",
-      "statement": "Phase 2 trial.",
-      "value": 2,
+      "statement": "Phase 2 study.",
+      "value": "PHASE2",
       "quote": "PHASE2",
       "source_path": "protocolSection.designModule.phases[0]"
     },
     {
-      "id": "f25",
-      "category": "design",
-      "statement": "Randomised allocation.",
-      "value": "RANDOMIZED",
-      "quote": "RANDOMIZED",
-      "source_path": "protocolSection.designModule.designInfo.allocation"
-    },
-    {
-      "id": "f26",
+      "id": "f4",
       "category": "design",
       "statement": "Parallel intervention model.",
-      "value": "PARALLEL",
+      "value": null,
       "quote": "PARALLEL",
       "source_path": "protocolSection.designModule.designInfo.interventionModel"
     },
     {
-      "id": "f27",
-      "category": "purpose",
-      "statement": "Primary purpose is treatment.",
-      "value": "TREATMENT",
-      "quote": "TREATMENT",
-      "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+      "id": "f5",
+      "category": "design",
+      "statement": "Randomized allocation.",
+      "value": null,
+      "quote": "RANDOMIZED",
+      "source_path": "protocolSection.designModule.designInfo.allocation"
     },
     {
-      "id": "f28",
+      "id": "f6",
       "category": "design",
       "statement": "Double masking.",
-      "value": "DOUBLE",
+      "value": null,
       "quote": "DOUBLE",
       "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
     },
     {
-      "id": "f29",
+      "id": "f7",
       "category": "design",
       "statement": "Participants are masked.",
-      "value": "PARTICIPANT",
+      "value": null,
       "quote": "PARTICIPANT",
       "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[0]"
     },
     {
-      "id": "f30",
+      "id": "f8",
       "category": "design",
       "statement": "Investigators are masked.",
-      "value": "INVESTIGATOR",
+      "value": null,
       "quote": "INVESTIGATOR",
       "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[1]"
     },
     {
-      "id": "f31",
-      "category": "enrollment",
-      "statement": "Enrollment is designated as estimated.",
-      "value": "ESTIMATED",
-      "quote": "ESTIMATED",
-      "source_path": "protocolSection.designModule.enrollmentInfo.type"
+      "id": "f9",
+      "category": "design",
+      "statement": "Primary purpose is treatment.",
+      "value": null,
+      "quote": "TREATMENT",
+      "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
     },
     {
-      "id": "f32",
-      "category": "intervention",
-      "statement": "Arm 0 is labelled Intervention Group.",
-      "value": "Intervention Group",
-      "quote": "Intervention Group",
-      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+      "id": "f10",
+      "category": "population",
+      "statement": "Condition studied: type 2 diabetes mellitus.",
+      "value": null,
+      "quote": "Diabetes Mellitus, Type 2",
+      "source_path": "protocolSection.conditionsModule.conditions[0]"
     },
     {
-      "id": "f33",
+      "id": "f11",
       "category": "intervention",
-      "statement": "Arm 0 is experimental.",
-      "value": "EXPERIMENTAL",
-      "quote": "EXPERIMENTAL",
-      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].type"
-    },
-    {
-      "id": "f34",
-      "category": "intervention",
-      "statement": "The intervention arm receives 1000 mg dapansutrile as two 500 mg tablets twice daily.",
+      "statement": "Experimental arm: dapansutrile 1000 mg (2 × 500 mg tablets) twice daily from day 1 through week 26 visit, orally with water, with or without food.",
       "value": "1000 mg",
-      "quote": "1000 mg dapansutrile (2 × 500mg tablets) administered twice a day from day 1 through the week 26 visit, inclusive.",
+      "quote": "1000 mg dapansutrile (2 × 500mg tablets) administered twice a day from day 1 through the week 26 visit, inclusive. All tablets will be self-administered by mouth with water, with or without food.",
       "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
     },
     {
-      "id": "f35",
-      "category": "duration",
-      "statement": "Dapansutrile administration runs from day 1 through the week 26 visit, inclusive.",
-      "value": "26 weeks",
-      "quote": "1000 mg dapansutrile (2 × 500mg tablets) administered twice a day from day 1 through the week 26 visit, inclusive.",
-      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
-    },
-    {
-      "id": "f36",
-      "category": "intervention",
-      "statement": "Intervention tablets are self-administered orally with water, with or without food.",
+      "id": "f12",
+      "category": "comparator",
+      "statement": "Control arm: matching placebo (2 tablets) twice daily from day 1 through week 26 visit.",
       "value": null,
-      "quote": "All tablets will be self-administered by mouth with water, with or without food.",
-      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
-    },
-    {
-      "id": "f37",
-      "category": "comparator",
-      "statement": "Arm 1 is labelled Control Group.",
-      "value": "Control Group",
-      "quote": "Control Group",
-      "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
-    },
-    {
-      "id": "f38",
-      "category": "comparator",
-      "statement": "Arm 1 is a placebo comparator.",
-      "value": "PLACEBO_COMPARATOR",
-      "quote": "PLACEBO_COMPARATOR",
-      "source_path": "protocolSection.armsInterventionsModule.armGroups[1].type"
-    },
-    {
-      "id": "f39",
-      "category": "comparator",
-      "statement": "The control arm receives two matching placebo tablets twice daily.",
-      "value": "2 tablets",
-      "quote": "Matching placebo (2 tablets) administered twice a day from day 1 through the Week 26 visit, inclusive.",
+      "quote": "Matching placebo (2 tablets) administered twice a day from day 1 through the Week 26 visit, inclusive. All tablets will be self-administered by mouth with water, with or without food.",
       "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
     },
     {
-      "id": "f40",
-      "category": "duration",
-      "statement": "Placebo administration runs from day 1 through the week 26 visit, inclusive.",
-      "value": "26 weeks",
-      "quote": "Matching placebo (2 tablets) administered twice a day from day 1 through the Week 26 visit, inclusive.",
-      "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
-    },
-    {
-      "id": "f41",
-      "category": "comparator",
-      "statement": "Placebo tablets are self-administered orally with water, with or without food.",
+      "id": "f13",
+      "category": "intervention",
+      "statement": "Dapansutrile is also known as OLT1177.",
       "value": null,
-      "quote": "All tablets will be self-administered by mouth with water, with or without food.",
-      "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
-    },
-    {
-      "id": "f42",
-      "category": "intervention",
-      "statement": "Dapansutrile is also named 3-methanesulfonyl-propionitrile.",
-      "value": "3-methanesulfonyl-propionitrile",
-      "quote": "3-methanesulfonyl-propionitrile",
-      "source_path": "protocolSection.armsInterventionsModule.interventions[0].otherNames[0]"
-    },
-    {
-      "id": "f43",
-      "category": "intervention",
-      "statement": "Dapansutrile is also named OLT1177.",
-      "value": "OLT1177",
       "quote": "OLT1177",
       "source_path": "protocolSection.armsInterventionsModule.interventions[0].otherNames[1]"
     },
     {
-      "id": "f44",
-      "category": "primary_outcome",
-      "statement": "Planned primary outcome: change in blood HbA1c with dapansutrile compared with placebo.",
+      "id": "f14",
+      "category": "intervention",
+      "statement": "Dapansutrile also named 3-methanesulfonyl-propionitrile.",
+      "value": null,
+      "quote": "3-methanesulfonyl-propionitrile",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[0].otherNames[0]"
+    },
+    {
+      "id": "f15",
+      "category": "outcomes",
+      "statement": "Primary outcome: change in HbA1c, dapansutrile vs placebo, assessed at baseline and week 26.",
       "value": null,
       "quote": "Change in HbA1c in blood of patients for dapansutrile compared to placebo",
       "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
     },
     {
-      "id": "f45",
-      "category": "outcome_timing",
-      "statement": "Primary HbA1c outcome assessed at baseline and week 26.",
-      "value": null,
+      "id": "f16",
+      "category": "outcomes",
+      "statement": "Primary outcome time frame: baseline and week 26.",
+      "value": "26 weeks",
       "quote": "two time assessment at baseline and week 26",
       "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
     },
     {
-      "id": "f46",
-      "category": "secondary_outcome",
-      "statement": "Planned secondary outcome: change in blood HbA1c with dapansutrile compared with placebo.",
+      "id": "f17",
+      "category": "outcomes",
+      "statement": "Secondary outcome: change in HbA1c at baseline and weeks 4, 8, 12, 16, 20.",
       "value": null,
-      "quote": "Change in HbA1c in blood of patients for dapansutrile compared to placebo",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+      "quote": "six time assessment at baseline and week 4, 8, 12, 16, 20",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].timeFrame"
     },
     {
-      "id": "f48",
-      "category": "secondary_outcome",
-      "statement": "Planned secondary outcome: change in fasting plasma glucose with dapansutrile compared with placebo.",
+      "id": "f18",
+      "category": "outcomes",
+      "statement": "Secondary outcome: change in fasting plasma glucose, dapansutrile vs placebo.",
       "value": null,
       "quote": "Change in fasting plasma glucose for dapansutrile compared to placebo",
       "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
     },
     {
-      "id": "f50",
+      "id": "f19",
+      "category": "outcomes",
+      "statement": "Fasting plasma glucose assessed at baseline and weeks 4, 8, 12, 16, 20, 26.",
+      "value": null,
+      "quote": "seven time assessement at baseline and week 4, 8, 12, 16, 20, 26",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
+    },
+    {
+      "id": "f20",
       "category": "inclusion",
-      "statement": "Type 2 diabetes must have been diagnosed according to the specified ADA criteria recognised by WHO for at least 3 months before baseline/day 1.",
+      "statement": "Type 2 diabetes diagnosis (ADA/WHO criteria) for at least 3 months before baseline.",
       "value": "3 months",
-      "quote": "* Diagnosis of type 2, Diabetes mellitus as defined by the criteria of the American Diabetes Association (ADA) Expert Committee on the Diagnosis and Classification of Diabetes Mellitus (see Appendix 1) and recognized by the World Health Organization (WHO, 2019), for at least 3 months prior to the Baseline Visit/Day 1",
+      "quote": "Diagnosis of type 2, Diabetes mellitus as defined by the criteria of the American Diabetes Association (ADA) Expert Committee on the Diagnosis and Classification of Diabetes Mellitus (see Appendix 1) and recognized by the World Health Organization (WHO, 2019), for at least 3 months prior to the Baseline Visit/Day 1",
       "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
     },
     {
-      "id": "f51",
+      "id": "f22",
       "category": "inclusion",
-      "statement": "Screening HbA1c must be ≥ 7.7% and ≤ 11.0%.",
-      "value": "≥ 7.7% to ≤ 11.0%",
-      "quote": "* HbA1c value of ≥ 7.7% to ≤ 11.0% at the Screening Visit.",
+      "statement": "hsCRP ≥1.5 mg/L at screening.",
+      "value": "1.5 mg/L",
+      "quote": "High-sensitivity C-reactive protein (hsCRP) ≥ 1.5 mg/L at the Screening Visit.",
       "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
     },
     {
-      "id": "f52",
+      "id": "f23",
       "category": "inclusion",
-      "statement": "Screening hsCRP must be ≥ 1.5 mg/L.",
-      "value": "≥ 1.5 mg/L",
-      "quote": "* High-sensitivity C-reactive protein (hsCRP) ≥ 1.5 mg/L at the Screening Visit.",
+      "statement": "BMI ≥25 to ≤40 kg/m2 at screening.",
+      "value": "25-40 kg/m2",
+      "quote": "Body mass index (BMI) ≥25 to ≤ 40 kg/m2 at the Screening Visit",
       "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
     },
     {
-      "id": "f53",
+      "id": "f24",
       "category": "inclusion",
-      "statement": "Screening BMI must be ≥ 25 and ≤ 40 kg/m².",
-      "value": "≥ 25 to ≤ 40 kg/m²",
-      "quote": "* Body mass index (BMI) ≥25 to ≤ 40 kg/m2 at the Screening Visit",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f54",
-      "category": "inclusion",
-      "statement": "The investigator must consider overall medical condition acceptable for safe participation and completion of procedures, particularly cardiovascular, renal and hepatic conditions.",
+      "statement": "Acceptable overall medical condition per investigator.",
       "value": null,
-      "quote": "* Acceptable overall medical condition to safely participate in the study and complete all study procedures (particularly with regard to cardiovascular, renal, and hepatic conditions), in the opinion of the Investigator",
+      "quote": "Acceptable overall medical condition to safely participate in the study and complete all study procedures (particularly with regard to cardiovascular, renal, and hepatic conditions), in the opinion of the Investigator",
       "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
     },
     {
-      "id": "f55",
-      "category": "exclusion",
-      "statement": "Type 1 diabetes mellitus is excluded.",
-      "value": null,
-      "quote": "* Diagnosis of type 1 diabetes mellitus",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f56",
-      "category": "exclusion",
-      "statement": "Baseline/day 1 HbA1c ≤ 7.5% or ≥ 10.5% measured at point of care by the local laboratory excludes participation.",
-      "value": "≤ 7.5% or ≥ 10.5%",
-      "quote": "* HbA1c value of ≤ 7.5% or ≥ 10.5% at the Baseline Visit/Day 1, as determined at point of care (local laboratory)",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f57",
-      "category": "exclusion",
-      "statement": "Use of thiazolidinediones, pramlintide or short-acting insulin/insulin analogues as bolus or premixed insulin within 12 weeks before screening excludes participation.",
-      "value": "12 weeks",
-      "quote": "* Use of thiazolidinediones (glitazones), pramlintide, or short-acting insulin/insulin analogues (as bolus or premixed insulin) within 12 weeks prior to the Screening Visit",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f58",
-      "category": "exclusion",
-      "statement": "Run-in investigational product compliance below 80%, assessed by pill count at baseline/day 1, excludes participation.",
-      "value": "< 80%",
-      "quote": "* Less than 80% compliance in taking investigational medicinal product by pill count during the Run-In Period, as assessed at the Baseline Visit/Day 1",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f59",
-      "category": "exclusion",
-      "statement": "Weight loss greater than 5 kg in the 12 weeks before screening excludes participation.",
-      "value": "> 5 kg",
-      "quote": "* Significant weight loss (\\> 5 kg) in the 12 weeks prior to the Screening Visit",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f60",
-      "category": "exclusion",
-      "statement": "Screening systolic blood pressure ≥ 160 mmHg excludes participation.",
-      "value": "≥ 160 mmHg",
-      "quote": "* Systolic blood pressure (BP) ≥ 160 mmHg, diastolic BP ≥ 100 mmHg, or resting heart rate (HR) ≥ 100 beats/minute at the Screening Visit",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f61",
-      "category": "exclusion",
-      "statement": "Screening diastolic blood pressure ≥ 100 mmHg excludes participation.",
-      "value": "≥ 100 mmHg",
-      "quote": "* Systolic blood pressure (BP) ≥ 160 mmHg, diastolic BP ≥ 100 mmHg, or resting heart rate (HR) ≥ 100 beats/minute at the Screening Visit",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f62",
-      "category": "exclusion",
-      "statement": "Screening resting heart rate ≥ 100 beats/minute excludes participation.",
-      "value": "≥ 100 beats/minute",
-      "quote": "* Systolic blood pressure (BP) ≥ 160 mmHg, diastolic BP ≥ 100 mmHg, or resting heart rate (HR) ≥ 100 beats/minute at the Screening Visit",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f63",
-      "category": "exclusion",
-      "statement": "Previous myocardial infarction is an exclusion criterion.",
-      "value": null,
-      "quote": "* Previous myocardial infarction, any cardiac surgery",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f64",
-      "category": "exclusion",
-      "statement": "Any cardiac surgery is listed as an exclusion criterion.",
-      "value": null,
-      "quote": "* Previous myocardial infarction, any cardiac surgery",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f65",
-      "category": "population",
-      "statement": "All sexes are eligible.",
-      "value": "ALL",
-      "quote": "ALL",
-      "source_path": "protocolSection.eligibilityModule.sex"
-    },
-    {
-      "id": "f66",
+      "id": "f25",
       "category": "inclusion",
-      "statement": "Minimum eligible age is 18 years.",
+      "statement": "Age 18 to 75 years; minimum age 18 years.",
       "value": "18 years",
       "quote": "18 Years",
       "source_path": "protocolSection.eligibilityModule.minimumAge"
     },
     {
-      "id": "f67",
+      "id": "f26",
       "category": "inclusion",
-      "statement": "Maximum eligible age is 75 years.",
+      "statement": "Maximum age 75 years.",
       "value": "75 years",
       "quote": "75 Years",
       "source_path": "protocolSection.eligibilityModule.maximumAge"
     },
     {
-      "id": "f68",
-      "category": "location",
-      "statement": "Site 0 facility: CHU de Liege.",
-      "value": "CHU de Liege",
+      "id": "f27",
+      "category": "inclusion",
+      "statement": "All sexes eligible.",
+      "value": null,
+      "quote": "ALL",
+      "source_path": "protocolSection.eligibilityModule.sex"
+    },
+    {
+      "id": "f28",
+      "category": "exclusion",
+      "statement": "Type 1 diabetes excluded.",
+      "value": null,
+      "quote": "Diagnosis of type 1 diabetes mellitus",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f29",
+      "category": "exclusion",
+      "statement": "Excluded if HbA1c ≤7.5% or ≥10.5% at baseline (local lab).",
+      "value": null,
+      "quote": "HbA1c value of ≤ 7.5% or ≥ 10.5% at the Baseline Visit/Day 1, as determined at point of care (local laboratory)",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f30",
+      "category": "exclusion",
+      "statement": "Excluded: thiazolidinediones, pramlintide or short-acting insulin within 12 weeks before screening.",
+      "value": "12 weeks",
+      "quote": "Use of thiazolidinediones (glitazones), pramlintide, or short-acting insulin/insulin analogues (as bolus or premixed insulin) within 12 weeks prior to the Screening Visit",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f31",
+      "category": "exclusion",
+      "statement": "Excluded if <80% compliance during run-in period.",
+      "value": "80%",
+      "quote": "Less than 80% compliance in taking investigational medicinal product by pill count during the Run-In Period, as assessed at the Baseline Visit/Day 1",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f32",
+      "category": "exclusion",
+      "statement": "Excluded: weight loss >5 kg in prior 12 weeks.",
+      "value": "5 kg",
+      "quote": "Significant weight loss (\\> 5 kg) in the 12 weeks prior to the Screening Visit",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f33",
+      "category": "exclusion",
+      "statement": "Excluded: SBP ≥160 mmHg, DBP ≥100 mmHg, or resting HR ≥100 bpm.",
+      "value": null,
+      "quote": "Systolic blood pressure (BP) ≥ 160 mmHg, diastolic BP ≥ 100 mmHg, or resting heart rate (HR) ≥ 100 beats/minute at the Screening Visit",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f34",
+      "category": "exclusion",
+      "statement": "Excluded: previous myocardial infarction or any cardiac surgery.",
+      "value": null,
+      "quote": "Previous myocardial infarction, any cardiac surgery",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f35",
+      "category": "status",
+      "statement": "Overall status: recruiting.",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.statusModule.overallStatus"
+    },
+    {
+      "id": "f36",
+      "category": "dates",
+      "statement": "Actual start date 2024-07-09.",
+      "value": "2024-07-09",
+      "quote": "2024-07-09",
+      "source_path": "protocolSection.statusModule.startDateStruct.date"
+    },
+    {
+      "id": "f37",
+      "category": "dates",
+      "statement": "Estimated primary completion 2028-07-31.",
+      "value": "2028-07-31",
+      "quote": "2028-07-31",
+      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+    },
+    {
+      "id": "f38",
+      "category": "dates",
+      "statement": "Estimated study completion 2028-07-31.",
+      "value": "2028-07-31",
+      "quote": "2028-07-31",
+      "source_path": "protocolSection.statusModule.completionDateStruct.date"
+    },
+    {
+      "id": "f39",
+      "category": "enrollment",
+      "statement": "Enrollment is estimated (number not provided).",
+      "value": null,
+      "quote": "ESTIMATED",
+      "source_path": "protocolSection.designModule.enrollmentInfo.type"
+    },
+    {
+      "id": "f40",
+      "category": "locations",
+      "statement": "Site: CHU de Liege, Belgium.",
+      "value": null,
       "quote": "CHU de Liege",
       "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
     },
     {
-      "id": "f69",
-      "category": "site_status",
-      "statement": "Site 0 is recruiting.",
-      "value": "RECRUITING",
-      "quote": "RECRUITING",
-      "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
-    },
-    {
-      "id": "f70",
-      "category": "location",
-      "statement": "Site 0 city: Liège.",
-      "value": "Liège",
-      "quote": "Liège",
-      "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
-    },
-    {
-      "id": "f71",
-      "category": "location",
-      "statement": "Site 0 country: Belgium.",
-      "value": "Belgium",
-      "quote": "Belgium",
-      "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
-    },
-    {
-      "id": "f72",
-      "category": "location",
-      "statement": "Site 1 facility: Hopital Lariboisiere.",
-      "value": "Hopital Lariboisiere",
+      "id": "f41",
+      "category": "locations",
+      "statement": "Site: Hopital Lariboisiere, Paris, France.",
+      "value": null,
       "quote": "Hopital Lariboisiere",
       "source_path": "protocolSection.contactsLocationsModule.locations[1].facility"
     },
     {
-      "id": "f73",
-      "category": "site_status",
-      "statement": "Site 1 is recruiting.",
-      "value": "RECRUITING",
-      "quote": "RECRUITING",
-      "source_path": "protocolSection.contactsLocationsModule.locations[1].status"
-    },
-    {
-      "id": "f74",
-      "category": "location",
-      "statement": "Site 1 city: Paris.",
-      "value": "Paris",
-      "quote": "Paris",
-      "source_path": "protocolSection.contactsLocationsModule.locations[1].city"
-    },
-    {
-      "id": "f75",
-      "category": "location",
-      "statement": "Site 1 region: Île-de-France Region.",
-      "value": "Île-de-France Region",
-      "quote": "Île-de-France Region",
-      "source_path": "protocolSection.contactsLocationsModule.locations[1].state"
-    },
-    {
-      "id": "f76",
-      "category": "location",
-      "statement": "Site 1 country: France.",
-      "value": "France",
-      "quote": "France",
-      "source_path": "protocolSection.contactsLocationsModule.locations[1].country"
-    },
-    {
-      "id": "f77",
-      "category": "location",
-      "statement": "Site 2 facility: Hopital Bichat.",
-      "value": "Hopital Bichat",
+      "id": "f42",
+      "category": "locations",
+      "statement": "Site: Hopital Bichat, Paris, France.",
+      "value": null,
       "quote": "Hopital Bichat",
       "source_path": "protocolSection.contactsLocationsModule.locations[2].facility"
     },
     {
-      "id": "f78",
-      "category": "site_status",
-      "statement": "Site 2 is recruiting.",
-      "value": "RECRUITING",
-      "quote": "RECRUITING",
-      "source_path": "protocolSection.contactsLocationsModule.locations[2].status"
-    },
-    {
-      "id": "f79",
-      "category": "location",
-      "statement": "Site 2 city: Paris.",
-      "value": "Paris",
-      "quote": "Paris",
-      "source_path": "protocolSection.contactsLocationsModule.locations[2].city"
-    },
-    {
-      "id": "f80",
-      "category": "location",
-      "statement": "Site 2 region: Île-de-France Region.",
-      "value": "Île-de-France Region",
-      "quote": "Île-de-France Region",
-      "source_path": "protocolSection.contactsLocationsModule.locations[2].state"
-    },
-    {
-      "id": "f81",
-      "category": "location",
-      "statement": "Site 2 country: France.",
-      "value": "France",
-      "quote": "France",
-      "source_path": "protocolSection.contactsLocationsModule.locations[2].country"
-    },
-    {
-      "id": "f82",
-      "category": "location",
-      "statement": "Site 3 facility: Deutsches Zentrum für Diabetesforschung Düsseldorf.",
-      "value": "Deutsches Zentrum für Diabetesforschung Düsseldorf",
+      "id": "f43",
+      "category": "locations",
+      "statement": "Site: DZD Düsseldorf, Germany.",
+      "value": null,
       "quote": "Deutsches Zentrum für Diabetesforschung Düsseldorf",
       "source_path": "protocolSection.contactsLocationsModule.locations[3].facility"
     },
     {
-      "id": "f83",
-      "category": "site_status",
-      "statement": "Site 3 is recruiting.",
-      "value": "RECRUITING",
-      "quote": "RECRUITING",
-      "source_path": "protocolSection.contactsLocationsModule.locations[3].status"
-    },
-    {
-      "id": "f84",
-      "category": "location",
-      "statement": "Site 3 city: Düsseldorf.",
-      "value": "Düsseldorf",
-      "quote": "Düsseldorf",
-      "source_path": "protocolSection.contactsLocationsModule.locations[3].city"
-    },
-    {
-      "id": "f85",
-      "category": "location",
-      "statement": "Site 3 state: Nordrhein-Westphalen.",
-      "value": "Nordrhein-Westphalen",
-      "quote": "Nordrhein-Westphalen",
-      "source_path": "protocolSection.contactsLocationsModule.locations[3].state"
-    },
-    {
-      "id": "f86",
-      "category": "location",
-      "statement": "Site 3 country: Germany.",
-      "value": "Germany",
-      "quote": "Germany",
-      "source_path": "protocolSection.contactsLocationsModule.locations[3].country"
-    },
-    {
-      "id": "f87",
-      "category": "location",
-      "statement": "Site 4 facility: University Hospital Basel.",
-      "value": "University Hospital Basel",
+      "id": "f44",
+      "category": "locations",
+      "statement": "Site: University Hospital Basel, Switzerland.",
+      "value": null,
       "quote": "University Hospital Basel",
       "source_path": "protocolSection.contactsLocationsModule.locations[4].facility"
     },
     {
-      "id": "f88",
-      "category": "site_status",
-      "statement": "Site 4 status is terminated.",
-      "value": "TERMINATED",
+      "id": "f45",
+      "category": "locations",
+      "statement": "University Hospital Basel site status: terminated.",
+      "value": null,
       "quote": "TERMINATED",
       "source_path": "protocolSection.contactsLocationsModule.locations[4].status"
     },
     {
-      "id": "f89",
-      "category": "location",
-      "statement": "Site 4 city: Basel.",
-      "value": "Basel",
-      "quote": "Basel",
-      "source_path": "protocolSection.contactsLocationsModule.locations[4].city"
-    },
-    {
-      "id": "f90",
-      "category": "location",
-      "statement": "Site 4 state: Basel.",
-      "value": "Basel",
-      "quote": "Basel",
-      "source_path": "protocolSection.contactsLocationsModule.locations[4].state"
-    },
-    {
-      "id": "f91",
-      "category": "location",
-      "statement": "Site 4 country: Switzerland.",
-      "value": "Switzerland",
-      "quote": "Switzerland",
-      "source_path": "protocolSection.contactsLocationsModule.locations[4].country"
-    },
-    {
-      "id": "f92",
-      "category": "location",
-      "statement": "Site 5 facility: Kantonsspital Olten.",
-      "value": "Kantonsspital Olten",
+      "id": "f46",
+      "category": "locations",
+      "statement": "Site: Kantonsspital Olten, Switzerland.",
+      "value": null,
       "quote": "Kantonsspital Olten",
       "source_path": "protocolSection.contactsLocationsModule.locations[5].facility"
     },
     {
-      "id": "f93",
-      "category": "site_status",
-      "statement": "Site 5 is recruiting.",
-      "value": "RECRUITING",
-      "quote": "RECRUITING",
-      "source_path": "protocolSection.contactsLocationsModule.locations[5].status"
-    },
-    {
-      "id": "f94",
-      "category": "location",
-      "statement": "Site 5 city: Olten.",
-      "value": "Olten",
-      "quote": "Olten",
-      "source_path": "protocolSection.contactsLocationsModule.locations[5].city"
-    },
-    {
-      "id": "f95",
-      "category": "location",
-      "statement": "Site 5 state: Canton of Solothurn.",
-      "value": "Canton of Solothurn",
-      "quote": "Canton of Solothurn",
-      "source_path": "protocolSection.contactsLocationsModule.locations[5].state"
-    },
-    {
-      "id": "f96",
-      "category": "location",
-      "statement": "Site 5 country: Switzerland.",
-      "value": "Switzerland",
-      "quote": "Switzerland",
-      "source_path": "protocolSection.contactsLocationsModule.locations[5].country"
+      "id": "f47",
+      "category": "rationale",
+      "statement": "Dapansutrile described as the most advanced oral NLRP3 inhibitor in development, based on publicly available information.",
+      "value": null,
+      "quote": "Based on the publicly available information, dapansutrile is the most advanced oral NLRP3 inhibitor in development.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
     }
   ],
   "rejected_facts": [
     {
       "fact": {
-        "id": "f47",
-        "category": "outcome_timing",
-        "statement": "Secondary HbA1c outcome assessed six times: baseline and weeks 4, 8, 12, 16 and 20.",
-        "value": 6,
-        "quote": "six time assessment at baseline and week 4, 8, 12, 16, 20",
-        "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].timeFrame"
-      },
-      "reasons": [
-        "normalized_value_not_in_quote"
-      ]
-    },
-    {
-      "fact": {
-        "id": "f49",
-        "category": "outcome_timing",
-        "statement": "Fasting plasma glucose assessed seven times: baseline and weeks 4, 8, 12, 16, 20 and 26.",
-        "value": 7,
-        "quote": "seven time assessement at baseline and week 4, 8, 12, 16, 20, 26",
-        "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
+        "id": "f21",
+        "category": "inclusion",
+        "statement": "HbA1c ≥7.7% to ≤11.0% at screening.",
+        "value": "7.7-11.0%",
+        "quote": "HbA1c value of ≥ 7.7% to ≤ 11.0% at the Screening Visit.",
+        "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
       },
       "reasons": [
         "normalized_value_not_in_quote"
       ]
     }
-  ]
+  ],
+  "readability": {
+    "original": {
+      "lang": "en",
+      "score": 0.0,
+      "raw_score": -7.19,
+      "level": "university_graduate",
+      "method": "flesch_reading_ease",
+      "approximate": true,
+      "words": 40
+    },
+    "simple": {
+      "lang": "fr",
+      "score": 59.9,
+      "raw_score": 59.9,
+      "level": "grade_10_12",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 497
+    },
+    "detailed": {
+      "lang": "fr",
+      "score": 49.6,
+      "raw_score": 49.6,
+      "level": "university",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 807
+    }
+  },
+  "verification": {
+    "simple": {
+      "fact_sentences_checked": 32,
+      "fact_sentences_validated": 32,
+      "fact_sentences_flagged": 0
+    },
+    "detailed": {
+      "fact_sentences_checked": 38,
+      "fact_sentences_validated": 38,
+      "fact_sentences_flagged": 0
+    },
+    "facts_extracted": 47,
+    "quotes_found_in_registry": 47
+  },
+  "sentence_lengths": {
+    "simple": {
+      "sentence_count": 35,
+      "mean_sentence_words": 14.2,
+      "max_sentence_words": 25,
+      "sentences_over_15_words": 14
+    },
+    "detailed": {
+      "sentence_count": 43,
+      "mean_sentence_words": 18.77,
+      "max_sentence_words": 34,
+      "sentences_over_15_words": 28
+    }
+  }
 }

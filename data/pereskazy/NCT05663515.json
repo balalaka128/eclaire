@@ -1,55 +1,55 @@
 {
   "title": {
-    "text": "EXCEED : étudier le risque de cancer du pancréas après le début de l’exénatide",
+    "text": "Exénatide et diabète de type 2 : quel risque pour le pancréas ?",
     "fact_ids": [
-      "f1",
-      "f17"
+      "f2",
+      "f16"
     ],
     "kind": "fact",
     "audience": null,
     "status": "validated",
     "reasons": [],
-    "display_text": "EXCEED : étudier le risque de cancer du pancréas après le début de l’exénatide",
+    "display_text": "Exénatide et diabète de type 2 : quel risque pour le pancréas ?",
     "original": [
       {
-        "fact_id": "f1",
-        "quote": "EXCEED",
-        "source_path": "protocolSection.identificationModule.acronym"
-      },
-      {
-        "fact_id": "f17",
+        "fact_id": "f2",
         "quote": "EXCEED is a non-interventional post-authorisation safety study aiming to assess the risk of developing pancreatic cancer among type 2 diabetes mellitus (T2DM) patients who initiated exenatide compared to those who initiated other non-glucagon like peptide 1 receptor agonists (GLP-1 RA) based glucose lowering drugs (GLDs).",
         "source_path": "protocolSection.descriptionModule.briefSummary"
+      },
+      {
+        "fact_id": "f16",
+        "quote": "Pancreatic Cancer",
+        "source_path": "protocolSection.conditionsModule.conditions[0]"
       }
     ]
   },
   "summary": {
-    "text": "EXCEED vise à comparer le risque de cancer du pancréas chez des adultes ayant un diabète de type 2, après le début de l’exénatide ou d’autres médicaments contre le diabète ne faisant pas partie des agonistes du GLP-1.",
+    "text": "Une étude européenne compare le risque de cancer du pancréas selon le médicament du diabète.",
     "fact_ids": [
-      "f17",
-      "f24"
+      "f2",
+      "f6"
     ],
     "kind": "fact",
     "audience": null,
     "status": "validated",
     "reasons": [],
-    "display_text": "EXCEED vise à comparer le risque de cancer du pancréas chez des adultes ayant un diabète de type 2, après le début de l’exénatide ou d’autres médicaments contre le diabète ne faisant pas partie des agonistes du GLP-1.",
+    "display_text": "Une étude européenne compare le risque de cancer du pancréas selon le médicament du diabète.",
     "original": [
       {
-        "fact_id": "f17",
+        "fact_id": "f2",
         "quote": "EXCEED is a non-interventional post-authorisation safety study aiming to assess the risk of developing pancreatic cancer among type 2 diabetes mellitus (T2DM) patients who initiated exenatide compared to those who initiated other non-glucagon like peptide 1 receptor agonists (GLP-1 RA) based glucose lowering drugs (GLDs).",
         "source_path": "protocolSection.descriptionModule.briefSummary"
       },
       {
-        "fact_id": "f24",
-        "quote": "Patients with T2DM, aged 18 years or older, who initiated treatment with exenatide or non-GLP-1 RA based GLDs during the study period, 2006 to 2023, will be included.",
+        "fact_id": "f6",
+        "quote": "The study will use information from 8 data sources in 7 European countries (France, Spain, The United Kingdom, Finland, Denmark, Norway, and Sweden).",
         "source_path": "protocolSection.descriptionModule.briefSummary"
       }
     ]
   },
   "correction_attempted": true,
-  "corrected_sentences": 1,
-  "initially_flagged_sentences": 1,
+  "corrected_sentences": 6,
+  "initially_flagged_sentences": 6,
   "correction_error": null,
   "status": "validated",
   "sections": [
@@ -57,60 +57,102 @@
       "heading": "Explique-moi ce projet",
       "simple": [
         {
-          "text": "EXCEED cherche à mieux connaître le risque de cancer du pancréas chez des personnes ayant un diabète de type 2.",
+          "text": "L'étude EXCEED cherche à savoir si l'exénatide est lié à un risque de cancer du pancréas.",
           "fact_ids": [
-            "f17"
+            "f1",
+            "f2"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "EXCEED cherche à mieux connaître le risque de cancer du pancréas chez des personnes ayant un diabète de type 2.",
+          "display_text": "L'étude EXCEED cherche à savoir si l'exénatide est lié à un risque de cancer du pancréas.",
           "original": [
             {
-              "fact_id": "f17",
+              "fact_id": "f1",
+              "quote": "EXCEED",
+              "source_path": "protocolSection.identificationModule.acronym"
+            },
+            {
+              "fact_id": "f2",
               "quote": "EXCEED is a non-interventional post-authorisation safety study aiming to assess the risk of developing pancreatic cancer among type 2 diabetes mellitus (T2DM) patients who initiated exenatide compared to those who initiated other non-glucagon like peptide 1 receptor agonists (GLP-1 RA) based glucose lowering drugs (GLDs).",
               "source_path": "protocolSection.descriptionModule.briefSummary"
             }
           ]
         },
         {
-          "text": "L’étude compare les personnes ayant commencé l’exénatide à celles ayant commencé d’autres médicaments contre le diabète, hors agonistes du GLP-1.",
+          "text": "L'exénatide est un médicament du diabète de type 2, vendu sous les noms Byetta et Bydureon.",
           "fact_ids": [
-            "f17"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "L’étude compare les personnes ayant commencé l’exénatide à celles ayant commencé d’autres médicaments contre le diabète, hors agonistes du GLP-1.",
-          "original": [
-            {
-              "fact_id": "f17",
-              "quote": "EXCEED is a non-interventional post-authorisation safety study aiming to assess the risk of developing pancreatic cancer among type 2 diabetes mellitus (T2DM) patients who initiated exenatide compared to those who initiated other non-glucagon like peptide 1 receptor agonists (GLP-1 RA) based glucose lowering drugs (GLDs).",
-              "source_path": "protocolSection.descriptionModule.briefSummary"
-            }
-          ]
-        },
-        {
-          "text": "Elle utilise des données médicales déjà recueillies.",
-          "fact_ids": [
-            "f19",
+            "f2",
             "f20"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Elle utilise des données médicales déjà recueillies.",
+          "display_text": "L'exénatide est un médicament du diabète de type 2, vendu sous les noms Byetta et Bydureon.",
           "original": [
             {
-              "fact_id": "f19",
-              "quote": "Study data will be collected from secondary data sources across 7 European countries.",
+              "fact_id": "f2",
+              "quote": "EXCEED is a non-interventional post-authorisation safety study aiming to assess the risk of developing pancreatic cancer among type 2 diabetes mellitus (T2DM) patients who initiated exenatide compared to those who initiated other non-glucagon like peptide 1 receptor agonists (GLP-1 RA) based glucose lowering drugs (GLDs).",
               "source_path": "protocolSection.descriptionModule.briefSummary"
             },
             {
               "fact_id": "f20",
+              "quote": "BYETTA, BYDUREON/BYDUREON BCise",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].otherNames[0]"
+            }
+          ]
+        },
+        {
+          "text": "Les chercheurs comparent les personnes qui ont commencé l'exénatide avec celles qui ont commencé un autre médicament contre le sucre, par exemple l'insuline.",
+          "fact_ids": [
+            "f2",
+            "f18",
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les chercheurs comparent les personnes qui ont commencé l'exénatide avec celles qui ont commencé un autre médicament contre le sucre, par exemple l'insuline.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "EXCEED is a non-interventional post-authorisation safety study aiming to assess the risk of developing pancreatic cancer among type 2 diabetes mellitus (T2DM) patients who initiated exenatide compared to those who initiated other non-glucagon like peptide 1 receptor agonists (GLP-1 RA) based glucose lowering drugs (GLDs).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f18",
+              "quote": "Patients with T2DM, aged 18 years or older, who initiated treatment with non-GLP-1 RA based glucose lowering drugs during the study period, 2006 to 2023",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "Insulin/analogues (excl. A10AE54, A10A56), Biguanide, Sulfonylurea, Sulfonamide (heterocycl.), combined oral GLD (excl. DPP-4i), Alpha glucose inhib., Thiazolidinedione, SGLT2i, Oth. GLD excl. insulin",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].otherNames[0]"
+            }
+          ]
+        },
+        {
+          "text": "Pour cela, ils étudient des informations médicales déjà enregistrées, sans donner de nouveau traitement.",
+          "fact_ids": [
+            "f2",
+            "f3"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pour cela, ils étudient des informations médicales déjà enregistrées, sans donner de nouveau traitement.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "EXCEED is a non-interventional post-authorisation safety study aiming to assess the risk of developing pancreatic cancer among type 2 diabetes mellitus (T2DM) patients who initiated exenatide compared to those who initiated other non-glucagon like peptide 1 receptor agonists (GLP-1 RA) based glucose lowering drugs (GLDs).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f3",
               "quote": "The study will be conducted as a multi-country, long-term, retrospective, observational database study.",
               "source_path": "protocolSection.descriptionModule.briefSummary"
             }
@@ -119,104 +161,217 @@
       ],
       "detailed": [
         {
-          "text": "EXCEED vise à évaluer le risque de cancer du pancréas chez des personnes ayant un diabète de type 2 après le début de l’exénatide.",
+          "text": "EXCEED est une étude de sécurité menée après l'autorisation du médicament, sans intervention sur les traitements des personnes.",
           "fact_ids": [
-            "f17"
+            "f1",
+            "f2"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "EXCEED vise à évaluer le risque de cancer du pancréas chez des personnes ayant un diabète de type 2 après le début de l’exénatide.",
+          "display_text": "EXCEED est une étude de sécurité menée après l'autorisation du médicament, sans intervention sur les traitements des personnes.",
           "original": [
             {
-              "fact_id": "f17",
+              "fact_id": "f1",
+              "quote": "EXCEED",
+              "source_path": "protocolSection.identificationModule.acronym"
+            },
+            {
+              "fact_id": "f2",
               "quote": "EXCEED is a non-interventional post-authorisation safety study aiming to assess the risk of developing pancreatic cancer among type 2 diabetes mellitus (T2DM) patients who initiated exenatide compared to those who initiated other non-glucagon like peptide 1 receptor agonists (GLP-1 RA) based glucose lowering drugs (GLDs).",
               "source_path": "protocolSection.descriptionModule.briefSummary"
             }
           ]
         },
         {
-          "text": "La comparaison porte sur des personnes ayant commencé d’autres médicaments contre le diabète ne faisant pas partie des agonistes du GLP-1.",
+          "text": "Elle évalue le risque de cancer du pancréas chez des adultes atteints de diabète de type 2 qui ont commencé l'exénatide, vendu sous les noms Byetta, Bydureon ou Bydureon BCise.",
           "fact_ids": [
-            "f17"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "La comparaison porte sur des personnes ayant commencé d’autres médicaments contre le diabète ne faisant pas partie des agonistes du GLP-1.",
-          "original": [
-            {
-              "fact_id": "f17",
-              "quote": "EXCEED is a non-interventional post-authorisation safety study aiming to assess the risk of developing pancreatic cancer among type 2 diabetes mellitus (T2DM) patients who initiated exenatide compared to those who initiated other non-glucagon like peptide 1 receptor agonists (GLP-1 RA) based glucose lowering drugs (GLDs).",
-              "source_path": "protocolSection.descriptionModule.briefSummary"
-            }
-          ]
-        },
-        {
-          "text": "Il s’agit d’une étude de sécurité menée après l’autorisation du médicament, sans intervention expérimentale.",
-          "fact_ids": [
-            "f18"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Il s’agit d’une étude de sécurité menée après l’autorisation du médicament, sans intervention expérimentale.",
-          "original": [
-            {
-              "fact_id": "f18",
-              "quote": "EXCEED is a non-interventional post-authorisation safety study aiming to assess the risk of developing pancreatic cancer among type 2 diabetes mellitus (T2DM) patients who initiated exenatide compared to those who initiated other non-glucagon like peptide 1 receptor agonists (GLP-1 RA) based glucose lowering drugs (GLDs).",
-              "source_path": "protocolSection.descriptionModule.briefSummary"
-            }
-          ]
-        },
-        {
-          "text": "Elle examine rétrospectivement des données déjà recueillies dans des bases de données de 7 pays européens.",
-          "fact_ids": [
-            "f19",
+            "f2",
             "f20"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Elle examine rétrospectivement des données déjà recueillies dans des bases de données de 7 pays européens.",
+          "display_text": "Elle évalue le risque de cancer du pancréas chez des adultes atteints de diabète de type 2 qui ont commencé l'exénatide, vendu sous les noms Byetta, Bydureon ou Bydureon BCise.",
           "original": [
             {
-              "fact_id": "f19",
-              "quote": "Study data will be collected from secondary data sources across 7 European countries.",
+              "fact_id": "f2",
+              "quote": "EXCEED is a non-interventional post-authorisation safety study aiming to assess the risk of developing pancreatic cancer among type 2 diabetes mellitus (T2DM) patients who initiated exenatide compared to those who initiated other non-glucagon like peptide 1 receptor agonists (GLP-1 RA) based glucose lowering drugs (GLDs).",
               "source_path": "protocolSection.descriptionModule.briefSummary"
             },
             {
               "fact_id": "f20",
+              "quote": "BYETTA, BYDUREON/BYDUREON BCise",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].otherNames[0]"
+            }
+          ]
+        },
+        {
+          "text": "Ces personnes sont comparées à des personnes qui ont commencé un autre médicament contre le sucre, ne faisant pas partie de la famille des agonistes du récepteur GLP-1, comme l'insuline, un biguanide, une sulfonylurée, une thiazolidinedione ou un inhibiteur de SGLT2.",
+          "fact_ids": [
+            "f2",
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ces personnes sont comparées à des personnes qui ont commencé un autre médicament contre le sucre, ne faisant pas partie de la famille des agonistes du récepteur GLP-1, comme l'insuline, un biguanide, une sulfonylurée, une thiazolidinedione ou un inhibiteur de SGLT2.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "EXCEED is a non-interventional post-authorisation safety study aiming to assess the risk of developing pancreatic cancer among type 2 diabetes mellitus (T2DM) patients who initiated exenatide compared to those who initiated other non-glucagon like peptide 1 receptor agonists (GLP-1 RA) based glucose lowering drugs (GLDs).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "Insulin/analogues (excl. A10AE54, A10A56), Biguanide, Sulfonylurea, Sulfonamide (heterocycl.), combined oral GLD (excl. DPP-4i), Alpha glucose inhib., Thiazolidinedione, SGLT2i, Oth. GLD excl. insulin",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].otherNames[0]"
+            }
+          ]
+        },
+        {
+          "text": "Il s'agit d'une étude observationnelle, rétrospective et à long terme : elle analyse des données déjà enregistrées dans des bases de données de plusieurs pays.",
+          "fact_ids": [
+            "f3",
+            "f9",
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il s'agit d'une étude observationnelle, rétrospective et à long terme : elle analyse des données déjà enregistrées dans des bases de données de plusieurs pays.",
+          "original": [
+            {
+              "fact_id": "f3",
               "quote": "The study will be conducted as a multi-country, long-term, retrospective, observational database study.",
               "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f9",
+              "quote": "OBSERVATIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            },
+            {
+              "fact_id": "f11",
+              "quote": "RETROSPECTIVE",
+              "source_path": "protocolSection.designModule.designInfo.timePerspective"
+            }
+          ]
+        },
+        {
+          "text": "Les chercheurs prévoient de mesurer le taux de nouveaux cas de cancer du pancréas dans chaque groupe, puis de comparer le risque entre les deux groupes à l'aide d'un rapport de risques appelé hazard ratio.",
+          "fact_ids": [
+            "f8",
+            "f23",
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les chercheurs prévoient de mesurer le taux de nouveaux cas de cancer du pancréas dans chaque groupe, puis de comparer le risque entre les deux groupes à l'aide d'un rapport de risques appelé hazard ratio.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "The outcome of pancreatic cancer will be defined as a primary diagnosis of pancreatic cancer during follow-up",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "To estimate the incidence rate (IR) for pancreatic cancer associated with exposure to exenatide, compared with exposure to non-GLP-1 RA based GLDs, among patients with T2DM.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            },
+            {
+              "fact_id": "f25",
+              "quote": "To estimate the hazard ratio (HR) for pancreatic cancer associated with exposure to exenatide, compared with exposure to non-GLP-1 RA based GLDs, among patients with T2DM",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Ces mesures sont des objectifs prévus, et non des résultats déjà observés.",
+          "fact_ids": [
+            "f23",
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ces mesures sont des objectifs prévus, et non des résultats déjà observés.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "To estimate the incidence rate (IR) for pancreatic cancer associated with exposure to exenatide, compared with exposure to non-GLP-1 RA based GLDs, among patients with T2DM.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            },
+            {
+              "fact_id": "f25",
+              "quote": "To estimate the hazard ratio (HR) for pancreatic cancer associated with exposure to exenatide, compared with exposure to non-GLP-1 RA based GLDs, among patients with T2DM",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].description"
             }
           ]
         }
       ],
       "original": [
         {
-          "fact_id": "f17",
-          "quote": "EXCEED is a non-interventional post-authorisation safety study aiming to assess the risk of developing pancreatic cancer among type 2 diabetes mellitus (T2DM) patients who initiated exenatide compared to those who initiated other non-glucagon like peptide 1 receptor agonists (GLP-1 RA) based glucose lowering drugs (GLDs).",
-          "source_path": "protocolSection.descriptionModule.briefSummary"
+          "fact_id": "f1",
+          "quote": "EXCEED",
+          "source_path": "protocolSection.identificationModule.acronym"
         },
         {
-          "fact_id": "f19",
-          "quote": "Study data will be collected from secondary data sources across 7 European countries.",
+          "fact_id": "f2",
+          "quote": "EXCEED is a non-interventional post-authorisation safety study aiming to assess the risk of developing pancreatic cancer among type 2 diabetes mellitus (T2DM) patients who initiated exenatide compared to those who initiated other non-glucagon like peptide 1 receptor agonists (GLP-1 RA) based glucose lowering drugs (GLDs).",
           "source_path": "protocolSection.descriptionModule.briefSummary"
         },
         {
           "fact_id": "f20",
+          "quote": "BYETTA, BYDUREON/BYDUREON BCise",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].otherNames[0]"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "Patients with T2DM, aged 18 years or older, who initiated treatment with non-GLP-1 RA based glucose lowering drugs during the study period, 2006 to 2023",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "Insulin/analogues (excl. A10AE54, A10A56), Biguanide, Sulfonylurea, Sulfonamide (heterocycl.), combined oral GLD (excl. DPP-4i), Alpha glucose inhib., Thiazolidinedione, SGLT2i, Oth. GLD excl. insulin",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[1].otherNames[0]"
+        },
+        {
+          "fact_id": "f3",
           "quote": "The study will be conducted as a multi-country, long-term, retrospective, observational database study.",
           "source_path": "protocolSection.descriptionModule.briefSummary"
         },
         {
-          "fact_id": "f18",
-          "quote": "EXCEED is a non-interventional post-authorisation safety study aiming to assess the risk of developing pancreatic cancer among type 2 diabetes mellitus (T2DM) patients who initiated exenatide compared to those who initiated other non-glucagon like peptide 1 receptor agonists (GLP-1 RA) based glucose lowering drugs (GLDs).",
+          "fact_id": "f9",
+          "quote": "OBSERVATIONAL",
+          "source_path": "protocolSection.designModule.studyType"
+        },
+        {
+          "fact_id": "f11",
+          "quote": "RETROSPECTIVE",
+          "source_path": "protocolSection.designModule.designInfo.timePerspective"
+        },
+        {
+          "fact_id": "f8",
+          "quote": "The outcome of pancreatic cancer will be defined as a primary diagnosis of pancreatic cancer during follow-up",
           "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "To estimate the incidence rate (IR) for pancreatic cancer associated with exposure to exenatide, compared with exposure to non-GLP-1 RA based GLDs, among patients with T2DM.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f25",
+          "quote": "To estimate the hazard ratio (HR) for pancreatic cancer associated with exposure to exenatide, compared with exposure to non-GLP-1 RA based GLDs, among patients with T2DM",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].description"
         }
       ]
     },
@@ -224,586 +379,43 @@
       "heading": "Pour qui est-ce fait ?",
       "simple": [
         {
-          "text": "L’étude concerne des adultes ayant un diabète de type 2 et ayant commencé l’exénatide ou un médicament comparateur entre 2006 et 2023.",
+          "text": "L'étude concerne des adultes de 18 à 99 ans avec un diabète.",
           "fact_ids": [
-            "f24"
+            "f26",
+            "f39",
+            "f40",
+            "f28"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "L’étude concerne des adultes ayant un diabète de type 2 et ayant commencé l’exénatide ou un médicament comparateur entre 2006 et 2023.",
+          "display_text": "L'étude concerne des adultes de 18 à 99 ans avec un diabète.",
           "original": [
             {
-              "fact_id": "f24",
-              "quote": "Patients with T2DM, aged 18 years or older, who initiated treatment with exenatide or non-GLP-1 RA based GLDs during the study period, 2006 to 2023, will be included.",
-              "source_path": "protocolSection.descriptionModule.briefSummary"
-            }
-          ]
-        },
-        {
-          "text": "Un cancer présent ou passé avant le début du suivi exclut la participation, sauf un cancer de la peau autre qu’un mélanome.",
-          "fact_ids": [
-            "f55"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Un cancer présent ou passé avant le début du suivi exclut la participation, sauf un cancer de la peau autre qu’un mélanome.",
-          "original": [
-            {
-              "fact_id": "f55",
-              "quote": "4. History of any cancer on or prior to index date. The only exception is that nonmelanoma skin cancer does not lead to exclusion.",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            }
-          ]
-        },
-        {
-          "text": "Une pancréatite aiguë ou une autre maladie du pancréas présente ou passée avant le début du suivi exclut aussi la participation.",
-          "fact_ids": [
-            "f56"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Une pancréatite aiguë ou une autre maladie du pancréas présente ou passée avant le début du suivi exclut aussi la participation.",
-          "original": [
-            {
-              "fact_id": "f56",
-              "quote": "5. History of any acute pancreatitis, other diseases of the pancreas, or disorders of the pancreas on or prior to index date.",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            }
-          ]
-        },
-        {
-          "text": "D'autres critères existent, le centre les vérifiera.",
-          "fact_ids": [],
-          "kind": "guidance",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "D'autres critères existent, le centre les vérifiera.",
-          "original": []
-        }
-      ],
-      "detailed": [
-        {
-          "text": "L’étude concerne des personnes de tous sexes, âgées de 18 à 99 ans, ayant un diabète de type 2.",
-          "fact_ids": [
-            "f45",
-            "f59",
-            "f60",
-            "f61"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "L’étude concerne des personnes de tous sexes, âgées de 18 à 99 ans, ayant un diabète de type 2.",
-          "original": [
-            {
-              "fact_id": "f45",
-              "quote": "3. A diagnosis of T2DM on index date or prior to index date",
+              "fact_id": "f26",
+              "quote": "Aged 18 years or older at the index date",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             },
             {
-              "fact_id": "f59",
+              "fact_id": "f39",
+              "quote": "99 Years",
+              "source_path": "protocolSection.eligibilityModule.maximumAge"
+            },
+            {
+              "fact_id": "f40",
               "quote": "ALL",
               "source_path": "protocolSection.eligibilityModule.sex"
             },
             {
-              "fact_id": "f60",
-              "quote": "18 Years",
-              "source_path": "protocolSection.eligibilityModule.minimumAge"
-            },
-            {
-              "fact_id": "f61",
-              "quote": "99 Years",
-              "source_path": "protocolSection.eligibilityModule.maximumAge"
-            }
-          ]
-        },
-        {
-          "text": "Elles doivent avoir commencé l’exénatide ou un médicament comparateur entre 2006 et 2023, avec des données sur leurs prescriptions, diagnostics et antécédents pendant au moins 12 mois avant la date de référence.",
-          "fact_ids": [
-            "f24",
-            "f44"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Elles doivent avoir commencé l’exénatide ou un médicament comparateur entre 2006 et 2023, avec des données sur leurs prescriptions, diagnostics et antécédents pendant au moins 12 mois avant la date de référence.",
-          "original": [
-            {
-              "fact_id": "f24",
-              "quote": "Patients with T2DM, aged 18 years or older, who initiated treatment with exenatide or non-GLP-1 RA based GLDs during the study period, 2006 to 2023, will be included.",
-              "source_path": "protocolSection.descriptionModule.briefSummary"
-            },
-            {
-              "fact_id": "f44",
-              "quote": "2. Individual level data on prescriptions, diagnoses and medical history is available for a minimum of 12 months prior to the index date",
+              "fact_id": "f28",
+              "quote": "A diagnosis of T2DM on index date or prior to index date",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             }
           ]
         },
         {
-          "text": "La prescription initiale retenue doit se situer entre le début de la période étudiée et 12 mois avant sa fin, après une prescription d’un médicament contre le diabète d’une autre classe.",
-          "fact_ids": [
-            "f46",
-            "f47",
-            "f49",
-            "f51"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "La prescription initiale retenue doit se situer entre le début de la période étudiée et 12 mois avant sa fin, après une prescription d’un médicament contre le diabète d’une autre classe.",
-          "original": [
-            {
-              "fact_id": "f46",
-              "quote": "1. One incident prescription (or incident dispensed prescription) for exenatide (BYETTA or BYDUREON/ BYDUREON BCise) between the start and 12 months before the end of the study period.",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            },
-            {
-              "fact_id": "f47",
-              "quote": "1. One incident prescription (or incident dispensed prescription) for exenatide (BYETTA or BYDUREON/ BYDUREON BCise) between the start and 12 months before the end of the study period. This incident prescription must have succeeded a prescription of a GLD of another drug class during the baseline period.",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            },
-            {
-              "fact_id": "f49",
-              "quote": "For inclusion in the comparator group, the following criterion must be fulfilled:\n3. One incident prescription (or incident dispensed prescription) of a GLD between the start and 12 months before the end of the study period.",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            },
-            {
-              "fact_id": "f51",
-              "quote": "3. One incident prescription (or incident dispensed prescription) of a GLD between the start and 12 months before the end of the study period. The GLD must not be a DPP-4i, a GLP-1 RA, or a combination with either a DPP-4i or a GLP-1 RA. This incident prescription must have succeeded a prescription of a GLD of another drug class during the baseline period.",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            }
-          ]
-        },
-        {
-          "text": "Le groupe comparateur ne doit pas avoir utilisé d’exénatide avant ou pendant la période étudiée, et sa prescription initiale ne doit contenir ni inhibiteur de la DPP-4 ni agoniste du GLP-1.",
-          "fact_ids": [
-            "f35",
-            "f50"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Le groupe comparateur ne doit pas avoir utilisé d’exénatide avant ou pendant la période étudiée, et sa prescription initiale ne doit contenir ni inhibiteur de la DPP-4 ni agoniste du GLP-1.",
-          "original": [
-            {
-              "fact_id": "f35",
-              "quote": "Initiators of non-GLP-1 RA based GLDs with no use of exenatide before or during the study period.",
-              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
-            },
-            {
-              "fact_id": "f50",
-              "quote": "The GLD must not be a DPP-4i, a GLP-1 RA, or a combination with either a DPP-4i or a GLP-1 RA.",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            }
-          ]
-        },
-        {
-          "text": "Les exclusions comprennent un diabète de type 1 à la date de référence, ou pendant la période préalable sans diagnostic ultérieur de diabète de type 2 durant cette période, ainsi qu’un diabète gestationnel pendant la période préalable ou à la date de référence.",
-          "fact_ids": [
-            "f52",
-            "f53"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Les exclusions comprennent un diabète de type 1 à la date de référence, ou pendant la période préalable sans diagnostic ultérieur de diabète de type 2 durant cette période, ainsi qu’un diabète gestationnel pendant la période préalable ou à la date de référence.",
-          "original": [
-            {
-              "fact_id": "f52",
-              "quote": "1. A diagnosis of type 1 diabetes mellitus (T1DM) on index date or a diagnosis of T1DM during the baseline period that is not succeeded by a T2DM diagnosis during the remaining part of the baseline period.",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            },
-            {
-              "fact_id": "f53",
-              "quote": "2. A diagnosis of gestational diabetes during the baseline period or on index date.",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            }
-          ]
-        },
-        {
-          "text": "Un antécédent de cancer, sauf un cancer cutané autre qu’un mélanome, ou de pancréatite aiguë ou d’une autre maladie du pancréas à la date de référence ou avant constitue aussi une exclusion.",
-          "fact_ids": [
-            "f55",
-            "f56"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Un antécédent de cancer, sauf un cancer cutané autre qu’un mélanome, ou de pancréatite aiguë ou d’une autre maladie du pancréas à la date de référence ou avant constitue aussi une exclusion.",
-          "original": [
-            {
-              "fact_id": "f55",
-              "quote": "4. History of any cancer on or prior to index date. The only exception is that nonmelanoma skin cancer does not lead to exclusion.",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            },
-            {
-              "fact_id": "f56",
-              "quote": "5. History of any acute pancreatitis, other diseases of the pancreas, or disorders of the pancreas on or prior to index date.",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            }
-          ]
-        },
-        {
-          "text": "Une prescription ou une délivrance d’un agoniste du GLP-1 autre que l’exénatide, ou d’un inhibiteur de la DPP-4, à la date de référence ou avant exclut également la participation.",
-          "fact_ids": [
-            "f57",
-            "f58"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Une prescription ou une délivrance d’un agoniste du GLP-1 autre que l’exénatide, ou d’un inhibiteur de la DPP-4, à la date de référence ou avant exclut également la participation.",
-          "original": [
-            {
-              "fact_id": "f57",
-              "quote": "6. One or more prescriptions (or dispensed prescriptions) of a GLP-1 RA (incretin mimetics) other than exenatide on or prior to index date.",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            },
-            {
-              "fact_id": "f58",
-              "quote": "7. One or more prescriptions (or dispensed prescriptions) of DPP-4i (incretin mimetics) on or prior to the index date.",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            }
-          ]
-        },
-        {
-          "text": "D'autres critères existent, le centre les vérifiera.",
-          "fact_ids": [],
-          "kind": "guidance",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "D'autres critères existent, le centre les vérifiera.",
-          "original": []
-        }
-      ],
-      "original": [
-        {
-          "fact_id": "f24",
-          "quote": "Patients with T2DM, aged 18 years or older, who initiated treatment with exenatide or non-GLP-1 RA based GLDs during the study period, 2006 to 2023, will be included.",
-          "source_path": "protocolSection.descriptionModule.briefSummary"
-        },
-        {
-          "fact_id": "f55",
-          "quote": "4. History of any cancer on or prior to index date. The only exception is that nonmelanoma skin cancer does not lead to exclusion.",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f56",
-          "quote": "5. History of any acute pancreatitis, other diseases of the pancreas, or disorders of the pancreas on or prior to index date.",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f45",
-          "quote": "3. A diagnosis of T2DM on index date or prior to index date",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f59",
-          "quote": "ALL",
-          "source_path": "protocolSection.eligibilityModule.sex"
-        },
-        {
-          "fact_id": "f60",
-          "quote": "18 Years",
-          "source_path": "protocolSection.eligibilityModule.minimumAge"
-        },
-        {
-          "fact_id": "f61",
-          "quote": "99 Years",
-          "source_path": "protocolSection.eligibilityModule.maximumAge"
-        },
-        {
-          "fact_id": "f44",
-          "quote": "2. Individual level data on prescriptions, diagnoses and medical history is available for a minimum of 12 months prior to the index date",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f46",
-          "quote": "1. One incident prescription (or incident dispensed prescription) for exenatide (BYETTA or BYDUREON/ BYDUREON BCise) between the start and 12 months before the end of the study period.",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f47",
-          "quote": "1. One incident prescription (or incident dispensed prescription) for exenatide (BYETTA or BYDUREON/ BYDUREON BCise) between the start and 12 months before the end of the study period. This incident prescription must have succeeded a prescription of a GLD of another drug class during the baseline period.",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f49",
-          "quote": "For inclusion in the comparator group, the following criterion must be fulfilled:\n3. One incident prescription (or incident dispensed prescription) of a GLD between the start and 12 months before the end of the study period.",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f51",
-          "quote": "3. One incident prescription (or incident dispensed prescription) of a GLD between the start and 12 months before the end of the study period. The GLD must not be a DPP-4i, a GLP-1 RA, or a combination with either a DPP-4i or a GLP-1 RA. This incident prescription must have succeeded a prescription of a GLD of another drug class during the baseline period.",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f35",
-          "quote": "Initiators of non-GLP-1 RA based GLDs with no use of exenatide before or during the study period.",
-          "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
-        },
-        {
-          "fact_id": "f50",
-          "quote": "The GLD must not be a DPP-4i, a GLP-1 RA, or a combination with either a DPP-4i or a GLP-1 RA.",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f52",
-          "quote": "1. A diagnosis of type 1 diabetes mellitus (T1DM) on index date or a diagnosis of T1DM during the baseline period that is not succeeded by a T2DM diagnosis during the remaining part of the baseline period.",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f53",
-          "quote": "2. A diagnosis of gestational diabetes during the baseline period or on index date.",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f57",
-          "quote": "6. One or more prescriptions (or dispensed prescriptions) of a GLP-1 RA (incretin mimetics) other than exenatide on or prior to index date.",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f58",
-          "quote": "7. One or more prescriptions (or dispensed prescriptions) of DPP-4i (incretin mimetics) on or prior to the index date.",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        }
-      ]
-    },
-    {
-      "heading": "À quoi ressemblera ma participation ?",
-      "simple": [
-        {
-          "text": "L’étude repose sur l’analyse de données médicales déjà existantes.",
-          "fact_ids": [
-            "f19",
-            "f20"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "L’étude repose sur l’analyse de données médicales déjà existantes.",
-          "original": [
-            {
-              "fact_id": "f19",
-              "quote": "Study data will be collected from secondary data sources across 7 European countries.",
-              "source_path": "protocolSection.descriptionModule.briefSummary"
-            },
-            {
-              "fact_id": "f20",
-              "quote": "The study will be conducted as a multi-country, long-term, retrospective, observational database study.",
-              "source_path": "protocolSection.descriptionModule.briefSummary"
-            }
-          ]
-        },
-        {
-          "text": "Les traitements sont repérés grâce aux prescriptions ou aux données d’assurance.",
-          "fact_ids": [
-            "f25"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Les traitements sont repérés grâce aux prescriptions ou aux données d’assurance.",
-          "original": [
-            {
-              "fact_id": "f25",
-              "quote": "Exposure to exenatide and non-GLP-1 RA based GLDs will be ascertained from recordings of prescriptions or insurance claims registrations as available in the different data sources.",
-              "source_path": "protocolSection.descriptionModule.briefSummary"
-            }
-          ]
-        },
-        {
-          "text": "Le suivi analysé dure en moyenne 1,5 an ou moins.",
-          "fact_ids": [
-            "f39",
-            "f42"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Le suivi analysé dure en moyenne 1,5 an ou moins.",
-          "original": [
-            {
-              "fact_id": "f39",
-              "quote": "Follow-up starts from the index date to the study completion, an average of 1.5 years or less",
-              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
-            },
-            {
-              "fact_id": "f42",
-              "quote": "Follow-up starts from thr index date to the study completion, an average of 1.5 years or less",
-              "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].timeFrame"
-            }
-          ]
-        },
-        {
-          "text": "Demandez à l'équipe de recherche les informations qui manquent.",
-          "fact_ids": [],
-          "kind": "guidance",
-          "audience": "centre",
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Demandez à l'équipe de recherche les informations qui manquent.",
-          "original": []
-        }
-      ],
-      "detailed": [
-        {
-          "text": "Cette étude observe des parcours de soins passés à partir de bases de données, sans intervention expérimentale.",
-          "fact_ids": [
-            "f18",
-            "f20"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Cette étude observe des parcours de soins passés à partir de bases de données, sans intervention expérimentale.",
-          "original": [
-            {
-              "fact_id": "f18",
-              "quote": "EXCEED is a non-interventional post-authorisation safety study aiming to assess the risk of developing pancreatic cancer among type 2 diabetes mellitus (T2DM) patients who initiated exenatide compared to those who initiated other non-glucagon like peptide 1 receptor agonists (GLP-1 RA) based glucose lowering drugs (GLDs).",
-              "source_path": "protocolSection.descriptionModule.briefSummary"
-            },
-            {
-              "fact_id": "f20",
-              "quote": "The study will be conducted as a multi-country, long-term, retrospective, observational database study.",
-              "source_path": "protocolSection.descriptionModule.briefSummary"
-            }
-          ]
-        },
-        {
-          "text": "L’utilisation de l’exénatide et des médicaments comparateurs sera repérée dans les prescriptions ou les données d’assurance, selon les sources disponibles.",
-          "fact_ids": [
-            "f25"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "L’utilisation de l’exénatide et des médicaments comparateurs sera repérée dans les prescriptions ou les données d’assurance, selon les sources disponibles.",
-          "original": [
-            {
-              "fact_id": "f25",
-              "quote": "Exposure to exenatide and non-GLP-1 RA based GLDs will be ascertained from recordings of prescriptions or insurance claims registrations as available in the different data sources.",
-              "source_path": "protocolSection.descriptionModule.briefSummary"
-            }
-          ]
-        },
-        {
-          "text": "L’analyse recherchera un diagnostic principal de cancer du pancréas pendant le suivi.",
-          "fact_ids": [
-            "f26"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "L’analyse recherchera un diagnostic principal de cancer du pancréas pendant le suivi.",
-          "original": [
-            {
-              "fact_id": "f26",
-              "quote": "The outcome of pancreatic cancer will be defined as a primary diagnosis of pancreatic cancer during follow-up",
-              "source_path": "protocolSection.descriptionModule.briefSummary"
-            }
-          ]
-        },
-        {
-          "text": "Pour les mesures du taux d’incidence et du rapport des risques, le suivi s’étend de la date de référence à la fin de l’étude, avec une durée moyenne de 1,5 an ou moins.",
-          "fact_ids": [
-            "f39",
-            "f42"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Pour les mesures du taux d’incidence et du rapport des risques, le suivi s’étend de la date de référence à la fin de l’étude, avec une durée moyenne de 1,5 an ou moins.",
-          "original": [
-            {
-              "fact_id": "f39",
-              "quote": "Follow-up starts from the index date to the study completion, an average of 1.5 years or less",
-              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
-            },
-            {
-              "fact_id": "f42",
-              "quote": "Follow-up starts from thr index date to the study completion, an average of 1.5 years or less",
-              "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].timeFrame"
-            }
-          ]
-        },
-        {
-          "text": "Demandez à l'équipe de recherche les informations qui manquent.",
-          "fact_ids": [],
-          "kind": "guidance",
-          "audience": "centre",
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Demandez à l'équipe de recherche les informations qui manquent.",
-          "original": []
-        }
-      ],
-      "original": [
-        {
-          "fact_id": "f19",
-          "quote": "Study data will be collected from secondary data sources across 7 European countries.",
-          "source_path": "protocolSection.descriptionModule.briefSummary"
-        },
-        {
-          "fact_id": "f20",
-          "quote": "The study will be conducted as a multi-country, long-term, retrospective, observational database study.",
-          "source_path": "protocolSection.descriptionModule.briefSummary"
-        },
-        {
-          "fact_id": "f25",
-          "quote": "Exposure to exenatide and non-GLP-1 RA based GLDs will be ascertained from recordings of prescriptions or insurance claims registrations as available in the different data sources.",
-          "source_path": "protocolSection.descriptionModule.briefSummary"
-        },
-        {
-          "fact_id": "f39",
-          "quote": "Follow-up starts from the index date to the study completion, an average of 1.5 years or less",
-          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
-        },
-        {
-          "fact_id": "f42",
-          "quote": "Follow-up starts from thr index date to the study completion, an average of 1.5 years or less",
-          "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].timeFrame"
-        },
-        {
-          "fact_id": "f18",
-          "quote": "EXCEED is a non-interventional post-authorisation safety study aiming to assess the risk of developing pancreatic cancer among type 2 diabetes mellitus (T2DM) patients who initiated exenatide compared to those who initiated other non-glucagon like peptide 1 receptor agonists (GLP-1 RA) based glucose lowering drugs (GLDs).",
-          "source_path": "protocolSection.descriptionModule.briefSummary"
-        },
-        {
-          "fact_id": "f26",
-          "quote": "The outcome of pancreatic cancer will be defined as a primary diagnosis of pancreatic cancer during follow-up",
-          "source_path": "protocolSection.descriptionModule.briefSummary"
-        }
-      ]
-    },
-    {
-      "heading": "Pourquoi participer ?",
-      "simple": [
-        {
-          "text": "L’objectif est de mieux connaître la sécurité de l’exénatide concernant le cancer du pancréas.",
+          "text": "Ces personnes avaient commencé l'exénatide ou un autre médicament contre le sucre entre 2006 et 2023.",
           "fact_ids": [
             "f17",
             "f18"
@@ -812,35 +424,745 @@
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "L’objectif est de mieux connaître la sécurité de l’exénatide concernant le cancer du pancréas.",
+          "display_text": "Ces personnes avaient commencé l'exénatide ou un autre médicament contre le sucre entre 2006 et 2023.",
           "original": [
             {
               "fact_id": "f17",
-              "quote": "EXCEED is a non-interventional post-authorisation safety study aiming to assess the risk of developing pancreatic cancer among type 2 diabetes mellitus (T2DM) patients who initiated exenatide compared to those who initiated other non-glucagon like peptide 1 receptor agonists (GLP-1 RA) based glucose lowering drugs (GLDs).",
-              "source_path": "protocolSection.descriptionModule.briefSummary"
+              "quote": "Patients with T2DM, aged 18 years or older, who initiated treatment with exenatide during the study period, 2006 to 2023",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
             },
             {
               "fact_id": "f18",
-              "quote": "EXCEED is a non-interventional post-authorisation safety study aiming to assess the risk of developing pancreatic cancer among type 2 diabetes mellitus (T2DM) patients who initiated exenatide compared to those who initiated other non-glucagon like peptide 1 receptor agonists (GLP-1 RA) based glucose lowering drugs (GLDs).",
-              "source_path": "protocolSection.descriptionModule.briefSummary"
+              "quote": "Patients with T2DM, aged 18 years or older, who initiated treatment with non-GLP-1 RA based glucose lowering drugs during the study period, 2006 to 2023",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
             }
           ]
         },
         {
-          "text": "L’étude prévoit de comparer la survenue de ce cancer entre les groupes.",
+          "text": "Leurs données médicales devaient couvrir au moins 12 mois avant la date de référence de l'étude.",
           "fact_ids": [
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Leurs données médicales devaient couvrir au moins 12 mois avant la date de référence de l'étude.",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "Individual level data on prescriptions, diagnoses and medical history is available for a minimum of 12 months prior to the index date",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Un diabète de grossesse ou la plupart des anciens cancers excluaient.",
+          "fact_ids": [
+            "f33",
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un diabète de grossesse ou la plupart des anciens cancers excluaient.",
+          "original": [
+            {
+              "fact_id": "f33",
+              "quote": "A diagnosis of gestational diabetes during the baseline period or on index date.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "History of any cancer on or prior to index date. The only exception is that nonmelanoma skin cancer does not lead to exclusion.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Une pancréatite aiguë, c'est-à-dire une inflammation brutale du pancréas, ou une autre maladie du pancréas empêchait l'inclusion.",
+          "fact_ids": [
+            "f36"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une pancréatite aiguë, c'est-à-dire une inflammation brutale du pancréas, ou une autre maladie du pancréas empêchait l'inclusion.",
+          "original": [
+            {
+              "fact_id": "f36",
+              "quote": "History of any acute pancreatitis, other diseases of the pancreas, or disorders of the pancreas on or prior to index date.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Étaient exclues les personnes ayant déjà pris un autre médicament de la famille GLP-1 ou un inhibiteur de la DPP-4, autre médicament du diabète.",
+          "fact_ids": [
+            "f37",
             "f38"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "L’étude prévoit de comparer la survenue de ce cancer entre les groupes.",
+          "display_text": "Étaient exclues les personnes ayant déjà pris un autre médicament de la famille GLP-1 ou un inhibiteur de la DPP-4, autre médicament du diabète.",
           "original": [
             {
+              "fact_id": "f37",
+              "quote": "One or more prescriptions (or dispensed prescriptions) of a GLP-1 RA (incretin mimetics) other than exenatide on or prior to index date.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
               "fact_id": "f38",
+              "quote": "One or more prescriptions (or dispensed prescriptions) of DPP-4i (incretin mimetics) on or prior to the index date.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Le syndrome des ovaires polykystiques, un trouble hormonal chez la femme, traité seulement par metformine, entraînait l'exclusion.",
+          "fact_ids": [
+            "f34"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le syndrome des ovaires polykystiques, un trouble hormonal chez la femme, traité seulement par metformine, entraînait l'exclusion.",
+          "original": [
+            {
+              "fact_id": "f34",
+              "quote": "A diagnosis of polycystic ovarian syndrome during the baseline period or on index date in combination with exposure to metformin (Anatomical Therapeutic Chemical Classification System (ATC) code of the World Health Organization (WHO): A10BA02) as the only GLD on index date or during the baseline period.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude concerne des femmes et des hommes de 18 à 99 ans, avec un diagnostic de diabète au plus tard à la date de référence, et dont les données sur les prescriptions, les diagnostics et les antécédents sont disponibles sur au moins 12 mois avant cette date.",
+          "fact_ids": [
+            "f26",
+            "f39",
+            "f40",
+            "f28",
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude concerne des femmes et des hommes de 18 à 99 ans, avec un diagnostic de diabète au plus tard à la date de référence, et dont les données sur les prescriptions, les diagnostics et les antécédents sont disponibles sur au moins 12 mois avant cette date.",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "Aged 18 years or older at the index date",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f39",
+              "quote": "99 Years",
+              "source_path": "protocolSection.eligibilityModule.maximumAge"
+            },
+            {
+              "fact_id": "f40",
+              "quote": "ALL",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            },
+            {
+              "fact_id": "f28",
+              "quote": "A diagnosis of T2DM on index date or prior to index date",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f27",
+              "quote": "Individual level data on prescriptions, diagnoses and medical history is available for a minimum of 12 months prior to the index date",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Le groupe exénatide réunit des personnes ayant reçu une première prescription d'exénatide entre le début de la période d'étude et 12 mois avant sa fin, après un autre médicament contre le sucre d'une autre famille.",
+          "fact_ids": [
+            "f29",
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le groupe exénatide réunit des personnes ayant reçu une première prescription d'exénatide entre le début de la période d'étude et 12 mois avant sa fin, après un autre médicament contre le sucre d'une autre famille.",
+          "original": [
+            {
+              "fact_id": "f29",
+              "quote": "One incident prescription (or incident dispensed prescription) for exenatide (BYETTA or BYDUREON/ BYDUREON BCise) between the start and 12 months before the end of the study period. This incident prescription must have succeeded a prescription of a GLD of another drug class during the baseline period.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "Patients with T2DM, aged 18 years or older, who initiated treatment with exenatide during the study period, 2006 to 2023",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Un groupe de personnes ayant commencé Bydureon ou Bydureon BCise est étudié pour un objectif secondaire.",
+          "fact_ids": [
+            "f30"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un groupe de personnes ayant commencé Bydureon ou Bydureon BCise est étudié pour un objectif secondaire.",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "One incident prescription (or incident dispensed prescription) for BYDUREON/ BYDUREON BCise between the start and 12 months before the end of the study period.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Le groupe de comparaison réunit des personnes ayant commencé entre 2006 et 2023 un médicament contre le sucre qui n'est ni un inhibiteur de la DPP-4, ni un médicament de la famille GLP-1, ni une association avec l'un d'eux, et qui n'ont jamais pris d'exénatide.",
+          "fact_ids": [
+            "f18",
+            "f21",
+            "f31"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le groupe de comparaison réunit des personnes ayant commencé entre 2006 et 2023 un médicament contre le sucre qui n'est ni un inhibiteur de la DPP-4, ni un médicament de la famille GLP-1, ni une association avec l'un d'eux, et qui n'ont jamais pris d'exénatide.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "Patients with T2DM, aged 18 years or older, who initiated treatment with non-GLP-1 RA based glucose lowering drugs during the study period, 2006 to 2023",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+            },
+            {
+              "fact_id": "f21",
+              "quote": "Initiators of non-GLP-1 RA based GLDs with no use of exenatide before or during the study period.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "The GLD must not be a DPP-4i, a GLP-1 RA, or a combination with either a DPP-4i or a GLP-1 RA.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Sont exclues les personnes ayant un diabète apparu pendant la grossesse, ou un syndrome des ovaires polykystiques traité seulement par metformine.",
+          "fact_ids": [
+            "f33",
+            "f34"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sont exclues les personnes ayant un diabète apparu pendant la grossesse, ou un syndrome des ovaires polykystiques traité seulement par metformine.",
+          "original": [
+            {
+              "fact_id": "f33",
+              "quote": "A diagnosis of gestational diabetes during the baseline period or on index date.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "A diagnosis of polycystic ovarian syndrome during the baseline period or on index date in combination with exposure to metformin (Anatomical Therapeutic Chemical Classification System (ATC) code of the World Health Organization (WHO): A10BA02) as the only GLD on index date or during the baseline period.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Sont également exclues les personnes ayant eu un cancer, sauf un cancer de la peau autre que le mélanome, ou ayant eu une pancréatite aiguë ou une autre maladie du pancréas.",
+          "fact_ids": [
+            "f35",
+            "f36"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sont également exclues les personnes ayant eu un cancer, sauf un cancer de la peau autre que le mélanome, ou ayant eu une pancréatite aiguë ou une autre maladie du pancréas.",
+          "original": [
+            {
+              "fact_id": "f35",
+              "quote": "History of any cancer on or prior to index date. The only exception is that nonmelanoma skin cancer does not lead to exclusion.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f36",
+              "quote": "History of any acute pancreatitis, other diseases of the pancreas, or disorders of the pancreas on or prior to index date.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Une prescription antérieure d'un autre médicament de la famille GLP-1 ou d'un inhibiteur de la DPP-4 entraîne aussi l'exclusion.",
+          "fact_ids": [
+            "f37",
+            "f38"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une prescription antérieure d'un autre médicament de la famille GLP-1 ou d'un inhibiteur de la DPP-4 entraîne aussi l'exclusion.",
+          "original": [
+            {
+              "fact_id": "f37",
+              "quote": "One or more prescriptions (or dispensed prescriptions) of a GLP-1 RA (incretin mimetics) other than exenatide on or prior to index date.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f38",
+              "quote": "One or more prescriptions (or dispensed prescriptions) of DPP-4i (incretin mimetics) on or prior to the index date.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "D'autres critères existent, le centre les vérifiera.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres critères existent, le centre les vérifiera.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f26",
+          "quote": "Aged 18 years or older at the index date",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f39",
+          "quote": "99 Years",
+          "source_path": "protocolSection.eligibilityModule.maximumAge"
+        },
+        {
+          "fact_id": "f40",
+          "quote": "ALL",
+          "source_path": "protocolSection.eligibilityModule.sex"
+        },
+        {
+          "fact_id": "f28",
+          "quote": "A diagnosis of T2DM on index date or prior to index date",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "Patients with T2DM, aged 18 years or older, who initiated treatment with exenatide during the study period, 2006 to 2023",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "Patients with T2DM, aged 18 years or older, who initiated treatment with non-GLP-1 RA based glucose lowering drugs during the study period, 2006 to 2023",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "Individual level data on prescriptions, diagnoses and medical history is available for a minimum of 12 months prior to the index date",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f33",
+          "quote": "A diagnosis of gestational diabetes during the baseline period or on index date.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f35",
+          "quote": "History of any cancer on or prior to index date. The only exception is that nonmelanoma skin cancer does not lead to exclusion.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f36",
+          "quote": "History of any acute pancreatitis, other diseases of the pancreas, or disorders of the pancreas on or prior to index date.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f37",
+          "quote": "One or more prescriptions (or dispensed prescriptions) of a GLP-1 RA (incretin mimetics) other than exenatide on or prior to index date.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f38",
+          "quote": "One or more prescriptions (or dispensed prescriptions) of DPP-4i (incretin mimetics) on or prior to the index date.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f34",
+          "quote": "A diagnosis of polycystic ovarian syndrome during the baseline period or on index date in combination with exposure to metformin (Anatomical Therapeutic Chemical Classification System (ATC) code of the World Health Organization (WHO): A10BA02) as the only GLD on index date or during the baseline period.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f29",
+          "quote": "One incident prescription (or incident dispensed prescription) for exenatide (BYETTA or BYDUREON/ BYDUREON BCise) between the start and 12 months before the end of the study period. This incident prescription must have succeeded a prescription of a GLD of another drug class during the baseline period.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "One incident prescription (or incident dispensed prescription) for BYDUREON/ BYDUREON BCise between the start and 12 months before the end of the study period.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "Initiators of non-GLP-1 RA based GLDs with no use of exenatide before or during the study period.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+        },
+        {
+          "fact_id": "f31",
+          "quote": "The GLD must not be a DPP-4i, a GLP-1 RA, or a combination with either a DPP-4i or a GLP-1 RA.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        }
+      ]
+    },
+    {
+      "heading": "À quoi ressemblera ma participation ?",
+      "simple": [
+        {
+          "text": "L'étude est rétrospective, ce qui veut dire qu'elle regarde des informations déjà enregistrées dans le passé.",
+          "fact_ids": [
+            "f3",
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude est rétrospective, ce qui veut dire qu'elle regarde des informations déjà enregistrées dans le passé.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "The study will be conducted as a multi-country, long-term, retrospective, observational database study.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f11",
+              "quote": "RETROSPECTIVE",
+              "source_path": "protocolSection.designModule.designInfo.timePerspective"
+            }
+          ]
+        },
+        {
+          "text": "Ces informations viennent des ordonnances ou des remboursements d'assurance maladie.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ces informations viennent des ordonnances ou des remboursements d'assurance maladie.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "Exposure to exenatide and non-GLP-1 RA based GLDs will be ascertained from recordings of prescriptions or insurance claims registrations as available in the different data sources.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Aucun nouveau médicament n'est donné, parce que l'étude observe sans changer les soins.",
+          "fact_ids": [
+            "f2",
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun nouveau médicament n'est donné, parce que l'étude observe sans changer les soins.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "EXCEED is a non-interventional post-authorisation safety study aiming to assess the risk of developing pancreatic cancer among type 2 diabetes mellitus (T2DM) patients who initiated exenatide compared to those who initiated other non-glucagon like peptide 1 receptor agonists (GLP-1 RA) based glucose lowering drugs (GLDs).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f9",
+              "quote": "OBSERVATIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            }
+          ]
+        },
+        {
+          "text": "Le suivi dure en moyenne 1,5 an ou moins, de la date de référence jusqu'à la fin de l'étude.",
+          "fact_ids": [
+            "f24"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le suivi dure en moyenne 1,5 an ou moins, de la date de référence jusqu'à la fin de l'étude.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "Follow-up starts from the index date to the study completion, an average of 1.5 years or less",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Pendant ce suivi, les chercheurs repèrent les nouveaux diagnostics de cancer du pancréas.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pendant ce suivi, les chercheurs repèrent les nouveaux diagnostics de cancer du pancréas.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "The outcome of pancreatic cancer will be defined as a primary diagnosis of pancreatic cancer during follow-up",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude est observationnelle et rétrospective : elle utilise des informations de santé déjà enregistrées, sans donner de traitement nouveau.",
+          "fact_ids": [
+            "f2",
+            "f9",
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude est observationnelle et rétrospective : elle utilise des informations de santé déjà enregistrées, sans donner de traitement nouveau.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "EXCEED is a non-interventional post-authorisation safety study aiming to assess the risk of developing pancreatic cancer among type 2 diabetes mellitus (T2DM) patients who initiated exenatide compared to those who initiated other non-glucagon like peptide 1 receptor agonists (GLP-1 RA) based glucose lowering drugs (GLDs).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f9",
+              "quote": "OBSERVATIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            },
+            {
+              "fact_id": "f11",
+              "quote": "RETROSPECTIVE",
+              "source_path": "protocolSection.designModule.designInfo.timePerspective"
+            }
+          ]
+        },
+        {
+          "text": "La prise d'exénatide ou des autres médicaments est repérée à partir des prescriptions ou des remboursements d'assurance, selon ce qui existe dans chaque source de données.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La prise d'exénatide ou des autres médicaments est repérée à partir des prescriptions ou des remboursements d'assurance, selon ce qui existe dans chaque source de données.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "Exposure to exenatide and non-GLP-1 RA based GLDs will be ascertained from recordings of prescriptions or insurance claims registrations as available in the different data sources.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Pour comparer des groupes semblables, chaque personne sous exénatide est associée à une personne du groupe de comparaison ayant un profil proche, calculé par un score, et entrée dans l'étude à une période similaire.",
+          "fact_ids": [
+            "f4"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pour comparer des groupes semblables, chaque personne sous exénatide est associée à une personne du groupe de comparaison ayant un profil proche, calculé par un score, et entrée dans l'étude à une période similaire.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "Initiators of exenatide will be matched to initiators of non-GLP-1 RA based GLDs (comparator group) based on propensity score and calendar period of study entry.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Les analyses se font en « intention de traiter » : chaque personne reste dans son groupe de départ pour les calculs.",
+          "fact_ids": [
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les analyses se font en « intention de traiter » : chaque personne reste dans son groupe de départ pour les calculs.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "All analyses for pancreatic cancer will be conducted in the matched study population using an \"intention-to-treat\" approach.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Le suivi commence à la date de référence et se poursuit jusqu'à la fin de l'étude, en moyenne 1,5 an ou moins.",
+          "fact_ids": [
+            "f24"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le suivi commence à la date de référence et se poursuit jusqu'à la fin de l'étude, en moyenne 1,5 an ou moins.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "Follow-up starts from the index date to the study completion, an average of 1.5 years or less",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Un cancer du pancréas est compté lorsqu'il apparaît comme diagnostic principal pendant ce suivi.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un cancer du pancréas est compté lorsqu'il apparaît comme diagnostic principal pendant ce suivi.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "The outcome of pancreatic cancer will be defined as a primary diagnosis of pancreatic cancer during follow-up",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f3",
+          "quote": "The study will be conducted as a multi-country, long-term, retrospective, observational database study.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f11",
+          "quote": "RETROSPECTIVE",
+          "source_path": "protocolSection.designModule.designInfo.timePerspective"
+        },
+        {
+          "fact_id": "f7",
+          "quote": "Exposure to exenatide and non-GLP-1 RA based GLDs will be ascertained from recordings of prescriptions or insurance claims registrations as available in the different data sources.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f2",
+          "quote": "EXCEED is a non-interventional post-authorisation safety study aiming to assess the risk of developing pancreatic cancer among type 2 diabetes mellitus (T2DM) patients who initiated exenatide compared to those who initiated other non-glucagon like peptide 1 receptor agonists (GLP-1 RA) based glucose lowering drugs (GLDs).",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f9",
+          "quote": "OBSERVATIONAL",
+          "source_path": "protocolSection.designModule.studyType"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "Follow-up starts from the index date to the study completion, an average of 1.5 years or less",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f8",
+          "quote": "The outcome of pancreatic cancer will be defined as a primary diagnosis of pancreatic cancer during follow-up",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f4",
+          "quote": "Initiators of exenatide will be matched to initiators of non-GLP-1 RA based GLDs (comparator group) based on propensity score and calendar period of study entry.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f5",
+          "quote": "All analyses for pancreatic cancer will be conducted in the matched study population using an \"intention-to-treat\" approach.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        }
+      ]
+    },
+    {
+      "heading": "Pourquoi participer ?",
+      "simple": [
+        {
+          "text": "L'étude doit aider à mieux connaître la sécurité de l'exénatide après son autorisation.",
+          "fact_ids": [
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude doit aider à mieux connaître la sécurité de l'exénatide après son autorisation.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "EXCEED is a non-interventional post-authorisation safety study aiming to assess the risk of developing pancreatic cancer among type 2 diabetes mellitus (T2DM) patients who initiated exenatide compared to those who initiated other non-glucagon like peptide 1 receptor agonists (GLP-1 RA) based glucose lowering drugs (GLDs).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Elle rassemble des données de 8 sources dans 7 pays européens.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle rassemble des données de 8 sources dans 7 pays européens.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "The study will use information from 8 data sources in 7 European countries (France, Spain, The United Kingdom, Finland, Denmark, Norway, and Sweden).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Les mesures du risque de cancer du pancréas sont prévues, mais pas encore des résultats observés.",
+          "fact_ids": [
+            "f23",
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les mesures du risque de cancer du pancréas sont prévues, mais pas encore des résultats observés.",
+          "original": [
+            {
+              "fact_id": "f23",
               "quote": "To estimate the incidence rate (IR) for pancreatic cancer associated with exposure to exenatide, compared with exposure to non-GLP-1 RA based GLDs, among patients with T2DM.",
               "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            },
+            {
+              "fact_id": "f25",
+              "quote": "To estimate the hazard ratio (HR) for pancreatic cancer associated with exposure to exenatide, compared with exposure to non-GLP-1 RA based GLDs, among patients with T2DM",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].description"
             }
           ]
         },
@@ -857,72 +1179,66 @@
       ],
       "detailed": [
         {
-          "text": "Cette recherche vise à mieux évaluer la sécurité de l’exénatide après son autorisation, concernant le risque de cancer du pancréas.",
+          "text": "EXCEED est une étude de sécurité qui vise à mieux connaître le risque de cancer du pancréas chez les personnes ayant un diabète de type 2 qui ont commencé l'exénatide.",
           "fact_ids": [
-            "f17",
-            "f18"
+            "f1",
+            "f2"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Cette recherche vise à mieux évaluer la sécurité de l’exénatide après son autorisation, concernant le risque de cancer du pancréas.",
+          "display_text": "EXCEED est une étude de sécurité qui vise à mieux connaître le risque de cancer du pancréas chez les personnes ayant un diabète de type 2 qui ont commencé l'exénatide.",
           "original": [
             {
-              "fact_id": "f17",
-              "quote": "EXCEED is a non-interventional post-authorisation safety study aiming to assess the risk of developing pancreatic cancer among type 2 diabetes mellitus (T2DM) patients who initiated exenatide compared to those who initiated other non-glucagon like peptide 1 receptor agonists (GLP-1 RA) based glucose lowering drugs (GLDs).",
-              "source_path": "protocolSection.descriptionModule.briefSummary"
+              "fact_id": "f1",
+              "quote": "EXCEED",
+              "source_path": "protocolSection.identificationModule.acronym"
             },
             {
-              "fact_id": "f18",
+              "fact_id": "f2",
               "quote": "EXCEED is a non-interventional post-authorisation safety study aiming to assess the risk of developing pancreatic cancer among type 2 diabetes mellitus (T2DM) patients who initiated exenatide compared to those who initiated other non-glucagon like peptide 1 receptor agonists (GLP-1 RA) based glucose lowering drugs (GLDs).",
               "source_path": "protocolSection.descriptionModule.briefSummary"
             }
           ]
         },
         {
-          "text": "Elle prévoit d’estimer la fréquence des nouveaux diagnostics de cancer du pancréas chez les personnes ayant commencé l’exénatide et de la comparer à celle du groupe comparateur.",
+          "text": "Elle s'appuie sur des données de 8 sources dans 7 pays européens, ce qui permet d'étudier de nombreuses situations de soins.",
           "fact_ids": [
-            "f37",
-            "f38"
+            "f6"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Elle prévoit d’estimer la fréquence des nouveaux diagnostics de cancer du pancréas chez les personnes ayant commencé l’exénatide et de la comparer à celle du groupe comparateur.",
+          "display_text": "Elle s'appuie sur des données de 8 sources dans 7 pays européens, ce qui permet d'étudier de nombreuses situations de soins.",
           "original": [
             {
-              "fact_id": "f37",
-              "quote": "Incidence rate of primary diagnosis of pancreatic cancer among exenatide exposed population",
-              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
-            },
+              "fact_id": "f6",
+              "quote": "The study will use information from 8 data sources in 7 European countries (France, Spain, The United Kingdom, Finland, Denmark, Norway, and Sweden).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Le taux de nouveaux cas et le rapport de risques entre l'exénatide et les autres médicaments sont des objectifs prévus, pas des résultats déjà connus.",
+          "fact_ids": [
+            "f23",
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le taux de nouveaux cas et le rapport de risques entre l'exénatide et les autres médicaments sont des objectifs prévus, pas des résultats déjà connus.",
+          "original": [
             {
-              "fact_id": "f38",
+              "fact_id": "f23",
               "quote": "To estimate the incidence rate (IR) for pancreatic cancer associated with exposure to exenatide, compared with exposure to non-GLP-1 RA based GLDs, among patients with T2DM.",
               "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
-            }
-          ]
-        },
-        {
-          "text": "Elle prévoit aussi d’estimer le rapport des risques de diagnostic de ce cancer au cours du suivi entre les groupes.",
-          "fact_ids": [
-            "f40",
-            "f41"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Elle prévoit aussi d’estimer le rapport des risques de diagnostic de ce cancer au cours du suivi entre les groupes.",
-          "original": [
-            {
-              "fact_id": "f40",
-              "quote": "Hazard ratio of primary diagnosis of pancreatic cancer among exenatide exposed population",
-              "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].measure"
             },
             {
-              "fact_id": "f41",
+              "fact_id": "f25",
               "quote": "To estimate the hazard ratio (HR) for pancreatic cancer associated with exposure to exenatide, compared with exposure to non-GLP-1 RA based GLDs, among patients with T2DM",
               "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].description"
             }
@@ -941,34 +1257,29 @@
       ],
       "original": [
         {
-          "fact_id": "f17",
+          "fact_id": "f2",
           "quote": "EXCEED is a non-interventional post-authorisation safety study aiming to assess the risk of developing pancreatic cancer among type 2 diabetes mellitus (T2DM) patients who initiated exenatide compared to those who initiated other non-glucagon like peptide 1 receptor agonists (GLP-1 RA) based glucose lowering drugs (GLDs).",
           "source_path": "protocolSection.descriptionModule.briefSummary"
         },
         {
-          "fact_id": "f18",
-          "quote": "EXCEED is a non-interventional post-authorisation safety study aiming to assess the risk of developing pancreatic cancer among type 2 diabetes mellitus (T2DM) patients who initiated exenatide compared to those who initiated other non-glucagon like peptide 1 receptor agonists (GLP-1 RA) based glucose lowering drugs (GLDs).",
+          "fact_id": "f6",
+          "quote": "The study will use information from 8 data sources in 7 European countries (France, Spain, The United Kingdom, Finland, Denmark, Norway, and Sweden).",
           "source_path": "protocolSection.descriptionModule.briefSummary"
         },
         {
-          "fact_id": "f38",
+          "fact_id": "f23",
           "quote": "To estimate the incidence rate (IR) for pancreatic cancer associated with exposure to exenatide, compared with exposure to non-GLP-1 RA based GLDs, among patients with T2DM.",
           "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
         },
         {
-          "fact_id": "f37",
-          "quote": "Incidence rate of primary diagnosis of pancreatic cancer among exenatide exposed population",
-          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
-        },
-        {
-          "fact_id": "f40",
-          "quote": "Hazard ratio of primary diagnosis of pancreatic cancer among exenatide exposed population",
-          "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].measure"
-        },
-        {
-          "fact_id": "f41",
+          "fact_id": "f25",
           "quote": "To estimate the hazard ratio (HR) for pancreatic cancer associated with exposure to exenatide, compared with exposure to non-GLP-1 RA based GLDs, among patients with T2DM",
           "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].description"
+        },
+        {
+          "fact_id": "f1",
+          "quote": "EXCEED",
+          "source_path": "protocolSection.identificationModule.acronym"
         }
       ]
     },
@@ -976,68 +1287,74 @@
       "heading": "Que demander à votre médecin ?",
       "simple": [
         {
-          "text": "Mes antécédents de cancer ou de maladie du pancréas font-ils partie des exclusions ?",
+          "text": "Mon médicament contre le diabète fait-il partie des médicaments comparés dans l'étude ?",
           "fact_ids": [
-            "f55",
-            "f56"
+            "f20",
+            "f22"
           ],
           "kind": "fact",
           "audience": "doctor",
           "status": "validated",
           "reasons": [],
-          "display_text": "Mes antécédents de cancer ou de maladie du pancréas font-ils partie des exclusions ?",
+          "display_text": "Mon médicament contre le diabète fait-il partie des médicaments comparés dans l'étude ?",
           "original": [
             {
-              "fact_id": "f55",
-              "quote": "4. History of any cancer on or prior to index date. The only exception is that nonmelanoma skin cancer does not lead to exclusion.",
+              "fact_id": "f20",
+              "quote": "BYETTA, BYDUREON/BYDUREON BCise",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].otherNames[0]"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "Insulin/analogues (excl. A10AE54, A10A56), Biguanide, Sulfonylurea, Sulfonamide (heterocycl.), combined oral GLD (excl. DPP-4i), Alpha glucose inhib., Thiazolidinedione, SGLT2i, Oth. GLD excl. insulin",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].otherNames[0]"
+            }
+          ]
+        },
+        {
+          "text": "Une ancienne maladie du pancréas ou un ancien cancer empêche-t-il l'utilisation de mes données ?",
+          "fact_ids": [
+            "f35",
+            "f36"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une ancienne maladie du pancréas ou un ancien cancer empêche-t-il l'utilisation de mes données ?",
+          "original": [
+            {
+              "fact_id": "f35",
+              "quote": "History of any cancer on or prior to index date. The only exception is that nonmelanoma skin cancer does not lead to exclusion.",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             },
             {
-              "fact_id": "f56",
-              "quote": "5. History of any acute pancreatitis, other diseases of the pancreas, or disorders of the pancreas on or prior to index date.",
+              "fact_id": "f36",
+              "quote": "History of any acute pancreatitis, other diseases of the pancreas, or disorders of the pancreas on or prior to index date.",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             }
           ]
         },
         {
-          "text": "Mes anciens médicaments contre le diabète correspondent-ils aux critères de l’étude ?",
+          "text": "L'étude demande-t-elle des rendez-vous, ou utilise-t-elle seulement mes ordonnances et remboursements déjà enregistrés ?",
           "fact_ids": [
-            "f47",
-            "f50",
-            "f51",
-            "f57",
-            "f58"
+            "f3",
+            "f7"
           ],
           "kind": "fact",
-          "audience": "doctor",
+          "audience": "centre",
           "status": "validated",
           "reasons": [],
-          "display_text": "Mes anciens médicaments contre le diabète correspondent-ils aux critères de l’étude ?",
+          "display_text": "L'étude demande-t-elle des rendez-vous, ou utilise-t-elle seulement mes ordonnances et remboursements déjà enregistrés ?",
           "original": [
             {
-              "fact_id": "f47",
-              "quote": "1. One incident prescription (or incident dispensed prescription) for exenatide (BYETTA or BYDUREON/ BYDUREON BCise) between the start and 12 months before the end of the study period. This incident prescription must have succeeded a prescription of a GLD of another drug class during the baseline period.",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+              "fact_id": "f3",
+              "quote": "The study will be conducted as a multi-country, long-term, retrospective, observational database study.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
             },
             {
-              "fact_id": "f50",
-              "quote": "The GLD must not be a DPP-4i, a GLP-1 RA, or a combination with either a DPP-4i or a GLP-1 RA.",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            },
-            {
-              "fact_id": "f51",
-              "quote": "3. One incident prescription (or incident dispensed prescription) of a GLD between the start and 12 months before the end of the study period. The GLD must not be a DPP-4i, a GLP-1 RA, or a combination with either a DPP-4i or a GLP-1 RA. This incident prescription must have succeeded a prescription of a GLD of another drug class during the baseline period.",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            },
-            {
-              "fact_id": "f57",
-              "quote": "6. One or more prescriptions (or dispensed prescriptions) of a GLP-1 RA (incretin mimetics) other than exenatide on or prior to index date.",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            },
-            {
-              "fact_id": "f58",
-              "quote": "7. One or more prescriptions (or dispensed prescriptions) of DPP-4i (incretin mimetics) on or prior to the index date.",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+              "fact_id": "f7",
+              "quote": "Exposure to exenatide and non-GLP-1 RA based GLDs will be ascertained from recordings of prescriptions or insurance claims registrations as available in the different data sources.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
             }
           ]
         },
@@ -1045,213 +1362,203 @@
           "text": "Quelles autres possibilités puis-je envisager avec mon médecin ?",
           "fact_ids": [],
           "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quelles autres possibilités puis-je envisager avec mon médecin ?",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Mon traitement actuel ou passé contre le diabète, par exemple Byetta, Bydureon ou l'insuline, entre-t-il dans l'un des groupes étudiés ?",
+          "fact_ids": [
+            "f20",
+            "f22"
+          ],
+          "kind": "fact",
           "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mon traitement actuel ou passé contre le diabète, par exemple Byetta, Bydureon ou l'insuline, entre-t-il dans l'un des groupes étudiés ?",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "BYETTA, BYDUREON/BYDUREON BCise",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].otherNames[0]"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "Insulin/analogues (excl. A10AE54, A10A56), Biguanide, Sulfonylurea, Sulfonamide (heterocycl.), combined oral GLD (excl. DPP-4i), Alpha glucose inhib., Thiazolidinedione, SGLT2i, Oth. GLD excl. insulin",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].otherNames[0]"
+            }
+          ]
+        },
+        {
+          "text": "Mes antécédents, comme une pancréatite aiguë, un cancer ou un diabète apparu pendant une grossesse, entraîneraient-ils l'exclusion de mes données ?",
+          "fact_ids": [
+            "f33",
+            "f35",
+            "f36"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mes antécédents, comme une pancréatite aiguë, un cancer ou un diabète apparu pendant une grossesse, entraîneraient-ils l'exclusion de mes données ?",
+          "original": [
+            {
+              "fact_id": "f33",
+              "quote": "A diagnosis of gestational diabetes during the baseline period or on index date.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "History of any cancer on or prior to index date. The only exception is that nonmelanoma skin cancer does not lead to exclusion.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f36",
+              "quote": "History of any acute pancreatitis, other diseases of the pancreas, or disorders of the pancreas on or prior to index date.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "La prise passée d'un inhibiteur de la DPP-4 ou d'un autre médicament de la famille GLP-1 compte-t-elle dans mon cas ?",
+          "fact_ids": [
+            "f37",
+            "f38"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La prise passée d'un inhibiteur de la DPP-4 ou d'un autre médicament de la famille GLP-1 compte-t-elle dans mon cas ?",
+          "original": [
+            {
+              "fact_id": "f37",
+              "quote": "One or more prescriptions (or dispensed prescriptions) of a GLP-1 RA (incretin mimetics) other than exenatide on or prior to index date.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f38",
+              "quote": "One or more prescriptions (or dispensed prescriptions) of DPP-4i (incretin mimetics) on or prior to the index date.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "L'étude se fait-elle uniquement à partir des prescriptions et remboursements déjà enregistrés, sans visite sur place ?",
+          "fact_ids": [
+            "f3",
+            "f7",
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude se fait-elle uniquement à partir des prescriptions et remboursements déjà enregistrés, sans visite sur place ?",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "The study will be conducted as a multi-country, long-term, retrospective, observational database study.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f7",
+              "quote": "Exposure to exenatide and non-GLP-1 RA based GLDs will be ascertained from recordings of prescriptions or insurance claims registrations as available in the different data sources.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f11",
+              "quote": "RETROSPECTIVE",
+              "source_path": "protocolSection.designModule.designInfo.timePerspective"
+            }
+          ]
+        },
+        {
+          "text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
+          "original": []
+        },
+        {
+          "text": "Quelles autres possibilités puis-je envisager avec mon médecin ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
           "status": "validated",
           "reasons": [],
           "display_text": "Quelles autres possibilités puis-je envisager avec mon médecin ?",
           "original": []
         },
         {
-          "text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
+          "text": "Discutez de toute décision avec votre médecin.",
           "fact_ids": [],
           "kind": "guidance",
-          "audience": "centre",
+          "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
-          "original": []
-        }
-      ],
-      "detailed": [
-        {
-          "text": "La date de mon diagnostic de diabète de type 2 et celle du début de mon traitement correspondent-elles à la période étudiée, de 2006 à 2023 ?",
-          "fact_ids": [
-            "f24",
-            "f45"
-          ],
-          "kind": "fact",
-          "audience": "doctor",
-          "status": "validated",
-          "reasons": [],
-          "display_text": "La date de mon diagnostic de diabète de type 2 et celle du début de mon traitement correspondent-elles à la période étudiée, de 2006 à 2023 ?",
-          "original": [
-            {
-              "fact_id": "f24",
-              "quote": "Patients with T2DM, aged 18 years or older, who initiated treatment with exenatide or non-GLP-1 RA based GLDs during the study period, 2006 to 2023, will be included.",
-              "source_path": "protocolSection.descriptionModule.briefSummary"
-            },
-            {
-              "fact_id": "f45",
-              "quote": "3. A diagnosis of T2DM on index date or prior to index date",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            }
-          ]
-        },
-        {
-          "text": "Mes antécédents de cancer, de pancréatite aiguë ou d’une autre maladie du pancréas correspondent-ils à un critère d’exclusion ?",
-          "fact_ids": [
-            "f55",
-            "f56"
-          ],
-          "kind": "fact",
-          "audience": "doctor",
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Mes antécédents de cancer, de pancréatite aiguë ou d’une autre maladie du pancréas correspondent-ils à un critère d’exclusion ?",
-          "original": [
-            {
-              "fact_id": "f55",
-              "quote": "4. History of any cancer on or prior to index date. The only exception is that nonmelanoma skin cancer does not lead to exclusion.",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            },
-            {
-              "fact_id": "f56",
-              "quote": "5. History of any acute pancreatitis, other diseases of the pancreas, or disorders of the pancreas on or prior to index date.",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            }
-          ]
-        },
-        {
-          "text": "L’historique de mes prescriptions, notamment d’exénatide, d’autres agonistes du GLP-1 ou d’inhibiteurs de la DPP-4, correspond-il aux critères des groupes étudiés ?",
-          "fact_ids": [
-            "f35",
-            "f46",
-            "f50",
-            "f57",
-            "f58"
-          ],
-          "kind": "fact",
-          "audience": "doctor",
-          "status": "validated",
-          "reasons": [],
-          "display_text": "L’historique de mes prescriptions, notamment d’exénatide, d’autres agonistes du GLP-1 ou d’inhibiteurs de la DPP-4, correspond-il aux critères des groupes étudiés ?",
-          "original": [
-            {
-              "fact_id": "f35",
-              "quote": "Initiators of non-GLP-1 RA based GLDs with no use of exenatide before or during the study period.",
-              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
-            },
-            {
-              "fact_id": "f46",
-              "quote": "1. One incident prescription (or incident dispensed prescription) for exenatide (BYETTA or BYDUREON/ BYDUREON BCise) between the start and 12 months before the end of the study period.",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            },
-            {
-              "fact_id": "f50",
-              "quote": "The GLD must not be a DPP-4i, a GLP-1 RA, or a combination with either a DPP-4i or a GLP-1 RA.",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            },
-            {
-              "fact_id": "f57",
-              "quote": "6. One or more prescriptions (or dispensed prescriptions) of a GLP-1 RA (incretin mimetics) other than exenatide on or prior to index date.",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            },
-            {
-              "fact_id": "f58",
-              "quote": "7. One or more prescriptions (or dispensed prescriptions) of DPP-4i (incretin mimetics) on or prior to the index date.",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            }
-          ]
-        },
-        {
-          "text": "Les données nécessaires sur mes prescriptions, mes diagnostics et mes antécédents sont-elles disponibles pour les 12 mois précédant la date de référence ?",
-          "fact_ids": [
-            "f44"
-          ],
-          "kind": "fact",
-          "audience": "centre",
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Les données nécessaires sur mes prescriptions, mes diagnostics et mes antécédents sont-elles disponibles pour les 12 mois précédant la date de référence ?",
-          "original": [
-            {
-              "fact_id": "f44",
-              "quote": "2. Individual level data on prescriptions, diagnoses and medical history is available for a minimum of 12 months prior to the index date",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            }
-          ]
-        },
-        {
-          "text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
-          "fact_ids": [],
-          "kind": "guidance",
-          "audience": "centre",
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
-          "original": []
-        },
-        {
-          "text": "Demandez à l'équipe de recherche les informations qui manquent.",
-          "fact_ids": [],
-          "kind": "guidance",
-          "audience": "centre",
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Demandez à l'équipe de recherche les informations qui manquent.",
+          "display_text": "Discutez de toute décision avec votre médecin.",
           "original": []
         }
       ],
       "original": [
         {
-          "fact_id": "f55",
-          "quote": "4. History of any cancer on or prior to index date. The only exception is that nonmelanoma skin cancer does not lead to exclusion.",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+          "fact_id": "f20",
+          "quote": "BYETTA, BYDUREON/BYDUREON BCise",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].otherNames[0]"
         },
         {
-          "fact_id": "f56",
-          "quote": "5. History of any acute pancreatitis, other diseases of the pancreas, or disorders of the pancreas on or prior to index date.",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f47",
-          "quote": "1. One incident prescription (or incident dispensed prescription) for exenatide (BYETTA or BYDUREON/ BYDUREON BCise) between the start and 12 months before the end of the study period. This incident prescription must have succeeded a prescription of a GLD of another drug class during the baseline period.",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f50",
-          "quote": "The GLD must not be a DPP-4i, a GLP-1 RA, or a combination with either a DPP-4i or a GLP-1 RA.",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f51",
-          "quote": "3. One incident prescription (or incident dispensed prescription) of a GLD between the start and 12 months before the end of the study period. The GLD must not be a DPP-4i, a GLP-1 RA, or a combination with either a DPP-4i or a GLP-1 RA. This incident prescription must have succeeded a prescription of a GLD of another drug class during the baseline period.",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f57",
-          "quote": "6. One or more prescriptions (or dispensed prescriptions) of a GLP-1 RA (incretin mimetics) other than exenatide on or prior to index date.",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f58",
-          "quote": "7. One or more prescriptions (or dispensed prescriptions) of DPP-4i (incretin mimetics) on or prior to the index date.",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f24",
-          "quote": "Patients with T2DM, aged 18 years or older, who initiated treatment with exenatide or non-GLP-1 RA based GLDs during the study period, 2006 to 2023, will be included.",
-          "source_path": "protocolSection.descriptionModule.briefSummary"
-        },
-        {
-          "fact_id": "f45",
-          "quote": "3. A diagnosis of T2DM on index date or prior to index date",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+          "fact_id": "f22",
+          "quote": "Insulin/analogues (excl. A10AE54, A10A56), Biguanide, Sulfonylurea, Sulfonamide (heterocycl.), combined oral GLD (excl. DPP-4i), Alpha glucose inhib., Thiazolidinedione, SGLT2i, Oth. GLD excl. insulin",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[1].otherNames[0]"
         },
         {
           "fact_id": "f35",
-          "quote": "Initiators of non-GLP-1 RA based GLDs with no use of exenatide before or during the study period.",
-          "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
-        },
-        {
-          "fact_id": "f46",
-          "quote": "1. One incident prescription (or incident dispensed prescription) for exenatide (BYETTA or BYDUREON/ BYDUREON BCise) between the start and 12 months before the end of the study period.",
+          "quote": "History of any cancer on or prior to index date. The only exception is that nonmelanoma skin cancer does not lead to exclusion.",
           "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
         },
         {
-          "fact_id": "f44",
-          "quote": "2. Individual level data on prescriptions, diagnoses and medical history is available for a minimum of 12 months prior to the index date",
+          "fact_id": "f36",
+          "quote": "History of any acute pancreatitis, other diseases of the pancreas, or disorders of the pancreas on or prior to index date.",
           "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f3",
+          "quote": "The study will be conducted as a multi-country, long-term, retrospective, observational database study.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f7",
+          "quote": "Exposure to exenatide and non-GLP-1 RA based GLDs will be ascertained from recordings of prescriptions or insurance claims registrations as available in the different data sources.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f33",
+          "quote": "A diagnosis of gestational diabetes during the baseline period or on index date.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f37",
+          "quote": "One or more prescriptions (or dispensed prescriptions) of a GLP-1 RA (incretin mimetics) other than exenatide on or prior to index date.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f38",
+          "quote": "One or more prescriptions (or dispensed prescriptions) of DPP-4i (incretin mimetics) on or prior to the index date.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f11",
+          "quote": "RETROSPECTIVE",
+          "source_path": "protocolSection.designModule.designInfo.timePerspective"
         }
       ]
     },
@@ -1259,326 +1566,308 @@
       "heading": "Où ?",
       "simple": [
         {
-          "text": "Les données proviennent de 7 pays : France, Espagne, Royaume-Uni, Finlande, Danemark, Norvège et Suède.",
+          "text": "Les données viennent de 8 sources dans 7 pays européens : France, Espagne, Royaume-Uni, Finlande, Danemark, Norvège et Suède.",
           "fact_ids": [
-            "f23"
+            "f6"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Les données proviennent de 7 pays : France, Espagne, Royaume-Uni, Finlande, Danemark, Norvège et Suède.",
+          "display_text": "Les données viennent de 8 sources dans 7 pays européens : France, Espagne, Royaume-Uni, Finlande, Danemark, Norvège et Suède.",
           "original": [
             {
-              "fact_id": "f23",
+              "fact_id": "f6",
               "quote": "The study will use information from 8 data sources in 7 European countries (France, Spain, The United Kingdom, Finland, Denmark, Norway, and Sweden).",
               "source_path": "protocolSection.descriptionModule.briefSummary"
             }
           ]
         },
         {
-          "text": "Un centre de l’étude se trouve à Paris, en France.",
+          "text": "Les villes concernées sont Paris, Barcelone, Londres, Édimbourg, Copenhague, Helsinki, Bergen et Vänersborg.",
           "fact_ids": [
-            "f70",
-            "f71"
+            "f42",
+            "f43",
+            "f44",
+            "f45",
+            "f46",
+            "f47",
+            "f48",
+            "f49"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Un centre de l’étude se trouve à Paris, en France.",
+          "display_text": "Les villes concernées sont Paris, Barcelone, Londres, Édimbourg, Copenhague, Helsinki, Bergen et Vänersborg.",
           "original": [
             {
-              "fact_id": "f70",
+              "fact_id": "f42",
+              "quote": "Copenhagen",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+            },
+            {
+              "fact_id": "f43",
+              "quote": "Helsinki",
+              "source_path": "protocolSection.contactsLocationsModule.locations[1].city"
+            },
+            {
+              "fact_id": "f44",
               "quote": "Paris",
               "source_path": "protocolSection.contactsLocationsModule.locations[2].city"
             },
             {
-              "fact_id": "f71",
-              "quote": "France",
-              "source_path": "protocolSection.contactsLocationsModule.locations[2].country"
+              "fact_id": "f45",
+              "quote": "Bergen",
+              "source_path": "protocolSection.contactsLocationsModule.locations[3].city"
+            },
+            {
+              "fact_id": "f46",
+              "quote": "Barcelona",
+              "source_path": "protocolSection.contactsLocationsModule.locations[4].city"
+            },
+            {
+              "fact_id": "f47",
+              "quote": "Vänersborg",
+              "source_path": "protocolSection.contactsLocationsModule.locations[5].city"
+            },
+            {
+              "fact_id": "f48",
+              "quote": "Edinburgh",
+              "source_path": "protocolSection.contactsLocationsModule.locations[6].city"
+            },
+            {
+              "fact_id": "f49",
+              "quote": "London",
+              "source_path": "protocolSection.contactsLocationsModule.locations[7].city"
             }
           ]
         },
         {
-          "text": "L’étude recrute.",
+          "text": "L'étude a commencé le 30 septembre 2024.",
           "fact_ids": [
-            "f3"
+            "f13"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "L’étude recrute.",
+          "display_text": "L'étude a commencé le 30 septembre 2024.",
           "original": [
             {
-              "fact_id": "f3",
-              "quote": "RECRUITING",
-              "source_path": "protocolSection.statusModule.overallStatus"
+              "fact_id": "f13",
+              "quote": "2024-09-30",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "Sa fin était prévue en octobre 2026.",
+          "fact_ids": [
+            "f14",
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sa fin était prévue en octobre 2026.",
+          "original": [
+            {
+              "fact_id": "f14",
+              "quote": "2026-10-01",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "2026-10-01",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
             }
           ]
         }
       ],
       "detailed": [
         {
-          "text": "L’étude utilise 8 sources de données réparties dans 7 pays européens.",
+          "text": "L'étude utilise des informations provenant de 8 sources de données dans 7 pays européens : France, Espagne, Royaume-Uni, Finlande, Danemark, Norvège et Suède.",
           "fact_ids": [
-            "f23"
+            "f6"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "L’étude utilise 8 sources de données réparties dans 7 pays européens.",
+          "display_text": "L'étude utilise des informations provenant de 8 sources de données dans 7 pays européens : France, Espagne, Royaume-Uni, Finlande, Danemark, Norvège et Suède.",
           "original": [
             {
-              "fact_id": "f23",
+              "fact_id": "f6",
               "quote": "The study will use information from 8 data sources in 7 European countries (France, Spain, The United Kingdom, Finland, Denmark, Norway, and Sweden).",
               "source_path": "protocolSection.descriptionModule.briefSummary"
             }
           ]
         },
         {
-          "text": "Des centres se trouvent à Paris en France et à Barcelone en Espagne.",
+          "text": "Des sites se trouvent à Paris en France, à Barcelone en Espagne, ainsi qu'à Londres et à Édimbourg au Royaume-Uni.",
           "fact_ids": [
-            "f70",
-            "f71",
-            "f76",
-            "f77"
+            "f44",
+            "f46",
+            "f48",
+            "f49"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Des centres se trouvent à Paris en France et à Barcelone en Espagne.",
+          "display_text": "Des sites se trouvent à Paris en France, à Barcelone en Espagne, ainsi qu'à Londres et à Édimbourg au Royaume-Uni.",
           "original": [
             {
-              "fact_id": "f70",
+              "fact_id": "f44",
               "quote": "Paris",
               "source_path": "protocolSection.contactsLocationsModule.locations[2].city"
             },
             {
-              "fact_id": "f71",
-              "quote": "France",
-              "source_path": "protocolSection.contactsLocationsModule.locations[2].country"
-            },
-            {
-              "fact_id": "f76",
+              "fact_id": "f46",
               "quote": "Barcelona",
               "source_path": "protocolSection.contactsLocationsModule.locations[4].city"
             },
             {
-              "fact_id": "f77",
-              "quote": "Spain",
-              "source_path": "protocolSection.contactsLocationsModule.locations[4].country"
-            }
-          ]
-        },
-        {
-          "text": "D’autres centres se trouvent à Copenhague au Danemark, Helsinki en Finlande, Bergen en Norvège et Vänersborg en Suède.",
-          "fact_ids": [
-            "f64",
-            "f65",
-            "f67",
-            "f68",
-            "f73",
-            "f74",
-            "f79",
-            "f80"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "D’autres centres se trouvent à Copenhague au Danemark, Helsinki en Finlande, Bergen en Norvège et Vänersborg en Suède.",
-          "original": [
-            {
-              "fact_id": "f64",
-              "quote": "Copenhagen",
-              "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
-            },
-            {
-              "fact_id": "f65",
-              "quote": "Denmark",
-              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
-            },
-            {
-              "fact_id": "f67",
-              "quote": "Helsinki",
-              "source_path": "protocolSection.contactsLocationsModule.locations[1].city"
-            },
-            {
-              "fact_id": "f68",
-              "quote": "Finland",
-              "source_path": "protocolSection.contactsLocationsModule.locations[1].country"
-            },
-            {
-              "fact_id": "f73",
-              "quote": "Bergen",
-              "source_path": "protocolSection.contactsLocationsModule.locations[3].city"
-            },
-            {
-              "fact_id": "f74",
-              "quote": "Norway",
-              "source_path": "protocolSection.contactsLocationsModule.locations[3].country"
-            },
-            {
-              "fact_id": "f79",
-              "quote": "Vänersborg",
-              "source_path": "protocolSection.contactsLocationsModule.locations[5].city"
-            },
-            {
-              "fact_id": "f80",
-              "quote": "Sweden",
-              "source_path": "protocolSection.contactsLocationsModule.locations[5].country"
-            }
-          ]
-        },
-        {
-          "text": "Au Royaume-Uni, des centres se trouvent à Édimbourg et à Londres.",
-          "fact_ids": [
-            "f82",
-            "f83",
-            "f85",
-            "f86"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Au Royaume-Uni, des centres se trouvent à Édimbourg et à Londres.",
-          "original": [
-            {
-              "fact_id": "f82",
+              "fact_id": "f48",
               "quote": "Edinburgh",
               "source_path": "protocolSection.contactsLocationsModule.locations[6].city"
             },
             {
-              "fact_id": "f83",
-              "quote": "United Kingdom",
-              "source_path": "protocolSection.contactsLocationsModule.locations[6].country"
-            },
-            {
-              "fact_id": "f85",
+              "fact_id": "f49",
               "quote": "London",
               "source_path": "protocolSection.contactsLocationsModule.locations[7].city"
-            },
-            {
-              "fact_id": "f86",
-              "quote": "United Kingdom",
-              "source_path": "protocolSection.contactsLocationsModule.locations[7].country"
             }
           ]
         },
         {
-          "text": "L’étude recrute.",
+          "text": "D'autres sites se trouvent à Copenhague au Danemark, à Helsinki en Finlande, à Bergen en Norvège et à Vänersborg en Suède.",
           "fact_ids": [
-            "f3"
+            "f42",
+            "f43",
+            "f45",
+            "f47"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "L’étude recrute.",
+          "display_text": "D'autres sites se trouvent à Copenhague au Danemark, à Helsinki en Finlande, à Bergen en Norvège et à Vänersborg en Suède.",
           "original": [
             {
-              "fact_id": "f3",
-              "quote": "RECRUITING",
-              "source_path": "protocolSection.statusModule.overallStatus"
+              "fact_id": "f42",
+              "quote": "Copenhagen",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+            },
+            {
+              "fact_id": "f43",
+              "quote": "Helsinki",
+              "source_path": "protocolSection.contactsLocationsModule.locations[1].city"
+            },
+            {
+              "fact_id": "f45",
+              "quote": "Bergen",
+              "source_path": "protocolSection.contactsLocationsModule.locations[3].city"
+            },
+            {
+              "fact_id": "f47",
+              "quote": "Vänersborg",
+              "source_path": "protocolSection.contactsLocationsModule.locations[5].city"
+            }
+          ]
+        },
+        {
+          "text": "L'étude a commencé en septembre 2024, et sa fin, comme celle de son analyse principale, était prévue en octobre 2026.",
+          "fact_ids": [
+            "f13",
+            "f14",
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude a commencé en septembre 2024, et sa fin, comme celle de son analyse principale, était prévue en octobre 2026.",
+          "original": [
+            {
+              "fact_id": "f13",
+              "quote": "2024-09-30",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            },
+            {
+              "fact_id": "f14",
+              "quote": "2026-10-01",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "2026-10-01",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
             }
           ]
         }
       ],
       "original": [
         {
-          "fact_id": "f23",
+          "fact_id": "f6",
           "quote": "The study will use information from 8 data sources in 7 European countries (France, Spain, The United Kingdom, Finland, Denmark, Norway, and Sweden).",
           "source_path": "protocolSection.descriptionModule.briefSummary"
         },
         {
-          "fact_id": "f70",
-          "quote": "Paris",
-          "source_path": "protocolSection.contactsLocationsModule.locations[2].city"
-        },
-        {
-          "fact_id": "f71",
-          "quote": "France",
-          "source_path": "protocolSection.contactsLocationsModule.locations[2].country"
-        },
-        {
-          "fact_id": "f3",
-          "quote": "RECRUITING",
-          "source_path": "protocolSection.statusModule.overallStatus"
-        },
-        {
-          "fact_id": "f76",
-          "quote": "Barcelona",
-          "source_path": "protocolSection.contactsLocationsModule.locations[4].city"
-        },
-        {
-          "fact_id": "f77",
-          "quote": "Spain",
-          "source_path": "protocolSection.contactsLocationsModule.locations[4].country"
-        },
-        {
-          "fact_id": "f64",
+          "fact_id": "f42",
           "quote": "Copenhagen",
           "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
         },
         {
-          "fact_id": "f65",
-          "quote": "Denmark",
-          "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
-        },
-        {
-          "fact_id": "f67",
+          "fact_id": "f43",
           "quote": "Helsinki",
           "source_path": "protocolSection.contactsLocationsModule.locations[1].city"
         },
         {
-          "fact_id": "f68",
-          "quote": "Finland",
-          "source_path": "protocolSection.contactsLocationsModule.locations[1].country"
+          "fact_id": "f44",
+          "quote": "Paris",
+          "source_path": "protocolSection.contactsLocationsModule.locations[2].city"
         },
         {
-          "fact_id": "f73",
+          "fact_id": "f45",
           "quote": "Bergen",
           "source_path": "protocolSection.contactsLocationsModule.locations[3].city"
         },
         {
-          "fact_id": "f74",
-          "quote": "Norway",
-          "source_path": "protocolSection.contactsLocationsModule.locations[3].country"
+          "fact_id": "f46",
+          "quote": "Barcelona",
+          "source_path": "protocolSection.contactsLocationsModule.locations[4].city"
         },
         {
-          "fact_id": "f79",
+          "fact_id": "f47",
           "quote": "Vänersborg",
           "source_path": "protocolSection.contactsLocationsModule.locations[5].city"
         },
         {
-          "fact_id": "f80",
-          "quote": "Sweden",
-          "source_path": "protocolSection.contactsLocationsModule.locations[5].country"
-        },
-        {
-          "fact_id": "f82",
+          "fact_id": "f48",
           "quote": "Edinburgh",
           "source_path": "protocolSection.contactsLocationsModule.locations[6].city"
         },
         {
-          "fact_id": "f83",
-          "quote": "United Kingdom",
-          "source_path": "protocolSection.contactsLocationsModule.locations[6].country"
-        },
-        {
-          "fact_id": "f85",
+          "fact_id": "f49",
           "quote": "London",
           "source_path": "protocolSection.contactsLocationsModule.locations[7].city"
         },
         {
-          "fact_id": "f86",
-          "quote": "United Kingdom",
-          "source_path": "protocolSection.contactsLocationsModule.locations[7].country"
+          "fact_id": "f13",
+          "quote": "2024-09-30",
+          "source_path": "protocolSection.statusModule.startDateStruct.date"
+        },
+        {
+          "fact_id": "f14",
+          "quote": "2026-10-01",
+          "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "2026-10-01",
+          "source_path": "protocolSection.statusModule.completionDateStruct.date"
         }
       ]
     }
@@ -1589,698 +1878,459 @@
   "registry_url": "https://clinicaltrials.gov/study/NCT05663515",
   "official_title": "A Pan-European Post-Authorisation Safety Study: Risk of Pancreatic Cancer Among Type 2 Diabetes Patients Who Initiated Exenatide as Compared With Those Who Initiated Other Non-Glucagon-Like Peptide 1 Receptor Agonists Based Glucose Lowering Drugs",
   "content_hash": "sha256:da0b93d854a34bb677f643e0c432935108f8e0bb52352a3106e0dbcf84565e82",
-  "version": "explanation-v2",
+  "version": "explanation-v3",
   "label": "Résumé généré par IA — voir l'original",
   "safety_notice": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude. Discutez de toute décision avec votre médecin.",
   "facts": [
     {
       "id": "f1",
       "category": "identification",
-      "statement": "Study acronym: EXCEED.",
-      "value": "EXCEED",
+      "statement": "Acronyme de l'étude : EXCEED",
+      "value": null,
       "quote": "EXCEED",
       "source_path": "protocolSection.identificationModule.acronym"
     },
     {
       "id": "f2",
-      "category": "recruitment_status",
-      "statement": "Status verified in September 2026.",
-      "value": "2026-09",
-      "quote": "2026-09",
-      "source_path": "protocolSection.statusModule.statusVerifiedDate"
+      "category": "purpose",
+      "statement": "Étude post-autorisation de sécurité non interventionnelle évaluant le risque de cancer du pancréas chez les patients DT2 initiant l'exénatide vs autres hypoglycémiants non-GLP-1 RA",
+      "value": null,
+      "quote": "EXCEED is a non-interventional post-authorisation safety study aiming to assess the risk of developing pancreatic cancer among type 2 diabetes mellitus (T2DM) patients who initiated exenatide compared to those who initiated other non-glucagon like peptide 1 receptor agonists (GLP-1 RA) based glucose lowering drugs (GLDs).",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
     },
     {
       "id": "f3",
-      "category": "recruitment_status",
-      "statement": "The study is recruiting.",
-      "value": "RECRUITING",
-      "quote": "RECRUITING",
-      "source_path": "protocolSection.statusModule.overallStatus"
-    },
-    {
-      "id": "f4",
-      "category": "duration",
-      "statement": "Study start date: 30 September 2024.",
-      "value": "2024-09-30",
-      "quote": "2024-09-30",
-      "source_path": "protocolSection.statusModule.startDateStruct.date"
-    },
-    {
-      "id": "f5",
-      "category": "duration",
-      "statement": "The study start date is actual.",
-      "value": "ACTUAL",
-      "quote": "ACTUAL",
-      "source_path": "protocolSection.statusModule.startDateStruct.type"
-    },
-    {
-      "id": "f6",
-      "category": "duration",
-      "statement": "Primary completion date: 1 October 2026.",
-      "value": "2026-10-01",
-      "quote": "2026-10-01",
-      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
-    },
-    {
-      "id": "f7",
-      "category": "duration",
-      "statement": "The primary completion date is estimated.",
-      "value": "ESTIMATED",
-      "quote": "ESTIMATED",
-      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.type"
-    },
-    {
-      "id": "f8",
-      "category": "duration",
-      "statement": "Study completion date: 1 October 2026.",
-      "value": "2026-10-01",
-      "quote": "2026-10-01",
-      "source_path": "protocolSection.statusModule.completionDateStruct.date"
-    },
-    {
-      "id": "f9",
-      "category": "duration",
-      "statement": "The study completion date is estimated.",
-      "value": "ESTIMATED",
-      "quote": "ESTIMATED",
-      "source_path": "protocolSection.statusModule.completionDateStruct.type"
-    },
-    {
-      "id": "f10",
-      "category": "registry_history",
-      "statement": "The study was first submitted on 11 October 2022.",
-      "value": "2022-10-11",
-      "quote": "2022-10-11",
-      "source_path": "protocolSection.statusModule.studyFirstSubmitDate"
-    },
-    {
-      "id": "f11",
-      "category": "registry_history",
-      "statement": "The first submission meeting quality-control criteria was dated 21 December 2022.",
-      "value": "2022-12-21",
-      "quote": "2022-12-21",
-      "source_path": "protocolSection.statusModule.studyFirstSubmitQcDate"
-    },
-    {
-      "id": "f12",
-      "category": "registry_history",
-      "statement": "The study was first posted on 23 December 2022.",
-      "value": "2022-12-23",
-      "quote": "2022-12-23",
-      "source_path": "protocolSection.statusModule.studyFirstPostDateStruct.date"
-    },
-    {
-      "id": "f13",
-      "category": "registry_history",
-      "statement": "The first posting date is actual.",
-      "value": "ACTUAL",
-      "quote": "ACTUAL",
-      "source_path": "protocolSection.statusModule.studyFirstPostDateStruct.type"
-    },
-    {
-      "id": "f14",
-      "category": "registry_history",
-      "statement": "The latest update was submitted on 23 September 2026.",
-      "value": "2026-09-23",
-      "quote": "2026-09-23",
-      "source_path": "protocolSection.statusModule.lastUpdateSubmitDate"
-    },
-    {
-      "id": "f15",
-      "category": "registry_history",
-      "statement": "The latest update was posted on 24 September 2026.",
-      "value": "2026-09-24",
-      "quote": "2026-09-24",
-      "source_path": "protocolSection.statusModule.lastUpdatePostDateStruct.date"
-    },
-    {
-      "id": "f16",
-      "category": "registry_history",
-      "statement": "The latest update posting date is actual.",
-      "value": "ACTUAL",
-      "quote": "ACTUAL",
-      "source_path": "protocolSection.statusModule.lastUpdatePostDateStruct.type"
-    },
-    {
-      "id": "f17",
-      "category": "purpose",
-      "statement": "EXCEED aims to assess pancreatic cancer risk in patients with T2DM initiating exenatide compared with those initiating other non-GLP-1 RA based glucose-lowering drugs.",
-      "value": null,
-      "quote": "EXCEED is a non-interventional post-authorisation safety study aiming to assess the risk of developing pancreatic cancer among type 2 diabetes mellitus (T2DM) patients who initiated exenatide compared to those who initiated other non-glucagon like peptide 1 receptor agonists (GLP-1 RA) based glucose lowering drugs (GLDs).",
-      "source_path": "protocolSection.descriptionModule.briefSummary"
-    },
-    {
-      "id": "f18",
       "category": "design",
-      "statement": "This is a non-interventional post-authorisation safety study.",
-      "value": null,
-      "quote": "EXCEED is a non-interventional post-authorisation safety study aiming to assess the risk of developing pancreatic cancer among type 2 diabetes mellitus (T2DM) patients who initiated exenatide compared to those who initiated other non-glucagon like peptide 1 receptor agonists (GLP-1 RA) based glucose lowering drugs (GLDs).",
-      "source_path": "protocolSection.descriptionModule.briefSummary"
-    },
-    {
-      "id": "f19",
-      "category": "design",
-      "statement": "Data will be collected from secondary sources across seven European countries.",
-      "value": 7,
-      "quote": "Study data will be collected from secondary data sources across 7 European countries.",
-      "source_path": "protocolSection.descriptionModule.briefSummary"
-    },
-    {
-      "id": "f20",
-      "category": "design",
-      "statement": "The study is a multi-country, long-term, retrospective observational database study.",
+      "statement": "Étude de base de données multi-pays, à long terme, rétrospective, observationnelle",
       "value": null,
       "quote": "The study will be conducted as a multi-country, long-term, retrospective, observational database study.",
       "source_path": "protocolSection.descriptionModule.briefSummary"
     },
     {
-      "id": "f21",
+      "id": "f4",
       "category": "design",
-      "statement": "Exenatide initiators will be matched to comparator initiators by propensity score and calendar period of study entry.",
+      "statement": "Appariement des initiateurs d'exénatide aux comparateurs sur score de propension et période calendaire",
       "value": null,
       "quote": "Initiators of exenatide will be matched to initiators of non-GLP-1 RA based GLDs (comparator group) based on propensity score and calendar period of study entry.",
       "source_path": "protocolSection.descriptionModule.briefSummary"
     },
     {
-      "id": "f22",
+      "id": "f5",
       "category": "design",
-      "statement": "Pancreatic cancer analyses will use an intention-to-treat approach in the matched population.",
+      "statement": "Analyses en intention de traiter dans la population appariée",
       "value": null,
       "quote": "All analyses for pancreatic cancer will be conducted in the matched study population using an \"intention-to-treat\" approach.",
       "source_path": "protocolSection.descriptionModule.briefSummary"
     },
     {
-      "id": "f23",
-      "category": "locations",
-      "statement": "Eight data sources cover France, Spain, the United Kingdom, Finland, Denmark, Norway and Sweden.",
+      "id": "f6",
+      "category": "design",
+      "statement": "8 sources de données dans 7 pays européens",
       "value": 8,
       "quote": "The study will use information from 8 data sources in 7 European countries (France, Spain, The United Kingdom, Finland, Denmark, Norway, and Sweden).",
       "source_path": "protocolSection.descriptionModule.briefSummary"
     },
     {
-      "id": "f24",
-      "category": "population",
-      "statement": "The population comprises patients with T2DM aged at least 18 years who initiated exenatide or non-GLP-1 RA based GLDs during 2006–2023.",
-      "value": "2006–2023",
-      "quote": "Patients with T2DM, aged 18 years or older, who initiated treatment with exenatide or non-GLP-1 RA based GLDs during the study period, 2006 to 2023, will be included.",
-      "source_path": "protocolSection.descriptionModule.briefSummary"
-    },
-    {
-      "id": "f25",
+      "id": "f7",
       "category": "design",
-      "statement": "Exposure will be ascertained from prescription records or insurance claims registrations, depending on source availability.",
+      "statement": "Exposition déterminée à partir des prescriptions ou remboursements d'assurance",
       "value": null,
       "quote": "Exposure to exenatide and non-GLP-1 RA based GLDs will be ascertained from recordings of prescriptions or insurance claims registrations as available in the different data sources.",
       "source_path": "protocolSection.descriptionModule.briefSummary"
     },
     {
-      "id": "f26",
-      "category": "outcome_definition",
-      "statement": "Pancreatic cancer is defined as a primary diagnosis during follow-up.",
+      "id": "f8",
+      "category": "outcome",
+      "statement": "Critère cancer du pancréas défini comme diagnostic principal pendant le suivi",
       "value": null,
       "quote": "The outcome of pancreatic cancer will be defined as a primary diagnosis of pancreatic cancer during follow-up",
       "source_path": "protocolSection.descriptionModule.briefSummary"
     },
     {
-      "id": "f27",
-      "category": "condition",
-      "statement": "The condition studied is pancreatic cancer.",
-      "value": "Pancreatic Cancer",
-      "quote": "Pancreatic Cancer",
-      "source_path": "protocolSection.conditionsModule.conditions[0]"
-    },
-    {
-      "id": "f28",
+      "id": "f9",
       "category": "design",
-      "statement": "Study type: observational.",
-      "value": "OBSERVATIONAL",
+      "statement": "Type d'étude observationnelle",
+      "value": null,
       "quote": "OBSERVATIONAL",
       "source_path": "protocolSection.designModule.studyType"
     },
     {
-      "id": "f29",
+      "id": "f10",
       "category": "design",
-      "statement": "Observational model: cohort.",
-      "value": "COHORT",
+      "statement": "Modèle observationnel : cohorte",
+      "value": null,
       "quote": "COHORT",
       "source_path": "protocolSection.designModule.designInfo.observationalModel"
     },
     {
-      "id": "f30",
+      "id": "f11",
       "category": "design",
-      "statement": "Time perspective: retrospective.",
-      "value": "RETROSPECTIVE",
+      "statement": "Perspective temporelle rétrospective",
+      "value": null,
       "quote": "RETROSPECTIVE",
       "source_path": "protocolSection.designModule.designInfo.timePerspective"
     },
     {
-      "id": "f31",
+      "id": "f12",
+      "category": "status",
+      "statement": "Statut global : en recrutement",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.statusModule.overallStatus"
+    },
+    {
+      "id": "f13",
+      "category": "dates",
+      "statement": "Date de début effective : 2024-09-30",
+      "value": "2024-09-30",
+      "quote": "2024-09-30",
+      "source_path": "protocolSection.statusModule.startDateStruct.date"
+    },
+    {
+      "id": "f14",
+      "category": "dates",
+      "statement": "Date de fin primaire estimée : 2026-10-01",
+      "value": "2026-10-01",
+      "quote": "2026-10-01",
+      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+    },
+    {
+      "id": "f15",
+      "category": "dates",
+      "statement": "Date de fin d'étude estimée : 2026-10-01",
+      "value": "2026-10-01",
+      "quote": "2026-10-01",
+      "source_path": "protocolSection.statusModule.completionDateStruct.date"
+    },
+    {
+      "id": "f16",
+      "category": "population",
+      "statement": "Pathologie étudiée : cancer du pancréas",
+      "value": null,
+      "quote": "Pancreatic Cancer",
+      "source_path": "protocolSection.conditionsModule.conditions[0]"
+    },
+    {
+      "id": "f17",
       "category": "intervention",
-      "statement": "The exenatide arm includes patients with T2DM aged at least 18 years initiating exenatide during 2006–2023.",
+      "statement": "Bras exénatide : patients DT2 ≥18 ans initiant l'exénatide entre 2006 et 2023",
       "value": null,
       "quote": "Patients with T2DM, aged 18 years or older, who initiated treatment with exenatide during the study period, 2006 to 2023",
       "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
     },
     {
-      "id": "f32",
+      "id": "f18",
       "category": "comparator",
-      "statement": "The comparator arm includes patients with T2DM aged at least 18 years initiating non-GLP-1 RA based glucose-lowering drugs during 2006–2023.",
+      "statement": "Bras comparateur : patients DT2 ≥18 ans initiant un hypoglycémiant non-GLP-1 RA entre 2006 et 2023",
       "value": null,
       "quote": "Patients with T2DM, aged 18 years or older, who initiated treatment with non-GLP-1 RA based glucose lowering drugs during the study period, 2006 to 2023",
       "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
     },
     {
-      "id": "f33",
+      "id": "f19",
       "category": "intervention",
-      "statement": "Exenatide initiators are identified using ATC codes and assigned hierarchically to the exenatide group regardless of previous non-GLP-1 RA based GLD use.",
+      "statement": "Initiateurs d'exénatide identifiés par codes ATC, inclus de façon hiérarchique quel que soit l'usage antérieur de non-GLP-1 RA",
       "value": null,
       "quote": "All patients initiating exenatide during the study period will be identified by ATC codes and be included in the exenatide group in a hierarchical manner, regardless of previous use of non-GLP-1 RA based glucose lowering drugs.",
       "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
     },
     {
-      "id": "f34",
+      "id": "f20",
       "category": "intervention",
-      "statement": "Exenatide names listed: BYETTA and BYDUREON/BYDUREON BCise.",
-      "value": "BYETTA, BYDUREON/BYDUREON BCise",
+      "statement": "Noms commerciaux de l'exénatide : BYETTA, BYDUREON/BYDUREON BCise",
+      "value": null,
       "quote": "BYETTA, BYDUREON/BYDUREON BCise",
       "source_path": "protocolSection.armsInterventionsModule.interventions[0].otherNames[0]"
     },
     {
-      "id": "f35",
+      "id": "f21",
       "category": "comparator",
-      "statement": "Comparator initiators must have no exenatide use before or during the study period.",
+      "statement": "Comparateur : initiateurs de non-GLP-1 RA sans usage d'exénatide avant ou pendant la période d'étude",
       "value": null,
       "quote": "Initiators of non-GLP-1 RA based GLDs with no use of exenatide before or during the study period.",
       "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
     },
     {
-      "id": "f36",
+      "id": "f22",
       "category": "comparator",
-      "statement": "Listed comparator drugs include insulin/analogues with specified exclusions, biguanide, sulfonylurea, heterocyclic sulfonamide, combined oral GLDs excluding DPP-4i, alpha glucose inhibitors, thiazolidinedione, SGLT2i and other non-insulin GLDs.",
+      "statement": "Classes du comparateur : insuline/analogues, biguanide, sulfonylurée, thiazolidinedione, iSGLT2, etc.",
       "value": null,
       "quote": "Insulin/analogues (excl. A10AE54, A10A56), Biguanide, Sulfonylurea, Sulfonamide (heterocycl.), combined oral GLD (excl. DPP-4i), Alpha glucose inhib., Thiazolidinedione, SGLT2i, Oth. GLD excl. insulin",
       "source_path": "protocolSection.armsInterventionsModule.interventions[1].otherNames[0]"
     },
     {
-      "id": "f37",
-      "category": "planned_primary_outcome",
-      "statement": "A primary outcome is the incidence rate of primary pancreatic cancer diagnosis in the exenatide-exposed population.",
-      "value": null,
-      "quote": "Incidence rate of primary diagnosis of pancreatic cancer among exenatide exposed population",
-      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
-    },
-    {
-      "id": "f38",
-      "category": "planned_primary_outcome",
-      "statement": "The study plans to estimate pancreatic cancer incidence associated with exenatide versus non-GLP-1 RA based GLDs in patients with T2DM.",
+      "id": "f23",
+      "category": "outcome",
+      "statement": "Critère principal 1 : taux d'incidence du cancer du pancréas, exénatide vs non-GLP-1 RA",
       "value": null,
       "quote": "To estimate the incidence rate (IR) for pancreatic cancer associated with exposure to exenatide, compared with exposure to non-GLP-1 RA based GLDs, among patients with T2DM.",
       "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
     },
     {
-      "id": "f39",
-      "category": "follow_up",
-      "statement": "For the incidence-rate outcome, follow-up extends from the index date to study completion, averaging 1.5 years or less.",
-      "value": "≤1.5 years",
+      "id": "f24",
+      "category": "outcome",
+      "statement": "Suivi de la date index à la fin d'étude, en moyenne 1,5 an ou moins",
+      "value": "1.5 years",
       "quote": "Follow-up starts from the index date to the study completion, an average of 1.5 years or less",
       "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
     },
     {
-      "id": "f40",
-      "category": "planned_primary_outcome",
-      "statement": "A primary outcome is the hazard ratio of primary pancreatic cancer diagnosis in the exenatide-exposed population.",
-      "value": null,
-      "quote": "Hazard ratio of primary diagnosis of pancreatic cancer among exenatide exposed population",
-      "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].measure"
-    },
-    {
-      "id": "f41",
-      "category": "planned_primary_outcome",
-      "statement": "The study plans to estimate the pancreatic cancer hazard ratio for exenatide versus non-GLP-1 RA based GLDs in patients with T2DM.",
+      "id": "f25",
+      "category": "outcome",
+      "statement": "Critère principal 2 : hazard ratio du cancer du pancréas, exénatide vs non-GLP-1 RA",
       "value": null,
       "quote": "To estimate the hazard ratio (HR) for pancreatic cancer associated with exposure to exenatide, compared with exposure to non-GLP-1 RA based GLDs, among patients with T2DM",
       "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].description"
     },
     {
-      "id": "f42",
-      "category": "follow_up",
-      "statement": "For the hazard-ratio outcome, follow-up extends from the index date to study completion, averaging 1.5 years or less.",
-      "value": "≤1.5 years",
-      "quote": "Follow-up starts from thr index date to the study completion, an average of 1.5 years or less",
-      "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].timeFrame"
-    },
-    {
-      "id": "f43",
+      "id": "f26",
       "category": "inclusion",
-      "statement": "Both exposure groups require age at least 18 years at the index date.",
-      "value": "≥18 years",
-      "quote": "1. Aged 18 years or older at the index date",
+      "statement": "Âge ≥18 ans à la date index",
+      "value": "18 years",
+      "quote": "Aged 18 years or older at the index date",
       "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
     },
     {
-      "id": "f44",
+      "id": "f27",
       "category": "inclusion",
-      "statement": "Both exposure groups require individual prescription, diagnosis and medical-history data for at least 12 months before the index date.",
-      "value": "≥12 months",
-      "quote": "2. Individual level data on prescriptions, diagnoses and medical history is available for a minimum of 12 months prior to the index date",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f45",
-      "category": "inclusion",
-      "statement": "Both exposure groups require a T2DM diagnosis on or before the index date.",
-      "value": null,
-      "quote": "3. A diagnosis of T2DM on index date or prior to index date",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f46",
-      "category": "inclusion",
-      "statement": "The overall exenatide group requires an incident exenatide prescription or dispensing between study-period start and 12 months before its end.",
+      "statement": "Données individuelles disponibles au moins 12 mois avant la date index",
       "value": "12 months",
-      "quote": "1. One incident prescription (or incident dispensed prescription) for exenatide (BYETTA or BYDUREON/ BYDUREON BCise) between the start and 12 months before the end of the study period.",
+      "quote": "Individual level data on prescriptions, diagnoses and medical history is available for a minimum of 12 months prior to the index date",
       "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
     },
     {
-      "id": "f47",
+      "id": "f28",
       "category": "inclusion",
-      "statement": "The incident exenatide prescription must follow a baseline prescription for a GLD from another drug class.",
+      "statement": "Diagnostic de DT2 à ou avant la date index",
       "value": null,
-      "quote": "1. One incident prescription (or incident dispensed prescription) for exenatide (BYETTA or BYDUREON/ BYDUREON BCise) between the start and 12 months before the end of the study period. This incident prescription must have succeeded a prescription of a GLD of another drug class during the baseline period.",
+      "quote": "A diagnosis of T2DM on index date or prior to index date",
       "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
     },
     {
-      "id": "f48",
+      "id": "f29",
       "category": "inclusion",
-      "statement": "For secondary-objective analyses, the BYDUREON/BYDUREON BCise group requires an incident prescription or dispensing between study-period start and 12 months before its end, following a baseline GLD prescription from another drug class.",
+      "statement": "Groupe exénatide : prescription incidente d'exénatide entre le début et 12 mois avant la fin de la période, succédant à un autre hypoglycémiant",
       "value": null,
-      "quote": "For inclusion in the BYDUREON/ BYDUREON BCise exposure group, for the analyses of the secondary objective, the criterion a) is substituted with criterion b):\n2. One incident prescription (or incident dispensed prescription) for BYDUREON/ BYDUREON BCise between the start and 12 months before the end of the study period. This incident prescription must have succeeded a prescription of a GLD of another drug class during the baseline period.",
+      "quote": "One incident prescription (or incident dispensed prescription) for exenatide (BYETTA or BYDUREON/ BYDUREON BCise) between the start and 12 months before the end of the study period. This incident prescription must have succeeded a prescription of a GLD of another drug class during the baseline period.",
       "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
     },
     {
-      "id": "f49",
+      "id": "f30",
       "category": "inclusion",
-      "statement": "The comparator group requires an incident GLD prescription or dispensing between study-period start and 12 months before its end.",
-      "value": "12 months",
-      "quote": "For inclusion in the comparator group, the following criterion must be fulfilled:\n3. One incident prescription (or incident dispensed prescription) of a GLD between the start and 12 months before the end of the study period.",
+      "statement": "Groupe BYDUREON (objectif secondaire) : prescription incidente de BYDUREON/BYDUREON BCise",
+      "value": null,
+      "quote": "One incident prescription (or incident dispensed prescription) for BYDUREON/ BYDUREON BCise between the start and 12 months before the end of the study period.",
       "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
     },
     {
-      "id": "f50",
-      "category": "comparator",
-      "statement": "The qualifying comparator GLD must not be a DPP-4i, GLP-1 RA or combination containing either.",
+      "id": "f31",
+      "category": "inclusion",
+      "statement": "Groupe comparateur : l'hypoglycémiant ne doit pas être un iDPP-4, un GLP-1 RA ou une association avec ceux-ci",
       "value": null,
       "quote": "The GLD must not be a DPP-4i, a GLP-1 RA, or a combination with either a DPP-4i or a GLP-1 RA.",
       "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
     },
     {
-      "id": "f51",
-      "category": "inclusion",
-      "statement": "The incident comparator prescription must follow a baseline prescription for a GLD from another drug class.",
-      "value": null,
-      "quote": "3. One incident prescription (or incident dispensed prescription) of a GLD between the start and 12 months before the end of the study period. The GLD must not be a DPP-4i, a GLP-1 RA, or a combination with either a DPP-4i or a GLP-1 RA. This incident prescription must have succeeded a prescription of a GLD of another drug class during the baseline period.",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f52",
+      "id": "f32",
       "category": "exclusion",
-      "statement": "All groups exclude T1DM at the index date or baseline T1DM without a subsequent T2DM diagnosis during the remaining baseline period.",
+      "statement": "Exclusion : diabète de type 1 à la date index ou pendant la période de base non suivi d'un diagnostic de DT2",
       "value": null,
-      "quote": "1. A diagnosis of type 1 diabetes mellitus (T1DM) on index date or a diagnosis of T1DM during the baseline period that is not succeeded by a T2DM diagnosis during the remaining part of the baseline period.",
+      "quote": "A diagnosis of type 1 diabetes mellitus (T1DM) on index date or a diagnosis of T1DM during the baseline period that is not succeeded by a T2DM diagnosis during the remaining part of the baseline period.",
       "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
     },
     {
-      "id": "f53",
+      "id": "f33",
       "category": "exclusion",
-      "statement": "All groups exclude gestational diabetes during baseline or at the index date.",
+      "statement": "Exclusion : diabète gestationnel",
       "value": null,
-      "quote": "2. A diagnosis of gestational diabetes during the baseline period or on index date.",
+      "quote": "A diagnosis of gestational diabetes during the baseline period or on index date.",
       "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
     },
     {
-      "id": "f54",
+      "id": "f34",
       "category": "exclusion",
-      "statement": "All groups exclude polycystic ovarian syndrome during baseline or at index combined with metformin as the only GLD during baseline or at index.",
+      "statement": "Exclusion : SOPK avec metformine comme seul hypoglycémiant",
       "value": null,
-      "quote": "3. A diagnosis of polycystic ovarian syndrome during the baseline period or on index date in combination with exposure to metformin (Anatomical Therapeutic Chemical Classification System (ATC) code of the World Health Organization (WHO): A10BA02) as the only GLD on index date or during the baseline period.",
+      "quote": "A diagnosis of polycystic ovarian syndrome during the baseline period or on index date in combination with exposure to metformin (Anatomical Therapeutic Chemical Classification System (ATC) code of the World Health Organization (WHO): A10BA02) as the only GLD on index date or during the baseline period.",
       "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
     },
     {
-      "id": "f55",
+      "id": "f35",
       "category": "exclusion",
-      "statement": "All groups exclude any cancer history on or before the index date, except nonmelanoma skin cancer.",
+      "statement": "Exclusion : antécédent de cancer, sauf cancer cutané non mélanome",
       "value": null,
-      "quote": "4. History of any cancer on or prior to index date. The only exception is that nonmelanoma skin cancer does not lead to exclusion.",
+      "quote": "History of any cancer on or prior to index date. The only exception is that nonmelanoma skin cancer does not lead to exclusion.",
       "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
     },
     {
-      "id": "f56",
+      "id": "f36",
       "category": "exclusion",
-      "statement": "All groups exclude a history of acute pancreatitis or other pancreatic diseases or disorders on or before the index date.",
+      "statement": "Exclusion : antécédent de pancréatite aiguë ou autre maladie du pancréas",
       "value": null,
-      "quote": "5. History of any acute pancreatitis, other diseases of the pancreas, or disorders of the pancreas on or prior to index date.",
+      "quote": "History of any acute pancreatitis, other diseases of the pancreas, or disorders of the pancreas on or prior to index date.",
       "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
     },
     {
-      "id": "f57",
+      "id": "f37",
       "category": "exclusion",
-      "statement": "All groups exclude one or more prescriptions or dispensings of a GLP-1 RA other than exenatide on or before the index date.",
+      "statement": "Exclusion : prescription d'un GLP-1 RA autre que l'exénatide à ou avant la date index",
       "value": null,
-      "quote": "6. One or more prescriptions (or dispensed prescriptions) of a GLP-1 RA (incretin mimetics) other than exenatide on or prior to index date.",
+      "quote": "One or more prescriptions (or dispensed prescriptions) of a GLP-1 RA (incretin mimetics) other than exenatide on or prior to index date.",
       "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
     },
     {
-      "id": "f58",
+      "id": "f38",
       "category": "exclusion",
-      "statement": "All groups exclude one or more DPP-4i prescriptions or dispensings on or before the index date.",
+      "statement": "Exclusion : prescription d'iDPP-4 à ou avant la date index",
       "value": null,
-      "quote": "7. One or more prescriptions (or dispensed prescriptions) of DPP-4i (incretin mimetics) on or prior to the index date.",
+      "quote": "One or more prescriptions (or dispensed prescriptions) of DPP-4i (incretin mimetics) on or prior to the index date.",
       "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
     },
     {
-      "id": "f59",
+      "id": "f39",
       "category": "population",
-      "statement": "All sexes are eligible.",
-      "value": "ALL",
-      "quote": "ALL",
-      "source_path": "protocolSection.eligibilityModule.sex"
-    },
-    {
-      "id": "f60",
-      "category": "population",
-      "statement": "The structured minimum age is 18 years.",
-      "value": "18 years",
-      "quote": "18 Years",
-      "source_path": "protocolSection.eligibilityModule.minimumAge"
-    },
-    {
-      "id": "f61",
-      "category": "population",
-      "statement": "The structured maximum age is 99 years.",
+      "statement": "Âge maximal : 99 ans",
       "value": "99 years",
       "quote": "99 Years",
       "source_path": "protocolSection.eligibilityModule.maximumAge"
     },
     {
-      "id": "f62",
+      "id": "f40",
+      "category": "population",
+      "statement": "Sexe : tous",
+      "value": null,
+      "quote": "ALL",
+      "source_path": "protocolSection.eligibilityModule.sex"
+    },
+    {
+      "id": "f41",
       "category": "design",
-      "statement": "Sampling is non-probability sampling.",
-      "value": "NON_PROBABILITY_SAMPLE",
+      "statement": "Échantillonnage non probabiliste",
+      "value": null,
       "quote": "NON_PROBABILITY_SAMPLE",
       "source_path": "protocolSection.eligibilityModule.samplingMethod"
     },
     {
-      "id": "f63",
-      "category": "recruitment_status",
-      "statement": "Location 0 is recruiting.",
-      "value": "RECRUITING",
-      "quote": "RECRUITING",
-      "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
-    },
-    {
-      "id": "f64",
-      "category": "locations",
-      "statement": "Location 0 city: Copenhagen.",
-      "value": "Copenhagen",
+      "id": "f42",
+      "category": "location",
+      "statement": "Site à Copenhague, Danemark",
+      "value": null,
       "quote": "Copenhagen",
       "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
     },
     {
-      "id": "f65",
-      "category": "locations",
-      "statement": "Location 0 country: Denmark.",
-      "value": "Denmark",
-      "quote": "Denmark",
-      "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
-    },
-    {
-      "id": "f66",
-      "category": "recruitment_status",
-      "statement": "Location 1 is recruiting.",
-      "value": "RECRUITING",
-      "quote": "RECRUITING",
-      "source_path": "protocolSection.contactsLocationsModule.locations[1].status"
-    },
-    {
-      "id": "f67",
-      "category": "locations",
-      "statement": "Location 1 city: Helsinki.",
-      "value": "Helsinki",
+      "id": "f43",
+      "category": "location",
+      "statement": "Site à Helsinki, Finlande",
+      "value": null,
       "quote": "Helsinki",
       "source_path": "protocolSection.contactsLocationsModule.locations[1].city"
     },
     {
-      "id": "f68",
-      "category": "locations",
-      "statement": "Location 1 country: Finland.",
-      "value": "Finland",
-      "quote": "Finland",
-      "source_path": "protocolSection.contactsLocationsModule.locations[1].country"
-    },
-    {
-      "id": "f69",
-      "category": "recruitment_status",
-      "statement": "Location 2 is recruiting.",
-      "value": "RECRUITING",
-      "quote": "RECRUITING",
-      "source_path": "protocolSection.contactsLocationsModule.locations[2].status"
-    },
-    {
-      "id": "f70",
-      "category": "locations",
-      "statement": "Location 2 city: Paris.",
-      "value": "Paris",
+      "id": "f44",
+      "category": "location",
+      "statement": "Site à Paris, France",
+      "value": null,
       "quote": "Paris",
       "source_path": "protocolSection.contactsLocationsModule.locations[2].city"
     },
     {
-      "id": "f71",
-      "category": "locations",
-      "statement": "Location 2 country: France.",
-      "value": "France",
-      "quote": "France",
-      "source_path": "protocolSection.contactsLocationsModule.locations[2].country"
-    },
-    {
-      "id": "f72",
-      "category": "recruitment_status",
-      "statement": "Location 3 is recruiting.",
-      "value": "RECRUITING",
-      "quote": "RECRUITING",
-      "source_path": "protocolSection.contactsLocationsModule.locations[3].status"
-    },
-    {
-      "id": "f73",
-      "category": "locations",
-      "statement": "Location 3 city: Bergen.",
-      "value": "Bergen",
+      "id": "f45",
+      "category": "location",
+      "statement": "Site à Bergen, Norvège",
+      "value": null,
       "quote": "Bergen",
       "source_path": "protocolSection.contactsLocationsModule.locations[3].city"
     },
     {
-      "id": "f74",
-      "category": "locations",
-      "statement": "Location 3 country: Norway.",
-      "value": "Norway",
-      "quote": "Norway",
-      "source_path": "protocolSection.contactsLocationsModule.locations[3].country"
-    },
-    {
-      "id": "f75",
-      "category": "recruitment_status",
-      "statement": "Location 4 is recruiting.",
-      "value": "RECRUITING",
-      "quote": "RECRUITING",
-      "source_path": "protocolSection.contactsLocationsModule.locations[4].status"
-    },
-    {
-      "id": "f76",
-      "category": "locations",
-      "statement": "Location 4 city: Barcelona.",
-      "value": "Barcelona",
+      "id": "f46",
+      "category": "location",
+      "statement": "Site à Barcelone, Espagne",
+      "value": null,
       "quote": "Barcelona",
       "source_path": "protocolSection.contactsLocationsModule.locations[4].city"
     },
     {
-      "id": "f77",
-      "category": "locations",
-      "statement": "Location 4 country: Spain.",
-      "value": "Spain",
-      "quote": "Spain",
-      "source_path": "protocolSection.contactsLocationsModule.locations[4].country"
-    },
-    {
-      "id": "f78",
-      "category": "recruitment_status",
-      "statement": "Location 5 is recruiting.",
-      "value": "RECRUITING",
-      "quote": "RECRUITING",
-      "source_path": "protocolSection.contactsLocationsModule.locations[5].status"
-    },
-    {
-      "id": "f79",
-      "category": "locations",
-      "statement": "Location 5 city: Vänersborg.",
-      "value": "Vänersborg",
+      "id": "f47",
+      "category": "location",
+      "statement": "Site à Vänersborg, Suède",
+      "value": null,
       "quote": "Vänersborg",
       "source_path": "protocolSection.contactsLocationsModule.locations[5].city"
     },
     {
-      "id": "f80",
-      "category": "locations",
-      "statement": "Location 5 country: Sweden.",
-      "value": "Sweden",
-      "quote": "Sweden",
-      "source_path": "protocolSection.contactsLocationsModule.locations[5].country"
-    },
-    {
-      "id": "f81",
-      "category": "recruitment_status",
-      "statement": "Location 6 is recruiting.",
-      "value": "RECRUITING",
-      "quote": "RECRUITING",
-      "source_path": "protocolSection.contactsLocationsModule.locations[6].status"
-    },
-    {
-      "id": "f82",
-      "category": "locations",
-      "statement": "Location 6 city: Edinburgh.",
-      "value": "Edinburgh",
+      "id": "f48",
+      "category": "location",
+      "statement": "Site à Édimbourg, Royaume-Uni",
+      "value": null,
       "quote": "Edinburgh",
       "source_path": "protocolSection.contactsLocationsModule.locations[6].city"
     },
     {
-      "id": "f83",
-      "category": "locations",
-      "statement": "Location 6 country: United Kingdom.",
-      "value": "United Kingdom",
-      "quote": "United Kingdom",
-      "source_path": "protocolSection.contactsLocationsModule.locations[6].country"
-    },
-    {
-      "id": "f84",
-      "category": "recruitment_status",
-      "statement": "Location 7 is recruiting.",
-      "value": "RECRUITING",
-      "quote": "RECRUITING",
-      "source_path": "protocolSection.contactsLocationsModule.locations[7].status"
-    },
-    {
-      "id": "f85",
-      "category": "locations",
-      "statement": "Location 7 city: London.",
-      "value": "London",
+      "id": "f49",
+      "category": "location",
+      "statement": "Site à Londres, Royaume-Uni",
+      "value": null,
       "quote": "London",
       "source_path": "protocolSection.contactsLocationsModule.locations[7].city"
-    },
-    {
-      "id": "f86",
-      "category": "locations",
-      "statement": "Location 7 country: United Kingdom.",
-      "value": "United Kingdom",
-      "quote": "United Kingdom",
-      "source_path": "protocolSection.contactsLocationsModule.locations[7].country"
     }
   ],
-  "rejected_facts": []
+  "rejected_facts": [],
+  "readability": {
+    "original": {
+      "lang": "en",
+      "score": 22.9,
+      "raw_score": 22.9,
+      "level": "university_graduate",
+      "method": "flesch_reading_ease",
+      "approximate": true,
+      "words": 212
+    },
+    "simple": {
+      "lang": "fr",
+      "score": 44.01,
+      "raw_score": 44.01,
+      "level": "university",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 420
+    },
+    "detailed": {
+      "lang": "fr",
+      "score": 42.71,
+      "raw_score": 42.71,
+      "level": "university",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 806
+    }
+  },
+  "verification": {
+    "simple": {
+      "fact_sentences_checked": 28,
+      "fact_sentences_validated": 28,
+      "fact_sentences_flagged": 0
+    },
+    "detailed": {
+      "fact_sentences_checked": 32,
+      "fact_sentences_validated": 32,
+      "fact_sentences_flagged": 0
+    },
+    "facts_extracted": 49,
+    "quotes_found_in_registry": 49
+  },
+  "sentence_lengths": {
+    "simple": {
+      "sentence_count": 30,
+      "mean_sentence_words": 14.0,
+      "max_sentence_words": 24,
+      "sentences_over_15_words": 11
+    },
+    "detailed": {
+      "sentence_count": 37,
+      "mean_sentence_words": 21.78,
+      "max_sentence_words": 44,
+      "sentences_over_15_words": 28
+    }
+  }
 }

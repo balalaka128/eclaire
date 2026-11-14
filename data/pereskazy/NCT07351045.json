@@ -1,39 +1,16 @@
 {
   "title": {
-    "text": "Enicepatide : une étude sur la gestion du poids",
-    "fact_ids": [
-      "f1",
-      "f13"
-    ],
-    "kind": "fact",
-    "audience": null,
-    "status": "validated",
-    "reasons": [],
-    "display_text": "Enicepatide : une étude sur la gestion du poids",
-    "original": [
-      {
-        "fact_id": "f1",
-        "quote": "A Clinical Study to Evaluate the Effects of Enicepatide (RO7795068) in Participants With Obesity or Overweight Without Type 2 Diabetes",
-        "source_path": "protocolSection.identificationModule.briefTitle"
-      },
-      {
-        "fact_id": "f13",
-        "quote": "The purpose of this study is to assess the efficacy and safety of enicepatide, a dual glucagon like peptide-1 (GLP-1)/glucose-dependent insulinotropic polypeptide (GIP) receptor agonist (RA), at multiple doses compared with placebo for weight management in participants without Type 2 diabetes mellitus (T2DM) who have obesity or overweight with at least one weight-related comorbidity.",
-        "source_path": "protocolSection.descriptionModule.briefSummary"
-      }
-    ]
-  },
-  "summary": {
-    "text": "L’étude Enith1 compare plusieurs doses d’enicepatide à un placebo pour évaluer leurs effets sur le poids et leur sécurité chez des personnes sans diabète de type 2.",
+    "text": "Enith1 : un traitement hebdomadaire pour gérer le poids ?",
     "fact_ids": [
       "f2",
-      "f13"
+      "f3",
+      "f15"
     ],
     "kind": "fact",
     "audience": null,
     "status": "validated",
     "reasons": [],
-    "display_text": "L’étude Enith1 compare plusieurs doses d’enicepatide à un placebo pour évaluer leurs effets sur le poids et leur sécurité chez des personnes sans diabète de type 2.",
+    "display_text": "Enith1 : un traitement hebdomadaire pour gérer le poids ?",
     "original": [
       {
         "fact_id": "f2",
@@ -41,15 +18,56 @@
         "source_path": "protocolSection.identificationModule.acronym"
       },
       {
-        "fact_id": "f13",
+        "fact_id": "f3",
         "quote": "The purpose of this study is to assess the efficacy and safety of enicepatide, a dual glucagon like peptide-1 (GLP-1)/glucose-dependent insulinotropic polypeptide (GIP) receptor agonist (RA), at multiple doses compared with placebo for weight management in participants without Type 2 diabetes mellitus (T2DM) who have obesity or overweight with at least one weight-related comorbidity.",
         "source_path": "protocolSection.descriptionModule.briefSummary"
+      },
+      {
+        "fact_id": "f15",
+        "quote": "Enicepatide will be administered once weekly at the randomized dosing regimen using an integrated drug-device combination product.",
+        "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
       }
     ]
   },
-  "correction_attempted": false,
-  "corrected_sentences": 0,
-  "initially_flagged_sentences": 0,
+  "summary": {
+    "text": "L'étude compare l'énicépatide, donné chaque semaine, à un placebo chez des adultes.",
+    "fact_ids": [
+      "f3",
+      "f10",
+      "f15",
+      "f35"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "L'étude compare l'énicépatide, donné chaque semaine, à un placebo chez des adultes.",
+    "original": [
+      {
+        "fact_id": "f3",
+        "quote": "The purpose of this study is to assess the efficacy and safety of enicepatide, a dual glucagon like peptide-1 (GLP-1)/glucose-dependent insulinotropic polypeptide (GIP) receptor agonist (RA), at multiple doses compared with placebo for weight management in participants without Type 2 diabetes mellitus (T2DM) who have obesity or overweight with at least one weight-related comorbidity.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      },
+      {
+        "fact_id": "f10",
+        "quote": "Arm 1: Placebo",
+        "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+      },
+      {
+        "fact_id": "f15",
+        "quote": "Enicepatide will be administered once weekly at the randomized dosing regimen using an integrated drug-device combination product.",
+        "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+      },
+      {
+        "fact_id": "f35",
+        "quote": "18 Years",
+        "source_path": "protocolSection.eligibilityModule.minimumAge"
+      }
+    ]
+  },
+  "correction_attempted": true,
+  "corrected_sentences": 5,
+  "initially_flagged_sentences": 5,
   "correction_error": null,
   "status": "validated",
   "sections": [
@@ -57,72 +75,16 @@
       "heading": "Explique-moi ce projet",
       "simple": [
         {
-          "text": "Cette étude cherche à évaluer l’enicepatide pour la gestion du poids.",
-          "fact_ids": [
-            "f13"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Cette étude cherche à évaluer l’enicepatide pour la gestion du poids.",
-          "original": [
-            {
-              "fact_id": "f13",
-              "quote": "The purpose of this study is to assess the efficacy and safety of enicepatide, a dual glucagon like peptide-1 (GLP-1)/glucose-dependent insulinotropic polypeptide (GIP) receptor agonist (RA), at multiple doses compared with placebo for weight management in participants without Type 2 diabetes mellitus (T2DM) who have obesity or overweight with at least one weight-related comorbidity.",
-              "source_path": "protocolSection.descriptionModule.briefSummary"
-            }
-          ]
-        },
-        {
-          "text": "Elle compare plusieurs doses à un placebo et étudie aussi leur sécurité.",
-          "fact_ids": [
-            "f13"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Elle compare plusieurs doses à un placebo et étudie aussi leur sécurité.",
-          "original": [
-            {
-              "fact_id": "f13",
-              "quote": "The purpose of this study is to assess the efficacy and safety of enicepatide, a dual glucagon like peptide-1 (GLP-1)/glucose-dependent insulinotropic polypeptide (GIP) receptor agonist (RA), at multiple doses compared with placebo for weight management in participants without Type 2 diabetes mellitus (T2DM) who have obesity or overweight with at least one weight-related comorbidity.",
-              "source_path": "protocolSection.descriptionModule.briefSummary"
-            }
-          ]
-        },
-        {
-          "text": "Elle concerne des personnes ayant une obésité ou un surpoids, sans diabète de type 2.",
-          "fact_ids": [
-            "f1"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Elle concerne des personnes ayant une obésité ou un surpoids, sans diabète de type 2.",
-          "original": [
-            {
-              "fact_id": "f1",
-              "quote": "A Clinical Study to Evaluate the Effects of Enicepatide (RO7795068) in Participants With Obesity or Overweight Without Type 2 Diabetes",
-              "source_path": "protocolSection.identificationModule.briefTitle"
-            }
-          ]
-        }
-      ],
-      "detailed": [
-        {
-          "text": "L’étude Enith1 vise à évaluer l’efficacité et la sécurité de plusieurs doses d’enicepatide pour la gestion du poids, par comparaison avec un placebo.",
+          "text": "L'étude Enith1 teste l'énicépatide, un médicament étudié pour la gestion du poids.",
           "fact_ids": [
             "f2",
-            "f13"
+            "f3"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "L’étude Enith1 vise à évaluer l’efficacité et la sécurité de plusieurs doses d’enicepatide pour la gestion du poids, par comparaison avec un placebo.",
+          "display_text": "L'étude Enith1 teste l'énicépatide, un médicament étudié pour la gestion du poids.",
           "original": [
             {
               "fact_id": "f2",
@@ -130,61 +92,207 @@
               "source_path": "protocolSection.identificationModule.acronym"
             },
             {
-              "fact_id": "f13",
+              "fact_id": "f3",
               "quote": "The purpose of this study is to assess the efficacy and safety of enicepatide, a dual glucagon like peptide-1 (GLP-1)/glucose-dependent insulinotropic polypeptide (GIP) receptor agonist (RA), at multiple doses compared with placebo for weight management in participants without Type 2 diabetes mellitus (T2DM) who have obesity or overweight with at least one weight-related comorbidity.",
               "source_path": "protocolSection.descriptionModule.briefSummary"
             }
           ]
         },
         {
-          "text": "Elle concerne des personnes ayant une obésité ou un surpoids, sans diabète de type 2.",
+          "text": "L'énicépatide agit comme 2 hormones de l'intestin, appelées GLP-1 et GIP.",
           "fact_ids": [
-            "f1"
+            "f3"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Elle concerne des personnes ayant une obésité ou un surpoids, sans diabète de type 2.",
+          "display_text": "L'énicépatide agit comme 2 hormones de l'intestin, appelées GLP-1 et GIP.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "The purpose of this study is to assess the efficacy and safety of enicepatide, a dual glucagon like peptide-1 (GLP-1)/glucose-dependent insulinotropic polypeptide (GIP) receptor agonist (RA), at multiple doses compared with placebo for weight management in participants without Type 2 diabetes mellitus (T2DM) who have obesity or overweight with at least one weight-related comorbidity.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Il est comparé à un placebo, c'est-à-dire un faux médicament, sans produit actif.",
+          "fact_ids": [
+            "f1",
+            "f10"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il est comparé à un placebo, c'est-à-dire un faux médicament, sans produit actif.",
           "original": [
             {
               "fact_id": "f1",
-              "quote": "A Clinical Study to Evaluate the Effects of Enicepatide (RO7795068) in Participants With Obesity or Overweight Without Type 2 Diabetes",
-              "source_path": "protocolSection.identificationModule.briefTitle"
+              "quote": "A Phase III, Randomized, Double-Blind, Placebo-Controlled, Parallel Group Study to Evaluate the Efficacy and Safety of Once-Weekly RO7795068 Administered to Participants With Obesity or Overweight Without Type 2 Diabetes",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            },
+            {
+              "fact_id": "f10",
+              "quote": "Arm 1: Placebo",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
             }
           ]
         },
         {
-          "text": "Il s’agit d’une étude de phase 3.",
+          "text": "Le but est de mesurer l'effet de plusieurs doses sur le poids, ainsi que leur sécurité.",
           "fact_ids": [
-            "f18"
+            "f3"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Il s’agit d’une étude de phase 3.",
+          "display_text": "Le but est de mesurer l'effet de plusieurs doses sur le poids, ainsi que leur sécurité.",
           "original": [
             {
-              "fact_id": "f18",
-              "quote": "PHASE3",
-              "source_path": "protocolSection.designModule.phases[0]"
+              "fact_id": "f3",
+              "quote": "The purpose of this study is to assess the efficacy and safety of enicepatide, a dual glucagon like peptide-1 (GLP-1)/glucose-dependent insulinotropic polypeptide (GIP) receptor agonist (RA), at multiple doses compared with placebo for weight management in participants without Type 2 diabetes mellitus (T2DM) who have obesity or overweight with at least one weight-related comorbidity.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
             }
           ]
-        },
+        }
+      ],
+      "detailed": [
         {
-          "text": "Le principal résultat prévu est la variation du poids, exprimée en pourcentage du poids de départ, à la semaine 72.",
+          "text": "L'étude Enith1 est un essai de phase III qui évalue l'efficacité et la sécurité de l'énicépatide, aussi appelé CT-388, donné une fois par semaine.",
           "fact_ids": [
-            "f38"
+            "f1",
+            "f2",
+            "f16"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Le principal résultat prévu est la variation du poids, exprimée en pourcentage du poids de départ, à la semaine 72.",
+          "display_text": "L'étude Enith1 est un essai de phase III qui évalue l'efficacité et la sécurité de l'énicépatide, aussi appelé CT-388, donné une fois par semaine.",
           "original": [
             {
-              "fact_id": "f38",
+              "fact_id": "f1",
+              "quote": "A Phase III, Randomized, Double-Blind, Placebo-Controlled, Parallel Group Study to Evaluate the Efficacy and Safety of Once-Weekly RO7795068 Administered to Participants With Obesity or Overweight Without Type 2 Diabetes",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            },
+            {
+              "fact_id": "f2",
+              "quote": "Enith1",
+              "source_path": "protocolSection.identificationModule.acronym"
+            },
+            {
+              "fact_id": "f16",
+              "quote": "CT-388",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].otherNames[1]"
+            }
+          ]
+        },
+        {
+          "text": "L'énicépatide est un agoniste double des récepteurs GLP-1 et GIP : il agit comme 2 hormones de l'intestin.",
+          "fact_ids": [
+            "f3"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'énicépatide est un agoniste double des récepteurs GLP-1 et GIP : il agit comme 2 hormones de l'intestin.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "The purpose of this study is to assess the efficacy and safety of enicepatide, a dual glucagon like peptide-1 (GLP-1)/glucose-dependent insulinotropic polypeptide (GIP) receptor agonist (RA), at multiple doses compared with placebo for weight management in participants without Type 2 diabetes mellitus (T2DM) who have obesity or overweight with at least one weight-related comorbidity.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Il est testé à plusieurs doses et comparé à un placebo, un faux médicament sans produit actif, pour la gestion du poids.",
+          "fact_ids": [
+            "f3",
+            "f10"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il est testé à plusieurs doses et comparé à un placebo, un faux médicament sans produit actif, pour la gestion du poids.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "The purpose of this study is to assess the efficacy and safety of enicepatide, a dual glucagon like peptide-1 (GLP-1)/glucose-dependent insulinotropic polypeptide (GIP) receptor agonist (RA), at multiple doses compared with placebo for weight management in participants without Type 2 diabetes mellitus (T2DM) who have obesity or overweight with at least one weight-related comorbidity.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f10",
+              "quote": "Arm 1: Placebo",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+            }
+          ]
+        },
+        {
+          "text": "L'étude concerne des personnes avec une obésité ou un surpoids, sans diabète de type 2, et avec au moins un problème de santé lié au poids.",
+          "fact_ids": [
+            "f3",
+            "f4"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude concerne des personnes avec une obésité ou un surpoids, sans diabète de type 2, et avec au moins un problème de santé lié au poids.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "The purpose of this study is to assess the efficacy and safety of enicepatide, a dual glucagon like peptide-1 (GLP-1)/glucose-dependent insulinotropic polypeptide (GIP) receptor agonist (RA), at multiple doses compared with placebo for weight management in participants without Type 2 diabetes mellitus (T2DM) who have obesity or overweight with at least one weight-related comorbidity.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f4",
+              "quote": "Obesity or Overweight",
+              "source_path": "protocolSection.conditionsModule.conditions[0]"
+            }
+          ]
+        },
+        {
+          "text": "Les groupes sont formés par tirage au sort, et ni les participants ni les médecins de l'étude ne savent qui reçoit quel produit.",
+          "fact_ids": [
+            "f1",
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les groupes sont formés par tirage au sort, et ni les participants ni les médecins de l'étude ne savent qui reçoit quel produit.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "A Phase III, Randomized, Double-Blind, Placebo-Controlled, Parallel Group Study to Evaluate the Efficacy and Safety of Once-Weekly RO7795068 Administered to Participants With Obesity or Overweight Without Type 2 Diabetes",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            },
+            {
+              "fact_id": "f5",
+              "quote": "DOUBLE",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+            }
+          ]
+        },
+        {
+          "text": "Le critère principal est la variation en pourcentage du poids corporel entre l'inclusion et la semaine 72.",
+          "fact_ids": [
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le critère principal est la variation en pourcentage du poids corporel entre l'inclusion et la semaine 72.",
+          "original": [
+            {
+              "fact_id": "f17",
               "quote": "Percent (%) Change from Baseline in Body Weight at Week 72",
               "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
             }
@@ -193,27 +301,42 @@
       ],
       "original": [
         {
-          "fact_id": "f13",
-          "quote": "The purpose of this study is to assess the efficacy and safety of enicepatide, a dual glucagon like peptide-1 (GLP-1)/glucose-dependent insulinotropic polypeptide (GIP) receptor agonist (RA), at multiple doses compared with placebo for weight management in participants without Type 2 diabetes mellitus (T2DM) who have obesity or overweight with at least one weight-related comorbidity.",
-          "source_path": "protocolSection.descriptionModule.briefSummary"
-        },
-        {
-          "fact_id": "f1",
-          "quote": "A Clinical Study to Evaluate the Effects of Enicepatide (RO7795068) in Participants With Obesity or Overweight Without Type 2 Diabetes",
-          "source_path": "protocolSection.identificationModule.briefTitle"
-        },
-        {
           "fact_id": "f2",
           "quote": "Enith1",
           "source_path": "protocolSection.identificationModule.acronym"
         },
         {
-          "fact_id": "f18",
-          "quote": "PHASE3",
-          "source_path": "protocolSection.designModule.phases[0]"
+          "fact_id": "f3",
+          "quote": "The purpose of this study is to assess the efficacy and safety of enicepatide, a dual glucagon like peptide-1 (GLP-1)/glucose-dependent insulinotropic polypeptide (GIP) receptor agonist (RA), at multiple doses compared with placebo for weight management in participants without Type 2 diabetes mellitus (T2DM) who have obesity or overweight with at least one weight-related comorbidity.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
         },
         {
-          "fact_id": "f38",
+          "fact_id": "f1",
+          "quote": "A Phase III, Randomized, Double-Blind, Placebo-Controlled, Parallel Group Study to Evaluate the Efficacy and Safety of Once-Weekly RO7795068 Administered to Participants With Obesity or Overweight Without Type 2 Diabetes",
+          "source_path": "protocolSection.identificationModule.officialTitle"
+        },
+        {
+          "fact_id": "f10",
+          "quote": "Arm 1: Placebo",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "CT-388",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[1].otherNames[1]"
+        },
+        {
+          "fact_id": "f4",
+          "quote": "Obesity or Overweight",
+          "source_path": "protocolSection.conditionsModule.conditions[0]"
+        },
+        {
+          "fact_id": "f5",
+          "quote": "DOUBLE",
+          "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+        },
+        {
+          "fact_id": "f17",
           "quote": "Percent (%) Change from Baseline in Body Weight at Week 72",
           "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
         }
@@ -223,200 +346,292 @@
       "heading": "Pour qui est-ce fait ?",
       "simple": [
         {
-          "text": "L’étude concerne les adultes dès 18 ans ayant un indice de masse corporelle d’au moins 30 kg/m², ou d’au moins 27 et de moins de 30 kg/m² avec un problème de santé lié au poids.",
+          "text": "L'étude s'adresse aux adultes de 18 ans ou plus, de tous sexes, avec une obésité ou un surpoids.",
           "fact_ids": [
-            "f84",
-            "f98"
+            "f35",
+            "f4"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "L’étude concerne les adultes dès 18 ans ayant un indice de masse corporelle d’au moins 30 kg/m², ou d’au moins 27 et de moins de 30 kg/m² avec un problème de santé lié au poids.",
+          "display_text": "L'étude s'adresse aux adultes de 18 ans ou plus, de tous sexes, avec une obésité ou un surpoids.",
           "original": [
             {
-              "fact_id": "f84",
-              "quote": "Participants must have at screening:\n\n  1. Body mass index (BMI) greater than or equal to (≥)30.0 kg/m\\^2; or\n  2. BMI ≥27.0 kg/m\\^2 and \\<30.0 kg/m\\^2 with at least one weight-related comorbidity, such as prediabetes, hypertension, dyslipidemia, diagnosis of obstructive sleep apnea, or weight-related cardiovascular disease",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            },
-            {
-              "fact_id": "f98",
+              "fact_id": "f35",
               "quote": "18 Years",
               "source_path": "protocolSection.eligibilityModule.minimumAge"
-            }
-          ]
-        },
-        {
-          "text": "Un changement de poids de plus de 5 kg dans les 3 mois avant la sélection empêche la participation.",
-          "fact_ids": [
-            "f88"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Un changement de poids de plus de 5 kg dans les 3 mois avant la sélection empêche la participation.",
-          "original": [
-            {
-              "fact_id": "f88",
-              "quote": "Self-reported change in body weight \\>5 kg within 3 months prior to screening",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            }
-          ]
-        },
-        {
-          "text": "Une tension artérielle mal contrôlée lors de la sélection empêche aussi la participation.",
-          "fact_ids": [
-            "f93"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Une tension artérielle mal contrôlée lors de la sélection empêche aussi la participation.",
-          "original": [
-            {
-              "fact_id": "f93",
-              "quote": "Poorly controlled hypertension at screening",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            }
-          ]
-        },
-        {
-          "text": "D'autres critères existent, le centre les vérifiera.",
-          "fact_ids": [],
-          "kind": "guidance",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "D'autres critères existent, le centre les vérifiera.",
-          "original": []
-        }
-      ],
-      "detailed": [
-        {
-          "text": "L’étude s’adresse aux personnes de tous sexes âgées d’au moins 18 ans.",
-          "fact_ids": [
-            "f97",
-            "f98"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "L’étude s’adresse aux personnes de tous sexes âgées d’au moins 18 ans.",
-          "original": [
-            {
-              "fact_id": "f97",
-              "quote": "ALL",
-              "source_path": "protocolSection.eligibilityModule.sex"
             },
             {
-              "fact_id": "f98",
-              "quote": "18 Years",
-              "source_path": "protocolSection.eligibilityModule.minimumAge"
+              "fact_id": "f4",
+              "quote": "Obesity or Overweight",
+              "source_path": "protocolSection.conditionsModule.conditions[0]"
             }
           ]
         },
         {
-          "text": "À la sélection, l’indice de masse corporelle doit être d’au moins 30 kg/m², ou d’au moins 27 et de moins de 30 kg/m² avec au moins un problème de santé lié au poids, comme une hypertension ou une apnée obstructive du sommeil.",
+          "text": "Il faut un IMC, le rapport entre le poids et la taille, d'au moins 30,0 kg/m².",
           "fact_ids": [
-            "f84"
+            "f26"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "À la sélection, l’indice de masse corporelle doit être d’au moins 30 kg/m², ou d’au moins 27 et de moins de 30 kg/m² avec au moins un problème de santé lié au poids, comme une hypertension ou une apnée obstructive du sommeil.",
+          "display_text": "Il faut un IMC, le rapport entre le poids et la taille, d'au moins 30,0 kg/m².",
           "original": [
             {
-              "fact_id": "f84",
-              "quote": "Participants must have at screening:\n\n  1. Body mass index (BMI) greater than or equal to (≥)30.0 kg/m\\^2; or\n  2. BMI ≥27.0 kg/m\\^2 and \\<30.0 kg/m\\^2 with at least one weight-related comorbidity, such as prediabetes, hypertension, dyslipidemia, diagnosis of obstructive sleep apnea, or weight-related cardiovascular disease",
+              "fact_id": "f26",
+              "quote": "Body mass index (BMI) greater than or equal to (≥)30.0 kg/m",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             }
           ]
         },
         {
-          "text": "Il faut avoir déclaré au moins 1 tentative de perte de poids par l’alimentation ou l’exercice qui n’a pas réussi.",
+          "text": "Certaines personnes en surpoids doivent aussi avoir un problème lié au poids.",
           "fact_ids": [
-            "f85"
+            "f27"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Il faut avoir déclaré au moins 1 tentative de perte de poids par l’alimentation ou l’exercice qui n’a pas réussi.",
+          "display_text": "Certaines personnes en surpoids doivent aussi avoir un problème lié au poids.",
           "original": [
             {
-              "fact_id": "f85",
+              "fact_id": "f27",
+              "quote": "with at least one weight-related comorbidity, such as prediabetes, hypertension, dyslipidemia, diagnosis of obstructive sleep apnea, or weight-related cardiovascular disease",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Il faut avoir déjà essayé de maigrir par un régime ou du sport, sans succès.",
+          "fact_ids": [
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il faut avoir déjà essayé de maigrir par un régime ou du sport, sans succès.",
+          "original": [
+            {
+              "fact_id": "f28",
               "quote": "History of ≥1 self-reported unsuccessful diet/exercise effort to lose body weight",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             }
           ]
         },
         {
-          "text": "Les antécédents de diabète de type 1 ou 2 excluent la participation ; un ancien diabète de grossesse est toutefois accepté s’il n’est plus présent et qu’aucun diabète n’a été constaté depuis.",
+          "text": "Exclus : personnes avec diabète, pancréatite ou chirurgie de l'obésité.",
           "fact_ids": [
-            "f87"
+            "f29",
+            "f31",
+            "f32"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Les antécédents de diabète de type 1 ou 2 excluent la participation ; un ancien diabète de grossesse est toutefois accepté s’il n’est plus présent et qu’aucun diabète n’a été constaté depuis.",
+          "display_text": "Exclus : personnes avec diabète, pancréatite ou chirurgie de l'obésité.",
           "original": [
             {
-              "fact_id": "f87",
+              "fact_id": "f29",
+              "quote": "History of Type 1 diabetes mellitus (T1DM) or T2DM, or history of ketoacidosis or hyperosmolar state/coma. Prior, but not current, diagnosis of gestational diabetes is allowed if no history of diabetes is recorded since.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "Prior or planned surgical treatment for obesity. Liposuction or abdominoplasty if performed more than 1 year prior to screening is allowed.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f32",
+              "quote": "History of acute or chronic pancreatitis or clinically significant gallbladder disease.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Autres exclusions : une maladie importante de la vésicule biliaire, ou un infarctus ou un AVC dans les 3 derniers mois.",
+          "fact_ids": [
+            "f32",
+            "f33"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Autres exclusions : une maladie importante de la vésicule biliaire, ou un infarctus ou un AVC dans les 3 derniers mois.",
+          "original": [
+            {
+              "fact_id": "f32",
+              "quote": "History of acute or chronic pancreatitis or clinically significant gallbladder disease.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f33",
+              "quote": "Any of the following cardiovascular conditions within 3 months prior to screening: Acute myocardial infarction; Cerebrovascular accident (stroke)/transient ischemic attack; Unstable angina; Hospitalization due to congestive heart failure.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Un changement de poids de plus de 5 kg en 3 mois empêche de participer, comme un médicament de type GLP-1 pris dans les 6 mois.",
+          "fact_ids": [
+            "f30",
+            "f34"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un changement de poids de plus de 5 kg en 3 mois empêche de participer, comme un médicament de type GLP-1 pris dans les 6 mois.",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "5 kg within 3 months prior to screening",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "Treatment with any approved or investigational GLP-1-RA-based therapy (e.g., GLP-1 receptor mono agonist, GLP-1/GIP receptor dual agonist, GLP-1/GIP/Gluc receptor triple agonist) within 6 months prior to randomization",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude s'adresse aux adultes d'au moins 18 ans, de tous sexes.",
+          "fact_ids": [
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude s'adresse aux adultes d'au moins 18 ans, de tous sexes.",
+          "original": [
+            {
+              "fact_id": "f35",
+              "quote": "18 Years",
+              "source_path": "protocolSection.eligibilityModule.minimumAge"
+            }
+          ]
+        },
+        {
+          "text": "Il faut un IMC d'au moins 30,0 kg/m² au dépistage, ou un IMC un peu plus bas avec au moins un problème de santé lié au poids, comme un prédiabète, une hypertension, un excès de graisses dans le sang, une apnée obstructive du sommeil ou une maladie cardiovasculaire.",
+          "fact_ids": [
+            "f26",
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il faut un IMC d'au moins 30,0 kg/m² au dépistage, ou un IMC un peu plus bas avec au moins un problème de santé lié au poids, comme un prédiabète, une hypertension, un excès de graisses dans le sang, une apnée obstructive du sommeil ou une maladie cardiovasculaire.",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "Body mass index (BMI) greater than or equal to (≥)30.0 kg/m",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f27",
+              "quote": "with at least one weight-related comorbidity, such as prediabetes, hypertension, dyslipidemia, diagnosis of obstructive sleep apnea, or weight-related cardiovascular disease",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Il faut aussi avoir déjà fait au moins un effort de régime ou d'exercice pour perdre du poids, sans succès, selon ses propres déclarations.",
+          "fact_ids": [
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il faut aussi avoir déjà fait au moins un effort de régime ou d'exercice pour perdre du poids, sans succès, selon ses propres déclarations.",
+          "original": [
+            {
+              "fact_id": "f28",
+              "quote": "History of ≥1 self-reported unsuccessful diet/exercise effort to lose body weight",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Sont exclues les personnes ayant un antécédent de diabète, d'acidocétose ou d'état hyperosmolaire ; un diabète de grossesse passé est accepté s'il n'y a pas eu de diabète depuis.",
+          "fact_ids": [
+            "f29"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sont exclues les personnes ayant un antécédent de diabète, d'acidocétose ou d'état hyperosmolaire ; un diabète de grossesse passé est accepté s'il n'y a pas eu de diabète depuis.",
+          "original": [
+            {
+              "fact_id": "f29",
               "quote": "History of Type 1 diabetes mellitus (T1DM) or T2DM, or history of ketoacidosis or hyperosmolar state/coma. Prior, but not current, diagnosis of gestational diabetes is allowed if no history of diabetes is recorded since.",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             }
           ]
         },
         {
-          "text": "Un changement de poids déclaré de plus de 5 kg dans les 3 mois avant la sélection ou une hypertension mal contrôlée à la sélection excluent aussi la participation.",
+          "text": "Sont aussi exclues les personnes ayant eu une pancréatite aiguë ou chronique, une maladie importante de la vésicule biliaire, ou une chirurgie de l'obésité passée ou prévue ; une liposuccion ou une abdominoplastie faite plus de 1 an avant le dépistage est acceptée.",
           "fact_ids": [
-            "f88",
-            "f93"
+            "f31",
+            "f32"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Un changement de poids déclaré de plus de 5 kg dans les 3 mois avant la sélection ou une hypertension mal contrôlée à la sélection excluent aussi la participation.",
+          "display_text": "Sont aussi exclues les personnes ayant eu une pancréatite aiguë ou chronique, une maladie importante de la vésicule biliaire, ou une chirurgie de l'obésité passée ou prévue ; une liposuccion ou une abdominoplastie faite plus de 1 an avant le dépistage est acceptée.",
           "original": [
             {
-              "fact_id": "f88",
-              "quote": "Self-reported change in body weight \\>5 kg within 3 months prior to screening",
+              "fact_id": "f31",
+              "quote": "Prior or planned surgical treatment for obesity. Liposuction or abdominoplasty if performed more than 1 year prior to screening is allowed.",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             },
             {
-              "fact_id": "f93",
-              "quote": "Poorly controlled hypertension at screening",
+              "fact_id": "f32",
+              "quote": "History of acute or chronic pancreatitis or clinically significant gallbladder disease.",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             }
           ]
         },
         {
-          "text": "Un traitement à base d’agoniste du récepteur GLP-1, seul ou associé à d’autres agonistes, dans les 6 mois avant la répartition au hasard entre les groupes exclut également la participation.",
+          "text": "Un infarctus, un AVC ou un accident ischémique transitoire, un angor instable ou une hospitalisation pour insuffisance cardiaque dans les 3 mois précédents, une variation de poids de plus de 5 kg dans les 3 mois avant le dépistage, ou un traitement à base d'agoniste GLP-1 dans les 6 mois avant la randomisation empêchent de participer.",
           "fact_ids": [
-            "f96",
-            "f19"
+            "f30",
+            "f33",
+            "f34"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Un traitement à base d’agoniste du récepteur GLP-1, seul ou associé à d’autres agonistes, dans les 6 mois avant la répartition au hasard entre les groupes exclut également la participation.",
+          "display_text": "Un infarctus, un AVC ou un accident ischémique transitoire, un angor instable ou une hospitalisation pour insuffisance cardiaque dans les 3 mois précédents, une variation de poids de plus de 5 kg dans les 3 mois avant le dépistage, ou un traitement à base d'agoniste GLP-1 dans les 6 mois avant la randomisation empêchent de participer.",
           "original": [
             {
-              "fact_id": "f96",
-              "quote": "Treatment with any approved or investigational GLP-1-RA-based therapy (e.g., GLP-1 receptor mono agonist, GLP-1/GIP receptor dual agonist, GLP-1/GIP/Gluc receptor triple agonist) within 6 months prior to randomization",
+              "fact_id": "f30",
+              "quote": "5 kg within 3 months prior to screening",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             },
             {
-              "fact_id": "f19",
-              "quote": "RANDOMIZED",
-              "source_path": "protocolSection.designModule.designInfo.allocation"
+              "fact_id": "f33",
+              "quote": "Any of the following cardiovascular conditions within 3 months prior to screening: Acute myocardial infarction; Cerebrovascular accident (stroke)/transient ischemic attack; Unstable angina; Hospitalization due to congestive heart failure.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "Treatment with any approved or investigational GLP-1-RA-based therapy (e.g., GLP-1 receptor mono agonist, GLP-1/GIP receptor dual agonist, GLP-1/GIP/Gluc receptor triple agonist) within 6 months prior to randomization",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             }
           ]
         },
@@ -433,49 +648,59 @@
       ],
       "original": [
         {
-          "fact_id": "f84",
-          "quote": "Participants must have at screening:\n\n  1. Body mass index (BMI) greater than or equal to (≥)30.0 kg/m\\^2; or\n  2. BMI ≥27.0 kg/m\\^2 and \\<30.0 kg/m\\^2 with at least one weight-related comorbidity, such as prediabetes, hypertension, dyslipidemia, diagnosis of obstructive sleep apnea, or weight-related cardiovascular disease",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f98",
+          "fact_id": "f35",
           "quote": "18 Years",
           "source_path": "protocolSection.eligibilityModule.minimumAge"
         },
         {
-          "fact_id": "f88",
-          "quote": "Self-reported change in body weight \\>5 kg within 3 months prior to screening",
+          "fact_id": "f4",
+          "quote": "Obesity or Overweight",
+          "source_path": "protocolSection.conditionsModule.conditions[0]"
+        },
+        {
+          "fact_id": "f26",
+          "quote": "Body mass index (BMI) greater than or equal to (≥)30.0 kg/m",
           "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
         },
         {
-          "fact_id": "f93",
-          "quote": "Poorly controlled hypertension at screening",
+          "fact_id": "f27",
+          "quote": "with at least one weight-related comorbidity, such as prediabetes, hypertension, dyslipidemia, diagnosis of obstructive sleep apnea, or weight-related cardiovascular disease",
           "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
         },
         {
-          "fact_id": "f97",
-          "quote": "ALL",
-          "source_path": "protocolSection.eligibilityModule.sex"
-        },
-        {
-          "fact_id": "f85",
+          "fact_id": "f28",
           "quote": "History of ≥1 self-reported unsuccessful diet/exercise effort to lose body weight",
           "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
         },
         {
-          "fact_id": "f87",
+          "fact_id": "f29",
           "quote": "History of Type 1 diabetes mellitus (T1DM) or T2DM, or history of ketoacidosis or hyperosmolar state/coma. Prior, but not current, diagnosis of gestational diabetes is allowed if no history of diabetes is recorded since.",
           "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
         },
         {
-          "fact_id": "f96",
-          "quote": "Treatment with any approved or investigational GLP-1-RA-based therapy (e.g., GLP-1 receptor mono agonist, GLP-1/GIP receptor dual agonist, GLP-1/GIP/Gluc receptor triple agonist) within 6 months prior to randomization",
+          "fact_id": "f31",
+          "quote": "Prior or planned surgical treatment for obesity. Liposuction or abdominoplasty if performed more than 1 year prior to screening is allowed.",
           "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
         },
         {
-          "fact_id": "f19",
-          "quote": "RANDOMIZED",
-          "source_path": "protocolSection.designModule.designInfo.allocation"
+          "fact_id": "f32",
+          "quote": "History of acute or chronic pancreatitis or clinically significant gallbladder disease.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f33",
+          "quote": "Any of the following cardiovascular conditions within 3 months prior to screening: Acute myocardial infarction; Cerebrovascular accident (stroke)/transient ischemic attack; Unstable angina; Hospitalization due to congestive heart failure.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "5 kg within 3 months prior to screening",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f34",
+          "quote": "Treatment with any approved or investigational GLP-1-RA-based therapy (e.g., GLP-1 receptor mono agonist, GLP-1/GIP receptor dual agonist, GLP-1/GIP/Gluc receptor triple agonist) within 6 months prior to randomization",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
         }
       ]
     },
@@ -483,328 +708,453 @@
       "heading": "À quoi ressemblera ma participation ?",
       "simple": [
         {
-          "text": "Le groupe de traitement est attribué au hasard.",
+          "text": "Un tirage au sort place chaque participant dans l'un des 4 groupes.",
           "fact_ids": [
-            "f19"
+            "f1",
+            "f10",
+            "f12",
+            "f13",
+            "f14"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Le groupe de traitement est attribué au hasard.",
+          "display_text": "Un tirage au sort place chaque participant dans l'un des 4 groupes.",
           "original": [
             {
-              "fact_id": "f19",
-              "quote": "RANDOMIZED",
-              "source_path": "protocolSection.designModule.designInfo.allocation"
-            }
-          ]
-        },
-        {
-          "text": "Le groupe 1 reçoit le placebo, et les groupes 2, 3 et 4 reçoivent les schémas de doses 1, 2 et 3 d’enicepatide.",
-          "fact_ids": [
-            "f26",
-            "f27",
-            "f29",
-            "f31"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Le groupe 1 reçoit le placebo, et les groupes 2, 3 et 4 reçoivent les schémas de doses 1, 2 et 3 d’enicepatide.",
-          "original": [
+              "fact_id": "f1",
+              "quote": "A Phase III, Randomized, Double-Blind, Placebo-Controlled, Parallel Group Study to Evaluate the Efficacy and Safety of Once-Weekly RO7795068 Administered to Participants With Obesity or Overweight Without Type 2 Diabetes",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            },
             {
-              "fact_id": "f26",
+              "fact_id": "f10",
               "quote": "Arm 1: Placebo",
               "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
             },
             {
-              "fact_id": "f27",
+              "fact_id": "f12",
               "quote": "Arm 2: Enicepatide Dosing Regimen 1",
               "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
             },
             {
-              "fact_id": "f29",
+              "fact_id": "f13",
               "quote": "Arm 3: Enicepatide Dosing Regimen 2",
               "source_path": "protocolSection.armsInterventionsModule.armGroups[2].label"
             },
             {
-              "fact_id": "f31",
+              "fact_id": "f14",
               "quote": "Arm 4: Enicepatide Dosing Regimen 3",
               "source_path": "protocolSection.armsInterventionsModule.armGroups[3].label"
             }
           ]
         },
         {
-          "text": "Il faut pouvoir faire soi-même les injections, ou les recevoir d’une personne formée en cas de limitation physique ou de déficience visuelle.",
+          "text": "Un groupe reçoit le placebo, et 3 groupes reçoivent l'énicépatide selon des schémas de dose différents.",
           "fact_ids": [
-            "f86"
+            "f10",
+            "f12",
+            "f13",
+            "f14"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Il faut pouvoir faire soi-même les injections, ou les recevoir d’une personne formée en cas de limitation physique ou de déficience visuelle.",
+          "display_text": "Un groupe reçoit le placebo, et 3 groupes reçoivent l'énicépatide selon des schémas de dose différents.",
           "original": [
             {
-              "fact_id": "f86",
-              "quote": "Ability and willingness to self-administer the study drug (or receive an injection from a trained individual if visually impaired or with physical limitations)",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+              "fact_id": "f10",
+              "quote": "Arm 1: Placebo",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+            },
+            {
+              "fact_id": "f12",
+              "quote": "Arm 2: Enicepatide Dosing Regimen 1",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "Arm 3: Enicepatide Dosing Regimen 2",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[2].label"
+            },
+            {
+              "fact_id": "f14",
+              "quote": "Arm 4: Enicepatide Dosing Regimen 3",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[3].label"
             }
           ]
         },
         {
-          "text": "Le poids sera comparé au poids de départ à la semaine 72.",
+          "text": "Ni le participant ni le médecin de l'étude ne savent quel produit est donné.",
           "fact_ids": [
-            "f38"
+            "f5"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Le poids sera comparé au poids de départ à la semaine 72.",
+          "display_text": "Ni le participant ni le médecin de l'étude ne savent quel produit est donné.",
           "original": [
             {
-              "fact_id": "f38",
+              "fact_id": "f5",
+              "quote": "DOUBLE",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+            }
+          ]
+        },
+        {
+          "text": "Le produit est donné une fois par semaine avec un dispositif qui contient déjà le médicament.",
+          "fact_ids": [
+            "f11",
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le produit est donné une fois par semaine avec un dispositif qui contient déjà le médicament.",
+          "original": [
+            {
+              "fact_id": "f11",
+              "quote": "Placebo will be volume-matched and administered once weekly using an integrated drug-device combination product.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "Enicepatide will be administered once weekly at the randomized dosing regimen using an integrated drug-device combination product.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Le changement de poids, en pourcentage, est mesuré entre l'entrée dans l'étude et la semaine 72.",
+          "fact_ids": [
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le changement de poids, en pourcentage, est mesuré entre l'entrée dans l'étude et la semaine 72.",
+          "original": [
+            {
+              "fact_id": "f17",
               "quote": "Percent (%) Change from Baseline in Body Weight at Week 72",
               "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            }
+          ]
+        },
+        {
+          "text": "D'autres mesures sont prévues, par exemple le tour de taille et une IRM, un examen qui donne des images du corps.",
+          "fact_ids": [
+            "f20",
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres mesures sont prévues, par exemple le tour de taille et une IRM, un examen qui donne des images du corps.",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "Change from Baseline in Waist Circumference (cm) at Week 72",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].measure"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "Change from Baseline in Total Lean Tissue Volume (Litres) at Week 72, as Assessed by Magnetic Resonance Imaging (MRI)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[36].measure"
+            }
+          ]
+        },
+        {
+          "text": "Jusqu'à la semaine 72, des questionnaires suivent l'humeur et le risque de pensées suicidaires.",
+          "fact_ids": [
+            "f24",
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Jusqu'à la semaine 72, des questionnaires suivent l'humeur et le risque de pensées suicidaires.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "Change from Baseline in the Columbia-Suicide Severity Rating Scale (C-SSRS) Score Through Week 72",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[41].measure"
+            },
+            {
+              "fact_id": "f25",
+              "quote": "Change from Baseline in the Patient Health Questionnaire-9 (PHQ-9) Score Through Week 72",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[42].measure"
             }
           ]
         }
       ],
       "detailed": [
         {
-          "text": "La répartition entre les groupes se fait au hasard.",
+          "text": "Les participants sont répartis par tirage au sort dans l'un des 4 groupes : placebo, ou énicépatide selon le schéma posologique 1, 2 ou 3.",
           "fact_ids": [
-            "f19"
+            "f1",
+            "f10",
+            "f12",
+            "f13",
+            "f14"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "La répartition entre les groupes se fait au hasard.",
+          "display_text": "Les participants sont répartis par tirage au sort dans l'un des 4 groupes : placebo, ou énicépatide selon le schéma posologique 1, 2 ou 3.",
           "original": [
             {
-              "fact_id": "f19",
-              "quote": "RANDOMIZED",
-              "source_path": "protocolSection.designModule.designInfo.allocation"
-            }
-          ]
-        },
-        {
-          "text": "Le groupe 1 reçoit le placebo, tandis que les groupes 2, 3 et 4 reçoivent respectivement les schémas de doses 1, 2 et 3 d’enicepatide.",
-          "fact_ids": [
-            "f26",
-            "f27",
-            "f29",
-            "f31"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Le groupe 1 reçoit le placebo, tandis que les groupes 2, 3 et 4 reçoivent respectivement les schémas de doses 1, 2 et 3 d’enicepatide.",
-          "original": [
+              "fact_id": "f1",
+              "quote": "A Phase III, Randomized, Double-Blind, Placebo-Controlled, Parallel Group Study to Evaluate the Efficacy and Safety of Once-Weekly RO7795068 Administered to Participants With Obesity or Overweight Without Type 2 Diabetes",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            },
             {
-              "fact_id": "f26",
+              "fact_id": "f10",
               "quote": "Arm 1: Placebo",
               "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
             },
             {
-              "fact_id": "f27",
+              "fact_id": "f12",
               "quote": "Arm 2: Enicepatide Dosing Regimen 1",
               "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
             },
             {
-              "fact_id": "f29",
+              "fact_id": "f13",
               "quote": "Arm 3: Enicepatide Dosing Regimen 2",
               "source_path": "protocolSection.armsInterventionsModule.armGroups[2].label"
             },
             {
-              "fact_id": "f31",
+              "fact_id": "f14",
               "quote": "Arm 4: Enicepatide Dosing Regimen 3",
               "source_path": "protocolSection.armsInterventionsModule.armGroups[3].label"
             }
           ]
         },
         {
-          "text": "Les participants et les investigateurs ne savent pas quel traitement est attribué.",
+          "text": "Le produit, énicépatide ou placebo de même volume, est administré une fois par semaine avec un dispositif intégré qui combine le médicament et son système d'administration.",
           "fact_ids": [
-            "f22",
-            "f23",
-            "f24"
+            "f11",
+            "f15"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Les participants et les investigateurs ne savent pas quel traitement est attribué.",
+          "display_text": "Le produit, énicépatide ou placebo de même volume, est administré une fois par semaine avec un dispositif intégré qui combine le médicament et son système d'administration.",
           "original": [
             {
-              "fact_id": "f22",
-              "quote": "DOUBLE",
-              "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+              "fact_id": "f11",
+              "quote": "Placebo will be volume-matched and administered once weekly using an integrated drug-device combination product.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
             },
             {
+              "fact_id": "f15",
+              "quote": "Enicepatide will be administered once weekly at the randomized dosing regimen using an integrated drug-device combination product.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Le traitement est en double aveugle : ni le participant ni l'investigateur ne savent quel produit est donné.",
+          "fact_ids": [
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le traitement est en double aveugle : ni le participant ni l'investigateur ne savent quel produit est donné.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "DOUBLE",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+            }
+          ]
+        },
+        {
+          "text": "Le poids est suivi jusqu'à la semaine 72, avec la proportion de participants perdant au moins 5 % ou au moins 30 % de leur poids.",
+          "fact_ids": [
+            "f17",
+            "f18",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le poids est suivi jusqu'à la semaine 72, avec la proportion de participants perdant au moins 5 % ou au moins 30 % de leur poids.",
+          "original": [
+            {
+              "fact_id": "f17",
+              "quote": "Percent (%) Change from Baseline in Body Weight at Week 72",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f18",
+              "quote": "Percentage of Participants Achieving ≥5% Body Weight Loss from Baseline at Week 72",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "Percentage of Participants Achieving ≥30% Body Weight Loss from Baseline at Week 72",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[32].measure"
+            }
+          ]
+        },
+        {
+          "text": "D'autres mesures sont prévues à la semaine 72 : le tour de taille en cm, l'HbA1c (moyenne du sucre dans le sang) inférieure à 5,7 %, et le volume de tissu maigre total en litres mesuré par IRM.",
+          "fact_ids": [
+            "f20",
+            "f21",
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres mesures sont prévues à la semaine 72 : le tour de taille en cm, l'HbA1c (moyenne du sucre dans le sang) inférieure à 5,7 %, et le volume de tissu maigre total en litres mesuré par IRM.",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "Change from Baseline in Waist Circumference (cm) at Week 72",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].measure"
+            },
+            {
+              "fact_id": "f21",
+              "quote": "Percentage of Participants Achieving Normoglycemia (HbA1c <5.7%) at Week 72",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[17].measure"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "Change from Baseline in Total Lean Tissue Volume (Litres) at Week 72, as Assessed by Magnetic Resonance Imaging (MRI)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[36].measure"
+            }
+          ]
+        },
+        {
+          "text": "La sécurité est suivie par la fréquence et la gravité des événements indésirables, et par les questionnaires C-SSRS, sur le risque suicidaire, et PHQ-9, jusqu'à la semaine 72.",
+          "fact_ids": [
+            "f23",
+            "f24",
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La sécurité est suivie par la fréquence et la gravité des événements indésirables, et par les questionnaires C-SSRS, sur le risque suicidaire, et PHQ-9, jusqu'à la semaine 72.",
+          "original": [
+            {
               "fact_id": "f23",
-              "quote": "PARTICIPANT",
-              "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[0]"
+              "quote": "Incidence and Severity of Adverse Events, with Severity Determined According to Mild/Moderate/Severe Criteria",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[40].measure"
             },
             {
               "fact_id": "f24",
-              "quote": "INVESTIGATOR",
-              "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[1]"
-            }
-          ]
-        },
-        {
-          "text": "Les participants doivent pouvoir et vouloir faire eux-mêmes les injections, avec la possibilité de les recevoir d’une personne formée en cas de déficience visuelle ou de limitation physique.",
-          "fact_ids": [
-            "f86"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Les participants doivent pouvoir et vouloir faire eux-mêmes les injections, avec la possibilité de les recevoir d’une personne formée en cas de déficience visuelle ou de limitation physique.",
-          "original": [
-            {
-              "fact_id": "f86",
-              "quote": "Ability and willingness to self-administer the study drug (or receive an injection from a trained individual if visually impaired or with physical limitations)",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            }
-          ]
-        },
-        {
-          "text": "Les évaluations prévues à la semaine 72 comprennent les changements de poids en kg et de tour de taille en cm par rapport au départ.",
-          "fact_ids": [
-            "f45",
-            "f46"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Les évaluations prévues à la semaine 72 comprennent les changements de poids en kg et de tour de taille en cm par rapport au départ.",
-          "original": [
-            {
-              "fact_id": "f45",
-              "quote": "Change from Baseline in Body Weight (kg) at Week 72",
-              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].measure"
+              "quote": "Change from Baseline in the Columbia-Suicide Severity Rating Scale (C-SSRS) Score Through Week 72",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[41].measure"
             },
             {
-              "fact_id": "f46",
-              "quote": "Change from Baseline in Waist Circumference (cm) at Week 72",
-              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].measure"
+              "fact_id": "f25",
+              "quote": "Change from Baseline in the Patient Health Questionnaire-9 (PHQ-9) Score Through Week 72",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[42].measure"
             }
           ]
-        },
-        {
-          "text": "Des questionnaires permettront aussi d’évaluer les changements de qualité de vie à la semaine 72.",
-          "fact_ids": [
-            "f64",
-            "f65"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Des questionnaires permettront aussi d’évaluer les changements de qualité de vie à la semaine 72.",
-          "original": [
-            {
-              "fact_id": "f64",
-              "quote": "Change from Baseline in Health Related Quality of Life (HRQoL) as Assessed by the SF-36v2 Acute Form Domain Scores and Component Summary Scores at Week 72",
-              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[24].measure"
-            },
-            {
-              "fact_id": "f65",
-              "quote": "Change from Baseline in HRQoL as Assessed by the Impact of Weight on Quality of Life-Lite Clinical Trials Version (IWQoL-Lite-CT) Questionnaire Domain Scores and Total Score at Week 72",
-              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[25].measure"
-            }
-          ]
-        },
-        {
-          "text": "Quelle est la durée du suivi ?",
-          "fact_ids": [],
-          "kind": "guidance",
-          "audience": "centre",
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Quelle est la durée du suivi ?",
-          "original": []
         }
       ],
       "original": [
         {
-          "fact_id": "f19",
-          "quote": "RANDOMIZED",
-          "source_path": "protocolSection.designModule.designInfo.allocation"
+          "fact_id": "f1",
+          "quote": "A Phase III, Randomized, Double-Blind, Placebo-Controlled, Parallel Group Study to Evaluate the Efficacy and Safety of Once-Weekly RO7795068 Administered to Participants With Obesity or Overweight Without Type 2 Diabetes",
+          "source_path": "protocolSection.identificationModule.officialTitle"
         },
         {
-          "fact_id": "f26",
+          "fact_id": "f10",
           "quote": "Arm 1: Placebo",
           "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
         },
         {
-          "fact_id": "f27",
+          "fact_id": "f12",
           "quote": "Arm 2: Enicepatide Dosing Regimen 1",
           "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
         },
         {
-          "fact_id": "f29",
+          "fact_id": "f13",
           "quote": "Arm 3: Enicepatide Dosing Regimen 2",
           "source_path": "protocolSection.armsInterventionsModule.armGroups[2].label"
         },
         {
-          "fact_id": "f31",
+          "fact_id": "f14",
           "quote": "Arm 4: Enicepatide Dosing Regimen 3",
           "source_path": "protocolSection.armsInterventionsModule.armGroups[3].label"
         },
         {
-          "fact_id": "f86",
-          "quote": "Ability and willingness to self-administer the study drug (or receive an injection from a trained individual if visually impaired or with physical limitations)",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f38",
-          "quote": "Percent (%) Change from Baseline in Body Weight at Week 72",
-          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
-        },
-        {
-          "fact_id": "f22",
+          "fact_id": "f5",
           "quote": "DOUBLE",
           "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
         },
         {
-          "fact_id": "f23",
-          "quote": "PARTICIPANT",
-          "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[0]"
+          "fact_id": "f11",
+          "quote": "Placebo will be volume-matched and administered once weekly using an integrated drug-device combination product.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
         },
         {
-          "fact_id": "f24",
-          "quote": "INVESTIGATOR",
-          "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[1]"
+          "fact_id": "f15",
+          "quote": "Enicepatide will be administered once weekly at the randomized dosing regimen using an integrated drug-device combination product.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
         },
         {
-          "fact_id": "f45",
-          "quote": "Change from Baseline in Body Weight (kg) at Week 72",
-          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].measure"
+          "fact_id": "f17",
+          "quote": "Percent (%) Change from Baseline in Body Weight at Week 72",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
         },
         {
-          "fact_id": "f46",
+          "fact_id": "f20",
           "quote": "Change from Baseline in Waist Circumference (cm) at Week 72",
           "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].measure"
         },
         {
-          "fact_id": "f64",
-          "quote": "Change from Baseline in Health Related Quality of Life (HRQoL) as Assessed by the SF-36v2 Acute Form Domain Scores and Component Summary Scores at Week 72",
-          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[24].measure"
+          "fact_id": "f22",
+          "quote": "Change from Baseline in Total Lean Tissue Volume (Litres) at Week 72, as Assessed by Magnetic Resonance Imaging (MRI)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[36].measure"
         },
         {
-          "fact_id": "f65",
-          "quote": "Change from Baseline in HRQoL as Assessed by the Impact of Weight on Quality of Life-Lite Clinical Trials Version (IWQoL-Lite-CT) Questionnaire Domain Scores and Total Score at Week 72",
-          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[25].measure"
+          "fact_id": "f24",
+          "quote": "Change from Baseline in the Columbia-Suicide Severity Rating Scale (C-SSRS) Score Through Week 72",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[41].measure"
+        },
+        {
+          "fact_id": "f25",
+          "quote": "Change from Baseline in the Patient Health Questionnaire-9 (PHQ-9) Score Through Week 72",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[42].measure"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "Percentage of Participants Achieving ≥5% Body Weight Loss from Baseline at Week 72",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "Percentage of Participants Achieving ≥30% Body Weight Loss from Baseline at Week 72",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[32].measure"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "Percentage of Participants Achieving Normoglycemia (HbA1c <5.7%) at Week 72",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[17].measure"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "Incidence and Severity of Adverse Events, with Severity Determined According to Mild/Moderate/Severe Criteria",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[40].measure"
         }
       ]
     },
@@ -812,44 +1162,86 @@
       "heading": "Pourquoi participer ?",
       "simple": [
         {
-          "text": "L’objectif est de mieux évaluer les effets de l’enicepatide sur le poids et sa sécurité.",
+          "text": "L'étude veut mesurer l'effet de l'énicépatide sur le poids, comparé au placebo.",
           "fact_ids": [
-            "f13"
+            "f3",
+            "f17"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "L’objectif est de mieux évaluer les effets de l’enicepatide sur le poids et sa sécurité.",
+          "display_text": "L'étude veut mesurer l'effet de l'énicépatide sur le poids, comparé au placebo.",
           "original": [
             {
-              "fact_id": "f13",
+              "fact_id": "f3",
               "quote": "The purpose of this study is to assess the efficacy and safety of enicepatide, a dual glucagon like peptide-1 (GLP-1)/glucose-dependent insulinotropic polypeptide (GIP) receptor agonist (RA), at multiple doses compared with placebo for weight management in participants without Type 2 diabetes mellitus (T2DM) who have obesity or overweight with at least one weight-related comorbidity.",
               "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "Percent (%) Change from Baseline in Body Weight at Week 72",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
             }
           ]
         },
         {
-          "text": "Les effets indésirables seront suivis jusqu’à la semaine 72.",
+          "text": "Elle compte la part des participants qui perdent au moins 5 % ou au moins 30 % de leur poids.",
           "fact_ids": [
-            "f80",
-            "f81"
+            "f18",
+            "f19"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Les effets indésirables seront suivis jusqu’à la semaine 72.",
+          "display_text": "Elle compte la part des participants qui perdent au moins 5 % ou au moins 30 % de leur poids.",
           "original": [
             {
-              "fact_id": "f80",
-              "quote": "Incidence and Severity of Adverse Events, with Severity Determined According to Mild/Moderate/Severe Criteria",
-              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[40].measure"
+              "fact_id": "f18",
+              "quote": "Percentage of Participants Achieving ≥5% Body Weight Loss from Baseline at Week 72",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
             },
             {
-              "fact_id": "f81",
-              "quote": "Baseline through Week 72",
-              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[40].timeFrame"
+              "fact_id": "f19",
+              "quote": "Percentage of Participants Achieving ≥30% Body Weight Loss from Baseline at Week 72",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[32].measure"
+            }
+          ]
+        },
+        {
+          "text": "Le retour à un sucre sanguin normal est vérifié, avec une HbA1c, la moyenne du sucre dans le sang, sous 5,7 %.",
+          "fact_ids": [
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le retour à un sucre sanguin normal est vérifié, avec une HbA1c, la moyenne du sucre dans le sang, sous 5,7 %.",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "Percentage of Participants Achieving Normoglycemia (HbA1c <5.7%) at Week 72",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[17].measure"
+            }
+          ]
+        },
+        {
+          "text": "Les effets indésirables, c'est-à-dire les effets non voulus, sont notés selon leur gravité : léger, modéré ou sévère.",
+          "fact_ids": [
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les effets indésirables, c'est-à-dire les effets non voulus, sont notés selon leur gravité : léger, modéré ou sévère.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "Incidence and Severity of Adverse Events, with Severity Determined According to Mild/Moderate/Severe Criteria",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[40].measure"
             }
           ]
         },
@@ -866,92 +1258,134 @@
       ],
       "detailed": [
         {
-          "text": "L’étude cherche à déterminer les effets de plusieurs doses d’enicepatide sur le poids et leur sécurité par rapport au placebo.",
+          "text": "L'étude vise à évaluer l'efficacité et la sécurité de l'énicépatide à plusieurs doses par rapport au placebo.",
           "fact_ids": [
-            "f13"
+            "f3"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "L’étude cherche à déterminer les effets de plusieurs doses d’enicepatide sur le poids et leur sécurité par rapport au placebo.",
+          "display_text": "L'étude vise à évaluer l'efficacité et la sécurité de l'énicépatide à plusieurs doses par rapport au placebo.",
           "original": [
             {
-              "fact_id": "f13",
+              "fact_id": "f3",
               "quote": "The purpose of this study is to assess the efficacy and safety of enicepatide, a dual glucagon like peptide-1 (GLP-1)/glucose-dependent insulinotropic polypeptide (GIP) receptor agonist (RA), at multiple doses compared with placebo for weight management in participants without Type 2 diabetes mellitus (T2DM) who have obesity or overweight with at least one weight-related comorbidity.",
               "source_path": "protocolSection.descriptionModule.briefSummary"
             }
           ]
         },
         {
-          "text": "Elle prévoit notamment de mesurer la proportion de participants ayant perdu au moins 5 %, 10 %, 15 %, 20 %, 25 % ou 30 % de leur poids de départ à la semaine 72.",
+          "text": "Les mesures prévues portent sur la variation du poids à la semaine 72 et sur la proportion de participants perdant au moins 5 % ou au moins 30 % de leur poids.",
           "fact_ids": [
-            "f40",
-            "f41",
-            "f42",
-            "f43",
-            "f44",
-            "f72"
+            "f17",
+            "f18",
+            "f19"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Elle prévoit notamment de mesurer la proportion de participants ayant perdu au moins 5 %, 10 %, 15 %, 20 %, 25 % ou 30 % de leur poids de départ à la semaine 72.",
+          "display_text": "Les mesures prévues portent sur la variation du poids à la semaine 72 et sur la proportion de participants perdant au moins 5 % ou au moins 30 % de leur poids.",
           "original": [
             {
-              "fact_id": "f40",
+              "fact_id": "f17",
+              "quote": "Percent (%) Change from Baseline in Body Weight at Week 72",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f18",
               "quote": "Percentage of Participants Achieving ≥5% Body Weight Loss from Baseline at Week 72",
               "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
             },
             {
-              "fact_id": "f41",
-              "quote": "Percentage of Participants Achieving ≥10% Body Weight Loss from Baseline at Week 72",
-              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
-            },
-            {
-              "fact_id": "f42",
-              "quote": "Percentage of Participants Achieving ≥15% Body Weight Loss from Baseline at Week 72",
-              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
-            },
-            {
-              "fact_id": "f43",
-              "quote": "Percentage of Participants Achieving ≥20% Body Weight Loss from Baseline at Week 72",
-              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].measure"
-            },
-            {
-              "fact_id": "f44",
-              "quote": "Percentage of Participants Achieving ≥25% Body Weight Loss from Baseline at Week 72",
-              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].measure"
-            },
-            {
-              "fact_id": "f72",
+              "fact_id": "f19",
               "quote": "Percentage of Participants Achieving ≥30% Body Weight Loss from Baseline at Week 72",
               "source_path": "protocolSection.outcomesModule.secondaryOutcomes[32].measure"
             }
           ]
         },
         {
-          "text": "La fréquence et la sévérité des effets indésirables seront évaluées du début de l’étude jusqu’à la semaine 72, en les classant comme légers, modérés ou sévères.",
+          "text": "L'étude examine aussi le tour de taille, l'atteinte d'un sucre sanguin normal (HbA1c <5,7 %) et le volume de tissu maigre à la semaine 72.",
           "fact_ids": [
-            "f80",
-            "f81"
+            "f20",
+            "f21",
+            "f22"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "La fréquence et la sévérité des effets indésirables seront évaluées du début de l’étude jusqu’à la semaine 72, en les classant comme légers, modérés ou sévères.",
+          "display_text": "L'étude examine aussi le tour de taille, l'atteinte d'un sucre sanguin normal (HbA1c <5,7 %) et le volume de tissu maigre à la semaine 72.",
           "original": [
             {
-              "fact_id": "f80",
+              "fact_id": "f20",
+              "quote": "Change from Baseline in Waist Circumference (cm) at Week 72",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].measure"
+            },
+            {
+              "fact_id": "f21",
+              "quote": "Percentage of Participants Achieving Normoglycemia (HbA1c <5.7%) at Week 72",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[17].measure"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "Change from Baseline in Total Lean Tissue Volume (Litres) at Week 72, as Assessed by Magnetic Resonance Imaging (MRI)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[36].measure"
+            }
+          ]
+        },
+        {
+          "text": "Les événements indésirables sont classés en léger, modéré ou sévère, et l'humeur et le risque suicidaire sont surveillés par questionnaires.",
+          "fact_ids": [
+            "f23",
+            "f24",
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les événements indésirables sont classés en léger, modéré ou sévère, et l'humeur et le risque suicidaire sont surveillés par questionnaires.",
+          "original": [
+            {
+              "fact_id": "f23",
               "quote": "Incidence and Severity of Adverse Events, with Severity Determined According to Mild/Moderate/Severe Criteria",
               "source_path": "protocolSection.outcomesModule.secondaryOutcomes[40].measure"
             },
             {
-              "fact_id": "f81",
-              "quote": "Baseline through Week 72",
-              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[40].timeFrame"
+              "fact_id": "f24",
+              "quote": "Change from Baseline in the Columbia-Suicide Severity Rating Scale (C-SSRS) Score Through Week 72",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[41].measure"
+            },
+            {
+              "fact_id": "f25",
+              "quote": "Change from Baseline in the Patient Health Questionnaire-9 (PHQ-9) Score Through Week 72",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[42].measure"
+            }
+          ]
+        },
+        {
+          "text": "Comme l'essai est contrôlé par placebo, un participant peut recevoir le placebo, sans produit actif.",
+          "fact_ids": [
+            "f1",
+            "f10"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comme l'essai est contrôlé par placebo, un participant peut recevoir le placebo, sans produit actif.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "A Phase III, Randomized, Double-Blind, Placebo-Controlled, Parallel Group Study to Evaluate the Efficacy and Safety of Once-Weekly RO7795068 Administered to Participants With Obesity or Overweight Without Type 2 Diabetes",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            },
+            {
+              "fact_id": "f10",
+              "quote": "Arm 1: Placebo",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
             }
           ]
         },
@@ -968,49 +1402,64 @@
       ],
       "original": [
         {
-          "fact_id": "f13",
+          "fact_id": "f3",
           "quote": "The purpose of this study is to assess the efficacy and safety of enicepatide, a dual glucagon like peptide-1 (GLP-1)/glucose-dependent insulinotropic polypeptide (GIP) receptor agonist (RA), at multiple doses compared with placebo for weight management in participants without Type 2 diabetes mellitus (T2DM) who have obesity or overweight with at least one weight-related comorbidity.",
           "source_path": "protocolSection.descriptionModule.briefSummary"
         },
         {
-          "fact_id": "f80",
-          "quote": "Incidence and Severity of Adverse Events, with Severity Determined According to Mild/Moderate/Severe Criteria",
-          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[40].measure"
+          "fact_id": "f17",
+          "quote": "Percent (%) Change from Baseline in Body Weight at Week 72",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
         },
         {
-          "fact_id": "f81",
-          "quote": "Baseline through Week 72",
-          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[40].timeFrame"
-        },
-        {
-          "fact_id": "f40",
+          "fact_id": "f18",
           "quote": "Percentage of Participants Achieving ≥5% Body Weight Loss from Baseline at Week 72",
           "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
         },
         {
-          "fact_id": "f41",
-          "quote": "Percentage of Participants Achieving ≥10% Body Weight Loss from Baseline at Week 72",
-          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
-        },
-        {
-          "fact_id": "f42",
-          "quote": "Percentage of Participants Achieving ≥15% Body Weight Loss from Baseline at Week 72",
-          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
-        },
-        {
-          "fact_id": "f43",
-          "quote": "Percentage of Participants Achieving ≥20% Body Weight Loss from Baseline at Week 72",
-          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].measure"
-        },
-        {
-          "fact_id": "f44",
-          "quote": "Percentage of Participants Achieving ≥25% Body Weight Loss from Baseline at Week 72",
-          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].measure"
-        },
-        {
-          "fact_id": "f72",
+          "fact_id": "f19",
           "quote": "Percentage of Participants Achieving ≥30% Body Weight Loss from Baseline at Week 72",
           "source_path": "protocolSection.outcomesModule.secondaryOutcomes[32].measure"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "Percentage of Participants Achieving Normoglycemia (HbA1c <5.7%) at Week 72",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[17].measure"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "Incidence and Severity of Adverse Events, with Severity Determined According to Mild/Moderate/Severe Criteria",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[40].measure"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "Change from Baseline in Waist Circumference (cm) at Week 72",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].measure"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "Change from Baseline in Total Lean Tissue Volume (Litres) at Week 72, as Assessed by Magnetic Resonance Imaging (MRI)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[36].measure"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "Change from Baseline in the Columbia-Suicide Severity Rating Scale (C-SSRS) Score Through Week 72",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[41].measure"
+        },
+        {
+          "fact_id": "f25",
+          "quote": "Change from Baseline in the Patient Health Questionnaire-9 (PHQ-9) Score Through Week 72",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[42].measure"
+        },
+        {
+          "fact_id": "f1",
+          "quote": "A Phase III, Randomized, Double-Blind, Placebo-Controlled, Parallel Group Study to Evaluate the Efficacy and Safety of Once-Weekly RO7795068 Administered to Participants With Obesity or Overweight Without Type 2 Diabetes",
+          "source_path": "protocolSection.identificationModule.officialTitle"
+        },
+        {
+          "fact_id": "f10",
+          "quote": "Arm 1: Placebo",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
         }
       ]
     },
@@ -1018,38 +1467,204 @@
       "heading": "Que demander à votre médecin ?",
       "simple": [
         {
-          "text": "Mon indice de masse corporelle et mes problèmes de santé correspondent-ils aux critères à examiner ?",
+          "text": "Un diabète pendant une grossesse, dans mon passé, pose-t-il problème pour cette étude ?",
           "fact_ids": [
-            "f84"
+            "f29"
           ],
           "kind": "fact",
           "audience": "doctor",
           "status": "validated",
           "reasons": [],
-          "display_text": "Mon indice de masse corporelle et mes problèmes de santé correspondent-ils aux critères à examiner ?",
+          "display_text": "Un diabète pendant une grossesse, dans mon passé, pose-t-il problème pour cette étude ?",
           "original": [
             {
-              "fact_id": "f84",
-              "quote": "Participants must have at screening:\n\n  1. Body mass index (BMI) greater than or equal to (≥)30.0 kg/m\\^2; or\n  2. BMI ≥27.0 kg/m\\^2 and \\<30.0 kg/m\\^2 with at least one weight-related comorbidity, such as prediabetes, hypertension, dyslipidemia, diagnosis of obstructive sleep apnea, or weight-related cardiovascular disease",
+              "fact_id": "f29",
+              "quote": "History of Type 1 diabetes mellitus (T1DM) or T2DM, or history of ketoacidosis or hyperosmolar state/coma. Prior, but not current, diagnosis of gestational diabetes is allowed if no history of diabetes is recorded since.",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             }
           ]
         },
         {
-          "text": "Mes traitements des 6 derniers mois comprennent-ils un traitement à base de GLP-1 qui exclurait la participation ?",
+          "text": "Un médicament de type GLP-1 pris ces 6 derniers mois empêche-t-il de participer ?",
           "fact_ids": [
-            "f96"
+            "f34"
           ],
           "kind": "fact",
           "audience": "doctor",
           "status": "validated",
           "reasons": [],
-          "display_text": "Mes traitements des 6 derniers mois comprennent-ils un traitement à base de GLP-1 qui exclurait la participation ?",
+          "display_text": "Un médicament de type GLP-1 pris ces 6 derniers mois empêche-t-il de participer ?",
           "original": [
             {
-              "fact_id": "f96",
+              "fact_id": "f34",
               "quote": "Treatment with any approved or investigational GLP-1-RA-based therapy (e.g., GLP-1 receptor mono agonist, GLP-1/GIP receptor dual agonist, GLP-1/GIP/Gluc receptor triple agonist) within 6 months prior to randomization",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Comment utilise-t-on chaque semaine le dispositif qui contient le produit ?",
+          "fact_ids": [
+            "f11",
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment utilise-t-on chaque semaine le dispositif qui contient le produit ?",
+          "original": [
+            {
+              "fact_id": "f11",
+              "quote": "Placebo will be volume-matched and administered once weekly using an integrated drug-device combination product.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "Enicepatide will be administered once weekly at the randomized dosing regimen using an integrated drug-device combination product.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        },
+        {
+          "text": "Comment organiser les déplacements et les rendez-vous ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Mon IMC et mes problèmes de santé liés au poids correspondent-ils aux critères de l'étude ?",
+          "fact_ids": [
+            "f26",
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mon IMC et mes problèmes de santé liés au poids correspondent-ils aux critères de l'étude ?",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "Body mass index (BMI) greater than or equal to (≥)30.0 kg/m",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f27",
+              "quote": "with at least one weight-related comorbidity, such as prediabetes, hypertension, dyslipidemia, diagnosis of obstructive sleep apnea, or weight-related cardiovascular disease",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Mes antécédents, comme un diabète pendant une grossesse, une pancréatite ou une maladie de la vésicule biliaire, comptent-ils pour la participation ?",
+          "fact_ids": [
+            "f29",
+            "f32"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mes antécédents, comme un diabète pendant une grossesse, une pancréatite ou une maladie de la vésicule biliaire, comptent-ils pour la participation ?",
+          "original": [
+            {
+              "fact_id": "f29",
+              "quote": "History of Type 1 diabetes mellitus (T1DM) or T2DM, or history of ketoacidosis or hyperosmolar state/coma. Prior, but not current, diagnosis of gestational diabetes is allowed if no history of diabetes is recorded since.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f32",
+              "quote": "History of acute or chronic pancreatitis or clinically significant gallbladder disease.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Un traitement de type GLP-1 pris dans les 6 derniers mois empêche-t-il de participer ?",
+          "fact_ids": [
+            "f34"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un traitement de type GLP-1 pris dans les 6 derniers mois empêche-t-il de participer ?",
+          "original": [
+            {
+              "fact_id": "f34",
+              "quote": "Treatment with any approved or investigational GLP-1-RA-based therapy (e.g., GLP-1 receptor mono agonist, GLP-1/GIP receptor dual agonist, GLP-1/GIP/Gluc receptor triple agonist) within 6 months prior to randomization",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Comment s'utilise le dispositif hebdomadaire, et qui montre comment s'en servir ?",
+          "fact_ids": [
+            "f11",
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment s'utilise le dispositif hebdomadaire, et qui montre comment s'en servir ?",
+          "original": [
+            {
+              "fact_id": "f11",
+              "quote": "Placebo will be volume-matched and administered once weekly using an integrated drug-device combination product.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "Enicepatide will be administered once weekly at the randomized dosing regimen using an integrated drug-device combination product.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Quand ont lieu l'IRM et les questionnaires sur l'humeur pendant les 72 semaines ?",
+          "fact_ids": [
+            "f22",
+            "f24",
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quand ont lieu l'IRM et les questionnaires sur l'humeur pendant les 72 semaines ?",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "Change from Baseline in Total Lean Tissue Volume (Litres) at Week 72, as Assessed by Magnetic Resonance Imaging (MRI)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[36].measure"
+            },
+            {
+              "fact_id": "f24",
+              "quote": "Change from Baseline in the Columbia-Suicide Severity Rating Scale (C-SSRS) Score Through Week 72",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[41].measure"
+            },
+            {
+              "fact_id": "f25",
+              "quote": "Change from Baseline in the Patient Health Questionnaire-9 (PHQ-9) Score Through Week 72",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[42].measure"
             }
           ]
         },
@@ -1057,137 +1672,83 @@
           "text": "Quels risques faut-il prendre en compte ?",
           "fact_ids": [],
           "kind": "guidance",
-          "audience": "doctor",
+          "audience": null,
           "status": "validated",
           "reasons": [],
           "display_text": "Quels risques faut-il prendre en compte ?",
           "original": []
         },
         {
-          "text": "Comment organiser les déplacements et les rendez-vous ?",
-          "fact_ids": [],
-          "kind": "guidance",
-          "audience": "centre",
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
-          "original": []
-        }
-      ],
-      "detailed": [
-        {
-          "text": "Mon indice de masse corporelle et mes problèmes de santé liés au poids correspondent-ils aux critères à examiner ?",
-          "fact_ids": [
-            "f84"
-          ],
-          "kind": "fact",
-          "audience": "doctor",
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Mon indice de masse corporelle et mes problèmes de santé liés au poids correspondent-ils aux critères à examiner ?",
-          "original": [
-            {
-              "fact_id": "f84",
-              "quote": "Participants must have at screening:\n\n  1. Body mass index (BMI) greater than or equal to (≥)30.0 kg/m\\^2; or\n  2. BMI ≥27.0 kg/m\\^2 and \\<30.0 kg/m\\^2 with at least one weight-related comorbidity, such as prediabetes, hypertension, dyslipidemia, diagnosis of obstructive sleep apnea, or weight-related cardiovascular disease",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            }
-          ]
-        },
-        {
-          "text": "Mes antécédents de diabète, y compris un éventuel diabète de grossesse, peuvent-ils empêcher la participation ?",
-          "fact_ids": [
-            "f87"
-          ],
-          "kind": "fact",
-          "audience": "doctor",
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Mes antécédents de diabète, y compris un éventuel diabète de grossesse, peuvent-ils empêcher la participation ?",
-          "original": [
-            {
-              "fact_id": "f87",
-              "quote": "History of Type 1 diabetes mellitus (T1DM) or T2DM, or history of ketoacidosis or hyperosmolar state/coma. Prior, but not current, diagnosis of gestational diabetes is allowed if no history of diabetes is recorded since.",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            }
-          ]
-        },
-        {
-          "text": "Ai-je reçu un traitement à base d’agoniste du récepteur GLP-1 dans les 6 mois avant la répartition entre les groupes ?",
-          "fact_ids": [
-            "f96"
-          ],
-          "kind": "fact",
-          "audience": "doctor",
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Ai-je reçu un traitement à base d’agoniste du récepteur GLP-1 dans les 6 mois avant la répartition entre les groupes ?",
-          "original": [
-            {
-              "fact_id": "f96",
-              "quote": "Treatment with any approved or investigational GLP-1-RA-based therapy (e.g., GLP-1 receptor mono agonist, GLP-1/GIP receptor dual agonist, GLP-1/GIP/Gluc receptor triple agonist) within 6 months prior to randomization",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            }
-          ]
-        },
-        {
-          "text": "En cas de limitation physique ou de déficience visuelle, comment organiser les injections par une personne formée ?",
-          "fact_ids": [
-            "f86"
-          ],
-          "kind": "fact",
-          "audience": "centre",
-          "status": "validated",
-          "reasons": [],
-          "display_text": "En cas de limitation physique ou de déficience visuelle, comment organiser les injections par une personne formée ?",
-          "original": [
-            {
-              "fact_id": "f86",
-              "quote": "Ability and willingness to self-administer the study drug (or receive an injection from a trained individual if visually impaired or with physical limitations)",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            }
-          ]
-        },
-        {
-          "text": "Comment organiser les déplacements et les rendez-vous ?",
-          "fact_ids": [],
-          "kind": "guidance",
-          "audience": "centre",
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
-          "original": []
-        },
-        {
           "text": "Quels frais resteraient à ma charge ?",
           "fact_ids": [],
           "kind": "guidance",
-          "audience": "centre",
+          "audience": null,
           "status": "validated",
           "reasons": [],
           "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        },
+        {
+          "text": "Comment organiser les déplacements et les rendez-vous ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
           "original": []
         }
       ],
       "original": [
         {
-          "fact_id": "f84",
-          "quote": "Participants must have at screening:\n\n  1. Body mass index (BMI) greater than or equal to (≥)30.0 kg/m\\^2; or\n  2. BMI ≥27.0 kg/m\\^2 and \\<30.0 kg/m\\^2 with at least one weight-related comorbidity, such as prediabetes, hypertension, dyslipidemia, diagnosis of obstructive sleep apnea, or weight-related cardiovascular disease",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f96",
-          "quote": "Treatment with any approved or investigational GLP-1-RA-based therapy (e.g., GLP-1 receptor mono agonist, GLP-1/GIP receptor dual agonist, GLP-1/GIP/Gluc receptor triple agonist) within 6 months prior to randomization",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f87",
+          "fact_id": "f29",
           "quote": "History of Type 1 diabetes mellitus (T1DM) or T2DM, or history of ketoacidosis or hyperosmolar state/coma. Prior, but not current, diagnosis of gestational diabetes is allowed if no history of diabetes is recorded since.",
           "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
         },
         {
-          "fact_id": "f86",
-          "quote": "Ability and willingness to self-administer the study drug (or receive an injection from a trained individual if visually impaired or with physical limitations)",
+          "fact_id": "f34",
+          "quote": "Treatment with any approved or investigational GLP-1-RA-based therapy (e.g., GLP-1 receptor mono agonist, GLP-1/GIP receptor dual agonist, GLP-1/GIP/Gluc receptor triple agonist) within 6 months prior to randomization",
           "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f11",
+          "quote": "Placebo will be volume-matched and administered once weekly using an integrated drug-device combination product.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "Enicepatide will be administered once weekly at the randomized dosing regimen using an integrated drug-device combination product.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+        },
+        {
+          "fact_id": "f26",
+          "quote": "Body mass index (BMI) greater than or equal to (≥)30.0 kg/m",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "with at least one weight-related comorbidity, such as prediabetes, hypertension, dyslipidemia, diagnosis of obstructive sleep apnea, or weight-related cardiovascular disease",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f32",
+          "quote": "History of acute or chronic pancreatitis or clinically significant gallbladder disease.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "Change from Baseline in Total Lean Tissue Volume (Litres) at Week 72, as Assessed by Magnetic Resonance Imaging (MRI)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[36].measure"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "Change from Baseline in the Columbia-Suicide Severity Rating Scale (C-SSRS) Score Through Week 72",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[41].measure"
+        },
+        {
+          "fact_id": "f25",
+          "quote": "Change from Baseline in the Patient Health Questionnaire-9 (PHQ-9) Score Through Week 72",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[42].measure"
         }
       ]
     },
@@ -1195,366 +1756,223 @@
       "heading": "Où ?",
       "simple": [
         {
-          "text": "L’étude recrute actuellement des participants.",
+          "text": "L'étude recrute actuellement des participants.",
           "fact_ids": [
-            "f4"
+            "f6"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "L’étude recrute actuellement des participants.",
+          "display_text": "L'étude recrute actuellement des participants.",
           "original": [
             {
-              "fact_id": "f4",
+              "fact_id": "f6",
               "quote": "RECRUITING",
               "source_path": "protocolSection.statusModule.overallStatus"
             }
           ]
         },
         {
-          "text": "Des centres participent en France, en Belgique et dans d’autres pays.",
+          "text": "Des centres se trouvent aux États-Unis, en France et au Royaume-Uni, par exemple à Anniston, Angers et Swansea.",
           "fact_ids": [
-            "f109",
-            "f104",
-            "f101"
+            "f36",
+            "f37",
+            "f38"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Des centres participent en France, en Belgique et dans d’autres pays.",
+          "display_text": "Des centres se trouvent aux États-Unis, en France et au Royaume-Uni, par exemple à Anniston, Angers et Swansea.",
           "original": [
             {
-              "fact_id": "f109",
-              "quote": "France",
-              "source_path": "protocolSection.contactsLocationsModule.locations[98].country"
+              "fact_id": "f36",
+              "quote": "Pinnacle Research Group",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
             },
             {
-              "fact_id": "f104",
-              "quote": "Belgium",
-              "source_path": "protocolSection.contactsLocationsModule.locations[56].country"
+              "fact_id": "f37",
+              "quote": "CHU d'Angers",
+              "source_path": "protocolSection.contactsLocationsModule.locations[98].facility"
             },
             {
-              "fact_id": "f101",
-              "quote": "United States",
-              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+              "fact_id": "f38",
+              "quote": "Singleton Hospital",
+              "source_path": "protocolSection.contactsLocationsModule.locations[208].facility"
             }
           ]
         },
         {
-          "text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
-          "fact_ids": [],
-          "kind": "guidance",
-          "audience": "centre",
+          "text": "Le début de l'étude a eu lieu le 16 mars 2026.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
-          "original": []
+          "display_text": "Le début de l'étude a eu lieu le 16 mars 2026.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "2026-03-16",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "La fin principale est prévue vers le 24 juillet 2028, et la fin complète vers le 28 août 2028.",
+          "fact_ids": [
+            "f8",
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La fin principale est prévue vers le 24 juillet 2028, et la fin complète vers le 28 août 2028.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "2028-07-24",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f9",
+              "quote": "2028-08-28",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
         }
       ],
       "detailed": [
         {
-          "text": "L’étude recrute actuellement des participants.",
+          "text": "L'étude est actuellement en recrutement.",
           "fact_ids": [
-            "f4"
+            "f6"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "L’étude recrute actuellement des participants.",
+          "display_text": "L'étude est actuellement en recrutement.",
           "original": [
             {
-              "fact_id": "f4",
+              "fact_id": "f6",
               "quote": "RECRUITING",
               "source_path": "protocolSection.statusModule.overallStatus"
             }
           ]
         },
         {
-          "text": "En Europe, des centres participent en France, en Belgique, en Allemagne, en Espagne, en Italie, aux Pays-Bas, en Pologne, en Tchéquie, en Hongrie et au Royaume-Uni.",
+          "text": "Elle a commencé le 16 mars 2026.",
           "fact_ids": [
-            "f109",
-            "f104",
-            "f110",
-            "f119",
-            "f113",
-            "f116",
-            "f117",
-            "f108",
-            "f111",
-            "f121"
+            "f7"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "En Europe, des centres participent en France, en Belgique, en Allemagne, en Espagne, en Italie, aux Pays-Bas, en Pologne, en Tchéquie, en Hongrie et au Royaume-Uni.",
+          "display_text": "Elle a commencé le 16 mars 2026.",
           "original": [
             {
-              "fact_id": "f109",
-              "quote": "France",
-              "source_path": "protocolSection.contactsLocationsModule.locations[98].country"
-            },
-            {
-              "fact_id": "f104",
-              "quote": "Belgium",
-              "source_path": "protocolSection.contactsLocationsModule.locations[56].country"
-            },
-            {
-              "fact_id": "f110",
-              "quote": "Germany",
-              "source_path": "protocolSection.contactsLocationsModule.locations[107].country"
-            },
-            {
-              "fact_id": "f119",
-              "quote": "Spain",
-              "source_path": "protocolSection.contactsLocationsModule.locations[182].country"
-            },
-            {
-              "fact_id": "f113",
-              "quote": "Italy",
-              "source_path": "protocolSection.contactsLocationsModule.locations[132].country"
-            },
-            {
-              "fact_id": "f116",
-              "quote": "Netherlands",
-              "source_path": "protocolSection.contactsLocationsModule.locations[157].country"
-            },
-            {
-              "fact_id": "f117",
-              "quote": "Poland",
-              "source_path": "protocolSection.contactsLocationsModule.locations[162].country"
-            },
-            {
-              "fact_id": "f108",
-              "quote": "Czechia",
-              "source_path": "protocolSection.contactsLocationsModule.locations[92].country"
-            },
-            {
-              "fact_id": "f111",
-              "quote": "Hungary",
-              "source_path": "protocolSection.contactsLocationsModule.locations[119].country"
-            },
-            {
-              "fact_id": "f121",
-              "quote": "United Kingdom",
-              "source_path": "protocolSection.contactsLocationsModule.locations[200].country"
+              "fact_id": "f7",
+              "quote": "2026-03-16",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
             }
           ]
         },
         {
-          "text": "Des centres participent aussi aux États-Unis, au Canada, au Mexique, en Argentine et au Brésil.",
+          "text": "La fin principale est estimée au 24 juillet 2028 et la fin de l'étude au 28 août 2028.",
           "fact_ids": [
-            "f101",
-            "f106",
-            "f115",
-            "f102",
-            "f105"
+            "f8",
+            "f9"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Des centres participent aussi aux États-Unis, au Canada, au Mexique, en Argentine et au Brésil.",
+          "display_text": "La fin principale est estimée au 24 juillet 2028 et la fin de l'étude au 28 août 2028.",
           "original": [
             {
-              "fact_id": "f101",
-              "quote": "United States",
-              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+              "fact_id": "f8",
+              "quote": "2028-07-24",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
             },
             {
-              "fact_id": "f106",
-              "quote": "Canada",
-              "source_path": "protocolSection.contactsLocationsModule.locations[69].country"
-            },
-            {
-              "fact_id": "f115",
-              "quote": "Mexico",
-              "source_path": "protocolSection.contactsLocationsModule.locations[148].country"
-            },
-            {
-              "fact_id": "f102",
-              "quote": "Argentina",
-              "source_path": "protocolSection.contactsLocationsModule.locations[44].country"
-            },
-            {
-              "fact_id": "f105",
-              "quote": "Brazil",
-              "source_path": "protocolSection.contactsLocationsModule.locations[61].country"
+              "fact_id": "f9",
+              "quote": "2028-08-28",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
             }
           ]
         },
         {
-          "text": "D’autres centres se trouvent en Australie, en Chine, en Inde, au Japon, en Corée du Sud et à Taïwan.",
+          "text": "Parmi les centres figurent Pinnacle Research Group à Anniston, en Alabama (États-Unis), le CHU d'Angers (France) et le Singleton Hospital à Swansea (Royaume-Uni).",
           "fact_ids": [
-            "f103",
-            "f107",
-            "f112",
-            "f114",
-            "f118",
-            "f120"
+            "f36",
+            "f37",
+            "f38"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "D’autres centres se trouvent en Australie, en Chine, en Inde, au Japon, en Corée du Sud et à Taïwan.",
+          "display_text": "Parmi les centres figurent Pinnacle Research Group à Anniston, en Alabama (États-Unis), le CHU d'Angers (France) et le Singleton Hospital à Swansea (Royaume-Uni).",
           "original": [
             {
-              "fact_id": "f103",
-              "quote": "Australia",
-              "source_path": "protocolSection.contactsLocationsModule.locations[51].country"
+              "fact_id": "f36",
+              "quote": "Pinnacle Research Group",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
             },
             {
-              "fact_id": "f107",
-              "quote": "China",
-              "source_path": "protocolSection.contactsLocationsModule.locations[77].country"
+              "fact_id": "f37",
+              "quote": "CHU d'Angers",
+              "source_path": "protocolSection.contactsLocationsModule.locations[98].facility"
             },
             {
-              "fact_id": "f112",
-              "quote": "India",
-              "source_path": "protocolSection.contactsLocationsModule.locations[126].country"
-            },
-            {
-              "fact_id": "f114",
-              "quote": "Japan",
-              "source_path": "protocolSection.contactsLocationsModule.locations[141].country"
-            },
-            {
-              "fact_id": "f118",
-              "quote": "South Korea",
-              "source_path": "protocolSection.contactsLocationsModule.locations[172].country"
-            },
-            {
-              "fact_id": "f120",
-              "quote": "Taiwan",
-              "source_path": "protocolSection.contactsLocationsModule.locations[192].country"
+              "fact_id": "f38",
+              "quote": "Singleton Hospital",
+              "source_path": "protocolSection.contactsLocationsModule.locations[208].facility"
             }
           ]
-        },
-        {
-          "text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
-          "fact_ids": [],
-          "kind": "guidance",
-          "audience": "centre",
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
-          "original": []
         }
       ],
       "original": [
         {
-          "fact_id": "f4",
+          "fact_id": "f6",
           "quote": "RECRUITING",
           "source_path": "protocolSection.statusModule.overallStatus"
         },
         {
-          "fact_id": "f109",
-          "quote": "France",
-          "source_path": "protocolSection.contactsLocationsModule.locations[98].country"
+          "fact_id": "f36",
+          "quote": "Pinnacle Research Group",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
         },
         {
-          "fact_id": "f104",
-          "quote": "Belgium",
-          "source_path": "protocolSection.contactsLocationsModule.locations[56].country"
+          "fact_id": "f37",
+          "quote": "CHU d'Angers",
+          "source_path": "protocolSection.contactsLocationsModule.locations[98].facility"
         },
         {
-          "fact_id": "f101",
-          "quote": "United States",
-          "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+          "fact_id": "f38",
+          "quote": "Singleton Hospital",
+          "source_path": "protocolSection.contactsLocationsModule.locations[208].facility"
         },
         {
-          "fact_id": "f110",
-          "quote": "Germany",
-          "source_path": "protocolSection.contactsLocationsModule.locations[107].country"
+          "fact_id": "f7",
+          "quote": "2026-03-16",
+          "source_path": "protocolSection.statusModule.startDateStruct.date"
         },
         {
-          "fact_id": "f119",
-          "quote": "Spain",
-          "source_path": "protocolSection.contactsLocationsModule.locations[182].country"
+          "fact_id": "f8",
+          "quote": "2028-07-24",
+          "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
         },
         {
-          "fact_id": "f113",
-          "quote": "Italy",
-          "source_path": "protocolSection.contactsLocationsModule.locations[132].country"
-        },
-        {
-          "fact_id": "f116",
-          "quote": "Netherlands",
-          "source_path": "protocolSection.contactsLocationsModule.locations[157].country"
-        },
-        {
-          "fact_id": "f117",
-          "quote": "Poland",
-          "source_path": "protocolSection.contactsLocationsModule.locations[162].country"
-        },
-        {
-          "fact_id": "f108",
-          "quote": "Czechia",
-          "source_path": "protocolSection.contactsLocationsModule.locations[92].country"
-        },
-        {
-          "fact_id": "f111",
-          "quote": "Hungary",
-          "source_path": "protocolSection.contactsLocationsModule.locations[119].country"
-        },
-        {
-          "fact_id": "f121",
-          "quote": "United Kingdom",
-          "source_path": "protocolSection.contactsLocationsModule.locations[200].country"
-        },
-        {
-          "fact_id": "f106",
-          "quote": "Canada",
-          "source_path": "protocolSection.contactsLocationsModule.locations[69].country"
-        },
-        {
-          "fact_id": "f115",
-          "quote": "Mexico",
-          "source_path": "protocolSection.contactsLocationsModule.locations[148].country"
-        },
-        {
-          "fact_id": "f102",
-          "quote": "Argentina",
-          "source_path": "protocolSection.contactsLocationsModule.locations[44].country"
-        },
-        {
-          "fact_id": "f105",
-          "quote": "Brazil",
-          "source_path": "protocolSection.contactsLocationsModule.locations[61].country"
-        },
-        {
-          "fact_id": "f103",
-          "quote": "Australia",
-          "source_path": "protocolSection.contactsLocationsModule.locations[51].country"
-        },
-        {
-          "fact_id": "f107",
-          "quote": "China",
-          "source_path": "protocolSection.contactsLocationsModule.locations[77].country"
-        },
-        {
-          "fact_id": "f112",
-          "quote": "India",
-          "source_path": "protocolSection.contactsLocationsModule.locations[126].country"
-        },
-        {
-          "fact_id": "f114",
-          "quote": "Japan",
-          "source_path": "protocolSection.contactsLocationsModule.locations[141].country"
-        },
-        {
-          "fact_id": "f118",
-          "quote": "South Korea",
-          "source_path": "protocolSection.contactsLocationsModule.locations[172].country"
-        },
-        {
-          "fact_id": "f120",
-          "quote": "Taiwan",
-          "source_path": "protocolSection.contactsLocationsModule.locations[192].country"
+          "fact_id": "f9",
+          "quote": "2028-08-28",
+          "source_path": "protocolSection.statusModule.completionDateStruct.date"
         }
       ]
     }
@@ -1565,989 +1983,371 @@
   "registry_url": "https://clinicaltrials.gov/study/NCT07351045",
   "official_title": "A Clinical Study to Evaluate the Effects of Enicepatide (RO7795068) in Participants With Obesity or Overweight Without Type 2 Diabetes",
   "content_hash": "sha256:f7d537af2e1932d3778b07d84f99978d3c47c6d715167c91287449e60bfffa08",
-  "version": "explanation-v2",
+  "version": "explanation-v3",
   "label": "Résumé généré par IA — voir l'original",
   "safety_notice": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude. Discutez de toute décision avec votre médecin.",
   "facts": [
     {
       "id": "f1",
-      "category": "purpose",
-      "statement": "Study of enicepatide (RO7795068) in participants with obesity or overweight without type 2 diabetes.",
+      "category": "design",
+      "statement": "Essai de phase III, randomisé, en double aveugle, contrôlé par placebo, en groupes parallèles, évaluant l'efficacité et la sécurité du RO7795068 une fois par semaine.",
       "value": null,
-      "quote": "A Clinical Study to Evaluate the Effects of Enicepatide (RO7795068) in Participants With Obesity or Overweight Without Type 2 Diabetes",
-      "source_path": "protocolSection.identificationModule.briefTitle"
+      "quote": "A Phase III, Randomized, Double-Blind, Placebo-Controlled, Parallel Group Study to Evaluate the Efficacy and Safety of Once-Weekly RO7795068 Administered to Participants With Obesity or Overweight Without Type 2 Diabetes",
+      "source_path": "protocolSection.identificationModule.officialTitle"
     },
     {
       "id": "f2",
       "category": "identification",
-      "statement": "Study acronym: Enith1.",
-      "value": "Enith1",
+      "statement": "Acronyme de l'étude : Enith1.",
+      "value": null,
       "quote": "Enith1",
       "source_path": "protocolSection.identificationModule.acronym"
     },
     {
       "id": "f3",
-      "category": "recruitment_status",
-      "statement": "Status verified in November 2026.",
-      "value": "2026-11",
-      "quote": "2026-11",
-      "source_path": "protocolSection.statusModule.statusVerifiedDate"
+      "category": "purpose",
+      "statement": "Objectif : évaluer l'efficacité et la sécurité de l'énicépatide, agoniste double des récepteurs GLP-1/GIP, à plusieurs doses versus placebo pour la gestion du poids chez des personnes sans DT2 avec obésité ou surpoids et au moins une comorbidité liée au poids.",
+      "value": null,
+      "quote": "The purpose of this study is to assess the efficacy and safety of enicepatide, a dual glucagon like peptide-1 (GLP-1)/glucose-dependent insulinotropic polypeptide (GIP) receptor agonist (RA), at multiple doses compared with placebo for weight management in participants without Type 2 diabetes mellitus (T2DM) who have obesity or overweight with at least one weight-related comorbidity.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
     },
     {
       "id": "f4",
+      "category": "condition",
+      "statement": "Pathologie étudiée : obésité ou surpoids.",
+      "value": null,
+      "quote": "Obesity or Overweight",
+      "source_path": "protocolSection.conditionsModule.conditions[0]"
+    },
+    {
+      "id": "f5",
+      "category": "design",
+      "statement": "Masquage double (participant et investigateur).",
+      "value": null,
+      "quote": "DOUBLE",
+      "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+    },
+    {
+      "id": "f6",
       "category": "recruitment_status",
-      "statement": "The study is recruiting.",
-      "value": "RECRUITING",
+      "statement": "Statut global : en recrutement.",
+      "value": null,
       "quote": "RECRUITING",
       "source_path": "protocolSection.statusModule.overallStatus"
     },
     {
-      "id": "f5",
-      "category": "duration",
-      "statement": "Study start date: March 16, 2026.",
+      "id": "f7",
+      "category": "dates",
+      "statement": "Début effectif de l'étude le 16 mars 2026.",
       "value": "2026-03-16",
       "quote": "2026-03-16",
       "source_path": "protocolSection.statusModule.startDateStruct.date"
     },
     {
-      "id": "f6",
-      "category": "duration",
-      "statement": "The study start date is actual.",
-      "value": "ACTUAL",
-      "quote": "ACTUAL",
-      "source_path": "protocolSection.statusModule.startDateStruct.type"
-    },
-    {
-      "id": "f7",
-      "category": "duration",
-      "statement": "Primary completion date: July 24, 2028.",
+      "id": "f8",
+      "category": "dates",
+      "statement": "Date estimée de fin primaire : 24 juillet 2028.",
       "value": "2028-07-24",
       "quote": "2028-07-24",
       "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
     },
     {
-      "id": "f8",
-      "category": "duration",
-      "statement": "The primary completion date is estimated.",
-      "value": "ESTIMATED",
-      "quote": "ESTIMATED",
-      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.type"
-    },
-    {
       "id": "f9",
-      "category": "duration",
-      "statement": "Study completion date: August 28, 2028.",
+      "category": "dates",
+      "statement": "Date estimée de fin d'étude : 28 août 2028.",
       "value": "2028-08-28",
       "quote": "2028-08-28",
       "source_path": "protocolSection.statusModule.completionDateStruct.date"
     },
     {
       "id": "f10",
-      "category": "duration",
-      "statement": "The study completion date is estimated.",
-      "value": "ESTIMATED",
-      "quote": "ESTIMATED",
-      "source_path": "protocolSection.statusModule.completionDateStruct.type"
-    },
-    {
-      "id": "f11",
-      "category": "registry_dates",
-      "statement": "First study posting: January 20, 2026.",
-      "value": "2026-01-20",
-      "quote": "2026-01-20",
-      "source_path": "protocolSection.statusModule.studyFirstPostDateStruct.date"
-    },
-    {
-      "id": "f12",
-      "category": "registry_dates",
-      "statement": "Last update posted: November 9, 2026.",
-      "value": "2026-11-09",
-      "quote": "2026-11-09",
-      "source_path": "protocolSection.statusModule.lastUpdatePostDateStruct.date"
-    },
-    {
-      "id": "f13",
-      "category": "purpose",
-      "statement": "The study will assess efficacy and safety of multiple enicepatide doses versus placebo for weight management.",
-      "value": null,
-      "quote": "The purpose of this study is to assess the efficacy and safety of enicepatide, a dual glucagon like peptide-1 (GLP-1)/glucose-dependent insulinotropic polypeptide (GIP) receptor agonist (RA), at multiple doses compared with placebo for weight management in participants without Type 2 diabetes mellitus (T2DM) who have obesity or overweight with at least one weight-related comorbidity.",
-      "source_path": "protocolSection.descriptionModule.briefSummary"
-    },
-    {
-      "id": "f14",
-      "category": "intervention",
-      "statement": "Enicepatide is a dual GLP-1/GIP receptor agonist.",
-      "value": null,
-      "quote": "enicepatide, a dual glucagon like peptide-1 (GLP-1)/glucose-dependent insulinotropic polypeptide (GIP) receptor agonist (RA)",
-      "source_path": "protocolSection.descriptionModule.briefSummary"
-    },
-    {
-      "id": "f15",
-      "category": "population",
-      "statement": "Target participants have no type 2 diabetes and have obesity or overweight with at least one weight-related comorbidity.",
-      "value": null,
-      "quote": "participants without Type 2 diabetes mellitus (T2DM) who have obesity or overweight with at least one weight-related comorbidity.",
-      "source_path": "protocolSection.descriptionModule.briefSummary"
-    },
-    {
-      "id": "f16",
-      "category": "condition",
-      "statement": "Condition studied: obesity or overweight.",
-      "value": "Obesity or Overweight",
-      "quote": "Obesity or Overweight",
-      "source_path": "protocolSection.conditionsModule.conditions[0]"
-    },
-    {
-      "id": "f17",
-      "category": "design",
-      "statement": "Interventional study.",
-      "value": "INTERVENTIONAL",
-      "quote": "INTERVENTIONAL",
-      "source_path": "protocolSection.designModule.studyType"
-    },
-    {
-      "id": "f18",
-      "category": "design",
-      "statement": "Phase 3 study.",
-      "value": 3,
-      "quote": "PHASE3",
-      "source_path": "protocolSection.designModule.phases[0]"
-    },
-    {
-      "id": "f19",
-      "category": "design",
-      "statement": "Randomized allocation.",
-      "value": "RANDOMIZED",
-      "quote": "RANDOMIZED",
-      "source_path": "protocolSection.designModule.designInfo.allocation"
-    },
-    {
-      "id": "f20",
-      "category": "design",
-      "statement": "Parallel intervention model.",
-      "value": "PARALLEL",
-      "quote": "PARALLEL",
-      "source_path": "protocolSection.designModule.designInfo.interventionModel"
-    },
-    {
-      "id": "f21",
-      "category": "design",
-      "statement": "Primary purpose: treatment.",
-      "value": "TREATMENT",
-      "quote": "TREATMENT",
-      "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
-    },
-    {
-      "id": "f22",
-      "category": "design",
-      "statement": "Double masking.",
-      "value": "DOUBLE",
-      "quote": "DOUBLE",
-      "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
-    },
-    {
-      "id": "f23",
-      "category": "design",
-      "statement": "Participants are masked.",
-      "value": "PARTICIPANT",
-      "quote": "PARTICIPANT",
-      "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[0]"
-    },
-    {
-      "id": "f24",
-      "category": "design",
-      "statement": "Investigators are masked.",
-      "value": "INVESTIGATOR",
-      "quote": "INVESTIGATOR",
-      "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[1]"
-    },
-    {
-      "id": "f25",
-      "category": "enrollment",
-      "statement": "Enrollment is designated estimated.",
-      "value": "ESTIMATED",
-      "quote": "ESTIMATED",
-      "source_path": "protocolSection.designModule.enrollmentInfo.type"
-    },
-    {
-      "id": "f26",
       "category": "comparator",
-      "statement": "Arm 1 receives placebo.",
+      "statement": "Bras 1 : placebo (comparateur).",
       "value": null,
       "quote": "Arm 1: Placebo",
       "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
     },
     {
-      "id": "f27",
+      "id": "f11",
+      "category": "comparator",
+      "statement": "Le placebo, de volume équivalent, est administré une fois par semaine via un produit combiné médicament-dispositif intégré.",
+      "value": null,
+      "quote": "Placebo will be volume-matched and administered once weekly using an integrated drug-device combination product.",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+    },
+    {
+      "id": "f12",
       "category": "intervention",
-      "statement": "Arm 2 receives enicepatide dosing regimen 1.",
+      "statement": "Bras expérimental 2 : énicépatide, schéma posologique 1.",
       "value": null,
       "quote": "Arm 2: Enicepatide Dosing Regimen 1",
       "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
     },
     {
-      "id": "f28",
-      "category": "design",
-      "statement": "Arm 2 is experimental.",
-      "value": "EXPERIMENTAL",
-      "quote": "EXPERIMENTAL",
-      "source_path": "protocolSection.armsInterventionsModule.armGroups[1].type"
-    },
-    {
-      "id": "f29",
+      "id": "f13",
       "category": "intervention",
-      "statement": "Arm 3 receives enicepatide dosing regimen 2.",
+      "statement": "Bras expérimental 3 : énicépatide, schéma posologique 2.",
       "value": null,
       "quote": "Arm 3: Enicepatide Dosing Regimen 2",
       "source_path": "protocolSection.armsInterventionsModule.armGroups[2].label"
     },
     {
-      "id": "f30",
-      "category": "design",
-      "statement": "Arm 3 is experimental.",
-      "value": "EXPERIMENTAL",
-      "quote": "EXPERIMENTAL",
-      "source_path": "protocolSection.armsInterventionsModule.armGroups[2].type"
-    },
-    {
-      "id": "f31",
+      "id": "f14",
       "category": "intervention",
-      "statement": "Arm 4 receives enicepatide dosing regimen 3.",
+      "statement": "Bras expérimental 4 : énicépatide, schéma posologique 3.",
       "value": null,
       "quote": "Arm 4: Enicepatide Dosing Regimen 3",
       "source_path": "protocolSection.armsInterventionsModule.armGroups[3].label"
     },
     {
-      "id": "f32",
-      "category": "design",
-      "statement": "Arm 4 is experimental.",
-      "value": "EXPERIMENTAL",
-      "quote": "EXPERIMENTAL",
-      "source_path": "protocolSection.armsInterventionsModule.armGroups[3].type"
+      "id": "f15",
+      "category": "intervention",
+      "statement": "L'énicépatide est administré une fois par semaine selon le schéma randomisé via un produit combiné médicament-dispositif intégré (doses non précisées).",
+      "value": null,
+      "quote": "Enicepatide will be administered once weekly at the randomized dosing regimen using an integrated drug-device combination product.",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
     },
     {
-      "id": "f35",
+      "id": "f16",
       "category": "intervention",
-      "statement": "Enicepatide alternative name: RO7795068.",
-      "value": "RO7795068",
-      "quote": "RO7795068",
-      "source_path": "protocolSection.armsInterventionsModule.interventions[1].otherNames[0]"
-    },
-    {
-      "id": "f36",
-      "category": "intervention",
-      "statement": "Enicepatide alternative name: CT-388.",
-      "value": "CT-388",
+      "statement": "Autre nom de l'énicépatide : CT-388.",
+      "value": null,
       "quote": "CT-388",
       "source_path": "protocolSection.armsInterventionsModule.interventions[1].otherNames[1]"
     },
     {
-      "id": "f37",
-      "category": "intervention",
-      "statement": "Enicepatide alternative name: RG6640.",
-      "value": "RG6640",
-      "quote": "RG6640",
-      "source_path": "protocolSection.armsInterventionsModule.interventions[1].otherNames[2]"
-    },
-    {
-      "id": "f38",
-      "category": "planned_primary_outcome",
-      "statement": "Primary outcome: percent change in body weight from baseline at week 72.",
-      "value": "72 weeks",
+      "id": "f17",
+      "category": "primary_outcome",
+      "statement": "Critère principal : variation en pourcentage du poids corporel entre l'inclusion et la semaine 72.",
+      "value": null,
       "quote": "Percent (%) Change from Baseline in Body Weight at Week 72",
       "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
     },
     {
-      "id": "f39",
-      "category": "outcome_timeframe",
-      "statement": "Primary outcome timeframe: baseline through week 72.",
-      "value": "72 weeks",
-      "quote": "Baseline through Week 72",
-      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
-    },
-    {
-      "id": "f40",
-      "category": "planned_secondary_outcome",
-      "statement": "Percentage achieving at least 5% body weight loss from baseline at week 72.",
-      "value": "5%",
+      "id": "f18",
+      "category": "secondary_outcome",
+      "statement": "Critère secondaire : proportion de participants avec une perte de poids ≥5 % à la semaine 72.",
+      "value": null,
       "quote": "Percentage of Participants Achieving ≥5% Body Weight Loss from Baseline at Week 72",
       "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
     },
     {
-      "id": "f41",
-      "category": "planned_secondary_outcome",
-      "statement": "Percentage achieving at least 10% body weight loss from baseline at week 72.",
-      "value": "10%",
-      "quote": "Percentage of Participants Achieving ≥10% Body Weight Loss from Baseline at Week 72",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
-    },
-    {
-      "id": "f42",
-      "category": "planned_secondary_outcome",
-      "statement": "Percentage achieving at least 15% body weight loss from baseline at week 72.",
-      "value": "15%",
-      "quote": "Percentage of Participants Achieving ≥15% Body Weight Loss from Baseline at Week 72",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
-    },
-    {
-      "id": "f43",
-      "category": "planned_secondary_outcome",
-      "statement": "Percentage achieving at least 20% body weight loss from baseline at week 72.",
-      "value": "20%",
-      "quote": "Percentage of Participants Achieving ≥20% Body Weight Loss from Baseline at Week 72",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].measure"
-    },
-    {
-      "id": "f44",
-      "category": "planned_secondary_outcome",
-      "statement": "Percentage achieving at least 25% body weight loss from baseline at week 72.",
-      "value": "25%",
-      "quote": "Percentage of Participants Achieving ≥25% Body Weight Loss from Baseline at Week 72",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].measure"
-    },
-    {
-      "id": "f45",
-      "category": "planned_secondary_outcome",
-      "statement": "Change in body weight in kg from baseline at week 72.",
-      "value": "72 weeks",
-      "quote": "Change from Baseline in Body Weight (kg) at Week 72",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].measure"
-    },
-    {
-      "id": "f46",
-      "category": "planned_secondary_outcome",
-      "statement": "Change in waist circumference in cm from baseline at week 72.",
-      "value": "72 weeks",
-      "quote": "Change from Baseline in Waist Circumference (cm) at Week 72",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].measure"
-    },
-    {
-      "id": "f47",
-      "category": "planned_secondary_outcome",
-      "statement": "Change in fasting glucose from baseline at week 72.",
-      "value": "72 weeks",
-      "quote": "Change from Baseline in Fasting Glucose at Week 72",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[7].measure"
-    },
-    {
-      "id": "f48",
-      "category": "planned_secondary_outcome",
-      "statement": "Change in fasting insulin from baseline at week 72.",
-      "value": "72 weeks",
-      "quote": "Change from Baseline in Fasting Insulin at Week 72",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[8].measure"
-    },
-    {
-      "id": "f49",
-      "category": "planned_secondary_outcome",
-      "statement": "Change in LDL cholesterol from baseline at week 72.",
-      "value": "72 weeks",
-      "quote": "Change from Baseline in Low-Density Lipoprotein (LDL) Cholesterol at Week 72",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[9].measure"
-    },
-    {
-      "id": "f50",
-      "category": "planned_secondary_outcome",
-      "statement": "Change in HDL cholesterol from baseline at week 72.",
-      "value": "72 weeks",
-      "quote": "Change from Baseline in High-Density Lipoprotein (HDL) Cholesterol at Week 72",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[10].measure"
-    },
-    {
-      "id": "f51",
-      "category": "planned_secondary_outcome",
-      "statement": "Change in triglyceride from baseline at week 72.",
-      "value": "72 weeks",
-      "quote": "Change from Baseline in Triglyceride at Week 72",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[11].measure"
-    },
-    {
-      "id": "f52",
-      "category": "planned_secondary_outcome",
-      "statement": "Change in systolic blood pressure from baseline at week 72.",
-      "value": "72 weeks",
-      "quote": "Change from Baseline in Systolic Blood Pressure at Week 72",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[12].measure"
-    },
-    {
-      "id": "f53",
-      "category": "planned_secondary_outcome",
-      "statement": "Change in SF-36v2 Acute Form physical functioning domain score from baseline at week 72.",
-      "value": "72 weeks",
-      "quote": "Change from Baseline in the Physical Functioning Domain Score of the Short Form (36) Health Survey Version 2 (SF-36v2) Acute Form at Week 72",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[13].measure"
-    },
-    {
-      "id": "f54",
-      "category": "planned_secondary_outcome",
-      "statement": "Change in IWQoL-Lite-CT physical functioning composite score from baseline at week 72.",
-      "value": "72 weeks",
-      "quote": "Change from Baseline in Physical Functioning Composite Score of the Impact of Weight on Quality of Life-Lite Clinical Trials Version (IWQoL-Lite-CT) Questionnaire at Week 72",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[14].measure"
-    },
-    {
-      "id": "f55",
-      "category": "planned_secondary_outcome",
-      "statement": "Change in waist-to-hip ratio from baseline at week 72.",
-      "value": "72 weeks",
-      "quote": "Change from Baseline in Waist-to-Hip Ratio at Week 72",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[15].measure"
-    },
-    {
-      "id": "f56",
-      "category": "planned_secondary_outcome",
-      "statement": "Change in waist-to-height ratio from baseline at week 72.",
-      "value": "72 weeks",
-      "quote": "Change from Baseline in Waist-to-Height Ratio at Week 72",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[16].measure"
-    },
-    {
-      "id": "f57",
-      "category": "planned_secondary_outcome",
-      "statement": "Percentage achieving normoglycemia, defined as HbA1c below 5.7%, at week 72.",
-      "value": "5.7%",
-      "quote": "Percentage of Participants Achieving Normoglycemia (HbA1c <5.7%) at Week 72",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[17].measure"
-    },
-    {
-      "id": "f58",
-      "category": "planned_secondary_outcome",
-      "statement": "Change in Control of Eating Questionnaire subscale scores from baseline at week 72.",
-      "value": "72 weeks",
-      "quote": "Change from Baseline in Subscale Scores of the Control of Eating Questionnaire (CoEQ) at Week 72",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[18].measure"
-    },
-    {
-      "id": "f59",
-      "category": "planned_secondary_outcome",
-      "statement": "Change in urinary incontinence symptoms and impact measured by ICIQ-UI SF from baseline at week 72.",
-      "value": "72 weeks",
-      "quote": "Change from Baseline in Symptoms and Impact of Urinary Incontinence as Assessed by the International Consultation on Incontinence Questionnaire-Urinary Incontinence Short Form (ICIQ-UI SF) at Week 72",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[19].measure"
-    },
-    {
-      "id": "f60",
-      "category": "planned_secondary_outcome",
-      "statement": "Percentage with no change, improvement, or worsening on PGI-C urinary incontinence at week 72.",
-      "value": "72 weeks",
-      "quote": "Percentage of Participants Experiencing No Change, Improvement, or Worsening on the Patient Global Impression of Change (PGI-C) Urinary Incontinence Questionnaire at Week 72",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[20].measure"
-    },
-    {
-      "id": "f61",
-      "category": "planned_secondary_outcome",
-      "statement": "Percentage with no change, improvement, or worsening on PGI-S urinary incontinence at week 72.",
-      "value": "72 weeks",
-      "quote": "Percentage of Participants Experiencing No Change, Improvement, or Worsening on the Patient Global Impression of Severity (PGI-S) Urinary Incontinence Questionnaire at Week 72",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[21].measure"
-    },
-    {
-      "id": "f62",
-      "category": "planned_secondary_outcome",
-      "statement": "Percentage with no change, improvement, or worsening on PGI-C physical functioning at week 72.",
-      "value": "72 weeks",
-      "quote": "Percentage of Participants Experiencing No Change, Improvement, or Worsening on the PGI-C Physical Functioning Questionnaire at Week 72",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[22].measure"
-    },
-    {
-      "id": "f63",
-      "category": "planned_secondary_outcome",
-      "statement": "Percentage with no change, improvement, or worsening on PGI-S physical functioning at week 72.",
-      "value": "72 weeks",
-      "quote": "Percentage of Participants Experiencing No Change, Improvement, or Worsening on the PGI-S Physical Functioning Questionnaire at Week 72",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[23].measure"
-    },
-    {
-      "id": "f64",
-      "category": "planned_secondary_outcome",
-      "statement": "Change in health-related quality of life measured by SF-36v2 Acute Form domain and component summary scores from baseline at week 72.",
-      "value": "72 weeks",
-      "quote": "Change from Baseline in Health Related Quality of Life (HRQoL) as Assessed by the SF-36v2 Acute Form Domain Scores and Component Summary Scores at Week 72",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[24].measure"
-    },
-    {
-      "id": "f65",
-      "category": "planned_secondary_outcome",
-      "statement": "Change in health-related quality of life measured by IWQoL-Lite-CT domain and total scores from baseline at week 72.",
-      "value": "72 weeks",
-      "quote": "Change from Baseline in HRQoL as Assessed by the Impact of Weight on Quality of Life-Lite Clinical Trials Version (IWQoL-Lite-CT) Questionnaire Domain Scores and Total Score at Week 72",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[25].measure"
-    },
-    {
-      "id": "f66",
-      "category": "planned_secondary_outcome",
-      "statement": "Change in non-HDL cholesterol from baseline at week 72.",
-      "value": "72 weeks",
-      "quote": "Change from Baseline in Non-HDL Cholesterol at Week 72",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[26].measure"
-    },
-    {
-      "id": "f67",
-      "category": "planned_secondary_outcome",
-      "statement": "Change in VLDL cholesterol from baseline at week 72.",
-      "value": "72 weeks",
-      "quote": "Change from Baseline in Very Low Density Lipoprotein (VLDL) Cholesterol at Week 72",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[27].measure"
-    },
-    {
-      "id": "f68",
-      "category": "planned_secondary_outcome",
-      "statement": "Change in total cholesterol from baseline at week 72.",
-      "value": "72 weeks",
-      "quote": "Change from Baseline in Total Cholesterol at Week 72",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[28].measure"
-    },
-    {
-      "id": "f69",
-      "category": "planned_secondary_outcome",
-      "statement": "Change in free fatty acids from baseline at week 72.",
-      "value": "72 weeks",
-      "quote": "Change from Baseline in Free Fatty Acids at Week 72",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[29].measure"
-    },
-    {
-      "id": "f70",
-      "category": "planned_secondary_outcome",
-      "statement": "Change in diastolic blood pressure from baseline at week 72.",
-      "value": "72 weeks",
-      "quote": "Change from Baseline in Diastolic Blood Pressure at Week 72",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[30].measure"
-    },
-    {
-      "id": "f71",
-      "category": "planned_secondary_outcome",
-      "statement": "Change in hsCRP from baseline at week 72.",
-      "value": "72 weeks",
-      "quote": "Change from Baseline in High-Sensitivity C-Reactive Protein (hsCRP) at Week 72",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[31].measure"
-    },
-    {
-      "id": "f72",
-      "category": "planned_secondary_outcome",
-      "statement": "Percentage achieving at least 30% body weight loss from baseline at week 72.",
-      "value": "30%",
+      "id": "f19",
+      "category": "secondary_outcome",
+      "statement": "Critère secondaire : proportion de participants avec une perte de poids ≥30 % à la semaine 72.",
+      "value": null,
       "quote": "Percentage of Participants Achieving ≥30% Body Weight Loss from Baseline at Week 72",
       "source_path": "protocolSection.outcomesModule.secondaryOutcomes[32].measure"
     },
     {
-      "id": "f73",
-      "category": "planned_secondary_outcome",
-      "statement": "Change in BMI from baseline at week 72.",
-      "value": "72 weeks",
-      "quote": "Change from Baseline in Body Mass Index (BMI) at Week 72",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[33].measure"
+      "id": "f20",
+      "category": "secondary_outcome",
+      "statement": "Critère secondaire : variation du tour de taille (cm) à la semaine 72.",
+      "value": null,
+      "quote": "Change from Baseline in Waist Circumference (cm) at Week 72",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].measure"
     },
     {
-      "id": "f74",
-      "category": "planned_secondary_outcome",
-      "statement": "Percent change in body weight from baseline by obesity class at week 72.",
-      "value": "72 weeks",
-      "quote": "Percent (%) Change from Baseline in Body Weight by Obesity Class at Week 72",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[34].measure"
+      "id": "f21",
+      "category": "secondary_outcome",
+      "statement": "Critère secondaire : proportion atteignant la normoglycémie (HbA1c <5,7 %) à la semaine 72.",
+      "value": null,
+      "quote": "Percentage of Participants Achieving Normoglycemia (HbA1c <5.7%) at Week 72",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[17].measure"
     },
     {
-      "id": "f75",
-      "category": "planned_secondary_outcome",
-      "statement": "Time to achieve weight loss thresholds of at least 5%, 10%, 15%, 20%, 25%, and 30% from baseline through week 72.",
-      "value": "72 weeks",
-      "quote": "Time to Achieve ≥5%, ≥10%, ≥15%, ≥20%, ≥25%, ≥30% Body Weight Loss from Baseline Through Week 72",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[35].measure"
-    },
-    {
-      "id": "f76",
-      "category": "planned_secondary_outcome",
-      "statement": "Change in total lean tissue volume in litres measured by MRI from baseline at week 72.",
-      "value": "72 weeks",
+      "id": "f22",
+      "category": "secondary_outcome",
+      "statement": "Critère secondaire : variation du volume de tissu maigre total (litres) mesuré par IRM à la semaine 72.",
+      "value": null,
       "quote": "Change from Baseline in Total Lean Tissue Volume (Litres) at Week 72, as Assessed by Magnetic Resonance Imaging (MRI)",
       "source_path": "protocolSection.outcomesModule.secondaryOutcomes[36].measure"
     },
     {
-      "id": "f77",
-      "category": "planned_secondary_outcome",
-      "statement": "Percent change in total lean tissue volume measured by MRI from baseline at week 72.",
-      "value": "72 weeks",
-      "quote": "Percent (%) Change from Baseline in Total Lean Tissue Volume at Week 72, as Assessed by MRI",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[37].measure"
-    },
-    {
-      "id": "f78",
-      "category": "planned_secondary_outcome",
-      "statement": "Change in total adipose tissue volume in litres measured by MRI from baseline at week 72.",
-      "value": "72 weeks",
-      "quote": "Change from Baseline in Total Adipose Tissue Volume (Litres) at Week 72, as Assessed by MRI",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[38].measure"
-    },
-    {
-      "id": "f79",
-      "category": "planned_secondary_outcome",
-      "statement": "Percent change in total adipose tissue volume measured by MRI from baseline at week 72.",
-      "value": "72 weeks",
-      "quote": "Percent (%) Change from Baseline in Total Adipose Tissue Volume at Week 72, as Assessed by MRI",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[39].measure"
-    },
-    {
-      "id": "f80",
-      "category": "planned_safety_outcome",
-      "statement": "Adverse event incidence and severity will be assessed using mild, moderate, or severe criteria.",
+      "id": "f23",
+      "category": "safety_outcome",
+      "statement": "Critère de sécurité : incidence et sévérité des événements indésirables (léger/modéré/sévère).",
       "value": null,
       "quote": "Incidence and Severity of Adverse Events, with Severity Determined According to Mild/Moderate/Severe Criteria",
       "source_path": "protocolSection.outcomesModule.secondaryOutcomes[40].measure"
     },
     {
-      "id": "f81",
-      "category": "outcome_timeframe",
-      "statement": "Adverse event assessment timeframe: baseline through week 72.",
-      "value": "72 weeks",
-      "quote": "Baseline through Week 72",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[40].timeFrame"
-    },
-    {
-      "id": "f82",
-      "category": "planned_safety_outcome",
-      "statement": "Change in Columbia-Suicide Severity Rating Scale score from baseline through week 72.",
-      "value": "72 weeks",
+      "id": "f24",
+      "category": "safety_outcome",
+      "statement": "Critère de sécurité : variation du score C-SSRS (risque suicidaire) jusqu'à la semaine 72.",
+      "value": null,
       "quote": "Change from Baseline in the Columbia-Suicide Severity Rating Scale (C-SSRS) Score Through Week 72",
       "source_path": "protocolSection.outcomesModule.secondaryOutcomes[41].measure"
     },
     {
-      "id": "f83",
-      "category": "planned_safety_outcome",
-      "statement": "Change in PHQ-9 score from baseline through week 72.",
-      "value": "72 weeks",
+      "id": "f25",
+      "category": "safety_outcome",
+      "statement": "Critère de sécurité : variation du score PHQ-9 jusqu'à la semaine 72.",
+      "value": null,
       "quote": "Change from Baseline in the Patient Health Questionnaire-9 (PHQ-9) Score Through Week 72",
       "source_path": "protocolSection.outcomesModule.secondaryOutcomes[42].measure"
     },
     {
-      "id": "f84",
+      "id": "f26",
       "category": "inclusion",
-      "statement": "At screening, BMI must be at least 30 kg/m², or at least 27 and below 30 kg/m² with a weight-related comorbidity such as prediabetes, hypertension, dyslipidemia, obstructive sleep apnea, or weight-related cardiovascular disease.",
-      "value": null,
-      "quote": "Participants must have at screening:\n\n  1. Body mass index (BMI) greater than or equal to (≥)30.0 kg/m\\^2; or\n  2. BMI ≥27.0 kg/m\\^2 and \\<30.0 kg/m\\^2 with at least one weight-related comorbidity, such as prediabetes, hypertension, dyslipidemia, diagnosis of obstructive sleep apnea, or weight-related cardiovascular disease",
+      "statement": "Inclusion : IMC ≥30,0 kg/m² au dépistage.",
+      "value": "30.0 kg/m2",
+      "quote": "Body mass index (BMI) greater than or equal to (≥)30.0 kg/m",
       "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
     },
     {
-      "id": "f85",
+      "id": "f27",
       "category": "inclusion",
-      "statement": "At least one self-reported unsuccessful diet or exercise effort to lose weight is required.",
-      "value": 1,
+      "statement": "Inclusion alternative : IMC ≥27,0 et <30,0 kg/m² avec au moins une comorbidité liée au poids (prédiabète, HTA, dyslipidémie, apnée obstructive du sommeil, maladie cardiovasculaire).",
+      "value": null,
+      "quote": "with at least one weight-related comorbidity, such as prediabetes, hypertension, dyslipidemia, diagnosis of obstructive sleep apnea, or weight-related cardiovascular disease",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f28",
+      "category": "inclusion",
+      "statement": "Inclusion : antécédent d'au moins un échec auto-déclaré de régime/exercice pour perdre du poids.",
+      "value": null,
       "quote": "History of ≥1 self-reported unsuccessful diet/exercise effort to lose body weight",
       "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
     },
     {
-      "id": "f86",
-      "category": "inclusion",
-      "statement": "Participants must be able and willing to self-administer study drug, or receive injection from a trained individual if visually impaired or physically limited.",
-      "value": null,
-      "quote": "Ability and willingness to self-administer the study drug (or receive an injection from a trained individual if visually impaired or with physical limitations)",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f87",
+      "id": "f29",
       "category": "exclusion",
-      "statement": "History of type 1 or type 2 diabetes, ketoacidosis, or hyperosmolar state/coma excludes participation; past but not current gestational diabetes is allowed if no diabetes has been recorded since.",
+      "statement": "Exclusion : antécédent de diabète de type 1 ou 2, d'acidocétose ou d'état hyperosmolaire ; diabète gestationnel antérieur autorisé.",
       "value": null,
       "quote": "History of Type 1 diabetes mellitus (T1DM) or T2DM, or history of ketoacidosis or hyperosmolar state/coma. Prior, but not current, diagnosis of gestational diabetes is allowed if no history of diabetes is recorded since.",
       "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
     },
     {
-      "id": "f88",
+      "id": "f30",
       "category": "exclusion",
-      "statement": "Self-reported body weight change greater than 5 kg in the 3 months before screening excludes participation.",
+      "statement": "Exclusion : variation de poids auto-déclarée >5 kg dans les 3 mois précédant le dépistage.",
       "value": "5 kg",
-      "quote": "Self-reported change in body weight \\>5 kg within 3 months prior to screening",
+      "quote": "5 kg within 3 months prior to screening",
       "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
     },
     {
-      "id": "f89",
+      "id": "f31",
       "category": "exclusion",
-      "statement": "Obesity due to other endocrine disorders or diagnosed monogenetic or syndromic obesity excludes participation.",
+      "statement": "Exclusion : chirurgie de l'obésité antérieure ou prévue ; liposuccion/abdominoplastie >1 an avant autorisée.",
       "value": null,
-      "quote": "Obesity induced by other endocrinologic disorders (e.g., Cushing's syndrome) or diagnosed monogenetic or syndromic forms of obesity (e.g., melanocortin 4 receptor deficiency or Prader-Willi syndrome)",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f90",
-      "category": "exclusion",
-      "statement": "Prior or planned obesity surgery excludes participation; liposuction or abdominoplasty more than 1 year before screening is allowed.",
-      "value": "1 year",
       "quote": "Prior or planned surgical treatment for obesity. Liposuction or abdominoplasty if performed more than 1 year prior to screening is allowed.",
       "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
     },
     {
-      "id": "f91",
+      "id": "f32",
       "category": "exclusion",
-      "statement": "Known clinically significant gastric emptying abnormalities, including severe gastroparesis or gastric outlet obstruction, exclude participation.",
+      "statement": "Exclusion : antécédent de pancréatite aiguë ou chronique ou de maladie vésiculaire significative (sauf cholécystectomie ≥3 mois avant).",
       "value": null,
-      "quote": "Known clinically significant gastric emptying abnormality (e.g., severe gastroparesis or gastric outlet obstruction)",
+      "quote": "History of acute or chronic pancreatitis or clinically significant gallbladder disease.",
       "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
     },
     {
-      "id": "f92",
+      "id": "f33",
       "category": "exclusion",
-      "statement": "Acute or chronic pancreatitis or clinically significant gallbladder disease excludes participation; gallstone-induced acute pancreatitis or significant gallbladder disease is allowed if resolved by cholecystectomy at least 3 months before screening.",
-      "value": "3 months",
-      "quote": "History of acute or chronic pancreatitis or clinically significant gallbladder disease. History of acute pancreatitis caused by gallstones or clinically significant gallbladder disease is allowed if the participant had a cholecystectomy to resolve the problem at least 3 months prior to screening.",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f93",
-      "category": "exclusion",
-      "statement": "Poorly controlled hypertension at screening excludes participation.",
+      "statement": "Exclusion : événements cardiovasculaires (IDM, AVC/AIT, angor instable, hospitalisation pour insuffisance cardiaque) dans les 3 mois précédents.",
       "value": null,
-      "quote": "Poorly controlled hypertension at screening",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f94",
-      "category": "exclusion",
-      "statement": "Acute myocardial infarction, stroke/TIA, unstable angina, or hospitalization for congestive heart failure within 3 months before screening excludes participation.",
-      "value": "3 months",
       "quote": "Any of the following cardiovascular conditions within 3 months prior to screening: Acute myocardial infarction; Cerebrovascular accident (stroke)/transient ischemic attack; Unstable angina; Hospitalization due to congestive heart failure.",
       "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
     },
     {
-      "id": "f95",
+      "id": "f34",
       "category": "exclusion",
-      "statement": "Significant active or unstable major depression or other severe psychiatric disorder excludes participation; MDD or generalized anxiety disorder may be allowed if considered stable within the preceding year, expected to remain stable by the investigator, and not treated with prohibited medication.",
-      "value": "1 year",
-      "quote": "Have a history of significant active or unstable major depressive disorder (MDD) or other severe psychiatric disorder (e.g., schizophrenia, bipolar disorder, or other serious mood or anxiety disorder). Participants with MDD or generalized anxiety disorder whose disease state is considered stable within 1 year prior to screening and expected to remain stable throughout the course of the study, in the opinion of the investigator, are allowed provided that they are not receiving prohibited medication.",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f96",
-      "category": "exclusion",
-      "statement": "Approved or investigational GLP-1 receptor agonist-based therapy within 6 months before randomization excludes participation, including mono, GLP-1/GIP dual, and GLP-1/GIP/Gluc triple agonists.",
-      "value": "6 months",
+      "statement": "Exclusion : traitement par une thérapie à base d'agoniste GLP-1 dans les 6 mois précédant la randomisation.",
+      "value": null,
       "quote": "Treatment with any approved or investigational GLP-1-RA-based therapy (e.g., GLP-1 receptor mono agonist, GLP-1/GIP receptor dual agonist, GLP-1/GIP/Gluc receptor triple agonist) within 6 months prior to randomization",
       "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
     },
     {
-      "id": "f97",
+      "id": "f35",
       "category": "population",
-      "statement": "All sexes are eligible.",
-      "value": "ALL",
-      "quote": "ALL",
-      "source_path": "protocolSection.eligibilityModule.sex"
-    },
-    {
-      "id": "f98",
-      "category": "inclusion",
-      "statement": "Minimum eligible age is 18 years.",
+      "statement": "Âge minimum : 18 ans ; tous sexes.",
       "value": "18 years",
       "quote": "18 Years",
       "source_path": "protocolSection.eligibilityModule.minimumAge"
     },
     {
-      "id": "f99",
-      "category": "population",
-      "statement": "Adults are included in the eligible age categories.",
-      "value": "ADULT",
-      "quote": "ADULT",
-      "source_path": "protocolSection.eligibilityModule.stdAges[0]"
-    },
-    {
-      "id": "f100",
-      "category": "population",
-      "statement": "Older adults are included in the eligible age categories.",
-      "value": "OLDER_ADULT",
-      "quote": "OLDER_ADULT",
-      "source_path": "protocolSection.eligibilityModule.stdAges[1]"
-    },
-    {
-      "id": "f101",
+      "id": "f36",
       "category": "location",
-      "statement": "The United States is a listed study country.",
-      "value": "United States",
-      "quote": "United States",
-      "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+      "statement": "Site aux États-Unis : Pinnacle Research Group, Anniston (Alabama).",
+      "value": null,
+      "quote": "Pinnacle Research Group",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
     },
     {
-      "id": "f102",
+      "id": "f37",
       "category": "location",
-      "statement": "Argentina is a listed study country.",
-      "value": "Argentina",
-      "quote": "Argentina",
-      "source_path": "protocolSection.contactsLocationsModule.locations[44].country"
+      "statement": "Site en France : CHU d'Angers.",
+      "value": null,
+      "quote": "CHU d'Angers",
+      "source_path": "protocolSection.contactsLocationsModule.locations[98].facility"
     },
     {
-      "id": "f103",
+      "id": "f38",
       "category": "location",
-      "statement": "Australia is a listed study country.",
-      "value": "Australia",
-      "quote": "Australia",
-      "source_path": "protocolSection.contactsLocationsModule.locations[51].country"
-    },
-    {
-      "id": "f104",
-      "category": "location",
-      "statement": "Belgium is a listed study country.",
-      "value": "Belgium",
-      "quote": "Belgium",
-      "source_path": "protocolSection.contactsLocationsModule.locations[56].country"
-    },
-    {
-      "id": "f105",
-      "category": "location",
-      "statement": "Brazil is a listed study country.",
-      "value": "Brazil",
-      "quote": "Brazil",
-      "source_path": "protocolSection.contactsLocationsModule.locations[61].country"
-    },
-    {
-      "id": "f106",
-      "category": "location",
-      "statement": "Canada is a listed study country.",
-      "value": "Canada",
-      "quote": "Canada",
-      "source_path": "protocolSection.contactsLocationsModule.locations[69].country"
-    },
-    {
-      "id": "f107",
-      "category": "location",
-      "statement": "China is a listed study country.",
-      "value": "China",
-      "quote": "China",
-      "source_path": "protocolSection.contactsLocationsModule.locations[77].country"
-    },
-    {
-      "id": "f108",
-      "category": "location",
-      "statement": "Czechia is a listed study country.",
-      "value": "Czechia",
-      "quote": "Czechia",
-      "source_path": "protocolSection.contactsLocationsModule.locations[92].country"
-    },
-    {
-      "id": "f109",
-      "category": "location",
-      "statement": "France is a listed study country.",
-      "value": "France",
-      "quote": "France",
-      "source_path": "protocolSection.contactsLocationsModule.locations[98].country"
-    },
-    {
-      "id": "f110",
-      "category": "location",
-      "statement": "Germany is a listed study country.",
-      "value": "Germany",
-      "quote": "Germany",
-      "source_path": "protocolSection.contactsLocationsModule.locations[107].country"
-    },
-    {
-      "id": "f111",
-      "category": "location",
-      "statement": "Hungary is a listed study country.",
-      "value": "Hungary",
-      "quote": "Hungary",
-      "source_path": "protocolSection.contactsLocationsModule.locations[119].country"
-    },
-    {
-      "id": "f112",
-      "category": "location",
-      "statement": "India is a listed study country.",
-      "value": "India",
-      "quote": "India",
-      "source_path": "protocolSection.contactsLocationsModule.locations[126].country"
-    },
-    {
-      "id": "f113",
-      "category": "location",
-      "statement": "Italy is a listed study country.",
-      "value": "Italy",
-      "quote": "Italy",
-      "source_path": "protocolSection.contactsLocationsModule.locations[132].country"
-    },
-    {
-      "id": "f114",
-      "category": "location",
-      "statement": "Japan is a listed study country.",
-      "value": "Japan",
-      "quote": "Japan",
-      "source_path": "protocolSection.contactsLocationsModule.locations[141].country"
-    },
-    {
-      "id": "f115",
-      "category": "location",
-      "statement": "Mexico is a listed study country.",
-      "value": "Mexico",
-      "quote": "Mexico",
-      "source_path": "protocolSection.contactsLocationsModule.locations[148].country"
-    },
-    {
-      "id": "f116",
-      "category": "location",
-      "statement": "The Netherlands is a listed study country.",
-      "value": "Netherlands",
-      "quote": "Netherlands",
-      "source_path": "protocolSection.contactsLocationsModule.locations[157].country"
-    },
-    {
-      "id": "f117",
-      "category": "location",
-      "statement": "Poland is a listed study country.",
-      "value": "Poland",
-      "quote": "Poland",
-      "source_path": "protocolSection.contactsLocationsModule.locations[162].country"
-    },
-    {
-      "id": "f118",
-      "category": "location",
-      "statement": "South Korea is a listed study country.",
-      "value": "South Korea",
-      "quote": "South Korea",
-      "source_path": "protocolSection.contactsLocationsModule.locations[172].country"
-    },
-    {
-      "id": "f119",
-      "category": "location",
-      "statement": "Spain is a listed study country.",
-      "value": "Spain",
-      "quote": "Spain",
-      "source_path": "protocolSection.contactsLocationsModule.locations[182].country"
-    },
-    {
-      "id": "f120",
-      "category": "location",
-      "statement": "Taiwan is a listed study country.",
-      "value": "Taiwan",
-      "quote": "Taiwan",
-      "source_path": "protocolSection.contactsLocationsModule.locations[192].country"
-    },
-    {
-      "id": "f121",
-      "category": "location",
-      "statement": "The United Kingdom is a listed study country.",
-      "value": "United Kingdom",
-      "quote": "United Kingdom",
-      "source_path": "protocolSection.contactsLocationsModule.locations[200].country"
+      "statement": "Site au Royaume-Uni : Singleton Hospital, Swansea.",
+      "value": null,
+      "quote": "Singleton Hospital",
+      "source_path": "protocolSection.contactsLocationsModule.locations[208].facility"
     }
   ],
-  "rejected_facts": [
-    {
-      "fact": {
-        "id": "f33",
-        "category": "comparator",
-        "statement": "Volume-matched placebo will be administered once weekly using an integrated drug-device combination product.",
-        "value": "1 administration/week",
-        "quote": "Placebo will be volume-matched and administered once weekly using an integrated drug-device combination product.",
-        "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
-      },
-      "reasons": [
-        "normalized_value_not_in_quote"
-      ]
+  "rejected_facts": [],
+  "readability": {
+    "original": {
+      "lang": "en",
+      "score": 0.0,
+      "raw_score": -23.19,
+      "level": "university_graduate",
+      "method": "flesch_reading_ease",
+      "approximate": true,
+      "words": 57
     },
-    {
-      "fact": {
-        "id": "f34",
-        "category": "intervention",
-        "statement": "Enicepatide will be administered once weekly at the randomized dosing regimen using an integrated drug-device combination product.",
-        "value": "1 administration/week",
-        "quote": "Enicepatide will be administered once weekly at the randomized dosing regimen using an integrated drug-device combination product.",
-        "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
-      },
-      "reasons": [
-        "normalized_value_not_in_quote"
-      ]
+    "simple": {
+      "lang": "fr",
+      "score": 60.77,
+      "raw_score": 60.77,
+      "level": "grade_8_9",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 473
+    },
+    "detailed": {
+      "lang": "fr",
+      "score": 48.43,
+      "raw_score": 48.43,
+      "level": "university",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 763
     }
-  ]
+  },
+  "verification": {
+    "simple": {
+      "fact_sentences_checked": 31,
+      "fact_sentences_validated": 31,
+      "fact_sentences_flagged": 0
+    },
+    "detailed": {
+      "fact_sentences_checked": 34,
+      "fact_sentences_validated": 34,
+      "fact_sentences_flagged": 0
+    },
+    "facts_extracted": 38,
+    "quotes_found_in_registry": 38
+  },
+  "sentence_lengths": {
+    "simple": {
+      "sentence_count": 34,
+      "mean_sentence_words": 13.91,
+      "max_sentence_words": 23,
+      "sentences_over_15_words": 11
+    },
+    "detailed": {
+      "sentence_count": 39,
+      "mean_sentence_words": 19.56,
+      "max_sentence_words": 52,
+      "sentences_over_15_words": 24
+    }
+  }
 }

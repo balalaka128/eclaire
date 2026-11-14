@@ -71,7 +71,9 @@ const reference=main.find(s=>s.id==='NCT07064473');
 const benefits=sectionLevels(reference.sections.find(s=>/Pourquoi/.test(s.heading)));
 assert.equal([...benefits.simple,...benefits.detailed].filter(p=>/Aucun résultat ni bénéfice personnel/.test(p.text)).length,1);
 assert.ok(evidenceCounts(reference).editorial>0);
-assert.ok(reference.verifiedCount<58);
+const cited=[reference.title,reference.summary,...reference.sections.flatMap(s=>[...s.simple,...s.detailed])]
+  .filter(p=>p?.original.some(q=>q.quote&&q.source_path)).length;
+assert.equal(reference.verifiedCount,cited,'Evidence count follows the current validated data');
 const mobi=sectionLevels(main.find(s=>s.id==='NCT05651919').sections.find(s=>/Explique/.test(s.heading)));
 assert.ok(mobi.simple.length<=2);assert.ok(!mobi.simple.some(p=>/PBMC|mononuclé|cardiomyopath/.test(p.text)));
 for(const study of studies)for(const section of study.sections){

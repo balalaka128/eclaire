@@ -1,0 +1,2756 @@
+{
+  "title": {
+    "text": "SELENE 1 : étudier l’AZD6234 contre l’obésité ou le surpoids",
+    "fact_ids": [
+      "f3",
+      "f19"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "SELENE 1 : étudier l’AZD6234 contre l’obésité ou le surpoids",
+    "original": [
+      {
+        "fact_id": "f3",
+        "quote": "SELENE 1",
+        "source_path": "protocolSection.identificationModule.acronym"
+      },
+      {
+        "fact_id": "f19",
+        "quote": "The study will evaluate how well AZD6234 works and how safe it is in adults with excess weight or obesity.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Cette étude comparera l’AZD6234 à un placebo pour évaluer son effet sur le poids après 68 semaines et sa sécurité chez des adultes sans diabète de type 2.",
+    "fact_ids": [
+      "f1",
+      "f19",
+      "f20"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Cette étude comparera l’AZD6234 à un placebo pour évaluer son effet sur le poids après 68 semaines et sa sécurité chez des adultes sans diabète de type 2.",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "A Study to Evaluate Effect of AZD6234 in Adult Participants With Obesity or Overweight With Weight-related Comorbidity Without Type 2 Diabetes Mellitus",
+        "source_path": "protocolSection.identificationModule.briefTitle"
+      },
+      {
+        "fact_id": "f19",
+        "quote": "The study will evaluate how well AZD6234 works and how safe it is in adults with excess weight or obesity.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      },
+      {
+        "fact_id": "f20",
+        "quote": "Efficacy of AZD6234 will be compared to placebo in percent body weight change from baseline at 68 weeks of treatment",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      }
+    ]
+  },
+  "correction_attempted": true,
+  "corrected_sentences": 3,
+  "initially_flagged_sentences": 3,
+  "correction_error": null,
+  "status": "validated",
+  "sections": [
+    {
+      "heading": "Explique-moi ce projet",
+      "simple": [
+        {
+          "text": "Cette étude cherche à évaluer l’effet de l’AZD6234 et sa sécurité.",
+          "fact_ids": [
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Cette étude cherche à évaluer l’effet de l’AZD6234 et sa sécurité.",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "The study will evaluate how well AZD6234 works and how safe it is in adults with excess weight or obesity.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Elle concerne des adultes avec une obésité ou un surpoids accompagné d’un problème de santé lié au poids, sans diabète de type 2.",
+          "fact_ids": [
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle concerne des adultes avec une obésité ou un surpoids accompagné d’un problème de santé lié au poids, sans diabète de type 2.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "A Study to Evaluate Effect of AZD6234 in Adult Participants With Obesity or Overweight With Weight-related Comorbidity Without Type 2 Diabetes Mellitus",
+              "source_path": "protocolSection.identificationModule.briefTitle"
+            }
+          ]
+        },
+        {
+          "text": "L’évolution du poids sera comparée à celle du groupe placebo après 68 semaines.",
+          "fact_ids": [
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’évolution du poids sera comparée à celle du groupe placebo après 68 semaines.",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "Efficacy of AZD6234 will be compared to placebo in percent body weight change from baseline at 68 weeks of treatment",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L’étude SELENE 1 vise à évaluer l’efficacité et la sécurité de l’AZD6234 chez des adultes avec une obésité ou un surpoids.",
+          "fact_ids": [
+            "f3",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’étude SELENE 1 vise à évaluer l’efficacité et la sécurité de l’AZD6234 chez des adultes avec une obésité ou un surpoids.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "SELENE 1",
+              "source_path": "protocolSection.identificationModule.acronym"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "The study will evaluate how well AZD6234 works and how safe it is in adults with excess weight or obesity.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Elle concerne des personnes sans diabète de type 2, avec au moins un problème de santé lié au poids en cas de surpoids.",
+          "fact_ids": [
+            "f1",
+            "f66"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle concerne des personnes sans diabète de type 2, avec au moins un problème de santé lié au poids en cas de surpoids.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "A Study to Evaluate Effect of AZD6234 in Adult Participants With Obesity or Overweight With Weight-related Comorbidity Without Type 2 Diabetes Mellitus",
+              "source_path": "protocolSection.identificationModule.briefTitle"
+            },
+            {
+              "fact_id": "f66",
+              "quote": "* BMI ≥30 kg/m2 OR BMI ≥27 kg/m2 with at least one of the following weight related comorbidities (treated or untreated): hypertension, dyslipidaemia, obstructive sleep apnoea, cardiovascular disease, heart failure, chronic kidney disease, metabolic dysfunction-associated steatotic liver disease, osteoarthritis of the knee, or stress urinary incontinence",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "La comparaison principale portera sur la variation du poids en pourcentage par rapport au début, après 68 semaines de traitement.",
+          "fact_ids": [
+            "f49",
+            "f50"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La comparaison principale portera sur la variation du poids en pourcentage par rapport au début, après 68 semaines de traitement.",
+          "original": [
+            {
+              "fact_id": "f49",
+              "quote": "Percent change in body weight from baseline at 68 weeks of treatment",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f50",
+              "quote": "To evaluate the effect of AZD6234 as compared to placebo in percent body weight change",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Il s’agit d’une étude de phase 3 menée dans plusieurs centres à travers le monde.",
+          "fact_ids": [
+            "f2",
+            "f21",
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il s’agit d’une étude de phase 3 menée dans plusieurs centres à travers le monde.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "A Phase III Randomised, Double-Blind, Placebo-Controlled Multicentre Trial to Evaluate the Efficacy and Safety of AZD6234 in Participants With Obesity or Overweight With at Least One Weight-Related Comorbidity Without Type 2 Diabetes Mellitus (SELENE 1)",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            },
+            {
+              "fact_id": "f21",
+              "quote": "This is a Phase III, global, randomised, parallel-group, double-blind, multicentre study to assess the efficacy and safety of AZD6234 compared with placebo, administered SC once weekly in adults with obesity or overweight with at least one weight-related comorbidity without T2DM.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            },
+            {
+              "fact_id": "f25",
+              "quote": "PHASE3",
+              "source_path": "protocolSection.designModule.phases[0]"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f19",
+          "quote": "The study will evaluate how well AZD6234 works and how safe it is in adults with excess weight or obesity.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f1",
+          "quote": "A Study to Evaluate Effect of AZD6234 in Adult Participants With Obesity or Overweight With Weight-related Comorbidity Without Type 2 Diabetes Mellitus",
+          "source_path": "protocolSection.identificationModule.briefTitle"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "Efficacy of AZD6234 will be compared to placebo in percent body weight change from baseline at 68 weeks of treatment",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f3",
+          "quote": "SELENE 1",
+          "source_path": "protocolSection.identificationModule.acronym"
+        },
+        {
+          "fact_id": "f66",
+          "quote": "* BMI ≥30 kg/m2 OR BMI ≥27 kg/m2 with at least one of the following weight related comorbidities (treated or untreated): hypertension, dyslipidaemia, obstructive sleep apnoea, cardiovascular disease, heart failure, chronic kidney disease, metabolic dysfunction-associated steatotic liver disease, osteoarthritis of the knee, or stress urinary incontinence",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f49",
+          "quote": "Percent change in body weight from baseline at 68 weeks of treatment",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f50",
+          "quote": "To evaluate the effect of AZD6234 as compared to placebo in percent body weight change",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f2",
+          "quote": "A Phase III Randomised, Double-Blind, Placebo-Controlled Multicentre Trial to Evaluate the Efficacy and Safety of AZD6234 in Participants With Obesity or Overweight With at Least One Weight-Related Comorbidity Without Type 2 Diabetes Mellitus (SELENE 1)",
+          "source_path": "protocolSection.identificationModule.officialTitle"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "This is a Phase III, global, randomised, parallel-group, double-blind, multicentre study to assess the efficacy and safety of AZD6234 compared with placebo, administered SC once weekly in adults with obesity or overweight with at least one weight-related comorbidity without T2DM.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f25",
+          "quote": "PHASE3",
+          "source_path": "protocolSection.designModule.phases[0]"
+        }
+      ]
+    },
+    {
+      "heading": "Pour qui est-ce fait ?",
+      "simple": [
+        {
+          "text": "L’étude concerne les adultes de 18 ans ou plus avec une obésité, ou un surpoids accompagné d’un problème de santé lié au poids.",
+          "fact_ids": [
+            "f65",
+            "f66"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’étude concerne les adultes de 18 ans ou plus avec une obésité, ou un surpoids accompagné d’un problème de santé lié au poids.",
+          "original": [
+            {
+              "fact_id": "f65",
+              "quote": "* Males \\& females (inclusive of all gender identities) age ≥18 years",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f66",
+              "quote": "* BMI ≥30 kg/m2 OR BMI ≥27 kg/m2 with at least one of the following weight related comorbidities (treated or untreated): hypertension, dyslipidaemia, obstructive sleep apnoea, cardiovascular disease, heart failure, chronic kidney disease, metabolic dysfunction-associated steatotic liver disease, osteoarthritis of the knee, or stress urinary incontinence",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Un antécédent de diabète de type 1 ou de type 2 exclut la participation.",
+          "fact_ids": [
+            "f70"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un antécédent de diabète de type 1 ou de type 2 exclut la participation.",
+          "original": [
+            {
+              "fact_id": "f70",
+              "quote": "* History of Type 1 or Type 2 Diabetes Mellitus, HbA1c ≥6.5% (48 mmol/mol), and/or treatment with glucose-lowering agent(s) within 3 months prior to Screening",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Un traitement contenant du GLP-1 dans les 3 mois avant l’attribution du groupe exclut aussi la participation.",
+          "fact_ids": [
+            "f75"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un traitement contenant du GLP-1 dans les 3 mois avant l’attribution du groupe exclut aussi la participation.",
+          "original": [
+            {
+              "fact_id": "f75",
+              "quote": "* Has received treatment with a GLP-1 receptor agonist or GLP-1 containing medication for any indication within 3 months before Randomisation.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "D'autres critères existent, le centre les vérifiera.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres critères existent, le centre les vérifiera.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L’étude concerne les personnes de 18 ans ou plus, de tous sexes et de toutes identités de genre.",
+          "fact_ids": [
+            "f65"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’étude concerne les personnes de 18 ans ou plus, de tous sexes et de toutes identités de genre.",
+          "original": [
+            {
+              "fact_id": "f65",
+              "quote": "* Males \\& females (inclusive of all gender identities) age ≥18 years",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "L’indice de masse corporelle doit être ≥30 kg/m², ou ≥27 kg/m² avec au moins un problème de santé lié au poids prévu par les critères, traité ou non.",
+          "fact_ids": [
+            "f66"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’indice de masse corporelle doit être ≥30 kg/m², ou ≥27 kg/m² avec au moins un problème de santé lié au poids prévu par les critères, traité ou non.",
+          "original": [
+            {
+              "fact_id": "f66",
+              "quote": "* BMI ≥30 kg/m2 OR BMI ≥27 kg/m2 with at least one of the following weight related comorbidities (treated or untreated): hypertension, dyslipidaemia, obstructive sleep apnoea, cardiovascular disease, heart failure, chronic kidney disease, metabolic dysfunction-associated steatotic liver disease, osteoarthritis of the knee, or stress urinary incontinence",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ces problèmes comprennent notamment l’hypertension, l’apnée obstructive du sommeil, une maladie cardiovasculaire ou l’arthrose du genou.",
+          "fact_ids": [
+            "f66"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ces problèmes comprennent notamment l’hypertension, l’apnée obstructive du sommeil, une maladie cardiovasculaire ou l’arthrose du genou.",
+          "original": [
+            {
+              "fact_id": "f66",
+              "quote": "* BMI ≥30 kg/m2 OR BMI ≥27 kg/m2 with at least one of the following weight related comorbidities (treated or untreated): hypertension, dyslipidaemia, obstructive sleep apnoea, cardiovascular disease, heart failure, chronic kidney disease, metabolic dysfunction-associated steatotic liver disease, osteoarthritis of the knee, or stress urinary incontinence",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Le poids doit être stable, avec une variation ≤5 %, pendant au moins 3 mois avant l’attribution du groupe.",
+          "fact_ids": [
+            "f67"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le poids doit être stable, avec une variation ≤5 %, pendant au moins 3 mois avant l’attribution du groupe.",
+          "original": [
+            {
+              "fact_id": "f67",
+              "quote": "* Stable body weight (≤5% body weight change) for at least 3 months prior to Randomisation",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les exclusions comprennent un antécédent de diabète de type 1 ou de type 2, une HbA1c ≥6.5 % (48 mmol/mol), ou un traitement diminuant le glucose dans les 3 mois avant la sélection.",
+          "fact_ids": [
+            "f70"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les exclusions comprennent un antécédent de diabète de type 1 ou de type 2, une HbA1c ≥6.5 % (48 mmol/mol), ou un traitement diminuant le glucose dans les 3 mois avant la sélection.",
+          "original": [
+            {
+              "fact_id": "f70",
+              "quote": "* History of Type 1 or Type 2 Diabetes Mellitus, HbA1c ≥6.5% (48 mmol/mol), and/or treatment with glucose-lowering agent(s) within 3 months prior to Screening",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Une obésité principalement causée par un autre trouble hormonal, une maladie importante du foie ou des voies biliaires, ou certaines anomalies des analyses du foie constituent aussi des exclusions.",
+          "fact_ids": [
+            "f69",
+            "f71"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une obésité principalement causée par un autre trouble hormonal, une maladie importante du foie ou des voies biliaires, ou certaines anomalies des analyses du foie constituent aussi des exclusions.",
+          "original": [
+            {
+              "fact_id": "f69",
+              "quote": "* Obesity primarily caused by other endocrine disorders",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f71",
+              "quote": "* Significant hepatobiliary disease and/or any of the following results at Screening:",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Un traitement par agoniste du récepteur du GLP-1 ou contenant du GLP-1, quelle qu’en soit la raison, dans les 3 mois avant l’attribution du groupe constitue également une exclusion.",
+          "fact_ids": [
+            "f75"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un traitement par agoniste du récepteur du GLP-1 ou contenant du GLP-1, quelle qu’en soit la raison, dans les 3 mois avant l’attribution du groupe constitue également une exclusion.",
+          "original": [
+            {
+              "fact_id": "f75",
+              "quote": "* Has received treatment with a GLP-1 receptor agonist or GLP-1 containing medication for any indication within 3 months before Randomisation.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "D'autres critères existent, le centre les vérifiera.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres critères existent, le centre les vérifiera.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f65",
+          "quote": "* Males \\& females (inclusive of all gender identities) age ≥18 years",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f66",
+          "quote": "* BMI ≥30 kg/m2 OR BMI ≥27 kg/m2 with at least one of the following weight related comorbidities (treated or untreated): hypertension, dyslipidaemia, obstructive sleep apnoea, cardiovascular disease, heart failure, chronic kidney disease, metabolic dysfunction-associated steatotic liver disease, osteoarthritis of the knee, or stress urinary incontinence",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f70",
+          "quote": "* History of Type 1 or Type 2 Diabetes Mellitus, HbA1c ≥6.5% (48 mmol/mol), and/or treatment with glucose-lowering agent(s) within 3 months prior to Screening",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f75",
+          "quote": "* Has received treatment with a GLP-1 receptor agonist or GLP-1 containing medication for any indication within 3 months before Randomisation.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f67",
+          "quote": "* Stable body weight (≤5% body weight change) for at least 3 months prior to Randomisation",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f69",
+          "quote": "* Obesity primarily caused by other endocrine disorders",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f71",
+          "quote": "* Significant hepatobiliary disease and/or any of the following results at Screening:",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        }
+      ]
+    },
+    {
+      "heading": "À quoi ressemblera ma participation ?",
+      "simple": [
+        {
+          "text": "Le groupe sera attribué au hasard : AZD6234 à la dose 1, AZD6234 à la dose 2, ou placebo.",
+          "fact_ids": [
+            "f26",
+            "f35",
+            "f38",
+            "f41"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le groupe sera attribué au hasard : AZD6234 à la dose 1, AZD6234 à la dose 2, ou placebo.",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "RANDOMIZED",
+              "source_path": "protocolSection.designModule.designInfo.allocation"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "AZD6234 Dose 1",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+            },
+            {
+              "fact_id": "f38",
+              "quote": "AZD6234 Dose 2",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
+            },
+            {
+              "fact_id": "f41",
+              "quote": "Placebo",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[2].label"
+            }
+          ]
+        },
+        {
+          "text": "Le traitement sera administré par injection sous la peau chaque semaine.",
+          "fact_ids": [
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le traitement sera administré par injection sous la peau chaque semaine.",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "This is a Phase III, global, randomised, parallel-group, double-blind, multicentre study to assess the efficacy and safety of AZD6234 compared with placebo, administered SC once weekly in adults with obesity or overweight with at least one weight-related comorbidity without T2DM.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "L’évolution du poids sera évaluée après 68 semaines de traitement.",
+          "fact_ids": [
+            "f49"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’évolution du poids sera évaluée après 68 semaines de traitement.",
+          "original": [
+            {
+              "fact_id": "f49",
+              "quote": "Percent change in body weight from baseline at 68 weeks of treatment",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            }
+          ]
+        },
+        {
+          "text": "Quelle est la durée du suivi ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quelle est la durée du suivi ?",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Les participants seront répartis au hasard entre les groupes AZD6234 dose 1, AZD6234 dose 2 et placebo.",
+          "fact_ids": [
+            "f26",
+            "f35",
+            "f38",
+            "f41"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participants seront répartis au hasard entre les groupes AZD6234 dose 1, AZD6234 dose 2 et placebo.",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "RANDOMIZED",
+              "source_path": "protocolSection.designModule.designInfo.allocation"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "AZD6234 Dose 1",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+            },
+            {
+              "fact_id": "f38",
+              "quote": "AZD6234 Dose 2",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
+            },
+            {
+              "fact_id": "f41",
+              "quote": "Placebo",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[2].label"
+            }
+          ]
+        },
+        {
+          "text": "L’AZD6234 porte aussi le nom de lenbelintide.",
+          "fact_ids": [
+            "f44",
+            "f47"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’AZD6234 porte aussi le nom de lenbelintide.",
+          "original": [
+            {
+              "fact_id": "f44",
+              "quote": "Lenbelintide",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].name"
+            },
+            {
+              "fact_id": "f47",
+              "quote": "AZD6234",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].otherNames[0]"
+            }
+          ]
+        },
+        {
+          "text": "L’AZD6234 ou le placebo sera administré par injection sous la peau chaque semaine.",
+          "fact_ids": [
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’AZD6234 ou le placebo sera administré par injection sous la peau chaque semaine.",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "This is a Phase III, global, randomised, parallel-group, double-blind, multicentre study to assess the efficacy and safety of AZD6234 compared with placebo, administered SC once weekly in adults with obesity or overweight with at least one weight-related comorbidity without T2DM.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Les participants, les soignants, les investigateurs et les personnes évaluant les résultats ne connaîtront pas le traitement attribué.",
+          "fact_ids": [
+            "f30",
+            "f31",
+            "f32",
+            "f33"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participants, les soignants, les investigateurs et les personnes évaluant les résultats ne connaîtront pas le traitement attribué.",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "PARTICIPANT",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[0]"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "CARE_PROVIDER",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[1]"
+            },
+            {
+              "fact_id": "f32",
+              "quote": "INVESTIGATOR",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[2]"
+            },
+            {
+              "fact_id": "f33",
+              "quote": "OUTCOMES_ASSESSOR",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[3]"
+            }
+          ]
+        },
+        {
+          "text": "Après 68 semaines, les évaluations prévues porteront notamment sur le poids en kg et en pourcentage, ainsi que sur le tour de taille en cm.",
+          "fact_ids": [
+            "f49",
+            "f51",
+            "f57"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Après 68 semaines, les évaluations prévues porteront notamment sur le poids en kg et en pourcentage, ainsi que sur le tour de taille en cm.",
+          "original": [
+            {
+              "fact_id": "f49",
+              "quote": "Percent change in body weight from baseline at 68 weeks of treatment",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f51",
+              "quote": "Absolute change in weight (kg) from baseline at 68 weeks of treatment",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f57",
+              "quote": "Change in waist circumference (cm) from baseline at 68 weeks of treatment",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].measure"
+            }
+          ]
+        },
+        {
+          "text": "Pour un sous-groupe seulement, une étude de la composition corporelle mesurera aussi la variation de la masse grasse en pourcentage par DXA après 68 semaines.",
+          "fact_ids": [
+            "f63",
+            "f64"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pour un sous-groupe seulement, une étude de la composition corporelle mesurera aussi la variation de la masse grasse en pourcentage par DXA après 68 semaines.",
+          "original": [
+            {
+              "fact_id": "f63",
+              "quote": "Percent change in fat mass from baseline at 68 weeks of treatment measured by DXA in the DXA Sub-Study subset",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].measure"
+            },
+            {
+              "fact_id": "f64",
+              "quote": "Body Composition Sub-study: To evaluate the effect of AZD6234 as compared to placebo on body composition change in the DXA subset of participants",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].description"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f26",
+          "quote": "RANDOMIZED",
+          "source_path": "protocolSection.designModule.designInfo.allocation"
+        },
+        {
+          "fact_id": "f35",
+          "quote": "AZD6234 Dose 1",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+        },
+        {
+          "fact_id": "f38",
+          "quote": "AZD6234 Dose 2",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
+        },
+        {
+          "fact_id": "f41",
+          "quote": "Placebo",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[2].label"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "This is a Phase III, global, randomised, parallel-group, double-blind, multicentre study to assess the efficacy and safety of AZD6234 compared with placebo, administered SC once weekly in adults with obesity or overweight with at least one weight-related comorbidity without T2DM.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f49",
+          "quote": "Percent change in body weight from baseline at 68 weeks of treatment",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f44",
+          "quote": "Lenbelintide",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].name"
+        },
+        {
+          "fact_id": "f47",
+          "quote": "AZD6234",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].otherNames[0]"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "PARTICIPANT",
+          "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[0]"
+        },
+        {
+          "fact_id": "f31",
+          "quote": "CARE_PROVIDER",
+          "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[1]"
+        },
+        {
+          "fact_id": "f32",
+          "quote": "INVESTIGATOR",
+          "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[2]"
+        },
+        {
+          "fact_id": "f33",
+          "quote": "OUTCOMES_ASSESSOR",
+          "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[3]"
+        },
+        {
+          "fact_id": "f51",
+          "quote": "Absolute change in weight (kg) from baseline at 68 weeks of treatment",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f57",
+          "quote": "Change in waist circumference (cm) from baseline at 68 weeks of treatment",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].measure"
+        },
+        {
+          "fact_id": "f63",
+          "quote": "Percent change in fat mass from baseline at 68 weeks of treatment measured by DXA in the DXA Sub-Study subset",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].measure"
+        },
+        {
+          "fact_id": "f64",
+          "quote": "Body Composition Sub-study: To evaluate the effect of AZD6234 as compared to placebo on body composition change in the DXA subset of participants",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].description"
+        }
+      ]
+    },
+    {
+      "heading": "Pourquoi participer ?",
+      "simple": [
+        {
+          "text": "L’objectif est de mieux connaître l’effet de l’AZD6234 sur le poids et sa sécurité.",
+          "fact_ids": [
+            "f19",
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’objectif est de mieux connaître l’effet de l’AZD6234 sur le poids et sa sécurité.",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "The study will evaluate how well AZD6234 works and how safe it is in adults with excess weight or obesity.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "Efficacy of AZD6234 will be compared to placebo in percent body weight change from baseline at 68 weeks of treatment",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "L’étude comparera les changements de poids avec ceux du groupe placebo.",
+          "fact_ids": [
+            "f50",
+            "f52"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’étude comparera les changements de poids avec ceux du groupe placebo.",
+          "original": [
+            {
+              "fact_id": "f50",
+              "quote": "To evaluate the effect of AZD6234 as compared to placebo in percent body weight change",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            },
+            {
+              "fact_id": "f52",
+              "quote": "To evaluate the effect of AZD6234 as compared to placebo on absolute change in weight",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L’étude cherche à déterminer l’effet de l’AZD6234 sur le poids par rapport au placebo et à évaluer sa sécurité.",
+          "fact_ids": [
+            "f19",
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’étude cherche à déterminer l’effet de l’AZD6234 sur le poids par rapport au placebo et à évaluer sa sécurité.",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "The study will evaluate how well AZD6234 works and how safe it is in adults with excess weight or obesity.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "Efficacy of AZD6234 will be compared to placebo in percent body weight change from baseline at 68 weeks of treatment",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Elle évaluera notamment l’obtention d’une perte de poids d’au moins 5 % ou d’au moins 10 % par rapport au début, après 68 semaines de traitement.",
+          "fact_ids": [
+            "f53",
+            "f54",
+            "f55",
+            "f56"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle évaluera notamment l’obtention d’une perte de poids d’au moins 5 % ou d’au moins 10 % par rapport au début, après 68 semaines de traitement.",
+          "original": [
+            {
+              "fact_id": "f53",
+              "quote": "Achievement of at least 5 % body weight loss from baseline at 68 weeks of treatment",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+            },
+            {
+              "fact_id": "f54",
+              "quote": "To evaluate the effect of AZD6234 as compared to placebo in body weight loss of at least 5%",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].description"
+            },
+            {
+              "fact_id": "f55",
+              "quote": "Achievement of at least 10% body weight loss from baseline at 68 weeks of treatment",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+            },
+            {
+              "fact_id": "f56",
+              "quote": "To evaluate the effect of AZD6234 as compared to placebo in body weight loss of at least 10%",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].description"
+            }
+          ]
+        },
+        {
+          "text": "Elle comparera aussi la variation des triglycérides en pourcentage et celle de la pression artérielle systolique en mmHg après 68 semaines.",
+          "fact_ids": [
+            "f59",
+            "f60",
+            "f61",
+            "f62"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle comparera aussi la variation des triglycérides en pourcentage et celle de la pression artérielle systolique en mmHg après 68 semaines.",
+          "original": [
+            {
+              "fact_id": "f59",
+              "quote": "Percent change in triglycerides from baseline at 68 weeks of treatment",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].measure"
+            },
+            {
+              "fact_id": "f60",
+              "quote": "To evaluate the effect of AZD6234 as compared to placebo on triglycerides percent change",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].description"
+            },
+            {
+              "fact_id": "f61",
+              "quote": "Change in systolic blood pressure (mmHg) from baseline at 68 weeks of treatment",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].measure"
+            },
+            {
+              "fact_id": "f62",
+              "quote": "To evaluate the effect of AZD6234 as compared to placebo on systolic blood pressure change",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].description"
+            }
+          ]
+        },
+        {
+          "text": "Ces mesures sont des objectifs d’évaluation prévus à 68 semaines.",
+          "fact_ids": [
+            "f49",
+            "f53",
+            "f55",
+            "f59",
+            "f61"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ces mesures sont des objectifs d’évaluation prévus à 68 semaines.",
+          "original": [
+            {
+              "fact_id": "f49",
+              "quote": "Percent change in body weight from baseline at 68 weeks of treatment",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f53",
+              "quote": "Achievement of at least 5 % body weight loss from baseline at 68 weeks of treatment",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+            },
+            {
+              "fact_id": "f55",
+              "quote": "Achievement of at least 10% body weight loss from baseline at 68 weeks of treatment",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+            },
+            {
+              "fact_id": "f59",
+              "quote": "Percent change in triglycerides from baseline at 68 weeks of treatment",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].measure"
+            },
+            {
+              "fact_id": "f61",
+              "quote": "Change in systolic blood pressure (mmHg) from baseline at 68 weeks of treatment",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].measure"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f19",
+          "quote": "The study will evaluate how well AZD6234 works and how safe it is in adults with excess weight or obesity.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "Efficacy of AZD6234 will be compared to placebo in percent body weight change from baseline at 68 weeks of treatment",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f50",
+          "quote": "To evaluate the effect of AZD6234 as compared to placebo in percent body weight change",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f52",
+          "quote": "To evaluate the effect of AZD6234 as compared to placebo on absolute change in weight",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f53",
+          "quote": "Achievement of at least 5 % body weight loss from baseline at 68 weeks of treatment",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+        },
+        {
+          "fact_id": "f54",
+          "quote": "To evaluate the effect of AZD6234 as compared to placebo in body weight loss of at least 5%",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].description"
+        },
+        {
+          "fact_id": "f55",
+          "quote": "Achievement of at least 10% body weight loss from baseline at 68 weeks of treatment",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+        },
+        {
+          "fact_id": "f56",
+          "quote": "To evaluate the effect of AZD6234 as compared to placebo in body weight loss of at least 10%",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].description"
+        },
+        {
+          "fact_id": "f59",
+          "quote": "Percent change in triglycerides from baseline at 68 weeks of treatment",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].measure"
+        },
+        {
+          "fact_id": "f60",
+          "quote": "To evaluate the effect of AZD6234 as compared to placebo on triglycerides percent change",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].description"
+        },
+        {
+          "fact_id": "f61",
+          "quote": "Change in systolic blood pressure (mmHg) from baseline at 68 weeks of treatment",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].measure"
+        },
+        {
+          "fact_id": "f62",
+          "quote": "To evaluate the effect of AZD6234 as compared to placebo on systolic blood pressure change",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].description"
+        },
+        {
+          "fact_id": "f49",
+          "quote": "Percent change in body weight from baseline at 68 weeks of treatment",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        }
+      ]
+    },
+    {
+      "heading": "Que demander à votre médecin ?",
+      "simple": [
+        {
+          "text": "Comment mon poids et mes problèmes de santé se situent-ils par rapport aux critères de cette étude ?",
+          "fact_ids": [
+            "f66",
+            "f67"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment mon poids et mes problèmes de santé se situent-ils par rapport aux critères de cette étude ?",
+          "original": [
+            {
+              "fact_id": "f66",
+              "quote": "* BMI ≥30 kg/m2 OR BMI ≥27 kg/m2 with at least one of the following weight related comorbidities (treated or untreated): hypertension, dyslipidaemia, obstructive sleep apnoea, cardiovascular disease, heart failure, chronic kidney disease, metabolic dysfunction-associated steatotic liver disease, osteoarthritis of the knee, or stress urinary incontinence",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f67",
+              "quote": "* Stable body weight (≤5% body weight change) for at least 3 months prior to Randomisation",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Mes antécédents de diabète ou mes traitements entrent-ils dans les critères d’exclusion ?",
+          "fact_ids": [
+            "f70",
+            "f75"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mes antécédents de diabète ou mes traitements entrent-ils dans les critères d’exclusion ?",
+          "original": [
+            {
+              "fact_id": "f70",
+              "quote": "* History of Type 1 or Type 2 Diabetes Mellitus, HbA1c ≥6.5% (48 mmol/mol), and/or treatment with glucose-lowering agent(s) within 3 months prior to Screening",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f75",
+              "quote": "* Has received treatment with a GLP-1 receptor agonist or GLP-1 containing medication for any indication within 3 months before Randomisation.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Quels risques faut-il prendre en compte ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels risques faut-il prendre en compte ?",
+          "original": []
+        },
+        {
+          "text": "Comment organiser les déplacements et les rendez-vous ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Comment mon indice de masse corporelle et mes problèmes de santé se situent-ils par rapport aux seuils de ≥30 kg/m², ou de ≥27 kg/m² avec un problème de santé lié au poids prévu par l’étude ?",
+          "fact_ids": [
+            "f66"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment mon indice de masse corporelle et mes problèmes de santé se situent-ils par rapport aux seuils de ≥30 kg/m², ou de ≥27 kg/m² avec un problème de santé lié au poids prévu par l’étude ?",
+          "original": [
+            {
+              "fact_id": "f66",
+              "quote": "* BMI ≥30 kg/m2 OR BMI ≥27 kg/m2 with at least one of the following weight related comorbidities (treated or untreated): hypertension, dyslipidaemia, obstructive sleep apnoea, cardiovascular disease, heart failure, chronic kidney disease, metabolic dysfunction-associated steatotic liver disease, osteoarthritis of the knee, or stress urinary incontinence",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Mon poids a-t-il été suffisamment stable pour respecter la variation ≤5 % pendant au moins 3 mois avant l’attribution du groupe ?",
+          "fact_ids": [
+            "f67"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mon poids a-t-il été suffisamment stable pour respecter la variation ≤5 % pendant au moins 3 mois avant l’attribution du groupe ?",
+          "original": [
+            {
+              "fact_id": "f67",
+              "quote": "* Stable body weight (≤5% body weight change) for at least 3 months prior to Randomisation",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Comment mes antécédents de diabète, mon HbA1c et mes traitements récents seront-ils évalués selon les critères d’exclusion ?",
+          "fact_ids": [
+            "f70",
+            "f75"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment mes antécédents de diabète, mon HbA1c et mes traitements récents seront-ils évalués selon les critères d’exclusion ?",
+          "original": [
+            {
+              "fact_id": "f70",
+              "quote": "* History of Type 1 or Type 2 Diabetes Mellitus, HbA1c ≥6.5% (48 mmol/mol), and/or treatment with glucose-lowering agent(s) within 3 months prior to Screening",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f75",
+              "quote": "* Has received treatment with a GLP-1 receptor agonist or GLP-1 containing medication for any indication within 3 months before Randomisation.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Comment seront organisées les injections sous la peau prévues chaque semaine ?",
+          "fact_ids": [
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment seront organisées les injections sous la peau prévues chaque semaine ?",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "This is a Phase III, global, randomised, parallel-group, double-blind, multicentre study to assess the efficacy and safety of AZD6234 compared with placebo, administered SC once weekly in adults with obesity or overweight with at least one weight-related comorbidity without T2DM.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Comment se déroulera la mesure par DXA pour les participants du sous-groupe concerné ?",
+          "fact_ids": [
+            "f63",
+            "f64"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment se déroulera la mesure par DXA pour les participants du sous-groupe concerné ?",
+          "original": [
+            {
+              "fact_id": "f63",
+              "quote": "Percent change in fat mass from baseline at 68 weeks of treatment measured by DXA in the DXA Sub-Study subset",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].measure"
+            },
+            {
+              "fact_id": "f64",
+              "quote": "Body Composition Sub-study: To evaluate the effect of AZD6234 as compared to placebo on body composition change in the DXA subset of participants",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].description"
+            }
+          ]
+        },
+        {
+          "text": "Comment organiser les déplacements et les rendez-vous ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
+          "original": []
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f66",
+          "quote": "* BMI ≥30 kg/m2 OR BMI ≥27 kg/m2 with at least one of the following weight related comorbidities (treated or untreated): hypertension, dyslipidaemia, obstructive sleep apnoea, cardiovascular disease, heart failure, chronic kidney disease, metabolic dysfunction-associated steatotic liver disease, osteoarthritis of the knee, or stress urinary incontinence",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f67",
+          "quote": "* Stable body weight (≤5% body weight change) for at least 3 months prior to Randomisation",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f70",
+          "quote": "* History of Type 1 or Type 2 Diabetes Mellitus, HbA1c ≥6.5% (48 mmol/mol), and/or treatment with glucose-lowering agent(s) within 3 months prior to Screening",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f75",
+          "quote": "* Has received treatment with a GLP-1 receptor agonist or GLP-1 containing medication for any indication within 3 months before Randomisation.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "This is a Phase III, global, randomised, parallel-group, double-blind, multicentre study to assess the efficacy and safety of AZD6234 compared with placebo, administered SC once weekly in adults with obesity or overweight with at least one weight-related comorbidity without T2DM.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f63",
+          "quote": "Percent change in fat mass from baseline at 68 weeks of treatment measured by DXA in the DXA Sub-Study subset",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].measure"
+        },
+        {
+          "fact_id": "f64",
+          "quote": "Body Composition Sub-study: To evaluate the effect of AZD6234 as compared to placebo on body composition change in the DXA subset of participants",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].description"
+        }
+      ]
+    },
+    {
+      "heading": "Où ?",
+      "simple": [
+        {
+          "text": "L’étude recrute actuellement des participants.",
+          "fact_ids": [
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’étude recrute actuellement des participants.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            }
+          ]
+        },
+        {
+          "text": "Des centres sont prévus en France et dans d’autres pays.",
+          "fact_ids": [
+            "f102",
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Des centres sont prévus en France et dans d’autres pays.",
+          "original": [
+            {
+              "fact_id": "f102",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[126].country"
+            },
+            {
+              "fact_id": "f21",
+              "quote": "This is a Phase III, global, randomised, parallel-group, double-blind, multicentre study to assess the efficacy and safety of AZD6234 compared with placebo, administered SC once weekly in adults with obesity or overweight with at least one weight-related comorbidity without T2DM.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L’étude recrute actuellement des participants.",
+          "fact_ids": [
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’étude recrute actuellement des participants.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            }
+          ]
+        },
+        {
+          "text": "Des centres sont prévus en France, en Allemagne, en Italie, en Pologne, en Bulgarie et en Tchéquie.",
+          "fact_ids": [
+            "f102",
+            "f103",
+            "f109",
+            "f111",
+            "f88",
+            "f93"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Des centres sont prévus en France, en Allemagne, en Italie, en Pologne, en Bulgarie et en Tchéquie.",
+          "original": [
+            {
+              "fact_id": "f102",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[126].country"
+            },
+            {
+              "fact_id": "f103",
+              "quote": "Germany",
+              "source_path": "protocolSection.contactsLocationsModule.locations[135].country"
+            },
+            {
+              "fact_id": "f109",
+              "quote": "Italy",
+              "source_path": "protocolSection.contactsLocationsModule.locations[173].country"
+            },
+            {
+              "fact_id": "f111",
+              "quote": "Poland",
+              "source_path": "protocolSection.contactsLocationsModule.locations[189].country"
+            },
+            {
+              "fact_id": "f88",
+              "quote": "Bulgaria",
+              "source_path": "protocolSection.contactsLocationsModule.locations[66].country"
+            },
+            {
+              "fact_id": "f93",
+              "quote": "Czechia",
+              "source_path": "protocolSection.contactsLocationsModule.locations[113].country"
+            }
+          ]
+        },
+        {
+          "text": "D’autres centres sont prévus aux États-Unis, au Canada, en Argentine, au Brésil, en Australie, en Chine, en Inde, au Japon, en Corée du Sud et à Taïwan.",
+          "fact_ids": [
+            "f80",
+            "f89",
+            "f83",
+            "f85",
+            "f84",
+            "f92",
+            "f106",
+            "f110",
+            "f114",
+            "f115"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D’autres centres sont prévus aux États-Unis, au Canada, en Argentine, au Brésil, en Australie, en Chine, en Inde, au Japon, en Corée du Sud et à Taïwan.",
+          "original": [
+            {
+              "fact_id": "f80",
+              "quote": "United States",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+            },
+            {
+              "fact_id": "f89",
+              "quote": "Canada",
+              "source_path": "protocolSection.contactsLocationsModule.locations[74].country"
+            },
+            {
+              "fact_id": "f83",
+              "quote": "Argentina",
+              "source_path": "protocolSection.contactsLocationsModule.locations[41].country"
+            },
+            {
+              "fact_id": "f85",
+              "quote": "Brazil",
+              "source_path": "protocolSection.contactsLocationsModule.locations[54].country"
+            },
+            {
+              "fact_id": "f84",
+              "quote": "Australia",
+              "source_path": "protocolSection.contactsLocationsModule.locations[48].country"
+            },
+            {
+              "fact_id": "f92",
+              "quote": "China",
+              "source_path": "protocolSection.contactsLocationsModule.locations[94].country"
+            },
+            {
+              "fact_id": "f106",
+              "quote": "India",
+              "source_path": "protocolSection.contactsLocationsModule.locations[159].country"
+            },
+            {
+              "fact_id": "f110",
+              "quote": "Japan",
+              "source_path": "protocolSection.contactsLocationsModule.locations[182].country"
+            },
+            {
+              "fact_id": "f114",
+              "quote": "South Korea",
+              "source_path": "protocolSection.contactsLocationsModule.locations[204].country"
+            },
+            {
+              "fact_id": "f115",
+              "quote": "Taiwan",
+              "source_path": "protocolSection.contactsLocationsModule.locations[212].country"
+            }
+          ]
+        },
+        {
+          "text": "La participation de certains centres est suspendue, notamment à Brno, Kladno, Prague, Bhubaneswar et Kochi.",
+          "fact_ids": [
+            "f96",
+            "f97",
+            "f98",
+            "f99",
+            "f100",
+            "f101",
+            "f104",
+            "f105",
+            "f107",
+            "f108"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La participation de certains centres est suspendue, notamment à Brno, Kladno, Prague, Bhubaneswar et Kochi.",
+          "original": [
+            {
+              "fact_id": "f96",
+              "quote": "SUSPENDED",
+              "source_path": "protocolSection.contactsLocationsModule.locations[115].status"
+            },
+            {
+              "fact_id": "f97",
+              "quote": "Brno",
+              "source_path": "protocolSection.contactsLocationsModule.locations[115].city"
+            },
+            {
+              "fact_id": "f98",
+              "quote": "SUSPENDED",
+              "source_path": "protocolSection.contactsLocationsModule.locations[117].status"
+            },
+            {
+              "fact_id": "f99",
+              "quote": "Kladno",
+              "source_path": "protocolSection.contactsLocationsModule.locations[117].city"
+            },
+            {
+              "fact_id": "f100",
+              "quote": "SUSPENDED",
+              "source_path": "protocolSection.contactsLocationsModule.locations[120].status"
+            },
+            {
+              "fact_id": "f101",
+              "quote": "Prague",
+              "source_path": "protocolSection.contactsLocationsModule.locations[120].city"
+            },
+            {
+              "fact_id": "f104",
+              "quote": "SUSPENDED",
+              "source_path": "protocolSection.contactsLocationsModule.locations[159].status"
+            },
+            {
+              "fact_id": "f105",
+              "quote": "Bhubaneswar",
+              "source_path": "protocolSection.contactsLocationsModule.locations[159].city"
+            },
+            {
+              "fact_id": "f107",
+              "quote": "SUSPENDED",
+              "source_path": "protocolSection.contactsLocationsModule.locations[165].status"
+            },
+            {
+              "fact_id": "f108",
+              "quote": "Kochi",
+              "source_path": "protocolSection.contactsLocationsModule.locations[165].city"
+            }
+          ]
+        },
+        {
+          "text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f5",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.statusModule.overallStatus"
+        },
+        {
+          "fact_id": "f102",
+          "quote": "France",
+          "source_path": "protocolSection.contactsLocationsModule.locations[126].country"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "This is a Phase III, global, randomised, parallel-group, double-blind, multicentre study to assess the efficacy and safety of AZD6234 compared with placebo, administered SC once weekly in adults with obesity or overweight with at least one weight-related comorbidity without T2DM.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f103",
+          "quote": "Germany",
+          "source_path": "protocolSection.contactsLocationsModule.locations[135].country"
+        },
+        {
+          "fact_id": "f109",
+          "quote": "Italy",
+          "source_path": "protocolSection.contactsLocationsModule.locations[173].country"
+        },
+        {
+          "fact_id": "f111",
+          "quote": "Poland",
+          "source_path": "protocolSection.contactsLocationsModule.locations[189].country"
+        },
+        {
+          "fact_id": "f88",
+          "quote": "Bulgaria",
+          "source_path": "protocolSection.contactsLocationsModule.locations[66].country"
+        },
+        {
+          "fact_id": "f93",
+          "quote": "Czechia",
+          "source_path": "protocolSection.contactsLocationsModule.locations[113].country"
+        },
+        {
+          "fact_id": "f80",
+          "quote": "United States",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+        },
+        {
+          "fact_id": "f89",
+          "quote": "Canada",
+          "source_path": "protocolSection.contactsLocationsModule.locations[74].country"
+        },
+        {
+          "fact_id": "f83",
+          "quote": "Argentina",
+          "source_path": "protocolSection.contactsLocationsModule.locations[41].country"
+        },
+        {
+          "fact_id": "f85",
+          "quote": "Brazil",
+          "source_path": "protocolSection.contactsLocationsModule.locations[54].country"
+        },
+        {
+          "fact_id": "f84",
+          "quote": "Australia",
+          "source_path": "protocolSection.contactsLocationsModule.locations[48].country"
+        },
+        {
+          "fact_id": "f92",
+          "quote": "China",
+          "source_path": "protocolSection.contactsLocationsModule.locations[94].country"
+        },
+        {
+          "fact_id": "f106",
+          "quote": "India",
+          "source_path": "protocolSection.contactsLocationsModule.locations[159].country"
+        },
+        {
+          "fact_id": "f110",
+          "quote": "Japan",
+          "source_path": "protocolSection.contactsLocationsModule.locations[182].country"
+        },
+        {
+          "fact_id": "f114",
+          "quote": "South Korea",
+          "source_path": "protocolSection.contactsLocationsModule.locations[204].country"
+        },
+        {
+          "fact_id": "f115",
+          "quote": "Taiwan",
+          "source_path": "protocolSection.contactsLocationsModule.locations[212].country"
+        },
+        {
+          "fact_id": "f96",
+          "quote": "SUSPENDED",
+          "source_path": "protocolSection.contactsLocationsModule.locations[115].status"
+        },
+        {
+          "fact_id": "f97",
+          "quote": "Brno",
+          "source_path": "protocolSection.contactsLocationsModule.locations[115].city"
+        },
+        {
+          "fact_id": "f98",
+          "quote": "SUSPENDED",
+          "source_path": "protocolSection.contactsLocationsModule.locations[117].status"
+        },
+        {
+          "fact_id": "f99",
+          "quote": "Kladno",
+          "source_path": "protocolSection.contactsLocationsModule.locations[117].city"
+        },
+        {
+          "fact_id": "f100",
+          "quote": "SUSPENDED",
+          "source_path": "protocolSection.contactsLocationsModule.locations[120].status"
+        },
+        {
+          "fact_id": "f101",
+          "quote": "Prague",
+          "source_path": "protocolSection.contactsLocationsModule.locations[120].city"
+        },
+        {
+          "fact_id": "f104",
+          "quote": "SUSPENDED",
+          "source_path": "protocolSection.contactsLocationsModule.locations[159].status"
+        },
+        {
+          "fact_id": "f105",
+          "quote": "Bhubaneswar",
+          "source_path": "protocolSection.contactsLocationsModule.locations[159].city"
+        },
+        {
+          "fact_id": "f107",
+          "quote": "SUSPENDED",
+          "source_path": "protocolSection.contactsLocationsModule.locations[165].status"
+        },
+        {
+          "fact_id": "f108",
+          "quote": "Kochi",
+          "source_path": "protocolSection.contactsLocationsModule.locations[165].city"
+        }
+      ]
+    }
+  ],
+  "flagged_sentences": 0,
+  "scope": "Contrôle automatique des citations, références, nombres et conseils génériques. Il ne prouve pas l'exactitude du sens médical ni l'exhaustivité du résumé.",
+  "registry_id": "NCT07784725",
+  "registry_url": "https://clinicaltrials.gov/study/NCT07784725",
+  "official_title": "A Study to Evaluate Effect of AZD6234 in Adult Participants With Obesity or Overweight With Weight-related Comorbidity Without Type 2 Diabetes Mellitus",
+  "content_hash": "sha256:0a0f87c057e247f5af77a5d05d8dc6f418c7a37413d9f0c99a02b620e07e5c4a",
+  "version": "explanation-v2",
+  "label": "Résumé généré par IA — voir l'original",
+  "safety_notice": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude. Discutez de toute décision avec votre médecin.",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "population",
+      "statement": "The study concerns adults with obesity or overweight with a weight-related comorbidity, without type 2 diabetes mellitus.",
+      "value": null,
+      "quote": "A Study to Evaluate Effect of AZD6234 in Adult Participants With Obesity or Overweight With Weight-related Comorbidity Without Type 2 Diabetes Mellitus",
+      "source_path": "protocolSection.identificationModule.briefTitle"
+    },
+    {
+      "id": "f2",
+      "category": "design",
+      "statement": "The official title describes a phase III randomised, double-blind, placebo-controlled multicentre trial.",
+      "value": null,
+      "quote": "A Phase III Randomised, Double-Blind, Placebo-Controlled Multicentre Trial to Evaluate the Efficacy and Safety of AZD6234 in Participants With Obesity or Overweight With at Least One Weight-Related Comorbidity Without Type 2 Diabetes Mellitus (SELENE 1)",
+      "source_path": "protocolSection.identificationModule.officialTitle"
+    },
+    {
+      "id": "f3",
+      "category": "identification",
+      "statement": "The trial acronym is SELENE 1.",
+      "value": "SELENE 1",
+      "quote": "SELENE 1",
+      "source_path": "protocolSection.identificationModule.acronym"
+    },
+    {
+      "id": "f4",
+      "category": "recruitment_status",
+      "statement": "The status was verified in October 2026.",
+      "value": "2026-10",
+      "quote": "2026-10",
+      "source_path": "protocolSection.statusModule.statusVerifiedDate"
+    },
+    {
+      "id": "f5",
+      "category": "recruitment_status",
+      "statement": "The overall study status is recruiting.",
+      "value": "RECRUITING",
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.statusModule.overallStatus"
+    },
+    {
+      "id": "f6",
+      "category": "study_dates",
+      "statement": "The recorded study start date is 19 August 2026.",
+      "value": "2026-08-19",
+      "quote": "2026-08-19",
+      "source_path": "protocolSection.statusModule.startDateStruct.date"
+    },
+    {
+      "id": "f7",
+      "category": "study_dates",
+      "statement": "The study start date is classified as actual.",
+      "value": "ACTUAL",
+      "quote": "ACTUAL",
+      "source_path": "protocolSection.statusModule.startDateStruct.type"
+    },
+    {
+      "id": "f8",
+      "category": "study_dates",
+      "statement": "The recorded primary completion date is 11 August 2028.",
+      "value": "2028-08-11",
+      "quote": "2028-08-11",
+      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+    },
+    {
+      "id": "f9",
+      "category": "study_dates",
+      "statement": "The primary completion date is estimated.",
+      "value": "ESTIMATED",
+      "quote": "ESTIMATED",
+      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.type"
+    },
+    {
+      "id": "f10",
+      "category": "study_dates",
+      "statement": "The recorded study completion date is 21 May 2029.",
+      "value": "2029-05-21",
+      "quote": "2029-05-21",
+      "source_path": "protocolSection.statusModule.completionDateStruct.date"
+    },
+    {
+      "id": "f11",
+      "category": "study_dates",
+      "statement": "The study completion date is estimated.",
+      "value": "ESTIMATED",
+      "quote": "ESTIMATED",
+      "source_path": "protocolSection.statusModule.completionDateStruct.type"
+    },
+    {
+      "id": "f12",
+      "category": "registration",
+      "statement": "The study was first submitted on 5 August 2026.",
+      "value": "2026-08-05",
+      "quote": "2026-08-05",
+      "source_path": "protocolSection.statusModule.studyFirstSubmitDate"
+    },
+    {
+      "id": "f13",
+      "category": "registration",
+      "statement": "The first submission meeting quality-control criteria was dated 21 August 2026.",
+      "value": "2026-08-21",
+      "quote": "2026-08-21",
+      "source_path": "protocolSection.statusModule.studyFirstSubmitQcDate"
+    },
+    {
+      "id": "f14",
+      "category": "registration",
+      "statement": "The first study posting date is 25 August 2026.",
+      "value": "2026-08-25",
+      "quote": "2026-08-25",
+      "source_path": "protocolSection.statusModule.studyFirstPostDateStruct.date"
+    },
+    {
+      "id": "f15",
+      "category": "registration",
+      "statement": "The first study posting date is classified as actual.",
+      "value": "ACTUAL",
+      "quote": "ACTUAL",
+      "source_path": "protocolSection.statusModule.studyFirstPostDateStruct.type"
+    },
+    {
+      "id": "f16",
+      "category": "registration",
+      "statement": "The last update was submitted on 28 October 2026.",
+      "value": "2026-10-28",
+      "quote": "2026-10-28",
+      "source_path": "protocolSection.statusModule.lastUpdateSubmitDate"
+    },
+    {
+      "id": "f17",
+      "category": "registration",
+      "statement": "The last update posting date is 30 October 2026.",
+      "value": "2026-10-30",
+      "quote": "2026-10-30",
+      "source_path": "protocolSection.statusModule.lastUpdatePostDateStruct.date"
+    },
+    {
+      "id": "f18",
+      "category": "registration",
+      "statement": "The last update posting date is classified as actual.",
+      "value": "ACTUAL",
+      "quote": "ACTUAL",
+      "source_path": "protocolSection.statusModule.lastUpdatePostDateStruct.type"
+    },
+    {
+      "id": "f19",
+      "category": "purpose",
+      "statement": "The study will evaluate the efficacy and safety of AZD6234 in adults with excess weight or obesity.",
+      "value": null,
+      "quote": "The study will evaluate how well AZD6234 works and how safe it is in adults with excess weight or obesity.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f20",
+      "category": "planned_comparison",
+      "statement": "AZD6234 will be compared with placebo for percentage body-weight change from baseline after 68 weeks of treatment.",
+      "value": "68 weeks",
+      "quote": "Efficacy of AZD6234 will be compared to placebo in percent body weight change from baseline at 68 weeks of treatment",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f21",
+      "category": "design",
+      "statement": "The detailed description specifies a global, parallel-group study.",
+      "value": null,
+      "quote": "This is a Phase III, global, randomised, parallel-group, double-blind, multicentre study to assess the efficacy and safety of AZD6234 compared with placebo, administered SC once weekly in adults with obesity or overweight with at least one weight-related comorbidity without T2DM.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f22",
+      "category": "design",
+      "statement": "Eligible participants will be randomised to AZD6234 or matching placebo.",
+      "value": null,
+      "quote": "Eligible participants will be randomized to either receive AZD6234 or matching placebo respectively.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f23",
+      "category": "condition",
+      "statement": "The registered condition is obesity or overweight.",
+      "value": "Obesity or Overweight",
+      "quote": "Obesity or Overweight",
+      "source_path": "protocolSection.conditionsModule.conditions[0]"
+    },
+    {
+      "id": "f24",
+      "category": "design",
+      "statement": "The study is interventional.",
+      "value": "INTERVENTIONAL",
+      "quote": "INTERVENTIONAL",
+      "source_path": "protocolSection.designModule.studyType"
+    },
+    {
+      "id": "f25",
+      "category": "design",
+      "statement": "The registered phase is phase 3.",
+      "value": 3,
+      "quote": "PHASE3",
+      "source_path": "protocolSection.designModule.phases[0]"
+    },
+    {
+      "id": "f26",
+      "category": "design",
+      "statement": "Allocation is randomised.",
+      "value": "RANDOMIZED",
+      "quote": "RANDOMIZED",
+      "source_path": "protocolSection.designModule.designInfo.allocation"
+    },
+    {
+      "id": "f27",
+      "category": "design",
+      "statement": "The intervention model uses parallel groups.",
+      "value": "PARALLEL",
+      "quote": "PARALLEL",
+      "source_path": "protocolSection.designModule.designInfo.interventionModel"
+    },
+    {
+      "id": "f28",
+      "category": "purpose",
+      "statement": "The registered primary purpose is treatment.",
+      "value": "TREATMENT",
+      "quote": "TREATMENT",
+      "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+    },
+    {
+      "id": "f29",
+      "category": "masking",
+      "statement": "The structured masking field specifies quadruple masking.",
+      "value": "QUADRUPLE",
+      "quote": "QUADRUPLE",
+      "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+    },
+    {
+      "id": "f30",
+      "category": "masking",
+      "statement": "Participants are masked.",
+      "value": "PARTICIPANT",
+      "quote": "PARTICIPANT",
+      "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[0]"
+    },
+    {
+      "id": "f31",
+      "category": "masking",
+      "statement": "Care providers are masked.",
+      "value": "CARE_PROVIDER",
+      "quote": "CARE_PROVIDER",
+      "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[1]"
+    },
+    {
+      "id": "f32",
+      "category": "masking",
+      "statement": "Investigators are masked.",
+      "value": "INVESTIGATOR",
+      "quote": "INVESTIGATOR",
+      "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[2]"
+    },
+    {
+      "id": "f33",
+      "category": "masking",
+      "statement": "Outcome assessors are masked.",
+      "value": "OUTCOMES_ASSESSOR",
+      "quote": "OUTCOMES_ASSESSOR",
+      "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[3]"
+    },
+    {
+      "id": "f34",
+      "category": "enrollment",
+      "statement": "The enrollment entry is classified as estimated.",
+      "value": "ESTIMATED",
+      "quote": "ESTIMATED",
+      "source_path": "protocolSection.designModule.enrollmentInfo.type"
+    },
+    {
+      "id": "f35",
+      "category": "treatment_arm",
+      "statement": "Arm 0 is labelled AZD6234 Dose 1.",
+      "value": "AZD6234 Dose 1",
+      "quote": "AZD6234 Dose 1",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+    },
+    {
+      "id": "f36",
+      "category": "treatment_arm",
+      "statement": "Arm 0 is experimental.",
+      "value": "EXPERIMENTAL",
+      "quote": "EXPERIMENTAL",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].type"
+    },
+    {
+      "id": "f37",
+      "category": "intervention",
+      "statement": "Arm 0 uses lenbelintide.",
+      "value": "Lenbelintide",
+      "quote": "Drug: Lenbelintide",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].interventionNames[0]"
+    },
+    {
+      "id": "f38",
+      "category": "treatment_arm",
+      "statement": "Arm 1 is labelled AZD6234 Dose 2.",
+      "value": "AZD6234 Dose 2",
+      "quote": "AZD6234 Dose 2",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
+    },
+    {
+      "id": "f39",
+      "category": "treatment_arm",
+      "statement": "Arm 1 is experimental.",
+      "value": "EXPERIMENTAL",
+      "quote": "EXPERIMENTAL",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[1].type"
+    },
+    {
+      "id": "f40",
+      "category": "intervention",
+      "statement": "Arm 1 uses lenbelintide.",
+      "value": "Lenbelintide",
+      "quote": "Drug: Lenbelintide",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[1].interventionNames[0]"
+    },
+    {
+      "id": "f41",
+      "category": "treatment_arm",
+      "statement": "Arm 2 is labelled Placebo.",
+      "value": "Placebo",
+      "quote": "Placebo",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[2].label"
+    },
+    {
+      "id": "f42",
+      "category": "comparator",
+      "statement": "Arm 2 is the placebo comparator.",
+      "value": "PLACEBO_COMPARATOR",
+      "quote": "PLACEBO_COMPARATOR",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[2].type"
+    },
+    {
+      "id": "f43",
+      "category": "comparator",
+      "statement": "Arm 2 receives matching placebo.",
+      "value": null,
+      "quote": "Matching placebo",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[2].description"
+    },
+    {
+      "id": "f44",
+      "category": "intervention",
+      "statement": "Intervention 0 is named lenbelintide.",
+      "value": "Lenbelintide",
+      "quote": "Lenbelintide",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[0].name"
+    },
+    {
+      "id": "f46",
+      "category": "intervention",
+      "statement": "The unit dose strength is specified by the CSP.",
+      "value": null,
+      "quote": "Unit dose strength as per CSP.",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+    },
+    {
+      "id": "f47",
+      "category": "intervention",
+      "statement": "AZD6234 is another name for intervention 0.",
+      "value": "AZD6234",
+      "quote": "AZD6234",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[0].otherNames[0]"
+    },
+    {
+      "id": "f49",
+      "category": "planned_primary_outcome",
+      "statement": "The primary outcome is percentage change in body weight from baseline at 68 weeks of treatment.",
+      "value": "68 weeks",
+      "quote": "Percent change in body weight from baseline at 68 weeks of treatment",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+    },
+    {
+      "id": "f50",
+      "category": "planned_primary_outcome",
+      "statement": "The primary outcome compares AZD6234 with placebo.",
+      "value": null,
+      "quote": "To evaluate the effect of AZD6234 as compared to placebo in percent body weight change",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+    },
+    {
+      "id": "f51",
+      "category": "planned_secondary_outcome",
+      "statement": "A secondary outcome is absolute weight change in kilograms from baseline at 68 weeks.",
+      "value": "68 weeks",
+      "quote": "Absolute change in weight (kg) from baseline at 68 weeks of treatment",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+    },
+    {
+      "id": "f52",
+      "category": "planned_secondary_outcome",
+      "statement": "Absolute weight change will be compared between AZD6234 and placebo.",
+      "value": null,
+      "quote": "To evaluate the effect of AZD6234 as compared to placebo on absolute change in weight",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+    },
+    {
+      "id": "f53",
+      "category": "planned_secondary_outcome",
+      "statement": "A secondary outcome is achieving at least 5% body-weight loss from baseline at 68 weeks.",
+      "value": "5%",
+      "quote": "Achievement of at least 5 % body weight loss from baseline at 68 weeks of treatment",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+    },
+    {
+      "id": "f54",
+      "category": "planned_secondary_outcome",
+      "statement": "Achievement of at least 5% body-weight loss will be compared between AZD6234 and placebo.",
+      "value": "5%",
+      "quote": "To evaluate the effect of AZD6234 as compared to placebo in body weight loss of at least 5%",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].description"
+    },
+    {
+      "id": "f55",
+      "category": "planned_secondary_outcome",
+      "statement": "A secondary outcome is achieving at least 10% body-weight loss from baseline at 68 weeks.",
+      "value": "10%",
+      "quote": "Achievement of at least 10% body weight loss from baseline at 68 weeks of treatment",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+    },
+    {
+      "id": "f56",
+      "category": "planned_secondary_outcome",
+      "statement": "Achievement of at least 10% body-weight loss will be compared between AZD6234 and placebo.",
+      "value": "10%",
+      "quote": "To evaluate the effect of AZD6234 as compared to placebo in body weight loss of at least 10%",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].description"
+    },
+    {
+      "id": "f57",
+      "category": "planned_secondary_outcome",
+      "statement": "A secondary outcome is change in waist circumference in centimetres from baseline at 68 weeks.",
+      "value": "68 weeks",
+      "quote": "Change in waist circumference (cm) from baseline at 68 weeks of treatment",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].measure"
+    },
+    {
+      "id": "f58",
+      "category": "planned_secondary_outcome",
+      "statement": "Waist-circumference change will be compared between AZD6234 and placebo.",
+      "value": null,
+      "quote": "To evaluate the effect of AZD6234 as compared to placebo on waist circumference change",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].description"
+    },
+    {
+      "id": "f59",
+      "category": "planned_secondary_outcome",
+      "statement": "A secondary outcome is percentage change in triglycerides from baseline at 68 weeks.",
+      "value": "68 weeks",
+      "quote": "Percent change in triglycerides from baseline at 68 weeks of treatment",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].measure"
+    },
+    {
+      "id": "f60",
+      "category": "planned_secondary_outcome",
+      "statement": "Percentage change in triglycerides will be compared between AZD6234 and placebo.",
+      "value": null,
+      "quote": "To evaluate the effect of AZD6234 as compared to placebo on triglycerides percent change",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].description"
+    },
+    {
+      "id": "f61",
+      "category": "planned_secondary_outcome",
+      "statement": "A secondary outcome is change in systolic blood pressure in mmHg from baseline at 68 weeks.",
+      "value": "68 weeks",
+      "quote": "Change in systolic blood pressure (mmHg) from baseline at 68 weeks of treatment",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].measure"
+    },
+    {
+      "id": "f62",
+      "category": "planned_secondary_outcome",
+      "statement": "Systolic blood-pressure change will be compared between AZD6234 and placebo.",
+      "value": null,
+      "quote": "To evaluate the effect of AZD6234 as compared to placebo on systolic blood pressure change",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].description"
+    },
+    {
+      "id": "f63",
+      "category": "planned_secondary_outcome",
+      "statement": "Percentage change in fat mass from baseline at 68 weeks will be measured by DXA in the DXA substudy subset.",
+      "value": "68 weeks",
+      "quote": "Percent change in fat mass from baseline at 68 weeks of treatment measured by DXA in the DXA Sub-Study subset",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].measure"
+    },
+    {
+      "id": "f64",
+      "category": "planned_secondary_outcome",
+      "statement": "The body-composition substudy compares AZD6234 with placebo in the DXA subset of participants.",
+      "value": null,
+      "quote": "Body Composition Sub-study: To evaluate the effect of AZD6234 as compared to placebo on body composition change in the DXA subset of participants",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].description"
+    },
+    {
+      "id": "f65",
+      "category": "inclusion",
+      "statement": "Males and females, inclusive of all gender identities, must be at least 18 years old.",
+      "value": "18 years",
+      "quote": "* Males \\& females (inclusive of all gender identities) age ≥18 years",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f66",
+      "category": "inclusion",
+      "statement": "Eligibility requires BMI ≥30 kg/m², or BMI ≥27 kg/m² with at least one listed weight-related comorbidity, treated or untreated: hypertension, dyslipidaemia, obstructive sleep apnoea, cardiovascular disease, heart failure, chronic kidney disease, metabolic dysfunction-associated steatotic liver disease, knee osteoarthritis, or stress urinary incontinence.",
+      "value": null,
+      "quote": "* BMI ≥30 kg/m2 OR BMI ≥27 kg/m2 with at least one of the following weight related comorbidities (treated or untreated): hypertension, dyslipidaemia, obstructive sleep apnoea, cardiovascular disease, heart failure, chronic kidney disease, metabolic dysfunction-associated steatotic liver disease, osteoarthritis of the knee, or stress urinary incontinence",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f67",
+      "category": "inclusion",
+      "statement": "Body weight must have been stable, with no more than 5% change, for at least 3 months before randomisation.",
+      "value": "3 months",
+      "quote": "* Stable body weight (≤5% body weight change) for at least 3 months prior to Randomisation",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f69",
+      "category": "exclusion",
+      "statement": "Obesity primarily caused by other endocrine disorders is excluded.",
+      "value": null,
+      "quote": "* Obesity primarily caused by other endocrine disorders",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f70",
+      "category": "exclusion",
+      "statement": "The diabetes exclusion lists a history of type 1 or type 2 diabetes mellitus, HbA1c ≥6.5% (48 mmol/mol), and/or glucose-lowering treatment within 3 months before screening.",
+      "value": null,
+      "quote": "* History of Type 1 or Type 2 Diabetes Mellitus, HbA1c ≥6.5% (48 mmol/mol), and/or treatment with glucose-lowering agent(s) within 3 months prior to Screening",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f71",
+      "category": "exclusion",
+      "statement": "Significant hepatobiliary disease and/or specified abnormal screening liver tests are exclusion criteria.",
+      "value": null,
+      "quote": "* Significant hepatobiliary disease and/or any of the following results at Screening:",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f72",
+      "category": "exclusion",
+      "statement": "ALT ≥3.0 times the upper limit of normal is an exclusionary screening result.",
+      "value": "3.0 × ULN",
+      "quote": "* ALT ≥ 3.0 × ULN",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f73",
+      "category": "exclusion",
+      "statement": "AST ≥3.0 times the upper limit of normal is an exclusionary screening result.",
+      "value": "3.0 × ULN",
+      "quote": "* AST ≥ 3.0 × ULN",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f74",
+      "category": "exclusion",
+      "statement": "TBL >1.5 times the upper limit of normal is exclusionary, except in known Gilbert's syndrome.",
+      "value": "1.5 × ULN",
+      "quote": "* TBL \\> 1.5 × ULN (except for cases of known Gilbert's Syndrome)",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f75",
+      "category": "exclusion",
+      "statement": "Treatment with a GLP-1 receptor agonist or GLP-1-containing medication for any indication within 3 months before randomisation is excluded.",
+      "value": "3 months",
+      "quote": "* Has received treatment with a GLP-1 receptor agonist or GLP-1 containing medication for any indication within 3 months before Randomisation.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f76",
+      "category": "population",
+      "statement": "All sexes are eligible.",
+      "value": "ALL",
+      "quote": "ALL",
+      "source_path": "protocolSection.eligibilityModule.sex"
+    },
+    {
+      "id": "f77",
+      "category": "population",
+      "statement": "The registered minimum age is 18 years.",
+      "value": "18 years",
+      "quote": "18 Years",
+      "source_path": "protocolSection.eligibilityModule.minimumAge"
+    },
+    {
+      "id": "f78",
+      "category": "population",
+      "statement": "Adults are an eligible age group.",
+      "value": "ADULT",
+      "quote": "ADULT",
+      "source_path": "protocolSection.eligibilityModule.stdAges[0]"
+    },
+    {
+      "id": "f79",
+      "category": "population",
+      "statement": "Older adults are an eligible age group.",
+      "value": "OLDER_ADULT",
+      "quote": "OLDER_ADULT",
+      "source_path": "protocolSection.eligibilityModule.stdAges[1]"
+    },
+    {
+      "id": "f80",
+      "category": "location",
+      "statement": "The registry lists a study location in the United States.",
+      "value": "United States",
+      "quote": "United States",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+    },
+    {
+      "id": "f81",
+      "category": "site_status",
+      "statement": "Site 39 is withdrawn.",
+      "value": "WITHDRAWN",
+      "quote": "WITHDRAWN",
+      "source_path": "protocolSection.contactsLocationsModule.locations[39].status"
+    },
+    {
+      "id": "f82",
+      "category": "location",
+      "statement": "Site 39 is in Renton.",
+      "value": "Renton",
+      "quote": "Renton",
+      "source_path": "protocolSection.contactsLocationsModule.locations[39].city"
+    },
+    {
+      "id": "f83",
+      "category": "location",
+      "statement": "The registry lists a study location in Argentina.",
+      "value": "Argentina",
+      "quote": "Argentina",
+      "source_path": "protocolSection.contactsLocationsModule.locations[41].country"
+    },
+    {
+      "id": "f84",
+      "category": "location",
+      "statement": "The registry lists a study location in Australia.",
+      "value": "Australia",
+      "quote": "Australia",
+      "source_path": "protocolSection.contactsLocationsModule.locations[48].country"
+    },
+    {
+      "id": "f85",
+      "category": "location",
+      "statement": "The registry lists a study location in Brazil.",
+      "value": "Brazil",
+      "quote": "Brazil",
+      "source_path": "protocolSection.contactsLocationsModule.locations[54].country"
+    },
+    {
+      "id": "f86",
+      "category": "site_status",
+      "statement": "Site 58 is withdrawn.",
+      "value": "WITHDRAWN",
+      "quote": "WITHDRAWN",
+      "source_path": "protocolSection.contactsLocationsModule.locations[58].status"
+    },
+    {
+      "id": "f87",
+      "category": "location",
+      "statement": "Site 58 is in Curitiba.",
+      "value": "Curitiba",
+      "quote": "Curitiba",
+      "source_path": "protocolSection.contactsLocationsModule.locations[58].city"
+    },
+    {
+      "id": "f88",
+      "category": "location",
+      "statement": "The registry lists a study location in Bulgaria.",
+      "value": "Bulgaria",
+      "quote": "Bulgaria",
+      "source_path": "protocolSection.contactsLocationsModule.locations[66].country"
+    },
+    {
+      "id": "f89",
+      "category": "location",
+      "statement": "The registry lists a study location in Canada.",
+      "value": "Canada",
+      "quote": "Canada",
+      "source_path": "protocolSection.contactsLocationsModule.locations[74].country"
+    },
+    {
+      "id": "f90",
+      "category": "site_status",
+      "statement": "Site 76 is withdrawn.",
+      "value": "WITHDRAWN",
+      "quote": "WITHDRAWN",
+      "source_path": "protocolSection.contactsLocationsModule.locations[76].status"
+    },
+    {
+      "id": "f91",
+      "category": "location",
+      "statement": "Site 76 is in Surrey.",
+      "value": "Surrey",
+      "quote": "Surrey",
+      "source_path": "protocolSection.contactsLocationsModule.locations[76].city"
+    },
+    {
+      "id": "f92",
+      "category": "location",
+      "statement": "The registry lists a study location in China.",
+      "value": "China",
+      "quote": "China",
+      "source_path": "protocolSection.contactsLocationsModule.locations[94].country"
+    },
+    {
+      "id": "f93",
+      "category": "location",
+      "statement": "The registry lists a study location in Czechia.",
+      "value": "Czechia",
+      "quote": "Czechia",
+      "source_path": "protocolSection.contactsLocationsModule.locations[113].country"
+    },
+    {
+      "id": "f94",
+      "category": "site_status",
+      "statement": "Site 114 is withdrawn.",
+      "value": "WITHDRAWN",
+      "quote": "WITHDRAWN",
+      "source_path": "protocolSection.contactsLocationsModule.locations[114].status"
+    },
+    {
+      "id": "f95",
+      "category": "location",
+      "statement": "Site 114 is in Brandýs nad Labem.",
+      "value": "Brandýs nad Labem",
+      "quote": "Brandýs nad Labem",
+      "source_path": "protocolSection.contactsLocationsModule.locations[114].city"
+    },
+    {
+      "id": "f96",
+      "category": "site_status",
+      "statement": "Site 115 is suspended.",
+      "value": "SUSPENDED",
+      "quote": "SUSPENDED",
+      "source_path": "protocolSection.contactsLocationsModule.locations[115].status"
+    },
+    {
+      "id": "f97",
+      "category": "location",
+      "statement": "Site 115 is in Brno.",
+      "value": "Brno",
+      "quote": "Brno",
+      "source_path": "protocolSection.contactsLocationsModule.locations[115].city"
+    },
+    {
+      "id": "f98",
+      "category": "site_status",
+      "statement": "Site 117 is suspended.",
+      "value": "SUSPENDED",
+      "quote": "SUSPENDED",
+      "source_path": "protocolSection.contactsLocationsModule.locations[117].status"
+    },
+    {
+      "id": "f99",
+      "category": "location",
+      "statement": "Site 117 is in Kladno.",
+      "value": "Kladno",
+      "quote": "Kladno",
+      "source_path": "protocolSection.contactsLocationsModule.locations[117].city"
+    },
+    {
+      "id": "f100",
+      "category": "site_status",
+      "statement": "Site 120 is suspended.",
+      "value": "SUSPENDED",
+      "quote": "SUSPENDED",
+      "source_path": "protocolSection.contactsLocationsModule.locations[120].status"
+    },
+    {
+      "id": "f101",
+      "category": "location",
+      "statement": "Site 120 is in Prague.",
+      "value": "Prague",
+      "quote": "Prague",
+      "source_path": "protocolSection.contactsLocationsModule.locations[120].city"
+    },
+    {
+      "id": "f102",
+      "category": "location",
+      "statement": "The registry lists a study location in France.",
+      "value": "France",
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[126].country"
+    },
+    {
+      "id": "f103",
+      "category": "location",
+      "statement": "The registry lists a study location in Germany.",
+      "value": "Germany",
+      "quote": "Germany",
+      "source_path": "protocolSection.contactsLocationsModule.locations[135].country"
+    },
+    {
+      "id": "f104",
+      "category": "site_status",
+      "statement": "Site 159 is suspended.",
+      "value": "SUSPENDED",
+      "quote": "SUSPENDED",
+      "source_path": "protocolSection.contactsLocationsModule.locations[159].status"
+    },
+    {
+      "id": "f105",
+      "category": "location",
+      "statement": "Site 159 is in Bhubaneswar.",
+      "value": "Bhubaneswar",
+      "quote": "Bhubaneswar",
+      "source_path": "protocolSection.contactsLocationsModule.locations[159].city"
+    },
+    {
+      "id": "f106",
+      "category": "location",
+      "statement": "The registry lists a study location in India.",
+      "value": "India",
+      "quote": "India",
+      "source_path": "protocolSection.contactsLocationsModule.locations[159].country"
+    },
+    {
+      "id": "f107",
+      "category": "site_status",
+      "statement": "Site 165 is suspended.",
+      "value": "SUSPENDED",
+      "quote": "SUSPENDED",
+      "source_path": "protocolSection.contactsLocationsModule.locations[165].status"
+    },
+    {
+      "id": "f108",
+      "category": "location",
+      "statement": "Site 165 is in Kochi.",
+      "value": "Kochi",
+      "quote": "Kochi",
+      "source_path": "protocolSection.contactsLocationsModule.locations[165].city"
+    },
+    {
+      "id": "f109",
+      "category": "location",
+      "statement": "The registry lists a study location in Italy.",
+      "value": "Italy",
+      "quote": "Italy",
+      "source_path": "protocolSection.contactsLocationsModule.locations[173].country"
+    },
+    {
+      "id": "f110",
+      "category": "location",
+      "statement": "The registry lists a study location in Japan.",
+      "value": "Japan",
+      "quote": "Japan",
+      "source_path": "protocolSection.contactsLocationsModule.locations[182].country"
+    },
+    {
+      "id": "f111",
+      "category": "location",
+      "statement": "The registry lists a study location in Poland.",
+      "value": "Poland",
+      "quote": "Poland",
+      "source_path": "protocolSection.contactsLocationsModule.locations[189].country"
+    },
+    {
+      "id": "f112",
+      "category": "site_status",
+      "statement": "Site 195 is withdrawn.",
+      "value": "WITHDRAWN",
+      "quote": "WITHDRAWN",
+      "source_path": "protocolSection.contactsLocationsModule.locations[195].status"
+    },
+    {
+      "id": "f113",
+      "category": "location",
+      "statement": "Site 195 is in Krakow.",
+      "value": "Krakow",
+      "quote": "Krakow",
+      "source_path": "protocolSection.contactsLocationsModule.locations[195].city"
+    },
+    {
+      "id": "f114",
+      "category": "location",
+      "statement": "The registry lists a study location in South Korea.",
+      "value": "South Korea",
+      "quote": "South Korea",
+      "source_path": "protocolSection.contactsLocationsModule.locations[204].country"
+    },
+    {
+      "id": "f115",
+      "category": "location",
+      "statement": "The registry lists a study location in Taiwan.",
+      "value": "Taiwan",
+      "quote": "Taiwan",
+      "source_path": "protocolSection.contactsLocationsModule.locations[212].country"
+    }
+  ],
+  "rejected_facts": [
+    {
+      "fact": {
+        "id": "f45",
+        "category": "intervention",
+        "statement": "The investigational medicinal product is injected subcutaneously once weekly.",
+        "value": "1 injection/week",
+        "quote": "IMP injected subcutaneously, once a week.",
+        "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+      },
+      "reasons": [
+        "normalized_value_not_in_quote"
+      ]
+    },
+    {
+      "fact": {
+        "id": "f48",
+        "category": "comparator",
+        "statement": "Placebo matching the investigational medicinal product dose is injected subcutaneously once weekly.",
+        "value": "1 injection/week",
+        "quote": "Placebo matching IMP dose injected subcutaneously, once a week.",
+        "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+      },
+      "reasons": [
+        "normalized_value_not_in_quote"
+      ]
+    },
+    {
+      "fact": {
+        "id": "f68",
+        "category": "inclusion",
+        "statement": "Participants must report at least one unsuccessful lifetime attempt to lose body weight.",
+        "value": 1,
+        "quote": "* History of at least one self-reported unsuccessful attempt to lose body weight in their lifetime",
+        "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+      },
+      "reasons": [
+        "normalized_value_not_in_quote"
+      ]
+    }
+  ]
+}

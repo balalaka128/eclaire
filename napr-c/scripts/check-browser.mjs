@@ -39,7 +39,7 @@ for(const kind of process.argv.slice(2).length?process.argv.slice(2):['chromium'
     await page.locator(`#tile-${name}>summary`).click();await page.waitForTimeout(400);
     assert.equal(await page.locator(`#tile-${name}[open]`).count(),1);
     if(name==='test'){
-      await page.locator('#tile-test .cite-button').first().click();
+      await page.locator('#tile-test .verified-phrase[data-cite]').first().click();
       assert.ok(await page.locator('blockquote').count()>0);
       assert.equal(await page.locator('dialog').evaluate(el=>getComputedStyle(el).opacity),'1','The native dialog must be painted in WebKit');
       const dialogRect=await page.locator('dialog').boundingBox();

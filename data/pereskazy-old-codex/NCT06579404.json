@@ -1,0 +1,3951 @@
+{
+  "title": {
+    "text": "Diabète de type 2 : étudier l'administration automatique d'insuline à domicile",
+    "fact_ids": [
+      "f14",
+      "f2"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Diabète de type 2 : étudier l'administration automatique d'insuline à domicile",
+    "original": [
+      {
+        "fact_id": "f14",
+        "quote": "The main objective of this study is to determine the efficacy, safety and utility of fully closed-loop glucose control in the home setting in adults with type 2 diabetes (T2D).",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      },
+      {
+        "fact_id": "f2",
+        "quote": "An Open-label, Multinational, Multicentre, Randomised, Single-period Parallel Study to Assess the Efficacy, Safety and Utility of Fully Closed-loop Insulin Delivery Compared to Standard Insulin Therapy With CGM in Adults With Type 2 Diabetes",
+        "source_path": "protocolSection.identificationModule.officialTitle"
+      }
+    ]
+  },
+  "summary": {
+    "text": "L’étude COYOTE compare un système entièrement automatisé d’administration d’insuline à l’insulinothérapie habituelle associée à un suivi continu du glucose.",
+    "fact_ids": [
+      "f3",
+      "f35",
+      "f39"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "L’étude COYOTE compare un système entièrement automatisé d’administration d’insuline à l’insulinothérapie habituelle associée à un suivi continu du glucose.",
+    "original": [
+      {
+        "fact_id": "f3",
+        "quote": "COYOTE",
+        "source_path": "protocolSection.identificationModule.acronym"
+      },
+      {
+        "fact_id": "f35",
+        "quote": "Eligible participants will be randomised in a 1:1 ratio using central randomisation software to fully closed-loop or standard insulin therapy with CGM for 26 weeks.",
+        "source_path": "protocolSection.descriptionModule.detailedDescription"
+      },
+      {
+        "fact_id": "f39",
+        "quote": "Following randomisation, participants in the control group will use their usual insulin therapy and the study CGM. Training on the use of the CGM will be provided. Participants will use standard insulin therapy and CGM for the next 26 weeks.",
+        "source_path": "protocolSection.descriptionModule.detailedDescription"
+      }
+    ]
+  },
+  "correction_attempted": true,
+  "corrected_sentences": 1,
+  "initially_flagged_sentences": 1,
+  "correction_error": null,
+  "status": "validated",
+  "sections": [
+    {
+      "heading": "Explique-moi ce projet",
+      "simple": [
+        {
+          "text": "Cette étude cherche à évaluer un système qui administre automatiquement l'insuline à domicile.",
+          "fact_ids": [
+            "f14",
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Cette étude cherche à évaluer un système qui administre automatiquement l'insuline à domicile.",
+          "original": [
+            {
+              "fact_id": "f14",
+              "quote": "The main objective of this study is to determine the efficacy, safety and utility of fully closed-loop glucose control in the home setting in adults with type 2 diabetes (T2D).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f2",
+              "quote": "An Open-label, Multinational, Multicentre, Randomised, Single-period Parallel Study to Assess the Efficacy, Safety and Utility of Fully Closed-loop Insulin Delivery Compared to Standard Insulin Therapy With CGM in Adults With Type 2 Diabetes",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            }
+          ]
+        },
+        {
+          "text": "Elle concerne des adultes ayant un diabète de type 2 traité par insuline.",
+          "fact_ids": [
+            "f55",
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle concerne des adultes ayant un diabète de type 2 traité par insuline.",
+          "original": [
+            {
+              "fact_id": "f55",
+              "quote": "Type 2 Diabetes Treated With Insulin",
+              "source_path": "protocolSection.conditionsModule.conditions[0]"
+            },
+            {
+              "fact_id": "f14",
+              "quote": "The main objective of this study is to determine the efficacy, safety and utility of fully closed-loop glucose control in the home setting in adults with type 2 diabetes (T2D).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Elle compare ce système au traitement habituel par insuline avec un capteur de glucose.",
+          "fact_ids": [
+            "f2",
+            "f39"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle compare ce système au traitement habituel par insuline avec un capteur de glucose.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "An Open-label, Multinational, Multicentre, Randomised, Single-period Parallel Study to Assess the Efficacy, Safety and Utility of Fully Closed-loop Insulin Delivery Compared to Standard Insulin Therapy With CGM in Adults With Type 2 Diabetes",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            },
+            {
+              "fact_id": "f39",
+              "quote": "Following randomisation, participants in the control group will use their usual insulin therapy and the study CGM. Training on the use of the CGM will be provided. Participants will use standard insulin therapy and CGM for the next 26 weeks.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude COYOTE cherche à évaluer l'efficacité, la sécurité et l'utilité d'un système d'administration d'insuline entièrement automatique à domicile.",
+          "fact_ids": [
+            "f3",
+            "f14",
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude COYOTE cherche à évaluer l'efficacité, la sécurité et l'utilité d'un système d'administration d'insuline entièrement automatique à domicile.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "COYOTE",
+              "source_path": "protocolSection.identificationModule.acronym"
+            },
+            {
+              "fact_id": "f14",
+              "quote": "The main objective of this study is to determine the efficacy, safety and utility of fully closed-loop glucose control in the home setting in adults with type 2 diabetes (T2D).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f2",
+              "quote": "An Open-label, Multinational, Multicentre, Randomised, Single-period Parallel Study to Assess the Efficacy, Safety and Utility of Fully Closed-loop Insulin Delivery Compared to Standard Insulin Therapy With CGM in Adults With Type 2 Diabetes",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            }
+          ]
+        },
+        {
+          "text": "Elle concerne des adultes ayant un diabète de type 2 traité par insuline.",
+          "fact_ids": [
+            "f55",
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle concerne des adultes ayant un diabète de type 2 traité par insuline.",
+          "original": [
+            {
+              "fact_id": "f55",
+              "quote": "Type 2 Diabetes Treated With Insulin",
+              "source_path": "protocolSection.conditionsModule.conditions[0]"
+            },
+            {
+              "fact_id": "f14",
+              "quote": "The main objective of this study is to determine the efficacy, safety and utility of fully closed-loop glucose control in the home setting in adults with type 2 diabetes (T2D).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Le système étudié comprend une pompe YpsoPump, un capteur FreeStyle Libre 3 et une application sur smartphone.",
+          "fact_ids": [
+            "f64",
+            "f65",
+            "f66"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le système étudié comprend une pompe YpsoPump, un capteur FreeStyle Libre 3 et une application sur smartphone.",
+          "original": [
+            {
+              "fact_id": "f64",
+              "quote": "* YpsoPump insulin pump (Ypsomed, Burgdorf, Switzerland)",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            },
+            {
+              "fact_id": "f65",
+              "quote": "* FreeStyle Libre 3 glucose sensor (Abbott Diabetes Care, CA, USA)",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            },
+            {
+              "fact_id": "f66",
+              "quote": "* Smartphone hosting CamAPS HX app with the Cambridge model predictive control algorithm",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Pendant 26 semaines, il sera comparé au traitement habituel par insuline associé à un capteur de glucose.",
+          "fact_ids": [
+            "f35",
+            "f39"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pendant 26 semaines, il sera comparé au traitement habituel par insuline associé à un capteur de glucose.",
+          "original": [
+            {
+              "fact_id": "f35",
+              "quote": "Eligible participants will be randomised in a 1:1 ratio using central randomisation software to fully closed-loop or standard insulin therapy with CGM for 26 weeks.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            },
+            {
+              "fact_id": "f39",
+              "quote": "Following randomisation, participants in the control group will use their usual insulin therapy and the study CGM. Training on the use of the CGM will be provided. Participants will use standard insulin therapy and CGM for the next 26 weeks.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "La comparaison principale portera sur l'HbA1c, ou hémoglobine glyquée, à 26 semaines.",
+          "fact_ids": [
+            "f16",
+            "f73"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La comparaison principale portera sur l'HbA1c, ou hémoglobine glyquée, à 26 semaines.",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "The primary outcome is the between group difference in HbA1c at 26 weeks.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f73",
+              "quote": "Glycated haemoglobin (HbA1c) at 26 weeks",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f14",
+          "quote": "The main objective of this study is to determine the efficacy, safety and utility of fully closed-loop glucose control in the home setting in adults with type 2 diabetes (T2D).",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f2",
+          "quote": "An Open-label, Multinational, Multicentre, Randomised, Single-period Parallel Study to Assess the Efficacy, Safety and Utility of Fully Closed-loop Insulin Delivery Compared to Standard Insulin Therapy With CGM in Adults With Type 2 Diabetes",
+          "source_path": "protocolSection.identificationModule.officialTitle"
+        },
+        {
+          "fact_id": "f55",
+          "quote": "Type 2 Diabetes Treated With Insulin",
+          "source_path": "protocolSection.conditionsModule.conditions[0]"
+        },
+        {
+          "fact_id": "f39",
+          "quote": "Following randomisation, participants in the control group will use their usual insulin therapy and the study CGM. Training on the use of the CGM will be provided. Participants will use standard insulin therapy and CGM for the next 26 weeks.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f3",
+          "quote": "COYOTE",
+          "source_path": "protocolSection.identificationModule.acronym"
+        },
+        {
+          "fact_id": "f64",
+          "quote": "* YpsoPump insulin pump (Ypsomed, Burgdorf, Switzerland)",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+        },
+        {
+          "fact_id": "f65",
+          "quote": "* FreeStyle Libre 3 glucose sensor (Abbott Diabetes Care, CA, USA)",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+        },
+        {
+          "fact_id": "f66",
+          "quote": "* Smartphone hosting CamAPS HX app with the Cambridge model predictive control algorithm",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+        },
+        {
+          "fact_id": "f35",
+          "quote": "Eligible participants will be randomised in a 1:1 ratio using central randomisation software to fully closed-loop or standard insulin therapy with CGM for 26 weeks.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "The primary outcome is the between group difference in HbA1c at 26 weeks.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f73",
+          "quote": "Glycated haemoglobin (HbA1c) at 26 weeks",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        }
+      ]
+    },
+    {
+      "heading": "Pour qui est-ce fait ?",
+      "simple": [
+        {
+          "text": "L'étude concerne les personnes de 18 ans ou plus, avec un diabète de type 2 depuis au moins 12 mois et un traitement par insuline depuis au moins 6 mois.",
+          "fact_ids": [
+            "f156",
+            "f157",
+            "f159"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude concerne les personnes de 18 ans ou plus, avec un diabète de type 2 depuis au moins 12 mois et un traitement par insuline depuis au moins 6 mois.",
+          "original": [
+            {
+              "fact_id": "f156",
+              "quote": "* Aged 18 years and older",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f157",
+              "quote": "* Type 2 diabetes diagnosed for at least 12 months",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f159",
+              "quote": "* Treatment with insulin therapy for at least 6 months",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Un diabète de type 1 ou l'utilisation actuelle d'une pompe à insuline ou d'un système automatique excluent la participation.",
+          "fact_ids": [
+            "f163",
+            "f164",
+            "f165"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un diabète de type 1 ou l'utilisation actuelle d'une pompe à insuline ou d'un système automatique excluent la participation.",
+          "original": [
+            {
+              "fact_id": "f163",
+              "quote": "* Type 1 diabetes",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f164",
+              "quote": "* Current use of insulin pump",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f165",
+              "quote": "* Current use of any closed-loop system",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "La grossesse, un projet de grossesse ou l'allaitement excluent aussi la participation.",
+          "fact_ids": [
+            "f169"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La grossesse, un projet de grossesse ou l'allaitement excluent aussi la participation.",
+          "original": [
+            {
+              "fact_id": "f169",
+              "quote": "* Pregnancy, planned pregnancy, or breast feeding",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "D'autres critères existent, le centre les vérifiera.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres critères existent, le centre les vérifiera.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Les participants doivent avoir au moins 18 ans, un diabète de type 2 diagnostiqué depuis au moins 12 mois et un traitement par insuline depuis au moins 6 mois.",
+          "fact_ids": [
+            "f156",
+            "f157",
+            "f159"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participants doivent avoir au moins 18 ans, un diabète de type 2 diagnostiqué depuis au moins 12 mois et un traitement par insuline depuis au moins 6 mois.",
+          "original": [
+            {
+              "fact_id": "f156",
+              "quote": "* Aged 18 years and older",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f157",
+              "quote": "* Type 2 diabetes diagnosed for at least 12 months",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f159",
+              "quote": "* Treatment with insulin therapy for at least 6 months",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ils doivent prendre un inhibiteur de SGLT2 et/ou un agoniste du récepteur du GLP-1 depuis au moins 3 mois, ou avoir déjà reçu une proposition de ces traitements.",
+          "fact_ids": [
+            "f158"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ils doivent prendre un inhibiteur de SGLT2 et/ou un agoniste du récepteur du GLP-1 depuis au moins 3 mois, ou avoir déjà reçu une proposition de ces traitements.",
+          "original": [
+            {
+              "fact_id": "f158",
+              "quote": "* Established on an SGLT2 inhibitor and/or GLP-1 receptor agonist for at least 3 months, or have been offered these therapies previously.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "L'HbA1c doit être inférieure ou égale à 15 % (140 mmol/mol).",
+          "fact_ids": [
+            "f160"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'HbA1c doit être inférieure ou égale à 15 % (140 mmol/mol).",
+          "original": [
+            {
+              "fact_id": "f160",
+              "quote": "* HbA1c ≤ 15% (140 mmol/mol) analysis from local laboratory or equivalent",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Il faut pouvoir consentir à l'étude et accepter de porter les appareils et de suivre les consignes.",
+          "fact_ids": [
+            "f161",
+            "f162"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il faut pouvoir consentir à l'étude et accepter de porter les appareils et de suivre les consignes.",
+          "original": [
+            {
+              "fact_id": "f161",
+              "quote": "* Willing to wear study devices and follow study instructions",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f162",
+              "quote": "* Capacity to consent to participate in the study",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Un diabète de type 1, l'utilisation actuelle d'une pompe à insuline ou d'un système automatique, ainsi qu'une grossesse, un projet de grossesse ou l'allaitement excluent la participation.",
+          "fact_ids": [
+            "f163",
+            "f164",
+            "f165",
+            "f169"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un diabète de type 1, l'utilisation actuelle d'une pompe à insuline ou d'un système automatique, ainsi qu'une grossesse, un projet de grossesse ou l'allaitement excluent la participation.",
+          "original": [
+            {
+              "fact_id": "f163",
+              "quote": "* Type 1 diabetes",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f164",
+              "quote": "* Current use of insulin pump",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f165",
+              "quote": "* Current use of any closed-loop system",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f169",
+              "quote": "* Pregnancy, planned pregnancy, or breast feeding",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les exclusions comprennent aussi une allergie connue ou suspectée à l'insuline, une allergie médicalement documentée aux adhésifs, de graves troubles de la vue ou de l'audition, et de graves maladies de peau aux endroits où le capteur pourrait être posé.",
+          "fact_ids": [
+            "f167",
+            "f168",
+            "f170",
+            "f171",
+            "f173"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les exclusions comprennent aussi une allergie connue ou suspectée à l'insuline, une allergie médicalement documentée aux adhésifs, de graves troubles de la vue ou de l'audition, et de graves maladies de peau aux endroits où le capteur pourrait être posé.",
+          "original": [
+            {
+              "fact_id": "f167",
+              "quote": "* Known or suspected allergy against insulin",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f168",
+              "quote": "* Medically documented allergy towards the adhesive",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f170",
+              "quote": "* Severe visual impairment",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f171",
+              "quote": "* Severe hearing impairment",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f173",
+              "quote": "* Serious skin diseases located at places of the body, which potentially are possible to be used for localisation of the glucose sensor",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "D'autres critères existent, le centre les vérifiera.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres critères existent, le centre les vérifiera.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f156",
+          "quote": "* Aged 18 years and older",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f157",
+          "quote": "* Type 2 diabetes diagnosed for at least 12 months",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f159",
+          "quote": "* Treatment with insulin therapy for at least 6 months",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f163",
+          "quote": "* Type 1 diabetes",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f164",
+          "quote": "* Current use of insulin pump",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f165",
+          "quote": "* Current use of any closed-loop system",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f169",
+          "quote": "* Pregnancy, planned pregnancy, or breast feeding",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f158",
+          "quote": "* Established on an SGLT2 inhibitor and/or GLP-1 receptor agonist for at least 3 months, or have been offered these therapies previously.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f160",
+          "quote": "* HbA1c ≤ 15% (140 mmol/mol) analysis from local laboratory or equivalent",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f161",
+          "quote": "* Willing to wear study devices and follow study instructions",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f162",
+          "quote": "* Capacity to consent to participate in the study",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f167",
+          "quote": "* Known or suspected allergy against insulin",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f168",
+          "quote": "* Medically documented allergy towards the adhesive",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f170",
+          "quote": "* Severe visual impairment",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f171",
+          "quote": "* Severe hearing impairment",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f173",
+          "quote": "* Serious skin diseases located at places of the body, which potentially are possible to be used for localisation of the glucose sensor",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        }
+      ]
+    },
+    {
+      "heading": "À quoi ressemblera ma participation ?",
+      "simple": [
+        {
+          "text": "La participation dure au maximum 30 semaines.",
+          "fact_ids": [
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La participation dure au maximum 30 semaines.",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "Maximum duration of study for a subject: 30 weeks",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Elle commence par 2–3 semaines avec le traitement habituel et un capteur dont les mesures sont masquées.",
+          "fact_ids": [
+            "f33"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle commence par 2–3 semaines avec le traitement habituel et un capteur dont les mesures sont masquées.",
+          "original": [
+            {
+              "fact_id": "f33",
+              "quote": "During a 2-3 week run-in period, participants will use their usual insulin therapy and wear a masked CGM system.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Ensuite, le hasard détermine le groupe : système automatique ou traitement habituel avec capteur, pendant 26 semaines.",
+          "fact_ids": [
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ensuite, le hasard détermine le groupe : système automatique ou traitement habituel avec capteur, pendant 26 semaines.",
+          "original": [
+            {
+              "fact_id": "f35",
+              "quote": "Eligible participants will be randomised in a 1:1 ratio using central randomisation software to fully closed-loop or standard insulin therapy with CGM for 26 weeks.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Une formation aux appareils, des examens et des questionnaires sont prévus.",
+          "fact_ids": [
+            "f37",
+            "f39",
+            "f40",
+            "f42"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une formation aux appareils, des examens et des questionnaires sont prévus.",
+          "original": [
+            {
+              "fact_id": "f37",
+              "quote": "Following randomisation, participants in the closed-loop group will receive training on the study CGM, study insulin pump and closed-loop App during a 1-2 hour outpatient session.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            },
+            {
+              "fact_id": "f39",
+              "quote": "Following randomisation, participants in the control group will use their usual insulin therapy and the study CGM. Training on the use of the CGM will be provided. Participants will use standard insulin therapy and CGM for the next 26 weeks.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            },
+            {
+              "fact_id": "f40",
+              "quote": "3 month study visit: Weight, waist hip ratio and blood pressure will be measured and a blood sample will be taken for measurement of HbA1c, fasted lipid profile, renal and liver function. Data from the closed-loop system and CGM system will be reviewed. Human factors questionnaires will be completed.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            },
+            {
+              "fact_id": "f42",
+              "quote": "Human factors questionnaires will be completed and a subset of participants will participate in interviews.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "La participation dure au maximum 30 semaines et nécessite un consentement écrit.",
+          "fact_ids": [
+            "f27",
+            "f29"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La participation dure au maximum 30 semaines et nécessite un consentement écrit.",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "Maximum duration of study for a subject: 30 weeks",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            },
+            {
+              "fact_id": "f29",
+              "quote": "Participants will be asked to provide written informed consent.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Le bilan initial comprend les antécédents médicaux, des mesures corporelles et de tension, des analyses de sang et d'urine, ainsi qu'un test de grossesse urinaire chez les femmes en âge de procréer.",
+          "fact_ids": [
+            "f30",
+            "f31"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le bilan initial comprend les antécédents médicaux, des mesures corporelles et de tension, des analyses de sang et d'urine, ainsi qu'un test de grossesse urinaire chez les femmes en âge de procréer.",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "Eligible participants will undergo baseline evaluation involving talking a medical history including demographics, height/weight, waist hip ratio and blood pressure measurement and blood samples for HbA1c, fasted lipid profile, renal and liver function.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "A urine albumin-creatinine ratio (ACR) will be performed, along with a urine pregnancy test in females of child-bearing age.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Pendant les 2–3 premières semaines, les participants gardent leur traitement habituel et portent un capteur aux mesures masquées, avec au moins 10 jours de données nécessaires.",
+          "fact_ids": [
+            "f33",
+            "f34"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pendant les 2–3 premières semaines, les participants gardent leur traitement habituel et portent un capteur aux mesures masquées, avec au moins 10 jours de données nécessaires.",
+          "original": [
+            {
+              "fact_id": "f33",
+              "quote": "During a 2-3 week run-in period, participants will use their usual insulin therapy and wear a masked CGM system.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "At the end of the run-in period, for compliance, at least 10 days of CGM data needs to be recorded.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Une répartition au hasard, selon un rapport de 1:1, attribue ensuite pour 26 semaines soit le système automatique à domicile, soit l'insulinothérapie habituelle avec le capteur FreeStyle Libre 3 à domicile.",
+          "fact_ids": [
+            "f35",
+            "f68",
+            "f71"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une répartition au hasard, selon un rapport de 1:1, attribue ensuite pour 26 semaines soit le système automatique à domicile, soit l'insulinothérapie habituelle avec le capteur FreeStyle Libre 3 à domicile.",
+          "original": [
+            {
+              "fact_id": "f35",
+              "quote": "Eligible participants will be randomised in a 1:1 ratio using central randomisation software to fully closed-loop or standard insulin therapy with CGM for 26 weeks.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            },
+            {
+              "fact_id": "f68",
+              "quote": "Participants will use the fully closed-loop system for 26 weeks at home",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            },
+            {
+              "fact_id": "f71",
+              "quote": "Usual insulin therapy and FreeStyle Libre 3 glucose sensor (Abbott Diabetes Care, CA, USA) for 26 weeks at home.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Le groupe avec système automatique reçoit une formation de 1–2 heures en consultation sur le capteur, la pompe et l'application, tandis que l'autre groupe reçoit une formation au capteur.",
+          "fact_ids": [
+            "f37",
+            "f39"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le groupe avec système automatique reçoit une formation de 1–2 heures en consultation sur le capteur, la pompe et l'application, tandis que l'autre groupe reçoit une formation au capteur.",
+          "original": [
+            {
+              "fact_id": "f37",
+              "quote": "Following randomisation, participants in the closed-loop group will receive training on the study CGM, study insulin pump and closed-loop App during a 1-2 hour outpatient session.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            },
+            {
+              "fact_id": "f39",
+              "quote": "Following randomisation, participants in the control group will use their usual insulin therapy and the study CGM. Training on the use of the CGM will be provided. Participants will use standard insulin therapy and CGM for the next 26 weeks.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Des examens et questionnaires sont prévus à 3 mois et en fin d'étude, avec un entretien final pour une partie des participants.",
+          "fact_ids": [
+            "f40",
+            "f41",
+            "f42"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Des examens et questionnaires sont prévus à 3 mois et en fin d'étude, avec un entretien final pour une partie des participants.",
+          "original": [
+            {
+              "fact_id": "f40",
+              "quote": "3 month study visit: Weight, waist hip ratio and blood pressure will be measured and a blood sample will be taken for measurement of HbA1c, fasted lipid profile, renal and liver function. Data from the closed-loop system and CGM system will be reviewed. Human factors questionnaires will be completed.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            },
+            {
+              "fact_id": "f41",
+              "quote": "End of study assessments:\n\nWeight, waist hip ratio and blood pressure will be measured and a blood sample will be taken for measurement of HbA1c, fasted lipid profile, renal and liver function. Urinary ACR will be measured.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            },
+            {
+              "fact_id": "f42",
+              "quote": "Human factors questionnaires will be completed and a subset of participants will participate in interviews.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "En fin d'étude, les appareils seront rendus et les participants reprendront leur insulinothérapie habituelle et leur surveillance habituelle du glucose.",
+          "fact_ids": [
+            "f43"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "En fin d'étude, les appareils seront rendus et les participants reprendront leur insulinothérapie habituelle et leur surveillance habituelle du glucose.",
+          "original": [
+            {
+              "fact_id": "f43",
+              "quote": "Study devices will be returned and participants will resume their usual insulin therapy and standard glucose monitoring.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Les participants peuvent arrêter à tout moment, sans devoir donner de raison et sans désavantage personnel.",
+          "fact_ids": [
+            "f46"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participants peuvent arrêter à tout moment, sans devoir donner de raison et sans désavantage personnel.",
+          "original": [
+            {
+              "fact_id": "f46",
+              "quote": "A participant may terminate participation in the study at any time without necessarily giving a reason and without any personal disadvantage.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f27",
+          "quote": "Maximum duration of study for a subject: 30 weeks",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f33",
+          "quote": "During a 2-3 week run-in period, participants will use their usual insulin therapy and wear a masked CGM system.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f35",
+          "quote": "Eligible participants will be randomised in a 1:1 ratio using central randomisation software to fully closed-loop or standard insulin therapy with CGM for 26 weeks.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f37",
+          "quote": "Following randomisation, participants in the closed-loop group will receive training on the study CGM, study insulin pump and closed-loop App during a 1-2 hour outpatient session.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f39",
+          "quote": "Following randomisation, participants in the control group will use their usual insulin therapy and the study CGM. Training on the use of the CGM will be provided. Participants will use standard insulin therapy and CGM for the next 26 weeks.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f40",
+          "quote": "3 month study visit: Weight, waist hip ratio and blood pressure will be measured and a blood sample will be taken for measurement of HbA1c, fasted lipid profile, renal and liver function. Data from the closed-loop system and CGM system will be reviewed. Human factors questionnaires will be completed.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f42",
+          "quote": "Human factors questionnaires will be completed and a subset of participants will participate in interviews.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f29",
+          "quote": "Participants will be asked to provide written informed consent.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "Eligible participants will undergo baseline evaluation involving talking a medical history including demographics, height/weight, waist hip ratio and blood pressure measurement and blood samples for HbA1c, fasted lipid profile, renal and liver function.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f31",
+          "quote": "A urine albumin-creatinine ratio (ACR) will be performed, along with a urine pregnancy test in females of child-bearing age.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f34",
+          "quote": "At the end of the run-in period, for compliance, at least 10 days of CGM data needs to be recorded.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f68",
+          "quote": "Participants will use the fully closed-loop system for 26 weeks at home",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+        },
+        {
+          "fact_id": "f71",
+          "quote": "Usual insulin therapy and FreeStyle Libre 3 glucose sensor (Abbott Diabetes Care, CA, USA) for 26 weeks at home.",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+        },
+        {
+          "fact_id": "f41",
+          "quote": "End of study assessments:\n\nWeight, waist hip ratio and blood pressure will be measured and a blood sample will be taken for measurement of HbA1c, fasted lipid profile, renal and liver function. Urinary ACR will be measured.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f43",
+          "quote": "Study devices will be returned and participants will resume their usual insulin therapy and standard glucose monitoring.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f46",
+          "quote": "A participant may terminate participation in the study at any time without necessarily giving a reason and without any personal disadvantage.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        }
+      ]
+    },
+    {
+      "heading": "Pourquoi participer ?",
+      "simple": [
+        {
+          "text": "L'étude cherche à savoir si ce système peut améliorer le contrôle du glucose.",
+          "fact_ids": [
+            "f18"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude cherche à savoir si ce système peut améliorer le contrôle du glucose.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "1. EFFICACY: The objective is to assess the ability of fully closed-loop insulin delivery to improve glucose control as measured by HbA1c (primary endpoint) and sensor glucose metrics.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Elle évaluera aussi sa sécurité et la façon dont les participants vivent son utilisation.",
+          "fact_ids": [
+            "f19",
+            "f20",
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle évaluera aussi sa sécurité et la façon dont les participants vivent son utilisation.",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "2. SAFETY: The objective is to evaluate the safety of fully closed-loop insulin delivery in terms of episodes and severity of hypoglycaemia, and nature and severity of other adverse events.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "3. UTILITY: The objective is to determine the acceptability and duration of use of the CGM and closed-loop system.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            },
+            {
+              "fact_id": "f21",
+              "quote": "4. HUMAN FACTORS: The objective is to assess cognitive, emotional, and behavioural characteristics of participants and their response to the closed-loop system using validated questionnaires and semi-structured interviews.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude vise à déterminer si l'administration automatique d'insuline peut améliorer le contrôle du glucose, évalué par l'HbA1c et les mesures du capteur.",
+          "fact_ids": [
+            "f18"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude vise à déterminer si l'administration automatique d'insuline peut améliorer le contrôle du glucose, évalué par l'HbA1c et les mesures du capteur.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "1. EFFICACY: The objective is to assess the ability of fully closed-loop insulin delivery to improve glucose control as measured by HbA1c (primary endpoint) and sensor glucose metrics.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Elle évaluera aussi l'acceptabilité du système et la durée de son utilisation.",
+          "fact_ids": [
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle évaluera aussi l'acceptabilité du système et la durée de son utilisation.",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "3. UTILITY: The objective is to determine the acceptability and duration of use of the CGM and closed-loop system.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Les questionnaires et les entretiens serviront à étudier l'expérience des participants, notamment leurs réactions émotionnelles et leurs comportements face au système.",
+          "fact_ids": [
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les questionnaires et les entretiens serviront à étudier l'expérience des participants, notamment leurs réactions émotionnelles et leurs comportements face au système.",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "4. HUMAN FACTORS: The objective is to assess cognitive, emotional, and behavioural characteristics of participants and their response to the closed-loop system using validated questionnaires and semi-structured interviews.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "La surveillance prévue porte notamment sur les hypoglycémies sévères, les acidocétoses diabétiques et les autres événements indésirables pendant 26 semaines.",
+          "fact_ids": [
+            "f140",
+            "f141",
+            "f144",
+            "f145",
+            "f148",
+            "f149"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La surveillance prévue porte notamment sur les hypoglycémies sévères, les acidocétoses diabétiques et les autres événements indésirables pendant 26 semaines.",
+          "original": [
+            {
+              "fact_id": "f140",
+              "quote": "Number of severe hypoglycaemia events",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[29].measure"
+            },
+            {
+              "fact_id": "f141",
+              "quote": "26 weeks",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[29].timeFrame"
+            },
+            {
+              "fact_id": "f144",
+              "quote": "Number of diabetic ketoacidosis events",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[31].measure"
+            },
+            {
+              "fact_id": "f145",
+              "quote": "26 weeks",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[31].timeFrame"
+            },
+            {
+              "fact_id": "f148",
+              "quote": "Number of adverse events per participant",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[33].measure"
+            },
+            {
+              "fact_id": "f149",
+              "quote": "26 weeks",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[33].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Un comité de surveillance de la sécurité recevra les signalements d'événements graves et examinera régulièrement les données sur les événements indésirables.",
+          "fact_ids": [
+            "f45"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un comité de surveillance de la sécurité recevra les signalements d'événements graves et examinera régulièrement les données sur les événements indésirables.",
+          "original": [
+            {
+              "fact_id": "f45",
+              "quote": "A data safety and monitoring board (DSMB) will be informed of all serious adverse events and any unanticipated serious adverse device effects that occur during the study and will review compiled adverse event data at periodic intervals.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f18",
+          "quote": "1. EFFICACY: The objective is to assess the ability of fully closed-loop insulin delivery to improve glucose control as measured by HbA1c (primary endpoint) and sensor glucose metrics.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "2. SAFETY: The objective is to evaluate the safety of fully closed-loop insulin delivery in terms of episodes and severity of hypoglycaemia, and nature and severity of other adverse events.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "3. UTILITY: The objective is to determine the acceptability and duration of use of the CGM and closed-loop system.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "4. HUMAN FACTORS: The objective is to assess cognitive, emotional, and behavioural characteristics of participants and their response to the closed-loop system using validated questionnaires and semi-structured interviews.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f140",
+          "quote": "Number of severe hypoglycaemia events",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[29].measure"
+        },
+        {
+          "fact_id": "f141",
+          "quote": "26 weeks",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[29].timeFrame"
+        },
+        {
+          "fact_id": "f144",
+          "quote": "Number of diabetic ketoacidosis events",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[31].measure"
+        },
+        {
+          "fact_id": "f145",
+          "quote": "26 weeks",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[31].timeFrame"
+        },
+        {
+          "fact_id": "f148",
+          "quote": "Number of adverse events per participant",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[33].measure"
+        },
+        {
+          "fact_id": "f149",
+          "quote": "26 weeks",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[33].timeFrame"
+        },
+        {
+          "fact_id": "f45",
+          "quote": "A data safety and monitoring board (DSMB) will be informed of all serious adverse events and any unanticipated serious adverse device effects that occur during the study and will review compiled adverse event data at periodic intervals.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        }
+      ]
+    },
+    {
+      "heading": "Que demander à votre médecin ?",
+      "simple": [
+        {
+          "text": "Mon ancienneté de diabète et mon traitement par insuline correspondent-ils aux critères à examiner ?",
+          "fact_ids": [
+            "f157",
+            "f159"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mon ancienneté de diabète et mon traitement par insuline correspondent-ils aux critères à examiner ?",
+          "original": [
+            {
+              "fact_id": "f157",
+              "quote": "* Type 2 diabetes diagnosed for at least 12 months",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f159",
+              "quote": "* Treatment with insulin therapy for at least 6 months",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Quels risques faut-il prendre en compte ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels risques faut-il prendre en compte ?",
+          "original": []
+        },
+        {
+          "text": "Comment se passera la formation aux appareils dans le groupe qui me sera attribué ?",
+          "fact_ids": [
+            "f35",
+            "f37",
+            "f39"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment se passera la formation aux appareils dans le groupe qui me sera attribué ?",
+          "original": [
+            {
+              "fact_id": "f35",
+              "quote": "Eligible participants will be randomised in a 1:1 ratio using central randomisation software to fully closed-loop or standard insulin therapy with CGM for 26 weeks.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            },
+            {
+              "fact_id": "f37",
+              "quote": "Following randomisation, participants in the closed-loop group will receive training on the study CGM, study insulin pump and closed-loop App during a 1-2 hour outpatient session.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            },
+            {
+              "fact_id": "f39",
+              "quote": "Following randomisation, participants in the control group will use their usual insulin therapy and the study CGM. Training on the use of the CGM will be provided. Participants will use standard insulin therapy and CGM for the next 26 weeks.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Comment organiser les déplacements et les rendez-vous ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Comment mon ancienneté de diabète, ma durée de traitement par insuline et mon HbA1c se situent-elles par rapport aux critères de l'étude ?",
+          "fact_ids": [
+            "f157",
+            "f159",
+            "f160"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment mon ancienneté de diabète, ma durée de traitement par insuline et mon HbA1c se situent-elles par rapport aux critères de l'étude ?",
+          "original": [
+            {
+              "fact_id": "f157",
+              "quote": "* Type 2 diabetes diagnosed for at least 12 months",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f159",
+              "quote": "* Treatment with insulin therapy for at least 6 months",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f160",
+              "quote": "* HbA1c ≤ 15% (140 mmol/mol) analysis from local laboratory or equivalent",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Comment vérifier le critère concernant la prise ou la proposition antérieure d'un inhibiteur de SGLT2 ou d'un agoniste du récepteur du GLP-1 ?",
+          "fact_ids": [
+            "f158"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment vérifier le critère concernant la prise ou la proposition antérieure d'un inhibiteur de SGLT2 ou d'un agoniste du récepteur du GLP-1 ?",
+          "original": [
+            {
+              "fact_id": "f158",
+              "quote": "* Established on an SGLT2 inhibitor and/or GLP-1 receptor agonist for at least 3 months, or have been offered these therapies previously.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Comment serai-je formé à la pompe, au capteur et à l'application si le groupe avec système automatique m'est attribué ?",
+          "fact_ids": [
+            "f35",
+            "f37",
+            "f38"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment serai-je formé à la pompe, au capteur et à l'application si le groupe avec système automatique m'est attribué ?",
+          "original": [
+            {
+              "fact_id": "f35",
+              "quote": "Eligible participants will be randomised in a 1:1 ratio using central randomisation software to fully closed-loop or standard insulin therapy with CGM for 26 weeks.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            },
+            {
+              "fact_id": "f37",
+              "quote": "Following randomisation, participants in the closed-loop group will receive training on the study CGM, study insulin pump and closed-loop App during a 1-2 hour outpatient session.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            },
+            {
+              "fact_id": "f38",
+              "quote": "Competency on the use of the closed-loop system will be evaluated. Further training may be delivered as required.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Comment s'organisent la séance de formation en consultation, l'utilisation à domicile et la visite à 3 mois ?",
+          "fact_ids": [
+            "f37",
+            "f68",
+            "f71",
+            "f40"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment s'organisent la séance de formation en consultation, l'utilisation à domicile et la visite à 3 mois ?",
+          "original": [
+            {
+              "fact_id": "f37",
+              "quote": "Following randomisation, participants in the closed-loop group will receive training on the study CGM, study insulin pump and closed-loop App during a 1-2 hour outpatient session.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            },
+            {
+              "fact_id": "f68",
+              "quote": "Participants will use the fully closed-loop system for 26 weeks at home",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            },
+            {
+              "fact_id": "f71",
+              "quote": "Usual insulin therapy and FreeStyle Libre 3 glucose sensor (Abbott Diabetes Care, CA, USA) for 26 weeks at home.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+            },
+            {
+              "fact_id": "f40",
+              "quote": "3 month study visit: Weight, waist hip ratio and blood pressure will be measured and a blood sample will be taken for measurement of HbA1c, fasted lipid profile, renal and liver function. Data from the closed-loop system and CGM system will be reviewed. Human factors questionnaires will be completed.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        },
+        {
+          "text": "Qui contacter en cas de problème pendant l'étude ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Qui contacter en cas de problème pendant l'étude ?",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f157",
+          "quote": "* Type 2 diabetes diagnosed for at least 12 months",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f159",
+          "quote": "* Treatment with insulin therapy for at least 6 months",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f35",
+          "quote": "Eligible participants will be randomised in a 1:1 ratio using central randomisation software to fully closed-loop or standard insulin therapy with CGM for 26 weeks.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f37",
+          "quote": "Following randomisation, participants in the closed-loop group will receive training on the study CGM, study insulin pump and closed-loop App during a 1-2 hour outpatient session.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f39",
+          "quote": "Following randomisation, participants in the control group will use their usual insulin therapy and the study CGM. Training on the use of the CGM will be provided. Participants will use standard insulin therapy and CGM for the next 26 weeks.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f160",
+          "quote": "* HbA1c ≤ 15% (140 mmol/mol) analysis from local laboratory or equivalent",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f158",
+          "quote": "* Established on an SGLT2 inhibitor and/or GLP-1 receptor agonist for at least 3 months, or have been offered these therapies previously.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f38",
+          "quote": "Competency on the use of the closed-loop system will be evaluated. Further training may be delivered as required.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f68",
+          "quote": "Participants will use the fully closed-loop system for 26 weeks at home",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+        },
+        {
+          "fact_id": "f71",
+          "quote": "Usual insulin therapy and FreeStyle Libre 3 glucose sensor (Abbott Diabetes Care, CA, USA) for 26 weeks at home.",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+        },
+        {
+          "fact_id": "f40",
+          "quote": "3 month study visit: Weight, waist hip ratio and blood pressure will be measured and a blood sample will be taken for measurement of HbA1c, fasted lipid profile, renal and liver function. Data from the closed-loop system and CGM system will be reviewed. Human factors questionnaires will be completed.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        }
+      ]
+    },
+    {
+      "heading": "Où ?",
+      "simple": [
+        {
+          "text": "En France, le CHU de Toulouse fait partie des centres de l'étude.",
+          "fact_ids": [
+            "f190",
+            "f193"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "En France, le CHU de Toulouse fait partie des centres de l'étude.",
+          "original": [
+            {
+              "fact_id": "f190",
+              "quote": "CHU de Toulouse",
+              "source_path": "protocolSection.contactsLocationsModule.locations[3].facility"
+            },
+            {
+              "fact_id": "f193",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[3].country"
+            }
+          ]
+        },
+        {
+          "text": "Le recrutement n'y a pas encore commencé, tandis que des centres à Cambridge, Leicester, Londres et Norwich recrutent au Royaume-Uni.",
+          "fact_ids": [
+            "f191",
+            "f199",
+            "f200",
+            "f201",
+            "f207",
+            "f208",
+            "f209",
+            "f211",
+            "f212",
+            "f213",
+            "f223",
+            "f224",
+            "f225"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le recrutement n'y a pas encore commencé, tandis que des centres à Cambridge, Leicester, Londres et Norwich recrutent au Royaume-Uni.",
+          "original": [
+            {
+              "fact_id": "f191",
+              "quote": "NOT_YET_RECRUITING",
+              "source_path": "protocolSection.contactsLocationsModule.locations[3].status"
+            },
+            {
+              "fact_id": "f199",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.contactsLocationsModule.locations[5].status"
+            },
+            {
+              "fact_id": "f200",
+              "quote": "Cambridge",
+              "source_path": "protocolSection.contactsLocationsModule.locations[5].city"
+            },
+            {
+              "fact_id": "f201",
+              "quote": "United Kingdom",
+              "source_path": "protocolSection.contactsLocationsModule.locations[5].country"
+            },
+            {
+              "fact_id": "f207",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.contactsLocationsModule.locations[7].status"
+            },
+            {
+              "fact_id": "f208",
+              "quote": "Leicester",
+              "source_path": "protocolSection.contactsLocationsModule.locations[7].city"
+            },
+            {
+              "fact_id": "f209",
+              "quote": "United Kingdom",
+              "source_path": "protocolSection.contactsLocationsModule.locations[7].country"
+            },
+            {
+              "fact_id": "f211",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.contactsLocationsModule.locations[8].status"
+            },
+            {
+              "fact_id": "f212",
+              "quote": "London",
+              "source_path": "protocolSection.contactsLocationsModule.locations[8].city"
+            },
+            {
+              "fact_id": "f213",
+              "quote": "United Kingdom",
+              "source_path": "protocolSection.contactsLocationsModule.locations[8].country"
+            },
+            {
+              "fact_id": "f223",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.contactsLocationsModule.locations[11].status"
+            },
+            {
+              "fact_id": "f224",
+              "quote": "Norwich",
+              "source_path": "protocolSection.contactsLocationsModule.locations[11].city"
+            },
+            {
+              "fact_id": "f225",
+              "quote": "United Kingdom",
+              "source_path": "protocolSection.contactsLocationsModule.locations[11].country"
+            }
+          ]
+        },
+        {
+          "text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "En France, l'étude comprend le CHU de Toulouse.",
+          "fact_ids": [
+            "f190",
+            "f193"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "En France, l'étude comprend le CHU de Toulouse.",
+          "original": [
+            {
+              "fact_id": "f190",
+              "quote": "CHU de Toulouse",
+              "source_path": "protocolSection.contactsLocationsModule.locations[3].facility"
+            },
+            {
+              "fact_id": "f193",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[3].country"
+            }
+          ]
+        },
+        {
+          "text": "Le recrutement n'a pas encore commencé à Toulouse, tandis qu'il est ouvert à Addenbrooke's Hospital à Cambridge, au Leicester Diabetes Centre, à Guy's and St Thomas' et au King's College Hospital à Londres, ainsi qu'au Norfolk and Norwich University Hospital, au Royaume-Uni.",
+          "fact_ids": [
+            "f191",
+            "f198",
+            "f199",
+            "f200",
+            "f201",
+            "f206",
+            "f207",
+            "f210",
+            "f211",
+            "f212",
+            "f214",
+            "f215",
+            "f216",
+            "f222",
+            "f223",
+            "f224",
+            "f225"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le recrutement n'a pas encore commencé à Toulouse, tandis qu'il est ouvert à Addenbrooke's Hospital à Cambridge, au Leicester Diabetes Centre, à Guy's and St Thomas' et au King's College Hospital à Londres, ainsi qu'au Norfolk and Norwich University Hospital, au Royaume-Uni.",
+          "original": [
+            {
+              "fact_id": "f191",
+              "quote": "NOT_YET_RECRUITING",
+              "source_path": "protocolSection.contactsLocationsModule.locations[3].status"
+            },
+            {
+              "fact_id": "f198",
+              "quote": "Addenbrooke's Hospital, Cambridge University Hospitals NHS Foundation Trust",
+              "source_path": "protocolSection.contactsLocationsModule.locations[5].facility"
+            },
+            {
+              "fact_id": "f199",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.contactsLocationsModule.locations[5].status"
+            },
+            {
+              "fact_id": "f200",
+              "quote": "Cambridge",
+              "source_path": "protocolSection.contactsLocationsModule.locations[5].city"
+            },
+            {
+              "fact_id": "f201",
+              "quote": "United Kingdom",
+              "source_path": "protocolSection.contactsLocationsModule.locations[5].country"
+            },
+            {
+              "fact_id": "f206",
+              "quote": "Leicester Diabetes Centre",
+              "source_path": "protocolSection.contactsLocationsModule.locations[7].facility"
+            },
+            {
+              "fact_id": "f207",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.contactsLocationsModule.locations[7].status"
+            },
+            {
+              "fact_id": "f210",
+              "quote": "Guy's and St Thomas' NHS Foundation Trust",
+              "source_path": "protocolSection.contactsLocationsModule.locations[8].facility"
+            },
+            {
+              "fact_id": "f211",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.contactsLocationsModule.locations[8].status"
+            },
+            {
+              "fact_id": "f212",
+              "quote": "London",
+              "source_path": "protocolSection.contactsLocationsModule.locations[8].city"
+            },
+            {
+              "fact_id": "f214",
+              "quote": "King's College Hospital, King's College NHS Foundation Trust",
+              "source_path": "protocolSection.contactsLocationsModule.locations[9].facility"
+            },
+            {
+              "fact_id": "f215",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.contactsLocationsModule.locations[9].status"
+            },
+            {
+              "fact_id": "f216",
+              "quote": "London",
+              "source_path": "protocolSection.contactsLocationsModule.locations[9].city"
+            },
+            {
+              "fact_id": "f222",
+              "quote": "Norfolk and Norwich University Hospital",
+              "source_path": "protocolSection.contactsLocationsModule.locations[11].facility"
+            },
+            {
+              "fact_id": "f223",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.contactsLocationsModule.locations[11].status"
+            },
+            {
+              "fact_id": "f224",
+              "quote": "Norwich",
+              "source_path": "protocolSection.contactsLocationsModule.locations[11].city"
+            },
+            {
+              "fact_id": "f225",
+              "quote": "United Kingdom",
+              "source_path": "protocolSection.contactsLocationsModule.locations[11].country"
+            }
+          ]
+        },
+        {
+          "text": "D'autres centres comprennent l'université de Melbourne en Australie, l'université médicale de Graz en Autriche, le centre du diabète de l'Institut de médecine clinique et expérimentale à Prague en Tchéquie et l'hôpital universitaire de Berne en Suisse.",
+          "fact_ids": [
+            "f178",
+            "f181",
+            "f182",
+            "f185",
+            "f186",
+            "f188",
+            "f189",
+            "f194",
+            "f197"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres centres comprennent l'université de Melbourne en Australie, l'université médicale de Graz en Autriche, le centre du diabète de l'Institut de médecine clinique et expérimentale à Prague en Tchéquie et l'hôpital universitaire de Berne en Suisse.",
+          "original": [
+            {
+              "fact_id": "f178",
+              "quote": "University of Melbourne",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            },
+            {
+              "fact_id": "f181",
+              "quote": "Australia",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+            },
+            {
+              "fact_id": "f182",
+              "quote": "Medical University of Graz",
+              "source_path": "protocolSection.contactsLocationsModule.locations[1].facility"
+            },
+            {
+              "fact_id": "f185",
+              "quote": "Austria",
+              "source_path": "protocolSection.contactsLocationsModule.locations[1].country"
+            },
+            {
+              "fact_id": "f186",
+              "quote": "Diabetes Centre, Institute of Clinical and Experimental Medicine",
+              "source_path": "protocolSection.contactsLocationsModule.locations[2].facility"
+            },
+            {
+              "fact_id": "f188",
+              "quote": "Prague",
+              "source_path": "protocolSection.contactsLocationsModule.locations[2].city"
+            },
+            {
+              "fact_id": "f189",
+              "quote": "Czechia",
+              "source_path": "protocolSection.contactsLocationsModule.locations[2].country"
+            },
+            {
+              "fact_id": "f194",
+              "quote": "Bern University Hospital",
+              "source_path": "protocolSection.contactsLocationsModule.locations[4].facility"
+            },
+            {
+              "fact_id": "f197",
+              "quote": "Switzerland",
+              "source_path": "protocolSection.contactsLocationsModule.locations[4].country"
+            }
+          ]
+        },
+        {
+          "text": "Le Royal Derby Hospital et le Manchester Royal Infirmary figurent également parmi les centres au Royaume-Uni.",
+          "fact_ids": [
+            "f202",
+            "f205",
+            "f218",
+            "f221"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le Royal Derby Hospital et le Manchester Royal Infirmary figurent également parmi les centres au Royaume-Uni.",
+          "original": [
+            {
+              "fact_id": "f202",
+              "quote": "Royal Derby Hospital",
+              "source_path": "protocolSection.contactsLocationsModule.locations[6].facility"
+            },
+            {
+              "fact_id": "f205",
+              "quote": "United Kingdom",
+              "source_path": "protocolSection.contactsLocationsModule.locations[6].country"
+            },
+            {
+              "fact_id": "f218",
+              "quote": "Manchester Royal Infirmary, Central Manchester University Hospitals NHS Foundation Trust",
+              "source_path": "protocolSection.contactsLocationsModule.locations[10].facility"
+            },
+            {
+              "fact_id": "f221",
+              "quote": "United Kingdom",
+              "source_path": "protocolSection.contactsLocationsModule.locations[10].country"
+            }
+          ]
+        },
+        {
+          "text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f190",
+          "quote": "CHU de Toulouse",
+          "source_path": "protocolSection.contactsLocationsModule.locations[3].facility"
+        },
+        {
+          "fact_id": "f193",
+          "quote": "France",
+          "source_path": "protocolSection.contactsLocationsModule.locations[3].country"
+        },
+        {
+          "fact_id": "f191",
+          "quote": "NOT_YET_RECRUITING",
+          "source_path": "protocolSection.contactsLocationsModule.locations[3].status"
+        },
+        {
+          "fact_id": "f199",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.contactsLocationsModule.locations[5].status"
+        },
+        {
+          "fact_id": "f200",
+          "quote": "Cambridge",
+          "source_path": "protocolSection.contactsLocationsModule.locations[5].city"
+        },
+        {
+          "fact_id": "f201",
+          "quote": "United Kingdom",
+          "source_path": "protocolSection.contactsLocationsModule.locations[5].country"
+        },
+        {
+          "fact_id": "f207",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.contactsLocationsModule.locations[7].status"
+        },
+        {
+          "fact_id": "f208",
+          "quote": "Leicester",
+          "source_path": "protocolSection.contactsLocationsModule.locations[7].city"
+        },
+        {
+          "fact_id": "f209",
+          "quote": "United Kingdom",
+          "source_path": "protocolSection.contactsLocationsModule.locations[7].country"
+        },
+        {
+          "fact_id": "f211",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.contactsLocationsModule.locations[8].status"
+        },
+        {
+          "fact_id": "f212",
+          "quote": "London",
+          "source_path": "protocolSection.contactsLocationsModule.locations[8].city"
+        },
+        {
+          "fact_id": "f213",
+          "quote": "United Kingdom",
+          "source_path": "protocolSection.contactsLocationsModule.locations[8].country"
+        },
+        {
+          "fact_id": "f223",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.contactsLocationsModule.locations[11].status"
+        },
+        {
+          "fact_id": "f224",
+          "quote": "Norwich",
+          "source_path": "protocolSection.contactsLocationsModule.locations[11].city"
+        },
+        {
+          "fact_id": "f225",
+          "quote": "United Kingdom",
+          "source_path": "protocolSection.contactsLocationsModule.locations[11].country"
+        },
+        {
+          "fact_id": "f198",
+          "quote": "Addenbrooke's Hospital, Cambridge University Hospitals NHS Foundation Trust",
+          "source_path": "protocolSection.contactsLocationsModule.locations[5].facility"
+        },
+        {
+          "fact_id": "f206",
+          "quote": "Leicester Diabetes Centre",
+          "source_path": "protocolSection.contactsLocationsModule.locations[7].facility"
+        },
+        {
+          "fact_id": "f210",
+          "quote": "Guy's and St Thomas' NHS Foundation Trust",
+          "source_path": "protocolSection.contactsLocationsModule.locations[8].facility"
+        },
+        {
+          "fact_id": "f214",
+          "quote": "King's College Hospital, King's College NHS Foundation Trust",
+          "source_path": "protocolSection.contactsLocationsModule.locations[9].facility"
+        },
+        {
+          "fact_id": "f215",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.contactsLocationsModule.locations[9].status"
+        },
+        {
+          "fact_id": "f216",
+          "quote": "London",
+          "source_path": "protocolSection.contactsLocationsModule.locations[9].city"
+        },
+        {
+          "fact_id": "f222",
+          "quote": "Norfolk and Norwich University Hospital",
+          "source_path": "protocolSection.contactsLocationsModule.locations[11].facility"
+        },
+        {
+          "fact_id": "f178",
+          "quote": "University of Melbourne",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+        },
+        {
+          "fact_id": "f181",
+          "quote": "Australia",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+        },
+        {
+          "fact_id": "f182",
+          "quote": "Medical University of Graz",
+          "source_path": "protocolSection.contactsLocationsModule.locations[1].facility"
+        },
+        {
+          "fact_id": "f185",
+          "quote": "Austria",
+          "source_path": "protocolSection.contactsLocationsModule.locations[1].country"
+        },
+        {
+          "fact_id": "f186",
+          "quote": "Diabetes Centre, Institute of Clinical and Experimental Medicine",
+          "source_path": "protocolSection.contactsLocationsModule.locations[2].facility"
+        },
+        {
+          "fact_id": "f188",
+          "quote": "Prague",
+          "source_path": "protocolSection.contactsLocationsModule.locations[2].city"
+        },
+        {
+          "fact_id": "f189",
+          "quote": "Czechia",
+          "source_path": "protocolSection.contactsLocationsModule.locations[2].country"
+        },
+        {
+          "fact_id": "f194",
+          "quote": "Bern University Hospital",
+          "source_path": "protocolSection.contactsLocationsModule.locations[4].facility"
+        },
+        {
+          "fact_id": "f197",
+          "quote": "Switzerland",
+          "source_path": "protocolSection.contactsLocationsModule.locations[4].country"
+        },
+        {
+          "fact_id": "f202",
+          "quote": "Royal Derby Hospital",
+          "source_path": "protocolSection.contactsLocationsModule.locations[6].facility"
+        },
+        {
+          "fact_id": "f205",
+          "quote": "United Kingdom",
+          "source_path": "protocolSection.contactsLocationsModule.locations[6].country"
+        },
+        {
+          "fact_id": "f218",
+          "quote": "Manchester Royal Infirmary, Central Manchester University Hospitals NHS Foundation Trust",
+          "source_path": "protocolSection.contactsLocationsModule.locations[10].facility"
+        },
+        {
+          "fact_id": "f221",
+          "quote": "United Kingdom",
+          "source_path": "protocolSection.contactsLocationsModule.locations[10].country"
+        }
+      ]
+    }
+  ],
+  "flagged_sentences": 0,
+  "scope": "Contrôle automatique des citations, références, nombres et conseils génériques. Il ne prouve pas l'exactitude du sens médical ni l'exhaustivité du résumé.",
+  "registry_id": "NCT06579404",
+  "registry_url": "https://clinicaltrials.gov/study/NCT06579404",
+  "official_title": "Closed-loop in Adults With Type 2 Diabetes",
+  "content_hash": "sha256:e398d7f9ef6e22eea650351511466b6f4ff7ba007c0e27eac3859be6b0858380",
+  "version": "explanation-v2",
+  "label": "Résumé généré par IA — voir l'original",
+  "safety_notice": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude. Discutez de toute décision avec votre médecin.",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "identification",
+      "statement": "Study title: Closed-loop in Adults With Type 2 Diabetes.",
+      "value": null,
+      "quote": "Closed-loop in Adults With Type 2 Diabetes",
+      "source_path": "protocolSection.identificationModule.briefTitle"
+    },
+    {
+      "id": "f2",
+      "category": "design",
+      "statement": "Open-label, multinational, multicentre, randomised, single-period parallel comparison of fully closed-loop insulin delivery with standard insulin therapy plus CGM in adults with type 2 diabetes.",
+      "value": null,
+      "quote": "An Open-label, Multinational, Multicentre, Randomised, Single-period Parallel Study to Assess the Efficacy, Safety and Utility of Fully Closed-loop Insulin Delivery Compared to Standard Insulin Therapy With CGM in Adults With Type 2 Diabetes",
+      "source_path": "protocolSection.identificationModule.officialTitle"
+    },
+    {
+      "id": "f3",
+      "category": "identification",
+      "statement": "Study acronym: COYOTE.",
+      "value": "COYOTE",
+      "quote": "COYOTE",
+      "source_path": "protocolSection.identificationModule.acronym"
+    },
+    {
+      "id": "f4",
+      "category": "recruitment_status",
+      "statement": "Status verified in March 2026.",
+      "value": "2026-03",
+      "quote": "2026-03",
+      "source_path": "protocolSection.statusModule.statusVerifiedDate"
+    },
+    {
+      "id": "f5",
+      "category": "recruitment_status",
+      "statement": "Overall study status: recruiting.",
+      "value": "RECRUITING",
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.statusModule.overallStatus"
+    },
+    {
+      "id": "f6",
+      "category": "study_dates",
+      "statement": "Recorded study start date: 6 December 2024.",
+      "value": "2024-12-06",
+      "quote": "2024-12-06",
+      "source_path": "protocolSection.statusModule.startDateStruct.date"
+    },
+    {
+      "id": "f7",
+      "category": "study_dates",
+      "statement": "The study start date is actual.",
+      "value": "ACTUAL",
+      "quote": "ACTUAL",
+      "source_path": "protocolSection.statusModule.startDateStruct.type"
+    },
+    {
+      "id": "f8",
+      "category": "study_dates",
+      "statement": "Recorded primary completion date: March 2027.",
+      "value": "2027-03",
+      "quote": "2027-03",
+      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+    },
+    {
+      "id": "f9",
+      "category": "study_dates",
+      "statement": "The primary completion date is estimated.",
+      "value": "ESTIMATED",
+      "quote": "ESTIMATED",
+      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.type"
+    },
+    {
+      "id": "f10",
+      "category": "study_dates",
+      "statement": "Recorded study completion date: July 2027.",
+      "value": "2027-07",
+      "quote": "2027-07",
+      "source_path": "protocolSection.statusModule.completionDateStruct.date"
+    },
+    {
+      "id": "f11",
+      "category": "study_dates",
+      "statement": "The study completion date is estimated.",
+      "value": "ESTIMATED",
+      "quote": "ESTIMATED",
+      "source_path": "protocolSection.statusModule.completionDateStruct.type"
+    },
+    {
+      "id": "f12",
+      "category": "registry_dates",
+      "statement": "First registry posting date: 30 August 2024.",
+      "value": "2024-08-30",
+      "quote": "2024-08-30",
+      "source_path": "protocolSection.statusModule.studyFirstPostDateStruct.date"
+    },
+    {
+      "id": "f13",
+      "category": "registry_dates",
+      "statement": "Last update posting date: 13 March 2026.",
+      "value": "2026-03-13",
+      "quote": "2026-03-13",
+      "source_path": "protocolSection.statusModule.lastUpdatePostDateStruct.date"
+    },
+    {
+      "id": "f14",
+      "category": "purpose",
+      "statement": "The main objective is to determine efficacy, safety and utility of fully closed-loop glucose control at home in adults with type 2 diabetes.",
+      "value": null,
+      "quote": "The main objective of this study is to determine the efficacy, safety and utility of fully closed-loop glucose control in the home setting in adults with type 2 diabetes (T2D).",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f15",
+      "category": "population",
+      "statement": "The summary plans recruitment of up to 224 insulin-treated adults with type 2 diabetes.",
+      "value": 224,
+      "quote": "A total of up to 224 adults with type 2 diabetes using insulin will be recruited through outpatient diabetes clinics, primary care centres, social media advertising and other established methods at participating centres.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f16",
+      "category": "planned_primary_outcome",
+      "statement": "The primary outcome is the between-group difference in HbA1c at 26 weeks.",
+      "value": "26 weeks",
+      "quote": "The primary outcome is the between group difference in HbA1c at 26 weeks.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f17",
+      "category": "planned_outcome",
+      "statement": "Human factors outcomes include CGM and closed-loop usage, questionnaires and semi-structured interviews.",
+      "value": null,
+      "quote": "Human factors outcomes include CGM \\& closed-loop usage, questionnaires and semi-structured interviews.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f18",
+      "category": "purpose",
+      "statement": "The efficacy objective is to assess improvement in glucose control using HbA1c and sensor glucose metrics.",
+      "value": null,
+      "quote": "1. EFFICACY: The objective is to assess the ability of fully closed-loop insulin delivery to improve glucose control as measured by HbA1c (primary endpoint) and sensor glucose metrics.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f19",
+      "category": "purpose",
+      "statement": "The safety objective concerns hypoglycaemia episodes and severity, and the nature and severity of other adverse events.",
+      "value": null,
+      "quote": "2. SAFETY: The objective is to evaluate the safety of fully closed-loop insulin delivery in terms of episodes and severity of hypoglycaemia, and nature and severity of other adverse events.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f20",
+      "category": "purpose",
+      "statement": "The utility objective is to determine acceptability and duration of CGM and closed-loop system use.",
+      "value": null,
+      "quote": "3. UTILITY: The objective is to determine the acceptability and duration of use of the CGM and closed-loop system.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f21",
+      "category": "purpose",
+      "statement": "Human factors assessment addresses cognitive, emotional and behavioural characteristics and response to the system through validated questionnaires and semi-structured interviews.",
+      "value": null,
+      "quote": "4. HUMAN FACTORS: The objective is to assess cognitive, emotional, and behavioural characteristics of participants and their response to the closed-loop system using validated questionnaires and semi-structured interviews.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f22",
+      "category": "location",
+      "statement": "The detailed description lists Imperial College Healthcare NHS Trust, London, among UK participating centres.",
+      "value": null,
+      "quote": "UK - Addenbrooke's Hospital, Cambridge University Hospitals NHS Foundation Trust. - Imperial College Healthcare NHS Trust, London",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f23",
+      "category": "location",
+      "statement": "The detailed description lists Medical Center - University of Freiburg in Germany.",
+      "value": null,
+      "quote": "Germany\n\n   \\- Medical Center - University of Freiburg",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f24",
+      "category": "planned_enrollment",
+      "statement": "The detailed description plans randomisation of 224 participants, 112 per group.",
+      "value": 224,
+      "quote": "224 participants (112 per group) will be randomised.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f25",
+      "category": "population",
+      "statement": "Recruitment targets a minimum of 25% using basal insulin.",
+      "value": "25%",
+      "quote": "Recruitment will target a minimum quota of 25% of participants using basal insulin and a minimum quota of 60% of participants using multiple daily insulin injections.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f26",
+      "category": "population",
+      "statement": "Recruitment targets a minimum of 60% using multiple daily insulin injections.",
+      "value": "60%",
+      "quote": "Recruitment will target a minimum quota of 25% of participants using basal insulin and a minimum quota of 60% of participants using multiple daily insulin injections.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f27",
+      "category": "duration",
+      "statement": "Maximum study duration per participant is 30 weeks.",
+      "value": "30 weeks",
+      "quote": "Maximum duration of study for a subject: 30 weeks",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f28",
+      "category": "recruitment",
+      "statement": "Recruitment uses outpatient diabetes clinics, primary care centres, social media advertising or other established methods at participating centres.",
+      "value": null,
+      "quote": "Participants will be recruited through outpatient diabetes clinics, primary care centres, social media advertising or other established methods at participating centres",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f29",
+      "category": "consent",
+      "statement": "Written informed consent will be requested.",
+      "value": null,
+      "quote": "Participants will be asked to provide written informed consent.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f30",
+      "category": "baseline_assessment",
+      "statement": "Baseline evaluation includes medical history, demographics, anthropometry, blood pressure, HbA1c, fasted lipids, and renal and liver function.",
+      "value": null,
+      "quote": "Eligible participants will undergo baseline evaluation involving talking a medical history including demographics, height/weight, waist hip ratio and blood pressure measurement and blood samples for HbA1c, fasted lipid profile, renal and liver function.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f31",
+      "category": "baseline_assessment",
+      "statement": "Baseline testing includes urine albumin-creatinine ratio and a urine pregnancy test in females of child-bearing age.",
+      "value": null,
+      "quote": "A urine albumin-creatinine ratio (ACR) will be performed, along with a urine pregnancy test in females of child-bearing age.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f32",
+      "category": "baseline_assessment",
+      "statement": "Baseline procedures include human factors questionnaires and application of a masked glucose sensor.",
+      "value": null,
+      "quote": "Human factors questionnaires will be completed and a masked glucose sensor will be applied.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f33",
+      "category": "run_in",
+      "statement": "During a 2–3 week run-in, participants use their usual insulin therapy and a masked CGM system.",
+      "value": "2-3 weeks",
+      "quote": "During a 2-3 week run-in period, participants will use their usual insulin therapy and wear a masked CGM system.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f34",
+      "category": "run_in",
+      "statement": "Run-in compliance requires at least 10 days of recorded CGM data.",
+      "value": "10 days",
+      "quote": "At the end of the run-in period, for compliance, at least 10 days of CGM data needs to be recorded.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f35",
+      "category": "design",
+      "statement": "Central software randomises eligible participants 1:1 to fully closed-loop delivery or standard insulin therapy with CGM for 26 weeks.",
+      "value": "1:1",
+      "quote": "Eligible participants will be randomised in a 1:1 ratio using central randomisation software to fully closed-loop or standard insulin therapy with CGM for 26 weeks.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f36",
+      "category": "design",
+      "statement": "Randomisation is stratified by site and baseline HbA1c.",
+      "value": null,
+      "quote": "Randomisation will be stratified by site and baseline HbA1c.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f37",
+      "category": "intervention_training",
+      "statement": "Closed-loop participants receive CGM, pump and app training during a 1–2 hour outpatient session.",
+      "value": "1-2 hours",
+      "quote": "Following randomisation, participants in the closed-loop group will receive training on the study CGM, study insulin pump and closed-loop App during a 1-2 hour outpatient session.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f38",
+      "category": "intervention_training",
+      "statement": "Closed-loop competency is evaluated; further training may be provided as required.",
+      "value": null,
+      "quote": "Competency on the use of the closed-loop system will be evaluated. Further training may be delivered as required.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f39",
+      "category": "comparator",
+      "statement": "Control participants use their usual insulin therapy and study CGM, with CGM training, for 26 weeks.",
+      "value": "26 weeks",
+      "quote": "Following randomisation, participants in the control group will use their usual insulin therapy and the study CGM. Training on the use of the CGM will be provided. Participants will use standard insulin therapy and CGM for the next 26 weeks.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f40",
+      "category": "visit",
+      "statement": "The 3-month visit includes anthropometry, blood pressure, HbA1c, fasted lipids, renal and liver function, device data review and human factors questionnaires.",
+      "value": "3 months",
+      "quote": "3 month study visit: Weight, waist hip ratio and blood pressure will be measured and a blood sample will be taken for measurement of HbA1c, fasted lipid profile, renal and liver function. Data from the closed-loop system and CGM system will be reviewed. Human factors questionnaires will be completed.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f41",
+      "category": "visit",
+      "statement": "End-of-study assessments include anthropometry, blood pressure, HbA1c, fasted lipids, renal and liver function, and urinary ACR.",
+      "value": null,
+      "quote": "End of study assessments:\n\nWeight, waist hip ratio and blood pressure will be measured and a blood sample will be taken for measurement of HbA1c, fasted lipid profile, renal and liver function. Urinary ACR will be measured.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f42",
+      "category": "visit",
+      "statement": "At study end, human factors questionnaires are completed and a subset of participants undergo interviews.",
+      "value": null,
+      "quote": "Human factors questionnaires will be completed and a subset of participants will participate in interviews.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f43",
+      "category": "post_intervention",
+      "statement": "Study devices are returned and participants resume usual insulin therapy and standard glucose monitoring.",
+      "value": null,
+      "quote": "Study devices will be returned and participants will resume their usual insulin therapy and standard glucose monitoring.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f44",
+      "category": "safety_monitoring",
+      "statement": "Monitoring and reporting procedures cover all adverse and device events, including serious events, serious device effects and severe hypoglycaemia.",
+      "value": null,
+      "quote": "Standard operating procedures for monitoring and reporting of all adverse events and adverse device events will be in place, including serious adverse events (SAE), serious adverse device effects (SADE) and specific adverse events (AE) such as severe hypoglycaemia.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f45",
+      "category": "safety_monitoring",
+      "statement": "A DSMB receives all serious adverse events and unanticipated serious adverse device effects and periodically reviews compiled adverse event data.",
+      "value": null,
+      "quote": "A data safety and monitoring board (DSMB) will be informed of all serious adverse events and any unanticipated serious adverse device effects that occur during the study and will review compiled adverse event data at periodic intervals.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f46",
+      "category": "withdrawal",
+      "statement": "Participants may withdraw at any time without necessarily providing a reason or incurring personal disadvantage.",
+      "value": null,
+      "quote": "A participant may terminate participation in the study at any time without necessarily giving a reason and without any personal disadvantage.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f47",
+      "category": "withdrawal",
+      "statement": "An investigator may stop participation after considering the benefit/risk ratio.",
+      "value": null,
+      "quote": "An investigator can stop the participation of a subject after consideration of the benefit/risk ratio.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f48",
+      "category": "withdrawal",
+      "statement": "Inability to demonstrate safe device use, as judged by the investigator, is a possible reason for withdrawal.",
+      "value": null,
+      "quote": "* Participant is unable to demonstrate safe use of study devices as judged by the investigator",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f49",
+      "category": "withdrawal",
+      "statement": "Serious adverse events are a possible reason for withdrawal.",
+      "value": null,
+      "quote": "* Serious adverse events",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f50",
+      "category": "withdrawal",
+      "statement": "Significant protocol violation or non-compliance is a possible reason for withdrawal.",
+      "value": null,
+      "quote": "* Significant protocol violation or non-compliance",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f51",
+      "category": "withdrawal",
+      "statement": "An investigator or sponsor decision that termination is in the participant's best medical interest may prompt withdrawal.",
+      "value": null,
+      "quote": "* Decision by the investigator, or the Sponsor, that termination is in the participant's best medical interest",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f52",
+      "category": "withdrawal",
+      "statement": "Pregnancy, planned pregnancy or breast feeding is a possible reason for withdrawal.",
+      "value": null,
+      "quote": "* Pregnancy, planned pregnancy, or breast feeding",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f53",
+      "category": "withdrawal",
+      "statement": "An allergic reaction to insulin or a severe allergic reaction to infusion-set or glucose-sensor adhesive is a possible reason for withdrawal.",
+      "value": null,
+      "quote": "* Allergic reaction to insulin or severe allergic reaction to adhesive surface of infusion set or glucose sensor",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f54",
+      "category": "withdrawal",
+      "statement": "Technical grounds, such as relocation, may prompt withdrawal.",
+      "value": null,
+      "quote": "* Technical grounds (e.g. participant relocates)",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f55",
+      "category": "condition",
+      "statement": "The study condition is insulin-treated type 2 diabetes.",
+      "value": null,
+      "quote": "Type 2 Diabetes Treated With Insulin",
+      "source_path": "protocolSection.conditionsModule.conditions[0]"
+    },
+    {
+      "id": "f56",
+      "category": "design",
+      "statement": "The study is interventional.",
+      "value": "INTERVENTIONAL",
+      "quote": "INTERVENTIONAL",
+      "source_path": "protocolSection.designModule.studyType"
+    },
+    {
+      "id": "f57",
+      "category": "design",
+      "statement": "Study phase is listed as not applicable.",
+      "value": "NA",
+      "quote": "NA",
+      "source_path": "protocolSection.designModule.phases[0]"
+    },
+    {
+      "id": "f58",
+      "category": "design",
+      "statement": "The primary purpose is treatment.",
+      "value": "TREATMENT",
+      "quote": "TREATMENT",
+      "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+    },
+    {
+      "id": "f59",
+      "category": "design",
+      "statement": "There is no masking.",
+      "value": "NONE",
+      "quote": "NONE",
+      "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+    },
+    {
+      "id": "f60",
+      "category": "planned_enrollment",
+      "statement": "Enrollment is estimated.",
+      "value": "ESTIMATED",
+      "quote": "ESTIMATED",
+      "source_path": "protocolSection.designModule.enrollmentInfo.type"
+    },
+    {
+      "id": "f61",
+      "category": "intervention_arm",
+      "statement": "Arm 0 is labelled fully closed-loop insulin delivery with CamAPS HX.",
+      "value": "CamAPS HX",
+      "quote": "Fully closed-loop insulin delivery (CamAPS HX)",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+    },
+    {
+      "id": "f62",
+      "category": "intervention_arm",
+      "statement": "Arm 0 is experimental.",
+      "value": "EXPERIMENTAL",
+      "quote": "EXPERIMENTAL",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].type"
+    },
+    {
+      "id": "f63",
+      "category": "intervention_description",
+      "statement": "The arm description calls the automated system CamAPS FX.",
+      "value": "CamAPS FX",
+      "quote": "The automated closed loop system (CamAPS FX) will consist of:",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+    },
+    {
+      "id": "f64",
+      "category": "intervention_component",
+      "statement": "The closed-loop system includes a YpsoPump insulin pump from Ypsomed.",
+      "value": null,
+      "quote": "* YpsoPump insulin pump (Ypsomed, Burgdorf, Switzerland)",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+    },
+    {
+      "id": "f65",
+      "category": "intervention_component",
+      "statement": "The closed-loop system includes a FreeStyle Libre 3 sensor from Abbott Diabetes Care.",
+      "value": null,
+      "quote": "* FreeStyle Libre 3 glucose sensor (Abbott Diabetes Care, CA, USA)",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+    },
+    {
+      "id": "f66",
+      "category": "intervention_component",
+      "statement": "The system uses a smartphone hosting CamAPS HX with the Cambridge model predictive control algorithm.",
+      "value": null,
+      "quote": "* Smartphone hosting CamAPS HX app with the Cambridge model predictive control algorithm",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+    },
+    {
+      "id": "f67",
+      "category": "intervention_component",
+      "statement": "The system includes cloud upload for reviewing CGM and insulin data.",
+      "value": null,
+      "quote": "* Cloud upload system to review CGM/insulin data.",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+    },
+    {
+      "id": "f68",
+      "category": "intervention_duration",
+      "statement": "Participants use the fully closed-loop system at home for 26 weeks.",
+      "value": "26 weeks",
+      "quote": "Participants will use the fully closed-loop system for 26 weeks at home",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+    },
+    {
+      "id": "f69",
+      "category": "comparator_arm",
+      "statement": "Arm 1 is labelled standard insulin therapy with glucose sensor.",
+      "value": null,
+      "quote": "Standard insulin therapy with glucose sensor",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
+    },
+    {
+      "id": "f70",
+      "category": "comparator_arm",
+      "statement": "Arm 1 is an active comparator.",
+      "value": "ACTIVE_COMPARATOR",
+      "quote": "ACTIVE_COMPARATOR",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[1].type"
+    },
+    {
+      "id": "f71",
+      "category": "comparator",
+      "statement": "The comparator uses usual insulin therapy and a FreeStyle Libre 3 sensor at home for 26 weeks.",
+      "value": "26 weeks",
+      "quote": "Usual insulin therapy and FreeStyle Libre 3 glucose sensor (Abbott Diabetes Care, CA, USA) for 26 weeks at home.",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+    },
+    {
+      "id": "f72",
+      "category": "intervention_description",
+      "statement": "The intervention-level description calls the automated system CamAPS HX and lists YpsoPump, Freestyle Libre 3 and a smartphone with the CamAPS HX algorithm app.",
+      "value": "CamAPS HX",
+      "quote": "The automated closed loop system (CamAPS HX) will consist of:\n\nYpsoPump insulin pump Freestyle Libre 3 glucose sensor Smartphone hosting CamAPS HX app with the Cambridge model predictive control algorithm",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+    },
+    {
+      "id": "f73",
+      "category": "planned_primary_outcome",
+      "statement": "The registered primary outcome is HbA1c at 26 weeks.",
+      "value": "26 weeks",
+      "quote": "Glycated haemoglobin (HbA1c) at 26 weeks",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+    },
+    {
+      "id": "f74",
+      "category": "outcome_method",
+      "statement": "Primary-outcome HbA1c measurement is centralised.",
+      "value": null,
+      "quote": "Centralised measurement of HbA1c",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+    },
+    {
+      "id": "f75",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 0 is the proportion of time in the target glucose range of 3.9–10.0 mmol/L.",
+      "value": "3.9-10.0 mmol/L",
+      "quote": "Proportion of time spent in target glucose range (3.9 to 10.0mmol/L)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+    },
+    {
+      "id": "f76",
+      "category": "outcome_unit",
+      "statement": "Secondary outcome 0 is a sensor glucose metric expressed as a percentage.",
+      "value": "%",
+      "quote": "Sensor glucose metric measured as a %",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+    },
+    {
+      "id": "f77",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 0 is assessed over 26 weeks.",
+      "value": "26 weeks",
+      "quote": "over 26 weeks",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].timeFrame"
+    },
+    {
+      "id": "f78",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 1 is mean glucose in mmol/L.",
+      "value": "mmol/L",
+      "quote": "Mean glucose (mmol/L)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+    },
+    {
+      "id": "f79",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 1 is assessed over 26 weeks.",
+      "value": "26 weeks",
+      "quote": "over 26 weeks",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
+    },
+    {
+      "id": "f80",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 2 is the proportion of time with glucose above 10.0 mmol/L.",
+      "value": ">10.0 mmol/L",
+      "quote": "Proportion of time spent above target glucose (>10.0mmol/l)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+    },
+    {
+      "id": "f81",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 2 is assessed over 26 weeks.",
+      "value": "26 weeks",
+      "quote": "over 26 weeks",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].timeFrame"
+    },
+    {
+      "id": "f82",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 3 is the proportion of time with glucose below 3.9 mmol/L.",
+      "value": "<3.9 mmol/L",
+      "quote": "Proportion of time spent below target glucose (<3.9mmol/L)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].measure"
+    },
+    {
+      "id": "f83",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 3 is assessed over 26 weeks.",
+      "value": "26 weeks",
+      "quote": "over 26 weeks",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].timeFrame"
+    },
+    {
+      "id": "f84",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 4 is the standard deviation of sensor glucose.",
+      "value": null,
+      "quote": "Standard deviation of sensor glucose",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].measure"
+    },
+    {
+      "id": "f85",
+      "category": "outcome_unit",
+      "statement": "Secondary outcome 4 is measured in mmol/L.",
+      "value": "mmol/L",
+      "quote": "Sensor glucose metric measured in mmol/L",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].description"
+    },
+    {
+      "id": "f86",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 4 is assessed over 26 weeks.",
+      "value": "26 weeks",
+      "quote": "over 26 weeks",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].timeFrame"
+    },
+    {
+      "id": "f87",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 5 is the coefficient of variation of sensor glucose.",
+      "value": null,
+      "quote": "Coefficient of variation of sensor glucose",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].measure"
+    },
+    {
+      "id": "f88",
+      "category": "outcome_unit",
+      "statement": "Secondary outcome 5 is expressed as a percentage.",
+      "value": "%",
+      "quote": "Sensor glucose metric measured as a %",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].description"
+    },
+    {
+      "id": "f89",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 5 is assessed over 26 weeks.",
+      "value": "26 weeks",
+      "quote": "over 26 weeks",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].timeFrame"
+    },
+    {
+      "id": "f90",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 6 is the proportion of time with glucose below 3.5 mmol/L.",
+      "value": "<3.5 mmol/L",
+      "quote": "Proportion of time spent below target glucose (<3.5mmol/L)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].measure"
+    },
+    {
+      "id": "f91",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 6 is assessed over 26 weeks.",
+      "value": "26 weeks",
+      "quote": "over 26 weeks",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].timeFrame"
+    },
+    {
+      "id": "f92",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 7 is the proportion of time with glucose below 3.0 mmol/L.",
+      "value": "<3.0 mmol/L",
+      "quote": "Proportion of time spent below target glucose (<3.0mmol/L)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[7].measure"
+    },
+    {
+      "id": "f93",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 7 is assessed over 26 weeks.",
+      "value": "26 weeks",
+      "quote": "over 26 weeks",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[7].timeFrame"
+    },
+    {
+      "id": "f94",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 8 is the proportion of time with glucose above 13.9 mmol/L.",
+      "value": ">13.9 mmol/L",
+      "quote": "Proportion of time spent above target glucose (>13.9mmol/l)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[8].measure"
+    },
+    {
+      "id": "f95",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 8 is assessed over 26 weeks.",
+      "value": "26 weeks",
+      "quote": "over 26 weeks",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[8].timeFrame"
+    },
+    {
+      "id": "f96",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 9 is the proportion of time with glucose above 16.7 mmol/L.",
+      "value": ">16.7 mmol/L",
+      "quote": "Proportion of time spent above target glucose (>16.7mmol/l)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[9].measure"
+    },
+    {
+      "id": "f97",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 9 is assessed over 26 weeks.",
+      "value": "26 weeks",
+      "quote": "over 26 weeks",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[9].timeFrame"
+    },
+    {
+      "id": "f98",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 10 is the proportion of time with glucose above 20.0 mmol/L.",
+      "value": ">20.0 mmol/L",
+      "quote": "Proportion of time spent above target glucose (>20.0mmol/l)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[10].measure"
+    },
+    {
+      "id": "f99",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 10 is assessed over 26 weeks.",
+      "value": "26 weeks",
+      "quote": "over 26 weeks",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[10].timeFrame"
+    },
+    {
+      "id": "f100",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 11 is the percentage of participants with HbA1c below 7.0% [53 mmol/mol].",
+      "value": "<7.0%",
+      "quote": "Proportion of participants with HbA1c <7.0% [53mmol/mol] (%)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[11].measure"
+    },
+    {
+      "id": "f101",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 11 is assessed at 26 weeks.",
+      "value": "26 weeks",
+      "quote": "at 26 weeks",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[11].timeFrame"
+    },
+    {
+      "id": "f102",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 12 is the percentage of participants with HbA1c below 7.5% [58 mmol/mol].",
+      "value": "<7.5%",
+      "quote": "Proportion of participants with HbA1c <7.5% [58mmol/mol] (%)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[12].measure"
+    },
+    {
+      "id": "f103",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 12 is assessed at 26 weeks.",
+      "value": "26 weeks",
+      "quote": "at 26 weeks",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[12].timeFrame"
+    },
+    {
+      "id": "f104",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 13 is total daily insulin dose.",
+      "value": null,
+      "quote": "Total daily insulin dose",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[13].measure"
+    },
+    {
+      "id": "f105",
+      "category": "outcome_unit",
+      "statement": "Total daily insulin dose is measured in units/day.",
+      "value": "units/day",
+      "quote": "Measured in units/day",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[13].description"
+    },
+    {
+      "id": "f106",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 13 is assessed over 26 weeks.",
+      "value": "26 weeks",
+      "quote": "over 26 weeks",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[13].timeFrame"
+    },
+    {
+      "id": "f107",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 14 is body weight.",
+      "value": null,
+      "quote": "Body weight",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[14].measure"
+    },
+    {
+      "id": "f108",
+      "category": "outcome_unit",
+      "statement": "Body weight is measured in kilograms.",
+      "value": "kg",
+      "quote": "Measured in kilograms",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[14].description"
+    },
+    {
+      "id": "f109",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 14 is assessed at 26 weeks.",
+      "value": "26 weeks",
+      "quote": "at 26 weeks",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[14].timeFrame"
+    },
+    {
+      "id": "f110",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 15 is waist hip ratio.",
+      "value": null,
+      "quote": "Waist hip ratio",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[15].measure"
+    },
+    {
+      "id": "f111",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 15 has a 26-week timeframe.",
+      "value": "26 weeks",
+      "quote": "26 weeks",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[15].timeFrame"
+    },
+    {
+      "id": "f112",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 16 is body mass index.",
+      "value": null,
+      "quote": "Body Mass Index (BMI)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[16].measure"
+    },
+    {
+      "id": "f113",
+      "category": "outcome_unit",
+      "statement": "Body mass index is measured in kg/m2.",
+      "value": "kg/m2",
+      "quote": "Measured in kg/m2",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[16].description"
+    },
+    {
+      "id": "f114",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 16 has a 26-week timeframe.",
+      "value": "26 weeks",
+      "quote": "26 weeks",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[16].timeFrame"
+    },
+    {
+      "id": "f115",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 17 is blood pressure in mmHg.",
+      "value": "mmHg",
+      "quote": "Blood Pressure (mmHg)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[17].measure"
+    },
+    {
+      "id": "f116",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 17 has a 26-week timeframe.",
+      "value": "26 weeks",
+      "quote": "26 weeks",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[17].timeFrame"
+    },
+    {
+      "id": "f117",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 18 is fasted lipid profile.",
+      "value": null,
+      "quote": "Fasted lipid profile",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[18].measure"
+    },
+    {
+      "id": "f118",
+      "category": "outcome_unit",
+      "statement": "Fasted lipid profile is measured in mmol/L.",
+      "value": "mmol/L",
+      "quote": "Measured in mmol/L",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[18].description"
+    },
+    {
+      "id": "f119",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 18 has a 26-week timeframe.",
+      "value": "26 weeks",
+      "quote": "26 weeks",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[18].timeFrame"
+    },
+    {
+      "id": "f120",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 19 measures renal function through serum creatinine.",
+      "value": null,
+      "quote": "Renal function as measured by serum creatinine",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[19].description"
+    },
+    {
+      "id": "f121",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 19 has a 26-week timeframe.",
+      "value": "26 weeks",
+      "quote": "26 weeks",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[19].timeFrame"
+    },
+    {
+      "id": "f122",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 20 measures renal function through estimated glomerular filtration rate.",
+      "value": null,
+      "quote": "Renal function as measured by estimated Glomerular Filtration Rate",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[20].description"
+    },
+    {
+      "id": "f123",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 20 has a 26-week timeframe.",
+      "value": "26 weeks",
+      "quote": "26 weeks",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[20].timeFrame"
+    },
+    {
+      "id": "f124",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 21 measures renal function through urinary albumin creatinine ratio.",
+      "value": null,
+      "quote": "Renal function as measured by urinary albumin creatinine ratio",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[21].description"
+    },
+    {
+      "id": "f125",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 21 has a 26-week timeframe.",
+      "value": "26 weeks",
+      "quote": "26 weeks",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[21].timeFrame"
+    },
+    {
+      "id": "f126",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 22 measures liver function through the FIB4 index.",
+      "value": null,
+      "quote": "Liver function as measured by FIB4 index",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[22].description"
+    },
+    {
+      "id": "f127",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 22 has a 26-week timeframe.",
+      "value": "26 weeks",
+      "quote": "26 weeks",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[22].timeFrame"
+    },
+    {
+      "id": "f128",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 23 measures liver function through alanine transaminase.",
+      "value": null,
+      "quote": "Liver function as measured by alanine transaminase (ALT)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[23].description"
+    },
+    {
+      "id": "f129",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 23 has a 26-week timeframe.",
+      "value": "26 weeks",
+      "quote": "26 weeks",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[23].timeFrame"
+    },
+    {
+      "id": "f130",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 24 measures liver function through aspartate transaminase.",
+      "value": null,
+      "quote": "Liver function as measured by aspartate transaminase (AST)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[24].description"
+    },
+    {
+      "id": "f131",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 24 has a 26-week timeframe.",
+      "value": "26 weeks",
+      "quote": "26 weeks",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[24].timeFrame"
+    },
+    {
+      "id": "f132",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 25 measures liver function through alkaline phosphatase.",
+      "value": null,
+      "quote": "Liver function as measured by alkaline phosphatase (ALP)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[25].description"
+    },
+    {
+      "id": "f133",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 25 has a 26-week timeframe.",
+      "value": "26 weeks",
+      "quote": "26 weeks",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[25].timeFrame"
+    },
+    {
+      "id": "f134",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 26 measures liver function through gamma-glutamyl transferase.",
+      "value": null,
+      "quote": "Liver function as measured by gamma-glutamyl transferase (yGT)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[26].description"
+    },
+    {
+      "id": "f135",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 26 has a 26-week timeframe.",
+      "value": "26 weeks",
+      "quote": "26 weeks",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[26].timeFrame"
+    },
+    {
+      "id": "f136",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 27 measures liver function through serum bilirubin.",
+      "value": null,
+      "quote": "Liver function as measured by serum bilirubin",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[27].description"
+    },
+    {
+      "id": "f137",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 27 has a 26-week timeframe.",
+      "value": "26 weeks",
+      "quote": "26 weeks",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[27].timeFrame"
+    },
+    {
+      "id": "f138",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 28 measures liver function through albumin.",
+      "value": null,
+      "quote": "Liver function as measured by albumin",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[28].description"
+    },
+    {
+      "id": "f139",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 28 has a 26-week timeframe.",
+      "value": "26 weeks",
+      "quote": "26 weeks",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[28].timeFrame"
+    },
+    {
+      "id": "f140",
+      "category": "planned_safety_outcome",
+      "statement": "Secondary outcome 29 is the number of severe hypoglycaemia events.",
+      "value": null,
+      "quote": "Number of severe hypoglycaemia events",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[29].measure"
+    },
+    {
+      "id": "f141",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 29 has a 26-week timeframe.",
+      "value": "26 weeks",
+      "quote": "26 weeks",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[29].timeFrame"
+    },
+    {
+      "id": "f142",
+      "category": "planned_safety_outcome",
+      "statement": "Secondary outcome 30 is the number of participants with any severe hypoglycaemia event.",
+      "value": null,
+      "quote": "Number of participants with any severe hypoglycaemia event",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[30].measure"
+    },
+    {
+      "id": "f143",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 30 has a 26-week timeframe.",
+      "value": "26 weeks",
+      "quote": "26 weeks",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[30].timeFrame"
+    },
+    {
+      "id": "f144",
+      "category": "planned_safety_outcome",
+      "statement": "Secondary outcome 31 is the number of diabetic ketoacidosis events.",
+      "value": null,
+      "quote": "Number of diabetic ketoacidosis events",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[31].measure"
+    },
+    {
+      "id": "f145",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 31 has a 26-week timeframe.",
+      "value": "26 weeks",
+      "quote": "26 weeks",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[31].timeFrame"
+    },
+    {
+      "id": "f146",
+      "category": "planned_safety_outcome",
+      "statement": "Secondary outcome 32 is the number of participants with any diabetic ketoacidosis event.",
+      "value": null,
+      "quote": "Number of participants with any diabetic ketoacidosis event",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[32].measure"
+    },
+    {
+      "id": "f147",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 32 has a 26-week timeframe.",
+      "value": "26 weeks",
+      "quote": "26 weeks",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[32].timeFrame"
+    },
+    {
+      "id": "f148",
+      "category": "planned_safety_outcome",
+      "statement": "Secondary outcome 33 is the number of adverse events per participant.",
+      "value": null,
+      "quote": "Number of adverse events per participant",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[33].measure"
+    },
+    {
+      "id": "f149",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 33 has a 26-week timeframe.",
+      "value": "26 weeks",
+      "quote": "26 weeks",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[33].timeFrame"
+    },
+    {
+      "id": "f150",
+      "category": "planned_safety_outcome",
+      "statement": "Secondary outcome 34 is the number of serious adverse events per participant.",
+      "value": null,
+      "quote": "Number of serious adverse events per participant",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[34].measure"
+    },
+    {
+      "id": "f151",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 34 has a 26-week timeframe.",
+      "value": "26 weeks",
+      "quote": "26 weeks",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[34].timeFrame"
+    },
+    {
+      "id": "f152",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 35 is the proportion of CGM use, expressed as a percentage.",
+      "value": "%",
+      "quote": "Proportion of CGM use (%)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[35].measure"
+    },
+    {
+      "id": "f153",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 35 has a 26-week timeframe.",
+      "value": "26 weeks",
+      "quote": "26 weeks",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[35].timeFrame"
+    },
+    {
+      "id": "f154",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 36 is the proportion of closed-loop use, expressed as a percentage.",
+      "value": "%",
+      "quote": "Proportion of closed-loop use (%)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[36].measure"
+    },
+    {
+      "id": "f155",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 36 has a 26-week timeframe.",
+      "value": "26 weeks",
+      "quote": "26 weeks",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[36].timeFrame"
+    },
+    {
+      "id": "f156",
+      "category": "inclusion",
+      "statement": "Participants must be at least 18 years old.",
+      "value": "18 years",
+      "quote": "* Aged 18 years and older",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f157",
+      "category": "inclusion",
+      "statement": "Type 2 diabetes must have been diagnosed for at least 12 months.",
+      "value": "12 months",
+      "quote": "* Type 2 diabetes diagnosed for at least 12 months",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f158",
+      "category": "inclusion",
+      "statement": "Participants must have been established on an SGLT2 inhibitor and/or GLP-1 receptor agonist for at least 3 months, or previously offered these therapies.",
+      "value": "3 months",
+      "quote": "* Established on an SGLT2 inhibitor and/or GLP-1 receptor agonist for at least 3 months, or have been offered these therapies previously.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f159",
+      "category": "inclusion",
+      "statement": "Insulin treatment must have lasted at least 6 months.",
+      "value": "6 months",
+      "quote": "* Treatment with insulin therapy for at least 6 months",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f160",
+      "category": "inclusion",
+      "statement": "HbA1c must be ≤15% (140 mmol/mol), based on local laboratory analysis or equivalent.",
+      "value": "≤15%",
+      "quote": "* HbA1c ≤ 15% (140 mmol/mol) analysis from local laboratory or equivalent",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f161",
+      "category": "inclusion",
+      "statement": "Participants must be willing to wear study devices and follow study instructions.",
+      "value": null,
+      "quote": "* Willing to wear study devices and follow study instructions",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f162",
+      "category": "inclusion",
+      "statement": "Participants must have capacity to consent.",
+      "value": null,
+      "quote": "* Capacity to consent to participate in the study",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f163",
+      "category": "exclusion",
+      "statement": "Type 1 diabetes is an exclusion criterion.",
+      "value": null,
+      "quote": "* Type 1 diabetes",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f164",
+      "category": "exclusion",
+      "statement": "Current insulin pump use is an exclusion criterion.",
+      "value": null,
+      "quote": "* Current use of insulin pump",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f165",
+      "category": "exclusion",
+      "statement": "Current use of any closed-loop system is an exclusion criterion.",
+      "value": null,
+      "quote": "* Current use of any closed-loop system",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f166",
+      "category": "exclusion",
+      "statement": "Physical or psychological disease or medication likely to interfere with study conduct or interpretation, as judged by the study clinician, excludes participation.",
+      "value": null,
+      "quote": "* Any physical/psychological disease or medication(s) likely to interfere with the conduct of the study and interpretation of the study results, as judged by study clinician",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f167",
+      "category": "exclusion",
+      "statement": "Known or suspected insulin allergy is an exclusion criterion.",
+      "value": null,
+      "quote": "* Known or suspected allergy against insulin",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f168",
+      "category": "exclusion",
+      "statement": "Medically documented adhesive allergy is an exclusion criterion.",
+      "value": null,
+      "quote": "* Medically documented allergy towards the adhesive",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f169",
+      "category": "exclusion",
+      "statement": "Pregnancy, planned pregnancy or breast feeding excludes participation.",
+      "value": null,
+      "quote": "* Pregnancy, planned pregnancy, or breast feeding",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f170",
+      "category": "exclusion",
+      "statement": "Severe visual impairment is an exclusion criterion.",
+      "value": null,
+      "quote": "* Severe visual impairment",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f171",
+      "category": "exclusion",
+      "statement": "Severe hearing impairment is an exclusion criterion.",
+      "value": null,
+      "quote": "* Severe hearing impairment",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f172",
+      "category": "exclusion",
+      "statement": "Medically documented allergy to plaster adhesive is an exclusion criterion.",
+      "value": null,
+      "quote": "* Medically documented allergy towards the adhesive (glue) of plasters",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f173",
+      "category": "exclusion",
+      "statement": "Serious skin diseases at potential glucose-sensor placement sites exclude participation.",
+      "value": null,
+      "quote": "* Serious skin diseases located at places of the body, which potentially are possible to be used for localisation of the glucose sensor",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f174",
+      "category": "exclusion",
+      "statement": "Illicit drug abuse is an exclusion criterion.",
+      "value": null,
+      "quote": "* Illicit drugs abuse",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f175",
+      "category": "exclusion",
+      "statement": "Prescription drug abuse is an exclusion criterion.",
+      "value": null,
+      "quote": "* Prescription drugs abuse",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f176",
+      "category": "exclusion",
+      "statement": "Alcohol abuse is an exclusion criterion.",
+      "value": null,
+      "quote": "* Alcohol abuse",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f177",
+      "category": "population",
+      "statement": "All sexes are eligible.",
+      "value": "ALL",
+      "quote": "ALL",
+      "source_path": "protocolSection.eligibilityModule.sex"
+    },
+    {
+      "id": "f178",
+      "category": "location",
+      "statement": "Location 0 facility: University of Melbourne.",
+      "value": null,
+      "quote": "University of Melbourne",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+    },
+    {
+      "id": "f179",
+      "category": "site_recruitment_status",
+      "statement": "Location 0 is not yet recruiting.",
+      "value": "NOT_YET_RECRUITING",
+      "quote": "NOT_YET_RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
+    },
+    {
+      "id": "f180",
+      "category": "location",
+      "statement": "Location 0 city: Melbourne.",
+      "value": "Melbourne",
+      "quote": "Melbourne",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+    },
+    {
+      "id": "f181",
+      "category": "location",
+      "statement": "Location 0 country: Australia.",
+      "value": "Australia",
+      "quote": "Australia",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+    },
+    {
+      "id": "f182",
+      "category": "location",
+      "statement": "Location 1 facility: Medical University of Graz.",
+      "value": null,
+      "quote": "Medical University of Graz",
+      "source_path": "protocolSection.contactsLocationsModule.locations[1].facility"
+    },
+    {
+      "id": "f183",
+      "category": "site_recruitment_status",
+      "statement": "Location 1 is not yet recruiting.",
+      "value": "NOT_YET_RECRUITING",
+      "quote": "NOT_YET_RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[1].status"
+    },
+    {
+      "id": "f184",
+      "category": "location",
+      "statement": "Location 1 city: Graz.",
+      "value": "Graz",
+      "quote": "Graz",
+      "source_path": "protocolSection.contactsLocationsModule.locations[1].city"
+    },
+    {
+      "id": "f185",
+      "category": "location",
+      "statement": "Location 1 country: Austria.",
+      "value": "Austria",
+      "quote": "Austria",
+      "source_path": "protocolSection.contactsLocationsModule.locations[1].country"
+    },
+    {
+      "id": "f186",
+      "category": "location",
+      "statement": "Location 2 facility: Diabetes Centre, Institute of Clinical and Experimental Medicine.",
+      "value": null,
+      "quote": "Diabetes Centre, Institute of Clinical and Experimental Medicine",
+      "source_path": "protocolSection.contactsLocationsModule.locations[2].facility"
+    },
+    {
+      "id": "f187",
+      "category": "site_recruitment_status",
+      "statement": "Location 2 is not yet recruiting.",
+      "value": "NOT_YET_RECRUITING",
+      "quote": "NOT_YET_RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[2].status"
+    },
+    {
+      "id": "f188",
+      "category": "location",
+      "statement": "Location 2 city: Prague.",
+      "value": "Prague",
+      "quote": "Prague",
+      "source_path": "protocolSection.contactsLocationsModule.locations[2].city"
+    },
+    {
+      "id": "f189",
+      "category": "location",
+      "statement": "Location 2 country: Czechia.",
+      "value": "Czechia",
+      "quote": "Czechia",
+      "source_path": "protocolSection.contactsLocationsModule.locations[2].country"
+    },
+    {
+      "id": "f190",
+      "category": "location",
+      "statement": "Location 3 facility: CHU de Toulouse.",
+      "value": null,
+      "quote": "CHU de Toulouse",
+      "source_path": "protocolSection.contactsLocationsModule.locations[3].facility"
+    },
+    {
+      "id": "f191",
+      "category": "site_recruitment_status",
+      "statement": "Location 3 is not yet recruiting.",
+      "value": "NOT_YET_RECRUITING",
+      "quote": "NOT_YET_RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[3].status"
+    },
+    {
+      "id": "f192",
+      "category": "location",
+      "statement": "Location 3 city: Toulouse.",
+      "value": "Toulouse",
+      "quote": "Toulouse",
+      "source_path": "protocolSection.contactsLocationsModule.locations[3].city"
+    },
+    {
+      "id": "f193",
+      "category": "location",
+      "statement": "Location 3 country: France.",
+      "value": "France",
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[3].country"
+    },
+    {
+      "id": "f194",
+      "category": "location",
+      "statement": "Location 4 facility: Bern University Hospital.",
+      "value": null,
+      "quote": "Bern University Hospital",
+      "source_path": "protocolSection.contactsLocationsModule.locations[4].facility"
+    },
+    {
+      "id": "f195",
+      "category": "site_recruitment_status",
+      "statement": "Location 4 is not yet recruiting.",
+      "value": "NOT_YET_RECRUITING",
+      "quote": "NOT_YET_RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[4].status"
+    },
+    {
+      "id": "f196",
+      "category": "location",
+      "statement": "Location 4 city: Bern.",
+      "value": "Bern",
+      "quote": "Bern",
+      "source_path": "protocolSection.contactsLocationsModule.locations[4].city"
+    },
+    {
+      "id": "f197",
+      "category": "location",
+      "statement": "Location 4 country: Switzerland.",
+      "value": "Switzerland",
+      "quote": "Switzerland",
+      "source_path": "protocolSection.contactsLocationsModule.locations[4].country"
+    },
+    {
+      "id": "f198",
+      "category": "location",
+      "statement": "Location 5 facility: Addenbrooke's Hospital, Cambridge University Hospitals NHS Foundation Trust.",
+      "value": null,
+      "quote": "Addenbrooke's Hospital, Cambridge University Hospitals NHS Foundation Trust",
+      "source_path": "protocolSection.contactsLocationsModule.locations[5].facility"
+    },
+    {
+      "id": "f199",
+      "category": "site_recruitment_status",
+      "statement": "Location 5 is recruiting.",
+      "value": "RECRUITING",
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[5].status"
+    },
+    {
+      "id": "f200",
+      "category": "location",
+      "statement": "Location 5 city: Cambridge.",
+      "value": "Cambridge",
+      "quote": "Cambridge",
+      "source_path": "protocolSection.contactsLocationsModule.locations[5].city"
+    },
+    {
+      "id": "f201",
+      "category": "location",
+      "statement": "Location 5 country: United Kingdom.",
+      "value": "United Kingdom",
+      "quote": "United Kingdom",
+      "source_path": "protocolSection.contactsLocationsModule.locations[5].country"
+    },
+    {
+      "id": "f202",
+      "category": "location",
+      "statement": "Location 6 facility: Royal Derby Hospital.",
+      "value": null,
+      "quote": "Royal Derby Hospital",
+      "source_path": "protocolSection.contactsLocationsModule.locations[6].facility"
+    },
+    {
+      "id": "f203",
+      "category": "site_recruitment_status",
+      "statement": "Location 6 is not yet recruiting.",
+      "value": "NOT_YET_RECRUITING",
+      "quote": "NOT_YET_RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[6].status"
+    },
+    {
+      "id": "f204",
+      "category": "location",
+      "statement": "Location 6 city: Derby.",
+      "value": "Derby",
+      "quote": "Derby",
+      "source_path": "protocolSection.contactsLocationsModule.locations[6].city"
+    },
+    {
+      "id": "f205",
+      "category": "location",
+      "statement": "Location 6 country: United Kingdom.",
+      "value": "United Kingdom",
+      "quote": "United Kingdom",
+      "source_path": "protocolSection.contactsLocationsModule.locations[6].country"
+    },
+    {
+      "id": "f206",
+      "category": "location",
+      "statement": "Location 7 facility: Leicester Diabetes Centre.",
+      "value": null,
+      "quote": "Leicester Diabetes Centre",
+      "source_path": "protocolSection.contactsLocationsModule.locations[7].facility"
+    },
+    {
+      "id": "f207",
+      "category": "site_recruitment_status",
+      "statement": "Location 7 is recruiting.",
+      "value": "RECRUITING",
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[7].status"
+    },
+    {
+      "id": "f208",
+      "category": "location",
+      "statement": "Location 7 city: Leicester.",
+      "value": "Leicester",
+      "quote": "Leicester",
+      "source_path": "protocolSection.contactsLocationsModule.locations[7].city"
+    },
+    {
+      "id": "f209",
+      "category": "location",
+      "statement": "Location 7 country: United Kingdom.",
+      "value": "United Kingdom",
+      "quote": "United Kingdom",
+      "source_path": "protocolSection.contactsLocationsModule.locations[7].country"
+    },
+    {
+      "id": "f210",
+      "category": "location",
+      "statement": "Location 8 facility: Guy's and St Thomas' NHS Foundation Trust.",
+      "value": null,
+      "quote": "Guy's and St Thomas' NHS Foundation Trust",
+      "source_path": "protocolSection.contactsLocationsModule.locations[8].facility"
+    },
+    {
+      "id": "f211",
+      "category": "site_recruitment_status",
+      "statement": "Location 8 is recruiting.",
+      "value": "RECRUITING",
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[8].status"
+    },
+    {
+      "id": "f212",
+      "category": "location",
+      "statement": "Location 8 city: London.",
+      "value": "London",
+      "quote": "London",
+      "source_path": "protocolSection.contactsLocationsModule.locations[8].city"
+    },
+    {
+      "id": "f213",
+      "category": "location",
+      "statement": "Location 8 country: United Kingdom.",
+      "value": "United Kingdom",
+      "quote": "United Kingdom",
+      "source_path": "protocolSection.contactsLocationsModule.locations[8].country"
+    },
+    {
+      "id": "f214",
+      "category": "location",
+      "statement": "Location 9 facility: King's College Hospital, King's College NHS Foundation Trust.",
+      "value": null,
+      "quote": "King's College Hospital, King's College NHS Foundation Trust",
+      "source_path": "protocolSection.contactsLocationsModule.locations[9].facility"
+    },
+    {
+      "id": "f215",
+      "category": "site_recruitment_status",
+      "statement": "Location 9 is recruiting.",
+      "value": "RECRUITING",
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[9].status"
+    },
+    {
+      "id": "f216",
+      "category": "location",
+      "statement": "Location 9 city: London.",
+      "value": "London",
+      "quote": "London",
+      "source_path": "protocolSection.contactsLocationsModule.locations[9].city"
+    },
+    {
+      "id": "f217",
+      "category": "location",
+      "statement": "Location 9 country: United Kingdom.",
+      "value": "United Kingdom",
+      "quote": "United Kingdom",
+      "source_path": "protocolSection.contactsLocationsModule.locations[9].country"
+    },
+    {
+      "id": "f218",
+      "category": "location",
+      "statement": "Location 10 facility: Manchester Royal Infirmary, Central Manchester University Hospitals NHS Foundation Trust.",
+      "value": null,
+      "quote": "Manchester Royal Infirmary, Central Manchester University Hospitals NHS Foundation Trust",
+      "source_path": "protocolSection.contactsLocationsModule.locations[10].facility"
+    },
+    {
+      "id": "f219",
+      "category": "site_recruitment_status",
+      "statement": "Location 10 is not yet recruiting.",
+      "value": "NOT_YET_RECRUITING",
+      "quote": "NOT_YET_RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[10].status"
+    },
+    {
+      "id": "f220",
+      "category": "location",
+      "statement": "Location 10 city: Manchester.",
+      "value": "Manchester",
+      "quote": "Manchester",
+      "source_path": "protocolSection.contactsLocationsModule.locations[10].city"
+    },
+    {
+      "id": "f221",
+      "category": "location",
+      "statement": "Location 10 country: United Kingdom.",
+      "value": "United Kingdom",
+      "quote": "United Kingdom",
+      "source_path": "protocolSection.contactsLocationsModule.locations[10].country"
+    },
+    {
+      "id": "f222",
+      "category": "location",
+      "statement": "Location 11 facility: Norfolk and Norwich University Hospital.",
+      "value": null,
+      "quote": "Norfolk and Norwich University Hospital",
+      "source_path": "protocolSection.contactsLocationsModule.locations[11].facility"
+    },
+    {
+      "id": "f223",
+      "category": "site_recruitment_status",
+      "statement": "Location 11 is recruiting.",
+      "value": "RECRUITING",
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[11].status"
+    },
+    {
+      "id": "f224",
+      "category": "location",
+      "statement": "Location 11 city: Norwich.",
+      "value": "Norwich",
+      "quote": "Norwich",
+      "source_path": "protocolSection.contactsLocationsModule.locations[11].city"
+    },
+    {
+      "id": "f225",
+      "category": "location",
+      "statement": "Location 11 country: United Kingdom.",
+      "value": "United Kingdom",
+      "quote": "United Kingdom",
+      "source_path": "protocolSection.contactsLocationsModule.locations[11].country"
+    }
+  ],
+  "rejected_facts": []
+}

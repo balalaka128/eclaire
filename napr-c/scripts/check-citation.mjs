@@ -12,10 +12,10 @@ for(const name of ['webkit','chromium']){
  await page.goto('http://127.0.0.1:4331',{waitUntil:'networkidle'});
  await page.locator('.card-open[data-value="NCT05651919"]').tap();await page.waitForTimeout(700);
  await page.locator('#tile-test>summary').tap();await page.waitForTimeout(400);
- await page.locator('#tile-test .cite-button').first().tap();await page.waitForTimeout(150);
+ await page.locator('#tile-test .verified-phrase[data-cite]').first().tap();await page.waitForTimeout(150);
  const dialog=page.locator('dialog'),close=page.locator('.dialog-close');
  assert.equal(await dialog.evaluate(e=>getComputedStyle(e).opacity),'1');
- assert.equal(await page.locator('.source-label').first().textContent(),'Titre officiel');
+ assert.equal(await page.locator('.source-label').first().textContent(),'Résumé');
  assert.ok(!/protocolSection|identificationModule|source_path/.test(await dialog.innerText()));
  assert.equal(await close.evaluate(e=>e===document.activeElement),true,'Accessible focus remains inside the dialog');
  assert.equal(await close.evaluate(e=>getComputedStyle(e).outlineStyle),'none','No ring after touch');

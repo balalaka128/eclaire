@@ -1,33 +1,15 @@
 {
   "title": {
-    "text": "Metformine et acidose lactique sévère : quelle survie en réanimation ?",
-    "fact_ids": [
-      "f13"
-    ],
-    "kind": "fact",
-    "audience": null,
-    "status": "validated",
-    "reasons": [],
-    "display_text": "Metformine et acidose lactique sévère : quelle survie en réanimation ?",
-    "original": [
-      {
-        "fact_id": "f13",
-        "quote": "This study aims to investigate the impact of prior metformin treatment on ICU survival in patients admitted to the ICU with severe lactic acidosis.",
-        "source_path": "protocolSection.descriptionModule.briefSummary"
-      }
-    ]
-  },
-  "summary": {
-    "text": "Cette étude examine la survie en réanimation de patients ayant présenté une acidose lactique sévère, selon leur traitement antérieur par metformine.",
+    "text": "Metformine avant la réanimation : quel lien avec la survie ?",
     "fact_ids": [
       "f1",
-      "f13"
+      "f10"
     ],
     "kind": "fact",
     "audience": null,
     "status": "validated",
     "reasons": [],
-    "display_text": "Cette étude examine la survie en réanimation de patients ayant présenté une acidose lactique sévère, selon leur traitement antérieur par metformine.",
+    "display_text": "Metformine avant la réanimation : quel lien avec la survie ?",
     "original": [
       {
         "fact_id": "f1",
@@ -35,133 +17,241 @@
         "source_path": "protocolSection.identificationModule.officialTitle"
       },
       {
-        "fact_id": "f13",
+        "fact_id": "f10",
+        "quote": "This study aims to investigate the impact of prior metformin treatment on ICU survival in patients admitted to the ICU with severe lactic acidosis.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      }
+    ]
+  },
+  "summary": {
+    "text": "L'étude MALA compare la survie en réanimation selon une prise antérieure de metformine.",
+    "fact_ids": [
+      "f1",
+      "f2",
+      "f10"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "L'étude MALA compare la survie en réanimation selon une prise antérieure de metformine.",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "Prognosis of Lactic Acidosis Upon Admission to Intensive Care According to the Existence of Prior Treatment With Metformin",
+        "source_path": "protocolSection.identificationModule.officialTitle"
+      },
+      {
+        "fact_id": "f2",
+        "quote": "MALA",
+        "source_path": "protocolSection.identificationModule.acronym"
+      },
+      {
+        "fact_id": "f10",
         "quote": "This study aims to investigate the impact of prior metformin treatment on ICU survival in patients admitted to the ICU with severe lactic acidosis.",
         "source_path": "protocolSection.descriptionModule.briefSummary"
       }
     ]
   },
   "correction_attempted": true,
-  "corrected_sentences": 3,
-  "initially_flagged_sentences": 3,
+  "corrected_sentences": 1,
+  "initially_flagged_sentences": 4,
   "correction_error": null,
-  "status": "validated",
+  "status": "partially_validated",
   "sections": [
     {
       "heading": "Explique-moi ce projet",
       "simple": [
         {
-          "text": "L’étude cherche à comprendre le lien entre un traitement antérieur par metformine et la survie en réanimation.",
+          "text": "À l'arrivée en réanimation, beaucoup de malades ont des reins qui fonctionnent mal soudainement.",
           "fact_ids": [
-            "f13"
+            "f8"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "L’étude cherche à comprendre le lien entre un traitement antérieur par metformine et la survie en réanimation.",
+          "display_text": "À l'arrivée en réanimation, beaucoup de malades ont des reins qui fonctionnent mal soudainement.",
           "original": [
             {
-              "fact_id": "f13",
-              "quote": "This study aims to investigate the impact of prior metformin treatment on ICU survival in patients admitted to the ICU with severe lactic acidosis.",
+              "fact_id": "f8",
+              "quote": "Acute renal failure, which is also frequently observed upon admission to the ICU, increases the risk of metformin overdose.",
               "source_path": "protocolSection.descriptionModule.briefSummary"
             }
           ]
         },
         {
-          "text": "Elle concerne des patients admis pour une acidose lactique sévère.",
+          "text": "La metformine, un médicament du diabète, peut alors s'accumuler en trop grande quantité dans le corps.",
           "fact_ids": [
-            "f13"
+            "f8",
+            "f11"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Elle concerne des patients admis pour une acidose lactique sévère.",
+          "display_text": "La metformine, un médicament du diabète, peut alors s'accumuler en trop grande quantité dans le corps.",
           "original": [
             {
-              "fact_id": "f13",
-              "quote": "This study aims to investigate the impact of prior metformin treatment on ICU survival in patients admitted to the ICU with severe lactic acidosis.",
+              "fact_id": "f8",
+              "quote": "Acute renal failure, which is also frequently observed upon admission to the ICU, increases the risk of metformin overdose.",
               "source_path": "protocolSection.descriptionModule.briefSummary"
-            }
-          ]
-        },
-        {
-          "text": "Elle porte sur des hospitalisations passées.",
-          "fact_ids": [
-            "f17",
-            "f21"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Elle porte sur des hospitalisations passées.",
-          "original": [
-            {
-              "fact_id": "f17",
-              "quote": "RETROSPECTIVE",
-              "source_path": "protocolSection.designModule.designInfo.timePerspective"
             },
             {
-              "fact_id": "f21",
-              "quote": "* Admitted to the intensive care unit of Hautepierre Hospital - Strasbourg University Hospital between January 1, 2014, and December 31, 2023",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+              "fact_id": "f11",
+              "quote": "Type 2 Diabetes",
+              "source_path": "protocolSection.conditionsModule.conditions[0]"
+            }
+          ]
+        },
+        {
+          "text": "Ce surdosage peut rendre le sang trop acide, parfois gravement, mais son effet sur la survie reste discuté.",
+          "fact_ids": [
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ce surdosage peut rendre le sang trop acide, parfois gravement, mais son effet sur la survie reste discuté.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "In cases of overdose, metformin acts on several metabolic pathways that can lead to or even accelerate metabolic acidosis, sometimes severe. However, the impact on prognosis is controversial.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "L'étude MALA concerne des patients admis avec une acidose lactique sévère, c'est-à-dire trop d'acide lactique dans le sang.",
+          "fact_ids": [
+            "f1",
+            "f2",
+            "f10"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude MALA concerne des patients admis avec une acidose lactique sévère, c'est-à-dire trop d'acide lactique dans le sang.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Prognosis of Lactic Acidosis Upon Admission to Intensive Care According to the Existence of Prior Treatment With Metformin",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            },
+            {
+              "fact_id": "f2",
+              "quote": "MALA",
+              "source_path": "protocolSection.identificationModule.acronym"
+            },
+            {
+              "fact_id": "f10",
+              "quote": "This study aims to investigate the impact of prior metformin treatment on ICU survival in patients admitted to the ICU with severe lactic acidosis.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Elle cherche à savoir si une prise de metformine avant l'admission change leur survie en réanimation.",
+          "fact_ids": [
+            "f1",
+            "f10"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle cherche à savoir si une prise de metformine avant l'admission change leur survie en réanimation.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Prognosis of Lactic Acidosis Upon Admission to Intensive Care According to the Existence of Prior Treatment With Metformin",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            },
+            {
+              "fact_id": "f10",
+              "quote": "This study aims to investigate the impact of prior metformin treatment on ICU survival in patients admitted to the ICU with severe lactic acidosis.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
             }
           ]
         }
       ],
       "detailed": [
         {
-          "text": "L’étude vise à examiner le lien entre un traitement antérieur par metformine et la survie de patients admis en réanimation pour une acidose lactique sévère.",
+          "text": "L'étude MALA s'intéresse aux patients admis en réanimation avec une acidose lactique sévère.",
           "fact_ids": [
-            "f13"
+            "f1",
+            "f2",
+            "f10"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "L’étude vise à examiner le lien entre un traitement antérieur par metformine et la survie de patients admis en réanimation pour une acidose lactique sévère.",
+          "display_text": "L'étude MALA s'intéresse aux patients admis en réanimation avec une acidose lactique sévère.",
           "original": [
             {
-              "fact_id": "f13",
+              "fact_id": "f1",
+              "quote": "Prognosis of Lactic Acidosis Upon Admission to Intensive Care According to the Existence of Prior Treatment With Metformin",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            },
+            {
+              "fact_id": "f2",
+              "quote": "MALA",
+              "source_path": "protocolSection.identificationModule.acronym"
+            },
+            {
+              "fact_id": "f10",
               "quote": "This study aims to investigate the impact of prior metformin treatment on ICU survival in patients admitted to the ICU with severe lactic acidosis.",
               "source_path": "protocolSection.descriptionModule.briefSummary"
             }
           ]
         },
         {
-          "text": "Il s’agit d’une étude observationnelle portant sur des hospitalisations passées.",
+          "text": "L'insuffisance rénale aiguë, fréquente à l'admission en réanimation, augmente le risque de surdosage en metformine, un médicament utilisé dans le diabète de type 2.",
           "fact_ids": [
-            "f15",
-            "f17",
-            "f21"
+            "f8",
+            "f11"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Il s’agit d’une étude observationnelle portant sur des hospitalisations passées.",
+          "display_text": "L'insuffisance rénale aiguë, fréquente à l'admission en réanimation, augmente le risque de surdosage en metformine, un médicament utilisé dans le diabète de type 2.",
           "original": [
             {
-              "fact_id": "f15",
-              "quote": "OBSERVATIONAL",
-              "source_path": "protocolSection.designModule.studyType"
+              "fact_id": "f8",
+              "quote": "Acute renal failure, which is also frequently observed upon admission to the ICU, increases the risk of metformin overdose.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
             },
             {
-              "fact_id": "f17",
-              "quote": "RETROSPECTIVE",
-              "source_path": "protocolSection.designModule.designInfo.timePerspective"
-            },
-            {
-              "fact_id": "f21",
-              "quote": "* Admitted to the intensive care unit of Hautepierre Hospital - Strasbourg University Hospital between January 1, 2014, and December 31, 2023",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+              "fact_id": "f11",
+              "quote": "Type 2 Diabetes",
+              "source_path": "protocolSection.conditionsModule.conditions[0]"
             }
           ]
         },
         {
-          "text": "L’insuffisance rénale aiguë augmente le risque de surdosage en metformine.",
+          "text": "En cas de surdosage, la metformine peut entraîner une acidose métabolique parfois sévère, mais son impact sur le pronostic est discuté.",
+          "fact_ids": [
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "En cas de surdosage, la metformine peut entraîner une acidose métabolique parfois sévère, mais son impact sur le pronostic est discuté.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "In cases of overdose, metformin acts on several metabolic pathways that can lead to or even accelerate metabolic acidosis, sometimes severe. However, the impact on prognosis is controversial.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "L'objectif est d'étudier l'impact d'un traitement antérieur par metformine sur la survie en réanimation.",
           "fact_ids": [
             "f10"
           ],
@@ -169,632 +259,101 @@
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "L’insuffisance rénale aiguë augmente le risque de surdosage en metformine.",
+          "display_text": "L'objectif est d'étudier l'impact d'un traitement antérieur par metformine sur la survie en réanimation.",
           "original": [
             {
               "fact_id": "f10",
-              "quote": "Acute renal failure, which is also frequently observed upon admission to the ICU, increases the risk of metformin overdose.",
-              "source_path": "protocolSection.descriptionModule.briefSummary"
-            }
-          ]
-        },
-        {
-          "text": "En cas de surdosage, la metformine peut provoquer ou accélérer une acidose métabolique parfois sévère, mais son impact sur le pronostic reste discuté.",
-          "fact_ids": [
-            "f11"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "En cas de surdosage, la metformine peut provoquer ou accélérer une acidose métabolique parfois sévère, mais son impact sur le pronostic reste discuté.",
-          "original": [
-            {
-              "fact_id": "f11",
-              "quote": "In cases of overdose, metformin acts on several metabolic pathways that can lead to or even accelerate metabolic acidosis, sometimes severe. However, the impact on prognosis is controversial.",
-              "source_path": "protocolSection.descriptionModule.briefSummary"
-            }
-          ]
-        }
-      ],
-      "original": [
-        {
-          "fact_id": "f13",
-          "quote": "This study aims to investigate the impact of prior metformin treatment on ICU survival in patients admitted to the ICU with severe lactic acidosis.",
-          "source_path": "protocolSection.descriptionModule.briefSummary"
-        },
-        {
-          "fact_id": "f17",
-          "quote": "RETROSPECTIVE",
-          "source_path": "protocolSection.designModule.designInfo.timePerspective"
-        },
-        {
-          "fact_id": "f21",
-          "quote": "* Admitted to the intensive care unit of Hautepierre Hospital - Strasbourg University Hospital between January 1, 2014, and December 31, 2023",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f15",
-          "quote": "OBSERVATIONAL",
-          "source_path": "protocolSection.designModule.studyType"
-        },
-        {
-          "fact_id": "f10",
-          "quote": "Acute renal failure, which is also frequently observed upon admission to the ICU, increases the risk of metformin overdose.",
-          "source_path": "protocolSection.descriptionModule.briefSummary"
-        },
-        {
-          "fact_id": "f11",
-          "quote": "In cases of overdose, metformin acts on several metabolic pathways that can lead to or even accelerate metabolic acidosis, sometimes severe. However, the impact on prognosis is controversial.",
-          "source_path": "protocolSection.descriptionModule.briefSummary"
-        }
-      ]
-    },
-    {
-      "heading": "Pour qui est-ce fait ?",
-      "simple": [
-        {
-          "text": "L’étude concerne les adultes de 18 ans ou plus, de tous les sexes.",
-          "fact_ids": [
-            "f20",
-            "f26"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "L’étude concerne les adultes de 18 ans ou plus, de tous les sexes.",
-          "original": [
-            {
-              "fact_id": "f20",
-              "quote": "* Adult patient (≥18 years)",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            },
-            {
-              "fact_id": "f26",
-              "quote": "ALL",
-              "source_path": "protocolSection.eligibilityModule.sex"
-            }
-          ]
-        },
-        {
-          "text": "L’étude concerne des personnes admises en réanimation à l’hôpital de Hautepierre, au CHU de Strasbourg.",
-          "fact_ids": [
-            "f21"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "L’étude concerne des personnes admises en réanimation à l’hôpital de Hautepierre, au CHU de Strasbourg.",
-          "original": [
-            {
-              "fact_id": "f21",
-              "quote": "* Admitted to the intensive care unit of Hautepierre Hospital - Strasbourg University Hospital between January 1, 2014, and December 31, 2023",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            }
-          ]
-        },
-        {
-          "text": "Dans les 24 premières heures, ils doivent avoir présenté une acidose lactique avec un pH inférieur à 7,35 et un lactate ≥5 mmol/L.",
-          "fact_ids": [
-            "f22"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Dans les 24 premières heures, ils doivent avoir présenté une acidose lactique avec un pH inférieur à 7,35 et un lactate ≥5 mmol/L.",
-          "original": [
-            {
-              "fact_id": "f22",
-              "quote": "* Having experienced lactic acidosis (pH \\<7.35 and lactate level ≥5 mmol/L) within the first 24 hours of hospitalization.",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            }
-          ]
-        },
-        {
-          "text": "D'autres critères existent, le centre les vérifiera.",
-          "fact_ids": [],
-          "kind": "guidance",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "D'autres critères existent, le centre les vérifiera.",
-          "original": []
-        }
-      ],
-      "detailed": [
-        {
-          "text": "L’étude concerne les adultes âgés d’au moins 18 ans, de tous les sexes.",
-          "fact_ids": [
-            "f20",
-            "f26"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "L’étude concerne les adultes âgés d’au moins 18 ans, de tous les sexes.",
-          "original": [
-            {
-              "fact_id": "f20",
-              "quote": "* Adult patient (≥18 years)",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            },
-            {
-              "fact_id": "f26",
-              "quote": "ALL",
-              "source_path": "protocolSection.eligibilityModule.sex"
-            }
-          ]
-        },
-        {
-          "text": "Une admission en réanimation à l’hôpital de Hautepierre, au CHU de Strasbourg, pendant la période étudiée fait partie des critères d’inclusion.",
-          "fact_ids": [
-            "f21"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Une admission en réanimation à l’hôpital de Hautepierre, au CHU de Strasbourg, pendant la période étudiée fait partie des critères d’inclusion.",
-          "original": [
-            {
-              "fact_id": "f21",
-              "quote": "* Admitted to the intensive care unit of Hautepierre Hospital - Strasbourg University Hospital between January 1, 2014, and December 31, 2023",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            }
-          ]
-        },
-        {
-          "text": "Une acidose lactique doit avoir été présente dans les 24 premières heures d’hospitalisation, avec un pH inférieur à 7,35 et un lactate ≥5 mmol/L.",
-          "fact_ids": [
-            "f22"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Une acidose lactique doit avoir été présente dans les 24 premières heures d’hospitalisation, avec un pH inférieur à 7,35 et un lactate ≥5 mmol/L.",
-          "original": [
-            {
-              "fact_id": "f22",
-              "quote": "* Having experienced lactic acidosis (pH \\<7.35 and lactate level ≥5 mmol/L) within the first 24 hours of hospitalization.",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            }
-          ]
-        },
-        {
-          "text": "Les patients sont exclus si aucune mesure des gaz du sang artériel n’a été réalisée dans les 24 premières heures suivant l’admission, ou si leur traitement de fond reste impossible à déterminer.",
-          "fact_ids": [
-            "f23",
-            "f24"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Les patients sont exclus si aucune mesure des gaz du sang artériel n’a été réalisée dans les 24 premières heures suivant l’admission, ou si leur traitement de fond reste impossible à déterminer.",
-          "original": [
-            {
-              "fact_id": "f23",
-              "quote": "* Patient without arterial blood gas measurements during the first 24 hours of admission",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            },
-            {
-              "fact_id": "f24",
-              "quote": "* whose background treatment is unknown and could not be determined",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            }
-          ]
-        },
-        {
-          "text": "Une limitation des thérapeutiques actives instaurée avant ou pendant les 24 premières heures d’hospitalisation constitue aussi un motif d’exclusion.",
-          "fact_ids": [
-            "f25"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Une limitation des thérapeutiques actives instaurée avant ou pendant les 24 premières heures d’hospitalisation constitue aussi un motif d’exclusion.",
-          "original": [
-            {
-              "fact_id": "f25",
-              "quote": "* for whom a limitation of active therapies was implemented before or during the first 24 hours of hospitalization",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            }
-          ]
-        }
-      ],
-      "original": [
-        {
-          "fact_id": "f20",
-          "quote": "* Adult patient (≥18 years)",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f26",
-          "quote": "ALL",
-          "source_path": "protocolSection.eligibilityModule.sex"
-        },
-        {
-          "fact_id": "f21",
-          "quote": "* Admitted to the intensive care unit of Hautepierre Hospital - Strasbourg University Hospital between January 1, 2014, and December 31, 2023",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f22",
-          "quote": "* Having experienced lactic acidosis (pH \\<7.35 and lactate level ≥5 mmol/L) within the first 24 hours of hospitalization.",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f23",
-          "quote": "* Patient without arterial blood gas measurements during the first 24 hours of admission",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f24",
-          "quote": "* whose background treatment is unknown and could not be determined",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f25",
-          "quote": "* for whom a limitation of active therapies was implemented before or during the first 24 hours of hospitalization",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        }
-      ]
-    },
-    {
-      "heading": "À quoi ressemblera ma participation ?",
-      "simple": [
-        {
-          "text": "L’étude observe des hospitalisations qui ont déjà eu lieu.",
-          "fact_ids": [
-            "f15",
-            "f17",
-            "f21"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "L’étude observe des hospitalisations qui ont déjà eu lieu.",
-          "original": [
-            {
-              "fact_id": "f15",
-              "quote": "OBSERVATIONAL",
-              "source_path": "protocolSection.designModule.studyType"
-            },
-            {
-              "fact_id": "f17",
-              "quote": "RETROSPECTIVE",
-              "source_path": "protocolSection.designModule.designInfo.timePerspective"
-            },
-            {
-              "fact_id": "f21",
-              "quote": "* Admitted to the intensive care unit of Hautepierre Hospital - Strasbourg University Hospital between January 1, 2014, and December 31, 2023",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            }
-          ]
-        },
-        {
-          "text": "Elle prévoit d’étudier la survie après un traitement antérieur par metformine.",
-          "fact_ids": [
-            "f18"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Elle prévoit d’étudier la survie après un traitement antérieur par metformine.",
-          "original": [
-            {
-              "fact_id": "f18",
-              "quote": "Survival rates of patients with severe lactic acidosis admitted to the ICU after prior metformin treatment",
-              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
-            }
-          ]
-        },
-        {
-          "text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
-          "fact_ids": [],
-          "kind": "guidance",
-          "audience": "centre",
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
-          "original": []
-        }
-      ],
-      "detailed": [
-        {
-          "text": "Cette étude observationnelle est rétrospective : elle porte sur des hospitalisations passées.",
-          "fact_ids": [
-            "f15",
-            "f17",
-            "f21"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Cette étude observationnelle est rétrospective : elle porte sur des hospitalisations passées.",
-          "original": [
-            {
-              "fact_id": "f15",
-              "quote": "OBSERVATIONAL",
-              "source_path": "protocolSection.designModule.studyType"
-            },
-            {
-              "fact_id": "f17",
-              "quote": "RETROSPECTIVE",
-              "source_path": "protocolSection.designModule.designInfo.timePerspective"
-            },
-            {
-              "fact_id": "f21",
-              "quote": "* Admitted to the intensive care unit of Hautepierre Hospital - Strasbourg University Hospital between January 1, 2014, and December 31, 2023",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            }
-          ]
-        },
-        {
-          "text": "Elle examine notamment le traitement antérieur par metformine chez les patients admis pour une acidose lactique sévère.",
-          "fact_ids": [
-            "f13"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Elle examine notamment le traitement antérieur par metformine chez les patients admis pour une acidose lactique sévère.",
-          "original": [
-            {
-              "fact_id": "f13",
               "quote": "This study aims to investigate the impact of prior metformin treatment on ICU survival in patients admitted to the ICU with severe lactic acidosis.",
               "source_path": "protocolSection.descriptionModule.briefSummary"
             }
           ]
         },
         {
-          "text": "Le principal résultat prévu est le taux de survie de ces patients après un traitement antérieur par metformine.",
+          "text": "Il s'agit d'une étude observationnelle de type cas-témoins : elle compare des patients selon qu'ils prenaient ou non de la metformine avant leur admission.",
           "fact_ids": [
-            "f18"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Le principal résultat prévu est le taux de survie de ces patients après un traitement antérieur par metformine.",
-          "original": [
-            {
-              "fact_id": "f18",
-              "quote": "Survival rates of patients with severe lactic acidosis admitted to the ICU after prior metformin treatment",
-              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
-            }
-          ]
-        },
-        {
-          "text": "La fenêtre temporelle prévue pour ce critère va jusqu’à 18 mois.",
-          "fact_ids": [
-            "f19"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "La fenêtre temporelle prévue pour ce critère va jusqu’à 18 mois.",
-          "original": [
-            {
-              "fact_id": "f19",
-              "quote": "Up to 18 months",
-              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
-            }
-          ]
-        },
-        {
-          "text": "Demandez à l'équipe de recherche les informations qui manquent.",
-          "fact_ids": [],
-          "kind": "guidance",
-          "audience": "centre",
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Demandez à l'équipe de recherche les informations qui manquent.",
-          "original": []
-        },
-        {
-          "text": "Comment organiser les déplacements et les rendez-vous ?",
-          "fact_ids": [],
-          "kind": "guidance",
-          "audience": "centre",
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
-          "original": []
-        }
-      ],
-      "original": [
-        {
-          "fact_id": "f15",
-          "quote": "OBSERVATIONAL",
-          "source_path": "protocolSection.designModule.studyType"
-        },
-        {
-          "fact_id": "f17",
-          "quote": "RETROSPECTIVE",
-          "source_path": "protocolSection.designModule.designInfo.timePerspective"
-        },
-        {
-          "fact_id": "f21",
-          "quote": "* Admitted to the intensive care unit of Hautepierre Hospital - Strasbourg University Hospital between January 1, 2014, and December 31, 2023",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f18",
-          "quote": "Survival rates of patients with severe lactic acidosis admitted to the ICU after prior metformin treatment",
-          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
-        },
-        {
-          "fact_id": "f13",
-          "quote": "This study aims to investigate the impact of prior metformin treatment on ICU survival in patients admitted to the ICU with severe lactic acidosis.",
-          "source_path": "protocolSection.descriptionModule.briefSummary"
-        },
-        {
-          "fact_id": "f19",
-          "quote": "Up to 18 months",
-          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
-        }
-      ]
-    },
-    {
-      "heading": "Pourquoi participer ?",
-      "simple": [
-        {
-          "text": "L’objectif est de mieux comprendre la survie en réanimation selon le traitement antérieur par metformine.",
-          "fact_ids": [
+            "f1",
+            "f12",
             "f13"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "L’objectif est de mieux comprendre la survie en réanimation selon le traitement antérieur par metformine.",
-          "original": [
-            {
-              "fact_id": "f13",
-              "quote": "This study aims to investigate the impact of prior metformin treatment on ICU survival in patients admitted to the ICU with severe lactic acidosis.",
-              "source_path": "protocolSection.descriptionModule.briefSummary"
-            }
-          ]
-        },
-        {
-          "text": "L’effet d’un surdosage en metformine sur le pronostic reste discuté.",
-          "fact_ids": [
-            "f11"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "L’effet d’un surdosage en metformine sur le pronostic reste discuté.",
-          "original": [
-            {
-              "fact_id": "f11",
-              "quote": "In cases of overdose, metformin acts on several metabolic pathways that can lead to or even accelerate metabolic acidosis, sometimes severe. However, the impact on prognosis is controversial.",
-              "source_path": "protocolSection.descriptionModule.briefSummary"
-            }
-          ]
-        },
-        {
-          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
-          "fact_ids": [],
-          "kind": "guidance",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
-          "original": []
-        }
-      ],
-      "detailed": [
-        {
-          "text": "L’étude cherche à mieux comprendre le pronostic de l’acidose lactique à l’admission en réanimation selon l’existence d’un traitement antérieur par metformine.",
-          "fact_ids": [
-            "f1"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "L’étude cherche à mieux comprendre le pronostic de l’acidose lactique à l’admission en réanimation selon l’existence d’un traitement antérieur par metformine.",
+          "display_text": "Il s'agit d'une étude observationnelle de type cas-témoins : elle compare des patients selon qu'ils prenaient ou non de la metformine avant leur admission.",
           "original": [
             {
               "fact_id": "f1",
               "quote": "Prognosis of Lactic Acidosis Upon Admission to Intensive Care According to the Existence of Prior Treatment With Metformin",
               "source_path": "protocolSection.identificationModule.officialTitle"
-            }
-          ]
-        },
-        {
-          "text": "Le rôle de la metformine dans l’acidose lactique lors d’une maladie aiguë pourrait être sous-estimé en pratique courante.",
-          "fact_ids": [
-            "f12"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Le rôle de la metformine dans l’acidose lactique lors d’une maladie aiguë pourrait être sous-estimé en pratique courante.",
-          "original": [
-            {
-              "fact_id": "f12",
-              "quote": "The role of metformin in lactic acidosis in patients treated for acute illness may be underestimated in routine practice.",
-              "source_path": "protocolSection.descriptionModule.briefSummary"
-            }
-          ]
-        },
-        {
-          "text": "L’impact d’un surdosage en metformine sur le pronostic reste controversé.",
-          "fact_ids": [
-            "f11"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "L’impact d’un surdosage en metformine sur le pronostic reste controversé.",
-          "original": [
-            {
-              "fact_id": "f11",
-              "quote": "In cases of overdose, metformin acts on several metabolic pathways that can lead to or even accelerate metabolic acidosis, sometimes severe. However, the impact on prognosis is controversial.",
-              "source_path": "protocolSection.descriptionModule.briefSummary"
-            }
-          ]
-        },
-        {
-          "text": "L’analyse prévue porte principalement sur le taux de survie en réanimation.",
-          "fact_ids": [
-            "f13",
-            "f18"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "L’analyse prévue porte principalement sur le taux de survie en réanimation.",
-          "original": [
-            {
-              "fact_id": "f13",
-              "quote": "This study aims to investigate the impact of prior metformin treatment on ICU survival in patients admitted to the ICU with severe lactic acidosis.",
-              "source_path": "protocolSection.descriptionModule.briefSummary"
             },
             {
-              "fact_id": "f18",
-              "quote": "Survival rates of patients with severe lactic acidosis admitted to the ICU after prior metformin treatment",
-              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+              "fact_id": "f12",
+              "quote": "OBSERVATIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "CASE_CONTROL",
+              "source_path": "protocolSection.designModule.designInfo.observationalModel"
             }
           ]
         },
         {
-          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
-          "fact_ids": [],
-          "kind": "guidance",
+          "text": "Elle est rétrospective, c'est-à-dire qu'elle s'appuie sur des situations déjà survenues dans le passé.",
+          "fact_ids": [
+            "f14"
+          ],
+          "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
-          "original": []
+          "display_text": "Elle est rétrospective, c'est-à-dire qu'elle s'appuie sur des situations déjà survenues dans le passé.",
+          "original": [
+            {
+              "fact_id": "f14",
+              "quote": "RETROSPECTIVE",
+              "source_path": "protocolSection.designModule.designInfo.timePerspective"
+            }
+          ]
+        },
+        {
+          "text": "Le critère principal est le taux de survie de ces patients, évalué jusqu'à 18 mois.",
+          "fact_ids": [
+            "f16",
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le critère principal est le taux de survie de ces patients, évalué jusqu'à 18 mois.",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "Survival rates of patients with severe lactic acidosis admitted to the ICU after prior metformin treatment",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "Up to 18 months",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
         }
       ],
       "original": [
         {
-          "fact_id": "f13",
-          "quote": "This study aims to investigate the impact of prior metformin treatment on ICU survival in patients admitted to the ICU with severe lactic acidosis.",
+          "fact_id": "f8",
+          "quote": "Acute renal failure, which is also frequently observed upon admission to the ICU, increases the risk of metformin overdose.",
           "source_path": "protocolSection.descriptionModule.briefSummary"
         },
         {
           "fact_id": "f11",
+          "quote": "Type 2 Diabetes",
+          "source_path": "protocolSection.conditionsModule.conditions[0]"
+        },
+        {
+          "fact_id": "f9",
           "quote": "In cases of overdose, metformin acts on several metabolic pathways that can lead to or even accelerate metabolic acidosis, sometimes severe. However, the impact on prognosis is controversial.",
           "source_path": "protocolSection.descriptionModule.briefSummary"
         },
@@ -804,14 +363,793 @@
           "source_path": "protocolSection.identificationModule.officialTitle"
         },
         {
-          "fact_id": "f12",
-          "quote": "The role of metformin in lactic acidosis in patients treated for acute illness may be underestimated in routine practice.",
+          "fact_id": "f2",
+          "quote": "MALA",
+          "source_path": "protocolSection.identificationModule.acronym"
+        },
+        {
+          "fact_id": "f10",
+          "quote": "This study aims to investigate the impact of prior metformin treatment on ICU survival in patients admitted to the ICU with severe lactic acidosis.",
           "source_path": "protocolSection.descriptionModule.briefSummary"
         },
         {
-          "fact_id": "f18",
+          "fact_id": "f12",
+          "quote": "OBSERVATIONAL",
+          "source_path": "protocolSection.designModule.studyType"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "CASE_CONTROL",
+          "source_path": "protocolSection.designModule.designInfo.observationalModel"
+        },
+        {
+          "fact_id": "f14",
+          "quote": "RETROSPECTIVE",
+          "source_path": "protocolSection.designModule.designInfo.timePerspective"
+        },
+        {
+          "fact_id": "f16",
           "quote": "Survival rates of patients with severe lactic acidosis admitted to the ICU after prior metformin treatment",
           "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "Up to 18 months",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        }
+      ]
+    },
+    {
+      "heading": "Pour qui est-ce fait ?",
+      "simple": [
+        {
+          "text": "L'étude concerne des adultes de 18 ans ou plus, femmes et hommes.",
+          "fact_ids": [
+            "f18",
+            "f24",
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude concerne des adultes de 18 ans ou plus, femmes et hommes.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "Adult patient (≥18 years)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f24",
+              "quote": "ALL",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            },
+            {
+              "fact_id": "f25",
+              "quote": "18 Years",
+              "source_path": "protocolSection.eligibilityModule.minimumAge"
+            }
+          ]
+        },
+        {
+          "text": "Elles ont été admises en réanimation à Hautepierre, de 2014 à 2023.",
+          "fact_ids": [
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elles ont été admises en réanimation à Hautepierre, de 2014 à 2023.",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "Admitted to the intensive care unit of Hautepierre Hospital - Strasbourg University Hospital between January 1, 2014, and December 31, 2023",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Dans les 24 premières heures, le pH du sang, qui mesure son acidité, était inférieur à 7,35.",
+          "fact_ids": [
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Dans les 24 premières heures, le pH du sang, qui mesure son acidité, était inférieur à 7,35.",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "Having experienced lactic acidosis (pH \\<7.35 and lactate level ≥5 mmol/L) within the first 24 hours of hospitalization.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Leur taux de lactate, l'acide lactique, atteignait au moins 5 mmol/L, une quantité mesurée par litre de sang.",
+          "fact_ids": [
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Leur taux de lactate, l'acide lactique, atteignait au moins 5 mmol/L, une quantité mesurée par litre de sang.",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "Having experienced lactic acidosis (pH \\<7.35 and lactate level ≥5 mmol/L) within the first 24 hours of hospitalization.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Une prise de sang dans une artère, appelée gaz du sang, devait avoir été faite pendant les 24 premières heures.",
+          "fact_ids": [
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une prise de sang dans une artère, appelée gaz du sang, devait avoir été faite pendant les 24 premières heures.",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "Patient without arterial blood gas measurements during the first 24 hours of admission",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Étaient exclues les personnes au traitement habituel inconnu, ou aux soins lourds limités avant ou pendant les 24 premières heures.",
+          "fact_ids": [
+            "f22",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Étaient exclues les personnes au traitement habituel inconnu, ou aux soins lourds limités avant ou pendant les 24 premières heures.",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "whose background treatment is unknown and could not be determined",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "for whom a limitation of active therapies was implemented before or during the first 24 hours of hospitalization",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Limiter les soins veut dire décider de ne pas commencer ou de ne pas poursuivre certains traitements lourds.",
+          "fact_ids": [
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Limiter les soins veut dire décider de ne pas commencer ou de ne pas poursuivre certains traitements lourds.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "for whom a limitation of active therapies was implemented before or during the first 24 hours of hospitalization",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude porte sur le diabète de type 2 et concerne des adultes de 18 ans ou plus, des deux sexes.",
+          "fact_ids": [
+            "f11",
+            "f18",
+            "f24",
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude porte sur le diabète de type 2 et concerne des adultes de 18 ans ou plus, des deux sexes.",
+          "original": [
+            {
+              "fact_id": "f11",
+              "quote": "Type 2 Diabetes",
+              "source_path": "protocolSection.conditionsModule.conditions[0]"
+            },
+            {
+              "fact_id": "f18",
+              "quote": "Adult patient (≥18 years)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f24",
+              "quote": "ALL",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            },
+            {
+              "fact_id": "f25",
+              "quote": "18 Years",
+              "source_path": "protocolSection.eligibilityModule.minimumAge"
+            }
+          ]
+        },
+        {
+          "text": "Les patients doivent avoir été admis en réanimation à l'hôpital de Hautepierre (CHU de Strasbourg) entre janvier 2014 et décembre 2023.",
+          "fact_ids": [
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "flagged",
+          "reasons": [
+            "unsupported_date"
+          ],
+          "display_text": "Admitted to the intensive care unit of Hautepierre Hospital - Strasbourg University Hospital between January 1, 2014, and December 31, 2023",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "Admitted to the intensive care unit of Hautepierre Hospital - Strasbourg University Hospital between January 1, 2014, and December 31, 2023",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ils doivent avoir présenté une acidose lactique dans les 24 premières heures d'hospitalisation, définie par un pH inférieur à 7,35 et un taux de lactate d'au moins 5 mmol/L.",
+          "fact_ids": [
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ils doivent avoir présenté une acidose lactique dans les 24 premières heures d'hospitalisation, définie par un pH inférieur à 7,35 et un taux de lactate d'au moins 5 mmol/L.",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "Having experienced lactic acidosis (pH \\<7.35 and lactate level ≥5 mmol/L) within the first 24 hours of hospitalization.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les patients sans mesure des gaz du sang artériel, une analyse de sang prélevé dans une artère, durant les 24 premières heures d'admission ne sont pas inclus.",
+          "fact_ids": [
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les patients sans mesure des gaz du sang artériel, une analyse de sang prélevé dans une artère, durant les 24 premières heures d'admission ne sont pas inclus.",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "Patient without arterial blood gas measurements during the first 24 hours of admission",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Sont également exclus les patients dont le traitement de fond était inconnu et impossible à déterminer, ainsi que ceux pour qui une limitation des thérapeutiques actives a été mise en place avant ou pendant les 24 premières heures d'hospitalisation.",
+          "fact_ids": [
+            "f22",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sont également exclus les patients dont le traitement de fond était inconnu et impossible à déterminer, ainsi que ceux pour qui une limitation des thérapeutiques actives a été mise en place avant ou pendant les 24 premières heures d'hospitalisation.",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "whose background treatment is unknown and could not be determined",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "for whom a limitation of active therapies was implemented before or during the first 24 hours of hospitalization",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f18",
+          "quote": "Adult patient (≥18 years)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "ALL",
+          "source_path": "protocolSection.eligibilityModule.sex"
+        },
+        {
+          "fact_id": "f25",
+          "quote": "18 Years",
+          "source_path": "protocolSection.eligibilityModule.minimumAge"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "Admitted to the intensive care unit of Hautepierre Hospital - Strasbourg University Hospital between January 1, 2014, and December 31, 2023",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "Having experienced lactic acidosis (pH \\<7.35 and lactate level ≥5 mmol/L) within the first 24 hours of hospitalization.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "Patient without arterial blood gas measurements during the first 24 hours of admission",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "whose background treatment is unknown and could not be determined",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "for whom a limitation of active therapies was implemented before or during the first 24 hours of hospitalization",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f11",
+          "quote": "Type 2 Diabetes",
+          "source_path": "protocolSection.conditionsModule.conditions[0]"
+        }
+      ]
+    },
+    {
+      "heading": "À quoi ressemblera ma participation ?",
+      "simple": [
+        {
+          "text": "L'étude MALA est observationnelle : elle observe, sans donner de nouveau traitement.",
+          "fact_ids": [
+            "f12"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude MALA est observationnelle : elle observe, sans donner de nouveau traitement.",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "OBSERVATIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            }
+          ]
+        },
+        {
+          "text": "Elle est rétrospective, donc elle étudie des séjours en réanimation déjà passés, entre 2014 et 2023.",
+          "fact_ids": [
+            "f14",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle est rétrospective, donc elle étudie des séjours en réanimation déjà passés, entre 2014 et 2023.",
+          "original": [
+            {
+              "fact_id": "f14",
+              "quote": "RETROSPECTIVE",
+              "source_path": "protocolSection.designModule.designInfo.timePerspective"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "Admitted to the intensive care unit of Hautepierre Hospital - Strasbourg University Hospital between January 1, 2014, and December 31, 2023",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les patients sont comparés selon qu'ils prenaient ou non de la metformine avant leur admission.",
+          "fact_ids": [
+            "f1",
+            "f13"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les patients sont comparés selon qu'ils prenaient ou non de la metformine avant leur admission.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Prognosis of Lactic Acidosis Upon Admission to Intensive Care According to the Existence of Prior Treatment With Metformin",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "CASE_CONTROL",
+              "source_path": "protocolSection.designModule.designInfo.observationalModel"
+            }
+          ]
+        },
+        {
+          "text": "Les chercheurs regardent surtout la survie de ces patients, jusqu'à 18 mois.",
+          "fact_ids": [
+            "f16",
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les chercheurs regardent surtout la survie de ces patients, jusqu'à 18 mois.",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "Survival rates of patients with severe lactic acidosis admitted to the ICU after prior metformin treatment",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "Up to 18 months",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Le choix des patients ne se fait pas par tirage au sort.",
+          "fact_ids": [
+            "f26"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le choix des patients ne se fait pas par tirage au sort.",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "NON_PROBABILITY_SAMPLE",
+              "source_path": "protocolSection.eligibilityModule.samplingMethod"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude MALA est observationnelle, de type cas-témoins : elle observe des patients sans leur donner de nouveau traitement.",
+          "fact_ids": [
+            "f12",
+            "f13"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude MALA est observationnelle, de type cas-témoins : elle observe des patients sans leur donner de nouveau traitement.",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "OBSERVATIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "CASE_CONTROL",
+              "source_path": "protocolSection.designModule.designInfo.observationalModel"
+            }
+          ]
+        },
+        {
+          "text": "Elle est rétrospective et porte sur des admissions en réanimation survenues entre janvier 2014 et décembre 2023.",
+          "fact_ids": [
+            "f14",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "flagged",
+          "reasons": [
+            "unsupported_date"
+          ],
+          "display_text": "RETROSPECTIVE\nAdmitted to the intensive care unit of Hautepierre Hospital - Strasbourg University Hospital between January 1, 2014, and December 31, 2023",
+          "original": [
+            {
+              "fact_id": "f14",
+              "quote": "RETROSPECTIVE",
+              "source_path": "protocolSection.designModule.designInfo.timePerspective"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "Admitted to the intensive care unit of Hautepierre Hospital - Strasbourg University Hospital between January 1, 2014, and December 31, 2023",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les patients sont comparés selon l'existence ou non d'un traitement antérieur par metformine.",
+          "fact_ids": [
+            "f1",
+            "f10"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les patients sont comparés selon l'existence ou non d'un traitement antérieur par metformine.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Prognosis of Lactic Acidosis Upon Admission to Intensive Care According to the Existence of Prior Treatment With Metformin",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            },
+            {
+              "fact_id": "f10",
+              "quote": "This study aims to investigate the impact of prior metformin treatment on ICU survival in patients admitted to the ICU with severe lactic acidosis.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Le critère principal est le taux de survie des patients en acidose lactique sévère admis en réanimation, évalué jusqu'à 18 mois.",
+          "fact_ids": [
+            "f16",
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le critère principal est le taux de survie des patients en acidose lactique sévère admis en réanimation, évalué jusqu'à 18 mois.",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "Survival rates of patients with severe lactic acidosis admitted to the ICU after prior metformin treatment",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "Up to 18 months",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Les patients sont sélectionnés par un échantillonnage non probabiliste, c'est-à-dire sans tirage au sort.",
+          "fact_ids": [
+            "f26"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les patients sont sélectionnés par un échantillonnage non probabiliste, c'est-à-dire sans tirage au sort.",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "NON_PROBABILITY_SAMPLE",
+              "source_path": "protocolSection.eligibilityModule.samplingMethod"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f12",
+          "quote": "OBSERVATIONAL",
+          "source_path": "protocolSection.designModule.studyType"
+        },
+        {
+          "fact_id": "f14",
+          "quote": "RETROSPECTIVE",
+          "source_path": "protocolSection.designModule.designInfo.timePerspective"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "Admitted to the intensive care unit of Hautepierre Hospital - Strasbourg University Hospital between January 1, 2014, and December 31, 2023",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f1",
+          "quote": "Prognosis of Lactic Acidosis Upon Admission to Intensive Care According to the Existence of Prior Treatment With Metformin",
+          "source_path": "protocolSection.identificationModule.officialTitle"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "CASE_CONTROL",
+          "source_path": "protocolSection.designModule.designInfo.observationalModel"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "Survival rates of patients with severe lactic acidosis admitted to the ICU after prior metformin treatment",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "Up to 18 months",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f26",
+          "quote": "NON_PROBABILITY_SAMPLE",
+          "source_path": "protocolSection.eligibilityModule.samplingMethod"
+        },
+        {
+          "fact_id": "f10",
+          "quote": "This study aims to investigate the impact of prior metformin treatment on ICU survival in patients admitted to the ICU with severe lactic acidosis.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        }
+      ]
+    },
+    {
+      "heading": "Pourquoi participer ?",
+      "simple": [
+        {
+          "text": "L'effet de la metformine sur la survie après une acidose sévère reste discuté.",
+          "fact_ids": [
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'effet de la metformine sur la survie après une acidose sévère reste discuté.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "In cases of overdose, metformin acts on several metabolic pathways that can lead to or even accelerate metabolic acidosis, sometimes severe. However, the impact on prognosis is controversial.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Ce sujet compte parce que les reins fonctionnent souvent mal à l'arrivée en réanimation.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ce sujet compte parce que les reins fonctionnent souvent mal à l'arrivée en réanimation.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "Acute renal failure, which is also frequently observed upon admission to the ICU, increases the risk of metformin overdose.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "L'étude veut mieux comprendre la survie des patients admis avec une acidose lactique sévère.",
+          "fact_ids": [
+            "f10"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude veut mieux comprendre la survie des patients admis avec une acidose lactique sévère.",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "This study aims to investigate the impact of prior metformin treatment on ICU survival in patients admitted to the ICU with severe lactic acidosis.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "En cas de surdosage, la metformine peut entraîner une acidose métabolique parfois sévère, mais son impact sur le pronostic est controversé.",
+          "fact_ids": [
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "En cas de surdosage, la metformine peut entraîner une acidose métabolique parfois sévère, mais son impact sur le pronostic est controversé.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "In cases of overdose, metformin acts on several metabolic pathways that can lead to or even accelerate metabolic acidosis, sometimes severe. However, the impact on prognosis is controversial.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "L'insuffisance rénale aiguë, fréquente à l'admission en réanimation, augmente le risque de surdosage en metformine.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'insuffisance rénale aiguë, fréquente à l'admission en réanimation, augmente le risque de surdosage en metformine.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "Acute renal failure, which is also frequently observed upon admission to the ICU, increases the risk of metformin overdose.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "L'étude cherche à mieux connaître l'impact d'un traitement antérieur par metformine sur la survie en réanimation des patients admis avec une acidose lactique sévère.",
+          "fact_ids": [
+            "f10"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude cherche à mieux connaître l'impact d'un traitement antérieur par metformine sur la survie en réanimation des patients admis avec une acidose lactique sévère.",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "This study aims to investigate the impact of prior metformin treatment on ICU survival in patients admitted to the ICU with severe lactic acidosis.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f9",
+          "quote": "In cases of overdose, metformin acts on several metabolic pathways that can lead to or even accelerate metabolic acidosis, sometimes severe. However, the impact on prognosis is controversial.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f8",
+          "quote": "Acute renal failure, which is also frequently observed upon admission to the ICU, increases the risk of metformin overdose.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f10",
+          "quote": "This study aims to investigate the impact of prior metformin treatment on ICU survival in patients admitted to the ICU with severe lactic acidosis.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
         }
       ]
     },
@@ -819,101 +1157,119 @@
       "heading": "Que demander à votre médecin ?",
       "simple": [
         {
-          "text": "Mon pH et mon lactate dans les 24 premières heures correspondaient-ils aux seuils étudiés : pH inférieur à 7,35 et lactate ≥5 mmol/L ?",
+          "text": "Pourquoi des reins qui fonctionnent mal augmentent-ils le risque de surdosage en metformine ?",
           "fact_ids": [
-            "f22"
+            "f8"
           ],
           "kind": "fact",
           "audience": "doctor",
           "status": "validated",
           "reasons": [],
-          "display_text": "Mon pH et mon lactate dans les 24 premières heures correspondaient-ils aux seuils étudiés : pH inférieur à 7,35 et lactate ≥5 mmol/L ?",
+          "display_text": "Pourquoi des reins qui fonctionnent mal augmentent-ils le risque de surdosage en metformine ?",
           "original": [
             {
-              "fact_id": "f22",
-              "quote": "* Having experienced lactic acidosis (pH \\<7.35 and lactate level ≥5 mmol/L) within the first 24 hours of hospitalization.",
+              "fact_id": "f8",
+              "quote": "Acute renal failure, which is also frequently observed upon admission to the ICU, increases the risk of metformin overdose.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Un séjour en réanimation à Hautepierre entre 2014 et 2023 peut-il être concerné par l'étude ?",
+          "fact_ids": [
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un séjour en réanimation à Hautepierre entre 2014 et 2023 peut-il être concerné par l'étude ?",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "Admitted to the intensive care unit of Hautepierre Hospital - Strasbourg University Hospital between January 1, 2014, and December 31, 2023",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             }
           ]
         },
         {
-          "text": "Mon traitement de fond avant l’hospitalisation peut-il être déterminé ?",
+          "text": "Comment l'équipe retrouve-t-elle le traitement habituel pris avant l'admission ?",
           "fact_ids": [
-            "f24"
+            "f22"
           ],
           "kind": "fact",
-          "audience": "doctor",
+          "audience": "centre",
           "status": "validated",
           "reasons": [],
-          "display_text": "Mon traitement de fond avant l’hospitalisation peut-il être déterminé ?",
+          "display_text": "Comment l'équipe retrouve-t-elle le traitement habituel pris avant l'admission ?",
           "original": [
             {
-              "fact_id": "f24",
-              "quote": "* whose background treatment is unknown and could not be determined",
+              "fact_id": "f22",
+              "quote": "whose background treatment is unknown and could not be determined",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             }
           ]
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
         },
         {
           "text": "Discutez de toute décision avec votre médecin.",
           "fact_ids": [],
           "kind": "guidance",
-          "audience": "doctor",
+          "audience": null,
           "status": "validated",
           "reasons": [],
           "display_text": "Discutez de toute décision avec votre médecin.",
-          "original": []
-        },
-        {
-          "text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
-          "fact_ids": [],
-          "kind": "guidance",
-          "audience": "centre",
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
           "original": []
         }
       ],
       "detailed": [
         {
-          "text": "Mon admission en réanimation à l’hôpital de Hautepierre, au CHU de Strasbourg, a-t-elle eu lieu pendant la période étudiée ?",
+          "text": "Les valeurs de pH et de lactate mesurées pendant les 24 premières heures de l'hospitalisation concernée correspondent-elles aux critères de l'étude ?",
           "fact_ids": [
-            "f21"
+            "f20"
           ],
           "kind": "fact",
           "audience": "doctor",
           "status": "validated",
           "reasons": [],
-          "display_text": "Mon admission en réanimation à l’hôpital de Hautepierre, au CHU de Strasbourg, a-t-elle eu lieu pendant la période étudiée ?",
+          "display_text": "Les valeurs de pH et de lactate mesurées pendant les 24 premières heures de l'hospitalisation concernée correspondent-elles aux critères de l'étude ?",
           "original": [
             {
-              "fact_id": "f21",
-              "quote": "* Admitted to the intensive care unit of Hautepierre Hospital - Strasbourg University Hospital between January 1, 2014, and December 31, 2023",
+              "fact_id": "f20",
+              "quote": "Having experienced lactic acidosis (pH \\<7.35 and lactate level ≥5 mmol/L) within the first 24 hours of hospitalization.",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             }
           ]
         },
         {
-          "text": "Les mesures des 24 premières heures montraient-elles un pH inférieur à 7,35 et un lactate ≥5 mmol/L ?",
+          "text": "Pourquoi l'insuffisance rénale aiguë augmente-t-elle le risque de surdosage en metformine ?",
           "fact_ids": [
-            "f22"
+            "f8"
           ],
           "kind": "fact",
           "audience": "doctor",
           "status": "validated",
           "reasons": [],
-          "display_text": "Les mesures des 24 premières heures montraient-elles un pH inférieur à 7,35 et un lactate ≥5 mmol/L ?",
+          "display_text": "Pourquoi l'insuffisance rénale aiguë augmente-t-elle le risque de surdosage en metformine ?",
           "original": [
             {
-              "fact_id": "f22",
-              "quote": "* Having experienced lactic acidosis (pH \\<7.35 and lactate level ≥5 mmol/L) within the first 24 hours of hospitalization.",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+              "fact_id": "f8",
+              "quote": "Acute renal failure, which is also frequently observed upon admission to the ICU, increases the risk of metformin overdose.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
             }
           ]
         },
         {
-          "text": "Des mesures des gaz du sang artériel ont-elles été réalisées pendant les 24 premières heures suivant mon admission ?",
+          "text": "Une limitation des thérapeutiques actives a-t-elle été décidée avant ou pendant les 24 premières heures de l'hospitalisation concernée ?",
           "fact_ids": [
             "f23"
           ],
@@ -921,95 +1277,109 @@
           "audience": "doctor",
           "status": "validated",
           "reasons": [],
-          "display_text": "Des mesures des gaz du sang artériel ont-elles été réalisées pendant les 24 premières heures suivant mon admission ?",
+          "display_text": "Une limitation des thérapeutiques actives a-t-elle été décidée avant ou pendant les 24 premières heures de l'hospitalisation concernée ?",
           "original": [
             {
               "fact_id": "f23",
-              "quote": "* Patient without arterial blood gas measurements during the first 24 hours of admission",
+              "quote": "for whom a limitation of active therapies was implemented before or during the first 24 hours of hospitalization",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             }
           ]
         },
         {
-          "text": "Mon traitement de fond avant l’hospitalisation, notamment la prise éventuelle de metformine, peut-il être déterminé ?",
+          "text": "Une admission en réanimation à Hautepierre entre janvier 2014 et décembre 2023 peut-elle être prise en compte ?",
           "fact_ids": [
-            "f13",
-            "f24"
+            "f19"
           ],
           "kind": "fact",
-          "audience": "doctor",
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Mon traitement de fond avant l’hospitalisation, notamment la prise éventuelle de metformine, peut-il être déterminé ?",
+          "audience": "centre",
+          "status": "flagged",
+          "reasons": [
+            "unsupported_date"
+          ],
+          "display_text": "Admitted to the intensive care unit of Hautepierre Hospital - Strasbourg University Hospital between January 1, 2014, and December 31, 2023",
           "original": [
             {
-              "fact_id": "f13",
-              "quote": "This study aims to investigate the impact of prior metformin treatment on ICU survival in patients admitted to the ICU with severe lactic acidosis.",
-              "source_path": "protocolSection.descriptionModule.briefSummary"
-            },
-            {
-              "fact_id": "f24",
-              "quote": "* whose background treatment is unknown and could not be determined",
+              "fact_id": "f19",
+              "quote": "Admitted to the intensive care unit of Hautepierre Hospital - Strasbourg University Hospital between January 1, 2014, and December 31, 2023",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             }
           ]
         },
         {
-          "text": "Quels risques faut-il prendre en compte ?",
-          "fact_ids": [],
-          "kind": "guidance",
-          "audience": "doctor",
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Quels risques faut-il prendre en compte ?",
-          "original": []
-        },
-        {
-          "text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
-          "fact_ids": [],
-          "kind": "guidance",
+          "text": "Comment le traitement de fond pris avant l'admission est-il retrouvé par l'équipe ?",
+          "fact_ids": [
+            "f22"
+          ],
+          "kind": "fact",
           "audience": "centre",
           "status": "validated",
           "reasons": [],
-          "display_text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
+          "display_text": "Comment le traitement de fond pris avant l'admission est-il retrouvé par l'équipe ?",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "whose background treatment is unknown and could not be determined",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Demandez à l'équipe de recherche les informations qui manquent.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Demandez à l'équipe de recherche les informations qui manquent.",
           "original": []
         },
         {
           "text": "Quels frais resteraient à ma charge ?",
           "fact_ids": [],
           "kind": "guidance",
-          "audience": "centre",
+          "audience": null,
           "status": "validated",
           "reasons": [],
           "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        },
+        {
+          "text": "Discutez de toute décision avec votre médecin.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Discutez de toute décision avec votre médecin.",
           "original": []
         }
       ],
       "original": [
         {
+          "fact_id": "f8",
+          "quote": "Acute renal failure, which is also frequently observed upon admission to the ICU, increases the risk of metformin overdose.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "Admitted to the intensive care unit of Hautepierre Hospital - Strasbourg University Hospital between January 1, 2014, and December 31, 2023",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
           "fact_id": "f22",
-          "quote": "* Having experienced lactic acidosis (pH \\<7.35 and lactate level ≥5 mmol/L) within the first 24 hours of hospitalization.",
+          "quote": "whose background treatment is unknown and could not be determined",
           "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
         },
         {
-          "fact_id": "f24",
-          "quote": "* whose background treatment is unknown and could not be determined",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f21",
-          "quote": "* Admitted to the intensive care unit of Hautepierre Hospital - Strasbourg University Hospital between January 1, 2014, and December 31, 2023",
+          "fact_id": "f20",
+          "quote": "Having experienced lactic acidosis (pH \\<7.35 and lactate level ≥5 mmol/L) within the first 24 hours of hospitalization.",
           "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
         },
         {
           "fact_id": "f23",
-          "quote": "* Patient without arterial blood gas measurements during the first 24 hours of admission",
+          "quote": "for whom a limitation of active therapies was implemented before or during the first 24 hours of hospitalization",
           "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f13",
-          "quote": "This study aims to investigate the impact of prior metformin treatment on ICU survival in patients admitted to the ICU with severe lactic acidosis.",
-          "source_path": "protocolSection.descriptionModule.briefSummary"
         }
       ]
     },
@@ -1017,453 +1387,501 @@
       "heading": "Où ?",
       "simple": [
         {
-          "text": "Le centre participant est le service de Médecine Intensive - Réanimation du CHU de Strasbourg, en France.",
+          "text": "L'étude a lieu à Strasbourg, en France.",
           "fact_ids": [
-            "f30",
-            "f32",
-            "f34"
+            "f27"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Le centre participant est le service de Médecine Intensive - Réanimation du CHU de Strasbourg, en France.",
+          "display_text": "L'étude a lieu à Strasbourg, en France.",
           "original": [
             {
-              "fact_id": "f30",
+              "fact_id": "f27",
               "quote": "Service de Médecine Intensive - Réanimation - CHU de Strasbourg - France",
               "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
-            },
-            {
-              "fact_id": "f32",
-              "quote": "Strasbourg",
-              "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
-            },
-            {
-              "fact_id": "f34",
-              "quote": "France",
-              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
             }
           ]
         },
         {
-          "text": "Ce centre recrute pour l’étude.",
+          "text": "Le recrutement est en cours sur le site de Strasbourg.",
           "fact_ids": [
-            "f31"
+            "f3",
+            "f28"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Ce centre recrute pour l’étude.",
+          "display_text": "Le recrutement est en cours sur le site de Strasbourg.",
           "original": [
             {
-              "fact_id": "f31",
+              "fact_id": "f3",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            },
+            {
+              "fact_id": "f28",
               "quote": "RECRUITING",
               "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
             }
           ]
         },
         {
-          "text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
-          "fact_ids": [],
-          "kind": "guidance",
-          "audience": "centre",
+          "text": "Elle a commencé le 6 novembre 2024.",
+          "fact_ids": [
+            "f4"
+          ],
+          "kind": "fact",
+          "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
-          "original": []
+          "display_text": "Elle a commencé le 6 novembre 2024.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "2024-11-06",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "Sa fin est prévue vers mai 2026.",
+          "fact_ids": [
+            "f5",
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sa fin est prévue vers mai 2026.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "2026-05",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f6",
+              "quote": "2026-05",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
         }
       ],
       "detailed": [
         {
-          "text": "Le centre participant est le service de Médecine Intensive - Réanimation du CHU de Strasbourg, situé à Strasbourg, en France.",
+          "text": "L'étude se déroule dans le Service de Médecine Intensive - Réanimation du CHU de Strasbourg, en France.",
           "fact_ids": [
-            "f30",
-            "f32",
-            "f34"
+            "f27"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Le centre participant est le service de Médecine Intensive - Réanimation du CHU de Strasbourg, situé à Strasbourg, en France.",
+          "display_text": "L'étude se déroule dans le Service de Médecine Intensive - Réanimation du CHU de Strasbourg, en France.",
           "original": [
             {
-              "fact_id": "f30",
+              "fact_id": "f27",
               "quote": "Service de Médecine Intensive - Réanimation - CHU de Strasbourg - France",
               "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
-            },
-            {
-              "fact_id": "f32",
-              "quote": "Strasbourg",
-              "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
-            },
-            {
-              "fact_id": "f34",
-              "quote": "France",
-              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
             }
           ]
         },
         {
-          "text": "Ce centre recrute pour l’étude.",
+          "text": "Le site de Strasbourg est en recrutement.",
           "fact_ids": [
-            "f31"
+            "f3",
+            "f28"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Ce centre recrute pour l’étude.",
+          "display_text": "Le site de Strasbourg est en recrutement.",
           "original": [
             {
-              "fact_id": "f31",
+              "fact_id": "f3",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            },
+            {
+              "fact_id": "f28",
               "quote": "RECRUITING",
               "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
             }
           ]
         },
         {
-          "text": "Les hospitalisations concernées ont eu lieu en réanimation à l’hôpital de Hautepierre, au CHU de Strasbourg.",
+          "text": "L'étude a débuté le 6 novembre 2024.",
           "fact_ids": [
-            "f21"
+            "f4"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Les hospitalisations concernées ont eu lieu en réanimation à l’hôpital de Hautepierre, au CHU de Strasbourg.",
+          "display_text": "L'étude a débuté le 6 novembre 2024.",
           "original": [
             {
-              "fact_id": "f21",
-              "quote": "* Admitted to the intensive care unit of Hautepierre Hospital - Strasbourg University Hospital between January 1, 2014, and December 31, 2023",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+              "fact_id": "f4",
+              "quote": "2024-11-06",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
             }
           ]
         },
         {
-          "text": "Comment organiser les déplacements et les rendez-vous ?",
-          "fact_ids": [],
-          "kind": "guidance",
-          "audience": "centre",
+          "text": "L'achèvement principal et la fin de l'étude sont estimés à mai 2026.",
+          "fact_ids": [
+            "f5",
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
-          "original": []
+          "display_text": "L'achèvement principal et la fin de l'étude sont estimés à mai 2026.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "2026-05",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f6",
+              "quote": "2026-05",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
         }
       ],
       "original": [
         {
-          "fact_id": "f30",
+          "fact_id": "f27",
           "quote": "Service de Médecine Intensive - Réanimation - CHU de Strasbourg - France",
           "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
         },
         {
-          "fact_id": "f32",
-          "quote": "Strasbourg",
-          "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+          "fact_id": "f3",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.statusModule.overallStatus"
         },
         {
-          "fact_id": "f34",
-          "quote": "France",
-          "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
-        },
-        {
-          "fact_id": "f31",
+          "fact_id": "f28",
           "quote": "RECRUITING",
           "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
         },
         {
-          "fact_id": "f21",
-          "quote": "* Admitted to the intensive care unit of Hautepierre Hospital - Strasbourg University Hospital between January 1, 2014, and December 31, 2023",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+          "fact_id": "f4",
+          "quote": "2024-11-06",
+          "source_path": "protocolSection.statusModule.startDateStruct.date"
+        },
+        {
+          "fact_id": "f5",
+          "quote": "2026-05",
+          "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+        },
+        {
+          "fact_id": "f6",
+          "quote": "2026-05",
+          "source_path": "protocolSection.statusModule.completionDateStruct.date"
         }
       ]
     }
   ],
-  "flagged_sentences": 0,
+  "flagged_sentences": 3,
   "scope": "Contrôle automatique des citations, références, nombres et conseils génériques. Il ne prouve pas l'exactitude du sens médical ni l'exhaustivité du résumé.",
   "registry_id": "NCT07300293",
   "registry_url": "https://clinicaltrials.gov/study/NCT07300293",
   "official_title": "Lactic Acidosis and Prior Metformin Treatment",
   "content_hash": "sha256:bc994628d3cfd3a2b98410de4483e91f8ead948474cd3e805efb0a434ed5b08a",
-  "version": "explanation-v2",
+  "version": "explanation-v3",
   "label": "Résumé généré par IA — voir l'original",
   "safety_notice": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude. Discutez de toute décision avec votre médecin.",
   "facts": [
     {
       "id": "f1",
-      "category": "purpose",
-      "statement": "Étudier le pronostic de l’acidose lactique à l’admission en réanimation selon l’existence d’un traitement antérieur par metformine.",
+      "category": "identification",
+      "statement": "Étude MALA : pronostic de l'acidose lactique à l'admission en réanimation selon un traitement antérieur par metformine.",
       "value": null,
       "quote": "Prognosis of Lactic Acidosis Upon Admission to Intensive Care According to the Existence of Prior Treatment With Metformin",
       "source_path": "protocolSection.identificationModule.officialTitle"
     },
     {
       "id": "f2",
-      "category": "recruitment_status",
-      "statement": "Dernière vérification du statut en décembre 2025.",
-      "value": "2025-12",
-      "quote": "2025-12",
-      "source_path": "protocolSection.statusModule.statusVerifiedDate"
+      "category": "identification",
+      "statement": "Acronyme de l'étude : MALA.",
+      "value": null,
+      "quote": "MALA",
+      "source_path": "protocolSection.identificationModule.acronym"
     },
     {
       "id": "f3",
-      "category": "recruitment_status",
-      "statement": "Étude en cours de recrutement.",
+      "category": "status",
+      "statement": "Statut global : en recrutement.",
       "value": "RECRUITING",
       "quote": "RECRUITING",
       "source_path": "protocolSection.statusModule.overallStatus"
     },
     {
       "id": "f4",
-      "category": "duration",
-      "statement": "Date de début déclarée : 6 novembre 2024.",
+      "category": "dates",
+      "statement": "Date de début réelle : 6 novembre 2024.",
       "value": "2024-11-06",
       "quote": "2024-11-06",
       "source_path": "protocolSection.statusModule.startDateStruct.date"
     },
     {
       "id": "f5",
-      "category": "duration",
-      "statement": "La date de début est effective.",
-      "value": "ACTUAL",
-      "quote": "ACTUAL",
-      "source_path": "protocolSection.statusModule.startDateStruct.type"
-    },
-    {
-      "id": "f6",
-      "category": "duration",
-      "statement": "Date d’achèvement du critère principal : mai 2026.",
+      "category": "dates",
+      "statement": "Date estimée d'achèvement principal : mai 2026.",
       "value": "2026-05",
       "quote": "2026-05",
       "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
     },
     {
-      "id": "f7",
-      "category": "duration",
-      "statement": "La date d’achèvement du critère principal est estimée.",
-      "value": "ESTIMATED",
-      "quote": "ESTIMATED",
-      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.type"
-    },
-    {
-      "id": "f8",
-      "category": "duration",
-      "statement": "Date de fin de l’étude : mai 2026.",
+      "id": "f6",
+      "category": "dates",
+      "statement": "Date estimée d'achèvement de l'étude : mai 2026.",
       "value": "2026-05",
       "quote": "2026-05",
       "source_path": "protocolSection.statusModule.completionDateStruct.date"
     },
     {
-      "id": "f9",
-      "category": "duration",
-      "statement": "La date de fin de l’étude est estimée.",
-      "value": "ESTIMATED",
-      "quote": "ESTIMATED",
-      "source_path": "protocolSection.statusModule.completionDateStruct.type"
+      "id": "f7",
+      "category": "dates",
+      "statement": "Première publication du registre : 23 décembre 2025.",
+      "value": "2025-12-23",
+      "quote": "2025-12-23",
+      "source_path": "protocolSection.statusModule.studyFirstPostDateStruct.date"
     },
     {
-      "id": "f10",
+      "id": "f8",
       "category": "background",
-      "statement": "Selon le résumé, l’insuffisance rénale aiguë augmente le risque de surdosage en metformine.",
+      "statement": "L'insuffisance rénale aiguë, fréquente à l'admission en réanimation, augmente le risque de surdosage en metformine.",
       "value": null,
       "quote": "Acute renal failure, which is also frequently observed upon admission to the ICU, increases the risk of metformin overdose.",
       "source_path": "protocolSection.descriptionModule.briefSummary"
     },
     {
-      "id": "f11",
+      "id": "f9",
       "category": "background",
-      "statement": "En cas de surdosage, la metformine peut provoquer ou accélérer une acidose métabolique parfois sévère ; son impact pronostique reste controversé.",
+      "statement": "En cas de surdosage, la metformine peut entraîner une acidose métabolique parfois sévère, mais l'impact pronostique est controversé.",
       "value": null,
       "quote": "In cases of overdose, metformin acts on several metabolic pathways that can lead to or even accelerate metabolic acidosis, sometimes severe. However, the impact on prognosis is controversial.",
       "source_path": "protocolSection.descriptionModule.briefSummary"
     },
     {
-      "id": "f12",
-      "category": "background",
-      "statement": "Le rôle de la metformine dans l’acidose lactique lors d’une maladie aiguë pourrait être sous-estimé en pratique courante.",
-      "value": null,
-      "quote": "The role of metformin in lactic acidosis in patients treated for acute illness may be underestimated in routine practice.",
-      "source_path": "protocolSection.descriptionModule.briefSummary"
-    },
-    {
-      "id": "f13",
+      "id": "f10",
       "category": "purpose",
-      "statement": "L’étude vise à examiner l’impact d’un traitement antérieur par metformine sur la survie en réanimation des patients admis pour acidose lactique sévère.",
+      "statement": "Objectif : étudier l'impact d'un traitement antérieur par metformine sur la survie en réanimation chez les patients admis avec une acidose lactique sévère.",
       "value": null,
       "quote": "This study aims to investigate the impact of prior metformin treatment on ICU survival in patients admitted to the ICU with severe lactic acidosis.",
       "source_path": "protocolSection.descriptionModule.briefSummary"
     },
     {
-      "id": "f14",
+      "id": "f11",
       "category": "condition",
-      "statement": "Pathologie répertoriée : diabète de type 2.",
+      "statement": "Pathologie étudiée : diabète de type 2.",
       "value": null,
       "quote": "Type 2 Diabetes",
       "source_path": "protocolSection.conditionsModule.conditions[0]"
     },
     {
-      "id": "f15",
+      "id": "f12",
       "category": "design",
       "statement": "Étude observationnelle.",
-      "value": "OBSERVATIONAL",
+      "value": null,
       "quote": "OBSERVATIONAL",
       "source_path": "protocolSection.designModule.studyType"
     },
     {
-      "id": "f16",
+      "id": "f13",
       "category": "design",
-      "statement": "Modèle cas-témoins.",
-      "value": "CASE_CONTROL",
+      "statement": "Modèle observationnel cas-témoins.",
+      "value": null,
       "quote": "CASE_CONTROL",
       "source_path": "protocolSection.designModule.designInfo.observationalModel"
     },
     {
-      "id": "f17",
+      "id": "f14",
       "category": "design",
-      "statement": "Perspective rétrospective.",
-      "value": "RETROSPECTIVE",
+      "statement": "Perspective temporelle rétrospective.",
+      "value": null,
       "quote": "RETROSPECTIVE",
       "source_path": "protocolSection.designModule.designInfo.timePerspective"
     },
     {
-      "id": "f18",
+      "id": "f15",
+      "category": "design",
+      "statement": "Le recrutement est estimé (effectif non précisé).",
+      "value": null,
+      "quote": "ESTIMATED",
+      "source_path": "protocolSection.designModule.enrollmentInfo.type"
+    },
+    {
+      "id": "f16",
       "category": "outcome",
-      "statement": "Critère principal prévu : taux de survie des patients admis en réanimation pour acidose lactique sévère après traitement antérieur par metformine.",
+      "statement": "Critère principal : taux de survie des patients en acidose lactique sévère admis en réanimation après traitement antérieur par metformine.",
       "value": null,
       "quote": "Survival rates of patients with severe lactic acidosis admitted to the ICU after prior metformin treatment",
       "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
     },
     {
-      "id": "f19",
-      "category": "outcome_timeframe",
-      "statement": "Fenêtre temporelle du critère principal : jusqu’à 18 mois.",
+      "id": "f17",
+      "category": "outcome",
+      "statement": "Délai d'évaluation du critère principal : jusqu'à 18 mois.",
       "value": "18 months",
       "quote": "Up to 18 months",
       "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
     },
     {
+      "id": "f18",
+      "category": "inclusion",
+      "statement": "Inclusion : patient adulte (≥18 ans).",
+      "value": "≥18 years",
+      "quote": "Adult patient (≥18 years)",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f19",
+      "category": "inclusion",
+      "statement": "Inclusion : admis en réanimation à Hautepierre (CHU de Strasbourg) entre le 1er janvier 2014 et le 31 décembre 2023.",
+      "value": null,
+      "quote": "Admitted to the intensive care unit of Hautepierre Hospital - Strasbourg University Hospital between January 1, 2014, and December 31, 2023",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
       "id": "f20",
       "category": "inclusion",
-      "statement": "Inclusion des patients adultes âgés d’au moins 18 ans.",
-      "value": "18 years",
-      "quote": "* Adult patient (≥18 years)",
+      "statement": "Inclusion : acidose lactique (pH <7,35 et lactate ≥5 mmol/L) dans les 24 premières heures d'hospitalisation.",
+      "value": null,
+      "quote": "Having experienced lactic acidosis (pH \\<7.35 and lactate level ≥5 mmol/L) within the first 24 hours of hospitalization.",
       "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
     },
     {
       "id": "f21",
-      "category": "inclusion",
-      "statement": "Admission requise en réanimation à l’hôpital de Hautepierre, CHU de Strasbourg, entre le 1er janvier 2014 et le 31 décembre 2023.",
+      "category": "exclusion",
+      "statement": "Exclusion : absence de gaz du sang artériel durant les 24 premières heures d'admission.",
       "value": null,
-      "quote": "* Admitted to the intensive care unit of Hautepierre Hospital - Strasbourg University Hospital between January 1, 2014, and December 31, 2023",
+      "quote": "Patient without arterial blood gas measurements during the first 24 hours of admission",
       "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
     },
     {
       "id": "f22",
-      "category": "inclusion",
-      "statement": "Acidose lactique requise dans les 24 premières heures d’hospitalisation, avec pH inférieur à 7,35 et lactate ≥5 mmol/L.",
+      "category": "exclusion",
+      "statement": "Exclusion : traitement de fond inconnu et non déterminable.",
       "value": null,
-      "quote": "* Having experienced lactic acidosis (pH \\<7.35 and lactate level ≥5 mmol/L) within the first 24 hours of hospitalization.",
+      "quote": "whose background treatment is unknown and could not be determined",
       "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
     },
     {
       "id": "f23",
       "category": "exclusion",
-      "statement": "Exclusion en l’absence de mesure des gaz du sang artériel pendant les 24 premières heures suivant l’admission.",
-      "value": "24 hours",
-      "quote": "* Patient without arterial blood gas measurements during the first 24 hours of admission",
+      "statement": "Exclusion : limitation des thérapeutiques actives mise en place avant ou pendant les 24 premières heures d'hospitalisation.",
+      "value": null,
+      "quote": "for whom a limitation of active therapies was implemented before or during the first 24 hours of hospitalization",
       "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
     },
     {
       "id": "f24",
-      "category": "exclusion",
-      "statement": "Exclusion si le traitement de fond est inconnu et ne peut être déterminé.",
-      "value": null,
-      "quote": "* whose background treatment is unknown and could not be determined",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f25",
-      "category": "exclusion",
-      "statement": "Exclusion si une limitation des thérapeutiques actives a été instaurée avant ou pendant les 24 premières heures d’hospitalisation.",
-      "value": "24 hours",
-      "quote": "* for whom a limitation of active therapies was implemented before or during the first 24 hours of hospitalization",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f26",
       "category": "population",
-      "statement": "Tous les sexes sont admissibles.",
+      "statement": "Les deux sexes sont éligibles.",
       "value": "ALL",
       "quote": "ALL",
       "source_path": "protocolSection.eligibilityModule.sex"
     },
     {
-      "id": "f27",
+      "id": "f25",
       "category": "population",
-      "statement": "Âge minimal : 18 ans.",
+      "statement": "Âge minimum : 18 ans.",
       "value": "18 years",
       "quote": "18 Years",
       "source_path": "protocolSection.eligibilityModule.minimumAge"
     },
     {
-      "id": "f28",
+      "id": "f26",
       "category": "population",
-      "statement": "Population étudiée : adultes ayant présenté une acidose lactique avec pH inférieur à 7,35 et lactate ≥5 mmol/L dans les 24 premières heures d’hospitalisation.",
-      "value": null,
-      "quote": "Adult patient (≥18 years) having experienced lactic acidosis (pH \\<7.35 and lactate level ≥5 mmol/L) within the first 24 hours of hospitalization.",
-      "source_path": "protocolSection.eligibilityModule.studyPopulation"
-    },
-    {
-      "id": "f29",
-      "category": "design",
       "statement": "Échantillonnage non probabiliste.",
-      "value": "NON_PROBABILITY_SAMPLE",
+      "value": null,
       "quote": "NON_PROBABILITY_SAMPLE",
       "source_path": "protocolSection.eligibilityModule.samplingMethod"
     },
     {
-      "id": "f30",
+      "id": "f27",
       "category": "location",
-      "statement": "Centre participant : Service de Médecine Intensive - Réanimation du CHU de Strasbourg, France.",
+      "statement": "Site : Service de Médecine Intensive - Réanimation, CHU de Strasbourg, France.",
       "value": null,
       "quote": "Service de Médecine Intensive - Réanimation - CHU de Strasbourg - France",
       "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
     },
     {
-      "id": "f31",
-      "category": "recruitment_status",
-      "statement": "Le centre participant recrute.",
-      "value": "RECRUITING",
+      "id": "f28",
+      "category": "location",
+      "statement": "Le site de Strasbourg est en recrutement.",
+      "value": null,
       "quote": "RECRUITING",
       "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
-    },
-    {
-      "id": "f32",
-      "category": "location",
-      "statement": "Ville du centre : Strasbourg.",
-      "value": "Strasbourg",
-      "quote": "Strasbourg",
-      "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
-    },
-    {
-      "id": "f33",
-      "category": "location",
-      "statement": "Code postal du centre : 67091.",
-      "value": "67091",
-      "quote": "67091",
-      "source_path": "protocolSection.contactsLocationsModule.locations[0].zip"
-    },
-    {
-      "id": "f34",
-      "category": "location",
-      "statement": "Pays du centre : France.",
-      "value": "France",
-      "quote": "France",
-      "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
     }
   ],
-  "rejected_facts": []
+  "rejected_facts": [],
+  "readability": {
+    "original": {
+      "lang": "en",
+      "score": 29.18,
+      "raw_score": 29.18,
+      "level": "university_graduate",
+      "method": "flesch_reading_ease",
+      "approximate": true,
+      "words": 150
+    },
+    "simple": {
+      "lang": "fr",
+      "score": 54.95,
+      "raw_score": 54.95,
+      "level": "grade_10_12",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 412
+    },
+    "detailed": {
+      "lang": "fr",
+      "score": 35.36,
+      "raw_score": 35.36,
+      "level": "university",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 582
+    }
+  },
+  "verification": {
+    "simple": {
+      "fact_sentences_checked": 29,
+      "fact_sentences_validated": 29,
+      "fact_sentences_flagged": 0
+    },
+    "detailed": {
+      "fact_sentences_checked": 31,
+      "fact_sentences_validated": 28,
+      "fact_sentences_flagged": 3
+    },
+    "facts_extracted": 28,
+    "quotes_found_in_registry": 28
+  },
+  "sentence_lengths": {
+    "simple": {
+      "sentence_count": 32,
+      "mean_sentence_words": 12.88,
+      "max_sentence_words": 20,
+      "sentences_over_15_words": 8
+    },
+    "detailed": {
+      "sentence_count": 37,
+      "mean_sentence_words": 15.73,
+      "max_sentence_words": 38,
+      "sentences_over_15_words": 19
+    }
+  }
 }

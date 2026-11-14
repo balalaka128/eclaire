@@ -1,28 +1,45 @@
 {
   "title": {
-    "text": "Étudier le transfert de microbiote pour le diabète après une chirurgie bariatrique",
+    "text": "Diabète après une chirurgie de l'obésité : que teste l'étude DRIFTER ?",
     "fact_ids": [
-      "f1"
+      "f1",
+      "f2",
+      "f13",
+      "f14"
     ],
     "kind": "fact",
     "audience": null,
     "status": "validated",
     "reasons": [],
-    "display_text": "Étudier le transfert de microbiote pour le diabète après une chirurgie bariatrique",
+    "display_text": "Diabète après une chirurgie de l'obésité : que teste l'étude DRIFTER ?",
     "original": [
       {
         "fact_id": "f1",
         "quote": "Fecal Microbiota Transfer to Improve Diabetes Control Post-bariatric Surgery",
         "source_path": "protocolSection.identificationModule.briefTitle"
+      },
+      {
+        "fact_id": "f2",
+        "quote": "DRIFTER",
+        "source_path": "protocolSection.identificationModule.acronym"
+      },
+      {
+        "fact_id": "f13",
+        "quote": "Bariatric Surgery",
+        "source_path": "protocolSection.conditionsModule.conditions[0]"
+      },
+      {
+        "fact_id": "f14",
+        "quote": "Type 2 Diabetes",
+        "source_path": "protocolSection.conditionsModule.conditions[1]"
       }
     ]
   },
   "summary": {
-    "text": "L’étude DRIFTER compare des capsules de microbiote fécal à un placebo pour évaluer leur effet sur le contrôle du diabète de type 2 persistant après une chirurgie bariatrique.",
+    "text": "L'étude compare des gélules de selles de donneurs sains à un placebo.",
     "fact_ids": [
-      "f2",
       "f12",
-      "f14",
+      "f24",
       "f25",
       "f27"
     ],
@@ -30,38 +47,33 @@
     "audience": null,
     "status": "validated",
     "reasons": [],
-    "display_text": "L’étude DRIFTER compare des capsules de microbiote fécal à un placebo pour évaluer leur effet sur le contrôle du diabète de type 2 persistant après une chirurgie bariatrique.",
+    "display_text": "L'étude compare des gélules de selles de donneurs sains à un placebo.",
     "original": [
-      {
-        "fact_id": "f2",
-        "quote": "DRIFTER",
-        "source_path": "protocolSection.identificationModule.acronym"
-      },
       {
         "fact_id": "f12",
         "quote": "We will examine the effects of FMT (from lean healthy donors) vs. placebo transfer in dietary-controlled non-DR patients after 1-year post-BS, on Hba1c reduction evaluated 6 months' post-intervention",
         "source_path": "protocolSection.descriptionModule.briefSummary"
       },
       {
-        "fact_id": "f14",
-        "quote": "Type 2 Diabetes",
-        "source_path": "protocolSection.conditionsModule.conditions[1]"
+        "fact_id": "f24",
+        "quote": "FMT (from healthy lean euglycemic non-obese donors)",
+        "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
       },
       {
         "fact_id": "f25",
-        "quote": "Drug: Capsulized fecal microbiota transfer containing the healthy feces + stool dilution solution",
-        "source_path": "protocolSection.armsInterventionsModule.armGroups[0].interventionNames[0]"
+        "quote": "Placebo of FMT",
+        "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
       },
       {
         "fact_id": "f27",
-        "quote": "Drug: Capsulized placebo transfer containing dilution solution",
-        "source_path": "protocolSection.armsInterventionsModule.armGroups[1].interventionNames[0]"
+        "quote": "1 FMT=30 capsulized FMT given during 2 days in several intakes per day (3 intakes per day).",
+        "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
       }
     ]
   },
   "correction_attempted": true,
-  "corrected_sentences": 1,
-  "initially_flagged_sentences": 1,
+  "corrected_sentences": 8,
+  "initially_flagged_sentences": 8,
   "correction_error": null,
   "status": "validated",
   "sections": [
@@ -69,107 +81,27 @@
       "heading": "Explique-moi ce projet",
       "simple": [
         {
-          "text": "Cette étude cherche à améliorer le contrôle du diabète après une chirurgie bariatrique.",
+          "text": "La chirurgie de l'obésité améliore le diabète de type 2 et le fait même disparaître chez 60 % des patients.",
           "fact_ids": [
-            "f1"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Cette étude cherche à améliorer le contrôle du diabète après une chirurgie bariatrique.",
-          "original": [
-            {
-              "fact_id": "f1",
-              "quote": "Fecal Microbiota Transfer to Improve Diabetes Control Post-bariatric Surgery",
-              "source_path": "protocolSection.identificationModule.briefTitle"
-            }
-          ]
-        },
-        {
-          "text": "Elle compare des capsules contenant des selles de donneurs sains à des capsules placebo contenant une solution de dilution.",
-          "fact_ids": [
-            "f25",
-            "f27"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Elle compare des capsules contenant des selles de donneurs sains à des capsules placebo contenant une solution de dilution.",
-          "original": [
-            {
-              "fact_id": "f25",
-              "quote": "Drug: Capsulized fecal microbiota transfer containing the healthy feces + stool dilution solution",
-              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].interventionNames[0]"
-            },
-            {
-              "fact_id": "f27",
-              "quote": "Drug: Capsulized placebo transfer containing dilution solution",
-              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].interventionNames[0]"
-            }
-          ]
-        },
-        {
-          "text": "La comparaison principale porte sur l’évolution de l’HbA1c après 6 mois.",
-          "fact_ids": [
-            "f34"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "La comparaison principale porte sur l’évolution de l’HbA1c après 6 mois.",
-          "original": [
-            {
-              "fact_id": "f34",
-              "quote": "Hba1c change from baseline to 6 months post randomization",
-              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
-            }
-          ]
-        }
-      ],
-      "detailed": [
-        {
-          "text": "L’étude DRIFTER cherche à savoir si un transfert de microbiote fécal peut améliorer le contrôle du diabète après une chirurgie bariatrique.",
-          "fact_ids": [
-            "f1",
-            "f2"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "L’étude DRIFTER cherche à savoir si un transfert de microbiote fécal peut améliorer le contrôle du diabète après une chirurgie bariatrique.",
-          "original": [
-            {
-              "fact_id": "f1",
-              "quote": "Fecal Microbiota Transfer to Improve Diabetes Control Post-bariatric Surgery",
-              "source_path": "protocolSection.identificationModule.briefTitle"
-            },
-            {
-              "fact_id": "f2",
-              "quote": "DRIFTER",
-              "source_path": "protocolSection.identificationModule.acronym"
-            }
-          ]
-        },
-        {
-          "text": "Elle concerne des personnes dont le diabète de type 2 n’est pas en rémission après la chirurgie, avec une alimentation contrôlée.",
-          "fact_ids": [
-            "f12",
+            "f7",
+            "f13",
             "f14"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Elle concerne des personnes dont le diabète de type 2 n’est pas en rémission après la chirurgie, avec une alimentation contrôlée.",
+          "display_text": "La chirurgie de l'obésité améliore le diabète de type 2 et le fait même disparaître chez 60 % des patients.",
           "original": [
             {
-              "fact_id": "f12",
-              "quote": "We will examine the effects of FMT (from lean healthy donors) vs. placebo transfer in dietary-controlled non-DR patients after 1-year post-BS, on Hba1c reduction evaluated 6 months' post-intervention",
+              "fact_id": "f7",
+              "quote": "BS improves diabetes (T2D) and even induces diabetes remission (DR) in 60% of patients.",
               "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "Bariatric Surgery",
+              "source_path": "protocolSection.conditionsModule.conditions[0]"
             },
             {
               "fact_id": "f14",
@@ -179,78 +111,324 @@
           ]
         },
         {
-          "text": "Elle compare le microbiote de donneurs sains et minces à un placebo.",
+          "text": "Les chercheurs pensent que corriger un déséquilibre des microbes de l'intestin pourrait aider à contrôler le diabète sur le long terme.",
           "fact_ids": [
-            "f12"
+            "f11"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Elle compare le microbiote de donneurs sains et minces à un placebo.",
+          "display_text": "Les chercheurs pensent que corriger un déséquilibre des microbes de l'intestin pourrait aider à contrôler le diabète sur le long terme.",
           "original": [
             {
-              "fact_id": "f12",
-              "quote": "We will examine the effects of FMT (from lean healthy donors) vs. placebo transfer in dietary-controlled non-DR patients after 1-year post-BS, on Hba1c reduction evaluated 6 months' post-intervention",
+              "fact_id": "f11",
+              "quote": "We here hypothesize that an intervention improving dysbiosis after 1-year post-BS might help improve/maintain diabetes control in the long-term.",
               "source_path": "protocolSection.descriptionModule.briefSummary"
             }
           ]
         },
         {
-          "text": "Le principal résultat à évaluer est la variation de l’HbA1c entre l’entrée dans l’étude et 6 mois après la répartition au hasard dans les groupes.",
+          "text": "L'étude teste donc un transfert de selles : des microbes venant des selles de donneurs minces et en bonne santé, donnés en gélules.",
           "fact_ids": [
-            "f17",
-            "f34"
+            "f12",
+            "f24",
+            "f27"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Le principal résultat à évaluer est la variation de l’HbA1c entre l’entrée dans l’étude et 6 mois après la répartition au hasard dans les groupes.",
+          "display_text": "L'étude teste donc un transfert de selles : des microbes venant des selles de donneurs minces et en bonne santé, donnés en gélules.",
           "original": [
+            {
+              "fact_id": "f12",
+              "quote": "We will examine the effects of FMT (from lean healthy donors) vs. placebo transfer in dietary-controlled non-DR patients after 1-year post-BS, on Hba1c reduction evaluated 6 months' post-intervention",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f24",
+              "quote": "FMT (from healthy lean euglycemic non-obese donors)",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            },
+            {
+              "fact_id": "f27",
+              "quote": "1 FMT=30 capsulized FMT given during 2 days in several intakes per day (3 intakes per day).",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Ces gélules sont comparées à un placebo, c'est-à-dire des gélules qui contiennent seulement un liquide de dilution, sans produit actif.",
+          "fact_ids": [
+            "f25",
+            "f26"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ces gélules sont comparées à un placebo, c'est-à-dire des gélules qui contiennent seulement un liquide de dilution, sans produit actif.",
+          "original": [
+            {
+              "fact_id": "f25",
+              "quote": "Placebo of FMT",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+            },
+            {
+              "fact_id": "f26",
+              "quote": "Drug: Capsulized placebo transfer containing dilution solution",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].interventionNames[0]"
+            }
+          ]
+        },
+        {
+          "text": "Le but est de voir si l'HbA1c, la moyenne du sucre dans le sang, baisse 6 mois après le tirage au sort.",
+          "fact_ids": [
+            "f12",
+            "f31",
+            "f32"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le but est de voir si l'HbA1c, la moyenne du sucre dans le sang, baisse 6 mois après le tirage au sort.",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "We will examine the effects of FMT (from lean healthy donors) vs. placebo transfer in dietary-controlled non-DR patients after 1-year post-BS, on Hba1c reduction evaluated 6 months' post-intervention",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "Hba1c change from baseline to 6 months post randomization",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f32",
+              "quote": "At baseline and at 6 months after randomization",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "La chirurgie de l'obésité, appelée chirurgie bariatrique, améliore le diabète de type 2 et entraîne même une rémission du diabète chez 60 % des patients.",
+          "fact_ids": [
+            "f7",
+            "f13",
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La chirurgie de l'obésité, appelée chirurgie bariatrique, améliore le diabète de type 2 et entraîne même une rémission du diabète chez 60 % des patients.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "BS improves diabetes (T2D) and even induces diabetes remission (DR) in 60% of patients.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "Bariatric Surgery",
+              "source_path": "protocolSection.conditionsModule.conditions[0]"
+            },
+            {
+              "fact_id": "f14",
+              "quote": "Type 2 Diabetes",
+              "source_path": "protocolSection.conditionsModule.conditions[1]"
+            }
+          ]
+        },
+        {
+          "text": "Environ 75 % des personnes candidates à cette chirurgie ont une faible richesse en gènes microbiens, c'est-à-dire une faible diversité des microbes de l'intestin.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Environ 75 % des personnes candidates à cette chirurgie ont une faible richesse en gènes microbiens, c'est-à-dire une faible diversité des microbes de l'intestin.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "About 75% of patients' candidates for BS are in the low MGR category.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Les études précédentes sur le transfert de microbiote fécal comptaient peu de patients, ne portaient pas sur des personnes atteintes de ce diabète et n'avaient pas testé ce transfert par la bouche.",
+          "fact_ids": [
+            "f10"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les études précédentes sur le transfert de microbiote fécal comptaient peu de patients, ne portaient pas sur des personnes atteintes de ce diabète et n'avaient pas testé ce transfert par la bouche.",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "Yet these studies have included a small number of patients, non T2D and did not test oral FMT.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Les chercheurs font l'hypothèse qu'améliorer le déséquilibre des microbes de l'intestin, 1 an après la chirurgie, pourrait aider à améliorer ou maintenir le contrôle du diabète à long terme.",
+          "fact_ids": [
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les chercheurs font l'hypothèse qu'améliorer le déséquilibre des microbes de l'intestin, 1 an après la chirurgie, pourrait aider à améliorer ou maintenir le contrôle du diabète à long terme.",
+          "original": [
+            {
+              "fact_id": "f11",
+              "quote": "We here hypothesize that an intervention improving dysbiosis after 1-year post-BS might help improve/maintain diabetes control in the long-term.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "L'étude compare un transfert de microbiote fécal venant de donneurs minces, en bonne santé, sans obésité et avec un taux de sucre normal, à un placebo en gélules contenant une solution de dilution.",
+          "fact_ids": [
+            "f12",
+            "f24",
+            "f25",
+            "f26"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude compare un transfert de microbiote fécal venant de donneurs minces, en bonne santé, sans obésité et avec un taux de sucre normal, à un placebo en gélules contenant une solution de dilution.",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "We will examine the effects of FMT (from lean healthy donors) vs. placebo transfer in dietary-controlled non-DR patients after 1-year post-BS, on Hba1c reduction evaluated 6 months' post-intervention",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f24",
+              "quote": "FMT (from healthy lean euglycemic non-obese donors)",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            },
+            {
+              "fact_id": "f25",
+              "quote": "Placebo of FMT",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+            },
+            {
+              "fact_id": "f26",
+              "quote": "Drug: Capsulized placebo transfer containing dilution solution",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].interventionNames[0]"
+            }
+          ]
+        },
+        {
+          "text": "Il s'agit d'une étude de phase 3, dans laquelle les participants sont répartis par tirage au sort entre des groupes suivis en parallèle.",
+          "fact_ids": [
+            "f15",
+            "f16",
+            "f17",
+            "f18",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il s'agit d'une étude de phase 3, dans laquelle les participants sont répartis par tirage au sort entre des groupes suivis en parallèle.",
+          "original": [
+            {
+              "fact_id": "f15",
+              "quote": "INTERVENTIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            },
+            {
+              "fact_id": "f16",
+              "quote": "PHASE3",
+              "source_path": "protocolSection.designModule.phases[0]"
+            },
             {
               "fact_id": "f17",
               "quote": "RANDOMIZED",
               "source_path": "protocolSection.designModule.designInfo.allocation"
             },
             {
-              "fact_id": "f34",
+              "fact_id": "f18",
+              "quote": "PARALLEL",
+              "source_path": "protocolSection.designModule.designInfo.interventionModel"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "TREATMENT",
+              "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+            }
+          ]
+        },
+        {
+          "text": "Le critère principal est l'évolution de l'HbA1c, qui reflète la moyenne du sucre dans le sang, entre le début et 6 mois après le tirage au sort.",
+          "fact_ids": [
+            "f31",
+            "f32"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le critère principal est l'évolution de l'HbA1c, qui reflète la moyenne du sucre dans le sang, entre le début et 6 mois après le tirage au sort.",
+          "original": [
+            {
+              "fact_id": "f31",
               "quote": "Hba1c change from baseline to 6 months post randomization",
               "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f32",
+              "quote": "At baseline and at 6 months after randomization",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "L'évolution de l'HbA1c est également suivie jusqu'à 2 ans après le tirage au sort.",
+          "fact_ids": [
+            "f33"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'évolution de l'HbA1c est également suivie jusqu'à 2 ans après le tirage au sort.",
+          "original": [
+            {
+              "fact_id": "f33",
+              "quote": "Evolution of Hba1c from baseline to 2 years post-randomization",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
             }
           ]
         }
       ],
       "original": [
         {
-          "fact_id": "f1",
-          "quote": "Fecal Microbiota Transfer to Improve Diabetes Control Post-bariatric Surgery",
-          "source_path": "protocolSection.identificationModule.briefTitle"
-        },
-        {
-          "fact_id": "f25",
-          "quote": "Drug: Capsulized fecal microbiota transfer containing the healthy feces + stool dilution solution",
-          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].interventionNames[0]"
-        },
-        {
-          "fact_id": "f27",
-          "quote": "Drug: Capsulized placebo transfer containing dilution solution",
-          "source_path": "protocolSection.armsInterventionsModule.armGroups[1].interventionNames[0]"
-        },
-        {
-          "fact_id": "f34",
-          "quote": "Hba1c change from baseline to 6 months post randomization",
-          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
-        },
-        {
-          "fact_id": "f2",
-          "quote": "DRIFTER",
-          "source_path": "protocolSection.identificationModule.acronym"
-        },
-        {
-          "fact_id": "f12",
-          "quote": "We will examine the effects of FMT (from lean healthy donors) vs. placebo transfer in dietary-controlled non-DR patients after 1-year post-BS, on Hba1c reduction evaluated 6 months' post-intervention",
+          "fact_id": "f7",
+          "quote": "BS improves diabetes (T2D) and even induces diabetes remission (DR) in 60% of patients.",
           "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "Bariatric Surgery",
+          "source_path": "protocolSection.conditionsModule.conditions[0]"
         },
         {
           "fact_id": "f14",
@@ -258,9 +436,84 @@
           "source_path": "protocolSection.conditionsModule.conditions[1]"
         },
         {
+          "fact_id": "f11",
+          "quote": "We here hypothesize that an intervention improving dysbiosis after 1-year post-BS might help improve/maintain diabetes control in the long-term.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f12",
+          "quote": "We will examine the effects of FMT (from lean healthy donors) vs. placebo transfer in dietary-controlled non-DR patients after 1-year post-BS, on Hba1c reduction evaluated 6 months' post-intervention",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "FMT (from healthy lean euglycemic non-obese donors)",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "1 FMT=30 capsulized FMT given during 2 days in several intakes per day (3 intakes per day).",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f25",
+          "quote": "Placebo of FMT",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+        },
+        {
+          "fact_id": "f26",
+          "quote": "Drug: Capsulized placebo transfer containing dilution solution",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[1].interventionNames[0]"
+        },
+        {
+          "fact_id": "f31",
+          "quote": "Hba1c change from baseline to 6 months post randomization",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f32",
+          "quote": "At baseline and at 6 months after randomization",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f8",
+          "quote": "About 75% of patients' candidates for BS are in the low MGR category.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f10",
+          "quote": "Yet these studies have included a small number of patients, non T2D and did not test oral FMT.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "INTERVENTIONAL",
+          "source_path": "protocolSection.designModule.studyType"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "PHASE3",
+          "source_path": "protocolSection.designModule.phases[0]"
+        },
+        {
           "fact_id": "f17",
           "quote": "RANDOMIZED",
           "source_path": "protocolSection.designModule.designInfo.allocation"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "PARALLEL",
+          "source_path": "protocolSection.designModule.designInfo.interventionModel"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "TREATMENT",
+          "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+        },
+        {
+          "fact_id": "f33",
+          "quote": "Evolution of Hba1c from baseline to 2 years post-randomization",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
         }
       ]
     },
@@ -268,265 +521,315 @@
       "heading": "Pour qui est-ce fait ?",
       "simple": [
         {
-          "text": "L’étude concerne des adultes de 18 à 65 ans dont le diabète de type 2 persiste après un bypass gastrique Roux-en-Y ou une sleeve réalisés 1 à 5 ans auparavant.",
+          "text": "L'étude concerne des femmes et des hommes de 18 à 65 ans, avec un diabète de type 2.",
           "fact_ids": [
-            "f64",
-            "f65",
-            "f66",
-            "f67"
+            "f46",
+            "f57",
+            "f14"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "L’étude concerne des adultes de 18 à 65 ans dont le diabète de type 2 persiste après un bypass gastrique Roux-en-Y ou une sleeve réalisés 1 à 5 ans auparavant.",
+          "display_text": "L'étude concerne des femmes et des hommes de 18 à 65 ans, avec un diabète de type 2.",
           "original": [
             {
-              "fact_id": "f64",
-              "quote": "* Adult patients from 18-65 years old",
+              "fact_id": "f46",
+              "quote": "Adult patients from 18-65 years old",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             },
             {
-              "fact_id": "f65",
-              "quote": "* T2D patients any severity of initial T2D disease before BS",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+              "fact_id": "f57",
+              "quote": "ALL",
+              "source_path": "protocolSection.eligibilityModule.sex"
             },
             {
-              "fact_id": "f66",
-              "quote": "* Who underwent Bariatric surgery (BS) 1 to 5 years before (Roux-en-Y gastric bypass or sleeve, patients with pre-BS BMI≥35kg/m²)",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            },
+              "fact_id": "f14",
+              "quote": "Type 2 Diabetes",
+              "source_path": "protocolSection.conditionsModule.conditions[1]"
+            }
+          ]
+        },
+        {
+          "text": "Ils ont eu une chirurgie de l'obésité il y a 1 à 5 ans, par bypass ou par sleeve, deux opérations de l'estomac.",
+          "fact_ids": [
+            "f47"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ils ont eu une chirurgie de l'obésité il y a 1 à 5 ans, par bypass ou par sleeve, deux opérations de l'estomac.",
+          "original": [
             {
-              "fact_id": "f67",
-              "quote": "* Non-Diabetic remission (NDR) patients 1-year post-BS, defined as Hba1c\\>6.5% and/or fasting glycaemia\\>6.9mmol/l and/or receiving anti-diabetic drugs for at least 2 months.",
+              "fact_id": "f47",
+              "quote": "Who underwent Bariatric surgery (BS) 1 to 5 years before (Roux-en-Y gastric bypass or sleeve, patients with pre-BS BMI≥35kg/m²)",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             }
           ]
         },
         {
-          "text": "Le diabète de type 1 et les traitements immunosuppresseurs ou laxatifs font partie des exclusions.",
+          "text": "Avant l'opération, leur IMC, le rapport entre le poids et la taille, était d'au moins 35 kg/m².",
           "fact_ids": [
-            "f72",
-            "f74",
-            "f75"
+            "f47"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Le diabète de type 1 et les traitements immunosuppresseurs ou laxatifs font partie des exclusions.",
+          "display_text": "Avant l'opération, leur IMC, le rapport entre le poids et la taille, était d'au moins 35 kg/m².",
           "original": [
             {
-              "fact_id": "f72",
+              "fact_id": "f47",
+              "quote": "Who underwent Bariatric surgery (BS) 1 to 5 years before (Roux-en-Y gastric bypass or sleeve, patients with pre-BS BMI≥35kg/m²)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Un an après l'opération, leur diabète est toujours présent, d'après l'HbA1c, le sucre à jeun ou les médicaments.",
+          "fact_ids": [
+            "f48"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un an après l'opération, leur diabète est toujours présent, d'après l'HbA1c, le sucre à jeun ou les médicaments.",
+          "original": [
+            {
+              "fact_id": "f48",
+              "quote": "Non-Diabetic remission (NDR) patients 1-year post-BS, defined as Hba1c\\>6.5% and/or fasting glycaemia\\>6.9mmol/l and/or receiving anti-diabetic drugs for at least 2 months.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Repères : HbA1c au-dessus de 6,5 %, sucre à jeun au-dessus de 6,9 mmol/l, ou traitement du diabète depuis 2 mois ou plus.",
+          "fact_ids": [
+            "f48"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Repères : HbA1c au-dessus de 6,5 %, sucre à jeun au-dessus de 6,9 mmol/l, ou traitement du diabète depuis 2 mois ou plus.",
+          "original": [
+            {
+              "fact_id": "f48",
+              "quote": "Non-Diabetic remission (NDR) patients 1-year post-BS, defined as Hba1c\\>6.5% and/or fasting glycaemia\\>6.9mmol/l and/or receiving anti-diabetic drugs for at least 2 months.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ne peuvent pas participer les personnes avec un diabète de type 1, les femmes enceintes ou qui allaitent.",
+          "fact_ids": [
+            "f50",
+            "f53"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ne peuvent pas participer les personnes avec un diabète de type 1, les femmes enceintes ou qui allaitent.",
+          "original": [
+            {
+              "fact_id": "f50",
               "quote": "* Type 1 diabetes",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             },
             {
-              "fact_id": "f74",
-              "quote": "* Immunosuppressive therapy",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            },
-            {
-              "fact_id": "f75",
-              "quote": "* Laxative treatments",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            }
-          ]
-        },
-        {
-          "text": "La grossesse et l’allaitement empêchent aussi la participation.",
-          "fact_ids": [
-            "f78"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "La grossesse et l’allaitement empêchent aussi la participation.",
-          "original": [
-            {
-              "fact_id": "f78",
+              "fact_id": "f53",
               "quote": "* Pregnant or breastfeeding women",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             }
           ]
         },
         {
-          "text": "D'autres critères existent, le centre les vérifiera.",
-          "fact_ids": [],
-          "kind": "guidance",
+          "text": "La participation n'est pas possible en cas d'antibiotiques, actuels ou dans les 3 derniers mois, de laxatifs ou de traitement qui affaiblit les défenses du corps.",
+          "fact_ids": [
+            "f51",
+            "f52"
+          ],
+          "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "D'autres critères existent, le centre les vérifiera.",
-          "original": []
+          "display_text": "La participation n'est pas possible en cas d'antibiotiques, actuels ou dans les 3 derniers mois, de laxatifs ou de traitement qui affaiblit les défenses du corps.",
+          "original": [
+            {
+              "fact_id": "f51",
+              "quote": "Patients receiving antibiotics (ATB) at the selection time or within the 3 previous months",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f52",
+              "quote": "* Immunosuppressive therapy\n* Laxative treatments",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
         }
       ],
       "detailed": [
         {
-          "text": "Les patients concernés ont de 18 à 65 ans et avaient un diabète de type 2 avant la chirurgie, quelle que soit sa sévérité initiale.",
+          "text": "L'étude s'adresse aux adultes de 18 à 65 ans, femmes et hommes, ayant un diabète de type 2.",
           "fact_ids": [
-            "f64",
-            "f65"
+            "f46",
+            "f57",
+            "f14"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Les patients concernés ont de 18 à 65 ans et avaient un diabète de type 2 avant la chirurgie, quelle que soit sa sévérité initiale.",
+          "display_text": "L'étude s'adresse aux adultes de 18 à 65 ans, femmes et hommes, ayant un diabète de type 2.",
           "original": [
             {
-              "fact_id": "f64",
-              "quote": "* Adult patients from 18-65 years old",
+              "fact_id": "f46",
+              "quote": "Adult patients from 18-65 years old",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             },
             {
-              "fact_id": "f65",
-              "quote": "* T2D patients any severity of initial T2D disease before BS",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            }
-          ]
-        },
-        {
-          "text": "Ils doivent avoir eu un bypass gastrique Roux-en-Y ou une sleeve 1 à 5 ans auparavant, avec un IMC avant l’opération ≥35 kg/m².",
-          "fact_ids": [
-            "f66"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Ils doivent avoir eu un bypass gastrique Roux-en-Y ou une sleeve 1 à 5 ans auparavant, avec un IMC avant l’opération ≥35 kg/m².",
-          "original": [
-            {
-              "fact_id": "f66",
-              "quote": "* Who underwent Bariatric surgery (BS) 1 to 5 years before (Roux-en-Y gastric bypass or sleeve, patients with pre-BS BMI≥35kg/m²)",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            }
-          ]
-        },
-        {
-          "text": "L’absence de rémission à 1 an est définie par une HbA1c >6,5 % et/ou une glycémie à jeun >6,9 mmol/l et/ou la prise d’antidiabétiques depuis au moins 2 mois.",
-          "fact_ids": [
-            "f67"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "L’absence de rémission à 1 an est définie par une HbA1c >6,5 % et/ou une glycémie à jeun >6,9 mmol/l et/ou la prise d’antidiabétiques depuis au moins 2 mois.",
-          "original": [
-            {
-              "fact_id": "f67",
-              "quote": "* Non-Diabetic remission (NDR) patients 1-year post-BS, defined as Hba1c\\>6.5% and/or fasting glycaemia\\>6.9mmol/l and/or receiving anti-diabetic drugs for at least 2 months.",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            }
-          ]
-        },
-        {
-          "text": "Les critères comprennent la participation à au moins deux des trois visites de suivi de la première année après la chirurgie bariatrique, la signature d’un consentement éclairé et l’affiliation à un régime de sécurité sociale, hors aide médicale de l’État.",
-          "fact_ids": [
-            "f69",
-            "f70",
-            "f71"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Les critères comprennent la participation à au moins deux des trois visites de suivi de la première année après la chirurgie bariatrique, la signature d’un consentement éclairé et l’affiliation à un régime de sécurité sociale, hors aide médicale de l’État.",
-          "original": [
-            {
-              "fact_id": "f69",
-              "quote": "* Patient compliant to 1rd year follow-up post-BS (who came to at least 2 among the three routine care follow-up visits during the first year (i.e. 3, 6 and 12M)",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+              "fact_id": "f57",
+              "quote": "ALL",
+              "source_path": "protocolSection.eligibilityModule.sex"
             },
             {
-              "fact_id": "f70",
-              "quote": "* Signature of the informed consent",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            },
-            {
-              "fact_id": "f71",
-              "quote": "* Affiliated to a social security regime (except AME)",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+              "fact_id": "f14",
+              "quote": "Type 2 Diabetes",
+              "source_path": "protocolSection.conditionsModule.conditions[1]"
             }
           ]
         },
         {
-          "text": "Le diabète de type 1, les traitements immunosuppresseurs ou laxatifs, la grossesse et l’allaitement font partie des exclusions.",
+          "text": "Ces personnes ont eu une chirurgie de l'obésité 1 à 5 ans auparavant, par bypass gastrique de type Roux-en-Y ou par sleeve, avec un IMC d'au moins 35 kg/m² avant l'opération.",
           "fact_ids": [
-            "f72",
-            "f74",
-            "f75",
-            "f78"
+            "f47"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Le diabète de type 1, les traitements immunosuppresseurs ou laxatifs, la grossesse et l’allaitement font partie des exclusions.",
+          "display_text": "Ces personnes ont eu une chirurgie de l'obésité 1 à 5 ans auparavant, par bypass gastrique de type Roux-en-Y ou par sleeve, avec un IMC d'au moins 35 kg/m² avant l'opération.",
           "original": [
             {
-              "fact_id": "f72",
+              "fact_id": "f47",
+              "quote": "Who underwent Bariatric surgery (BS) 1 to 5 years before (Roux-en-Y gastric bypass or sleeve, patients with pre-BS BMI≥35kg/m²)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Leur diabète n'est pas en rémission 1 an après la chirurgie, c'est-à-dire une HbA1c supérieure à 6,5 % et/ou une glycémie à jeun supérieure à 6,9 mmol/l et/ou un traitement contre le diabète depuis au moins 2 mois.",
+          "fact_ids": [
+            "f48"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Leur diabète n'est pas en rémission 1 an après la chirurgie, c'est-à-dire une HbA1c supérieure à 6,5 % et/ou une glycémie à jeun supérieure à 6,9 mmol/l et/ou un traitement contre le diabète depuis au moins 2 mois.",
+          "original": [
+            {
+              "fact_id": "f48",
+              "quote": "Non-Diabetic remission (NDR) patients 1-year post-BS, defined as Hba1c\\>6.5% and/or fasting glycaemia\\>6.9mmol/l and/or receiving anti-diabetic drugs for at least 2 months.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "L'équipe choisit de préférence des personnes dont le diabète n'est pas contrôlé, avec une HbA1c supérieure à 7 %, et qui acceptent de recevoir un inhibiteur de la pompe à protons, un médicament qui réduit l'acidité de l'estomac.",
+          "fact_ids": [
+            "f49"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'équipe choisit de préférence des personnes dont le diabète n'est pas contrôlé, avec une HbA1c supérieure à 7 %, et qui acceptent de recevoir un inhibiteur de la pompe à protons, un médicament qui réduit l'acidité de l'estomac.",
+          "original": [
+            {
+              "fact_id": "f49",
+              "quote": "We will rather select patients with uncontrolled diabetes with Hba1c\\>7% and willing to receive proton pump inhibitor (PPI)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les personnes ayant un diabète de type 1, ainsi que les femmes enceintes ou qui allaitent, ne peuvent pas participer.",
+          "fact_ids": [
+            "f50",
+            "f53"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les personnes ayant un diabète de type 1, ainsi que les femmes enceintes ou qui allaitent, ne peuvent pas participer.",
+          "original": [
+            {
+              "fact_id": "f50",
               "quote": "* Type 1 diabetes",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             },
             {
-              "fact_id": "f74",
-              "quote": "* Immunosuppressive therapy",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            },
-            {
-              "fact_id": "f75",
-              "quote": "* Laxative treatments",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            },
-            {
-              "fact_id": "f78",
+              "fact_id": "f53",
               "quote": "* Pregnant or breastfeeding women",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             }
           ]
         },
         {
-          "text": "Une prise d’antibiotiques en cours ou dans les 3 mois précédents exclut la sélection initiale, mais une répartition dans les groupes peut être proposée 3 mois après leur arrêt si la personne accepte de participer.",
+          "text": "Sont également exclues les personnes prenant des antibiotiques au moment de la sélection ou dans les 3 mois précédents, un traitement immunosuppresseur ou des laxatifs.",
           "fact_ids": [
-            "f73"
+            "f51",
+            "f52"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Une prise d’antibiotiques en cours ou dans les 3 mois précédents exclut la sélection initiale, mais une répartition dans les groupes peut être proposée 3 mois après leur arrêt si la personne accepte de participer.",
+          "display_text": "Sont également exclues les personnes prenant des antibiotiques au moment de la sélection ou dans les 3 mois précédents, un traitement immunosuppresseur ou des laxatifs.",
           "original": [
             {
-              "fact_id": "f73",
-              "quote": "* Patients receiving antibiotics (ATB) at the selection time or within the 3 previous months (if agreeing to participate to the study, the patients will be proposed randomization 3 months after stopping ATB)",
+              "fact_id": "f51",
+              "quote": "Patients receiving antibiotics (ATB) at the selection time or within the 3 previous months",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f52",
+              "quote": "* Immunosuppressive therapy\n* Laxative treatments",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             }
           ]
         },
         {
-          "text": "Les donneurs constituent une population distincte, âgée d’au moins 18 ans et de moins de 50 ans, avec un IMC strictement compris entre 18 et 25 kg/m².",
+          "text": "Les donneurs de selles ont entre 18 et moins de 50 ans, un IMC entre 18 et 25 kg/m², une glycémie à jeun inférieure à 6 mmol/l, une HbA1c inférieure à 5,9 %, et aucun antécédent familial d'obésité ou de diabète ni antécédent personnel de surpoids.",
           "fact_ids": [
-            "f82",
-            "f83"
+            "f54",
+            "f55",
+            "f56"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Les donneurs constituent une population distincte, âgée d’au moins 18 ans et de moins de 50 ans, avec un IMC strictement compris entre 18 et 25 kg/m².",
+          "display_text": "Les donneurs de selles ont entre 18 et moins de 50 ans, un IMC entre 18 et 25 kg/m², une glycémie à jeun inférieure à 6 mmol/l, une HbA1c inférieure à 5,9 %, et aucun antécédent familial d'obésité ou de diabète ni antécédent personnel de surpoids.",
           "original": [
             {
-              "fact_id": "f82",
-              "quote": "* Age ≥ 18 years and \\< 50 years",
+              "fact_id": "f54",
+              "quote": "* Age ≥ 18 years and \\< 50 years\n* Lean individuals (18\\<BMI\\<25kg/m²)",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             },
             {
-              "fact_id": "f83",
-              "quote": "* Lean individuals (18\\<BMI\\<25kg/m²)",
+              "fact_id": "f55",
+              "quote": "Euglycemic: fasting glycemia \\<6mmol/l; Hba1c \\<5.9%",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f56",
+              "quote": "Familial history of obesity or diabetes and personal history of overweight/obesity",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             }
           ]
@@ -544,73 +847,68 @@
       ],
       "original": [
         {
-          "fact_id": "f64",
-          "quote": "* Adult patients from 18-65 years old",
+          "fact_id": "f46",
+          "quote": "Adult patients from 18-65 years old",
           "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
         },
         {
-          "fact_id": "f65",
-          "quote": "* T2D patients any severity of initial T2D disease before BS",
+          "fact_id": "f57",
+          "quote": "ALL",
+          "source_path": "protocolSection.eligibilityModule.sex"
+        },
+        {
+          "fact_id": "f14",
+          "quote": "Type 2 Diabetes",
+          "source_path": "protocolSection.conditionsModule.conditions[1]"
+        },
+        {
+          "fact_id": "f47",
+          "quote": "Who underwent Bariatric surgery (BS) 1 to 5 years before (Roux-en-Y gastric bypass or sleeve, patients with pre-BS BMI≥35kg/m²)",
           "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
         },
         {
-          "fact_id": "f66",
-          "quote": "* Who underwent Bariatric surgery (BS) 1 to 5 years before (Roux-en-Y gastric bypass or sleeve, patients with pre-BS BMI≥35kg/m²)",
+          "fact_id": "f48",
+          "quote": "Non-Diabetic remission (NDR) patients 1-year post-BS, defined as Hba1c\\>6.5% and/or fasting glycaemia\\>6.9mmol/l and/or receiving anti-diabetic drugs for at least 2 months.",
           "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
         },
         {
-          "fact_id": "f67",
-          "quote": "* Non-Diabetic remission (NDR) patients 1-year post-BS, defined as Hba1c\\>6.5% and/or fasting glycaemia\\>6.9mmol/l and/or receiving anti-diabetic drugs for at least 2 months.",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f72",
+          "fact_id": "f50",
           "quote": "* Type 1 diabetes",
           "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
         },
         {
-          "fact_id": "f74",
-          "quote": "* Immunosuppressive therapy",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f75",
-          "quote": "* Laxative treatments",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f78",
+          "fact_id": "f53",
           "quote": "* Pregnant or breastfeeding women",
           "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
         },
         {
-          "fact_id": "f69",
-          "quote": "* Patient compliant to 1rd year follow-up post-BS (who came to at least 2 among the three routine care follow-up visits during the first year (i.e. 3, 6 and 12M)",
+          "fact_id": "f51",
+          "quote": "Patients receiving antibiotics (ATB) at the selection time or within the 3 previous months",
           "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
         },
         {
-          "fact_id": "f70",
-          "quote": "* Signature of the informed consent",
+          "fact_id": "f52",
+          "quote": "* Immunosuppressive therapy\n* Laxative treatments",
           "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
         },
         {
-          "fact_id": "f71",
-          "quote": "* Affiliated to a social security regime (except AME)",
+          "fact_id": "f49",
+          "quote": "We will rather select patients with uncontrolled diabetes with Hba1c\\>7% and willing to receive proton pump inhibitor (PPI)",
           "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
         },
         {
-          "fact_id": "f73",
-          "quote": "* Patients receiving antibiotics (ATB) at the selection time or within the 3 previous months (if agreeing to participate to the study, the patients will be proposed randomization 3 months after stopping ATB)",
+          "fact_id": "f54",
+          "quote": "* Age ≥ 18 years and \\< 50 years\n* Lean individuals (18\\<BMI\\<25kg/m²)",
           "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
         },
         {
-          "fact_id": "f82",
-          "quote": "* Age ≥ 18 years and \\< 50 years",
+          "fact_id": "f55",
+          "quote": "Euglycemic: fasting glycemia \\<6mmol/l; Hba1c \\<5.9%",
           "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
         },
         {
-          "fact_id": "f83",
-          "quote": "* Lean individuals (18\\<BMI\\<25kg/m²)",
+          "fact_id": "f56",
+          "quote": "Familial history of obesity or diabetes and personal history of overweight/obesity",
           "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
         }
       ]
@@ -619,17 +917,16 @@
       "heading": "À quoi ressemblera ma participation ?",
       "simple": [
         {
-          "text": "Le hasard détermine le groupe : capsules de microbiote ou capsules placebo.",
+          "text": "Un tirage au sort place chaque participant dans un groupe.",
           "fact_ids": [
             "f17",
-            "f25",
-            "f27"
+            "f18"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Le hasard détermine le groupe : capsules de microbiote ou capsules placebo.",
+          "display_text": "Un tirage au sort place chaque participant dans un groupe.",
           "original": [
             {
               "fact_id": "f17",
@@ -637,148 +934,18 @@
               "source_path": "protocolSection.designModule.designInfo.allocation"
             },
             {
-              "fact_id": "f25",
-              "quote": "Drug: Capsulized fecal microbiota transfer containing the healthy feces + stool dilution solution",
-              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].interventionNames[0]"
-            },
-            {
-              "fact_id": "f27",
-              "quote": "Drug: Capsulized placebo transfer containing dilution solution",
-              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].interventionNames[0]"
+              "fact_id": "f18",
+              "quote": "PARALLEL",
+              "source_path": "protocolSection.designModule.designInfo.interventionModel"
             }
           ]
         },
         {
-          "text": "Chaque administration comprend 30 capsules au total sur 2 jours, avec 3 prises par jour.",
+          "text": "Un groupe reçoit le transfert de selles et l'autre le placebo, sans que vous, les soignants ou les chercheurs sachiez lequel.",
           "fact_ids": [
-            "f28",
-            "f31"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Chaque administration comprend 30 capsules au total sur 2 jours, avec 3 prises par jour.",
-          "original": [
-            {
-              "fact_id": "f28",
-              "quote": "1 FMT=30 capsulized FMT given during 2 days in several intakes per day (3 intakes per day).",
-              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
-            },
-            {
-              "fact_id": "f31",
-              "quote": "1 Placebo of FMT=30 capsulized given during 2 days in several intakes per day (3 intakes per day).",
-              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
-            }
-          ]
-        },
-        {
-          "text": "De nouvelles administrations sont prévues à 6 et 12 semaines selon l’évolution de l’HbA1c.",
-          "fact_ids": [
-            "f30",
-            "f33"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "De nouvelles administrations sont prévues à 6 et 12 semaines selon l’évolution de l’HbA1c.",
-          "original": [
-            {
-              "fact_id": "f30",
-              "quote": "Further treatment(s) will be given again at 6 and 12 weeks if we do not observe a change of Hba1c of at least -0.15% in patients who have Hba1c at inclusion \\<7%; of at least -0.4% in patients who have Hba1c at inclusion ≤8% and of at least -0.7% in patients who have Hba1c at inclusion \\>8%.",
-              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
-            },
-            {
-              "fact_id": "f33",
-              "quote": "Further treatment(s) will be given again at 6 and 12 weeks if we do not observe a change of Hba1c of at least -0.15% in patients who have Hba1c at inclusion \\<7%; of at least -0.4% in patients who have Hba1c at inclusion ≤8% and of at least -0.7% in patients who have Hba1c at inclusion \\>8%.",
-              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
-            }
-          ]
-        },
-        {
-          "text": "Le suivi de l’HbA1c et de la sécurité se poursuit jusqu’à 2 ans.",
-          "fact_ids": [
-            "f36",
-            "f60"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Le suivi de l’HbA1c et de la sécurité se poursuit jusqu’à 2 ans.",
-          "original": [
-            {
-              "fact_id": "f36",
-              "quote": "Evolution of Hba1c from baseline to 2 years post-randomization",
-              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
-            },
-            {
-              "fact_id": "f60",
-              "quote": "From baseline to 2 years post-randomization",
-              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[9].timeFrame"
-            }
-          ]
-        }
-      ],
-      "detailed": [
-        {
-          "text": "Les participants sont répartis au hasard entre le groupe recevant le microbiote de donneurs sains, minces, non obèses et euglycémiques et le groupe placebo.",
-          "fact_ids": [
-            "f17",
             "f24",
-            "f26"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Les participants sont répartis au hasard entre le groupe recevant le microbiote de donneurs sains, minces, non obèses et euglycémiques et le groupe placebo.",
-          "original": [
-            {
-              "fact_id": "f17",
-              "quote": "RANDOMIZED",
-              "source_path": "protocolSection.designModule.designInfo.allocation"
-            },
-            {
-              "fact_id": "f24",
-              "quote": "FMT (from healthy lean euglycemic non-obese donors)",
-              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
-            },
-            {
-              "fact_id": "f26",
-              "quote": "Placebo of FMT",
-              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
-            }
-          ]
-        },
-        {
-          "text": "Les capsules du premier groupe contiennent des selles saines et une solution de dilution, tandis que les capsules placebo contiennent la solution de dilution.",
-          "fact_ids": [
             "f25",
-            "f27"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Les capsules du premier groupe contiennent des selles saines et une solution de dilution, tandis que les capsules placebo contiennent la solution de dilution.",
-          "original": [
-            {
-              "fact_id": "f25",
-              "quote": "Drug: Capsulized fecal microbiota transfer containing the healthy feces + stool dilution solution",
-              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].interventionNames[0]"
-            },
-            {
-              "fact_id": "f27",
-              "quote": "Drug: Capsulized placebo transfer containing dilution solution",
-              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].interventionNames[0]"
-            }
-          ]
-        },
-        {
-          "text": "Les participants, les soignants et les investigateurs ne connaissent pas le groupe attribué.",
-          "fact_ids": [
+            "f20",
             "f21",
             "f22",
             "f23"
@@ -787,8 +954,23 @@
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Les participants, les soignants et les investigateurs ne connaissent pas le groupe attribué.",
+          "display_text": "Un groupe reçoit le transfert de selles et l'autre le placebo, sans que vous, les soignants ou les chercheurs sachiez lequel.",
           "original": [
+            {
+              "fact_id": "f24",
+              "quote": "FMT (from healthy lean euglycemic non-obese donors)",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            },
+            {
+              "fact_id": "f25",
+              "quote": "Placebo of FMT",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "TRIPLE",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+            },
             {
               "fact_id": "f21",
               "quote": "PARTICIPANT",
@@ -807,134 +989,286 @@
           ]
         },
         {
-          "text": "La première administration suit la répartition dans les groupes et comprend, dans chaque groupe, 30 capsules au total sur 2 jours, en 3 prises quotidiennes.",
+          "text": "Un traitement compte 30 gélules, prises 3 fois par jour pendant 2 jours.",
           "fact_ids": [
-            "f28",
-            "f29",
-            "f31",
-            "f32"
+            "f27",
+            "f29"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "La première administration suit la répartition dans les groupes et comprend, dans chaque groupe, 30 capsules au total sur 2 jours, en 3 prises quotidiennes.",
+          "display_text": "Un traitement compte 30 gélules, prises 3 fois par jour pendant 2 jours.",
           "original": [
             {
-              "fact_id": "f28",
+              "fact_id": "f27",
               "quote": "1 FMT=30 capsulized FMT given during 2 days in several intakes per day (3 intakes per day).",
               "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
             },
             {
               "fact_id": "f29",
-              "quote": "FMT will be performed at baseline after randomization.",
-              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
-            },
-            {
-              "fact_id": "f31",
               "quote": "1 Placebo of FMT=30 capsulized given during 2 days in several intakes per day (3 intakes per day).",
               "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
-            },
-            {
-              "fact_id": "f32",
-              "quote": "Placebo of FMT will be performed at baseline after randomization.",
-              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
             }
           ]
         },
         {
-          "text": "Des administrations supplémentaires sont prévues à 6 et 12 semaines si l’évolution de l’HbA1c n’atteint pas les seuils prévus.",
+          "text": "Il est donné au début, puis peut être répété à 6 et 12 semaines si l'HbA1c ne baisse pas assez.",
           "fact_ids": [
-            "f30",
-            "f33"
+            "f28",
+            "f30"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Des administrations supplémentaires sont prévues à 6 et 12 semaines si l’évolution de l’HbA1c n’atteint pas les seuils prévus.",
+          "display_text": "Il est donné au début, puis peut être répété à 6 et 12 semaines si l'HbA1c ne baisse pas assez.",
           "original": [
             {
-              "fact_id": "f30",
-              "quote": "Further treatment(s) will be given again at 6 and 12 weeks if we do not observe a change of Hba1c of at least -0.15% in patients who have Hba1c at inclusion \\<7%; of at least -0.4% in patients who have Hba1c at inclusion ≤8% and of at least -0.7% in patients who have Hba1c at inclusion \\>8%.",
+              "fact_id": "f28",
+              "quote": "FMT will be performed at baseline after randomization. Further treatment(s) will be given again at 6 and 12 weeks if we do not observe a change of Hba1c of at least -0.15% in patients who have Hba1c at inclusion \\<7%; of at least -0.4% in patients who have Hba1c at inclusion ≤8% and of at least -0.7% in patients who have Hba1c at inclusion \\>8%.",
               "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
             },
             {
-              "fact_id": "f33",
-              "quote": "Further treatment(s) will be given again at 6 and 12 weeks if we do not observe a change of Hba1c of at least -0.15% in patients who have Hba1c at inclusion \\<7%; of at least -0.4% in patients who have Hba1c at inclusion ≤8% and of at least -0.7% in patients who have Hba1c at inclusion \\>8%.",
+              "fact_id": "f30",
+              "quote": "Placebo of FMT will be performed at baseline after randomization. Further treatment(s) will be given again at 6 and 12 weeks",
               "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
             }
           ]
         },
         {
-          "text": "L’HbA1c, le peptide C et la qualité de vie sont évalués à l’entrée dans l’étude, à 6, 12, 18 et 24 semaines, puis à 1 et 2 ans.",
+          "text": "Des visites sont prévues au début, à 6, 12, 18 et 24 semaines, puis à 1 an et 2 ans.",
           "fact_ids": [
-            "f37",
-            "f39",
-            "f63"
+            "f34"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "L’HbA1c, le peptide C et la qualité de vie sont évalués à l’entrée dans l’étude, à 6, 12, 18 et 24 semaines, puis à 1 et 2 ans.",
+          "display_text": "Des visites sont prévues au début, à 6, 12, 18 et 24 semaines, puis à 1 an et 2 ans.",
           "original": [
             {
-              "fact_id": "f37",
+              "fact_id": "f34",
               "quote": "At baseline and at 6 weeks, 12 weeks, 18 weeks, 24 weeks, 1 year and 2 years post randomization",
               "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].timeFrame"
-            },
-            {
-              "fact_id": "f39",
-              "quote": "At baseline and at 6 weeks, 12 weeks, 18 weeks, 24 weeks, 1 year and 2 years post randomization",
-              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
-            },
-            {
-              "fact_id": "f63",
-              "quote": "At baseline and at 6 weeks, 12 weeks, 18 weeks, 24 weeks, 1 year and 2 years post randomization",
-              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[10].timeFrame"
             }
           ]
         },
         {
-          "text": "Le suivi comprend aussi le port d’un holter glycémique pendant 3 jours à plusieurs moments pour recueillir les variations de la glycémie.",
+          "text": "Un holter glycémique, un petit capteur qui mesure le sucre en continu, est porté 3 jours au début, à 6 semaines et à 6 mois.",
           "fact_ids": [
-            "f47"
+            "f39"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Le suivi comprend aussi le port d’un holter glycémique pendant 3 jours à plusieurs moments pour recueillir les variations de la glycémie.",
+          "display_text": "Un holter glycémique, un petit capteur qui mesure le sucre en continu, est porté 3 jours au début, à 6 semaines et à 6 mois.",
           "original": [
             {
-              "fact_id": "f47",
-              "quote": "Glycemic holter will be placed on the patient for 3 days at baseline, 6 weeks and 6 months and will collect glycemic curve excursions that will further be compared at the different visits (baseline, 6 and 24 weeks).",
+              "fact_id": "f39",
+              "quote": "Glycemic holter will be placed on the patient for 3 days at baseline, 6 weeks and 6 months",
               "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].description"
             }
           ]
         },
         {
-          "text": "À chaque visite, l’équipe prévoit de rechercher une fièvre, des ballonnements, une diarrhée ou des régurgitations, avec une surveillance de la sécurité jusqu’à 2 ans.",
+          "text": "À chaque visite, l'équipe vérifie si vous avez de la fièvre, un ventre gonflé, une diarrhée ou des remontées de l'estomac.",
           "fact_ids": [
-            "f59",
-            "f60"
+            "f44"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "À chaque visite, l’équipe prévoit de rechercher une fièvre, des ballonnements, une diarrhée ou des régurgitations, avec une surveillance de la sécurité jusqu’à 2 ans.",
+          "display_text": "À chaque visite, l'équipe vérifie si vous avez de la fièvre, un ventre gonflé, une diarrhée ou des remontées de l'estomac.",
           "original": [
             {
-              "fact_id": "f59",
+              "fact_id": "f44",
               "quote": "Evaluate safety and AE by a systematic screening regarding fever, bloating, diarrhoea, regurgitation at each visit",
               "source_path": "protocolSection.outcomesModule.secondaryOutcomes[9].description"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Après le tirage au sort, chaque participant reçoit soit le transfert de microbiote fécal, soit le placebo, et ni le participant, ni les soignants, ni les chercheurs ne savent quel produit est donné.",
+          "fact_ids": [
+            "f17",
+            "f20",
+            "f21",
+            "f22",
+            "f23",
+            "f24",
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Après le tirage au sort, chaque participant reçoit soit le transfert de microbiote fécal, soit le placebo, et ni le participant, ni les soignants, ni les chercheurs ne savent quel produit est donné.",
+          "original": [
+            {
+              "fact_id": "f17",
+              "quote": "RANDOMIZED",
+              "source_path": "protocolSection.designModule.designInfo.allocation"
             },
             {
-              "fact_id": "f60",
-              "quote": "From baseline to 2 years post-randomization",
-              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[9].timeFrame"
+              "fact_id": "f20",
+              "quote": "TRIPLE",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+            },
+            {
+              "fact_id": "f21",
+              "quote": "PARTICIPANT",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[0]"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "CARE_PROVIDER",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[1]"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "INVESTIGATOR",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[2]"
+            },
+            {
+              "fact_id": "f24",
+              "quote": "FMT (from healthy lean euglycemic non-obese donors)",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            },
+            {
+              "fact_id": "f25",
+              "quote": "Placebo of FMT",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Un traitement, qu'il s'agisse du transfert ou du placebo, correspond à 30 gélules prises sur 2 jours, en 3 prises par jour.",
+          "fact_ids": [
+            "f27",
+            "f29"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un traitement, qu'il s'agisse du transfert ou du placebo, correspond à 30 gélules prises sur 2 jours, en 3 prises par jour.",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "1 FMT=30 capsulized FMT given during 2 days in several intakes per day (3 intakes per day).",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f29",
+              "quote": "1 Placebo of FMT=30 capsulized given during 2 days in several intakes per day (3 intakes per day).",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Le premier traitement est donné au début, puis il peut être répété à 6 et 12 semaines si l'HbA1c ne baisse pas assez.",
+          "fact_ids": [
+            "f28",
+            "f30"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le premier traitement est donné au début, puis il peut être répété à 6 et 12 semaines si l'HbA1c ne baisse pas assez.",
+          "original": [
+            {
+              "fact_id": "f28",
+              "quote": "FMT will be performed at baseline after randomization. Further treatment(s) will be given again at 6 and 12 weeks if we do not observe a change of Hba1c of at least -0.15% in patients who have Hba1c at inclusion \\<7%; of at least -0.4% in patients who have Hba1c at inclusion ≤8% and of at least -0.7% in patients who have Hba1c at inclusion \\>8%.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f30",
+              "quote": "Placebo of FMT will be performed at baseline after randomization. Further treatment(s) will be given again at 6 and 12 weeks",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Le suivi comprend des visites au début, puis à 6, 12, 18 et 24 semaines, à 1 an et à 2 ans après le tirage au sort.",
+          "fact_ids": [
+            "f34"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le suivi comprend des visites au début, puis à 6, 12, 18 et 24 semaines, à 1 an et à 2 ans après le tirage au sort.",
+          "original": [
+            {
+              "fact_id": "f34",
+              "quote": "At baseline and at 6 weeks, 12 weeks, 18 weeks, 24 weeks, 1 year and 2 years post randomization",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Un holter glycémique, qui enregistre le taux de sucre en continu, est posé pendant 3 jours au début, à 6 semaines et à 6 mois.",
+          "fact_ids": [
+            "f38",
+            "f39"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un holter glycémique, qui enregistre le taux de sucre en continu, est posé pendant 3 jours au début, à 6 semaines et à 6 mois.",
+          "original": [
+            {
+              "fact_id": "f38",
+              "quote": "Glycaemia profile (using glycemic holter) changes from baseline to 6 weeks and 24 weeks",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].measure"
+            },
+            {
+              "fact_id": "f39",
+              "quote": "Glycemic holter will be placed on the patient for 3 days at baseline, 6 weeks and 6 months",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].description"
+            }
+          ]
+        },
+        {
+          "text": "À chaque visite, l'équipe recherche systématiquement des effets indésirables : fièvre, ballonnements, diarrhée et régurgitations, c'est-à-dire des remontées du contenu de l'estomac.",
+          "fact_ids": [
+            "f44"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "À chaque visite, l'équipe recherche systématiquement des effets indésirables : fièvre, ballonnements, diarrhée et régurgitations, c'est-à-dire des remontées du contenu de l'estomac.",
+          "original": [
+            {
+              "fact_id": "f44",
+              "quote": "Evaluate safety and AE by a systematic screening regarding fever, bloating, diarrhoea, regurgitation at each visit",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[9].description"
+            }
+          ]
+        },
+        {
+          "text": "La qualité de vie est évaluée avec un questionnaire appelé SF36, avant et après le traitement, et comparée entre les groupes de traitement.",
+          "fact_ids": [
+            "f45"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La qualité de vie est évaluée avec un questionnaire appelé SF36, avant et après le traitement, et comparée entre les groupes de traitement.",
+          "original": [
+            {
+              "fact_id": "f45",
+              "quote": "Evaluate changes in quality of life after capsulized FMT (baseline vs. after FMT and between treatment groups using SF36 questionnaire)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[10].description"
             }
           ]
         }
@@ -946,44 +1280,9 @@
           "source_path": "protocolSection.designModule.designInfo.allocation"
         },
         {
-          "fact_id": "f25",
-          "quote": "Drug: Capsulized fecal microbiota transfer containing the healthy feces + stool dilution solution",
-          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].interventionNames[0]"
-        },
-        {
-          "fact_id": "f27",
-          "quote": "Drug: Capsulized placebo transfer containing dilution solution",
-          "source_path": "protocolSection.armsInterventionsModule.armGroups[1].interventionNames[0]"
-        },
-        {
-          "fact_id": "f28",
-          "quote": "1 FMT=30 capsulized FMT given during 2 days in several intakes per day (3 intakes per day).",
-          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
-        },
-        {
-          "fact_id": "f31",
-          "quote": "1 Placebo of FMT=30 capsulized given during 2 days in several intakes per day (3 intakes per day).",
-          "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
-        },
-        {
-          "fact_id": "f30",
-          "quote": "Further treatment(s) will be given again at 6 and 12 weeks if we do not observe a change of Hba1c of at least -0.15% in patients who have Hba1c at inclusion \\<7%; of at least -0.4% in patients who have Hba1c at inclusion ≤8% and of at least -0.7% in patients who have Hba1c at inclusion \\>8%.",
-          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
-        },
-        {
-          "fact_id": "f33",
-          "quote": "Further treatment(s) will be given again at 6 and 12 weeks if we do not observe a change of Hba1c of at least -0.15% in patients who have Hba1c at inclusion \\<7%; of at least -0.4% in patients who have Hba1c at inclusion ≤8% and of at least -0.7% in patients who have Hba1c at inclusion \\>8%.",
-          "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
-        },
-        {
-          "fact_id": "f36",
-          "quote": "Evolution of Hba1c from baseline to 2 years post-randomization",
-          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
-        },
-        {
-          "fact_id": "f60",
-          "quote": "From baseline to 2 years post-randomization",
-          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[9].timeFrame"
+          "fact_id": "f18",
+          "quote": "PARALLEL",
+          "source_path": "protocolSection.designModule.designInfo.interventionModel"
         },
         {
           "fact_id": "f24",
@@ -991,9 +1290,14 @@
           "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
         },
         {
-          "fact_id": "f26",
+          "fact_id": "f25",
           "quote": "Placebo of FMT",
           "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "TRIPLE",
+          "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
         },
         {
           "fact_id": "f21",
@@ -1011,39 +1315,49 @@
           "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[2]"
         },
         {
-          "fact_id": "f29",
-          "quote": "FMT will be performed at baseline after randomization.",
+          "fact_id": "f27",
+          "quote": "1 FMT=30 capsulized FMT given during 2 days in several intakes per day (3 intakes per day).",
           "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
         },
         {
-          "fact_id": "f32",
-          "quote": "Placebo of FMT will be performed at baseline after randomization.",
+          "fact_id": "f29",
+          "quote": "1 Placebo of FMT=30 capsulized given during 2 days in several intakes per day (3 intakes per day).",
           "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
         },
         {
-          "fact_id": "f37",
+          "fact_id": "f28",
+          "quote": "FMT will be performed at baseline after randomization. Further treatment(s) will be given again at 6 and 12 weeks if we do not observe a change of Hba1c of at least -0.15% in patients who have Hba1c at inclusion \\<7%; of at least -0.4% in patients who have Hba1c at inclusion ≤8% and of at least -0.7% in patients who have Hba1c at inclusion \\>8%.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "Placebo of FMT will be performed at baseline after randomization. Further treatment(s) will be given again at 6 and 12 weeks",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+        },
+        {
+          "fact_id": "f34",
           "quote": "At baseline and at 6 weeks, 12 weeks, 18 weeks, 24 weeks, 1 year and 2 years post randomization",
           "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].timeFrame"
         },
         {
           "fact_id": "f39",
-          "quote": "At baseline and at 6 weeks, 12 weeks, 18 weeks, 24 weeks, 1 year and 2 years post randomization",
-          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
-        },
-        {
-          "fact_id": "f63",
-          "quote": "At baseline and at 6 weeks, 12 weeks, 18 weeks, 24 weeks, 1 year and 2 years post randomization",
-          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[10].timeFrame"
-        },
-        {
-          "fact_id": "f47",
-          "quote": "Glycemic holter will be placed on the patient for 3 days at baseline, 6 weeks and 6 months and will collect glycemic curve excursions that will further be compared at the different visits (baseline, 6 and 24 weeks).",
+          "quote": "Glycemic holter will be placed on the patient for 3 days at baseline, 6 weeks and 6 months",
           "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].description"
         },
         {
-          "fact_id": "f59",
+          "fact_id": "f44",
           "quote": "Evaluate safety and AE by a systematic screening regarding fever, bloating, diarrhoea, regurgitation at each visit",
           "source_path": "protocolSection.outcomesModule.secondaryOutcomes[9].description"
+        },
+        {
+          "fact_id": "f38",
+          "quote": "Glycaemia profile (using glycemic holter) changes from baseline to 6 weeks and 24 weeks",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].measure"
+        },
+        {
+          "fact_id": "f45",
+          "quote": "Evaluate changes in quality of life after capsulized FMT (baseline vs. after FMT and between treatment groups using SF36 questionnaire)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[10].description"
         }
       ]
     },
@@ -1051,21 +1365,39 @@
       "heading": "Pourquoi participer ?",
       "simple": [
         {
-          "text": "L’étude cherche à savoir si le transfert de microbiote améliore le contrôle du diabète après la chirurgie.",
+          "text": "Les études passées sur ce transfert comptaient peu de patients.",
           "fact_ids": [
-            "f1",
+            "f10"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les études passées sur ce transfert comptaient peu de patients.",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "Yet these studies have included a small number of patients, non T2D and did not test oral FMT.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "L'équipe veut donc savoir si ce transfert aide à contrôler le diabète après la chirurgie.",
+          "fact_ids": [
+            "f11",
             "f12"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "L’étude cherche à savoir si le transfert de microbiote améliore le contrôle du diabète après la chirurgie.",
+          "display_text": "L'équipe veut donc savoir si ce transfert aide à contrôler le diabète après la chirurgie.",
           "original": [
             {
-              "fact_id": "f1",
-              "quote": "Fecal Microbiota Transfer to Improve Diabetes Control Post-bariatric Surgery",
-              "source_path": "protocolSection.identificationModule.briefTitle"
+              "fact_id": "f11",
+              "quote": "We here hypothesize that an intervention improving dysbiosis after 1-year post-BS might help improve/maintain diabetes control in the long-term.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
             },
             {
               "fact_id": "f12",
@@ -1075,26 +1407,50 @@
           ]
         },
         {
-          "text": "Elle prévoit aussi d’évaluer la sécurité et la qualité de vie.",
+          "text": "Pendant 2 ans, les chercheurs suivront l'HbA1c et le nombre de médicaments contre le diabète.",
           "fact_ids": [
-            "f58",
-            "f61"
+            "f33",
+            "f40"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Elle prévoit aussi d’évaluer la sécurité et la qualité de vie.",
+          "display_text": "Pendant 2 ans, les chercheurs suivront l'HbA1c et le nombre de médicaments contre le diabète.",
           "original": [
             {
-              "fact_id": "f58",
-              "quote": "Evaluate FMT safety",
-              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[9].measure"
+              "fact_id": "f33",
+              "quote": "Evolution of Hba1c from baseline to 2 years post-randomization",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
             },
             {
-              "fact_id": "f61",
-              "quote": "Evaluate quality of life",
-              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[10].measure"
+              "fact_id": "f40",
+              "quote": "Number of anti-diabetic (antiT2D) drugs",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].measure"
+            }
+          ]
+        },
+        {
+          "text": "Ils compteront les patients dont le diabète disparaît, et ceux qui ont besoin d'un traitement de sécurité pour baisser le sucre.",
+          "fact_ids": [
+            "f42",
+            "f43"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ils compteront les patients dont le diabète disparaît, et ceux qui ont besoin d'un traitement de sécurité pour baisser le sucre.",
+          "original": [
+            {
+              "fact_id": "f42",
+              "quote": "Number of patients reaching Diabetic Remission (DR)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[7].measure"
+            },
+            {
+              "fact_id": "f43",
+              "quote": "Proportion of patient needing a \"safety\" glucose lowering treatment to control Hba1c despite FMTs (or placebo)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[8].measure"
             }
           ]
         },
@@ -1111,98 +1467,146 @@
       ],
       "detailed": [
         {
-          "text": "La participation contribue à comparer le transfert de microbiote au placebo sur l’évolution de l’HbA1c à 6 mois.",
+          "text": "Les études précédentes sur le transfert de microbiote fécal incluaient peu de patients, ne portaient pas sur ce type de diabète et n'avaient pas testé la prise par la bouche.",
           "fact_ids": [
-            "f12",
-            "f34"
+            "f10"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "La participation contribue à comparer le transfert de microbiote au placebo sur l’évolution de l’HbA1c à 6 mois.",
+          "display_text": "Les études précédentes sur le transfert de microbiote fécal incluaient peu de patients, ne portaient pas sur ce type de diabète et n'avaient pas testé la prise par la bouche.",
           "original": [
+            {
+              "fact_id": "f10",
+              "quote": "Yet these studies have included a small number of patients, non T2D and did not test oral FMT.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Cette étude cherche à savoir si améliorer l'équilibre des microbes de l'intestin 1 an après la chirurgie pourrait aider à améliorer ou maintenir le contrôle du diabète, ce qui reste une hypothèse.",
+          "fact_ids": [
+            "f11",
+            "f12"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Cette étude cherche à savoir si améliorer l'équilibre des microbes de l'intestin 1 an après la chirurgie pourrait aider à améliorer ou maintenir le contrôle du diabète, ce qui reste une hypothèse.",
+          "original": [
+            {
+              "fact_id": "f11",
+              "quote": "We here hypothesize that an intervention improving dysbiosis after 1-year post-BS might help improve/maintain diabetes control in the long-term.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
             {
               "fact_id": "f12",
               "quote": "We will examine the effects of FMT (from lean healthy donors) vs. placebo transfer in dietary-controlled non-DR patients after 1-year post-BS, on Hba1c reduction evaluated 6 months' post-intervention",
               "source_path": "protocolSection.descriptionModule.briefSummary"
-            },
-            {
-              "fact_id": "f34",
-              "quote": "Hba1c change from baseline to 6 months post randomization",
-              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
             }
           ]
         },
         {
-          "text": "L’étude prévoit également de compter les patients atteignant une rémission du diabète et de suivre le nombre et le type de médicaments antidiabétiques.",
+          "text": "En plus de l'HbA1c à 6 mois, les chercheurs suivront l'HbA1c et le peptide C, un marqueur de la production d'insuline, jusqu'à 2 ans.",
           "fact_ids": [
-            "f50",
-            "f52",
-            "f54"
+            "f31",
+            "f33",
+            "f35"
           ],
           "kind": "fact",
           "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "L’étude prévoit également de compter les patients atteignant une rémission du diabète et de suivre le nombre et le type de médicaments antidiabétiques.",
+          "display_text": "En plus de l'HbA1c à 6 mois, les chercheurs suivront l'HbA1c et le peptide C, un marqueur de la production d'insuline, jusqu'à 2 ans.",
           "original": [
             {
-              "fact_id": "f50",
+              "fact_id": "f31",
+              "quote": "Hba1c change from baseline to 6 months post randomization",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f33",
+              "quote": "Evolution of Hba1c from baseline to 2 years post-randomization",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "Evolution of C-peptide from baseline to 2 years post-randomization",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+            }
+          ]
+        },
+        {
+          "text": "Ils mesureront la sécrétion d'insuline et la résistance à l'insuline jusqu'à 24 semaines, à l'aide de calculs comme HOMA-B, HOMA-IR et l'indice de Disse.",
+          "fact_ids": [
+            "f36",
+            "f37"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ils mesureront la sécrétion d'insuline et la résistance à l'insuline jusqu'à 24 semaines, à l'aide de calculs comme HOMA-B, HOMA-IR et l'indice de Disse.",
+          "original": [
+            {
+              "fact_id": "f36",
+              "quote": "Evolution of insulin secretion from baseline to 24 weeks using the HOMA-B calculator",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+            },
+            {
+              "fact_id": "f37",
+              "quote": "Evolution of insulin resistance from baseline to 24 weeks",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].measure"
+            }
+          ]
+        },
+        {
+          "text": "Le nombre et le type de médicaments contre le diabète seront relevés pendant l'étude.",
+          "fact_ids": [
+            "f40",
+            "f41"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le nombre et le type de médicaments contre le diabète seront relevés pendant l'étude.",
+          "original": [
+            {
+              "fact_id": "f40",
               "quote": "Number of anti-diabetic (antiT2D) drugs",
               "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].measure"
             },
             {
-              "fact_id": "f52",
+              "fact_id": "f41",
               "quote": "Type of antiT2D drugs",
               "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].measure"
-            },
+            }
+          ]
+        },
+        {
+          "text": "L'équipe comptera les patients dont le diabète entre en rémission, ainsi que la proportion de patients ayant besoin d'un traitement de sécurité pour baisser le sucre malgré le transfert ou le placebo.",
+          "fact_ids": [
+            "f42",
+            "f43"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'équipe comptera les patients dont le diabète entre en rémission, ainsi que la proportion de patients ayant besoin d'un traitement de sécurité pour baisser le sucre malgré le transfert ou le placebo.",
+          "original": [
             {
-              "fact_id": "f54",
+              "fact_id": "f42",
               "quote": "Number of patients reaching Diabetic Remission (DR)",
               "source_path": "protocolSection.outcomesModule.secondaryOutcomes[7].measure"
-            }
-          ]
-        },
-        {
-          "text": "La qualité de vie et la sécurité du transfert font aussi partie des évaluations prévues.",
-          "fact_ids": [
-            "f58",
-            "f61"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "La qualité de vie et la sécurité du transfert font aussi partie des évaluations prévues.",
-          "original": [
-            {
-              "fact_id": "f58",
-              "quote": "Evaluate FMT safety",
-              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[9].measure"
             },
             {
-              "fact_id": "f61",
-              "quote": "Evaluate quality of life",
-              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[10].measure"
-            }
-          ]
-        },
-        {
-          "text": "La fièvre, les ballonnements, la diarrhée et les régurgitations sont des symptômes que l’équipe prévoit de rechercher, et non des effets déjà observés dans cette étude.",
-          "fact_ids": [
-            "f59"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "La fièvre, les ballonnements, la diarrhée et les régurgitations sont des symptômes que l’équipe prévoit de rechercher, et non des effets déjà observés dans cette étude.",
-          "original": [
-            {
-              "fact_id": "f59",
-              "quote": "Evaluate safety and AE by a systematic screening regarding fever, bloating, diarrhoea, regurgitation at each visit",
-              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[9].description"
+              "fact_id": "f43",
+              "quote": "Proportion of patient needing a \"safety\" glucose lowering treatment to control Hba1c despite FMTs (or placebo)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[8].measure"
             }
           ]
         },
@@ -1219,9 +1623,14 @@
       ],
       "original": [
         {
-          "fact_id": "f1",
-          "quote": "Fecal Microbiota Transfer to Improve Diabetes Control Post-bariatric Surgery",
-          "source_path": "protocolSection.identificationModule.briefTitle"
+          "fact_id": "f10",
+          "quote": "Yet these studies have included a small number of patients, non T2D and did not test oral FMT.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f11",
+          "quote": "We here hypothesize that an intervention improving dysbiosis after 1-year post-BS might help improve/maintain diabetes control in the long-term.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
         },
         {
           "fact_id": "f12",
@@ -1229,39 +1638,49 @@
           "source_path": "protocolSection.descriptionModule.briefSummary"
         },
         {
-          "fact_id": "f58",
-          "quote": "Evaluate FMT safety",
-          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[9].measure"
+          "fact_id": "f33",
+          "quote": "Evolution of Hba1c from baseline to 2 years post-randomization",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
         },
         {
-          "fact_id": "f61",
-          "quote": "Evaluate quality of life",
-          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[10].measure"
-        },
-        {
-          "fact_id": "f34",
-          "quote": "Hba1c change from baseline to 6 months post randomization",
-          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
-        },
-        {
-          "fact_id": "f50",
+          "fact_id": "f40",
           "quote": "Number of anti-diabetic (antiT2D) drugs",
           "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].measure"
         },
         {
-          "fact_id": "f52",
-          "quote": "Type of antiT2D drugs",
-          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].measure"
-        },
-        {
-          "fact_id": "f54",
+          "fact_id": "f42",
           "quote": "Number of patients reaching Diabetic Remission (DR)",
           "source_path": "protocolSection.outcomesModule.secondaryOutcomes[7].measure"
         },
         {
-          "fact_id": "f59",
-          "quote": "Evaluate safety and AE by a systematic screening regarding fever, bloating, diarrhoea, regurgitation at each visit",
-          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[9].description"
+          "fact_id": "f43",
+          "quote": "Proportion of patient needing a \"safety\" glucose lowering treatment to control Hba1c despite FMTs (or placebo)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[8].measure"
+        },
+        {
+          "fact_id": "f31",
+          "quote": "Hba1c change from baseline to 6 months post randomization",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f35",
+          "quote": "Evolution of C-peptide from baseline to 2 years post-randomization",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+        },
+        {
+          "fact_id": "f36",
+          "quote": "Evolution of insulin secretion from baseline to 24 weeks using the HOMA-B calculator",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+        },
+        {
+          "fact_id": "f37",
+          "quote": "Evolution of insulin resistance from baseline to 24 weeks",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].measure"
+        },
+        {
+          "fact_id": "f41",
+          "quote": "Type of antiT2D drugs",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].measure"
         }
       ]
     },
@@ -1269,68 +1688,80 @@
       "heading": "Que demander à votre médecin ?",
       "simple": [
         {
-          "text": "Mon histoire de diabète et de chirurgie correspond-elle aux critères à examiner pour cette étude ?",
+          "text": "Mon diabète après ma chirurgie correspond-il aux repères d'HbA1c, de sucre à jeun ou de traitement de l'étude ?",
           "fact_ids": [
-            "f65",
-            "f66",
-            "f67"
+            "f48"
           ],
           "kind": "fact",
           "audience": "doctor",
           "status": "validated",
           "reasons": [],
-          "display_text": "Mon histoire de diabète et de chirurgie correspond-elle aux critères à examiner pour cette étude ?",
+          "display_text": "Mon diabète après ma chirurgie correspond-il aux repères d'HbA1c, de sucre à jeun ou de traitement de l'étude ?",
           "original": [
             {
-              "fact_id": "f65",
-              "quote": "* T2D patients any severity of initial T2D disease before BS",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            },
-            {
-              "fact_id": "f66",
-              "quote": "* Who underwent Bariatric surgery (BS) 1 to 5 years before (Roux-en-Y gastric bypass or sleeve, patients with pre-BS BMI≥35kg/m²)",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            },
-            {
-              "fact_id": "f67",
-              "quote": "* Non-Diabetic remission (NDR) patients 1-year post-BS, defined as Hba1c\\>6.5% and/or fasting glycaemia\\>6.9mmol/l and/or receiving anti-diabetic drugs for at least 2 months.",
+              "fact_id": "f48",
+              "quote": "Non-Diabetic remission (NDR) patients 1-year post-BS, defined as Hba1c\\>6.5% and/or fasting glycaemia\\>6.9mmol/l and/or receiving anti-diabetic drugs for at least 2 months.",
               "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
             }
           ]
         },
         {
-          "text": "Comment se passe le port du holter glycémique pendant 3 jours ?",
+          "text": "Pourquoi l'étude demande-t-elle d'accepter un IPP, un médicament qui réduit l'acidité de l'estomac ?",
           "fact_ids": [
-            "f47"
+            "f49"
           ],
           "kind": "fact",
           "audience": "doctor",
           "status": "validated",
           "reasons": [],
-          "display_text": "Comment se passe le port du holter glycémique pendant 3 jours ?",
+          "display_text": "Pourquoi l'étude demande-t-elle d'accepter un IPP, un médicament qui réduit l'acidité de l'estomac ?",
           "original": [
             {
-              "fact_id": "f47",
-              "quote": "Glycemic holter will be placed on the patient for 3 days at baseline, 6 weeks and 6 months and will collect glycemic curve excursions that will further be compared at the different visits (baseline, 6 and 24 weeks).",
+              "fact_id": "f49",
+              "quote": "We will rather select patients with uncontrolled diabetes with Hba1c\\>7% and willing to receive proton pump inhibitor (PPI)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Comment se passent les visites, et comment porter le holter glycémique pendant 3 jours ?",
+          "fact_ids": [
+            "f34",
+            "f39"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment se passent les visites, et comment porter le holter glycémique pendant 3 jours ?",
+          "original": [
+            {
+              "fact_id": "f34",
+              "quote": "At baseline and at 6 weeks, 12 weeks, 18 weeks, 24 weeks, 1 year and 2 years post randomization",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].timeFrame"
+            },
+            {
+              "fact_id": "f39",
+              "quote": "Glycemic holter will be placed on the patient for 3 days at baseline, 6 weeks and 6 months",
               "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].description"
             }
           ]
         },
         {
-          "text": "Quels risques faut-il prendre en compte ?",
+          "text": "Quels frais resteraient à ma charge ?",
           "fact_ids": [],
           "kind": "guidance",
-          "audience": "doctor",
+          "audience": null,
           "status": "validated",
           "reasons": [],
-          "display_text": "Quels risques faut-il prendre en compte ?",
+          "display_text": "Quels frais resteraient à ma charge ?",
           "original": []
         },
         {
           "text": "Comment organiser les déplacements et les rendez-vous ?",
           "fact_ids": [],
           "kind": "guidance",
-          "audience": "centre",
+          "audience": null,
           "status": "validated",
           "reasons": [],
           "display_text": "Comment organiser les déplacements et les rendez-vous ?",
@@ -1339,56 +1770,110 @@
       ],
       "detailed": [
         {
-          "text": "Le type et la date de ma chirurgie, ainsi que mon IMC avant l’opération, correspondent-ils aux critères à examiner ?",
+          "text": "Mon diabète, 1 an après ma chirurgie, correspond-il aux critères de l'étude concernant l'HbA1c, la glycémie à jeun ou les médicaments contre le diabète ?",
           "fact_ids": [
-            "f66"
+            "f47",
+            "f48"
           ],
           "kind": "fact",
           "audience": "doctor",
           "status": "validated",
           "reasons": [],
-          "display_text": "Le type et la date de ma chirurgie, ainsi que mon IMC avant l’opération, correspondent-ils aux critères à examiner ?",
-          "original": [
-            {
-              "fact_id": "f66",
-              "quote": "* Who underwent Bariatric surgery (BS) 1 to 5 years before (Roux-en-Y gastric bypass or sleeve, patients with pre-BS BMI≥35kg/m²)",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            }
-          ]
-        },
-        {
-          "text": "Comment mon HbA1c, ma glycémie à jeun et mes traitements sont-ils pris en compte pour évaluer l’absence de rémission à 1 an ?",
-          "fact_ids": [
-            "f67"
-          ],
-          "kind": "fact",
-          "audience": "doctor",
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Comment mon HbA1c, ma glycémie à jeun et mes traitements sont-ils pris en compte pour évaluer l’absence de rémission à 1 an ?",
-          "original": [
-            {
-              "fact_id": "f67",
-              "quote": "* Non-Diabetic remission (NDR) patients 1-year post-BS, defined as Hba1c\\>6.5% and/or fasting glycaemia\\>6.9mmol/l and/or receiving anti-diabetic drugs for at least 2 months.",
-              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-            }
-          ]
-        },
-        {
-          "text": "Comment se passe le port du holter glycémique pendant 3 jours ?",
-          "fact_ids": [
-            "f47"
-          ],
-          "kind": "fact",
-          "audience": "doctor",
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Comment se passe le port du holter glycémique pendant 3 jours ?",
+          "display_text": "Mon diabète, 1 an après ma chirurgie, correspond-il aux critères de l'étude concernant l'HbA1c, la glycémie à jeun ou les médicaments contre le diabète ?",
           "original": [
             {
               "fact_id": "f47",
-              "quote": "Glycemic holter will be placed on the patient for 3 days at baseline, 6 weeks and 6 months and will collect glycemic curve excursions that will further be compared at the different visits (baseline, 6 and 24 weeks).",
+              "quote": "Who underwent Bariatric surgery (BS) 1 to 5 years before (Roux-en-Y gastric bypass or sleeve, patients with pre-BS BMI≥35kg/m²)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f48",
+              "quote": "Non-Diabetic remission (NDR) patients 1-year post-BS, defined as Hba1c\\>6.5% and/or fasting glycaemia\\>6.9mmol/l and/or receiving anti-diabetic drugs for at least 2 months.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Mes traitements actuels, par exemple des antibiotiques récents, des laxatifs ou un traitement immunosuppresseur, posent-ils un problème pour participer ?",
+          "fact_ids": [
+            "f51",
+            "f52"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mes traitements actuels, par exemple des antibiotiques récents, des laxatifs ou un traitement immunosuppresseur, posent-ils un problème pour participer ?",
+          "original": [
+            {
+              "fact_id": "f51",
+              "quote": "Patients receiving antibiotics (ATB) at the selection time or within the 3 previous months",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f52",
+              "quote": "* Immunosuppressive therapy\n* Laxative treatments",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Pourquoi l'étude demande-t-elle d'accepter un inhibiteur de la pompe à protons, et qu'est-ce que cela implique pour moi ?",
+          "fact_ids": [
+            "f49"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pourquoi l'étude demande-t-elle d'accepter un inhibiteur de la pompe à protons, et qu'est-ce que cela implique pour moi ?",
+          "original": [
+            {
+              "fact_id": "f49",
+              "quote": "We will rather select patients with uncontrolled diabetes with Hba1c\\>7% and willing to receive proton pump inhibitor (PPI)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Combien de visites sur place faut-il prévoir sur 2 ans, et comment se passe la pose du holter glycémique pendant 3 jours ?",
+          "fact_ids": [
+            "f34",
+            "f39"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Combien de visites sur place faut-il prévoir sur 2 ans, et comment se passe la pose du holter glycémique pendant 3 jours ?",
+          "original": [
+            {
+              "fact_id": "f34",
+              "quote": "At baseline and at 6 weeks, 12 weeks, 18 weeks, 24 weeks, 1 year and 2 years post randomization",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].timeFrame"
+            },
+            {
+              "fact_id": "f39",
+              "quote": "Glycemic holter will be placed on the patient for 3 days at baseline, 6 weeks and 6 months",
               "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].description"
+            }
+          ]
+        },
+        {
+          "text": "Que dois-je faire si j'ai de la fièvre, des ballonnements, une diarrhée ou des régurgitations pendant l'étude ?",
+          "fact_ids": [
+            "f44"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Que dois-je faire si j'ai de la fièvre, des ballonnements, une diarrhée ou des régurgitations pendant l'étude ?",
+          "original": [
+            {
+              "fact_id": "f44",
+              "quote": "Evaluate safety and AE by a systematic screening regarding fever, bloating, diarrhoea, regurgitation at each visit",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[9].description"
             }
           ]
         },
@@ -1396,7 +1881,7 @@
           "text": "Quels risques faut-il prendre en compte ?",
           "fact_ids": [],
           "kind": "guidance",
-          "audience": "doctor",
+          "audience": null,
           "status": "validated",
           "reasons": [],
           "display_text": "Quels risques faut-il prendre en compte ?",
@@ -1406,196 +1891,17 @@
           "text": "Quelles autres possibilités puis-je envisager avec mon médecin ?",
           "fact_ids": [],
           "kind": "guidance",
-          "audience": "doctor",
+          "audience": null,
           "status": "validated",
           "reasons": [],
           "display_text": "Quelles autres possibilités puis-je envisager avec mon médecin ?",
           "original": []
         },
         {
-          "text": "Comment organiser les déplacements et les rendez-vous ?",
-          "fact_ids": [],
-          "kind": "guidance",
-          "audience": "centre",
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
-          "original": []
-        }
-      ],
-      "original": [
-        {
-          "fact_id": "f65",
-          "quote": "* T2D patients any severity of initial T2D disease before BS",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f66",
-          "quote": "* Who underwent Bariatric surgery (BS) 1 to 5 years before (Roux-en-Y gastric bypass or sleeve, patients with pre-BS BMI≥35kg/m²)",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f67",
-          "quote": "* Non-Diabetic remission (NDR) patients 1-year post-BS, defined as Hba1c\\>6.5% and/or fasting glycaemia\\>6.9mmol/l and/or receiving anti-diabetic drugs for at least 2 months.",
-          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-        },
-        {
-          "fact_id": "f47",
-          "quote": "Glycemic holter will be placed on the patient for 3 days at baseline, 6 weeks and 6 months and will collect glycemic curve excursions that will further be compared at the different visits (baseline, 6 and 24 weeks).",
-          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].description"
-        }
-      ]
-    },
-    {
-      "heading": "Où ?",
-      "simple": [
-        {
-          "text": "Le centre participant est le Groupe hospitalier Pitié-Salpêtrière, à Paris, en France.",
-          "fact_ids": [
-            "f99",
-            "f101",
-            "f103"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Le centre participant est le Groupe hospitalier Pitié-Salpêtrière, à Paris, en France.",
-          "original": [
-            {
-              "fact_id": "f99",
-              "quote": "Groupe hospitalier Pitié-Salpêtrière",
-              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
-            },
-            {
-              "fact_id": "f101",
-              "quote": "Paris",
-              "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
-            },
-            {
-              "fact_id": "f103",
-              "quote": "France",
-              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
-            }
-          ]
-        },
-        {
-          "text": "Ce centre recrute des participants.",
-          "fact_ids": [
-            "f100"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Ce centre recrute des participants.",
-          "original": [
-            {
-              "fact_id": "f100",
-              "quote": "RECRUITING",
-              "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
-            }
-          ]
-        },
-        {
-          "text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
-          "fact_ids": [],
-          "kind": "guidance",
-          "audience": "centre",
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
-          "original": []
-        }
-      ],
-      "detailed": [
-        {
-          "text": "L’étude se déroule au Groupe hospitalier Pitié-Salpêtrière, à Paris, en France.",
-          "fact_ids": [
-            "f99",
-            "f101",
-            "f103"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "L’étude se déroule au Groupe hospitalier Pitié-Salpêtrière, à Paris, en France.",
-          "original": [
-            {
-              "fact_id": "f99",
-              "quote": "Groupe hospitalier Pitié-Salpêtrière",
-              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
-            },
-            {
-              "fact_id": "f101",
-              "quote": "Paris",
-              "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
-            },
-            {
-              "fact_id": "f103",
-              "quote": "France",
-              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
-            }
-          ]
-        },
-        {
-          "text": "Ce centre recrute des participants.",
-          "fact_ids": [
-            "f100"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Ce centre recrute des participants.",
-          "original": [
-            {
-              "fact_id": "f100",
-              "quote": "RECRUITING",
-              "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
-            }
-          ]
-        },
-        {
-          "text": "La fin de l’étude est estimée à février 2029.",
-          "fact_ids": [
-            "f9",
-            "f10"
-          ],
-          "kind": "fact",
-          "audience": null,
-          "status": "validated",
-          "reasons": [],
-          "display_text": "La fin de l’étude est estimée à février 2029.",
-          "original": [
-            {
-              "fact_id": "f9",
-              "quote": "2029-02",
-              "source_path": "protocolSection.statusModule.completionDateStruct.date"
-            },
-            {
-              "fact_id": "f10",
-              "quote": "ESTIMATED",
-              "source_path": "protocolSection.statusModule.completionDateStruct.type"
-            }
-          ]
-        },
-        {
-          "text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
-          "fact_ids": [],
-          "kind": "guidance",
-          "audience": "centre",
-          "status": "validated",
-          "reasons": [],
-          "display_text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
-          "original": []
-        },
-        {
           "text": "Quels frais resteraient à ma charge ?",
           "fact_ids": [],
           "kind": "guidance",
-          "audience": "centre",
+          "audience": null,
           "status": "validated",
           "reasons": [],
           "display_text": "Quels frais resteraient à ma charge ?",
@@ -1604,34 +1910,239 @@
       ],
       "original": [
         {
-          "fact_id": "f99",
+          "fact_id": "f48",
+          "quote": "Non-Diabetic remission (NDR) patients 1-year post-BS, defined as Hba1c\\>6.5% and/or fasting glycaemia\\>6.9mmol/l and/or receiving anti-diabetic drugs for at least 2 months.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f49",
+          "quote": "We will rather select patients with uncontrolled diabetes with Hba1c\\>7% and willing to receive proton pump inhibitor (PPI)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f34",
+          "quote": "At baseline and at 6 weeks, 12 weeks, 18 weeks, 24 weeks, 1 year and 2 years post randomization",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f39",
+          "quote": "Glycemic holter will be placed on the patient for 3 days at baseline, 6 weeks and 6 months",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].description"
+        },
+        {
+          "fact_id": "f47",
+          "quote": "Who underwent Bariatric surgery (BS) 1 to 5 years before (Roux-en-Y gastric bypass or sleeve, patients with pre-BS BMI≥35kg/m²)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f51",
+          "quote": "Patients receiving antibiotics (ATB) at the selection time or within the 3 previous months",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f52",
+          "quote": "* Immunosuppressive therapy\n* Laxative treatments",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f44",
+          "quote": "Evaluate safety and AE by a systematic screening regarding fever, bloating, diarrhoea, regurgitation at each visit",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[9].description"
+        }
+      ]
+    },
+    {
+      "heading": "Où ?",
+      "simple": [
+        {
+          "text": "L'étude se déroule dans un hôpital de Paris, en France.",
+          "fact_ids": [
+            "f58"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude se déroule dans un hôpital de Paris, en France.",
+          "original": [
+            {
+              "fact_id": "f58",
+              "quote": "Groupe hospitalier Pitié-Salpêtrière",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            }
+          ]
+        },
+        {
+          "text": "Elle a commencé le 21 janvier 2024 et recrute actuellement des participants.",
+          "fact_ids": [
+            "f4",
+            "f3",
+            "f59"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle a commencé le 21 janvier 2024 et recrute actuellement des participants.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "2024-01-21",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            },
+            {
+              "fact_id": "f3",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            },
+            {
+              "fact_id": "f59",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
+            }
+          ]
+        },
+        {
+          "text": "La fin de l'étude est prévue en février 2029.",
+          "fact_ids": [
+            "f5",
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La fin de l'étude est prévue en février 2029.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "2029-02",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f6",
+              "quote": "2029-02",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude a lieu au Groupe hospitalier Pitié-Salpêtrière, à Paris, en France.",
+          "fact_ids": [
+            "f58"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude a lieu au Groupe hospitalier Pitié-Salpêtrière, à Paris, en France.",
+          "original": [
+            {
+              "fact_id": "f58",
+              "quote": "Groupe hospitalier Pitié-Salpêtrière",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            }
+          ]
+        },
+        {
+          "text": "Ce centre recrute actuellement des participants.",
+          "fact_ids": [
+            "f3",
+            "f59"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ce centre recrute actuellement des participants.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            },
+            {
+              "fact_id": "f59",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
+            }
+          ]
+        },
+        {
+          "text": "L'étude a débuté le 21 janvier 2024.",
+          "fact_ids": [
+            "f4"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude a débuté le 21 janvier 2024.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "2024-01-21",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "Les données du critère principal devraient être recueillies d'ici février 2029, date prévue pour la fin de l'étude.",
+          "fact_ids": [
+            "f5",
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les données du critère principal devraient être recueillies d'ici février 2029, date prévue pour la fin de l'étude.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "2029-02",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f6",
+              "quote": "2029-02",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f58",
           "quote": "Groupe hospitalier Pitié-Salpêtrière",
           "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
         },
         {
-          "fact_id": "f101",
-          "quote": "Paris",
-          "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+          "fact_id": "f4",
+          "quote": "2024-01-21",
+          "source_path": "protocolSection.statusModule.startDateStruct.date"
         },
         {
-          "fact_id": "f103",
-          "quote": "France",
-          "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+          "fact_id": "f3",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.statusModule.overallStatus"
         },
         {
-          "fact_id": "f100",
+          "fact_id": "f59",
           "quote": "RECRUITING",
           "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
         },
         {
-          "fact_id": "f9",
+          "fact_id": "f5",
           "quote": "2029-02",
-          "source_path": "protocolSection.statusModule.completionDateStruct.date"
+          "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
         },
         {
-          "fact_id": "f10",
-          "quote": "ESTIMATED",
-          "source_path": "protocolSection.statusModule.completionDateStruct.type"
+          "fact_id": "f6",
+          "quote": "2029-02",
+          "source_path": "protocolSection.statusModule.completionDateStruct.date"
         }
       ]
     }
@@ -1642,14 +2153,14 @@
   "registry_url": "https://clinicaltrials.gov/study/NCT06192693",
   "official_title": "Fecal Microbiota Transfer to Improve Diabetes Control Post-bariatric Surgery",
   "content_hash": "sha256:788acdc1c2d814620bb55d9850077d450671bce3650e8860a9a1c563658468c0",
-  "version": "explanation-v2",
+  "version": "explanation-v3",
   "label": "Résumé généré par IA — voir l'original",
   "safety_notice": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude. Discutez de toute décision avec votre médecin.",
   "facts": [
     {
       "id": "f1",
-      "category": "purpose",
-      "statement": "Étudier le transfert de microbiote fécal pour améliorer le contrôle du diabète après chirurgie bariatrique.",
+      "category": "identification",
+      "statement": "DRIFTER trial: fecal microbiota transfer to improve diabetes control post-bariatric surgery",
       "value": null,
       "quote": "Fecal Microbiota Transfer to Improve Diabetes Control Post-bariatric Surgery",
       "source_path": "protocolSection.identificationModule.briefTitle"
@@ -1657,95 +2168,87 @@
     {
       "id": "f2",
       "category": "identification",
-      "statement": "Acronyme : DRIFTER.",
-      "value": "DRIFTER",
+      "statement": "Acronym DRIFTER",
+      "value": null,
       "quote": "DRIFTER",
       "source_path": "protocolSection.identificationModule.acronym"
     },
     {
       "id": "f3",
       "category": "recruitment_status",
-      "statement": "Statut vérifié en février 2025.",
-      "value": "2025-02",
-      "quote": "2025-02",
-      "source_path": "protocolSection.statusModule.statusVerifiedDate"
-    },
-    {
-      "id": "f4",
-      "category": "recruitment_status",
-      "statement": "Étude en cours de recrutement.",
-      "value": "RECRUITING",
+      "statement": "Overall status: recruiting",
+      "value": null,
       "quote": "RECRUITING",
       "source_path": "protocolSection.statusModule.overallStatus"
     },
     {
-      "id": "f5",
+      "id": "f4",
       "category": "dates",
-      "statement": "Date de début : 21 janvier 2024.",
+      "statement": "Actual start date 2024-01-21",
       "value": "2024-01-21",
       "quote": "2024-01-21",
       "source_path": "protocolSection.statusModule.startDateStruct.date"
     },
     {
-      "id": "f6",
+      "id": "f5",
       "category": "dates",
-      "statement": "Le début indiqué est effectif.",
-      "value": "ACTUAL",
-      "quote": "ACTUAL",
-      "source_path": "protocolSection.statusModule.startDateStruct.type"
-    },
-    {
-      "id": "f7",
-      "category": "dates",
-      "statement": "Date d’achèvement du critère principal : février 2029.",
+      "statement": "Estimated primary completion 2029-02",
       "value": "2029-02",
       "quote": "2029-02",
       "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
     },
     {
-      "id": "f8",
+      "id": "f6",
       "category": "dates",
-      "statement": "L’achèvement du critère principal est estimé.",
-      "value": "ESTIMATED",
-      "quote": "ESTIMATED",
-      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.type"
-    },
-    {
-      "id": "f9",
-      "category": "dates",
-      "statement": "Date de fin d’étude : février 2029.",
+      "statement": "Estimated study completion 2029-02",
       "value": "2029-02",
       "quote": "2029-02",
       "source_path": "protocolSection.statusModule.completionDateStruct.date"
     },
     {
+      "id": "f7",
+      "category": "background",
+      "statement": "BS induces diabetes remission in 60% of patients",
+      "value": "60%",
+      "quote": "BS improves diabetes (T2D) and even induces diabetes remission (DR) in 60% of patients.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f8",
+      "category": "background",
+      "statement": "About 75% of BS candidates have low microbial gene richness",
+      "value": "75%",
+      "quote": "About 75% of patients' candidates for BS are in the low MGR category.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
       "id": "f10",
-      "category": "dates",
-      "statement": "La fin d’étude est estimée.",
-      "value": "ESTIMATED",
-      "quote": "ESTIMATED",
-      "source_path": "protocolSection.statusModule.completionDateStruct.type"
+      "category": "background_limitation",
+      "statement": "Prior studies were small, non-T2D and did not test oral FMT",
+      "value": null,
+      "quote": "Yet these studies have included a small number of patients, non T2D and did not test oral FMT.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
     },
     {
       "id": "f11",
-      "category": "registry_update",
-      "statement": "Dernière mise à jour publiée le 17 février 2025.",
-      "value": "2025-02-17",
-      "quote": "2025-02-17",
-      "source_path": "protocolSection.statusModule.lastUpdatePostDateStruct.date"
+      "category": "purpose",
+      "statement": "Hypothesis: improving dysbiosis 1 year post-BS might help improve/maintain long-term diabetes control",
+      "value": null,
+      "quote": "We here hypothesize that an intervention improving dysbiosis after 1-year post-BS might help improve/maintain diabetes control in the long-term.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
     },
     {
       "id": "f12",
       "category": "purpose",
-      "statement": "Comparer le transfert de microbiote de donneurs sains minces au placebo chez des patients sans rémission du diabète après chirurgie, avec alimentation contrôlée, sur la réduction de l’HbA1c à six mois.",
-      "value": "6 months",
+      "statement": "Compare FMT from lean healthy donors vs placebo in non-DR patients 1 year post-BS on HbA1c reduction at 6 months",
+      "value": null,
       "quote": "We will examine the effects of FMT (from lean healthy donors) vs. placebo transfer in dietary-controlled non-DR patients after 1-year post-BS, on Hba1c reduction evaluated 6 months' post-intervention",
       "source_path": "protocolSection.descriptionModule.briefSummary"
     },
     {
       "id": "f13",
       "category": "condition",
-      "statement": "Contexte : chirurgie bariatrique.",
+      "statement": "Condition: Bariatric Surgery",
       "value": null,
       "quote": "Bariatric Surgery",
       "source_path": "protocolSection.conditionsModule.conditions[0]"
@@ -1753,7 +2256,7 @@
     {
       "id": "f14",
       "category": "condition",
-      "statement": "Pathologie : diabète de type 2.",
+      "statement": "Condition: Type 2 Diabetes",
       "value": null,
       "quote": "Type 2 Diabetes",
       "source_path": "protocolSection.conditionsModule.conditions[1]"
@@ -1761,715 +2264,434 @@
     {
       "id": "f15",
       "category": "design",
-      "statement": "Étude interventionnelle.",
-      "value": "INTERVENTIONAL",
+      "statement": "Interventional study",
+      "value": null,
       "quote": "INTERVENTIONAL",
       "source_path": "protocolSection.designModule.studyType"
     },
     {
       "id": "f16",
       "category": "design",
-      "statement": "Étude de phase 3.",
-      "value": 3,
+      "statement": "Phase 3",
+      "value": null,
       "quote": "PHASE3",
       "source_path": "protocolSection.designModule.phases[0]"
     },
     {
       "id": "f17",
       "category": "design",
-      "statement": "Allocation randomisée.",
-      "value": "RANDOMIZED",
+      "statement": "Randomized allocation",
+      "value": null,
       "quote": "RANDOMIZED",
       "source_path": "protocolSection.designModule.designInfo.allocation"
     },
     {
       "id": "f18",
       "category": "design",
-      "statement": "Groupes parallèles.",
-      "value": "PARALLEL",
+      "statement": "Parallel intervention model",
+      "value": null,
       "quote": "PARALLEL",
       "source_path": "protocolSection.designModule.designInfo.interventionModel"
     },
     {
       "id": "f19",
       "category": "design",
-      "statement": "Finalité thérapeutique.",
-      "value": "TREATMENT",
+      "statement": "Primary purpose: treatment",
+      "value": null,
       "quote": "TREATMENT",
       "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
     },
     {
       "id": "f20",
       "category": "design",
-      "statement": "Triple insu.",
-      "value": "TRIPLE",
+      "statement": "Triple masking",
+      "value": null,
       "quote": "TRIPLE",
       "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
     },
     {
       "id": "f21",
       "category": "design",
-      "statement": "Participants en insu.",
-      "value": "PARTICIPANT",
+      "statement": "Participant masked",
+      "value": null,
       "quote": "PARTICIPANT",
       "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[0]"
     },
     {
       "id": "f22",
       "category": "design",
-      "statement": "Soignants en insu.",
-      "value": "CARE_PROVIDER",
+      "statement": "Care provider masked",
+      "value": null,
       "quote": "CARE_PROVIDER",
       "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[1]"
     },
     {
       "id": "f23",
       "category": "design",
-      "statement": "Investigateurs en insu.",
-      "value": "INVESTIGATOR",
+      "statement": "Investigator masked",
+      "value": null,
       "quote": "INVESTIGATOR",
       "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[2]"
     },
     {
       "id": "f24",
       "category": "intervention",
-      "statement": "Bras 1 : microbiote fécal de donneurs sains, minces, euglycémiques et non obèses.",
+      "statement": "Experimental arm: FMT from healthy lean euglycemic non-obese donors",
       "value": null,
       "quote": "FMT (from healthy lean euglycemic non-obese donors)",
       "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
     },
     {
       "id": "f25",
-      "category": "intervention",
-      "statement": "Bras 1 : capsules contenant des selles saines et une solution de dilution.",
-      "value": null,
-      "quote": "Drug: Capsulized fecal microbiota transfer containing the healthy feces + stool dilution solution",
-      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].interventionNames[0]"
-    },
-    {
-      "id": "f26",
       "category": "comparator",
-      "statement": "Bras 2 : placebo du transfert de microbiote fécal.",
+      "statement": "Placebo comparator arm: placebo of FMT",
       "value": null,
       "quote": "Placebo of FMT",
       "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
     },
     {
-      "id": "f27",
+      "id": "f26",
       "category": "comparator",
-      "statement": "Bras 2 : capsules placebo contenant la solution de dilution.",
+      "statement": "Placebo: capsulized transfer containing dilution solution",
       "value": null,
       "quote": "Drug: Capsulized placebo transfer containing dilution solution",
       "source_path": "protocolSection.armsInterventionsModule.armGroups[1].interventionNames[0]"
     },
     {
-      "id": "f28",
-      "category": "intervention_dose",
-      "statement": "Chaque transfert comprend 30 capsules administrées sur deux jours, en trois prises quotidiennes.",
+      "id": "f27",
+      "category": "intervention",
+      "statement": "1 FMT = 30 capsules over 2 days, 3 intakes per day",
       "value": "30 capsules",
       "quote": "1 FMT=30 capsulized FMT given during 2 days in several intakes per day (3 intakes per day).",
       "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
     },
     {
+      "id": "f28",
+      "category": "intervention",
+      "statement": "FMT at baseline; repeat at 6 and 12 weeks if HbA1c change thresholds not reached",
+      "value": null,
+      "quote": "FMT will be performed at baseline after randomization. Further treatment(s) will be given again at 6 and 12 weeks if we do not observe a change of Hba1c of at least -0.15% in patients who have Hba1c at inclusion \\<7%; of at least -0.4% in patients who have Hba1c at inclusion ≤8% and of at least -0.7% in patients who have Hba1c at inclusion \\>8%.",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+    },
+    {
       "id": "f29",
-      "category": "intervention_schedule",
-      "statement": "Transfert initial après randomisation.",
-      "value": null,
-      "quote": "FMT will be performed at baseline after randomization.",
-      "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
-    },
-    {
-      "id": "f30",
-      "category": "intervention_schedule",
-      "statement": "Nouveaux transferts à 6 et 12 semaines si la variation d’HbA1c n’atteint pas les seuils indiqués : −0,15 % si HbA1c initiale <7 %, −0,4 % si ≤8 %, −0,7 % si >8 %. Les catégories sont reproduites telles que décrites.",
-      "value": null,
-      "quote": "Further treatment(s) will be given again at 6 and 12 weeks if we do not observe a change of Hba1c of at least -0.15% in patients who have Hba1c at inclusion \\<7%; of at least -0.4% in patients who have Hba1c at inclusion ≤8% and of at least -0.7% in patients who have Hba1c at inclusion \\>8%.",
-      "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
-    },
-    {
-      "id": "f31",
-      "category": "comparator_dose",
-      "statement": "Chaque administration placebo comprend 30 capsules sur deux jours, en trois prises quotidiennes.",
+      "category": "comparator",
+      "statement": "Placebo: 30 capsules over 2 days, 3 intakes per day",
       "value": "30 capsules",
       "quote": "1 Placebo of FMT=30 capsulized given during 2 days in several intakes per day (3 intakes per day).",
       "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
     },
     {
-      "id": "f32",
-      "category": "comparator_schedule",
-      "statement": "Placebo initial après randomisation.",
+      "id": "f30",
+      "category": "comparator",
+      "statement": "Placebo at baseline, repeated at 6 and 12 weeks under same HbA1c rules",
       "value": null,
-      "quote": "Placebo of FMT will be performed at baseline after randomization.",
+      "quote": "Placebo of FMT will be performed at baseline after randomization. Further treatment(s) will be given again at 6 and 12 weeks",
       "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
     },
     {
-      "id": "f33",
-      "category": "comparator_schedule",
-      "statement": "Nouvelles administrations placebo à 6 et 12 semaines selon les seuils de variation d’HbA1c indiqués : −0,15 % si HbA1c initiale <7 %, −0,4 % si ≤8 %, −0,7 % si >8 %. Les catégories sont reproduites telles que décrites.",
-      "value": null,
-      "quote": "Further treatment(s) will be given again at 6 and 12 weeks if we do not observe a change of Hba1c of at least -0.15% in patients who have Hba1c at inclusion \\<7%; of at least -0.4% in patients who have Hba1c at inclusion ≤8% and of at least -0.7% in patients who have Hba1c at inclusion \\>8%.",
-      "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
-    },
-    {
-      "id": "f34",
+      "id": "f31",
       "category": "primary_outcome",
-      "statement": "Critère principal prévu : variation d’HbA1c entre l’inclusion et six mois après randomisation.",
-      "value": "6 months",
+      "statement": "Primary outcome: HbA1c change from baseline to 6 months post randomization",
+      "value": null,
       "quote": "Hba1c change from baseline to 6 months post randomization",
       "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
     },
     {
-      "id": "f35",
-      "category": "primary_outcome_schedule",
-      "statement": "Mesures du critère principal à l’inclusion et à six mois après randomisation.",
-      "value": null,
+      "id": "f32",
+      "category": "primary_outcome",
+      "statement": "Primary timeframe: baseline and 6 months",
+      "value": "6 months",
       "quote": "At baseline and at 6 months after randomization",
       "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
     },
     {
-      "id": "f36",
+      "id": "f33",
       "category": "secondary_outcome",
-      "statement": "Évolution prévue de l’HbA1c jusqu’à deux ans après randomisation.",
-      "value": "2 years",
+      "statement": "HbA1c evolution to 2 years",
+      "value": null,
       "quote": "Evolution of Hba1c from baseline to 2 years post-randomization",
       "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
     },
     {
-      "id": "f37",
-      "category": "secondary_outcome_schedule",
-      "statement": "HbA1c : inclusion, 6, 12, 18 et 24 semaines, puis un et deux ans.",
+      "id": "f34",
+      "category": "visits",
+      "statement": "Visits at baseline, 6, 12, 18, 24 weeks, 1 and 2 years",
       "value": null,
       "quote": "At baseline and at 6 weeks, 12 weeks, 18 weeks, 24 weeks, 1 year and 2 years post randomization",
       "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].timeFrame"
     },
     {
-      "id": "f38",
+      "id": "f35",
       "category": "secondary_outcome",
-      "statement": "Évolution prévue du peptide C jusqu’à deux ans après randomisation.",
-      "value": "2 years",
+      "statement": "C-peptide evolution to 2 years",
+      "value": null,
       "quote": "Evolution of C-peptide from baseline to 2 years post-randomization",
       "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
     },
     {
-      "id": "f39",
-      "category": "secondary_outcome_schedule",
-      "statement": "Peptide C : inclusion, 6, 12, 18 et 24 semaines, puis un et deux ans.",
-      "value": null,
-      "quote": "At baseline and at 6 weeks, 12 weeks, 18 weeks, 24 weeks, 1 year and 2 years post randomization",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
-    },
-    {
-      "id": "f40",
+      "id": "f36",
       "category": "secondary_outcome",
-      "statement": "Évolution prévue de la sécrétion d’insuline jusqu’à 24 semaines, évaluée par HOMA-B.",
-      "value": "24 weeks",
+      "statement": "Insulin secretion by HOMA-B to 24 weeks",
+      "value": null,
       "quote": "Evolution of insulin secretion from baseline to 24 weeks using the HOMA-B calculator",
       "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
     },
     {
-      "id": "f41",
-      "category": "outcome_method",
-      "statement": "Formule HOMA-B indiquée dans le registre : 20 × insuline à jeun (μIU/ml) / glucose à jeun (mmol/ml) − 3,5.",
-      "value": null,
-      "quote": "Equal to 20 x fasting insulin (μIU/ml)/ fasting glucose (mmol/ml) - 3.5",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].description"
-    },
-    {
-      "id": "f42",
-      "category": "secondary_outcome_schedule",
-      "statement": "Sécrétion d’insuline : inclusion et 24 semaines après randomisation.",
-      "value": null,
-      "quote": "At baseline and at 24 weeks post-randomization",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].timeFrame"
-    },
-    {
-      "id": "f43",
+      "id": "f37",
       "category": "secondary_outcome",
-      "statement": "Évolution prévue de l’insulinorésistance jusqu’à 24 semaines.",
-      "value": "24 weeks",
+      "statement": "Insulin resistance to 24 weeks (HOMA-IR, Disse index)",
+      "value": null,
       "quote": "Evolution of insulin resistance from baseline to 24 weeks",
       "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].measure"
     },
     {
-      "id": "f44",
-      "category": "outcome_method",
-      "statement": "Insulinorésistance évaluée par HOMA-IR et l’indice de Disse, selon les formules et unités inscrites au registre.",
-      "value": null,
-      "quote": "we will use the HOMA-IR (= fasting insulin (μIU/ml) × fasting glucose (mmol/ml)/ 22.5) and Disse index (=Disse 12\\*((2.5\\*(HDL-total cholesterol)-NEFA)-insulin)) which are two complementary markers to evaluate insulin resistance using different parameters",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].description"
-    },
-    {
-      "id": "f45",
-      "category": "secondary_outcome_schedule",
-      "statement": "Insulinorésistance : inclusion et 24 semaines après randomisation.",
-      "value": null,
-      "quote": "At baseline and at 24 weeks post-randomization",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].timeFrame"
-    },
-    {
-      "id": "f46",
+      "id": "f38",
       "category": "secondary_outcome",
-      "statement": "Variation prévue du profil glycémique par holter entre l’inclusion, six semaines et 24 semaines.",
+      "statement": "Glycaemic profile by glycemic holter at 6 and 24 weeks",
       "value": null,
       "quote": "Glycaemia profile (using glycemic holter) changes from baseline to 6 weeks and 24 weeks",
       "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].measure"
     },
     {
-      "id": "f47",
-      "category": "outcome_method",
-      "statement": "Holter glycémique porté trois jours à l’inclusion, à six semaines et à six mois ; comparaison des excursions glycémiques aux visites indiquées comme inclusion, 6 et 24 semaines.",
+      "id": "f39",
+      "category": "visits",
+      "statement": "Glycemic holter worn 3 days at baseline, 6 weeks and 6 months",
       "value": "3 days",
-      "quote": "Glycemic holter will be placed on the patient for 3 days at baseline, 6 weeks and 6 months and will collect glycemic curve excursions that will further be compared at the different visits (baseline, 6 and 24 weeks).",
+      "quote": "Glycemic holter will be placed on the patient for 3 days at baseline, 6 weeks and 6 months",
       "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].description"
     },
     {
-      "id": "f48",
+      "id": "f40",
       "category": "secondary_outcome",
-      "statement": "Analyse prévue du pourcentage et de la durée des hyperglycémies et hypoglycémies, ainsi que du temps dans la cible glycémique.",
-      "value": null,
-      "quote": "We will analyse the % and duration of hyperglycemia and hypoglycaemia and the % of time and duration at glycemic target at the different visits (baseline, 6 and 24 weeks)",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].description"
-    },
-    {
-      "id": "f49",
-      "category": "secondary_outcome_schedule",
-      "statement": "Profil glycémique : inclusion, six semaines et 24 semaines après randomisation.",
-      "value": null,
-      "quote": "At baseline and at 6 weeks and 24 weeks post-randomization",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].timeFrame"
-    },
-    {
-      "id": "f50",
-      "category": "secondary_outcome",
-      "statement": "Critère secondaire prévu : nombre de médicaments antidiabétiques.",
+      "statement": "Number of anti-diabetic drugs at baseline, 1 and 2 years",
       "value": null,
       "quote": "Number of anti-diabetic (antiT2D) drugs",
       "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].measure"
     },
     {
-      "id": "f51",
-      "category": "secondary_outcome_schedule",
-      "statement": "Nombre d’antidiabétiques évalué à l’inclusion, à un an et à deux ans.",
-      "value": null,
-      "quote": "At baseline and at 1 and 2 years post-randomization",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].timeFrame"
-    },
-    {
-      "id": "f52",
+      "id": "f41",
       "category": "secondary_outcome",
-      "statement": "Critère secondaire prévu : type de médicaments antidiabétiques.",
+      "statement": "Type of anti-diabetic drugs",
       "value": null,
       "quote": "Type of antiT2D drugs",
       "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].measure"
     },
     {
-      "id": "f53",
-      "category": "secondary_outcome_schedule",
-      "statement": "Type d’antidiabétiques évalué à l’inclusion, à un an et à deux ans.",
-      "value": null,
-      "quote": "At baseline and at 1 and 2 years post-randomization",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].timeFrame"
-    },
-    {
-      "id": "f54",
+      "id": "f42",
       "category": "secondary_outcome",
-      "statement": "Critère secondaire prévu : nombre de patients atteignant une rémission du diabète.",
+      "statement": "Number of patients reaching diabetic remission",
       "value": null,
       "quote": "Number of patients reaching Diabetic Remission (DR)",
       "source_path": "protocolSection.outcomesModule.secondaryOutcomes[7].measure"
     },
     {
-      "id": "f55",
-      "category": "secondary_outcome_schedule",
-      "statement": "Rémission évaluée à l’inclusion, à 24 semaines, à un an et à deux ans.",
-      "value": null,
-      "quote": "At baseline and at 24 weeks, 1 and 2 years post-randomization",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[7].timeFrame"
-    },
-    {
-      "id": "f56",
+      "id": "f43",
       "category": "secondary_outcome",
-      "statement": "Proportion prévue de patients nécessitant un traitement hypoglycémiant de secours malgré les transferts ou le placebo.",
+      "statement": "Proportion needing safety glucose-lowering treatment despite FMT or placebo",
       "value": null,
       "quote": "Proportion of patient needing a \"safety\" glucose lowering treatment to control Hba1c despite FMTs (or placebo)",
       "source_path": "protocolSection.outcomesModule.secondaryOutcomes[8].measure"
     },
     {
-      "id": "f57",
-      "category": "secondary_outcome_schedule",
-      "statement": "Recours au traitement hypoglycémiant de secours suivi de l’inclusion à deux ans.",
-      "value": "2 years",
-      "quote": "From baseline to 2 years post-randomization",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[8].timeFrame"
-    },
-    {
-      "id": "f58",
-      "category": "safety_outcome",
-      "statement": "Évaluation prévue de la sécurité du transfert de microbiote fécal.",
-      "value": null,
-      "quote": "Evaluate FMT safety",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[9].measure"
-    },
-    {
-      "id": "f59",
-      "category": "safety_monitoring",
-      "statement": "Recherche systématique à chaque visite de fièvre, ballonnements, diarrhée et régurgitation ; il s’agit d’une surveillance prévue, pas d’événements observés.",
+      "id": "f44",
+      "category": "secondary_outcome_safety",
+      "statement": "Safety/AE screening for fever, bloating, diarrhoea, regurgitation at each visit",
       "value": null,
       "quote": "Evaluate safety and AE by a systematic screening regarding fever, bloating, diarrhoea, regurgitation at each visit",
       "source_path": "protocolSection.outcomesModule.secondaryOutcomes[9].description"
     },
     {
-      "id": "f60",
-      "category": "safety_schedule",
-      "statement": "Sécurité suivie de l’inclusion à deux ans après randomisation.",
-      "value": "2 years",
-      "quote": "From baseline to 2 years post-randomization",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[9].timeFrame"
-    },
-    {
-      "id": "f61",
+      "id": "f45",
       "category": "secondary_outcome",
-      "statement": "Évaluation prévue de la qualité de vie.",
+      "statement": "Quality of life by SF36",
       "value": null,
-      "quote": "Evaluate quality of life",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[10].measure"
-    },
-    {
-      "id": "f62",
-      "category": "outcome_method",
-      "statement": "Qualité de vie évaluée par SF36, avant et après transfert et entre groupes.",
-      "value": "SF36",
       "quote": "Evaluate changes in quality of life after capsulized FMT (baseline vs. after FMT and between treatment groups using SF36 questionnaire)",
       "source_path": "protocolSection.outcomesModule.secondaryOutcomes[10].description"
     },
     {
-      "id": "f63",
-      "category": "secondary_outcome_schedule",
-      "statement": "Qualité de vie : inclusion, 6, 12, 18 et 24 semaines, puis un et deux ans.",
+      "id": "f46",
+      "category": "inclusion",
+      "statement": "Adults 18-65 years",
       "value": null,
-      "quote": "At baseline and at 6 weeks, 12 weeks, 18 weeks, 24 weeks, 1 year and 2 years post randomization",
-      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[10].timeFrame"
-    },
-    {
-      "id": "f64",
-      "category": "patient_inclusion",
-      "statement": "Patients âgés de 18 à 65 ans.",
-      "value": "18–65 years",
-      "quote": "* Adult patients from 18-65 years old",
+      "quote": "Adult patients from 18-65 years old",
       "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
     },
     {
-      "id": "f65",
-      "category": "patient_inclusion",
-      "statement": "Diabète de type 2 avant chirurgie, quelle que soit sa sévérité initiale.",
+      "id": "f47",
+      "category": "inclusion",
+      "statement": "BS 1-5 years before (RYGB or sleeve), pre-BS BMI ≥35",
       "value": null,
-      "quote": "* T2D patients any severity of initial T2D disease before BS",
+      "quote": "Who underwent Bariatric surgery (BS) 1 to 5 years before (Roux-en-Y gastric bypass or sleeve, patients with pre-BS BMI≥35kg/m²)",
       "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
     },
     {
-      "id": "f66",
-      "category": "patient_inclusion",
-      "statement": "Bypass gastrique Roux-en-Y ou sleeve réalisé un à cinq ans auparavant, avec IMC préopératoire ≥35 kg/m².",
+      "id": "f48",
+      "category": "inclusion",
+      "statement": "Non-remission defined by HbA1c >6.5% and/or fasting glycaemia >6.9 mmol/l and/or antidiabetic drugs ≥2 months",
       "value": null,
-      "quote": "* Who underwent Bariatric surgery (BS) 1 to 5 years before (Roux-en-Y gastric bypass or sleeve, patients with pre-BS BMI≥35kg/m²)",
+      "quote": "Non-Diabetic remission (NDR) patients 1-year post-BS, defined as Hba1c\\>6.5% and/or fasting glycaemia\\>6.9mmol/l and/or receiving anti-diabetic drugs for at least 2 months.",
       "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
     },
     {
-      "id": "f67",
-      "category": "patient_inclusion",
-      "statement": "Absence de rémission à un an : HbA1c >6,5 % et/ou glycémie à jeun >6,9 mmol/l et/ou antidiabétiques depuis au moins deux mois.",
-      "value": null,
-      "quote": "* Non-Diabetic remission (NDR) patients 1-year post-BS, defined as Hba1c\\>6.5% and/or fasting glycaemia\\>6.9mmol/l and/or receiving anti-diabetic drugs for at least 2 months.",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f68",
-      "category": "patient_inclusion",
-      "statement": "Sélection préférentielle de patients avec HbA1c >7 % et disposés à recevoir un inhibiteur de la pompe à protons.",
+      "id": "f49",
+      "category": "inclusion",
+      "statement": "Preference for uncontrolled diabetes HbA1c >7% and willing to receive PPI",
       "value": null,
       "quote": "We will rather select patients with uncontrolled diabetes with Hba1c\\>7% and willing to receive proton pump inhibitor (PPI)",
       "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
     },
     {
-      "id": "f69",
-      "category": "patient_inclusion",
-      "statement": "Participation à au moins deux des trois visites de suivi de première année prévues à 3, 6 et 12 mois.",
-      "value": null,
-      "quote": "* Patient compliant to 1rd year follow-up post-BS (who came to at least 2 among the three routine care follow-up visits during the first year (i.e. 3, 6 and 12M)",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f70",
-      "category": "patient_inclusion",
-      "statement": "Consentement éclairé signé requis pour les patients.",
-      "value": null,
-      "quote": "* Signature of the informed consent",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f71",
-      "category": "patient_inclusion",
-      "statement": "Affiliation à un régime de sécurité sociale, hors AME.",
-      "value": null,
-      "quote": "* Affiliated to a social security regime (except AME)",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f72",
-      "category": "patient_exclusion",
-      "statement": "Diabète de type 1 exclu.",
+      "id": "f50",
+      "category": "exclusion",
+      "statement": "Exclusion: type 1 diabetes",
       "value": null,
       "quote": "* Type 1 diabetes",
       "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
     },
     {
-      "id": "f73",
-      "category": "patient_exclusion",
-      "statement": "Antibiotiques en cours ou durant les trois mois précédents : exclusion à la sélection, avec randomisation proposée trois mois après leur arrêt si accord de participation.",
-      "value": "3 months",
-      "quote": "* Patients receiving antibiotics (ATB) at the selection time or within the 3 previous months (if agreeing to participate to the study, the patients will be proposed randomization 3 months after stopping ATB)",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f74",
-      "category": "patient_exclusion",
-      "statement": "Traitement immunosuppresseur exclu.",
+      "id": "f51",
+      "category": "exclusion",
+      "statement": "Exclusion: antibiotics at selection or within 3 previous months",
       "value": null,
-      "quote": "* Immunosuppressive therapy",
+      "quote": "Patients receiving antibiotics (ATB) at the selection time or within the 3 previous months",
       "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
     },
     {
-      "id": "f75",
-      "category": "patient_exclusion",
-      "statement": "Traitement laxatif exclu.",
+      "id": "f52",
+      "category": "exclusion",
+      "statement": "Exclusion: immunosuppressive therapy, laxatives",
       "value": null,
-      "quote": "* Laxative treatments",
+      "quote": "* Immunosuppressive therapy\n* Laxative treatments",
       "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
     },
     {
-      "id": "f76",
-      "category": "patient_exclusion",
-      "statement": "Rémission du diabète depuis la chirurgie exclue ; la parenthèse relative aux rechutes renvoie au protocole et reste ambiguë.",
-      "value": null,
-      "quote": "* DR since BS (nor relapse patients detailed further in the protocol)",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f77",
-      "category": "patient_exclusion",
-      "statement": "Participation à une autre étude interventionnelle testant un médicament exclue.",
-      "value": null,
-      "quote": "* Patients already recruited in another interventional studies study where a drug is being tested",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f78",
-      "category": "patient_exclusion",
-      "statement": "Patientes enceintes ou allaitantes exclues.",
+      "id": "f53",
+      "category": "exclusion",
+      "statement": "Exclusion: pregnant or breastfeeding women",
       "value": null,
       "quote": "* Pregnant or breastfeeding women",
       "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
     },
     {
-      "id": "f79",
-      "category": "patient_exclusion",
-      "statement": "Maladie concomitante, telle qu’une maladie intestinale, exclue.",
-      "value": null,
-      "quote": "* Patient with contemporary disease such as intestine disease",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f80",
-      "category": "patient_exclusion",
-      "statement": "Patients sous tutelle ou curatelle exclus.",
-      "value": null,
-      "quote": "* Patient under guardianship or curatorship",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f81",
-      "category": "patient_exclusion",
-      "statement": "Patients privés de liberté par décision judiciaire ou administrative exclus.",
-      "value": null,
-      "quote": "* Patient deprived of their liberty by a judicial or administrative decision",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f82",
+      "id": "f54",
       "category": "donor_inclusion",
-      "statement": "Donneurs âgés d’au moins 18 ans et de moins de 50 ans.",
+      "statement": "Donors aged 18 to <50, BMI 18-25",
       "value": null,
-      "quote": "* Age ≥ 18 years and \\< 50 years",
+      "quote": "* Age ≥ 18 years and \\< 50 years\n* Lean individuals (18\\<BMI\\<25kg/m²)",
       "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
     },
     {
-      "id": "f83",
+      "id": "f55",
       "category": "donor_inclusion",
-      "statement": "IMC des donneurs strictement compris entre 18 et 25 kg/m².",
+      "statement": "Donors euglycemic: fasting glycemia <6 mmol/l, HbA1c <5.9%",
       "value": null,
-      "quote": "* Lean individuals (18\\<BMI\\<25kg/m²)",
+      "quote": "Euglycemic: fasting glycemia \\<6mmol/l; Hba1c \\<5.9%",
       "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
     },
     {
-      "id": "f84",
-      "category": "donor_inclusion",
-      "statement": "Donneurs euglycémiques : glycémie à jeun <6 mmol/l et HbA1c <5,9 %.",
-      "value": null,
-      "quote": "* Euglycemic: fasting glycemia \\<6mmol/l; Hba1c \\<5.9%",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f85",
-      "category": "donor_inclusion",
-      "statement": "Donneurs sains sans prescription médicamenteuse en cours, sauf contraception ou antalgiques autres que les AINS.",
-      "value": null,
-      "quote": "* Healthy: no current drug prescription (except contraception or pain killers other than AINS)",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f86",
-      "category": "donor_inclusion",
-      "statement": "Transit matinal régulier avec au moins une selle par jour.",
-      "value": "1 stool/day",
-      "quote": "* Regular bowel movement in the morning defined as 1 stool/day at least",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f87",
-      "category": "donor_inclusion",
-      "statement": "Consentement éclairé signé requis pour les donneurs.",
-      "value": null,
-      "quote": "* Regular bowel movement in the morning defined as 1 stool/day at least\n* Signature of the informed consent\n* Subject with health insurance (except AME)",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f88",
-      "category": "donor_inclusion",
-      "statement": "Assurance maladie requise pour les donneurs, hors AME.",
-      "value": null,
-      "quote": "* Subject with health insurance (except AME)",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f89",
+      "id": "f56",
       "category": "donor_exclusion",
-      "statement": "Antécédents familiaux d’obésité ou de diabète et antécédents personnels de surpoids ou d’obésité mentionnés comme critères d’exclusion des donneurs.",
+      "statement": "Donor exclusion: familial history of obesity/diabetes, personal overweight history",
       "value": null,
-      "quote": "* Familial history of obesity or diabetes and personal history of overweight/obesity",
+      "quote": "Familial history of obesity or diabetes and personal history of overweight/obesity",
       "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
     },
     {
-      "id": "f90",
-      "category": "donor_exclusion",
-      "statement": "Risque infectieux excluant le don.",
-      "value": null,
-      "quote": "* Infectious risk",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f91",
-      "category": "donor_exclusion",
-      "statement": "Maladie gastro-intestinale excluant le don.",
-      "value": null,
-      "quote": "* Gastrointestinal disease",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f92",
-      "category": "donor_exclusion",
-      "statement": "Exclusions des donneurs selon les tests de dépistage recommandés par l’ANSM.",
-      "value": null,
-      "quote": "* Exclusion criteria according screening test to National Agency for the Safety of Medicines and Health Products (ANSM) recommendations",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f93",
-      "category": "donor_exclusion",
-      "statement": "Donneuses enceintes ou allaitantes exclues.",
-      "value": null,
-      "quote": "* Pregnancy or breastfeeding women",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f94",
-      "category": "donor_exclusion",
-      "statement": "Donneurs sous tutelle ou curatelle exclus.",
-      "value": null,
-      "quote": "* Subject under guardianship or curatorship",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f95",
-      "category": "donor_exclusion",
-      "statement": "Donneurs privés de liberté par décision judiciaire ou administrative exclus.",
-      "value": null,
-      "quote": "* Subject deprived of their liberty by a judicial or administrative decision",
-      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
-    },
-    {
-      "id": "f96",
+      "id": "f57",
       "category": "population",
-      "statement": "Tous sexes admissibles.",
-      "value": "ALL",
+      "statement": "Sex: all",
+      "value": null,
       "quote": "ALL",
       "source_path": "protocolSection.eligibilityModule.sex"
     },
     {
-      "id": "f97",
-      "category": "population",
-      "statement": "Âge minimum enregistré : 18 ans.",
-      "value": "18 years",
-      "quote": "18 Years",
-      "source_path": "protocolSection.eligibilityModule.minimumAge"
-    },
-    {
-      "id": "f98",
-      "category": "population",
-      "statement": "Âge maximum enregistré : 65 ans.",
-      "value": "65 years",
-      "quote": "65 Years",
-      "source_path": "protocolSection.eligibilityModule.maximumAge"
-    },
-    {
-      "id": "f99",
+      "id": "f58",
       "category": "location",
-      "statement": "Centre : Groupe hospitalier Pitié-Salpêtrière.",
-      "value": "Groupe hospitalier Pitié-Salpêtrière",
+      "statement": "Site: Pitié-Salpêtrière, Paris, France",
+      "value": null,
       "quote": "Groupe hospitalier Pitié-Salpêtrière",
       "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
     },
     {
-      "id": "f100",
-      "category": "location_recruitment_status",
-      "statement": "Centre en cours de recrutement.",
-      "value": "RECRUITING",
+      "id": "f59",
+      "category": "location",
+      "statement": "Site recruiting",
+      "value": null,
       "quote": "RECRUITING",
       "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
-    },
-    {
-      "id": "f101",
-      "category": "location",
-      "statement": "Ville du centre : Paris.",
-      "value": "Paris",
-      "quote": "Paris",
-      "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
-    },
-    {
-      "id": "f102",
-      "category": "location",
-      "statement": "Code postal du centre : 75013.",
-      "value": "75013",
-      "quote": "75013",
-      "source_path": "protocolSection.contactsLocationsModule.locations[0].zip"
-    },
-    {
-      "id": "f103",
-      "category": "location",
-      "statement": "Pays du centre : France.",
-      "value": "France",
-      "quote": "France",
-      "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
     }
   ],
-  "rejected_facts": []
+  "rejected_facts": [
+    {
+      "fact": {
+        "id": "f9",
+        "category": "background",
+        "statement": "FMT never tested in T2D nor post-BS",
+        "value": null,
+        "quote": "FMT ameliorates insulin sensitivity and MGR in metabolic syndrome patients, but was never tested in T2D nor post-BS.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      },
+      "reasons": [
+        "quote_not_in_source_field"
+      ]
+    }
+  ],
+  "readability": {
+    "original": {
+      "lang": "en",
+      "score": 31.15,
+      "raw_score": 31.15,
+      "level": "university",
+      "method": "flesch_reading_ease",
+      "approximate": true,
+      "words": 426
+    },
+    "simple": {
+      "lang": "fr",
+      "score": 63.72,
+      "raw_score": 63.72,
+      "level": "grade_8_9",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 542
+    },
+    "detailed": {
+      "lang": "fr",
+      "score": 48.74,
+      "raw_score": 48.74,
+      "level": "university",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 936
+    }
+  },
+  "verification": {
+    "simple": {
+      "fact_sentences_checked": 31,
+      "fact_sentences_validated": 31,
+      "fact_sentences_flagged": 0
+    },
+    "detailed": {
+      "fact_sentences_checked": 39,
+      "fact_sentences_validated": 39,
+      "fact_sentences_flagged": 0
+    },
+    "facts_extracted": 59,
+    "quotes_found_in_registry": 58
+  },
+  "sentence_lengths": {
+    "simple": {
+      "sentence_count": 34,
+      "mean_sentence_words": 15.94,
+      "max_sentence_words": 25,
+      "sentences_over_15_words": 17
+    },
+    "detailed": {
+      "sentence_count": 44,
+      "mean_sentence_words": 21.27,
+      "max_sentence_words": 42,
+      "sentences_over_15_words": 31
+    }
+  }
 }
