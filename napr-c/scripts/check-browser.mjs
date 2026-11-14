@@ -54,7 +54,7 @@ for(const kind of process.argv.slice(2).length?process.argv.slice(2):['chromium'
   await page.locator('dialog [data-action="close"]').click();
   await scrollRoundTrip(page);
   await page.locator('[data-action="prepare-study"]').click();await page.waitForTimeout(600);
-  assert.equal(await page.locator('main').evaluate(el=>getComputedStyle(el).opacity),'1','Prepared content is fully visible after the transition');
+  assert.ok(await page.locator('main').evaluate(el=>Number(getComputedStyle(el).opacity)>=.999),'Prepared content is fully visible after the transition');
   const letter=await page.locator('.letter-text').first().textContent();assert.ok(letter.includes(currentId));
   const mail=await page.locator('a[href^="mailto:"]').first().getAttribute('href');assert.ok(mail.includes(encodeURIComponent(currentId)));
   assert.equal(await page.locator('.stamped').count(),1);

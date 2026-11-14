@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { openInFrance, ageMatch, ageNeedsCheck, diagnosisMatch, findStudies, nearest, classifyText } from '../src/rules.mjs';
+import { openInFrance, ageMatch, ageNeedsCheck, diagnosisMatch, findStudies, nearest, classifyText, explicitDiagnosisExclusions, enterQuestions, questionList, phaseKey } from '../src/rules.mjs';
+import {sectionLevels,evidenceCounts} from '../src/content.mjs';
 const { studies } = JSON.parse(await readFile(new URL('../public/studies.json',import.meta.url),'utf8'));
 const main=studies.filter(s=>!s.human);
 assert.equal(main.length,29);
@@ -31,4 +32,51 @@ for(const phrase of ['arrêter mon médicament','changer la dose','mon traitemen
 assert.equal(classifyText('Quelles études à Lyon ?'),'other');
 assert.ok(studies.filter(s=>s.human).length===10);
 assert.ok(!selected.some(s=>['COMPLETED','TERMINATED','WITHDRAWN','SUSPENDED'].includes(s.status)));
+// Critique 1: a disease in the topic list is not enough when the diagnosis is explicitly excluded.
+assert.equal(diagnosisMatch(main.find(s=>s.id==='NCT05325710'),'type2'),false);
+assert.ok(!selected.some(s=>s.id==='NCT05325710'));
+assert.deepEqual(explicitDiagnosisExclusions('Exclusion Criteria:\n* Patient already diagnosed with type 2 diabetes'),['type2']);
+assert.deepEqual(explicitDiagnosisExclusions('Exclusion Criteria:\n* Newly diagnosed type 2 diabetes within 12 weeks'),[]);
+assert.deepEqual(explicitDiagnosisExclusions('Exclusion Criteria:\n* type 1 diabetic patients treated with another medication'),[]);
+assert.deepEqual(explicitDiagnosisExclusions('Exclusion Criteria:\n* Family history of type 2 diabetes'),[]);
+assert.deepEqual(explicitDiagnosisExclusions('Exclusion Criteria:\n* Pregnancy\nInclusion Criteria:\n* Type 2 diabetes'),[]);
+assert.equal(diagnosisMatch(main.find(s=>s.id==='NCT07064473'),'type2'),true);
+// Critique 2: doctor questions never erase the completed search, including the relative mode.
+const answers={who:'close',diagnosis:'type2',age:'55–64',city:'Brest',preference:'observe'};
+const flow={screen:'results',answers:structuredClone(answers),questions:[],selected:new Set()};
+enterQuestions(flow,'distance');assert.deepEqual(flow.answers,answers);assert.equal(flow.screen,'prepare');assert.equal(flow.questionContext,'distance');
+// Critique 3: the same question collection is used on screen and in print without a selected study.
+const added='est-ce que je peux arrêter la metformine ?';
+flow.questions.push(added);enterQuestions(flow,'general');assert.equal(flow.selected.size,0);
+const defaults=['Quel diagnostic a été posé ?','Quels examens ?','Quelle suite ?'];
+assert.ok(questionList(defaults,[],flow.questions).includes(added));
+assert.equal(questionList(defaults,[],flow.questions).length,4);
+assert.deepEqual(questionList([],[],[added,added]),[added]);
+assert.deepEqual(questionList([],[],[added],[added]),[]);
+// Critique 8: waiting studies obey diagnosis, age and study-type preferences too.
+const waiting=findStudies(studies,{diagnosis:'type1',age:'55–64',city:'Lyon',preference:''},'waiting');
+assert.ok(!waiting.some(s=>s.id==='NCT06579404'));
+assert.ok(waiting.every(s=>diagnosisMatch(s,'type1')&&ageMatch(s,'55–64')&&!openInFrance(s)));
+const waitingObservation=findStudies(studies,{diagnosis:'type2',age:'55–64',city:'Lyon',preference:'observe'},'waiting');
+assert.ok(waitingObservation.every(s=>s.type==='OBSERVATIONAL'));
+// Critique 9: phase labels route to their own glossary entry, never a default phase 3.
+const copy=JSON.parse(await readFile(new URL('../src/copy.json',import.meta.url),'utf8'));
+assert.equal(phaseKey('EARLY_PHASE1'),'phase précoce 1');assert.equal(phaseKey('PHASE1'),'phase 1');
+assert.equal(phaseKey('PHASE2'),'phase 2');assert.equal(phaseKey('PHASE3'),'phase 3');assert.equal(phaseKey('PHASE4'),'phase 4');assert.equal(phaseKey('UNKNOWN'),null);
+assert.ok(copy.glossary[phaseKey('EARLY_PHASE1')][0].includes('phase 1'));
+assert.ok(!copy.glossary[phaseKey('EARLY_PHASE1')][0].includes('phase 3'));
+// Evidence and progressive disclosure regressions.
+const reference=main.find(s=>s.id==='NCT07064473');
+const benefits=sectionLevels(reference.sections.find(s=>/Pourquoi/.test(s.heading)));
+assert.equal([...benefits.simple,...benefits.detailed].filter(p=>/Aucun résultat ni bénéfice personnel/.test(p.text)).length,1);
+assert.ok(evidenceCounts(reference).editorial>0);
+assert.ok(reference.verifiedCount<58);
+const mobi=sectionLevels(main.find(s=>s.id==='NCT05651919').sections.find(s=>/Explique/.test(s.heading)));
+assert.ok(mobi.simple.length<=2);assert.ok(!mobi.simple.some(p=>/PBMC|mononuclé|cardiomyopath/.test(p.text)));
+for(const study of studies)for(const section of study.sections){
+  const level=sectionLevels(section).simple;
+  assert.ok(level.length<=2);
+  assert.ok(level.map(p=>p.text).join(' ').trim().split(/\s+/).length<=40,study.id+' / '+section.heading);
+}
 console.log(`Règles validées : recrutement en France, âge, pédiatrie, anomalie d’âge, diagnostic, distance, priorité urgence. Parcours Lyon : ${selected.length} études.`);
+console.log('Régressions du tour 1 validées : critique 1, 2, 3, 8, 9, citations et niveaux de lecture.');

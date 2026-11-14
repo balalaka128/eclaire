@@ -85,7 +85,31 @@
     "printQuestions": "Questions pour le médecin",
     "placeboClose": "Votre proche pourrait recevoir un {placebo}, un produit sans effet.",
     "glossaryImpactClose": "Ce que cela change pour votre proche",
-    "emailSubject": "Demande d'information sur l'étude {id}"
+    "emailSubject": "Demande d'information sur l'étude {id}",
+    "questionsTitle": "Questions pour votre médecin",
+    "questionsOnlyIntro": "Vous pouvez imprimer ces questions et en parler avec votre médecin.",
+    "viewQuestions": "Voir les questions",
+    "distanceIntroMe": "Aucun centre proche ne correspond à vos préférences. Votre médecin peut vous aider à discuter des prochaines étapes.",
+    "distanceIntroClose": "Aucun centre près de votre proche ne correspond à vos choix. Parlez des prochaines étapes avec son médecin.",
+    "distanceQ1Me": "Quelles options de participation adaptées sont possibles pour moi, sans centre proche ?",
+    "distanceQ1Close": "Quelles options de participation adaptées sont possibles pour mon proche, sans centre proche ?",
+    "distanceQ2Me": "Peut-on parler d'une participation dans un centre plus éloigné et des trajets nécessaires ?",
+    "distanceQ2Close": "Peut-on parler d'une participation de mon proche dans un centre plus éloigné et des trajets nécessaires ?",
+    "distanceQ3Me": "Quelle est la prochaine étape à discuter maintenant ?",
+    "distanceQ3Close": "Quelle est la prochaine étape à discuter maintenant pour mon proche ?",
+    "backResults": "Retour aux résultats",
+    "evidenceCount": "{n} phrases avec une citation du registre",
+    "editorialCount": "{n} éléments rédactionnels, sans citation du registre",
+    "aiLabel": "Texte rédigé par IA, avec sources quand elles existent",
+    "evidenceBody": "Le symbole de source ouvre la citation. Les questions et explications rédactionnelles sans citation ne sont pas comptées.",
+    "phaseEarlyLabel": "Phase 1 précoce",
+    "counterExplore": "{n} études à explorer",
+    "counterFrance": "{n} études qui recrutent en France",
+    "counterDiagnosis": "{n} études pour votre diagnostic",
+    "counterAge": "{n} études pour votre âge",
+    "counterNear": "{n} études à 150 km maximum",
+    "counterOther": "{n} études disponibles à explorer",
+    "nearClose": "Près de chez mon proche"
   },
   "glossary": {
     "placebo": [
@@ -151,6 +175,62 @@
     "effets secondaires": [
       "Des effets non recherchés d’un traitement.",
       "L’équipe explique ce qu’il faut surveiller et qui contacter."
+    ],
+    "étude clinique": [
+      "Une recherche menée avec des volontaires pour mieux comprendre une maladie ou tester un soin.",
+      "Vous participez seulement si vous le souhaitez, et l’équipe vous explique tout avant de commencer."
+    ],
+    "étude interventionnelle": [
+      "Une étude où l’on teste un médicament, un soin ou un conseil pour voir son effet.",
+      "Votre prise en charge peut changer pendant l’étude, les détails sont à demander à l’équipe."
+    ],
+    "randomisé (tirage au sort)": [
+      "Le groupe de chaque participant est choisi au hasard, comme à pile ou face.",
+      "Ni vous ni votre médecin ne choisissez le groupe dans lequel vous serez."
+    ],
+    "groupe (bras)": [
+      "Une partie des participants, traitée de la même façon, que l’on compare aux autres groupes.",
+      "Selon l’étude, votre groupe est choisi par tirage au sort ou selon votre situation."
+    ],
+    "critères d’inclusion": [
+      "La liste des situations de santé qui permettent d’entrer dans une étude.",
+      "Remplir certains critères ne suffit pas toujours, seule l’équipe peut confirmer votre participation."
+    ],
+    "suivi": [
+      "L’ensemble des rendez-vous, examens et appels prévus pendant et parfois après l’étude.",
+      "Prévoyez du temps pour ces rendez-vous, leur nombre est à demander à l’équipe."
+    ],
+    "retrait de l’étude": [
+      "Le fait d’arrêter votre participation, à tout moment, sans avoir à vous justifier.",
+      "Arrêter l’étude ne change rien à la qualité de vos soins habituels."
+    ],
+    "sleeve": [
+      "Opération qui retire une grande partie de l'estomac. Il reste un estomac étroit.",
+      "Cela implique une opération, puis un suivi médical."
+    ],
+    "bypass": [
+      "Opération qui crée une petite poche dans l'estomac, reliée à l'intestin grêle en contournant une partie.",
+      "Le trajet des aliments change. Cela implique une opération, puis un suivi."
+    ],
+    "chirurgie métabolique": [
+      "Opération du système digestif qui vise à améliorer le métabolisme, y compris en cas de diabète de type 2.",
+      "Le résultat varie selon chaque personne. La guérison n'est pas garantie."
+    ],
+    "rémission": [
+      "Les mesures de la maladie passent sous un seuil défini.",
+      "Cela ne garantit pas une guérison définitive. Le suivi reste nécessaire."
+    ],
+    "phase précoce 1": [
+      "Étape de recherche très précoce, avant la phase 1 habituelle. Elle étudie l'effet d'une substance avec une exposition limitée.",
+      "Cette étude n'a pas pour but de traiter la personne qui y participe."
+    ],
+    "phase 1": [
+      "Première étape des essais chez l'humain. Elle étudie la sécurité et les doses.",
+      "Un bénéfice pour la santé n'est pas démontré à ce stade."
+    ],
+    "phase 4": [
+      "Étude menée après la mise sur le marché d'un médicament, sur son utilisation et sa sécurité.",
+      "Demandez les détails du protocole à l'équipe de recherche."
     ]
   },
   "email": {

@@ -8,7 +8,7 @@ const context=await browser.newContext({viewport:{width:390,height:844},deviceSc
 const start=Date.now();
 const page=await context.newPage();
 const timeline=[];
-const mark=async(label,pause=1300)=>{await page.waitForTimeout(800);const capture=`.tmp/captures/${String(timeline.length+1).padStart(2,'0')}.png`;const paint=await page.locator('main').evaluate(el=>({opacity:getComputedStyle(el).opacity,animations:el.getAnimations().map(a=>({time:a.currentTime,state:a.playState}))}));if(paint.opacity!=='1')throw Error('Screen is not fully painted: '+label);console.log(JSON.stringify({label,paint}));await page.screenshot({path:capture,scale:'css'});timeline.push({time:(Date.now()-start)/1000,label,capture,paint});await page.waitForTimeout(pause);};
+const mark=async(label,pause=1300)=>{await page.waitForTimeout(800);const capture=`.tmp/captures/${String(timeline.length+1).padStart(2,'0')}.png`;const paint=await page.locator('main').evaluate(el=>({opacity:getComputedStyle(el).opacity,animations:el.getAnimations().map(a=>({time:a.currentTime,state:a.playState}))}));if(Number(paint.opacity)<.999)throw Error('Screen is not fully painted: '+label);console.log(JSON.stringify({label,paint}));await page.screenshot({path:capture,scale:'css'});timeline.push({time:(Date.now()-start)/1000,label,capture,paint});await page.waitForTimeout(pause);};
 const click=async(selector)=>{await page.locator(selector).first().click();};
 const answer=async(value)=>{await click(`[data-action="answer"][data-value="${value}"]`);};
 const smoothTo=async(y,wait=800)=>{await page.evaluate(y=>scrollTo({top:y,behavior:'smooth'}),y);await page.waitForTimeout(wait);};
@@ -37,7 +37,7 @@ await page.waitForTimeout(1100);
 await mark('08 · Quatre questions simples');
 await click('#tile-test>summary');
 await page.locator('#tile-test').evaluate(el=>el.scrollIntoView({block:'start',behavior:'smooth'}));
-await page.waitForTimeout(1100);
+await page.waitForTimeout(2300);
 await click('#tile-test .more>summary');
 await page.waitForTimeout(1600);
 await click('#tile-test .cite-button');

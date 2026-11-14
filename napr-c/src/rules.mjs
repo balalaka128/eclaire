@@ -22,11 +22,36 @@ export function ageNeedsCheck(s, band) {
 }
 export function diagnosisMatch(s, diagnosis) {
   if (!diagnosis) return true;
+  if (explicitDiagnosisExclusions(s.criteria || '').includes(diagnosis)) return false;
   if (diagnosis.startsWith('topic:')) return s.human && s.category === diagnosis.slice(6);
   const conditions = normalizeText(s.conditions.join(' '));
   if (diagnosis === 'type2') return /(?:type\s*2|t2dm|diabet.{0,20}2)/.test(conditions);
   if (diagnosis === 'type1') return /(?:type\s*1|t1dm|diabet.{0,20}1)/.test(conditions);
   return false;
+}
+// Only unconditional, explicit diagnosis exclusions; qualified exclusions stay with the study team.
+export function explicitDiagnosisExclusions(criteria) {
+  const exclusion = (normalizeText(criteria).split(/exclusion criteria\s*:?/)[1] || '').split(/\ninclusion criteria\s*:?/)[0];
+  const found = new Set();
+  for (const raw of exclusion.split('\n')) {
+    const line = raw.trim().replace(/^(?:\*|[-•]|\d+[.)])\s*/, '');
+    const direct = line.match(/^(?:patient )?(?:(?:already diagnosed with|diagnosis of|history(?: or presence)? of|presence of|a diagnosis of) )?type ([12]) diabetes(?: mellitus)?\.?$/);
+    if (direct) found.add('type'+direct[1]);
+    if (/^history of type 1 (?:or type 2 diabetes mellitus|diabetes mellitus \(t1dm\) or t2dm)[,.]/.test(line)) {found.add('type1');found.add('type2');}
+    if (/^any type of diabetes other than type 2 diabetes/.test(line)) found.add('type1');
+  }
+  return [...found];
+}
+export function enterQuestions(state, context = 'general') {
+  state.questionContext = context;
+  state.screen = 'prepare';
+  return state;
+}
+export function questionList(standard = [], selected = [], added = [], removed = []) {
+  return [...new Set([...standard,...selected,...added].map(x=>x.trim()).filter(Boolean))].filter(x=>!removed.includes(x));
+}
+export function phaseKey(code) {
+  return ({EARLY_PHASE1:'phase précoce 1',PHASE1:'phase 1',PHASE2:'phase 2',PHASE3:'phase 3',PHASE4:'phase 4'})[code] || null;
 }
 export function distance(a, b) {
   if (!a || !b) return Infinity;
@@ -43,7 +68,7 @@ export function findStudies(studies, answers, mode = 'open') {
     .filter(s => diagnosisMatch(s, answers.diagnosis) && ageMatch(s, answers.age))
     .filter(s => answers.preference !== 'observe' || s.type === 'OBSERVATIONAL')
     .sort((a,b) => (nearest(a,answers.city)?.km ?? Infinity) - (nearest(b,answers.city)?.km ?? Infinity));
-  if (answers.preference === 'near' && answers.city) {
+  if (mode === 'open' && answers.preference === 'near' && answers.city) {
     const local = list.filter(s => (nearest(s, answers.city)?.km ?? Infinity) <= 150);
     if (local.length) return local;
   }

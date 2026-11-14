@@ -44,7 +44,8 @@ function normalize(registry, content, human = false) {
     contacts: contacts.map(c => ({ name: c.name || '', role: c.role || '', email: c.email || '', phone: c.phone || '' })),
     centralContacts: (loc.centralContacts || []).map(c => ({ name: c.name || '', role: c.role || '', email: c.email || '', phone: c.phone || '' })),
     registryUrl: `https://clinicaltrials.gov/study/${id}`,
-    verifiedCount: human ? 0 : [content.title, content.summary, ...content.sections.flatMap(s => [...(s.simple || []), ...(s.detailed || [])])].filter(p => p.status === 'validated').length,
+    verifiedCount: human ? 0 : [content.title, content.summary, ...content.sections.flatMap(s => [...(s.simple || []), ...(s.detailed || [])])].filter(p => p.status === 'validated' && p.original?.some(q=>q.quote&&q.source_path)).length,
+    editorialCount: human ? 0 : [content.title, content.summary, ...content.sections.flatMap(s => [...(s.simple || []), ...(s.detailed || [])])].filter(p => p.status === 'validated' && !p.original?.some(q=>q.quote&&q.source_path)).length,
     omittedCount: human ? 0 : [content.title, content.summary, ...content.sections.flatMap(s => [...(s.simple || []), ...(s.detailed || [])])].filter(p => p.status !== 'validated').length,
   };
 }
