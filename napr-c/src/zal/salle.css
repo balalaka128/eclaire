@@ -104,7 +104,7 @@ body.room-mode .hall .results-heading{margin-bottom:18px}
   body.presentation-mode:not(.room-mode) :is(.prepare,.study,.results){max-width:1360px}
 }
 
-body.room-mode .michel-card{display:flex;align-items:center;gap:40px;max-width:900px;margin:55px auto 0;text-align:left}body.room-mode .michel-card .hero-portrait{flex:0 0 170px;margin:0}body.room-mode .michel-card p{font-size:30px;line-height:1.45;margin:0}body.room-mode .michel-card svg{opacity:1}
+body.room-mode .michel-card{display:flex;align-items:center;gap:40px;max-width:900px;margin:55px auto 0;text-align:left}body.room-mode .michel-card .hero-portrait{flex:0 0 240px;width:240px;height:260px;margin:0}body.room-mode .michel-card p{font-size:30px;line-height:1.45;margin:0}body.room-mode .michel-card svg{opacity:1}
 
 /* The host's phone uses document flow; projector geometry stays unchanged. */
 @media screen and (max-width:760px){
@@ -164,7 +164,7 @@ body.room-mode .michel-card{display:flex;align-items:center;gap:40px;max-width:9
  body.room-mode .hall-intro{top:88px}
  body.room-mode .hall-intro h1{font-size:46px}
  body.room-mode .michel-card{margin-top:24px;gap:28px}
- body.room-mode .michel-card .hero-portrait{width:130px;height:130px;flex-basis:130px}
+ body.room-mode .michel-card .hero-portrait{width:185px;height:200px;flex-basis:185px}
  body.room-mode .michel-card p{font-size:26px}
  body.room-mode .hall .counter-wrap{top:92px}
  body.room-mode .hall .digits{font-size:88px;height:88px}
@@ -192,7 +192,7 @@ body.room-mode .michel-card .hero-portrait:before{display:none}
  body.room-mode .hall .journey{gap:16px;padding:16px 20px 20px}
  body.room-mode .hall .hall-intro h1{font-size:30px}
  body.room-mode .hall .michel-card{gap:10px;margin-top:14px}
- body.room-mode .hall .michel-card .hero-portrait{width:100px;height:100px}
+ body.room-mode .hall .michel-card .hero-portrait{width:130px;height:140px}
  body.room-mode .hall .michel-card p{font-size:18px}
  body.room-mode .hall .qr-panel{padding:12px 0 0;gap:12px}
  body.room-mode .hall .qr-code{width:160px;height:160px}
@@ -204,3 +204,5 @@ body.room-mode .michel-card .hero-portrait:before{display:none}
  body.room-mode .hall .hall-question h1{font-size:28px;margin:8px 0 14px}
  body.room-mode .hall .hall-answers{row-gap:8px}
 }
+
+body.room-mode .hall .session-counts [data-chosen]{text-shadow:0 0 10px #a6d88baa,0 0 24px #a6d88b77,0 0 40px #a6d88b33}

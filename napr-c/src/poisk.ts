@@ -1,3 +1,4 @@
+import { icon } from './icons';
 import approvedCopy from './copy.json';
 import { sourceLabel } from './source-labels.mjs';
 import { diagnosisMatch, ended, openInFrance } from './rules.mjs';
@@ -8,7 +9,7 @@ const esc = (value: unknown) => String(value ?? '').replace(/[&<>"']/g, c => ({'
 
 export function searchHome(_count: number, query = '') {
   return `<div class="cover ochre search-cover"><span class="eyebrow">${esc(approvedCopy.copy.homeEyebrow)}</span><h1>${esc(copy.searchTitle)}</h1>
-    <span class="search-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5Z"/></svg>${esc(copy.searchBadge)}<sup aria-hidden="true">*</sup></span>
+    <span class="search-badge">${icon('spark')}${esc(copy.searchBadge)}<sup aria-hidden="true">*</sup></span>
     <form id="global-search" class="global-search" role="search">
       <label class="sr-only" for="search-query">${esc(copy.searchTitle)}</label>
       <input id="search-query" name="q" type="search" value="${esc(query)}" placeholder="${esc(copy.searchPlaceholder)}" aria-describedby="search-note search-disclaimer" maxlength="500" autocomplete="off" required>

@@ -8,7 +8,6 @@ import type {Study} from '../game-types';
 const session=sessionName();
 const steps=[['diagnosis','voteStepDiagnostic'],['age','voteStepAge'],['city','voteStepCity'],['done','voteStepStudies']] as const;
 let summary:VoteSummary|undefined,studies:Study[]|undefined;
-let joined=false;
 let sending=false,stopped=false,transitioning=false;
 let displayedCount=0,frame=0,revision=0,lifecycle=0;
 let pollTimer:ReturnType<typeof setTimeout>,resultTimer:ReturnType<typeof setTimeout>;
@@ -121,7 +120,7 @@ async function poll(){
  try{
   if(sending)return;
   const [next]=await Promise.all([
-   joined?getSummary(session,id):joinSession(session,id).then(state=>{joined=true;return state;}),
+   getSummary(session,id).then(state=>state.joined===false?joinSession(session,id):state),
    studies?Promise.resolve():fetch('/world.json',{signal:AbortSignal.timeout(5000)}).then(async response=>{
     if(!response.ok)throw Error('world');
     studies=(await response.json()).studies;

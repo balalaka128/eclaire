@@ -45,7 +45,7 @@ export class VoteStore {
  }
  summary(session,voter){
   const s=this.get(session),round=s.rounds.get(s.question);
-  return {...(s.answeredStage?{answeredStage:s.answeredStage}:{}),question:s.question,counts:{...round.counts},total:round.voters.size,chosen:round.voters.size,connected:s.connected.size,room:{...s.room,answers:{...s.room.answers}},...(voter?{voted:round.voters.has(voter),...(round.voters.has(voter)?{choice:round.voters.get(voter)}:{})}:{})};
+  return {...(s.answeredStage?{answeredStage:s.answeredStage}:{}),question:s.question,counts:{...round.counts},total:round.voters.size,chosen:round.voters.size,connected:s.connected.size,room:{...s.room,answers:{...s.room.answers}},...(voter?{joined:s.connected.has(voter),voted:round.voters.has(voter),...(round.voters.has(voter)?{choice:round.voters.get(voter)}:{})}:{})};
  }
 }
 // Every operation (including first read and its returned snapshot) runs in one
@@ -119,7 +119,7 @@ redis.call('EXPIRE', counts, ttl)
 redis.call('EXPIRE', choices, ttl)
 return {q, redis.call('HGETALL', counts), redis.call('SCARD', voters), stage,
  redis.call('HGET', key, 'hero'), redis.call('HGET', key, 'answers'),
- redis.call('SISMEMBER', voters, voter), redis.call('HGET', choices, voter) or '', redis.call('HGET', key, 'answeredStage') or '', redis.call('SCARD', connected)}
+ redis.call('SISMEMBER', voters, voter), redis.call('HGET', choices, voter) or '', redis.call('HGET', key, 'answeredStage') or '', redis.call('SCARD', connected), redis.call('SISMEMBER', connected, voter)}
 `;
 
 export class RedisVoteStore {
@@ -146,10 +146,10 @@ export class RedisVoteStore {
    const domainError=String(payload.error).replace(/^ERR /,'');
    throw Error(['stale_question','duplicate_vote','invalid_choice','session_full'].includes(domainError)?domainError:'redis_unavailable');
   }
-  if(!ok||!Array.isArray(payload?.result)||payload.result.length!==10)throw Error('redis_unavailable');
-  const [question,entries,total,stage,hero,answers,voted,voterChoice,answeredStage,connected]=payload.result;
+  if(!ok||!Array.isArray(payload?.result)||payload.result.length!==11)throw Error('redis_unavailable');
+  const [question,entries,total,stage,hero,answers,voted,voterChoice,answeredStage,connected,joined]=payload.result;
   const counts={};for(let i=0;i<entries.length;i+=2)counts[entries[i]]=Number(entries[i+1]);
-  return {...(answeredStage?{answeredStage}:{}),question,counts,total:Number(total),chosen:Number(total),connected:Number(connected),room:{stage,hero:hero?'michel':null,answers:JSON.parse(answers)},...(voter?{voted:!!Number(voted),...(voterChoice?{choice:voterChoice}:{})}:{})};
+  return {...(answeredStage?{answeredStage}:{}),question,counts,total:Number(total),chosen:Number(total),connected:Number(connected),room:{stage,hero:hero?'michel':null,answers:JSON.parse(answers)},...(voter?{joined:!!Number(joined),voted:!!Number(voted),...(voterChoice?{choice:voterChoice}:{})}:{})};
  }
  join(session,voter){return this.run('join',session,'','',voter);}
  summary(session,voter){return this.run('summary',session,'','',voter);}

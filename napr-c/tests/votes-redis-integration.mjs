@@ -43,8 +43,9 @@ test('real Redis Lua: seven independent instances, atomic votes/transitions, res
  assert.equal(new Set(initial.map(JSON.stringify)).size,1,'concurrent first reads initialize exactly once');
  assert.equal(initial[0].room.stage,'intro');
  await assert.rejects(clients[0].vote('race',initial[0].question,'michel','early'),/invalid_choice/);
+ assert.equal((await clients[0].summary('race','same-phone')).joined,false);
  const joined=await race(client=>client.join('race','same-phone'));
- assert.ok(joined.every(s=>s.connected===1&&s.chosen===0));
+ assert.ok(joined.every(s=>s.connected===1&&s.chosen===0&&s.joined===true));
  await assert.rejects(clients[0].join('race','x'.repeat(121)),/invalid_vote/);
  const q=(await clients[0].advance('race',initial[0].question,'michel')).question;
  const votes=await race((client,i)=>client.vote('race',q,'type2',`phone-${i}`));
@@ -75,6 +76,8 @@ test('real Redis Lua: seven independent instances, atomic votes/transitions, res
  await clients[0].question('race',q);
  assert.equal((await clients[1].summary('race')).total,41,'revisiting a round preserves its votes');
  state=await clients[2].reset('race');assert.equal(state.connected,0);assert.equal(state.chosen,0);
+ assert.equal((await clients[0].summary('race','same-phone')).joined,false);
+ assert.equal((await clients[1].join('race','same-phone')).joined,true);
  assert.deepEqual(state.room,{stage:'intro',hero:'michel',answers:{}});
  await clients[0].question('race',q);
  assert.equal((await clients[1].summary('race')).total,0,'reset invalidates old rounds even if their ID is reused');

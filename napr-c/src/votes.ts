@@ -1,5 +1,5 @@
 export interface RoomState {stage:'intro'|'diagnosis'|'age'|'city'|'done';hero:'michel';answers:{diagnosis?:'type2'|'unknown';age?:'55'|'18'|'75'|'unknown';city?:'lyon'|'unknown'}}
-export interface VoteSummary {answeredStage?:keyof RoomState['answers'];question:string;counts:Record<string,number>;total:number;connected:number;chosen:number;room:RoomState;voted?:boolean;choice?:string}
+export interface VoteSummary {answeredStage?:keyof RoomState['answers'];question:string;counts:Record<string,number>;total:number;connected:number;chosen:number;room:RoomState;joined?:boolean;voted?:boolean;choice?:string}
 async function request(session:string,action='summary',body?:unknown,voterId?:string):Promise<VoteSummary>{
  const host=action==='question'||action==='reset'||action==='advance';
  if(host&&!/^\/(?:salle|animateur)\/?$/.test(location.pathname))throw Error('hall_only');

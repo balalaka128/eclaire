@@ -19,8 +19,8 @@ try{
  const checkCounts=async(connected,chosen)=>{
   for(const page of [hall,host])await page.waitForFunction(({connected,chosen})=>document.querySelector('[data-connected]')?.textContent===String(connected)&&document.querySelector('[data-chosen]')?.textContent===String(chosen),{connected,chosen});
  };
- const checkMichel=async(page,selector)=>{
-  await page.locator(`${selector} img[src="/michel/smile.png"]`).waitFor();
+ const checkMichel=async(page,selector,asset='smile.png')=>{
+  await page.locator(`${selector} img[src="/michel/${asset}"]`).waitFor();
   assert.ok(await page.locator(`${selector} img`).evaluate(img=>img.complete&&img.naturalWidth>0));
   assert.equal(await page.locator(`${selector} svg`).count(),0);
  };
@@ -49,7 +49,7 @@ try{
   }
   await hall.setViewportSize({width:1440,height:900});
  };
- await ready();await hall.locator('.hall-intro:not([hidden])').waitFor();await checkCounts(2,0);await checkHall('intro');await checkMichel(hall,'.michel-card .hero-portrait');
+ await ready();await hall.locator('.hall-intro:not([hidden])').waitFor();await checkCounts(2,0);await checkHall('intro');await checkMichel(hall,'.michel-card .hero-portrait','body-clean.png');
  await host.screenshot({path:`${dir}/${run}-animateur-390x844.png`});
  assert.ok(await host.locator('.session-counts').evaluate(e=>{const r=e.getBoundingClientRect();return r.x>=0&&r.y>=0&&r.right<=innerWidth&&r.bottom<=innerHeight;}));
  assert.ok(await host.locator('.host-reset').evaluate(e=>e.getBoundingClientRect().bottom<=innerHeight));
@@ -83,7 +83,7 @@ try{
  for(const phone of phones){await phone.locator('.vote-study-list a').first().waitFor();assert.equal(await phone.locator('.vote-study-list a').count(),6);}
  assert.ok(await host.locator('.host-next').isDisabled());
  host.once('dialog',d=>d.dismiss());await host.locator('.host-reset').click();assert.ok(await host.locator('.host-next').isDisabled());
- host.once('dialog',d=>d.accept());await host.locator('.host-reset').click();await ready();await hall.locator('.hall-intro:not([hidden])').waitFor();await checkCounts(0,0);
+ host.once('dialog',d=>d.accept());await host.locator('.host-reset').click();await ready();await hall.locator('.hall-intro:not([hidden])').waitFor();await checkCounts(2,0);
  assert.deepEqual(errors,[]);
  await writeFile(`${dir}/${run}.json`,JSON.stringify({origin,session,passed:true,errors,geometry},null,2));
  console.log(`PASS ${run}: WebKit hall 1440×900/1280×720/390×844, 2 voting phones, animateur 390×844, three voted rounds, six final studies, reset confirmation.`);

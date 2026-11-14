@@ -80,3 +80,13 @@ test('connection IDs and capacity are bounded without rejecting existing phones'
  assert.throws(()=>v.vote('limit',q,'type2','overflow'),/session_full/);
  assert.equal(v.vote('limit',q,'type2','phone-0').chosen,1);
 });
+
+test('phone summary reports membership before join, after vote and after reset',()=>{
+ const v=new VoteStore();assert.equal(v.summary('membership','one').joined,false);
+ assert.equal(v.join('membership','one').joined,true);
+ assert.equal(v.summary('membership','two').joined,false);
+ const q=v.advance('membership',v.summary('membership').question,'michel').question;
+ assert.equal(v.vote('membership',q,'type2','two').joined,true);
+ v.reset('membership');assert.equal(v.summary('membership','one').joined,false);
+ assert.equal(v.join('membership','one').joined,true);
+});

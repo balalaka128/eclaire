@@ -1,5 +1,5 @@
 {
-  "origin": "https://eclaire-recherche.vercel.app",
+  "origin": "http://127.0.0.1:4344",
   "results": [
     {
       "viewport": {
@@ -10,7 +10,10 @@
       "source": true,
       "reminder": true,
       "headerRoom": true,
-      "scroll": true
+      "scroll": true,
+      "hostControls": true,
+      "hallQuestion": true,
+      "vote": true
     },
     {
       "viewport": {
@@ -21,7 +24,10 @@
       "source": true,
       "reminder": true,
       "headerRoom": true,
-      "scroll": true
+      "scroll": true,
+      "hostControls": true,
+      "hallQuestion": true,
+      "vote": true
     }
   ],
   "errors": []

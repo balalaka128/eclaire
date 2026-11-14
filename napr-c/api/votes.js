@@ -13,7 +13,7 @@ export default async function handler(req,res){
   if(req.method!=='POST')return send(405,{error:'method'});
   const host=req.headers.host;
   if(req.headers.origin&&new URL(req.headers.origin).host!==host)return send(403,{error:'origin'});
-  if(action==='join'||action==='send'){
+  if(action==='join'&&req.headers.referer){
    let ref;try{ref=new URL(req.headers.referer);}catch{}
    if(ref?.host!==host||!/^\/vote\/?$/.test(ref.pathname))return send(403,{error:'vote_only'});
   }

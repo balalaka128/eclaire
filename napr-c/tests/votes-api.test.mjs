@@ -71,21 +71,25 @@ test('animateur can advance and reset; vote and foreign origins cannot control t
  }finally{await new Promise(r=>server.close(r));}
 });
 
-test('join and send require same-origin vote referrer; join is idempotent',async()=>{
+test('send needs no referrer; join checks only a supplied referrer; both reject foreign Origin',async()=>{
  const server=createServer(handler);await new Promise(r=>server.listen(0,'127.0.0.1',r));
  const origin=`http://127.0.0.1:${server.address().port}`;
  const request=async(action,body,ref=origin+'/vote',requestOrigin=origin)=>{
-  const r=await fetch(`${origin}/api/votes?session=join-api&action=${action}`,{method:'POST',headers:{'Content-Type':'application/json',Referer:ref,Origin:requestOrigin},body:JSON.stringify(body)});
+  const r=await fetch(`${origin}/api/votes?session=join-api&action=${action}`,{method:'POST',headers:{'Content-Type':'application/json',...(ref?{Referer:ref}:{}),Origin:requestOrigin},body:JSON.stringify(body)});
   return {status:r.status,data:await r.json()};
  };
  try{
   for(const action of ['join','send']){
-   for(const ref of ['https://example.org/vote',origin+'/salle',origin+'/animateur',origin+'/vote/other',''])assert.equal((await request(action,{voterId:'one'},ref)).status,403);
+   if(action==='join')for(const ref of ['https://example.org/vote',origin+'/salle',origin+'/animateur',origin+'/vote/other','invalid'])assert.equal((await request(action,{voterId:'one'},ref)).status,403);
    assert.equal((await request(action,{voterId:'one'},origin+'/vote','https://example.org')).status,403);
   }
   for(const voterId of ['', 'x'.repeat(121)])assert.equal((await request('join',{voterId})).status,400);
-  for(const ref of [origin+'/vote',origin+'/vote/?session=join-api']){
+  for(const ref of [origin+'/vote',origin+'/vote/?session=join-api','']){
    const result=await request('join',{voterId:'one'},ref);assert.equal(result.status,200);assert.equal(result.data.connected,1);assert.equal(result.data.chosen,0);
+  }
+  const intro=store.reset('join-api');const q=store.advance('join-api',intro.question,'michel').question;
+  for(const [voterId,ref] of [['no-ref',''],['foreign-ref','https://example.org/anything']]){
+   const result=await request('send',{question:q,choice:'type2',voterId},ref);assert.equal(result.status,200);
   }
  }finally{await new Promise(r=>server.close(r));}
 });
