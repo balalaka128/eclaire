@@ -15,13 +15,18 @@ export default async function handler(req,res){
   if(req.headers.origin&&new URL(req.headers.origin).host!==host)return send(403,{error:'origin'});
   if(action==='reset'||action==='question'||action==='advance'){
    let ref;try{ref=new URL(req.headers.referer);}catch{}
-   if(req.headers['x-eclaire-host']!=='salle'||ref?.host!==host||!/^\/salle\/?$/.test(ref.pathname))return send(403,{error:'hall_only'});
+   const role=req.headers['x-eclaire-host'];
+   if(!['salle','animateur'].includes(role)||ref?.host!==host||!new RegExp(`^/${role}/?$`).test(ref.pathname))return send(403,{error:'hall_only'});
   }
   if(Number(req.headers['content-length']||0)>2048)return send(413,{error:'size'});
   let data=req.body;
   if(data===undefined){let body='';for await(const chunk of req){body+=chunk;if(body.length>2048)return send(413,{error:'size'});}data=JSON.parse(body||'{}');}
   else if(typeof data==='string'||Buffer.isBuffer(data))data=JSON.parse(String(data));
   if(!data||typeof data!=='object')return send(400,{error:'invalid_body'});
+  if(action==='ping'){
+   if(typeof data.voterId!=='string'||!data.voterId.length||data.voterId.length>120)return send(400,{error:'invalid_vote'});
+   return send(200,await store.ping(session,data.voterId));
+  }
   if(action==='send'){
    if(![data.question,data.choice,data.voterId].every(v=>typeof v==='string'&&v.length>0&&v.length<=120))return send(400,{error:'invalid_vote'});
    return send(200,await store.vote(session,data.question,data.choice,data.voterId));

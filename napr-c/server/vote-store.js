@@ -5,7 +5,7 @@ export class VoteStore {
  get(session){if(!this.sessions.has(session))this.reset(session);return this.sessions.get(session);}
  reset(session){
   const question=questionId('intro');
-  this.sessions.set(session,{question,room:{stage:'intro',hero:'michel',answers:{}},rounds:new Map([[question,{voters:new Map(),counts:{}}]])});
+  this.sessions.set(session,{question,presence:new Map(),room:{stage:'intro',hero:'michel',answers:{}},rounds:new Map([[question,{voters:new Map(),counts:{}}]])});
   return this.summary(session);
  }
  question(session,q){
@@ -36,9 +36,14 @@ export class VoteStore {
   round.voters.set(voter,choice);round.counts[choice]=(round.counts[choice]||0)+1;
   return this.summary(session,voter);
  }
+ ping(session,voter){
+  this.get(session).presence.set(voter,Date.now());
+  return this.summary(session,voter);
+ }
  summary(session,voter){
   const s=this.get(session),round=s.rounds.get(s.question);
-  return {...(s.answeredStage?{answeredStage:s.answeredStage}:{}),question:s.question,counts:{...round.counts},total:round.voters.size,room:{...s.room,answers:{...s.room.answers}},...(voter?{voted:round.voters.has(voter),...(round.voters.has(voter)?{choice:round.voters.get(voter)}:{})}:{})};
+  for(const [id,lastSeen] of s.presence)if(lastSeen<=Date.now()-15000)s.presence.delete(id);
+  return {present:s.presence.size,...(s.answeredStage?{answeredStage:s.answeredStage}:{}),question:s.question,counts:{...round.counts},total:round.voters.size,room:{...s.room,answers:{...s.room.answers}},...(voter?{voted:round.voters.has(voter),...(round.voters.has(voter)?{choice:round.voters.get(voter)}:{})}:{})};
  }
 }
 // Every operation (including first read and its returned snapshot) runs in one
@@ -48,12 +53,19 @@ local key = KEYS[1]
 local action, requested, choice, voter, seed = ARGV[1], ARGV[2], ARGV[3], ARGV[4], ARGV[5]
 local ttl = tonumber(ARGV[6])
 local allowed = cjson.decode(ARGV[7])
+local presence = key .. ':presence'
+local time = redis.call('TIME')
+local now = tonumber(time[1]) * 1000 + math.floor(tonumber(time[2]) / 1000)
 if action == 'reset' or redis.call('EXISTS', key) == 0 then
  redis.call('HSET', key, 'question', 'intro:' .. seed, 'stage', 'intro',
   'hero', 'michel', 'answers', '{}', 'generation', seed)
  redis.call('HDEL', key, 'answeredStage')
+ redis.call('DEL', presence)
  redis.call('EXPIRE', key, ttl)
 end
+redis.call('ZREMRANGEBYSCORE', presence, '-inf', now - 15000)
+if action == 'ping' then redis.call('ZADD', presence, now, voter) end
+redis.call('EXPIRE', presence, ttl)
 local q = redis.call('HGET', key, 'question')
 local stage = redis.call('HGET', key, 'stage')
 if action == 'vote' or action == 'advance' then
@@ -104,7 +116,7 @@ redis.call('EXPIRE', counts, ttl)
 redis.call('EXPIRE', choices, ttl)
 return {q, redis.call('HGETALL', counts), redis.call('SCARD', voters), stage,
  redis.call('HGET', key, 'hero'), redis.call('HGET', key, 'answers'),
- redis.call('SISMEMBER', voters, voter), redis.call('HGET', choices, voter) or '', redis.call('HGET', key, 'answeredStage') or ''}
+ redis.call('SISMEMBER', voters, voter), redis.call('HGET', choices, voter) or '', redis.call('HGET', key, 'answeredStage') or '', redis.call('ZCARD', presence)}
 `;
 
 export class RedisVoteStore {
@@ -130,11 +142,12 @@ export class RedisVoteStore {
    const domainError=String(payload.error).replace(/^ERR /,'');
    throw Error(['stale_question','duplicate_vote','invalid_choice'].includes(domainError)?domainError:'redis_unavailable');
   }
-  if(!ok||!Array.isArray(payload?.result)||payload.result.length!==9)throw Error('redis_unavailable');
-  const [question,entries,total,stage,hero,answers,voted,voterChoice,answeredStage]=payload.result;
+  if(!ok||!Array.isArray(payload?.result)||payload.result.length!==10)throw Error('redis_unavailable');
+  const [question,entries,total,stage,hero,answers,voted,voterChoice,answeredStage,present]=payload.result;
   const counts={};for(let i=0;i<entries.length;i+=2)counts[entries[i]]=Number(entries[i+1]);
-  return {...(answeredStage?{answeredStage}:{}),question,counts,total:Number(total),room:{stage,hero:hero?'michel':null,answers:JSON.parse(answers)},...(voter?{voted:!!Number(voted),...(voterChoice?{choice:voterChoice}:{})}:{})};
+  return {present:Number(present),...(answeredStage?{answeredStage}:{}),question,counts,total:Number(total),room:{stage,hero:hero?'michel':null,answers:JSON.parse(answers)},...(voter?{voted:!!Number(voted),...(voterChoice?{choice:voterChoice}:{})}:{})};
  }
+ ping(session,voter){return this.run('ping',session,'','',voter);}
  summary(session,voter){return this.run('summary',session,'','',voter);}
  reset(session){return this.run('reset',session);}
  async question(session,q){

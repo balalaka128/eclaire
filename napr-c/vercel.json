@@ -9,6 +9,10 @@
   ],
   "rewrites": [
     {
+      "source": "/animateur",
+      "destination": "/animateur/index.html"
+    },
+    {
       "source": "/salle",
       "destination": "/salle/index.html"
     },

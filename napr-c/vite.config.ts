@@ -18,4 +18,4 @@ function localVotes():Plugin {
  });};
  return {name:'shared-vote-server',configureServer:attach,configurePreviewServer:attach};
 }
-export default defineConfig({plugins:[htmlCopy(),localVotes()],build:{rollupOptions:{input:{game:resolve('index.html'),salle:resolve('salle/index.html'),vote:resolve('vote/index.html')}},target:'es2022'},server:{fs:{strict:true}},preview:{host:'0.0.0.0'}});
+export default defineConfig({plugins:[htmlCopy(),localVotes()],build:{rollupOptions:{input:{game:resolve('index.html'),salle:resolve('salle/index.html'),vote:resolve('vote/index.html'),animateur:resolve('animateur/index.html')}},target:'es2022'},server:{fs:{strict:true}},preview:{host:'0.0.0.0'}});

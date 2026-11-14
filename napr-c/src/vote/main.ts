@@ -2,7 +2,7 @@ import './vote.css';
 import {portrait} from '../zal/portraits';
 import {t,$,esc,brand,reduced} from '../ui';
 import {voteQuestion} from '../questions';
-import {getSummary,sendVote,sessionName,type VoteSummary} from '../votes';
+import {getSummary,sendVote,ping,sessionName,type VoteSummary} from '../votes';
 import {roomFilters,selectStudies,nearestWorld} from '../world-rules.mjs';
 import type {Study} from '../game-types';
 
@@ -14,6 +14,21 @@ let displayedCount=0,frame=0,revision=0,lifecycle=0;
 let pollTimer:ReturnType<typeof setTimeout>,resultTimer:ReturnType<typeof setTimeout>;
 let id='';
 try{id=localStorage.getItem('eclaire-voter')||crypto.randomUUID();localStorage.setItem('eclaire-voter',id);}catch{id=crypto.randomUUID();}
+// Heartbeats never feed the voting UI or its request revision.
+let heartbeatTimer:ReturnType<typeof setInterval>|undefined,heartbeatPending=false;
+async function heartbeat(){
+ if(stopped||document.hidden||heartbeatPending)return;
+ heartbeatPending=true;
+ try{await ping(session,id);}catch{}finally{heartbeatPending=false;}
+}
+function startPresence(){
+ clearInterval(heartbeatTimer);
+ if(stopped||document.hidden)return;
+ void heartbeat();heartbeatTimer=setInterval(heartbeat,5000);
+}
+document.addEventListener('visibilitychange',startPresence);
+window.addEventListener('pagehide',()=>clearInterval(heartbeatTimer));
+window.addEventListener('pageshow',()=>{if(!stopped)startPresence();});
 document.title=t('title');
 $('#app').innerHTML=`<main class="vote-page"><header>${brand()}<span class="vote-live" role="status">${t('connecting')}</span></header><ol class="vote-path">${steps.map(([stage,key],i)=>`<li data-step="${stage}"><span class="step-mark" aria-hidden="true">${i+1}</span><span>${t(key)}</span></li>`).join('')}</ol><section class="vote-studies"><div class="vote-studies-number" aria-hidden="true">–</div><p>${t('voteStudiesLabel')}</p></section><section class="vote-content" aria-live="polite" aria-atomic="true"></section><p class="vote-error" role="status"></p><footer>${t('privacy')}</footer></main>`;
 const content=$('.vote-content'),counter=$('.vote-studies-number');
@@ -138,8 +153,10 @@ const onOffline=()=>connection(false);
 window.addEventListener('offline',onOffline);
 window.addEventListener('pagehide',()=>{stopped=true;revision++;lifecycle++;clearTimeout(pollTimer);cancelResult();});
 window.addEventListener('pageshow',event=>{
- if(event.persisted){stopped=false;summary=undefined;void poll();}
+ if(event.persisted){stopped=false;summary=undefined;startPresence();void poll();}
 });
 // Keep the introduction and progress visible even while the first request connects.
 content.innerHTML=intro();
 void poll();
+
+startPresence();
