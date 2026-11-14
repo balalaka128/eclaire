@@ -6,6 +6,7 @@ import { icon, mark, journeyArt } from './icons';
 import { glossary, glossaryAliases } from './glossary';
 import closeCopyData from './close-copy.json';
 import { sectionLevels, evidenceCounts } from './content.mjs';
+import { sourceLabel } from './source-labels.mjs';
 const closeCopy: Record<string,string> = closeCopyData;
 import { cities, ageBands, openInFrance, ended, ageMatch, ageNeedsCheck, findStudies, nearest, distance, classifyText, enterQuestions, questionList, phaseKey } from './rules.mjs';
 import type { Study, Phrase, Section, Answers } from './types';
@@ -25,6 +26,11 @@ let citations = new Map<string, Phrase>();
 let citationId = 0;
 let speaking = false;
 const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+// Native dialog autofocus can match :focus-visible after a tap in WebKit.
+// Preserve focus, but show its ring only for a keyboard interaction.
+document.documentElement.dataset.inputModality = 'pointer';
+document.addEventListener('pointerdown',()=>{document.documentElement.dataset.inputModality='pointer';},true);
+document.addEventListener('keydown',event=>{if(!event.metaKey&&!event.ctrlKey&&!event.altKey)document.documentElement.dataset.inputModality='keyboard';},true);
 const close = () => state.answers.who === 'close';
 const patientText = (text: string) => close() ? (closeCopy[text] || text) : text;
 const action = (name: string, text: string, value = '', cls = '', extra = '') => `<button class="${cls}" data-action="${name}" data-value="${esc(value)}" ${extra}>${text}</button>`;
@@ -186,7 +192,7 @@ function updateCount() {
   }
 }
 function dialog(title: string, content: string, cls = '') {
-  overlay.innerHTML=`<dialog class="dialog ${cls}" aria-labelledby="dialog-title"><div class="dialog-head"><span class="eyebrow">VOTRE CARNET ECLAIRE</span>${action('close',icon('close'),'','icon-button',`aria-label="${esc(ui.close)}"`)}</div><h2 id="dialog-title">${title}</h2><div class="dialog-content">${content}</div></dialog>`;
+  overlay.innerHTML=`<dialog class="dialog ${cls}" aria-labelledby="dialog-title"><div class="dialog-head"><span class="eyebrow">VOTRE CARNET ECLAIRE</span>${action('close',icon('close'),'','icon-button dialog-close',`aria-label="${esc(ui.close)}"`)}</div><h2 id="dialog-title">${title}</h2><div class="dialog-content">${content}</div></dialog>`;
   const el=overlay.querySelector('dialog')!;
   el.showModal();
   el.addEventListener('click',e=>{ if(e.target===el && (e.clientX<el.getBoundingClientRect().left || e.clientX>el.getBoundingClientRect().right || e.clientY<el.getBoundingClientRect().top || e.clientY>el.getBoundingClientRect().bottom)) el.close(); });
@@ -260,7 +266,7 @@ document.addEventListener('click', async e=>{
   if(a==='intro') {dialog("Une étude clinique, c'est quoi ?",`<p>${esc(c.introBody)}</p><p>${esc(c.introChoice)}</p>`+action('restart','Chercher une étude '+arrow,'','primary'));return;}
   if(a==='about') {dialog(esc(c.aboutTitle),`<p>${esc(c.aboutBody)}</p><p>${esc(c.memoryBody)}</p><p>${esc(c.preparedBody)}</p><p>${esc(c.dataBody)}</p>`);return;}
 });
-function showCitation(p: Phrase) {dialog(esc(c.citationTitle),`<div class="citation-fr">${esc(patientText(p.text))}</div><span class="eyebrow">${esc(ui.sourceOriginal)}</span>${p.original.map(q=>`<blockquote lang="en">${esc(q.quote)}</blockquote><p class="source-path">${esc(q.source_path)}</p>`).join('')}${state.current?`<a class="secondary" href="${current().registryUrl}" target="_blank" rel="noopener noreferrer">${esc(ui.seeRegistry)} ${icon('external')}</a>`:''}`);}
+function showCitation(p: Phrase) {dialog(esc(c.citationTitle),`<div class="citation-fr">${esc(patientText(p.text))}</div><span class="eyebrow">${esc(ui.sourceOriginal)}</span>${p.original.map(q=>`<blockquote lang="en">${esc(q.quote)}</blockquote><p class="source-label">${esc(sourceLabel(q.source_path,approvedCopy.sourceLabels))}</p>`).join('')}${state.current?`<a class="secondary" href="${current().registryUrl}" target="_blank" rel="noopener noreferrer">${esc(ui.seeRegistry)} ${icon('external')}</a>`:''}`);}
 document.addEventListener('submit',e=>{
   const form=e.target as HTMLFormElement;e.preventDefault();
   if(form.id==='composer'){const input=form.querySelector('input')!;handleText(input.value);input.value='';}

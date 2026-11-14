@@ -68,7 +68,7 @@ for(const name of ['webkit','chromium']){
  await fresh();await page.locator('.card-open[data-value="NCT05651919"]').click();await page.locator('#tile-test>summary').click();
  const simple=page.locator('#tile-test .tile-content>.verified-phrase');assert.ok(await simple.count()<=2);assert.ok(!/PBMC|mononuclé|cardiomyopath/.test((await simple.allTextContents()).join(' ')));
  assert.equal(await page.locator('#tile-test .more[open]').count(),0);
- await page.locator('#tile-test .cite-button').first().click();assert.equal(await page.locator('dialog').evaluate(e=>getComputedStyle(e,'::backdrop').backgroundColor),'rgba(25, 48, 78, 0.4)');
+ await page.locator('#tile-test .cite-button').first().click();assert.equal(await page.locator('dialog').evaluate(e=>getComputedStyle(e,'::backdrop').backgroundColor),'rgb(247, 245, 237)');assert.ok((await page.locator('dialog').evaluate(e=>getComputedStyle(e,'::backdrop').backgroundImage)).includes('rgba(25, 48, 78, 0.45)'));
  await page.waitForTimeout(700);await page.screenshot({path:`.tmp/${name}-round1-source.png`,scale:'css'});await page.locator('dialog [data-action="close"]').click();
  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
  await fresh();await page.locator('[data-action="start"][data-value="type2"]').click();await answer('me');await answer('type2');

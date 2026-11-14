@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { openInFrance, ageMatch, ageNeedsCheck, diagnosisMatch, findStudies, nearest, classifyText, explicitDiagnosisExclusions, enterQuestions, questionList, phaseKey } from '../src/rules.mjs';
 import {sectionLevels,evidenceCounts} from '../src/content.mjs';
+import {sourceLabel} from '../src/source-labels.mjs';
 const { studies } = JSON.parse(await readFile(new URL('../public/studies.json',import.meta.url),'utf8'));
 const main=studies.filter(s=>!s.human);
 assert.equal(main.length,29);
@@ -80,3 +81,16 @@ for(const study of studies)for(const section of study.sections){
 }
 console.log(`Règles validées : recrutement en France, âge, pédiatrie, anomalie d’âge, diagnostic, distance, priorité urgence. Parcours Lyon : ${selected.length} études.`);
 console.log('Régressions du tour 1 validées : critique 1, 2, 3, 8, 9, citations et niveaux de lecture.');
+const labels=copy.sourceLabels;
+assert.equal(sourceLabel('protocolSection.identificationModule.officialTitle',labels),'Titre officiel');
+assert.equal(sourceLabel('protocolSection.descriptionModule.briefSummary',labels),'Résumé');
+assert.equal(sourceLabel('protocolSection.descriptionModule.detailedDescription',labels),'Description détaillée');
+assert.equal(sourceLabel('protocolSection.eligibilityModule.eligibilityCriteria',labels),labels.eligibility);
+assert.equal(sourceLabel('protocolSection.armsInterventionsModule.armGroups[0].description',labels),labels.interventions);
+assert.equal(sourceLabel('unknown.futureModule.field',labels),labels.registry);
+for(const s of studies)for(const p of [s.title,...s.sections.flatMap(x=>[...x.simple,...x.detailed])])for(const q of p.original){
+  const label=sourceLabel(q.source_path,labels);
+  assert.ok(label&&!/protocolSection|Module|\[\d+\]/.test(label));
+  assert.notEqual(label,labels.registry,'Every current source has a specific section label');
+}
+console.log('Tour 2 : toutes les citations ont un libellé de section lisible.');
