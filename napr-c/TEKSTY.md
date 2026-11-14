@@ -340,6 +340,7 @@
 | game.qrHint | Scannez, puis votez depuis votre téléphone. | Зал | copy игры |
 | game.votes | votes | Голосование | copy игры |
 | game.vote | vote | Голосование | copy игры |
+| game.hostNext | Suivant | Зал | copy игры |
 | game.hostContinue | Suivre cette lumière | Зал | copy игры |
 | game.hostSkip | Continuer sans attendre | Зал | copy игры |
 | game.hostReset | Recommencer la séance | Зал | copy игры |

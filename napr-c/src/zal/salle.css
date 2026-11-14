@@ -148,3 +148,38 @@ body.room-mode .michel-card{display:flex;align-items:center;gap:40px;max-width:9
  body.room-mode .hall .results-heading p{font-size:18px}
  body.room-mode .hall .product-cards .study-list{grid-template-columns:minmax(0,1fr)}
 }
+
+/* Keep the QR inside the projector viewport, above its bottom edge. */
+@media screen and (min-width:761px){
+ body.room-mode .hall:not(.complete) .journey{height:100svh;min-height:0}
+ body.room-mode .hall .lantern-scene{height:100%;min-height:0}
+ body.room-mode .hall-question{bottom:270px}
+ body.room-mode .hall .qr-panel{bottom:44px;left:40px;max-width:610px}
+ body.room-mode .hall .qr-code{width:200px;height:200px}
+ body.room-mode .hall-answers .answer{cursor:default;display:flex;align-items:center;justify-content:center;padding:14px 22px}
+}
+@media screen and (min-width:761px) and (max-height:760px){
+ body.room-mode .hall-intro{top:88px}
+ body.room-mode .hall-intro h1{font-size:46px}
+ body.room-mode .michel-card{margin-top:24px;gap:28px}
+ body.room-mode .michel-card .hero-portrait{width:130px;height:130px;flex-basis:130px}
+ body.room-mode .michel-card p{font-size:26px}
+ body.room-mode .hall .counter-wrap{top:92px}
+ body.room-mode .hall .digits{font-size:88px;height:88px}
+ body.room-mode .hall .count-label{font-size:23px}
+ body.room-mode .hall-question{left:22%;right:10%;bottom:266px}
+ body.room-mode .hall-question h1{font-size:34px;margin:8px 0 16px}
+ body.room-mode .hall-question .eyebrow{font-size:20px}
+ body.room-mode .hall-answers .answer{min-width:160px;min-height:54px;font-size:22px}
+ body.room-mode .hall .qr-panel{bottom:32px}
+}
+
+/* Projected answers are vote totals, never controls. */
+body.room-mode .hall .hall-answers .answer{
+ background:transparent;border:0;border-radius:0;box-shadow:none;
+ color:var(--paper);min-width:0;min-height:0;padding:0;
+ display:flex;align-items:baseline;justify-content:center;gap:12px;cursor:default;
+}
+body.room-mode .hall .hall-answers{column-gap:36px;row-gap:12px}
+body.room-mode .hall .hall-answers .answer.selected{color:var(--ochre)}
+body.room-mode .hall .hall-answers .answer-count{font:inherit;font-variant-numeric:tabular-nums}

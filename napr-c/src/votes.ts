@@ -2,7 +2,7 @@ export interface RoomState {stage:'intro'|'diagnosis'|'age'|'city'|'done';hero:'
 export interface VoteSummary {answeredStage?:keyof RoomState['answers'];question:string;counts:Record<string,number>;total:number;room:RoomState;voted?:boolean;choice?:string}
 async function request(session:string,action='summary',body?:unknown,voterId?:string):Promise<VoteSummary>{
  const host=action==='question'||action==='reset'||action==='advance';
- if(host&&!/^\/salle\/?$/.test(location.pathname))throw Error('hall_only');
+ if(host&&!/^\/(?:salle|animateur)\/?$/.test(location.pathname))throw Error('hall_only');
  const controller=new AbortController();const timer=setTimeout(()=>controller.abort(),5000);
  try{const res=await fetch(`/api/votes?session=${encodeURIComponent(session)}&action=${action}${voterId?'&voterId='+encodeURIComponent(voterId):''}`,{method:body?'POST':'GET',headers:body?{'Content-Type':'application/json',...(host?{'X-Eclaire-Host':'salle'}:{})}:undefined,body:body?JSON.stringify(body):undefined,signal:controller.signal,referrerPolicy:'same-origin'});const data=await res.json();if(!res.ok)throw Error(data.error||'connection');return data;}finally{clearTimeout(timer);}
 }

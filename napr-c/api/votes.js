@@ -15,7 +15,7 @@ export default async function handler(req,res){
   if(req.headers.origin&&new URL(req.headers.origin).host!==host)return send(403,{error:'origin'});
   if(action==='reset'||action==='question'||action==='advance'){
    let ref;try{ref=new URL(req.headers.referer);}catch{}
-   if(req.headers['x-eclaire-host']!=='salle'||ref?.host!==host||!/^\/salle\/?$/.test(ref.pathname))return send(403,{error:'hall_only'});
+   if(req.headers['x-eclaire-host']!=='salle'||ref?.host!==host||!/^\/(?:salle|animateur)\/?$/.test(ref.pathname))return send(403,{error:'hall_only'});
   }
   if(Number(req.headers['content-length']||0)>2048)return send(413,{error:'size'});
   let data=req.body;

@@ -56,3 +56,17 @@ test('HTTP restores the room and current-phone vote, with atomic concurrent host
   assert.equal((await request('summary',undefined,'phone-a')).data.voted,false);
  }finally{await new Promise(resolve=>server.close(resolve));}
 });
+test('animateur can advance and reset; vote and foreign origins cannot control the room',async()=>{
+ const server=createServer(handler);await new Promise(r=>server.listen(0,'127.0.0.1',r));
+ const origin=`http://127.0.0.1:${server.address().port}`;
+ const request=async(path,action,body,refOrigin=origin)=>{
+  const r=await fetch(`${origin}/api/votes?session=animateur-test&action=${action}`,{method:'POST',headers:{'Content-Type':'application/json','X-Eclaire-Host':'salle',Referer:refOrigin+path,Origin:origin},body:JSON.stringify(body)});
+  return {status:r.status,data:await r.json()};
+ };
+ try{
+  const initial=await request('/animateur?session=animateur-test','reset',{});assert.equal(initial.status,200);
+  const next=await request('/animateur','advance',{question:initial.data.question,choice:'michel'});assert.equal(next.status,200);assert.equal(next.data.room.stage,'diagnosis');
+  assert.equal((await request('/vote','reset',{})).status,403);
+  assert.equal((await request('/animateur','reset',{},'https://example.org')).status,403);
+ }finally{await new Promise(r=>server.close(r));}
+});
