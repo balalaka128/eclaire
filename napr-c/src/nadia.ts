@@ -1,6 +1,8 @@
 import './style.css';
 import './poisk.css';
 import './nadia.css';
+import './nadia-home.css';
+import { mountHomeMotion } from './nadia-home';
 import { icon, mark } from './icons';
 import approved from './copy.json';
 import copy from './nadia-copy.json';
@@ -50,6 +52,7 @@ let studies: NadiaStudy[] = [];
 let lastResults = '#etudes';
 let currentId = '';
 let lastQuery = '';
+let unmountHomeMotion: (() => void) | undefined;
 
 function header() {
   const c = approved.copy, v = approved.interface;
@@ -82,7 +85,8 @@ function home() {
       <h1>${interfaceText(copy.title)}</h1><p class="nadia-subtitle">${interfaceText(copy.subtitle)}</p>
       <form id="global-search" class="global-search" role="search">
         <label class="sr-only" for="search-query">${interfaceText(copy.title)}</label>
-        <input id="search-query" name="q" type="search" value="${esc(lastQuery)}" placeholder="${interfaceText(copy.placeholder)}" aria-describedby="search-note search-disclaimer" maxlength="500" autocomplete="off">
+        <div class="nadia-search-field"><input id="search-query" name="q" type="search" value="${esc(lastQuery)}" placeholder="${interfaceText(copy.placeholder)}" aria-describedby="search-placeholder search-note search-disclaimer" maxlength="500" autocomplete="off"></div>
+        <span id="search-placeholder" class="sr-only">${interfaceText(copy.placeholder)}</span>
         <button type="submit" class="primary" aria-label="${interfaceText(copy.searchAria)}">${interfaceText(copy.search)}</button>
       </form>
       <div class="nadia-help"><a href="#etudes/diagnostic">${interfaceText(copy.unknown)}</a><span aria-hidden="true">·</span><a href="#etudes/proche">${interfaceText(copy.relative)}</a></div>
@@ -114,6 +118,8 @@ function study(s: NadiaStudy) {
 }
 
 function render(focus = true) {
+  unmountHomeMotion?.();
+  unmountHomeMotion = undefined;
   const hash = location.hash || '#';
   let screen = 'home', stage = 0, content: string;
   const match = /^#etude\/(NCT\d+)$/.exec(hash);
@@ -127,6 +133,7 @@ function render(focus = true) {
   } else content = home();
   overlay.querySelector('dialog')?.close();
   app.innerHTML = `${header()}${steps(stage)}<main id="main" tabindex="-1" class="screen ${screen}">${content}</main>`;
+  if (screen === 'home') unmountHomeMotion = mountHomeMotion(app);
   const title = app.querySelector('h1')!.textContent!;
   document.title = `${title} · ${approved.interface.brand}`;
   document.querySelector('#announcer')!.textContent = title;
