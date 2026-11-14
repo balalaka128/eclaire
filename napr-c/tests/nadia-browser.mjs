@@ -186,7 +186,11 @@ try {
   page.on('request', request => { if (request.url().endsWith('.json')) legacyRequests.push(request.url()); });
   await page.goto(`${origin}/?legacy=1`);
   await page.locator('[data-action="start"][data-value="type2"]').click();
-  await page.locator('.lantern-answers [data-action="answer"]').first().click();
+  // main.ts intentionally ignores answers for 500ms after start (double-click guard).
+  // With reduced motion, Playwright can click the visible answer inside that window.
+  // This waits for the known interaction guard, not for rendering or network activity.
+  await page.waitForTimeout(550);
+  await page.locator('.lantern-answers [data-action="answer"][data-value="me"]').click();
   await page.locator('.lantern-answers [data-value="type2"]').waitFor();
   assert.ok(legacyRequests.some(url => url.endsWith('/studies-legacy.json')));
   await page.goto(`${origin}/?study=NCT05651919&age=55%E2%80%9364&city=Lyon`);
