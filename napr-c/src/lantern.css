@@ -31,3 +31,19 @@
 .lantern-journey:has([data-value="Brest"]) .lantern-question{height:300px;display:flex;flex-direction:column}
 .lantern-journey:has([data-value="Brest"]) .lantern-meta,.lantern-journey:has([data-value="Brest"]) .lantern-question h1{flex-shrink:0}
 .lantern-journey:has([data-value="Brest"]) .lantern-answers{min-height:0;flex:1}
+
+/* The scene bleeds into the page gap; its controls follow the shared column. */
+@media screen and (min-width:768px){
+  .lantern-journey{
+    width:calc(100% + 2 * var(--page-gap));
+    margin-inline:calc(-1 * var(--page-gap));
+  }
+  .lantern-question,.lantern-pocket{
+    left:var(--page-gap);
+    right:var(--page-gap);
+    width:auto;
+  }
+  .lantern-question{bottom:calc(3 * var(--page-gap))}
+  .lantern-question h1{max-width:none}
+  .lantern-pocket{bottom:calc(var(--page-gap) / 2)}
+}
