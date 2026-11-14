@@ -45,7 +45,7 @@ try{
   const hallContext=await browser.newContext({viewport:{width:1440,height:900}});
   const hall=await hallContext.newPage();watch(hall);
   await hall.goto(`${origin}/salle?session=${session}`);
-  await hall.waitForFunction(()=>window.__lantern?.active.size===886);
+  await hall.locator('.hall[data-ready="true"][data-stage="intro"]').waitFor();
   await host.goto(`${origin}/animateur/?session=${session}`);
   await stage(host,'intro');
   // Three separate browser profiles represent three distinct phones.
@@ -95,7 +95,7 @@ try{
 
   await advance(host,'age');
   await hall.waitForFunction(()=>document.querySelector('.hall-question h1')?.textContent?.includes('âge'));
-  await hall.waitForFunction(()=>window.__lantern?.active.size===32);
+  await hall.waitForFunction(()=>document.querySelector('.study-count strong')?.textContent==='32');
   assert.equal((await request()).room.answers.diagnosis,'type2');
   await screenshot(host,`${height}-03-age-zero`);
   // Two equal leaders: host must explicitly choose one of them.
@@ -113,7 +113,8 @@ try{
   // No votes: use the same first choice as the existing hall.
   await advance(host,'done');
   assert.equal((await request()).room.answers.city,'lyon');
-  await hall.waitForFunction(()=>window.__lantern?.active.size===6);
+  await hall.locator('.hall[data-stage="done"]').waitFor();
+  assert.equal(await hall.locator('.hall-study').count(),6);
   await screenshot(host,`${height}-06-done`);
   await host.reload();await stage(host,'done');
   assert.equal(await host.locator('.next').textContent(),'Terminé');
