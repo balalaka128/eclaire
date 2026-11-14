@@ -1,0 +1,117 @@
+/* Variant A: Yan's centered composition, with Eclaire's existing tokens. */
+.nadia-app .screen { min-height: 0; padding-bottom: 56px; animation: none; }
+/* Also hide its paint when WebKit captures a scrolled page in full. */
+.nadia-app .skip-link { opacity: 0; pointer-events: none; }
+.nadia-app .skip-link:focus { opacity: 1; pointer-events: auto; }
+.nadia-search-block { max-width: 696px; margin: 0 auto; }
+.nadia-app .nadia-cover {
+  display: flex; flex-direction: column; align-items: center; gap: 0;
+  min-height: 0; padding: 36px 36px 24px; text-align: center;
+  border-radius: 22px 22px 44px 22px;
+}
+.nadia-app .nadia-cover .search-badge { align-self: center; }
+.nadia-app .nadia-cover h1 {
+  margin: 20px 0 12px; font-size: clamp(34px, 3.2vw, 40px);
+  line-height: 1.09; max-width: 100%;
+}
+.nadia-app .nadia-cover .nadia-subtitle { max-width: none; margin: 0; font-size: 18px; }
+.nadia-app .global-search { width: 100%; flex-wrap: nowrap; margin-top: 26px; gap: 10px; }
+.nadia-app .global-search input { flex: 1; min-width: 0; width: 0; min-height: 56px; transition: none; }
+.nadia-app .global-search input::placeholder { color: #63705f; opacity: 1; }
+.nadia-app .global-search .primary { width: auto; min-width: 116px; min-height: 56px; border-radius: 14px; }
+.nadia-help { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 12px; }
+.nadia-help a { display: inline-flex; align-items: center; min-height: 44px; font-size: 13px; line-height: 1.4; }
+.nadia-notes { display: grid; gap: 10px; margin: 22px 10px 0; text-align: center; color: #53604f; }
+.nadia-notes p { font-size: 13px; line-height: 1.5; }
+.nadia-notes p:first-child { display: flex; align-items: flex-start; justify-content: center; gap: 8px; }
+.nadia-notes .icon { width: 17px; height: 18px; margin-top: 2px; }
+.nadia-notes #search-disclaimer { font-size: 12px; }
+.nadia-examples { margin-top: 44px; padding-top: 36px; border-top: 1px solid var(--line); }
+.nadia-examples-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; margin-bottom: 24px; }
+.nadia-examples-heading h2 { margin-top: 8px; font-size: 30px; line-height: 1.14; max-width: 440px; text-wrap: balance; }
+.nadia-examples-heading > p { max-width: 218px; font-size: 13px; line-height: 1.4; text-align: right; color: #53604f; }
+.nadia-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.nadia-card {
+  display: flex; flex-direction: column; gap: 18px; min-width: 0;
+  padding: 28px; border-radius: 22px; text-decoration: none;
+  transition: transform 180ms var(--curve);
+}
+.nadia-card .type-label { font-size: 12px; letter-spacing: .07em; }
+.nadia-card h3 { font-size: 25px; line-height: 1.18; letter-spacing: -.035em; text-wrap: pretty; }
+.nadia-summary {
+  font-size: 16px; line-height: 1.55; display: -webkit-box;
+  -webkit-box-orient: vertical; -webkit-line-clamp: 4; line-clamp: 4; overflow: hidden;
+}
+.nadia-keep { white-space: nowrap; }
+.nadia-card-fields { padding: 16px 18px; border-radius: 14px; margin: auto 0 0; background: #fdfcf8c4; }
+.nadia-card-fields dt { font-size: 12px; font-weight: 650; margin-bottom: 5px; }
+.nadia-card-fields dd { margin: 0; font-size: 16px; line-height: 1.4; }
+.nadia-status { display: inline-block; align-self: flex-start; font-size: 13px; line-height: 1.45; font-weight: 550; }
+.nadia-card-bottom { display: flex; align-items: center; justify-content: space-between; gap: 12px; border-top: 1px solid #293b3521; padding-top: 16px; margin-top: 0; font-size: 13px; }
+.nadia-card .card-open { background: #fdfcf8; width: 44px; height: 44px; min-width: 44px; min-height: 44px; }
+.nadia-card .card-open .icon { width: 20px; height: 20px; }
+.nadia-examples > .link-button { margin-top: 18px; font-size: 15px; text-decoration: none; }
+.nadia-results-header { margin: 8px 0 32px; }
+.nadia-results-header h1 { font-size: clamp(32px, 4vw, 46px); overflow-wrap: anywhere; }
+.nadia-results-header p { margin-top: 16px; font-size: 17px; }
+.nadia-empty { padding: 32px; background: var(--sage); border-radius: 22px; }
+.nadia-empty .primary { margin-top: 24px; }
+.nadia-study { max-width: 740px; margin: 0 auto; }
+.nadia-study-header { padding: 8px 0 28px; }
+.nadia-study h1 { font-size: clamp(32px, 4vw, 46px); line-height: 1.13; text-wrap: pretty; }
+.nadia-study-meta { display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: baseline; margin-top: 22px; font-size: 14px; }
+.nadia-study-meta .nadia-status { color: #53604f; }
+.nadia-section { padding: 28px 0; border-top: 1px solid var(--line); }
+.nadia-section h2 { font-size: 27px; line-height: 1.2; letter-spacing: -.035em; text-wrap: pretty; margin-bottom: 18px; }
+.nadia-section p, .nadia-section li { font-size: 18px; line-height: 1.7; white-space: pre-wrap; overflow-wrap: break-word; }
+.nadia-section p + p:not(:empty) { margin-top: 16px; }
+.nadia-section p:empty { display: none; }
+.nadia-section ol, .nadia-section ul { padding-left: 24px; margin: 0; }
+.nadia-section li { padding-left: 6px; }
+.nadia-section li + li { margin-top: 14px; }
+.nadia-section li::marker { font-weight: 600; }
+.nadia-results { background: #e9eee1; border: 0; padding: 28px; border-radius: 18px; margin-bottom: 8px; }
+.nadia-disclosure { border: 1px solid var(--line); border-radius: 12px; padding: 10px 16px; text-decoration: underline; text-underline-offset: 4px; margin-bottom: 4px; }
+#full-results:not([hidden]) { margin-top: 22px; }
+.nadia-return { margin-top: 8px; }
+@media (hover: hover) {
+  .nadia-card:hover { transform: translateY(-3px); }
+  .nadia-help a:hover, .nadia-examples > .link-button:hover { text-decoration: underline; }
+}
+.nadia-card:active { transform: scale(.99); }
+@keyframes nadia-appear { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+@media (prefers-reduced-motion: no-preference) {
+  .nadia-cover { animation: nadia-appear 420ms var(--curve) both; }
+  .nadia-notes { animation: nadia-appear 420ms var(--curve) 70ms both; }
+  .nadia-examples { animation: nadia-appear 420ms var(--curve) 140ms both; }
+}
+@media (max-width: 767px) {
+  .nadia-app .route { margin-bottom: 24px; }
+  .nadia-app .screen { padding-bottom: 36px; }
+  .nadia-app .nadia-cover { padding: 26px 20px 18px; }
+  .nadia-app .nadia-cover h1 { font-size: 36px; margin-top: 20px; }
+  .nadia-app .nadia-cover .nadia-subtitle { font-size: 17px; max-width: 260px; }
+  .nadia-app .global-search { flex-direction: column; margin-top: 22px; }
+  .nadia-app .global-search input { width: 100%; flex: auto; font-size: 16px; padding-inline: 11px; }
+  .nadia-app .global-search .primary { width: 100%; min-height: 50px; }
+  .nadia-help { gap: 6px; margin-top: 10px; width: 100%; }
+  .nadia-help a { flex: 1; justify-content: center; font-size: 12px; text-underline-offset: 3px; }
+  .nadia-notes { margin: 20px 2px 0; text-align: left; gap: 10px; }
+  .nadia-notes #search-disclaimer { padding-left: 25px; }
+  .nadia-examples { margin-top: 32px; padding-top: 28px; }
+  .nadia-examples-heading { display: block; margin-bottom: 20px; }
+  .nadia-examples-heading h2 { font-size: 29px; }
+  .nadia-examples-heading > p { text-align: left; max-width: none; margin-top: 12px; }
+  .nadia-grid { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  .nadia-card { padding: 24px; gap: 16px; }
+  .nadia-card h3 { font-size: 26px; }
+  .nadia-summary { -webkit-line-clamp: 5; line-clamp: 5; }
+  .nadia-study-header { padding-top: 0; }
+  .nadia-study h1 { font-size: 33px; }
+  .nadia-study-meta { gap: 10px; flex-direction: column; }
+  .nadia-section { padding: 24px 0; }
+  .nadia-section h2 { font-size: 26px; }
+  .nadia-section p, .nadia-section li { font-size: 17px; line-height: 1.65; }
+  .nadia-results { padding: 22px; }
+  .nadia-empty { padding: 24px; }
+}

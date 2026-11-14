@@ -192,7 +192,7 @@ for (const item of nadia) {
 }
 if (new Set(studies.map(s => s.id)).size !== studies.length) throw Error('Duplicate card IDs');
 await mkdir(join(root, 'public'), { recursive: true });
-await writeFile(join(root, 'public/studies.json'), JSON.stringify({ snapshot, studies }));
+await writeFile(join(root, 'public/studies-legacy.json'), JSON.stringify({ snapshot, studies }));
 await writeFile(join(root, 'public/world.json'), JSON.stringify({ snapshot, studies: world }));
 const answers = { diagnosis: 'type2', age: '55–64', city: 'Lyon', preference: '' };
 const counts = Array.from({ length: 5 }, (_, stage) => selectWorldStudies(world, answers, stage).length);

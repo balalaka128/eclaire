@@ -13,7 +13,7 @@ test('type 2 inclusion criteria keep a diabetes cohort when the topic is another
 const readPublic = async name => JSON.parse(await readFile(new URL(`../public/${name}.json`, import.meta.url), 'utf8'));
 
 test('all French world studies have cards and every displayed AI phrase is validated', async () => {
-  const { studies } = await readPublic('studies');
+  const { studies } = await readPublic('studies-legacy');
   assert.equal(studies.filter(s => !s.human).length, 74);
   assert.equal(studies.filter(s => s.human).length, 10);
   const { studies: world } = await readPublic('world');
@@ -35,7 +35,7 @@ test('all French world studies have cards and every displayed AI phrase is valid
 });
 
 test('world and cards return the same identities, including nearest fallback and preferences', async () => {
-  const { studies } = await readPublic('studies');
+  const { studies } = await readPublic('studies-legacy');
   const { studies: world } = await readPublic('world');
   const { worldSelection, selectWorldStudies, selectStudies } = await import('../src/world-rules.mjs');
   for (const city of ['Lyon', 'Paris', 'Brest', 'Montpellier', '']) {

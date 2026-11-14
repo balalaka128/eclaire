@@ -525,7 +525,7 @@ document.addEventListener('change',e=>{const el=e.target as HTMLInputElement;if(
 document.addEventListener('toggle',e=>{const el=e.target as HTMLDetailsElement;if(el.matches?.('.tile')&&el.open) {state.opened.add(el.id);}},true);
 let dataPromise:Promise<void> | undefined;
 function loadData() {
-  return dataPromise ||= Promise.all([fetch('/studies.json'),fetch('/world.json')]).then(async responses=>{
+  return dataPromise ||= Promise.all([fetch('/studies-legacy.json'),fetch('/world.json')]).then(async responses=>{
     if(responses.some(r=>!r.ok))throw Error('data');
     const [product,globe]=await Promise.all(responses.map(r=>r.json()));
     studies=product.studies;world=globe.studies;state.count=world.length;state.previousCount=state.count;

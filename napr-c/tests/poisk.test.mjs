@@ -3,7 +3,8 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { diagnosisMatch, nearest, openInFrance, ended } from '../src/rules.mjs';
 const read = async path => JSON.parse(await readFile(new URL(path, import.meta.url), 'utf8'));
-const { studies } = await read('../public/studies.json');
+// The room and its original questionnaire retain the legacy catalogue.
+const { studies } = await read('../public/studies-legacy.json');
 const copy = await read('../../teksty-poisk/teksty.json');
 
 test('37 endometriosis retellings join the cards, never the diabetes world or Nadia', async () => {

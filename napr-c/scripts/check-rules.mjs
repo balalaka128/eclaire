@@ -3,7 +3,7 @@ import { readFile } from 'node:fs/promises';
 import { openInFrance, ageMatch, ageNeedsCheck, diagnosisMatch, findStudies, nearest, classifyText, explicitDiagnosisExclusions, enterQuestions, questionList, phaseKey } from '../src/rules.mjs';
 import {sectionLevels,evidenceCounts} from '../src/content.mjs';
 import {sourceLabel} from '../src/source-labels.mjs';
-const { studies } = JSON.parse(await readFile(new URL('../public/studies.json',import.meta.url),'utf8'));
+const { studies } = JSON.parse(await readFile(new URL('../public/studies-legacy.json',import.meta.url),'utf8'));
 const main=studies.filter(s=>!s.human && s.disease === 'type2');
 assert.equal(main.length,37);
 assert.equal(main.filter(openInFrance).length,32);
