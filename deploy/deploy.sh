@@ -47,7 +47,7 @@ try {
     };
     walk();
     if (!entries.length) throw new Error('Папка dist пуста.');
-    const base = { name: 'eclaire-nasha-versiya', target: 'production', projectSettings: { framework: null } };
+    const base = { name: 'eclaire-nasha-versiya', projectSettings: { framework: null } };
     // Exact inline JSON size without allocating base64 for the entire folder.
     const inlineBytes = Buffer.byteLength(JSON.stringify({ ...base, files: [] })) +
       entries.reduce((sum, e) => sum + Buffer.byteLength(JSON.stringify({file: e.file, data: '', encoding: 'base64'})) + 4 * Math.ceil(e.size / 3), 0) + entries.length - 1;
@@ -72,8 +72,7 @@ try {
       value = response.readyState;
       if (!['QUEUED', 'INITIALIZING', 'BUILDING', 'READY', 'ERROR', 'CANCELED'].includes(value)) throw new Error('Неизвестное состояние деплоя.');
     } else if (action === 'url') {
-      const aliases = Array.isArray(response.alias) ? response.alias : [response.alias];
-      value = aliases.find(a => typeof a === 'string' && a.length) || response.url;
+      value = response.url;
       if (typeof value !== 'string' || !/^[a-zA-Z0-9.-]+(?::[0-9]+)?$/.test(value)) throw new Error('В ответе нет корректного адреса деплоя.');
       value = `https://${value}`;
     } else throw new Error('Неизвестная операция.');
@@ -140,11 +139,4 @@ while :; do
 done
 
 address=$(node "$work/helper.cjs" url "$work/deployment.json")
-# Idempotent: also repairs protection if a previous run stopped before PATCH.
-printf '%s' '{"ssoProtection":null}' > "$work/protection.json"
-if ! (request PATCH /v9/projects/eclaire-nasha-versiya "$work/project.json" 30 \
-  -H 'Content-Type: application/json' --data "@$work/protection.json"); then
-  printf '%s\n' "$address"
-  die 'Деплой готов, но отключить защиту проекта не удалось.'
-fi
 printf '%s\n' "$address"

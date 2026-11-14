@@ -1,9 +1,9 @@
 | ключ | строка | экран | источник |
 | --- | --- | --- | --- |
-| copy.homeTitle | Les études cliniques en mots simples | Главная | copy сайта |
-| copy.homeSub | Des études qui recrutent des participants en France | Главная | copy сайта |
+| copy.homeTitle | Les études cliniques en mots simples | Сайт | copy сайта |
+| copy.homeSub | Des études qui recrutent des participants en France | Сайт | copy сайта |
 | copy.startLabel | Par où commencer ? | Главная | copy сайта |
-| copy.homeEyebrow | Pour y voir plus clair | Главная | copy сайта |
+| copy.homeEyebrow | Pour y voir plus clair | Сайт | copy сайта |
 | copy.previewEyebrow | Deux vraies études | Главная | copy сайта |
 | copy.previewTitle | À quoi ressemble une fiche | Главная | copy сайта |
 | copy.conversationEyebrow | Quelques questions simples | Диалог | copy сайта |
@@ -29,8 +29,9 @@
 | copy.prepareTitleMe | Préparez la prochaine étape, sans vous presser | Подготовка | copy сайта |
 | copy.prepareTitleClose | Préparer la prochaine étape pour votre proche | Подготовка | copy сайта |
 | copy.prepareIntro | Tout pour préparer votre rendez-vous avec le médecin. | Подготовка | copy сайта |
+| copy.salleStart | À vous de jouer | Подготовка | copy сайта |
+| copy.salleStartHint | Scannez le code et aidez Michel à trouver son étude. | Подготовка | copy сайта |
 | copy.completeTitle | Tout est coché | Подготовка | copy сайта |
-| copy.completeBody | La suite se décide avec votre médecin et l'équipe de l'étude. | Подготовка | copy сайта |
 | copy.questionsEyebrow | À emporter chez le médecin | Подготовка: вопросы | copy сайта |
 | copy.questionsTitleMe | Vos questions pour votre médecin | Подготовка: вопросы | copy сайта |
 | copy.questionsTitleClose | Vos questions pour son médecin | Подготовка; Подготовка: вопросы | copy сайта |
@@ -111,7 +112,7 @@
 | copy.nearClose | Près de chez mon proche | Диалог | copy сайта |
 | copy.brandNote | Études cliniques, en clair | Оболочка сайта | copy сайта |
 | copy.dialogEyebrow | Eclaire | Диалоги | copy сайта |
-| copy.verifiedSelection | Eclaire a trié les études selon vos réponses. Une étude peut avoir sa propre limite d'âge dans la tranche {tranche}. Seule l'équipe de l'étude peut dire si vous pouvez participer. Les distances sont à vol d'oiseau. | Сайт | copy сайта |
+| copy.verifiedSelection | Eclaire a trié les études selon vos réponses. Une étude peut avoir sa propre limite d'âge dans la tranche {tranche}. Les distances sont à vol d'oiseau. | Сайт | copy сайта |
 | copy.emptyButton | 3 questions pour le médecin | Результаты | copy сайта |
 | copy.unknownIntroMe | La recherche d'études dépend du diagnostic. Voici 3 questions à poser à votre médecin. | Неизвестный диагноз | copy сайта |
 | copy.unknownIntroClose | La recherche d'études dépend du diagnostic. Voici 3 questions que votre proche peut poser à son médecin. | Неизвестный диагноз | copy сайта |
@@ -146,8 +147,11 @@
 | copy.emptyQuestionsClose.2 | Une étude plus loin, avec des trajets, serait-elle possible pour mon proche ? | Подготовка | copy сайта |
 | copy.prepareIntroClose | Tout pour préparer le rendez-vous de votre proche avec son médecin. | Подготовка | copy сайта |
 | copy.selectionTitle | Comment ces études ont été triées | Результаты | copy сайта |
-| copy.verifiedSelectionClose | Eclaire a trié les études selon les réponses que vous avez données pour votre proche. Une étude peut avoir sa propre limite d'âge dans la tranche {tranche}. Seule l'équipe de l'étude peut dire si votre proche peut participer. Les distances sont à vol d'oiseau. | Сайт | copy сайта |
+| copy.verifiedSelectionClose | Eclaire a trié les études selon les réponses que vous avez données pour votre proche. Une étude peut avoir sa propre limite d'âge dans la tranche {tranche}. Les distances sont à vol d'oiseau. | Сайт | copy сайта |
 | copy.recruitingLabel | Recrute selon le registre | Сайт | copy сайта |
+| copy.studyTreatmentNote | Cette étude ne garantit pas que le traitement fonctionnera pour vous. La décision doit toujours être prise avec votre médecin. | Полная карточка исследования | copy сайта |
+| copy.reminderTitle | À retenir | Результаты поиска и пути; Полная карточка исследования; Подготовка | copy сайта |
+| copy.reminderBody | Trouver une étude qui semble correspondre à votre situation ne signifie pas que vous pourrez automatiquement y participer. La décision d'inclusion appartient à l'équipe investigatrice, après vérification de votre situation médicale et des critères prévus par le protocole. Les informations présentées sur Eclaire ont pour objectif de vous aider à comprendre les essais cliniques, identifier les questions à poser et préparer votre discussion avec un professionnel de santé. Elles ne remplacent ni une consultation médicale, ni la note d'information officielle de l'étude, ni l'évaluation réalisée par l'équipe investigatrice. | Результаты поиска и пути; Полная карточка исследования; Подготовка | copy сайта |
 | glossary.placebo.0 | Un produit qui ne contient pas la substance active étudiée. | Лексикон | copy сайта |
 | glossary.placebo.1 | Vous pourriez le recevoir à la place du traitement étudié. Dans beaucoup d'études, vos soins habituels continuent. Demandez à l'équipe ce qui est prévu. | Лексикон | copy сайта |
 | glossary.étude observationnelle.0 | Une étude qui suit la santé ou les soins courants, sans donner de nouveau traitement. | Лексикон | copy сайта |
@@ -206,7 +210,7 @@
 | glossary.phase 4.1 | Demandez à l'équipe comment se déroule l'étude : rendez-vous, examens, durée. | Лексикон | copy сайта |
 | email.me | Bonjour,<br><br>Je m'intéresse à l'étude {id}. Le recrutement est-il ouvert dans votre centre en France ? Quelle est la prochaine étape, et que dois-je aborder avec mon médecin ?<br><br>Cordialement | Подготовка: письмо | copy сайта |
 | email.close | Bonjour,<br><br>Je me renseigne pour un proche sur l'étude {id}. Le recrutement est-il ouvert dans votre centre en France ? Quelle est la prochaine étape, et que faut-il aborder avec son médecin ?<br><br>Cordialement | Подготовка: письмо | copy сайта |
-| controls.back | Retour | Диалог; Игра: вопросы; Подготовка | copy сайта |
+| controls.back | Retour | Диалог; Игра: вопросы; Подготовка; Результаты | copy сайта |
 | controls.close | Fermer | Диалоги | copy сайта |
 | controls.edit | Modifier mes réponses | Результаты | copy сайта |
 | controls.retry | Réessayer | Сайт | copy сайта |
@@ -500,7 +504,7 @@
 | interface.headerNote | Votre carnet de route | Сайт | была в коде |
 | interface.footerStep | Un pas à la fois. | Оболочка сайта | была в коде |
 | interface.medicalNotice | Ce n'est pas un avis médical. | Оболочка сайта | была в коде |
-| interface.coverEdition | Votre carnet · Édition 2026 | Главная | была в коде |
+| interface.coverEdition | Votre carnet · Édition 2026 | Сайт | была в коде |
 | interface.startDiabetes | J'ai un diabète de type 2 | Главная | была в коде |
 | interface.startClose | Je cherche pour un proche | Главная | была в коде |
 | interface.startIntro | C'est quoi, une étude clinique ? | Главная | была в коде |
@@ -616,3 +620,28 @@
 | close.{n} études pour votre âge | {n} études pour son âge | Сайт: режим для близкого | copy сайта |
 | close.Questions pour votre médecin | Questions pour son médecin | Сайт: режим для близкого | copy сайта |
 | close.Vous pouvez imprimer ces questions et en parler avec votre médecin. | Vous pouvez imprimer ces questions et en parler avec son médecin. | Сайт: режим для близкого | copy сайта |
+| search.searchTitle | Cherchez avec vos mots | Сайт | copy сайта |
+| search.searchPlaceholder | Ex. : diabète de type 2, à Lyon | Сайт | copy сайта |
+| search.searchNote | Vos mots restent sur cet appareil. On cherche parmi {n} études sur le diabète de type 2 et l'endométriose. | Сайт | copy сайта |
+| search.searchButton | Chercher | Сайт | copy сайта |
+| search.searchButtonAria | Lancer la recherche | Сайт | copy сайта |
+| search.searchExamples.0 | Diabète de type 2, j'habite à Lyon | Сайт | copy сайта |
+| search.searchExamples.1 | Endométriose, près de Bordeaux | Сайт | copy сайта |
+| search.searchExamples.2 | Un nouveau médicament pour le diabète | Сайт | copy сайта |
+| search.searchResultsTitle | Résultats pour « {q} » | Сайт | copy сайта |
+| search.searchCountOne | {n} étude trouvée | Сайт | copy сайта |
+| search.searchCountMany | {n} études trouvées | Сайт | copy сайта |
+| search.searchEmpty | Aucune étude ne correspond à ces mots. Essayez d'autres mots, ou laissez-vous guider pas à pas. | Сайт | copy сайта |
+| search.searchEmptyButton | Répondre à quelques questions | Сайт | copy сайта |
+| search.fieldDisease | Maladie | Сайт | copy сайта |
+| search.fieldTestedTreatment | Ce qu'on teste | Сайт | copy сайта |
+| search.fieldTestedObservation | Ce qu'on observe | Сайт | copy сайта |
+| search.fieldStatus | Recrutement | Сайт | copy сайта |
+| search.statusRecruiting | Recrute en ce moment | Сайт | copy сайта |
+| search.statusNotYet | Ne recrute pas encore | Сайт | copy сайта |
+| search.statusClosed | Ne recrute plus | Сайт | copy сайта |
+| search.sourceButton | D'où ça vient ? | Сайт | copy сайта |
+| search.sourceHide | Masquer | Сайт | copy сайта |
+| search.sourceNote | Phrase exacte du registre officiel, en anglais | Сайт | copy сайта |
+| search.diseaseType2 | Diabète de type 2 | Сайт | copy сайта |
+| search.diseaseEndometriosis | Endométriose | Сайт | copy сайта |

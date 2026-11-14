@@ -197,3 +197,14 @@ button:not(.term){min-height:48px}
 @media screen and (max-width: 767px) {
   .home-intro .cover .journey-art { position: static; display: block; width: 100px; margin: 16px 0 0 auto; }
 }
+
+/* Shared study guidance stays in normal flow and readable on small screens. */
+.medical-note{margin:28px 0;padding:22px;background:#edf0e7;border:1px solid var(--line);border-radius:16px;color:var(--ink)}
+.medical-note h2{font-size:26px;line-height:1.2;margin:0 0 14px}
+.medical-note p{font-size:17px;line-height:1.6;margin:0;max-width:68ch}
+.treatment-note{margin:20px 0 28px}
+
+.salle-invitation{margin:28px 0 36px;padding:24px;background:var(--sage);border-radius:18px;text-align:center}
+.salle-invitation .primary{min-height:60px;justify-content:center;gap:20px;font-size:clamp(22px,2.2vw,30px)}
+.salle-invitation p{margin:12px auto 0;max-width:480px;font-size:15px;line-height:1.5}
+@media(max-width:767px){.salle-invitation{padding:20px 16px}.salle-invitation .primary{width:100%;gap:12px}}

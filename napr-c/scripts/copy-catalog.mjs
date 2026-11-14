@@ -13,6 +13,7 @@ const screens = {
   lanternPanel: 'Игра: вопросы', lanternTalk: 'Игра: вопросы', updateLantern: 'Игра: счётчик',
   pocketButton: 'Кармашек вопросов', addPocket: 'Кармашек вопросов', unknown: 'Неизвестный диагноз',
   unknownQuestions: 'Неизвестный диагноз, подготовка', studyCard: 'Карточки исследований',
+  reminderNote: 'Результаты поиска и пути; Полная карточка исследования; Подготовка',
   resultScreen: 'Результаты', studyScreen: 'Полная карточка исследования',
   sectionContents: 'Полная карточка исследования', locationContents: 'Полная карточка: центры',
   contextQuestions: 'Подготовка', doctorQuestions: 'Подготовка', questionsBlock: 'Подготовка: вопросы',
