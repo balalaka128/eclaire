@@ -22,12 +22,14 @@ try {
     window.SpeechSynthesisUtterance = class { constructor(text) { this.text = text; } };
     Object.defineProperty(window, 'speechSynthesis', { value: { speak: value => window.__spoken.push(value.text), cancel() {} } });
   });
-  await page.goto('http://127.0.0.1:4331', { waitUntil: 'networkidle' });
+  await page.goto('http://127.0.0.1:4347', { waitUntil: 'networkidle' });
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.locator('[data-action="start"][data-value="type2"]').click();
-  for (const value of ['me', 'type2', '55–64', 'Lyon', 'any']) {
+  for (const value of ['me', 'type2', '55–64', 'Lyon']) {
     await page.locator(`[data-action="answer"][data-value="${value}"]`).click();
+    await page.waitForTimeout(550);
   }
+  await page.locator('[data-action="reveal"]').click();
   for (const id of ids) {
     const study = studies.find(study => study.id === id);
     const levels = sectionLevels(study.sections.find(section => /Explique/.test(section.heading)));
@@ -95,7 +97,7 @@ try {
     for (const p of levels.simple) assert.ok(clean(spoken).includes(p.text));
     await page.locator('[data-action="prepare-study"]').click();
     await page.locator('[data-action="print"]').click();
-    const printed = page.locator('#print-sheet>section').filter({ has: page.locator('strong', { hasText: id }) });
+    const printed = page.locator('#print-sheet>section').filter({ has: page.locator('.print-summary') }).filter({ has: page.getByRole('heading', { name: study.title.text, exact: true, includeHidden: true }) });
     const simple = study.sections.find(section => /Pour qui|Qui peut/.test(section.heading)).simple;
     const printParagraphs = await printed.evaluate(el => {
       const result = []; let node = el.querySelector('h3').nextElementSibling;

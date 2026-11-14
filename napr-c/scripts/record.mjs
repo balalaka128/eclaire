@@ -13,7 +13,7 @@ const click=async(selector)=>{await page.locator(selector).first().click();};
 const answer=async(value)=>{await click(`[data-action="answer"][data-value="${value}"]`);};
 const smoothTo=async(y,wait=800)=>{await page.evaluate(y=>scrollTo({top:y,behavior:'smooth'}),y);await page.waitForTimeout(wait);};
 page.on('pageerror',e=>{throw e;});
-await page.goto('http://127.0.0.1:4331',{waitUntil:'networkidle'});
+await page.goto('http://127.0.0.1:4347',{waitUntil:'networkidle'});
 await page.waitForTimeout(1200);
 await mark('01 · Le point de départ',2400);
 await click('[data-action="start"][data-value="type2"]');

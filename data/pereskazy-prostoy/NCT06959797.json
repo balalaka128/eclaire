@@ -1,0 +1,2351 @@
+{
+  "title": {
+    "text": "Une pompe à insuline automatique pour le diabète de type 2 ?",
+    "fact_ids": [
+      "f1"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Une pompe à insuline automatique pour le diabète de type 2 ?",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "The aim of the study is to compare, in a population of patients with type 2 diabetes, open-loop insulin pump treatment with the CamAPS HX (Camdiab) Fully Closed Loop Automated Insulin Therapy system, on the efficacy and safety of use of the Fully Closed Loop, as well as on psycho-social criteria of device acceptability, quality of life and diabetes burden.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Une étude compare deux façons d'utiliser une pompe à insuline dans le diabète de type 2.",
+    "fact_ids": [
+      "f1"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Une étude compare deux façons d'utiliser une pompe à insuline dans le diabète de type 2.",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "The aim of the study is to compare, in a population of patients with type 2 diabetes, open-loop insulin pump treatment with the CamAPS HX (Camdiab) Fully Closed Loop Automated Insulin Therapy system, on the efficacy and safety of use of the Fully Closed Loop, as well as on psycho-social criteria of device acceptability, quality of life and diabetes burden.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      }
+    ]
+  },
+  "correction_attempted": true,
+  "corrected_sentences": 1,
+  "initially_flagged_sentences": 1,
+  "correction_error": null,
+  "status": "validated",
+  "sections": [
+    {
+      "heading": "Explique-moi ce projet",
+      "simple": [
+        {
+          "text": "Cette étude compare deux façons d'utiliser une pompe à insuline chez des personnes avec un diabète de type 2.",
+          "fact_ids": [
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Cette étude compare deux façons d'utiliser une pompe à insuline chez des personnes avec un diabète de type 2.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "The aim of the study is to compare, in a population of patients with type 2 diabetes, open-loop insulin pump treatment with the CamAPS HX (Camdiab) Fully Closed Loop Automated Insulin Therapy system, on the efficacy and safety of use of the Fully Closed Loop, as well as on psycho-social criteria of device acceptability, quality of life and diabetes burden.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "La « boucle ouverte » utilise une pompe Ypsomed et un capteur de sucre FreeStyle Libre 3, sans réglage automatique.",
+          "fact_ids": [
+            "f3",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La « boucle ouverte » utilise une pompe Ypsomed et un capteur de sucre FreeStyle Libre 3, sans réglage automatique.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "The study will comprise a run-in phase followed by a 1st sequence in which randomized patients will use the Ypsomed pump (Ypsomed) and the FreeStyle Libre 3 sensor in open loop for 12 weeks Versus the Ypsomed pump (Ypsomed) coupled with the CamAPS HX algorithm and the FreeStyle Libre 3 sensor in full closed loop.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "Ypsomed pump (Ypsomed). Android smartphone. Freestyle 3 sensors (Abbott)",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Dans la « boucle fermée », le programme CamAPS HX ajuste lui-même l'insuline grâce aux mesures du capteur.",
+          "fact_ids": [
+            "f1",
+            "f3",
+            "f18"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Dans la « boucle fermée », le programme CamAPS HX ajuste lui-même l'insuline grâce aux mesures du capteur.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "The aim of the study is to compare, in a population of patients with type 2 diabetes, open-loop insulin pump treatment with the CamAPS HX (Camdiab) Fully Closed Loop Automated Insulin Therapy system, on the efficacy and safety of use of the Fully Closed Loop, as well as on psycho-social criteria of device acceptability, quality of life and diabetes burden.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f3",
+              "quote": "The study will comprise a run-in phase followed by a 1st sequence in which randomized patients will use the Ypsomed pump (Ypsomed) and the FreeStyle Libre 3 sensor in open loop for 12 weeks Versus the Ypsomed pump (Ypsomed) coupled with the CamAPS HX algorithm and the FreeStyle Libre 3 sensor in full closed loop.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f18",
+              "quote": "Ypsomed pump (Ypsomed), CamAPS HX application activated, Android smartphone. Freestyle 3 sensors (Abbott)",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Le but est de comparer l'efficacité, la sécurité, l'acceptation des appareils et la qualité de vie.",
+          "fact_ids": [
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le but est de comparer l'efficacité, la sécurité, l'acceptation des appareils et la qualité de vie.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "The aim of the study is to compare, in a population of patients with type 2 diabetes, open-loop insulin pump treatment with the CamAPS HX (Camdiab) Fully Closed Loop Automated Insulin Therapy system, on the efficacy and safety of use of the Fully Closed Loop, as well as on psycho-social criteria of device acceptability, quality of life and diabetes burden.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Cette étude compare, chez des personnes ayant un diabète de type 2, un traitement par pompe à insuline en boucle ouverte et le système CamAPS HX en boucle fermée complète.",
+          "fact_ids": [
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Cette étude compare, chez des personnes ayant un diabète de type 2, un traitement par pompe à insuline en boucle ouverte et le système CamAPS HX en boucle fermée complète.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "The aim of the study is to compare, in a population of patients with type 2 diabetes, open-loop insulin pump treatment with the CamAPS HX (Camdiab) Fully Closed Loop Automated Insulin Therapy system, on the efficacy and safety of use of the Fully Closed Loop, as well as on psycho-social criteria of device acceptability, quality of life and diabetes burden.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "En boucle ouverte, la personne utilise une pompe Ypsomed, un smartphone Android et des capteurs FreeStyle Libre 3.",
+          "fact_ids": [
+            "f3",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "En boucle ouverte, la personne utilise une pompe Ypsomed, un smartphone Android et des capteurs FreeStyle Libre 3.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "The study will comprise a run-in phase followed by a 1st sequence in which randomized patients will use the Ypsomed pump (Ypsomed) and the FreeStyle Libre 3 sensor in open loop for 12 weeks Versus the Ypsomed pump (Ypsomed) coupled with the CamAPS HX algorithm and the FreeStyle Libre 3 sensor in full closed loop.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "Ypsomed pump (Ypsomed). Android smartphone. Freestyle 3 sensors (Abbott)",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            }
+          ]
+        },
+        {
+          "text": "En boucle fermée, la même pompe est reliée au programme CamAPS HX activé sur un smartphone Android et aux capteurs FreeStyle Libre 3, pour un traitement automatisé par insuline.",
+          "fact_ids": [
+            "f1",
+            "f3",
+            "f18"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "En boucle fermée, la même pompe est reliée au programme CamAPS HX activé sur un smartphone Android et aux capteurs FreeStyle Libre 3, pour un traitement automatisé par insuline.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "The aim of the study is to compare, in a population of patients with type 2 diabetes, open-loop insulin pump treatment with the CamAPS HX (Camdiab) Fully Closed Loop Automated Insulin Therapy system, on the efficacy and safety of use of the Fully Closed Loop, as well as on psycho-social criteria of device acceptability, quality of life and diabetes burden.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f3",
+              "quote": "The study will comprise a run-in phase followed by a 1st sequence in which randomized patients will use the Ypsomed pump (Ypsomed) and the FreeStyle Libre 3 sensor in open loop for 12 weeks Versus the Ypsomed pump (Ypsomed) coupled with the CamAPS HX algorithm and the FreeStyle Libre 3 sensor in full closed loop.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f18",
+              "quote": "Ypsomed pump (Ypsomed), CamAPS HX application activated, Android smartphone. Freestyle 3 sensors (Abbott)",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "L'étude évalue l'efficacité et la sécurité de la boucle fermée, mais aussi l'acceptation des appareils, la qualité de vie et la charge liée au diabète.",
+          "fact_ids": [
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude évalue l'efficacité et la sécurité de la boucle fermée, mais aussi l'acceptation des appareils, la qualité de vie et la charge liée au diabète.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "The aim of the study is to compare, in a population of patients with type 2 diabetes, open-loop insulin pump treatment with the CamAPS HX (Camdiab) Fully Closed Loop Automated Insulin Therapy system, on the efficacy and safety of use of the Fully Closed Loop, as well as on psycho-social criteria of device acceptability, quality of life and diabetes burden.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Le principal critère mesuré est le temps passé avec un taux de sucre entre 70 et 180 mg/dl sur 24 heures, pendant les 12 semaines de chaque période de traitement.",
+          "fact_ids": [
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le principal critère mesuré est le temps passé avec un taux de sucre entre 70 et 180 mg/dl sur 24 heures, pendant les 12 semaines de chaque période de traitement.",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "Time on target [70-180] mg/dl over 24h for the 12 weeks of each treatment sequence",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            }
+          ]
+        },
+        {
+          "text": "Il s'agit d'une étude sur un dispositif médical, menée dans plusieurs centres, avec tirage au sort et sans insu : participants et équipe savent quel système est utilisé.",
+          "fact_ids": [
+            "f2",
+            "f13",
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il s'agit d'une étude sur un dispositif médical, menée dans plusieurs centres, avec tirage au sort et sans insu : participants et équipe savent quel système est utilisé.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "This is an open, multi-center, randomized, cross-over study",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "NONE",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "Clinical Investigation of a Medical Device (IC-DM)",
+              "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f1",
+          "quote": "The aim of the study is to compare, in a population of patients with type 2 diabetes, open-loop insulin pump treatment with the CamAPS HX (Camdiab) Fully Closed Loop Automated Insulin Therapy system, on the efficacy and safety of use of the Fully Closed Loop, as well as on psycho-social criteria of device acceptability, quality of life and diabetes burden.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f3",
+          "quote": "The study will comprise a run-in phase followed by a 1st sequence in which randomized patients will use the Ypsomed pump (Ypsomed) and the FreeStyle Libre 3 sensor in open loop for 12 weeks Versus the Ypsomed pump (Ypsomed) coupled with the CamAPS HX algorithm and the FreeStyle Libre 3 sensor in full closed loop.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "Ypsomed pump (Ypsomed). Android smartphone. Freestyle 3 sensors (Abbott)",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "Ypsomed pump (Ypsomed), CamAPS HX application activated, Android smartphone. Freestyle 3 sensors (Abbott)",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "Time on target [70-180] mg/dl over 24h for the 12 weeks of each treatment sequence",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f2",
+          "quote": "This is an open, multi-center, randomized, cross-over study",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "NONE",
+          "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "Clinical Investigation of a Medical Device (IC-DM)",
+          "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+        }
+      ]
+    },
+    {
+      "heading": "Pour qui est-ce fait ?",
+      "simple": [
+        {
+          "text": "L'étude concerne des adultes de plus de 18 ans, avec un diabète de type 2 depuis au moins 12 mois.",
+          "fact_ids": [
+            "f21",
+            "f22",
+            "f42"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude concerne des adultes de plus de 18 ans, avec un diabète de type 2 depuis au moins 12 mois.",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "Age \\> 18",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "Type 2 diabetes for at least 12 months",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f42",
+              "quote": "18 Years",
+              "source_path": "protocolSection.eligibilityModule.minimumAge"
+            }
+          ]
+        },
+        {
+          "text": "Il faut utiliser une pompe à insuline depuis au moins 6 mois et savoir gérer seul la pompe et le capteur.",
+          "fact_ids": [
+            "f23",
+            "f24"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il faut utiliser une pompe à insuline depuis au moins 6 mois et savoir gérer seul la pompe et le capteur.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "On insulin pump for at least 6 months, without/with adjuvant treatment exclusively with GLP1-Ra, iSGLT2, metformin for at least 3 months",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f24",
+              "quote": "Autonomy in the management of the pump and the glucose sensor",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "L'HbA1c, la moyenne du sucre dans le sang, doit être d'au moins 7,5 % et inférieure à 12.",
+          "fact_ids": [
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'HbA1c, la moyenne du sucre dans le sang, doit être d'au moins 7,5 % et inférieure à 12.",
+          "original": [
+            {
+              "fact_id": "f25",
+              "quote": "HbA1c ≥ 7.5% and \\< 12",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les femmes pouvant avoir un enfant doivent utiliser une contraception efficace, par exemple pilule, stérilet ou implant.",
+          "fact_ids": [
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les femmes pouvant avoir un enfant doivent utiliser une contraception efficace, par exemple pilule, stérilet ou implant.",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "For women of childbearing age, effective contraception is required (estrogen-progestin pill, IUD, implant).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ne peuvent pas participer les personnes avec : diabète de type 1, diabète lié à un seul gène, grossesse en cours ou prévue, ou allaitement.",
+          "fact_ids": [
+            "f28",
+            "f34"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ne peuvent pas participer les personnes avec : diabète de type 1, diabète lié à un seul gène, grossesse en cours ou prévue, ou allaitement.",
+          "original": [
+            {
+              "fact_id": "f28",
+              "quote": "Type 1 diabetes or monogenic diabetes",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "Current or planned pregnancy, breastfeeding",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "D'autres situations empêchent de participer, par exemple une maladie grave des reins, une atteinte grave de l'œil ou une allergie à l'insuline.",
+          "fact_ids": [
+            "f35",
+            "f36",
+            "f30"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres situations empêchent de participer, par exemple une maladie grave des reins, une atteinte grave de l'œil ou une allergie à l'insuline.",
+          "original": [
+            {
+              "fact_id": "f35",
+              "quote": "Severe renal failure defined as GFR \\< 30 ml/mn",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f36",
+              "quote": "Proliferative retinopathy or severe maculopathy with risk of worsening during the study",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f30",
+              "quote": "Allergy to insulin or to the adhesives used",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Plus d'une baisse grave du sucre dans le sang dans les 6 derniers mois empêche de participer.",
+          "fact_ids": [
+            "f32"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Plus d'une baisse grave du sucre dans le sang dans les 6 derniers mois empêche de participer.",
+          "original": [
+            {
+              "fact_id": "f32",
+              "quote": "History of severe hypoglycemia \\> 1 time in the last 6 months.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude s'adresse aux adultes de plus de 18 ans, de tout sexe, ayant un diabète de type 2 depuis au moins 12 mois.",
+          "fact_ids": [
+            "f21",
+            "f22",
+            "f42"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude s'adresse aux adultes de plus de 18 ans, de tout sexe, ayant un diabète de type 2 depuis au moins 12 mois.",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "Age \\> 18",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "Type 2 diabetes for at least 12 months",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f42",
+              "quote": "18 Years",
+              "source_path": "protocolSection.eligibilityModule.minimumAge"
+            }
+          ]
+        },
+        {
+          "text": "Les participants doivent être sous pompe à insuline depuis au moins 6 mois, sans autre traitement ou avec uniquement des GLP1-Ra, des iSGLT2 ou de la metformine depuis au moins 3 mois.",
+          "fact_ids": [
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participants doivent être sous pompe à insuline depuis au moins 6 mois, sans autre traitement ou avec uniquement des GLP1-Ra, des iSGLT2 ou de la metformine depuis au moins 3 mois.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "On insulin pump for at least 6 months, without/with adjuvant treatment exclusively with GLP1-Ra, iSGLT2, metformin for at least 3 months",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ils doivent gérer seuls leur pompe et leur capteur de glucose, avoir une HbA1c d'au moins 7,5 % et inférieure à 12, et accepter de porter les appareils et de suivre le calendrier des visites.",
+          "fact_ids": [
+            "f24",
+            "f25",
+            "f26"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ils doivent gérer seuls leur pompe et leur capteur de glucose, avoir une HbA1c d'au moins 7,5 % et inférieure à 12, et accepter de porter les appareils et de suivre le calendrier des visites.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "Autonomy in the management of the pump and the glucose sensor",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f25",
+              "quote": "HbA1c ≥ 7.5% and \\< 12",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f26",
+              "quote": "Participant's agreement to wear and use the Ypsomed with the CamAPS HX algorithm and Free Style Libre 3 sensor, and to honor the study visit schedule",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les femmes en âge d'avoir des enfants doivent utiliser une contraception efficace, comme la pilule œstroprogestative, le stérilet ou l'implant.",
+          "fact_ids": [
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les femmes en âge d'avoir des enfants doivent utiliser une contraception efficace, comme la pilule œstroprogestative, le stérilet ou l'implant.",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "For women of childbearing age, effective contraception is required (estrogen-progestin pill, IUD, implant).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ne peuvent pas participer les personnes ayant un diabète de type 1 ou monogénique, une grossesse en cours ou prévue, un allaitement, une insuffisance rénale sévère (DFG inférieur à 30 ml/mn), une rétinopathie proliférante ou une maculopathie sévère avec risque d'aggravation, ou un événement vasculaire aigu dans les 3 derniers mois.",
+          "fact_ids": [
+            "f28",
+            "f34",
+            "f35",
+            "f36",
+            "f38"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ne peuvent pas participer les personnes ayant un diabète de type 1 ou monogénique, une grossesse en cours ou prévue, un allaitement, une insuffisance rénale sévère (DFG inférieur à 30 ml/mn), une rétinopathie proliférante ou une maculopathie sévère avec risque d'aggravation, ou un événement vasculaire aigu dans les 3 derniers mois.",
+          "original": [
+            {
+              "fact_id": "f28",
+              "quote": "Type 1 diabetes or monogenic diabetes",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "Current or planned pregnancy, breastfeeding",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "Severe renal failure defined as GFR \\< 30 ml/mn",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f36",
+              "quote": "Proliferative retinopathy or severe maculopathy with risk of worsening during the study",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f38",
+              "quote": "Acute vascular event within the last 3 months",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Sont aussi exclues les personnes ayant eu plus d'une hypoglycémie sévère dans les 6 derniers mois, une résistance sévère à l'insuline (besoin de plus de 1,5 U/kg par jour), une allergie à l'insuline ou aux adhésifs, ou ayant utilisé de l'insuline concentrée U500 ou U200 dans la pompe dans les 3 derniers mois.",
+          "fact_ids": [
+            "f32",
+            "f31",
+            "f30",
+            "f29"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sont aussi exclues les personnes ayant eu plus d'une hypoglycémie sévère dans les 6 derniers mois, une résistance sévère à l'insuline (besoin de plus de 1,5 U/kg par jour), une allergie à l'insuline ou aux adhésifs, ou ayant utilisé de l'insuline concentrée U500 ou U200 dans la pompe dans les 3 derniers mois.",
+          "original": [
+            {
+              "fact_id": "f32",
+              "quote": "History of severe hypoglycemia \\> 1 time in the last 6 months.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "Severe insulin resistance defined by a daily insulin requirement of more than 1.5 U/kg",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f30",
+              "quote": "Allergy to insulin or to the adhesives used",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f29",
+              "quote": "Use of U500 or U200 insulin concentrate in the pump in the last 3 months",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "L'usage actuel ou prévu de corticoïdes ou de tout traitement pouvant agir sur le sucre dans les 30 derniers jours, des troubles de la vue ou de l'audition gênant l'usage de l'appareil, un abus d'alcool ou de substances, une tutelle ou curatelle, ou la participation à un autre essai empêchent de participer.",
+          "fact_ids": [
+            "f33",
+            "f37",
+            "f39",
+            "f40",
+            "f41"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'usage actuel ou prévu de corticoïdes ou de tout traitement pouvant agir sur le sucre dans les 30 derniers jours, des troubles de la vue ou de l'audition gênant l'usage de l'appareil, un abus d'alcool ou de substances, une tutelle ou curatelle, ou la participation à un autre essai empêchent de participer.",
+          "original": [
+            {
+              "fact_id": "f33",
+              "quote": "Current or planned use of steroids (oral, injectable) or any treatment likely to have an impact on blood glucose levels within the last 30 days.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f37",
+              "quote": "Vision or hearing problems that could compromise safe use of the device",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f39",
+              "quote": "Alcohol or substance abuse",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f40",
+              "quote": "Legal protection (guardianship, curatorship)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f41",
+              "quote": "Participation in another clinical trial",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "D'autres critères existent, le centre les vérifiera.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres critères existent, le centre les vérifiera.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f21",
+          "quote": "Age \\> 18",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "Type 2 diabetes for at least 12 months",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f42",
+          "quote": "18 Years",
+          "source_path": "protocolSection.eligibilityModule.minimumAge"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "On insulin pump for at least 6 months, without/with adjuvant treatment exclusively with GLP1-Ra, iSGLT2, metformin for at least 3 months",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "Autonomy in the management of the pump and the glucose sensor",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f25",
+          "quote": "HbA1c ≥ 7.5% and \\< 12",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "For women of childbearing age, effective contraception is required (estrogen-progestin pill, IUD, implant).",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f28",
+          "quote": "Type 1 diabetes or monogenic diabetes",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f34",
+          "quote": "Current or planned pregnancy, breastfeeding",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f35",
+          "quote": "Severe renal failure defined as GFR \\< 30 ml/mn",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f36",
+          "quote": "Proliferative retinopathy or severe maculopathy with risk of worsening during the study",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "Allergy to insulin or to the adhesives used",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f32",
+          "quote": "History of severe hypoglycemia \\> 1 time in the last 6 months.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f26",
+          "quote": "Participant's agreement to wear and use the Ypsomed with the CamAPS HX algorithm and Free Style Libre 3 sensor, and to honor the study visit schedule",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f38",
+          "quote": "Acute vascular event within the last 3 months",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f31",
+          "quote": "Severe insulin resistance defined by a daily insulin requirement of more than 1.5 U/kg",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f29",
+          "quote": "Use of U500 or U200 insulin concentrate in the pump in the last 3 months",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f33",
+          "quote": "Current or planned use of steroids (oral, injectable) or any treatment likely to have an impact on blood glucose levels within the last 30 days.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f37",
+          "quote": "Vision or hearing problems that could compromise safe use of the device",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f39",
+          "quote": "Alcohol or substance abuse",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f40",
+          "quote": "Legal protection (guardianship, curatorship)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f41",
+          "quote": "Participation in another clinical trial",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        }
+      ]
+    },
+    {
+      "heading": "À quoi ressemblera ma participation ?",
+      "simple": [
+        {
+          "text": "Au début, une phase de préparation est prévue, puis un tirage au sort décide de l'ordre des traitements.",
+          "fact_ids": [
+            "f2",
+            "f3"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Au début, une phase de préparation est prévue, puis un tirage au sort décide de l'ordre des traitements.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "This is an open, multi-center, randomized, cross-over study",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f3",
+              "quote": "The study will comprise a run-in phase followed by a 1st sequence in which randomized patients will use the Ypsomed pump (Ypsomed) and the FreeStyle Libre 3 sensor in open loop for 12 weeks Versus the Ypsomed pump (Ypsomed) coupled with the CamAPS HX algorithm and the FreeStyle Libre 3 sensor in full closed loop.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Un groupe commence par la boucle fermée, l'autre par la boucle ouverte.",
+          "fact_ids": [
+            "f16",
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un groupe commence par la boucle fermée, l'autre par la boucle ouverte.",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "Arm I (Closed loop then Open loop)",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "Arm II (Loop Open then Loop Closed)",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
+            }
+          ]
+        },
+        {
+          "text": "Chaque participant utilise donc les 2 systèmes, l'un après l'autre, pendant 12 semaines chacun.",
+          "fact_ids": [
+            "f3",
+            "f4"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Chaque participant utilise donc les 2 systèmes, l'un après l'autre, pendant 12 semaines chacun.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "The study will comprise a run-in phase followed by a 1st sequence in which randomized patients will use the Ypsomed pump (Ypsomed) and the FreeStyle Libre 3 sensor in open loop for 12 weeks Versus the Ypsomed pump (Ypsomed) coupled with the CamAPS HX algorithm and the FreeStyle Libre 3 sensor in full closed loop.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f4",
+              "quote": "all patients will undergo a 2-4 week washout, during which they will use the Ypsomed pump and the FreeStyle Libre 3 sensor in open loop, and then in the 2nd sequence of the study, patients will switch to the other treatment for a further 12 weeks.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Entre les deux périodes, une pause de 2 à 4 semaines se fait en boucle ouverte.",
+          "fact_ids": [
+            "f4"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Entre les deux périodes, une pause de 2 à 4 semaines se fait en boucle ouverte.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "all patients will undergo a 2-4 week washout, during which they will use the Ypsomed pump and the FreeStyle Libre 3 sensor in open loop, and then in the 2nd sequence of the study, patients will switch to the other treatment for a further 12 weeks.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Tous reçoivent une formation à la pompe, au capteur et au programme CamAPS HX.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Tous reçoivent une formation à la pompe, au capteur et au programme CamAPS HX.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "All patients will receive training in the use of the Ypsomed pump, the FreeStyle Libre 3 sensor and the CamAPS HX algorithm.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Le matériel comprend une pompe Ypsomed, des capteurs FreeStyle Libre 3 et un smartphone Android.",
+          "fact_ids": [
+            "f18",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le matériel comprend une pompe Ypsomed, des capteurs FreeStyle Libre 3 et un smartphone Android.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "Ypsomed pump (Ypsomed), CamAPS HX application activated, Android smartphone. Freestyle 3 sensors (Abbott)",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "Ypsomed pump (Ypsomed). Android smartphone. Freestyle 3 sensors (Abbott)",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Pendant l'étude, l'équipe suit notamment votre sucre, votre HbA1c, votre poids et votre dose d'insuline.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pendant l'étude, l'équipe suit notamment votre sucre, votre HbA1c, votre poids et votre dose d'insuline.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "Secondary objectives will be Time in Target 70-180 mg/dl day and night, Time above Target \\> 180 mg/dl and \\> 250 mg/dl, Time below Target \\< 70 mg/dl and \\< 54 mg/dl, time in the narrow target range 70-140 mg/dL, mean 24h blood glucose and glycemic variability measured over the 12 weeks of each treatment sequence, HbA1c, weight, total insulin dose and psychosocial endpoints assessed at the start and end of each treatment sequence.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude commence par une phase de préparation, puis un tirage au sort décide si chaque participant utilise d'abord la pompe en boucle ouverte ou en boucle fermée pendant 12 semaines.",
+          "fact_ids": [
+            "f2",
+            "f3"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude commence par une phase de préparation, puis un tirage au sort décide si chaque participant utilise d'abord la pompe en boucle ouverte ou en boucle fermée pendant 12 semaines.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "This is an open, multi-center, randomized, cross-over study",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f3",
+              "quote": "The study will comprise a run-in phase followed by a 1st sequence in which randomized patients will use the Ypsomed pump (Ypsomed) and the FreeStyle Libre 3 sensor in open loop for 12 weeks Versus the Ypsomed pump (Ypsomed) coupled with the CamAPS HX algorithm and the FreeStyle Libre 3 sensor in full closed loop.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Le groupe I utilise d'abord la boucle fermée puis la boucle ouverte, et le groupe II fait l'inverse.",
+          "fact_ids": [
+            "f16",
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le groupe I utilise d'abord la boucle fermée puis la boucle ouverte, et le groupe II fait l'inverse.",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "Arm I (Closed loop then Open loop)",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "Arm II (Loop Open then Loop Closed)",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
+            }
+          ]
+        },
+        {
+          "text": "La première période dure 12 semaines, avec la pompe Ypsomed et le capteur FreeStyle Libre 3, en boucle ouverte ou en boucle fermée avec CamAPS HX.",
+          "fact_ids": [
+            "f3"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La première période dure 12 semaines, avec la pompe Ypsomed et le capteur FreeStyle Libre 3, en boucle ouverte ou en boucle fermée avec CamAPS HX.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "The study will comprise a run-in phase followed by a 1st sequence in which randomized patients will use the Ypsomed pump (Ypsomed) and the FreeStyle Libre 3 sensor in open loop for 12 weeks Versus the Ypsomed pump (Ypsomed) coupled with the CamAPS HX algorithm and the FreeStyle Libre 3 sensor in full closed loop.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Ensuite, tous les participants passent 2 à 4 semaines de transition en boucle ouverte, avant de changer de traitement pour 12 semaines de plus.",
+          "fact_ids": [
+            "f4"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ensuite, tous les participants passent 2 à 4 semaines de transition en boucle ouverte, avant de changer de traitement pour 12 semaines de plus.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "all patients will undergo a 2-4 week washout, during which they will use the Ypsomed pump and the FreeStyle Libre 3 sensor in open loop, and then in the 2nd sequence of the study, patients will switch to the other treatment for a further 12 weeks.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Tous les participants reçoivent une formation à la pompe Ypsomed, au capteur FreeStyle Libre 3 et à l'algorithme CamAPS HX.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Tous les participants reçoivent une formation à la pompe Ypsomed, au capteur FreeStyle Libre 3 et à l'algorithme CamAPS HX.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "All patients will receive training in the use of the Ypsomed pump, the FreeStyle Libre 3 sensor and the CamAPS HX algorithm.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Pendant les 12 semaines de chaque période, l'équipe mesure le temps passé entre 70 et 180 mg/dl de jour comme de nuit, au-dessus de 180 et de 250 mg/dl, en dessous de 70 et de 54 mg/dl, et entre 70 et 140 mg/dL, ainsi que la glycémie moyenne sur 24 heures et ses variations.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pendant les 12 semaines de chaque période, l'équipe mesure le temps passé entre 70 et 180 mg/dl de jour comme de nuit, au-dessus de 180 et de 250 mg/dl, en dessous de 70 et de 54 mg/dl, et entre 70 et 140 mg/dL, ainsi que la glycémie moyenne sur 24 heures et ses variations.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "Secondary objectives will be Time in Target 70-180 mg/dl day and night, Time above Target \\> 180 mg/dl and \\> 250 mg/dl, Time below Target \\< 70 mg/dl and \\< 54 mg/dl, time in the narrow target range 70-140 mg/dL, mean 24h blood glucose and glycemic variability measured over the 12 weeks of each treatment sequence, HbA1c, weight, total insulin dose and psychosocial endpoints assessed at the start and end of each treatment sequence.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "L'HbA1c, le poids, la dose totale d'insuline et des critères psychosociaux sont évalués au début et à la fin de chaque période.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'HbA1c, le poids, la dose totale d'insuline et des critères psychosociaux sont évalués au début et à la fin de chaque période.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "Secondary objectives will be Time in Target 70-180 mg/dl day and night, Time above Target \\> 180 mg/dl and \\> 250 mg/dl, Time below Target \\< 70 mg/dl and \\< 54 mg/dl, time in the narrow target range 70-140 mg/dL, mean 24h blood glucose and glycemic variability measured over the 12 weeks of each treatment sequence, HbA1c, weight, total insulin dose and psychosocial endpoints assessed at the start and end of each treatment sequence.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "La sécurité est suivie à travers les effets indésirables liés au diabète, comme l'acidocétose et les hypoglycémies symptomatiques ou sévères, et ceux liés à la pompe et au capteur.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La sécurité est suivie à travers les effets indésirables liés au diabète, comme l'acidocétose et les hypoglycémies symptomatiques ou sévères, et ceux liés à la pompe et au capteur.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "Safety data studied will include diabetes-related adverse events (ketoacidosis, symptomatic and severe hypoglycemia) and medical device-related adverse events (pump and sensor).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f2",
+          "quote": "This is an open, multi-center, randomized, cross-over study",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f3",
+          "quote": "The study will comprise a run-in phase followed by a 1st sequence in which randomized patients will use the Ypsomed pump (Ypsomed) and the FreeStyle Libre 3 sensor in open loop for 12 weeks Versus the Ypsomed pump (Ypsomed) coupled with the CamAPS HX algorithm and the FreeStyle Libre 3 sensor in full closed loop.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "Arm I (Closed loop then Open loop)",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "Arm II (Loop Open then Loop Closed)",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
+        },
+        {
+          "fact_id": "f4",
+          "quote": "all patients will undergo a 2-4 week washout, during which they will use the Ypsomed pump and the FreeStyle Libre 3 sensor in open loop, and then in the 2nd sequence of the study, patients will switch to the other treatment for a further 12 weeks.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f6",
+          "quote": "All patients will receive training in the use of the Ypsomed pump, the FreeStyle Libre 3 sensor and the CamAPS HX algorithm.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "Ypsomed pump (Ypsomed), CamAPS HX application activated, Android smartphone. Freestyle 3 sensors (Abbott)",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "Ypsomed pump (Ypsomed). Android smartphone. Freestyle 3 sensors (Abbott)",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+        },
+        {
+          "fact_id": "f7",
+          "quote": "Secondary objectives will be Time in Target 70-180 mg/dl day and night, Time above Target \\> 180 mg/dl and \\> 250 mg/dl, Time below Target \\< 70 mg/dl and \\< 54 mg/dl, time in the narrow target range 70-140 mg/dL, mean 24h blood glucose and glycemic variability measured over the 12 weeks of each treatment sequence, HbA1c, weight, total insulin dose and psychosocial endpoints assessed at the start and end of each treatment sequence.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f8",
+          "quote": "Safety data studied will include diabetes-related adverse events (ketoacidosis, symptomatic and severe hypoglycemia) and medical device-related adverse events (pump and sensor).",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        }
+      ]
+    },
+    {
+      "heading": "Pourquoi participer ?",
+      "simple": [
+        {
+          "text": "Votre participation aide à comparer les 2 systèmes sur l'efficacité, la sécurité et la qualité de vie.",
+          "fact_ids": [
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Votre participation aide à comparer les 2 systèmes sur l'efficacité, la sécurité et la qualité de vie.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "The aim of the study is to compare, in a population of patients with type 2 diabetes, open-loop insulin pump treatment with the CamAPS HX (Camdiab) Fully Closed Loop Automated Insulin Therapy system, on the efficacy and safety of use of the Fully Closed Loop, as well as on psycho-social criteria of device acceptability, quality of life and diabetes burden.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Le point principal mesuré est le temps passé avec un sucre entre 70 et 180 mg/dl.",
+          "fact_ids": [
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le point principal mesuré est le temps passé avec un sucre entre 70 et 180 mg/dl.",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "Time on target [70-180] mg/dl over 24h for the 12 weeks of each treatment sequence",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            }
+          ]
+        },
+        {
+          "text": "L'unité mg/dl indique la quantité de sucre contenue dans le sang.",
+          "fact_ids": [
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'unité mg/dl indique la quantité de sucre contenue dans le sang.",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "Time on target [70-180] mg/dl over 24h for the 12 weeks of each treatment sequence",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            }
+          ]
+        },
+        {
+          "text": "L'équipe surveille l'acidocétose, une complication grave due à un manque d'insuline, qui rend le sang trop acide.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'équipe surveille l'acidocétose, une complication grave due à un manque d'insuline, qui rend le sang trop acide.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "Safety data studied will include diabetes-related adverse events (ketoacidosis, symptomatic and severe hypoglycemia) and medical device-related adverse events (pump and sensor).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Les hypoglycémies, des baisses du sucre dans le sang parfois graves, sont surveillées, ainsi que les problèmes de pompe ou de capteur.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les hypoglycémies, des baisses du sucre dans le sang parfois graves, sont surveillées, ainsi que les problèmes de pompe ou de capteur.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "Safety data studied will include diabetes-related adverse events (ketoacidosis, symptomatic and severe hypoglycemia) and medical device-related adverse events (pump and sensor).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Participer permet de contribuer à comparer la boucle ouverte et la boucle fermée CamAPS HX sur l'efficacité, la sécurité, l'acceptation des appareils, la qualité de vie et la charge du diabète.",
+          "fact_ids": [
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Participer permet de contribuer à comparer la boucle ouverte et la boucle fermée CamAPS HX sur l'efficacité, la sécurité, l'acceptation des appareils, la qualité de vie et la charge du diabète.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "The aim of the study is to compare, in a population of patients with type 2 diabetes, open-loop insulin pump treatment with the CamAPS HX (Camdiab) Fully Closed Loop Automated Insulin Therapy system, on the efficacy and safety of use of the Fully Closed Loop, as well as on psycho-social criteria of device acceptability, quality of life and diabetes burden.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Le critère principal prévu est le temps passé avec une glycémie entre 70 et 180 mg/dl sur 24 heures, pendant les 12 semaines de chaque période.",
+          "fact_ids": [
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le critère principal prévu est le temps passé avec une glycémie entre 70 et 180 mg/dl sur 24 heures, pendant les 12 semaines de chaque période.",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "Time on target [70-180] mg/dl over 24h for the 12 weeks of each treatment sequence",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            }
+          ]
+        },
+        {
+          "text": "Ces mesures sont des objectifs prévus et non des résultats observés.",
+          "fact_ids": [
+            "f7",
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ces mesures sont des objectifs prévus et non des résultats observés.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "Secondary objectives will be Time in Target 70-180 mg/dl day and night, Time above Target \\> 180 mg/dl and \\> 250 mg/dl, Time below Target \\< 70 mg/dl and \\< 54 mg/dl, time in the narrow target range 70-140 mg/dL, mean 24h blood glucose and glycemic variability measured over the 12 weeks of each treatment sequence, HbA1c, weight, total insulin dose and psychosocial endpoints assessed at the start and end of each treatment sequence.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "Time on target [70-180] mg/dl over 24h for the 12 weeks of each treatment sequence",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            }
+          ]
+        },
+        {
+          "text": "Les risques suivis comprennent l'acidocétose, une complication grave liée à un manque d'insuline, et les hypoglycémies symptomatiques ou sévères, c'est-à-dire des baisses du sucre dans le sang.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les risques suivis comprennent l'acidocétose, une complication grave liée à un manque d'insuline, et les hypoglycémies symptomatiques ou sévères, c'est-à-dire des baisses du sucre dans le sang.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "Safety data studied will include diabetes-related adverse events (ketoacidosis, symptomatic and severe hypoglycemia) and medical device-related adverse events (pump and sensor).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Les effets indésirables liés aux dispositifs médicaux, la pompe et le capteur, sont recueillis.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les effets indésirables liés aux dispositifs médicaux, la pompe et le capteur, sont recueillis.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "Safety data studied will include diabetes-related adverse events (ketoacidosis, symptomatic and severe hypoglycemia) and medical device-related adverse events (pump and sensor).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f1",
+          "quote": "The aim of the study is to compare, in a population of patients with type 2 diabetes, open-loop insulin pump treatment with the CamAPS HX (Camdiab) Fully Closed Loop Automated Insulin Therapy system, on the efficacy and safety of use of the Fully Closed Loop, as well as on psycho-social criteria of device acceptability, quality of life and diabetes burden.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "Time on target [70-180] mg/dl over 24h for the 12 weeks of each treatment sequence",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f8",
+          "quote": "Safety data studied will include diabetes-related adverse events (ketoacidosis, symptomatic and severe hypoglycemia) and medical device-related adverse events (pump and sensor).",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f7",
+          "quote": "Secondary objectives will be Time in Target 70-180 mg/dl day and night, Time above Target \\> 180 mg/dl and \\> 250 mg/dl, Time below Target \\< 70 mg/dl and \\< 54 mg/dl, time in the narrow target range 70-140 mg/dL, mean 24h blood glucose and glycemic variability measured over the 12 weeks of each treatment sequence, HbA1c, weight, total insulin dose and psychosocial endpoints assessed at the start and end of each treatment sequence.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        }
+      ]
+    },
+    {
+      "heading": "Que demander à votre médecin ?",
+      "simple": [
+        {
+          "text": "Mon HbA1c et mes traitements actuels correspondent-ils aux conditions de l'étude ?",
+          "fact_ids": [
+            "f23",
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mon HbA1c et mes traitements actuels correspondent-ils aux conditions de l'étude ?",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "On insulin pump for at least 6 months, without/with adjuvant treatment exclusively with GLP1-Ra, iSGLT2, metformin for at least 3 months",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f25",
+              "quote": "HbA1c ≥ 7.5% and \\< 12",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Comment serai-je formé à la pompe, au capteur et au programme CamAPS HX ?",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment serai-je formé à la pompe, au capteur et au programme CamAPS HX ?",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "All patients will receive training in the use of the Ypsomed pump, the FreeStyle Libre 3 sensor and the CamAPS HX algorithm.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Que faire en cas d'hypoglycémie ou de problème avec la pompe ou le capteur ?",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Que faire en cas d'hypoglycémie ou de problème avec la pompe ou le capteur ?",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "Safety data studied will include diabetes-related adverse events (ketoacidosis, symptomatic and severe hypoglycemia) and medical device-related adverse events (pump and sensor).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Comment organiser les déplacements et les rendez-vous ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
+          "original": []
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Mon traitement actuel par pompe, avec ou sans GLP1-Ra, iSGLT2 ou metformine, correspond-il aux conditions de l'étude ?",
+          "fact_ids": [
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mon traitement actuel par pompe, avec ou sans GLP1-Ra, iSGLT2 ou metformine, correspond-il aux conditions de l'étude ?",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "On insulin pump for at least 6 months, without/with adjuvant treatment exclusively with GLP1-Ra, iSGLT2, metformin for at least 3 months",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Mes antécédents d'hypoglycémie sévère et l'état de mes reins et de mes yeux sont-ils compatibles avec l'étude ?",
+          "fact_ids": [
+            "f32",
+            "f35",
+            "f36"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mes antécédents d'hypoglycémie sévère et l'état de mes reins et de mes yeux sont-ils compatibles avec l'étude ?",
+          "original": [
+            {
+              "fact_id": "f32",
+              "quote": "History of severe hypoglycemia \\> 1 time in the last 6 months.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "Severe renal failure defined as GFR \\< 30 ml/mn",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f36",
+              "quote": "Proliferative retinopathy or severe maculopathy with risk of worsening during the study",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Quels risques d'acidocétose ou d'hypoglycémie faut-il connaître avec la boucle fermée CamAPS HX ?",
+          "fact_ids": [
+            "f8",
+            "f18"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels risques d'acidocétose ou d'hypoglycémie faut-il connaître avec la boucle fermée CamAPS HX ?",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "Safety data studied will include diabetes-related adverse events (ketoacidosis, symptomatic and severe hypoglycemia) and medical device-related adverse events (pump and sensor).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f18",
+              "quote": "Ypsomed pump (Ypsomed), CamAPS HX application activated, Android smartphone. Freestyle 3 sensors (Abbott)",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Comment se déroulent la formation aux appareils et le calendrier des visites ?",
+          "fact_ids": [
+            "f6",
+            "f26"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment se déroulent la formation aux appareils et le calendrier des visites ?",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "All patients will receive training in the use of the Ypsomed pump, the FreeStyle Libre 3 sensor and the CamAPS HX algorithm.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f26",
+              "quote": "Participant's agreement to wear and use the Ypsomed with the CamAPS HX algorithm and Free Style Libre 3 sensor, and to honor the study visit schedule",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Le smartphone Android utilisé avec la pompe est-il fourni par l'étude ?",
+          "fact_ids": [
+            "f18",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le smartphone Android utilisé avec la pompe est-il fourni par l'étude ?",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "Ypsomed pump (Ypsomed), CamAPS HX application activated, Android smartphone. Freestyle 3 sensors (Abbott)",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "Ypsomed pump (Ypsomed). Android smartphone. Freestyle 3 sensors (Abbott)",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        },
+        {
+          "text": "Qui contacter en cas de problème pendant l'étude ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Qui contacter en cas de problème pendant l'étude ?",
+          "original": []
+        },
+        {
+          "text": "Discutez de toute décision avec votre médecin.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Discutez de toute décision avec votre médecin.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f23",
+          "quote": "On insulin pump for at least 6 months, without/with adjuvant treatment exclusively with GLP1-Ra, iSGLT2, metformin for at least 3 months",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f25",
+          "quote": "HbA1c ≥ 7.5% and \\< 12",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f6",
+          "quote": "All patients will receive training in the use of the Ypsomed pump, the FreeStyle Libre 3 sensor and the CamAPS HX algorithm.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f8",
+          "quote": "Safety data studied will include diabetes-related adverse events (ketoacidosis, symptomatic and severe hypoglycemia) and medical device-related adverse events (pump and sensor).",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f32",
+          "quote": "History of severe hypoglycemia \\> 1 time in the last 6 months.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f35",
+          "quote": "Severe renal failure defined as GFR \\< 30 ml/mn",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f36",
+          "quote": "Proliferative retinopathy or severe maculopathy with risk of worsening during the study",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "Ypsomed pump (Ypsomed), CamAPS HX application activated, Android smartphone. Freestyle 3 sensors (Abbott)",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f26",
+          "quote": "Participant's agreement to wear and use the Ypsomed with the CamAPS HX algorithm and Free Style Libre 3 sensor, and to honor the study visit schedule",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "Ypsomed pump (Ypsomed). Android smartphone. Freestyle 3 sensors (Abbott)",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+        }
+      ]
+    },
+    {
+      "heading": "Où ?",
+      "simple": [
+        {
+          "text": "L'étude recrute actuellement des participants.",
+          "fact_ids": [
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude recrute actuellement des participants.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            }
+          ]
+        },
+        {
+          "text": "Elle prévoit 80 patients au total, dans 9 centres en France.",
+          "fact_ids": [
+            "f5",
+            "f44"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle prévoit 80 patients au total, dans 9 centres en France.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "A total of 80 patients on insulin pumps for at least 6 months will be recruited from 9 French centers.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f44",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+            }
+          ]
+        },
+        {
+          "text": "Le début de l'étude a eu lieu le 5 mai 2025.",
+          "fact_ids": [
+            "f10"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le début de l'étude a eu lieu le 5 mai 2025.",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "2025-05-05",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "Sa fin est prévue pour le 31 décembre 2028.",
+          "fact_ids": [
+            "f12"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sa fin est prévue pour le 31 décembre 2028.",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "2028-12-31",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude est en cours de recrutement.",
+          "fact_ids": [
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude est en cours de recrutement.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            }
+          ]
+        },
+        {
+          "text": "Elle prévoit d'inclure 80 patients sous pompe à insuline depuis au moins 6 mois, dans 9 centres français.",
+          "fact_ids": [
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle prévoit d'inclure 80 patients sous pompe à insuline depuis au moins 6 mois, dans 9 centres français.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "A total of 80 patients on insulin pumps for at least 6 months will be recruited from 9 French centers.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Le CHU de Caen, en France, fait partie des centres qui recrutent.",
+          "fact_ids": [
+            "f43",
+            "f44"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le CHU de Caen, en France, fait partie des centres qui recrutent.",
+          "original": [
+            {
+              "fact_id": "f43",
+              "quote": "Caen University Hospital",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            },
+            {
+              "fact_id": "f44",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+            }
+          ]
+        },
+        {
+          "text": "L'étude a débuté le 5 mai 2025 ; la fin de la période principale de mesure est estimée au 31 décembre 2027 et la fin de l'étude au 31 décembre 2028.",
+          "fact_ids": [
+            "f10",
+            "f11",
+            "f12"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude a débuté le 5 mai 2025 ; la fin de la période principale de mesure est estimée au 31 décembre 2027 et la fin de l'étude au 31 décembre 2028.",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "2025-05-05",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            },
+            {
+              "fact_id": "f11",
+              "quote": "2027-12-31",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f12",
+              "quote": "2028-12-31",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f9",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.statusModule.overallStatus"
+        },
+        {
+          "fact_id": "f5",
+          "quote": "A total of 80 patients on insulin pumps for at least 6 months will be recruited from 9 French centers.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f44",
+          "quote": "France",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+        },
+        {
+          "fact_id": "f10",
+          "quote": "2025-05-05",
+          "source_path": "protocolSection.statusModule.startDateStruct.date"
+        },
+        {
+          "fact_id": "f12",
+          "quote": "2028-12-31",
+          "source_path": "protocolSection.statusModule.completionDateStruct.date"
+        },
+        {
+          "fact_id": "f43",
+          "quote": "Caen University Hospital",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+        },
+        {
+          "fact_id": "f11",
+          "quote": "2027-12-31",
+          "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+        }
+      ]
+    }
+  ],
+  "flagged_sentences": 0,
+  "scope": "Contrôle automatique des citations, références, nombres et conseils génériques. Il ne prouve pas l'exactitude du sens médical ni l'exhaustivité du résumé.",
+  "registry_id": "NCT06959797",
+  "registry_url": "https://clinicaltrials.gov/study/NCT06959797",
+  "official_title": "Insulin Pump Versus Full Closed-loop for Type 2 Diabetes",
+  "content_hash": "sha256:0f2baeebe44040cf27f5282eb131e5c13ae40a076aba726ce70ef25b9076b161",
+  "version": "explanation-v3",
+  "label": "Résumé généré par IA — voir l'original",
+  "safety_notice": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude. Discutez de toute décision avec votre médecin.",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "purpose",
+      "statement": "Compare open-loop insulin pump vs CamAPS HX fully closed loop in type 2 diabetes on efficacy, safety, acceptability, quality of life and diabetes burden.",
+      "value": null,
+      "quote": "The aim of the study is to compare, in a population of patients with type 2 diabetes, open-loop insulin pump treatment with the CamAPS HX (Camdiab) Fully Closed Loop Automated Insulin Therapy system, on the efficacy and safety of use of the Fully Closed Loop, as well as on psycho-social criteria of device acceptability, quality of life and diabetes burden.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f2",
+      "category": "design",
+      "statement": "Open, multi-center, randomized, cross-over study.",
+      "value": null,
+      "quote": "This is an open, multi-center, randomized, cross-over study",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f3",
+      "category": "design",
+      "statement": "Run-in phase then first 12-week sequence: open loop (Ypsomed pump + FreeStyle Libre 3) vs closed loop with CamAPS HX.",
+      "value": "12 weeks",
+      "quote": "The study will comprise a run-in phase followed by a 1st sequence in which randomized patients will use the Ypsomed pump (Ypsomed) and the FreeStyle Libre 3 sensor in open loop for 12 weeks Versus the Ypsomed pump (Ypsomed) coupled with the CamAPS HX algorithm and the FreeStyle Libre 3 sensor in full closed loop.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f4",
+      "category": "visits/duration",
+      "statement": "2-4 week open-loop washout, then crossover to the other treatment for a further 12 weeks.",
+      "value": "2-4 weeks",
+      "quote": "all patients will undergo a 2-4 week washout, during which they will use the Ypsomed pump and the FreeStyle Libre 3 sensor in open loop, and then in the 2nd sequence of the study, patients will switch to the other treatment for a further 12 weeks.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f5",
+      "category": "population",
+      "statement": "80 patients on insulin pumps for at least 6 months to be recruited from 9 French centers.",
+      "value": 80,
+      "quote": "A total of 80 patients on insulin pumps for at least 6 months will be recruited from 9 French centers.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f6",
+      "category": "intervention",
+      "statement": "All patients receive training on the pump, sensor and CamAPS HX algorithm.",
+      "value": null,
+      "quote": "All patients will receive training in the use of the Ypsomed pump, the FreeStyle Libre 3 sensor and the CamAPS HX algorithm.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f7",
+      "category": "outcomes",
+      "statement": "Secondary objectives include time in range day/night, time above/below range, narrow range, mean glucose, variability, HbA1c, weight, insulin dose, psychosocial endpoints.",
+      "value": null,
+      "quote": "Secondary objectives will be Time in Target 70-180 mg/dl day and night, Time above Target \\> 180 mg/dl and \\> 250 mg/dl, Time below Target \\< 70 mg/dl and \\< 54 mg/dl, time in the narrow target range 70-140 mg/dL, mean 24h blood glucose and glycemic variability measured over the 12 weeks of each treatment sequence, HbA1c, weight, total insulin dose and psychosocial endpoints assessed at the start and end of each treatment sequence.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f8",
+      "category": "safety",
+      "statement": "Safety data: diabetes-related AEs (ketoacidosis, symptomatic and severe hypoglycemia) and device-related AEs.",
+      "value": null,
+      "quote": "Safety data studied will include diabetes-related adverse events (ketoacidosis, symptomatic and severe hypoglycemia) and medical device-related adverse events (pump and sensor).",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f9",
+      "category": "recruitment status",
+      "statement": "Overall status: recruiting.",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.statusModule.overallStatus"
+    },
+    {
+      "id": "f10",
+      "category": "dates",
+      "statement": "Actual start date 2025-05-05.",
+      "value": "2025-05-05",
+      "quote": "2025-05-05",
+      "source_path": "protocolSection.statusModule.startDateStruct.date"
+    },
+    {
+      "id": "f11",
+      "category": "dates",
+      "statement": "Estimated primary completion 2027-12-31.",
+      "value": "2027-12-31",
+      "quote": "2027-12-31",
+      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+    },
+    {
+      "id": "f12",
+      "category": "dates",
+      "statement": "Estimated study completion 2028-12-31.",
+      "value": "2028-12-31",
+      "quote": "2028-12-31",
+      "source_path": "protocolSection.statusModule.completionDateStruct.date"
+    },
+    {
+      "id": "f13",
+      "category": "design",
+      "statement": "No masking.",
+      "value": null,
+      "quote": "NONE",
+      "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+    },
+    {
+      "id": "f14",
+      "category": "design",
+      "statement": "Primary purpose: treatment.",
+      "value": null,
+      "quote": "TREATMENT",
+      "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+    },
+    {
+      "id": "f15",
+      "category": "design",
+      "statement": "Clinical investigation of a medical device.",
+      "value": null,
+      "quote": "Clinical Investigation of a Medical Device (IC-DM)",
+      "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+    },
+    {
+      "id": "f16",
+      "category": "intervention",
+      "statement": "Arm I: closed loop then open loop.",
+      "value": null,
+      "quote": "Arm I (Closed loop then Open loop)",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+    },
+    {
+      "id": "f17",
+      "category": "intervention",
+      "statement": "Arm II: open loop then closed loop.",
+      "value": null,
+      "quote": "Arm II (Loop Open then Loop Closed)",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
+    },
+    {
+      "id": "f18",
+      "category": "intervention",
+      "statement": "Closed loop: Ypsomed pump, CamAPS HX activated, Android smartphone, Freestyle 3 sensors.",
+      "value": null,
+      "quote": "Ypsomed pump (Ypsomed), CamAPS HX application activated, Android smartphone. Freestyle 3 sensors (Abbott)",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+    },
+    {
+      "id": "f19",
+      "category": "comparator",
+      "statement": "Open loop: Ypsomed pump, Android smartphone, Freestyle 3 sensors.",
+      "value": null,
+      "quote": "Ypsomed pump (Ypsomed). Android smartphone. Freestyle 3 sensors (Abbott)",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+    },
+    {
+      "id": "f20",
+      "category": "outcomes",
+      "statement": "Primary outcome: time in range 70-180 mg/dl over 24h during 12 weeks of each sequence.",
+      "value": "70-180 mg/dl",
+      "quote": "Time on target [70-180] mg/dl over 24h for the 12 weeks of each treatment sequence",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+    },
+    {
+      "id": "f21",
+      "category": "inclusion",
+      "statement": "Age > 18.",
+      "value": null,
+      "quote": "Age \\> 18",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f22",
+      "category": "inclusion",
+      "statement": "Type 2 diabetes for at least 12 months.",
+      "value": "12 months",
+      "quote": "Type 2 diabetes for at least 12 months",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f23",
+      "category": "inclusion",
+      "statement": "On insulin pump ≥6 months, with/without adjuvant GLP1-Ra, iSGLT2, metformin only for ≥3 months.",
+      "value": null,
+      "quote": "On insulin pump for at least 6 months, without/with adjuvant treatment exclusively with GLP1-Ra, iSGLT2, metformin for at least 3 months",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f24",
+      "category": "inclusion",
+      "statement": "Autonomy in managing pump and glucose sensor.",
+      "value": null,
+      "quote": "Autonomy in the management of the pump and the glucose sensor",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f25",
+      "category": "inclusion",
+      "statement": "HbA1c ≥7.5% and <12.",
+      "value": null,
+      "quote": "HbA1c ≥ 7.5% and \\< 12",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f26",
+      "category": "inclusion",
+      "statement": "Agreement to use devices and follow visit schedule.",
+      "value": null,
+      "quote": "Participant's agreement to wear and use the Ypsomed with the CamAPS HX algorithm and Free Style Libre 3 sensor, and to honor the study visit schedule",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f27",
+      "category": "inclusion",
+      "statement": "Effective contraception for women of childbearing age.",
+      "value": null,
+      "quote": "For women of childbearing age, effective contraception is required (estrogen-progestin pill, IUD, implant).",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f28",
+      "category": "exclusion",
+      "statement": "Type 1 or monogenic diabetes excluded.",
+      "value": null,
+      "quote": "Type 1 diabetes or monogenic diabetes",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f29",
+      "category": "exclusion",
+      "statement": "U500 or U200 insulin in pump in last 3 months excluded.",
+      "value": null,
+      "quote": "Use of U500 or U200 insulin concentrate in the pump in the last 3 months",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f30",
+      "category": "exclusion",
+      "statement": "Allergy to insulin or adhesives excluded.",
+      "value": null,
+      "quote": "Allergy to insulin or to the adhesives used",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f31",
+      "category": "exclusion",
+      "statement": "Severe insulin resistance >1.5 U/kg/day excluded.",
+      "value": "1.5 U/kg",
+      "quote": "Severe insulin resistance defined by a daily insulin requirement of more than 1.5 U/kg",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f32",
+      "category": "exclusion",
+      "statement": "Severe hypoglycemia >1 time in last 6 months excluded.",
+      "value": null,
+      "quote": "History of severe hypoglycemia \\> 1 time in the last 6 months.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f33",
+      "category": "exclusion",
+      "statement": "Steroids or glucose-affecting treatment within last 30 days excluded.",
+      "value": null,
+      "quote": "Current or planned use of steroids (oral, injectable) or any treatment likely to have an impact on blood glucose levels within the last 30 days.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f34",
+      "category": "exclusion",
+      "statement": "Pregnancy or breastfeeding excluded.",
+      "value": null,
+      "quote": "Current or planned pregnancy, breastfeeding",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f35",
+      "category": "exclusion",
+      "statement": "Severe renal failure GFR <30 ml/mn excluded.",
+      "value": "30 ml/mn",
+      "quote": "Severe renal failure defined as GFR \\< 30 ml/mn",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f36",
+      "category": "exclusion",
+      "statement": "Proliferative retinopathy or severe maculopathy excluded.",
+      "value": null,
+      "quote": "Proliferative retinopathy or severe maculopathy with risk of worsening during the study",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f37",
+      "category": "exclusion",
+      "statement": "Vision/hearing problems compromising device use excluded.",
+      "value": null,
+      "quote": "Vision or hearing problems that could compromise safe use of the device",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f38",
+      "category": "exclusion",
+      "statement": "Acute vascular event within 3 months excluded.",
+      "value": null,
+      "quote": "Acute vascular event within the last 3 months",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f39",
+      "category": "exclusion",
+      "statement": "Alcohol or substance abuse excluded.",
+      "value": null,
+      "quote": "Alcohol or substance abuse",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f40",
+      "category": "exclusion",
+      "statement": "Legal protection excluded.",
+      "value": null,
+      "quote": "Legal protection (guardianship, curatorship)",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f41",
+      "category": "exclusion",
+      "statement": "Participation in another clinical trial excluded.",
+      "value": null,
+      "quote": "Participation in another clinical trial",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f42",
+      "category": "population",
+      "statement": "Minimum age 18 years, all sexes.",
+      "value": "18 years",
+      "quote": "18 Years",
+      "source_path": "protocolSection.eligibilityModule.minimumAge"
+    },
+    {
+      "id": "f43",
+      "category": "locations",
+      "statement": "Site: Caen University Hospital, recruiting.",
+      "value": null,
+      "quote": "Caen University Hospital",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+    },
+    {
+      "id": "f44",
+      "category": "locations",
+      "statement": "Country: France.",
+      "value": null,
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+    }
+  ],
+  "rejected_facts": [],
+  "readability": {
+    "original": {
+      "lang": "en",
+      "score": 35.33,
+      "raw_score": 35.33,
+      "level": "university",
+      "method": "flesch_reading_ease",
+      "approximate": true,
+      "words": 342
+    },
+    "simple": {
+      "lang": "fr",
+      "score": 54.58,
+      "raw_score": 54.58,
+      "level": "grade_10_12",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 503
+    },
+    "detailed": {
+      "lang": "fr",
+      "score": 45.96,
+      "raw_score": 45.96,
+      "level": "university",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 925
+    }
+  },
+  "verification": {
+    "simple": {
+      "fact_sentences_checked": 32,
+      "fact_sentences_validated": 32,
+      "fact_sentences_flagged": 0
+    },
+    "detailed": {
+      "fact_sentences_checked": 37,
+      "fact_sentences_validated": 37,
+      "fact_sentences_flagged": 0
+    },
+    "facts_extracted": 44,
+    "quotes_found_in_registry": 44
+  },
+  "sentence_lengths": {
+    "simple": {
+      "sentence_count": 35,
+      "mean_sentence_words": 14.37,
+      "max_sentence_words": 23,
+      "sentences_over_15_words": 16
+    },
+    "detailed": {
+      "sentence_count": 42,
+      "mean_sentence_words": 22.02,
+      "max_sentence_words": 51,
+      "sentences_over_15_words": 27
+    }
+  }
+}

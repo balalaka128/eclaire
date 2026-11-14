@@ -9,7 +9,7 @@ for(const name of ['webkit','chromium']){
  const context=await browser.newContext({viewport:{width:390,height:844},deviceScaleFactor:3,isMobile:true,hasTouch:true});
  const page=await context.newPage();const errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.addInitScript(()=>{window.print=()=>{};});
- const fresh=async()=>{await page.goto('http://127.0.0.1:4331',{waitUntil:'networkidle'});};
+ const fresh=async()=>{await page.goto('http://127.0.0.1:4347',{waitUntil:'networkidle'});};
  const answer=async v=>{await page.waitForTimeout(750);await page.locator(`[data-action="answer"][data-value="${v}"]`).click();};
  const journey=async(who='me',diagnosis='type2',city='Lyon',preference='any')=>{
   await fresh();await page.locator(`[data-action="start"][data-value="${who==='me'?'type2':'close'}"]`).click();if(who==='me')await answer('me');

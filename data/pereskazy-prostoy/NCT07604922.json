@@ -1,0 +1,2523 @@
+{
+  "title": {
+    "text": "Comment mesurer le sang dans les petits vaisseaux ?",
+    "fact_ids": [
+      "f2",
+      "f7"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Comment mesurer le sang dans les petits vaisseaux ?",
+    "original": [
+      {
+        "fact_id": "f2",
+        "quote": "Investigating Vascular Properties of HEMI and SPG Signals in Individuals With or at Risk for Chronic Kidney Disease",
+        "source_path": "protocolSection.identificationModule.briefTitle"
+      },
+      {
+        "fact_id": "f7",
+        "quote": "This prospective, single-center clinical investigation conducted in France will evaluate two non-invasive investigational devices (HEMI and SPG-NINOX) designed to assess microcirculation in adults.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Une étude teste deux appareils non invasifs qui examinent la circulation dans les petits vaisseaux.",
+    "fact_ids": [
+      "f7"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Une étude teste deux appareils non invasifs qui examinent la circulation dans les petits vaisseaux.",
+    "original": [
+      {
+        "fact_id": "f7",
+        "quote": "This prospective, single-center clinical investigation conducted in France will evaluate two non-invasive investigational devices (HEMI and SPG-NINOX) designed to assess microcirculation in adults.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      }
+    ]
+  },
+  "correction_attempted": true,
+  "corrected_sentences": 8,
+  "initially_flagged_sentences": 8,
+  "correction_error": null,
+  "status": "validated",
+  "sections": [
+    {
+      "heading": "Explique-moi ce projet",
+      "simple": [
+        {
+          "text": "Cette étude évalue deux appareils qui examinent les très petits vaisseaux.",
+          "fact_ids": [
+            "f2",
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Cette étude évalue deux appareils qui examinent les très petits vaisseaux.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "Investigating Vascular Properties of HEMI and SPG Signals in Individuals With or at Risk for Chronic Kidney Disease",
+              "source_path": "protocolSection.identificationModule.briefTitle"
+            },
+            {
+              "fact_id": "f7",
+              "quote": "This prospective, single-center clinical investigation conducted in France will evaluate two non-invasive investigational devices (HEMI and SPG-NINOX) designed to assess microcirculation in adults.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Ces appareils, nommés HEMI et SPG-NINOX, sont non invasifs, donc ils n'entrent pas dans le corps.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ces appareils, nommés HEMI et SPG-NINOX, sont non invasifs, donc ils n'entrent pas dans le corps.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "This prospective, single-center clinical investigation conducted in France will evaluate two non-invasive investigational devices (HEMI and SPG-NINOX) designed to assess microcirculation in adults.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Le but principal : comparer la pression des petits vaisseaux entre cinq groupes.",
+          "fact_ids": [
+            "f10",
+            "f30"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le but principal : comparer la pression des petits vaisseaux entre cinq groupes.",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "The primary objective is to compare baseline small vessel pressure measured with the HEMI (Multi-spectral optical system for microcirculation hemodynamics) device across groups in order to identify microvascular alterations associated with cardiometabolic and renal disease.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f30",
+              "quote": "Small vessel pressure derived from the HEMI non-invasive investigational device under standardized resting conditions at baseline. The primary analysis compares values across the five study groups.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Ces groupes vont des volontaires en bonne santé jusqu'aux personnes avec une maladie rénale chronique sévère.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ces groupes vont des volontaires en bonne santé jusqu'aux personnes avec une maladie rénale chronique sévère.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "The study will include 165 participants divided into five groups (33 per group): healthy volunteers, patients with hypertension without chronic kidney disease (CKD), patients with type 2 diabetes without CKD, patients with moderate CKD, and patients with severe CKD.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Les mesures seront ensuite comparées à des examens de référence, par exemple une échographie, une image faite avec des ultrasons.",
+          "fact_ids": [
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les mesures seront ensuite comparées à des examens de référence, par exemple une échographie, une image faite avec des ultrasons.",
+          "original": [
+            {
+              "fact_id": "f11",
+              "quote": "Secondary objectives include assessment of microvascular responses after post-ischemic hyperemia, evaluation of SPG-derived (Speckle plethysmography) small vessel flow and volume parameters, comparison with reference vascular measurements (including SphygmoCor and ultra-high frequency ultrasound), and evaluation of feasibility, acceptability, and measurement reproducibility.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "STIMULUS-CKD est une étude menée en France sur deux dispositifs non invasifs en cours d'évaluation, HEMI et SPG-NINOX, qui servent à évaluer la microcirculation chez l'adulte.",
+          "fact_ids": [
+            "f1",
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "STIMULUS-CKD est une étude menée en France sur deux dispositifs non invasifs en cours d'évaluation, HEMI et SPG-NINOX, qui servent à évaluer la microcirculation chez l'adulte.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "STIMULUS-CKD",
+              "source_path": "protocolSection.identificationModule.acronym"
+            },
+            {
+              "fact_id": "f7",
+              "quote": "This prospective, single-center clinical investigation conducted in France will evaluate two non-invasive investigational devices (HEMI and SPG-NINOX) designed to assess microcirculation in adults.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "La microcirculation désigne la circulation du sang dans les très petits vaisseaux.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La microcirculation désigne la circulation du sang dans les très petits vaisseaux.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "This prospective, single-center clinical investigation conducted in France will evaluate two non-invasive investigational devices (HEMI and SPG-NINOX) designed to assess microcirculation in adults.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "L'objectif principal est de comparer, entre les cinq groupes, la pression des petits vaisseaux mesurée par HEMI au repos, dans des conditions standardisées, lors de la visite d'inclusion.",
+          "fact_ids": [
+            "f10",
+            "f29",
+            "f30",
+            "f31"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'objectif principal est de comparer, entre les cinq groupes, la pression des petits vaisseaux mesurée par HEMI au repos, dans des conditions standardisées, lors de la visite d'inclusion.",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "The primary objective is to compare baseline small vessel pressure measured with the HEMI (Multi-spectral optical system for microcirculation hemodynamics) device across groups in order to identify microvascular alterations associated with cardiometabolic and renal disease.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f29",
+              "quote": "HEMI-derived small vessel pressure at baseline",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f30",
+              "quote": "Small vessel pressure derived from the HEMI non-invasive investigational device under standardized resting conditions at baseline. The primary analysis compares values across the five study groups.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "Baseline (single study visit, approximately 60 minutes)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Les objectifs secondaires portent sur la réponse des petits vaisseaux après une hyperémie post-ischémique, c'est-à-dire l'afflux de sang qui suit un bref arrêt de la circulation.",
+          "fact_ids": [
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les objectifs secondaires portent sur la réponse des petits vaisseaux après une hyperémie post-ischémique, c'est-à-dire l'afflux de sang qui suit un bref arrêt de la circulation.",
+          "original": [
+            {
+              "fact_id": "f11",
+              "quote": "Secondary objectives include assessment of microvascular responses after post-ischemic hyperemia, evaluation of SPG-derived (Speckle plethysmography) small vessel flow and volume parameters, comparison with reference vascular measurements (including SphygmoCor and ultra-high frequency ultrasound), and evaluation of feasibility, acceptability, and measurement reproducibility.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Ils portent aussi sur le débit et le volume des petits vaisseaux mesurés par SPG, et sur la comparaison avec des mesures de référence comme le SphygmoCor et l'échographie ultra-haute fréquence.",
+          "fact_ids": [
+            "f11",
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ils portent aussi sur le débit et le volume des petits vaisseaux mesurés par SPG, et sur la comparaison avec des mesures de référence comme le SphygmoCor et l'échographie ultra-haute fréquence.",
+          "original": [
+            {
+              "fact_id": "f11",
+              "quote": "Secondary objectives include assessment of microvascular responses after post-ischemic hyperemia, evaluation of SPG-derived (Speckle plethysmography) small vessel flow and volume parameters, comparison with reference vascular measurements (including SphygmoCor and ultra-high frequency ultrasound), and evaluation of feasibility, acceptability, and measurement reproducibility.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f28",
+              "quote": "Non-invasive investigational device used to assess microcirculation through physiological signal acquisition and derivation of microvascular parameters, including small vessel flow and volume-related measures. Measurements are performed during a single study visit under standardized conditions.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            }
+          ]
+        },
+        {
+          "text": "L'étude évalue enfin la faisabilité, l'acceptabilité et la reproductibilité des mesures.",
+          "fact_ids": [
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude évalue enfin la faisabilité, l'acceptabilité et la reproductibilité des mesures.",
+          "original": [
+            {
+              "fact_id": "f11",
+              "quote": "Secondary objectives include assessment of microvascular responses after post-ischemic hyperemia, evaluation of SPG-derived (Speckle plethysmography) small vessel flow and volume parameters, comparison with reference vascular measurements (including SphygmoCor and ultra-high frequency ultrasound), and evaluation of feasibility, acceptability, and measurement reproducibility.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Il s'agit d'une recherche de science fondamentale, sans tirage au sort et sans masquage.",
+          "fact_ids": [
+            "f19",
+            "f15",
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il s'agit d'une recherche de science fondamentale, sans tirage au sort et sans masquage.",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "BASIC_SCIENCE",
+              "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "NON_RANDOMIZED",
+              "source_path": "protocolSection.designModule.designInfo.allocation"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "NONE",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f2",
+          "quote": "Investigating Vascular Properties of HEMI and SPG Signals in Individuals With or at Risk for Chronic Kidney Disease",
+          "source_path": "protocolSection.identificationModule.briefTitle"
+        },
+        {
+          "fact_id": "f7",
+          "quote": "This prospective, single-center clinical investigation conducted in France will evaluate two non-invasive investigational devices (HEMI and SPG-NINOX) designed to assess microcirculation in adults.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f10",
+          "quote": "The primary objective is to compare baseline small vessel pressure measured with the HEMI (Multi-spectral optical system for microcirculation hemodynamics) device across groups in order to identify microvascular alterations associated with cardiometabolic and renal disease.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "Small vessel pressure derived from the HEMI non-invasive investigational device under standardized resting conditions at baseline. The primary analysis compares values across the five study groups.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f8",
+          "quote": "The study will include 165 participants divided into five groups (33 per group): healthy volunteers, patients with hypertension without chronic kidney disease (CKD), patients with type 2 diabetes without CKD, patients with moderate CKD, and patients with severe CKD.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f11",
+          "quote": "Secondary objectives include assessment of microvascular responses after post-ischemic hyperemia, evaluation of SPG-derived (Speckle plethysmography) small vessel flow and volume parameters, comparison with reference vascular measurements (including SphygmoCor and ultra-high frequency ultrasound), and evaluation of feasibility, acceptability, and measurement reproducibility.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f1",
+          "quote": "STIMULUS-CKD",
+          "source_path": "protocolSection.identificationModule.acronym"
+        },
+        {
+          "fact_id": "f29",
+          "quote": "HEMI-derived small vessel pressure at baseline",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f31",
+          "quote": "Baseline (single study visit, approximately 60 minutes)",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f28",
+          "quote": "Non-invasive investigational device used to assess microcirculation through physiological signal acquisition and derivation of microvascular parameters, including small vessel flow and volume-related measures. Measurements are performed during a single study visit under standardized conditions.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "BASIC_SCIENCE",
+          "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "NON_RANDOMIZED",
+          "source_path": "protocolSection.designModule.designInfo.allocation"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "NONE",
+          "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+        }
+      ]
+    },
+    {
+      "heading": "Pour qui est-ce fait ?",
+      "simple": [
+        {
+          "text": "L'étude prévoit environ 165 adultes, répartis en cinq groupes de 33.",
+          "fact_ids": [
+            "f8",
+            "f9",
+            "f47"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude prévoit environ 165 adultes, répartis en cinq groupes de 33.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "The study will include 165 participants divided into five groups (33 per group): healthy volunteers, patients with hypertension without chronic kidney disease (CKD), patients with type 2 diabetes without CKD, patients with moderate CKD, and patients with severe CKD.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f9",
+              "quote": "ESTIMATED",
+              "source_path": "protocolSection.designModule.enrollmentInfo.type"
+            },
+            {
+              "fact_id": "f47",
+              "quote": "18 Years",
+              "source_path": "protocolSection.eligibilityModule.minimumAge"
+            }
+          ]
+        },
+        {
+          "text": "Groupes : volontaires sains, hypertension, diabète de type 2, maladie rénale.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Groupes : volontaires sains, hypertension, diabète de type 2, maladie rénale.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "The study will include 165 participants divided into five groups (33 per group): healthy volunteers, patients with hypertension without chronic kidney disease (CKD), patients with type 2 diabetes without CKD, patients with moderate CKD, and patients with severe CKD.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Le travail des reins se mesure par le DFG, en millilitres de sang filtrés par minute (mL/min).",
+          "fact_ids": [
+            "f42",
+            "f43"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le travail des reins se mesure par le DFG, en millilitres de sang filtrés par minute (mL/min).",
+          "original": [
+            {
+              "fact_id": "f42",
+              "quote": "* Moderate CKD (eGFR between 30 and 60 mL/min) (CKD-EPI)\n  * Patients scheduled for arterial stiffness assessment as part of routine care\n  * Stable cardiovascular treatment in the previous 1 month",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f43",
+              "quote": "* Severe CKD (GFR \\< 30 mL/min for ≥ 2 months)\n    * Patients scheduled for arterial stiffness assessment as part of routine care\n    * Stable cardiovascular treatment the previous 1 month",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Le groupe modéré a un DFG de 30 à 60 mL/min, le groupe sévère moins de 30 depuis 2 mois ou plus.",
+          "fact_ids": [
+            "f42",
+            "f43"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le groupe modéré a un DFG de 30 à 60 mL/min, le groupe sévère moins de 30 depuis 2 mois ou plus.",
+          "original": [
+            {
+              "fact_id": "f42",
+              "quote": "* Moderate CKD (eGFR between 30 and 60 mL/min) (CKD-EPI)\n  * Patients scheduled for arterial stiffness assessment as part of routine care\n  * Stable cardiovascular treatment in the previous 1 month",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f43",
+              "quote": "* Severe CKD (GFR \\< 30 mL/min for ≥ 2 months)\n    * Patients scheduled for arterial stiffness assessment as part of routine care\n    * Stable cardiovascular treatment the previous 1 month",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Le groupe hypertension exclut le diabète de type 2 et la maladie rénale, et le groupe diabète exclut la maladie rénale.",
+          "fact_ids": [
+            "f39",
+            "f41"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le groupe hypertension exclut le diabète de type 2 et la maladie rénale, et le groupe diabète exclut la maladie rénale.",
+          "original": [
+            {
+              "fact_id": "f39",
+              "quote": "* CKD with GFR \\<60 mL/min\n    * ACR \\> 30 mg/mmol\n    * Type 2 diabetes",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f41",
+              "quote": "* CKD with GFR \\< 60 mL/min\n    * ACR \\> 30 mg/mmol Moderate CKD Group",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ne peuvent pas participer les femmes enceintes, ou les personnes avec une espérance de vie de moins de 1 an.",
+          "fact_ids": [
+            "f34",
+            "f36"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ne peuvent pas participer les femmes enceintes, ou les personnes avec une espérance de vie de moins de 1 an.",
+          "original": [
+            {
+              "fact_id": "f34",
+              "quote": "* Medical conditions with a life expectancy \\< 1 year according to clinical judgment",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f36",
+              "quote": "* Pregnant women (due to physiological hemodynamic changes in blood pressure and arterial stiffness during pregnancy)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Un trouble actuel du rythme du cœur empêche de participer, comme la fibrillation atriale ou un bloc atrioventriculaire de haut degré.",
+          "fact_ids": [
+            "f37"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un trouble actuel du rythme du cœur empêche de participer, comme la fibrillation atriale ou un bloc atrioventriculaire de haut degré.",
+          "original": [
+            {
+              "fact_id": "f37",
+              "quote": "* Cardiac arrhythmias: current atrial fibrillation or high-degree atrioventricular block",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude prévoit environ 165 participants, en cinq groupes de 33 : volontaires sains, hypertension sans maladie rénale chronique, diabète de type 2 sans maladie rénale chronique, maladie rénale chronique modérée et maladie rénale chronique sévère.",
+          "fact_ids": [
+            "f8",
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude prévoit environ 165 participants, en cinq groupes de 33 : volontaires sains, hypertension sans maladie rénale chronique, diabète de type 2 sans maladie rénale chronique, maladie rénale chronique modérée et maladie rénale chronique sévère.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "The study will include 165 participants divided into five groups (33 per group): healthy volunteers, patients with hypertension without chronic kidney disease (CKD), patients with type 2 diabetes without CKD, patients with moderate CKD, and patients with severe CKD.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f9",
+              "quote": "ESTIMATED",
+              "source_path": "protocolSection.designModule.enrollmentInfo.type"
+            }
+          ]
+        },
+        {
+          "text": "Tous les participants sont des adultes de plus de 18 ans, des deux sexes, affiliés ou pouvant être affiliés à la sécurité sociale, et ayant donné leur consentement écrit.",
+          "fact_ids": [
+            "f32",
+            "f47",
+            "f48"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Tous les participants sont des adultes de plus de 18 ans, des deux sexes, affiliés ou pouvant être affiliés à la sécurité sociale, et ayant donné leur consentement écrit.",
+          "original": [
+            {
+              "fact_id": "f32",
+              "quote": "* Adults aged over 18 years, of both sexes\n  * Patients eligible for or affiliated with a social security scheme\n  * Patients who have provided written informed consent to participate in the study",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f47",
+              "quote": "18 Years",
+              "source_path": "protocolSection.eligibilityModule.minimumAge"
+            },
+            {
+              "fact_id": "f48",
+              "quote": "ALL",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            }
+          ]
+        },
+        {
+          "text": "Les volontaires sains n'ont aucune maladie chronique documentée, et ne peuvent avoir ni maladie rénale avec un DFG inférieur à 60 mL/min, ni hypertension, ni diabète de type 2, ni traitement cardiovasculaire stable au cours du dernier mois.",
+          "fact_ids": [
+            "f45",
+            "f46"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les volontaires sains n'ont aucune maladie chronique documentée, et ne peuvent avoir ni maladie rénale avec un DFG inférieur à 60 mL/min, ni hypertension, ni diabète de type 2, ni traitement cardiovasculaire stable au cours du dernier mois.",
+          "original": [
+            {
+              "fact_id": "f45",
+              "quote": "* Inclusion: No documented chronic disease",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f46",
+              "quote": "* Moderate or severe CKD (GFR \\< 60 mL/min) (CKD-EPI)\n    * Hypertension\n    * Type 2 diabetes\n    * Stable cardiovascular treatment in the previous 1 month",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les groupes hypertension et diabète de type 2 demandent un diagnostic déjà posé et un traitement cardiovasculaire stable depuis 1 mois, sans maladie rénale avec un DFG inférieur à 60 mL/min ni ACR (rapport albumine sur créatinine dans les urines) supérieur à 30 mg/mmol ; le groupe hypertension exclut aussi le diabète de type 2.",
+          "fact_ids": [
+            "f38",
+            "f39",
+            "f40",
+            "f41"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les groupes hypertension et diabète de type 2 demandent un diagnostic déjà posé et un traitement cardiovasculaire stable depuis 1 mois, sans maladie rénale avec un DFG inférieur à 60 mL/min ni ACR (rapport albumine sur créatinine dans les urines) supérieur à 30 mg/mmol ; le groupe hypertension exclut aussi le diabète de type 2.",
+          "original": [
+            {
+              "fact_id": "f38",
+              "quote": "* Inclusion: Prior diagnosis of arterial hypertension\n  * Stable cardiovascular treatment in the previous 1 month",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f39",
+              "quote": "* CKD with GFR \\<60 mL/min\n    * ACR \\> 30 mg/mmol\n    * Type 2 diabetes",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f40",
+              "quote": "* Prior diagnosis of type 2 diabetes\n  * Stable cardiovascular treatment in the previous 1 month",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f41",
+              "quote": "* CKD with GFR \\< 60 mL/min\n    * ACR \\> 30 mg/mmol Moderate CKD Group",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Le groupe modéré demande un DFGe entre 30 et 60 mL/min (formule CKD-EPI), et le groupe sévère un DFG inférieur à 30 mL/min depuis au moins 2 mois ; dans les deux cas, une évaluation de la rigidité des artères doit être prévue dans les soins courants, avec un traitement cardiovasculaire stable depuis 1 mois.",
+          "fact_ids": [
+            "f42",
+            "f43"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le groupe modéré demande un DFGe entre 30 et 60 mL/min (formule CKD-EPI), et le groupe sévère un DFG inférieur à 30 mL/min depuis au moins 2 mois ; dans les deux cas, une évaluation de la rigidité des artères doit être prévue dans les soins courants, avec un traitement cardiovasculaire stable depuis 1 mois.",
+          "original": [
+            {
+              "fact_id": "f42",
+              "quote": "* Moderate CKD (eGFR between 30 and 60 mL/min) (CKD-EPI)\n  * Patients scheduled for arterial stiffness assessment as part of routine care\n  * Stable cardiovascular treatment in the previous 1 month",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f43",
+              "quote": "* Severe CKD (GFR \\< 30 mL/min for ≥ 2 months)\n    * Patients scheduled for arterial stiffness assessment as part of routine care\n    * Stable cardiovascular treatment the previous 1 month",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ne peuvent pas participer les femmes enceintes, à cause des changements de tension et de rigidité des artères pendant la grossesse, ni les personnes avec une fibrillation atriale actuelle, un bloc atrioventriculaire de haut degré ou une espérance de vie inférieure à 1 an.",
+          "fact_ids": [
+            "f34",
+            "f36",
+            "f37"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ne peuvent pas participer les femmes enceintes, à cause des changements de tension et de rigidité des artères pendant la grossesse, ni les personnes avec une fibrillation atriale actuelle, un bloc atrioventriculaire de haut degré ou une espérance de vie inférieure à 1 an.",
+          "original": [
+            {
+              "fact_id": "f34",
+              "quote": "* Medical conditions with a life expectancy \\< 1 year according to clinical judgment",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f36",
+              "quote": "* Pregnant women (due to physiological hemodynamic changes in blood pressure and arterial stiffness during pregnancy)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f37",
+              "quote": "* Cardiac arrhythmias: current atrial fibrillation or high-degree atrioventricular block",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Sont aussi exclues les personnes incapables de donner leur consentement, sous protection juridique, gênées par une barrière de langue ou refusant de lire l'information, ou limitées par une autre étude en cours.",
+          "fact_ids": [
+            "f33",
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sont aussi exclues les personnes incapables de donner leur consentement, sous protection juridique, gênées par une barrière de langue ou refusant de lire l'information, ou limitées par une autre étude en cours.",
+          "original": [
+            {
+              "fact_id": "f33",
+              "quote": "* Inability to give informed consent\n* Persons under legal protection (guardianship, trusteeship, or court protection)\n* Language barrier or psychological refusal to read the information",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "* Ongoing participation restriction due to another clinical research study",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "D'autres critères existent, le centre les vérifiera.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres critères existent, le centre les vérifiera.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f8",
+          "quote": "The study will include 165 participants divided into five groups (33 per group): healthy volunteers, patients with hypertension without chronic kidney disease (CKD), patients with type 2 diabetes without CKD, patients with moderate CKD, and patients with severe CKD.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f9",
+          "quote": "ESTIMATED",
+          "source_path": "protocolSection.designModule.enrollmentInfo.type"
+        },
+        {
+          "fact_id": "f47",
+          "quote": "18 Years",
+          "source_path": "protocolSection.eligibilityModule.minimumAge"
+        },
+        {
+          "fact_id": "f42",
+          "quote": "* Moderate CKD (eGFR between 30 and 60 mL/min) (CKD-EPI)\n  * Patients scheduled for arterial stiffness assessment as part of routine care\n  * Stable cardiovascular treatment in the previous 1 month",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f43",
+          "quote": "* Severe CKD (GFR \\< 30 mL/min for ≥ 2 months)\n    * Patients scheduled for arterial stiffness assessment as part of routine care\n    * Stable cardiovascular treatment the previous 1 month",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f39",
+          "quote": "* CKD with GFR \\<60 mL/min\n    * ACR \\> 30 mg/mmol\n    * Type 2 diabetes",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f41",
+          "quote": "* CKD with GFR \\< 60 mL/min\n    * ACR \\> 30 mg/mmol Moderate CKD Group",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f34",
+          "quote": "* Medical conditions with a life expectancy \\< 1 year according to clinical judgment",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f36",
+          "quote": "* Pregnant women (due to physiological hemodynamic changes in blood pressure and arterial stiffness during pregnancy)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f37",
+          "quote": "* Cardiac arrhythmias: current atrial fibrillation or high-degree atrioventricular block",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f32",
+          "quote": "* Adults aged over 18 years, of both sexes\n  * Patients eligible for or affiliated with a social security scheme\n  * Patients who have provided written informed consent to participate in the study",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f48",
+          "quote": "ALL",
+          "source_path": "protocolSection.eligibilityModule.sex"
+        },
+        {
+          "fact_id": "f45",
+          "quote": "* Inclusion: No documented chronic disease",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f46",
+          "quote": "* Moderate or severe CKD (GFR \\< 60 mL/min) (CKD-EPI)\n    * Hypertension\n    * Type 2 diabetes\n    * Stable cardiovascular treatment in the previous 1 month",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f38",
+          "quote": "* Inclusion: Prior diagnosis of arterial hypertension\n  * Stable cardiovascular treatment in the previous 1 month",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f40",
+          "quote": "* Prior diagnosis of type 2 diabetes\n  * Stable cardiovascular treatment in the previous 1 month",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f33",
+          "quote": "* Inability to give informed consent\n* Persons under legal protection (guardianship, trusteeship, or court protection)\n* Language barrier or psychological refusal to read the information",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f35",
+          "quote": "* Ongoing participation restriction due to another clinical research study",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        }
+      ]
+    },
+    {
+      "heading": "À quoi ressemblera ma participation ?",
+      "simple": [
+        {
+          "text": "La participation se fait en une seule visite d'environ 60 minutes.",
+          "fact_ids": [
+            "f12",
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La participation se fait en une seule visite d'environ 60 minutes.",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "Participation is non-randomized, based on participants' pre-existing clinical condition, and study procedures are non-invasive with an expected visit duration of approximately 60 minutes.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "All groups undergo the same non-invasive study assessments with the investigational devices (HEMI and SPG-NINOX) during a single study visit, with comparisons performed across groups.",
+              "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+            }
+          ]
+        },
+        {
+          "text": "Tous les groupes passent les mêmes mesures avec les appareils HEMI et SPG-NINOX.",
+          "fact_ids": [
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Tous les groupes passent les mêmes mesures avec les appareils HEMI et SPG-NINOX.",
+          "original": [
+            {
+              "fact_id": "f17",
+              "quote": "All groups undergo the same non-invasive study assessments with the investigational devices (HEMI and SPG-NINOX) during a single study visit, with comparisons performed across groups.",
+              "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+            }
+          ]
+        },
+        {
+          "text": "Ces mesures sont non invasives, donc rien n'entre dans le corps.",
+          "fact_ids": [
+            "f12"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ces mesures sont non invasives, donc rien n'entre dans le corps.",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "Participation is non-randomized, based on participants' pre-existing clinical condition, and study procedures are non-invasive with an expected visit duration of approximately 60 minutes.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Le groupe dépend de l'état de santé déjà connu, et non d'un tirage au sort.",
+          "fact_ids": [
+            "f12",
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le groupe dépend de l'état de santé déjà connu, et non d'un tirage au sort.",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "Participation is non-randomized, based on participants' pre-existing clinical condition, and study procedures are non-invasive with an expected visit duration of approximately 60 minutes.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "NON_RANDOMIZED",
+              "source_path": "protocolSection.designModule.designInfo.allocation"
+            }
+          ]
+        },
+        {
+          "text": "Dans certains sous-groupes, HEMI mesure le retour du sang après un bref arrêt de la circulation.",
+          "fact_ids": [
+            "f18",
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Dans certains sous-groupes, HEMI mesure le retour du sang après un bref arrêt de la circulation.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "Additional predefined subgroups may undergo supplementary assessments (e.g., post-ischemic hyperemia or reproducibility testing).",
+              "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+            },
+            {
+              "fact_id": "f27",
+              "quote": "In predefined subgroups, additional measurements may be performed after post-ischemic hyperemia and for reproducibility assessment.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Pour d'autres personnes, les mesures peuvent être répétées afin de vérifier qu'elles donnent le même résultat.",
+          "fact_ids": [
+            "f18",
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pour d'autres personnes, les mesures peuvent être répétées afin de vérifier qu'elles donnent le même résultat.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "Additional predefined subgroups may undergo supplementary assessments (e.g., post-ischemic hyperemia or reproducibility testing).",
+              "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+            },
+            {
+              "fact_id": "f27",
+              "quote": "In predefined subgroups, additional measurements may be performed after post-ischemic hyperemia and for reproducibility assessment.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "La participation n'est pas attribuée par tirage au sort : chaque personne rejoint un groupe selon son état de santé déjà connu.",
+          "fact_ids": [
+            "f12",
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La participation n'est pas attribuée par tirage au sort : chaque personne rejoint un groupe selon son état de santé déjà connu.",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "Participation is non-randomized, based on participants' pre-existing clinical condition, and study procedures are non-invasive with an expected visit duration of approximately 60 minutes.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "NON_RANDOMIZED",
+              "source_path": "protocolSection.designModule.designInfo.allocation"
+            }
+          ]
+        },
+        {
+          "text": "Tous les groupes passent les mêmes évaluations non invasives avec HEMI et SPG-NINOX, lors d'une visite unique d'environ 60 minutes.",
+          "fact_ids": [
+            "f12",
+            "f17",
+            "f31"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Tous les groupes passent les mêmes évaluations non invasives avec HEMI et SPG-NINOX, lors d'une visite unique d'environ 60 minutes.",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "Participation is non-randomized, based on participants' pre-existing clinical condition, and study procedures are non-invasive with an expected visit duration of approximately 60 minutes.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "All groups undergo the same non-invasive study assessments with the investigational devices (HEMI and SPG-NINOX) during a single study visit, with comparisons performed across groups.",
+              "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "Baseline (single study visit, approximately 60 minutes)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "HEMI mesure notamment la pression des petits vaisseaux au repos, dans des conditions standardisées.",
+          "fact_ids": [
+            "f26",
+            "f30"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "HEMI mesure notamment la pression des petits vaisseaux au repos, dans des conditions standardisées.",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "Non-invasive investigational device used to assess microcirculation through physiological signal acquisition and derivation of microvascular parameters, including small vessel pressure at baseline.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f30",
+              "quote": "Small vessel pressure derived from the HEMI non-invasive investigational device under standardized resting conditions at baseline. The primary analysis compares values across the five study groups.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "SPG-NINOX mesure le débit et le volume des petits vaisseaux, également dans des conditions standardisées.",
+          "fact_ids": [
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "SPG-NINOX mesure le débit et le volume des petits vaisseaux, également dans des conditions standardisées.",
+          "original": [
+            {
+              "fact_id": "f28",
+              "quote": "Non-invasive investigational device used to assess microcirculation through physiological signal acquisition and derivation of microvascular parameters, including small vessel flow and volume-related measures. Measurements are performed during a single study visit under standardized conditions.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Dans des sous-groupes définis à l'avance, des mesures supplémentaires peuvent être faites après une hyperémie post-ischémique ou pour tester la reproductibilité des mesures.",
+          "fact_ids": [
+            "f18",
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Dans des sous-groupes définis à l'avance, des mesures supplémentaires peuvent être faites après une hyperémie post-ischémique ou pour tester la reproductibilité des mesures.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "Additional predefined subgroups may undergo supplementary assessments (e.g., post-ischemic hyperemia or reproducibility testing).",
+              "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+            },
+            {
+              "fact_id": "f27",
+              "quote": "In predefined subgroups, additional measurements may be performed after post-ischemic hyperemia and for reproducibility assessment.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Pour les groupes avec maladie rénale chronique, une évaluation de la rigidité des artères est déjà prévue dans les soins courants.",
+          "fact_ids": [
+            "f42",
+            "f43"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pour les groupes avec maladie rénale chronique, une évaluation de la rigidité des artères est déjà prévue dans les soins courants.",
+          "original": [
+            {
+              "fact_id": "f42",
+              "quote": "* Moderate CKD (eGFR between 30 and 60 mL/min) (CKD-EPI)\n  * Patients scheduled for arterial stiffness assessment as part of routine care\n  * Stable cardiovascular treatment in the previous 1 month",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f43",
+              "quote": "* Severe CKD (GFR \\< 30 mL/min for ≥ 2 months)\n    * Patients scheduled for arterial stiffness assessment as part of routine care\n    * Stable cardiovascular treatment the previous 1 month",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "L'étude est ouverte, sans masquage.",
+          "fact_ids": [
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude est ouverte, sans masquage.",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "NONE",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f12",
+          "quote": "Participation is non-randomized, based on participants' pre-existing clinical condition, and study procedures are non-invasive with an expected visit duration of approximately 60 minutes.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "All groups undergo the same non-invasive study assessments with the investigational devices (HEMI and SPG-NINOX) during a single study visit, with comparisons performed across groups.",
+          "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "NON_RANDOMIZED",
+          "source_path": "protocolSection.designModule.designInfo.allocation"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "Additional predefined subgroups may undergo supplementary assessments (e.g., post-ischemic hyperemia or reproducibility testing).",
+          "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "In predefined subgroups, additional measurements may be performed after post-ischemic hyperemia and for reproducibility assessment.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f31",
+          "quote": "Baseline (single study visit, approximately 60 minutes)",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f26",
+          "quote": "Non-invasive investigational device used to assess microcirculation through physiological signal acquisition and derivation of microvascular parameters, including small vessel pressure at baseline.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "Small vessel pressure derived from the HEMI non-invasive investigational device under standardized resting conditions at baseline. The primary analysis compares values across the five study groups.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f28",
+          "quote": "Non-invasive investigational device used to assess microcirculation through physiological signal acquisition and derivation of microvascular parameters, including small vessel flow and volume-related measures. Measurements are performed during a single study visit under standardized conditions.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+        },
+        {
+          "fact_id": "f42",
+          "quote": "* Moderate CKD (eGFR between 30 and 60 mL/min) (CKD-EPI)\n  * Patients scheduled for arterial stiffness assessment as part of routine care\n  * Stable cardiovascular treatment in the previous 1 month",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f43",
+          "quote": "* Severe CKD (GFR \\< 30 mL/min for ≥ 2 months)\n    * Patients scheduled for arterial stiffness assessment as part of routine care\n    * Stable cardiovascular treatment the previous 1 month",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "NONE",
+          "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+        }
+      ]
+    },
+    {
+      "heading": "Pourquoi participer ?",
+      "simple": [
+        {
+          "text": "La recherche vise à mieux connaître les petits vaisseaux chez des personnes avec ou sans maladie rénale.",
+          "fact_ids": [
+            "f2",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La recherche vise à mieux connaître les petits vaisseaux chez des personnes avec ou sans maladie rénale.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "Investigating Vascular Properties of HEMI and SPG Signals in Individuals With or at Risk for Chronic Kidney Disease",
+              "source_path": "protocolSection.identificationModule.briefTitle"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "BASIC_SCIENCE",
+              "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+            }
+          ]
+        },
+        {
+          "text": "HEMI et SPG-NINOX sont des appareils encore en cours d'évaluation.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "HEMI et SPG-NINOX sont des appareils encore en cours d'évaluation.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "This prospective, single-center clinical investigation conducted in France will evaluate two non-invasive investigational devices (HEMI and SPG-NINOX) designed to assess microcirculation in adults.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "L'équipe veut savoir si ces appareils sont faciles à utiliser, bien acceptés et fiables d'une mesure à l'autre.",
+          "fact_ids": [
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'équipe veut savoir si ces appareils sont faciles à utiliser, bien acceptés et fiables d'une mesure à l'autre.",
+          "original": [
+            {
+              "fact_id": "f11",
+              "quote": "Secondary objectives include assessment of microvascular responses after post-ischemic hyperemia, evaluation of SPG-derived (Speckle plethysmography) small vessel flow and volume parameters, comparison with reference vascular measurements (including SphygmoCor and ultra-high frequency ultrasound), and evaluation of feasibility, acceptability, and measurement reproducibility.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Il s'agit d'une recherche de science fondamentale sur la microcirculation.",
+          "fact_ids": [
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il s'agit d'une recherche de science fondamentale sur la microcirculation.",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "BASIC_SCIENCE",
+              "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+            }
+          ]
+        },
+        {
+          "text": "Comparer la pression des petits vaisseaux entre les groupes doit aider à repérer des changements liés aux maladies cardiométaboliques et rénales.",
+          "fact_ids": [
+            "f10"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comparer la pression des petits vaisseaux entre les groupes doit aider à repérer des changements liés aux maladies cardiométaboliques et rénales.",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "The primary objective is to compare baseline small vessel pressure measured with the HEMI (Multi-spectral optical system for microcirculation hemodynamics) device across groups in order to identify microvascular alterations associated with cardiometabolic and renal disease.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "HEMI et SPG-NINOX sont des dispositifs expérimentaux, encore en cours d'évaluation.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "HEMI et SPG-NINOX sont des dispositifs expérimentaux, encore en cours d'évaluation.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "This prospective, single-center clinical investigation conducted in France will evaluate two non-invasive investigational devices (HEMI and SPG-NINOX) designed to assess microcirculation in adults.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "L'étude évalue aussi la faisabilité, l'acceptabilité et la reproductibilité des mesures, ainsi que leur comparaison avec des mesures de référence.",
+          "fact_ids": [
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude évalue aussi la faisabilité, l'acceptabilité et la reproductibilité des mesures, ainsi que leur comparaison avec des mesures de référence.",
+          "original": [
+            {
+              "fact_id": "f11",
+              "quote": "Secondary objectives include assessment of microvascular responses after post-ischemic hyperemia, evaluation of SPG-derived (Speckle plethysmography) small vessel flow and volume parameters, comparison with reference vascular measurements (including SphygmoCor and ultra-high frequency ultrasound), and evaluation of feasibility, acceptability, and measurement reproducibility.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f2",
+          "quote": "Investigating Vascular Properties of HEMI and SPG Signals in Individuals With or at Risk for Chronic Kidney Disease",
+          "source_path": "protocolSection.identificationModule.briefTitle"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "BASIC_SCIENCE",
+          "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+        },
+        {
+          "fact_id": "f7",
+          "quote": "This prospective, single-center clinical investigation conducted in France will evaluate two non-invasive investigational devices (HEMI and SPG-NINOX) designed to assess microcirculation in adults.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f11",
+          "quote": "Secondary objectives include assessment of microvascular responses after post-ischemic hyperemia, evaluation of SPG-derived (Speckle plethysmography) small vessel flow and volume parameters, comparison with reference vascular measurements (including SphygmoCor and ultra-high frequency ultrasound), and evaluation of feasibility, acceptability, and measurement reproducibility.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f10",
+          "quote": "The primary objective is to compare baseline small vessel pressure measured with the HEMI (Multi-spectral optical system for microcirculation hemodynamics) device across groups in order to identify microvascular alterations associated with cardiometabolic and renal disease.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        }
+      ]
+    },
+    {
+      "heading": "Que demander à votre médecin ?",
+      "simple": [
+        {
+          "text": "Dans quel groupe de l'étude ma situation de santé correspondrait-elle ?",
+          "fact_ids": [
+            "f8",
+            "f12"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Dans quel groupe de l'étude ma situation de santé correspondrait-elle ?",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "The study will include 165 participants divided into five groups (33 per group): healthy volunteers, patients with hypertension without chronic kidney disease (CKD), patients with type 2 diabetes without CKD, patients with moderate CKD, and patients with severe CKD.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f12",
+              "quote": "Participation is non-randomized, based on participants' pre-existing clinical condition, and study procedures are non-invasive with an expected visit duration of approximately 60 minutes.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Mon traitement pour le cœur ou la tension est-il stable depuis 1 mois ?",
+          "fact_ids": [
+            "f38",
+            "f40",
+            "f42",
+            "f43"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mon traitement pour le cœur ou la tension est-il stable depuis 1 mois ?",
+          "original": [
+            {
+              "fact_id": "f38",
+              "quote": "* Inclusion: Prior diagnosis of arterial hypertension\n  * Stable cardiovascular treatment in the previous 1 month",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f40",
+              "quote": "* Prior diagnosis of type 2 diabetes\n  * Stable cardiovascular treatment in the previous 1 month",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f42",
+              "quote": "* Moderate CKD (eGFR between 30 and 60 mL/min) (CKD-EPI)\n  * Patients scheduled for arterial stiffness assessment as part of routine care\n  * Stable cardiovascular treatment in the previous 1 month",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f43",
+              "quote": "* Severe CKD (GFR \\< 30 mL/min for ≥ 2 months)\n    * Patients scheduled for arterial stiffness assessment as part of routine care\n    * Stable cardiovascular treatment the previous 1 month",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Comment se passent les mesures avec HEMI et SPG-NINOX pendant la visite de 60 minutes ?",
+          "fact_ids": [
+            "f12",
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment se passent les mesures avec HEMI et SPG-NINOX pendant la visite de 60 minutes ?",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "Participation is non-randomized, based on participants' pre-existing clinical condition, and study procedures are non-invasive with an expected visit duration of approximately 60 minutes.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "All groups undergo the same non-invasive study assessments with the investigational devices (HEMI and SPG-NINOX) during a single study visit, with comparisons performed across groups.",
+              "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+            }
+          ]
+        },
+        {
+          "text": "Comment organiser les déplacements et les rendez-vous ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
+          "original": []
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Mon DFG et mon ACR correspondent-ils à l'un des groupes de l'étude ?",
+          "fact_ids": [
+            "f39",
+            "f41",
+            "f42",
+            "f43"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mon DFG et mon ACR correspondent-ils à l'un des groupes de l'étude ?",
+          "original": [
+            {
+              "fact_id": "f39",
+              "quote": "* CKD with GFR \\<60 mL/min\n    * ACR \\> 30 mg/mmol\n    * Type 2 diabetes",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f41",
+              "quote": "* CKD with GFR \\< 60 mL/min\n    * ACR \\> 30 mg/mmol Moderate CKD Group",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f42",
+              "quote": "* Moderate CKD (eGFR between 30 and 60 mL/min) (CKD-EPI)\n  * Patients scheduled for arterial stiffness assessment as part of routine care\n  * Stable cardiovascular treatment in the previous 1 month",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f43",
+              "quote": "* Severe CKD (GFR \\< 30 mL/min for ≥ 2 months)\n    * Patients scheduled for arterial stiffness assessment as part of routine care\n    * Stable cardiovascular treatment the previous 1 month",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Mon traitement cardiovasculaire est-il considéré comme stable depuis 1 mois ?",
+          "fact_ids": [
+            "f38",
+            "f40",
+            "f42",
+            "f43"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mon traitement cardiovasculaire est-il considéré comme stable depuis 1 mois ?",
+          "original": [
+            {
+              "fact_id": "f38",
+              "quote": "* Inclusion: Prior diagnosis of arterial hypertension\n  * Stable cardiovascular treatment in the previous 1 month",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f40",
+              "quote": "* Prior diagnosis of type 2 diabetes\n  * Stable cardiovascular treatment in the previous 1 month",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f42",
+              "quote": "* Moderate CKD (eGFR between 30 and 60 mL/min) (CKD-EPI)\n  * Patients scheduled for arterial stiffness assessment as part of routine care\n  * Stable cardiovascular treatment in the previous 1 month",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f43",
+              "quote": "* Severe CKD (GFR \\< 30 mL/min for ≥ 2 months)\n    * Patients scheduled for arterial stiffness assessment as part of routine care\n    * Stable cardiovascular treatment the previous 1 month",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Un trouble du rythme du cœur, comme une fibrillation atriale ou un bloc atrioventriculaire, concerne-t-il ma situation ?",
+          "fact_ids": [
+            "f37"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un trouble du rythme du cœur, comme une fibrillation atriale ou un bloc atrioventriculaire, concerne-t-il ma situation ?",
+          "original": [
+            {
+              "fact_id": "f37",
+              "quote": "* Cardiac arrhythmias: current atrial fibrillation or high-degree atrioventricular block",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Comment se déroule la visite unique d'environ 60 minutes au centre ?",
+          "fact_ids": [
+            "f12",
+            "f31"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment se déroule la visite unique d'environ 60 minutes au centre ?",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "Participation is non-randomized, based on participants' pre-existing clinical condition, and study procedures are non-invasive with an expected visit duration of approximately 60 minutes.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "Baseline (single study visit, approximately 60 minutes)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Comment sait-on si l'on fait partie d'un sous-groupe avec des mesures après hyperémie post-ischémique ou des mesures répétées ?",
+          "fact_ids": [
+            "f18",
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment sait-on si l'on fait partie d'un sous-groupe avec des mesures après hyperémie post-ischémique ou des mesures répétées ?",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "Additional predefined subgroups may undergo supplementary assessments (e.g., post-ischemic hyperemia or reproducibility testing).",
+              "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+            },
+            {
+              "fact_id": "f27",
+              "quote": "In predefined subgroups, additional measurements may be performed after post-ischemic hyperemia and for reproducibility assessment.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Qui contacter en cas de problème pendant l'étude ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Qui contacter en cas de problème pendant l'étude ?",
+          "original": []
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        },
+        {
+          "text": "Discutez de toute décision avec votre médecin.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Discutez de toute décision avec votre médecin.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f8",
+          "quote": "The study will include 165 participants divided into five groups (33 per group): healthy volunteers, patients with hypertension without chronic kidney disease (CKD), patients with type 2 diabetes without CKD, patients with moderate CKD, and patients with severe CKD.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f12",
+          "quote": "Participation is non-randomized, based on participants' pre-existing clinical condition, and study procedures are non-invasive with an expected visit duration of approximately 60 minutes.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f38",
+          "quote": "* Inclusion: Prior diagnosis of arterial hypertension\n  * Stable cardiovascular treatment in the previous 1 month",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f40",
+          "quote": "* Prior diagnosis of type 2 diabetes\n  * Stable cardiovascular treatment in the previous 1 month",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f42",
+          "quote": "* Moderate CKD (eGFR between 30 and 60 mL/min) (CKD-EPI)\n  * Patients scheduled for arterial stiffness assessment as part of routine care\n  * Stable cardiovascular treatment in the previous 1 month",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f43",
+          "quote": "* Severe CKD (GFR \\< 30 mL/min for ≥ 2 months)\n    * Patients scheduled for arterial stiffness assessment as part of routine care\n    * Stable cardiovascular treatment the previous 1 month",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "All groups undergo the same non-invasive study assessments with the investigational devices (HEMI and SPG-NINOX) during a single study visit, with comparisons performed across groups.",
+          "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+        },
+        {
+          "fact_id": "f39",
+          "quote": "* CKD with GFR \\<60 mL/min\n    * ACR \\> 30 mg/mmol\n    * Type 2 diabetes",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f41",
+          "quote": "* CKD with GFR \\< 60 mL/min\n    * ACR \\> 30 mg/mmol Moderate CKD Group",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f37",
+          "quote": "* Cardiac arrhythmias: current atrial fibrillation or high-degree atrioventricular block",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f31",
+          "quote": "Baseline (single study visit, approximately 60 minutes)",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "Additional predefined subgroups may undergo supplementary assessments (e.g., post-ischemic hyperemia or reproducibility testing).",
+          "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "In predefined subgroups, additional measurements may be performed after post-ischemic hyperemia and for reproducibility assessment.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        }
+      ]
+    },
+    {
+      "heading": "Où ?",
+      "simple": [
+        {
+          "text": "L'étude a lieu dans un seul centre, à Paris, en France.",
+          "fact_ids": [
+            "f7",
+            "f49",
+            "f50"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude a lieu dans un seul centre, à Paris, en France.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "This prospective, single-center clinical investigation conducted in France will evaluate two non-invasive investigational devices (HEMI and SPG-NINOX) designed to assess microcirculation in adults.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f49",
+              "quote": "INSERM U970, Equipe 7, 56 rue Leblanc",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            },
+            {
+              "fact_id": "f50",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+            }
+          ]
+        },
+        {
+          "text": "Le recrutement des participants est en cours.",
+          "fact_ids": [
+            "f3",
+            "f51"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le recrutement des participants est en cours.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            },
+            {
+              "fact_id": "f51",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
+            }
+          ]
+        },
+        {
+          "text": "Elle a commencé le 17 septembre 2026.",
+          "fact_ids": [
+            "f4"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle a commencé le 17 septembre 2026.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "2026-09-17",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "Les mesures principales doivent être terminées vers le 15 mars 2028.",
+          "fact_ids": [
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les mesures principales doivent être terminées vers le 15 mars 2028.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "2028-03-15",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "La fin de l'étude est prévue vers le 15 septembre 2028.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La fin de l'étude est prévue vers le 15 septembre 2028.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "2028-09-15",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude est menée dans un seul centre en France : INSERM U970, Équipe 7, à Paris.",
+          "fact_ids": [
+            "f7",
+            "f49",
+            "f50"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude est menée dans un seul centre en France : INSERM U970, Équipe 7, à Paris.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "This prospective, single-center clinical investigation conducted in France will evaluate two non-invasive investigational devices (HEMI and SPG-NINOX) designed to assess microcirculation in adults.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f49",
+              "quote": "INSERM U970, Equipe 7, 56 rue Leblanc",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            },
+            {
+              "fact_id": "f50",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+            }
+          ]
+        },
+        {
+          "text": "Le recrutement est en cours dans ce centre.",
+          "fact_ids": [
+            "f3",
+            "f51"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le recrutement est en cours dans ce centre.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            },
+            {
+              "fact_id": "f51",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
+            }
+          ]
+        },
+        {
+          "text": "L'étude a débuté le 17 septembre 2026.",
+          "fact_ids": [
+            "f4"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude a débuté le 17 septembre 2026.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "2026-09-17",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "La fin de la collecte pour l'objectif principal est estimée au 15 mars 2028, et la fin de l'étude au 15 septembre 2028.",
+          "fact_ids": [
+            "f5",
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La fin de la collecte pour l'objectif principal est estimée au 15 mars 2028, et la fin de l'étude au 15 septembre 2028.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "2028-03-15",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f6",
+              "quote": "2028-09-15",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "Le nombre de 165 participants est une estimation.",
+          "fact_ids": [
+            "f8",
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le nombre de 165 participants est une estimation.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "The study will include 165 participants divided into five groups (33 per group): healthy volunteers, patients with hypertension without chronic kidney disease (CKD), patients with type 2 diabetes without CKD, patients with moderate CKD, and patients with severe CKD.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f9",
+              "quote": "ESTIMATED",
+              "source_path": "protocolSection.designModule.enrollmentInfo.type"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f7",
+          "quote": "This prospective, single-center clinical investigation conducted in France will evaluate two non-invasive investigational devices (HEMI and SPG-NINOX) designed to assess microcirculation in adults.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f49",
+          "quote": "INSERM U970, Equipe 7, 56 rue Leblanc",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+        },
+        {
+          "fact_id": "f50",
+          "quote": "France",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+        },
+        {
+          "fact_id": "f3",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.statusModule.overallStatus"
+        },
+        {
+          "fact_id": "f51",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
+        },
+        {
+          "fact_id": "f4",
+          "quote": "2026-09-17",
+          "source_path": "protocolSection.statusModule.startDateStruct.date"
+        },
+        {
+          "fact_id": "f5",
+          "quote": "2028-03-15",
+          "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+        },
+        {
+          "fact_id": "f6",
+          "quote": "2028-09-15",
+          "source_path": "protocolSection.statusModule.completionDateStruct.date"
+        },
+        {
+          "fact_id": "f8",
+          "quote": "The study will include 165 participants divided into five groups (33 per group): healthy volunteers, patients with hypertension without chronic kidney disease (CKD), patients with type 2 diabetes without CKD, patients with moderate CKD, and patients with severe CKD.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f9",
+          "quote": "ESTIMATED",
+          "source_path": "protocolSection.designModule.enrollmentInfo.type"
+        }
+      ]
+    }
+  ],
+  "flagged_sentences": 0,
+  "scope": "Contrôle automatique des citations, références, nombres et conseils génériques. Il ne prouve pas l'exactitude du sens médical ni l'exhaustivité du résumé.",
+  "registry_id": "NCT07604922",
+  "registry_url": "https://clinicaltrials.gov/study/NCT07604922",
+  "official_title": "Investigating Vascular Properties of HEMI and SPG Signals in Individuals With or at Risk for Chronic Kidney Disease",
+  "content_hash": "sha256:8e03c0e88b657888b504e1fbce5c297c4f1c23e6afd8a26e91bbab7bca38e9de",
+  "version": "explanation-v3",
+  "label": "Résumé généré par IA — voir l'original",
+  "safety_notice": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude. Discutez de toute décision avec votre médecin.",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "identification",
+      "statement": "Acronyme de l'étude : STIMULUS-CKD",
+      "value": null,
+      "quote": "STIMULUS-CKD",
+      "source_path": "protocolSection.identificationModule.acronym"
+    },
+    {
+      "id": "f2",
+      "category": "purpose",
+      "statement": "Étude des propriétés vasculaires des signaux HEMI et SPG chez des personnes atteintes ou à risque de maladie rénale chronique",
+      "value": null,
+      "quote": "Investigating Vascular Properties of HEMI and SPG Signals in Individuals With or at Risk for Chronic Kidney Disease",
+      "source_path": "protocolSection.identificationModule.briefTitle"
+    },
+    {
+      "id": "f3",
+      "category": "recruitment_status",
+      "statement": "Statut global : recrutement en cours",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.statusModule.overallStatus"
+    },
+    {
+      "id": "f4",
+      "category": "dates",
+      "statement": "Date de début réelle : 2026-09-17",
+      "value": "2026-09-17",
+      "quote": "2026-09-17",
+      "source_path": "protocolSection.statusModule.startDateStruct.date"
+    },
+    {
+      "id": "f5",
+      "category": "dates",
+      "statement": "Date estimée de fin de l'objectif principal : 2028-03-15",
+      "value": "2028-03-15",
+      "quote": "2028-03-15",
+      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+    },
+    {
+      "id": "f6",
+      "category": "dates",
+      "statement": "Date estimée de fin de l'étude : 2028-09-15",
+      "value": "2028-09-15",
+      "quote": "2028-09-15",
+      "source_path": "protocolSection.statusModule.completionDateStruct.date"
+    },
+    {
+      "id": "f7",
+      "category": "design",
+      "statement": "Investigation clinique prospective monocentrique en France évaluant deux dispositifs non invasifs (HEMI et SPG-NINOX) pour la microcirculation chez l'adulte",
+      "value": null,
+      "quote": "This prospective, single-center clinical investigation conducted in France will evaluate two non-invasive investigational devices (HEMI and SPG-NINOX) designed to assess microcirculation in adults.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f8",
+      "category": "population",
+      "statement": "165 participants prévus répartis en cinq groupes de 33",
+      "value": "165 participants",
+      "quote": "The study will include 165 participants divided into five groups (33 per group): healthy volunteers, patients with hypertension without chronic kidney disease (CKD), patients with type 2 diabetes without CKD, patients with moderate CKD, and patients with severe CKD.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f9",
+      "category": "enrollment",
+      "statement": "Effectif estimé (non réel)",
+      "value": null,
+      "quote": "ESTIMATED",
+      "source_path": "protocolSection.designModule.enrollmentInfo.type"
+    },
+    {
+      "id": "f10",
+      "category": "purpose",
+      "statement": "Objectif principal : comparer la pression des petits vaisseaux mesurée par HEMI à l'inclusion entre les groupes",
+      "value": null,
+      "quote": "The primary objective is to compare baseline small vessel pressure measured with the HEMI (Multi-spectral optical system for microcirculation hemodynamics) device across groups in order to identify microvascular alterations associated with cardiometabolic and renal disease.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f11",
+      "category": "purpose",
+      "statement": "Objectifs secondaires : réponse après hyperémie post-ischémique, paramètres SPG de débit et volume, comparaison avec SphygmoCor et échographie ultra-haute fréquence, faisabilité, acceptabilité, reproductibilité",
+      "value": null,
+      "quote": "Secondary objectives include assessment of microvascular responses after post-ischemic hyperemia, evaluation of SPG-derived (Speckle plethysmography) small vessel flow and volume parameters, comparison with reference vascular measurements (including SphygmoCor and ultra-high frequency ultrasound), and evaluation of feasibility, acceptability, and measurement reproducibility.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f12",
+      "category": "visits_duration",
+      "statement": "Participation non randomisée selon l'état clinique préexistant ; procédures non invasives ; visite d'environ 60 minutes",
+      "value": "60 minutes",
+      "quote": "Participation is non-randomized, based on participants' pre-existing clinical condition, and study procedures are non-invasive with an expected visit duration of approximately 60 minutes.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f13",
+      "category": "design",
+      "statement": "Étude interventionnelle",
+      "value": null,
+      "quote": "INTERVENTIONAL",
+      "source_path": "protocolSection.designModule.studyType"
+    },
+    {
+      "id": "f14",
+      "category": "design",
+      "statement": "Phase : non applicable",
+      "value": null,
+      "quote": "NA",
+      "source_path": "protocolSection.designModule.phases[0]"
+    },
+    {
+      "id": "f15",
+      "category": "design",
+      "statement": "Allocation non randomisée",
+      "value": null,
+      "quote": "NON_RANDOMIZED",
+      "source_path": "protocolSection.designModule.designInfo.allocation"
+    },
+    {
+      "id": "f16",
+      "category": "design",
+      "statement": "Modèle en groupes parallèles",
+      "value": null,
+      "quote": "PARALLEL",
+      "source_path": "protocolSection.designModule.designInfo.interventionModel"
+    },
+    {
+      "id": "f17",
+      "category": "design",
+      "statement": "Tous les groupes subissent les mêmes évaluations non invasives lors d'une visite unique, avec comparaisons entre groupes",
+      "value": null,
+      "quote": "All groups undergo the same non-invasive study assessments with the investigational devices (HEMI and SPG-NINOX) during a single study visit, with comparisons performed across groups.",
+      "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+    },
+    {
+      "id": "f18",
+      "category": "design",
+      "statement": "Des sous-groupes prédéfinis peuvent avoir des évaluations supplémentaires (hyperémie post-ischémique ou reproductibilité)",
+      "value": null,
+      "quote": "Additional predefined subgroups may undergo supplementary assessments (e.g., post-ischemic hyperemia or reproducibility testing).",
+      "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+    },
+    {
+      "id": "f19",
+      "category": "design",
+      "statement": "Objectif principal : science fondamentale",
+      "value": null,
+      "quote": "BASIC_SCIENCE",
+      "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+    },
+    {
+      "id": "f20",
+      "category": "design",
+      "statement": "Pas de masquage (ouvert)",
+      "value": null,
+      "quote": "NONE",
+      "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+    },
+    {
+      "id": "f21",
+      "category": "arm",
+      "statement": "Bras volontaires sains : adultes sans HTA, diabète de type 2 ni MRC connus",
+      "value": null,
+      "quote": "Adults without known hypertension, type 2 diabetes, or chronic kidney disease, undergoing non-invasive microcirculation assessment with the investigational devices (HEMI and SPG-NINOX) during a single study visit.",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+    },
+    {
+      "id": "f22",
+      "category": "arm",
+      "statement": "Bras HTA sans MRC",
+      "value": null,
+      "quote": "Adults with hypertension and without chronic kidney disease, undergoing non-invasive microcirculation assessment with the investigational devices (HEMI and SPG-NINOX) during a single study visit.",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+    },
+    {
+      "id": "f23",
+      "category": "arm",
+      "statement": "Bras diabète de type 2 sans MRC",
+      "value": null,
+      "quote": "Adults with type 2 diabetes mellitus and without chronic kidney disease, undergoing non-invasive microcirculation assessment with the investigational devices (HEMI and SPG-NINOX) during a single study visit.",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[2].description"
+    },
+    {
+      "id": "f24",
+      "category": "arm",
+      "statement": "Bras MRC modérée",
+      "value": null,
+      "quote": "Adults with moderate chronic kidney disease, undergoing non-invasive microcirculation assessment with the investigational devices (HEMI and SPG-NINOX) during a single study visit.",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[3].description"
+    },
+    {
+      "id": "f25",
+      "category": "arm",
+      "statement": "Bras MRC sévère",
+      "value": null,
+      "quote": "Adults with severe chronic kidney disease, undergoing non-invasive microcirculation assessment with the investigational devices (HEMI and SPG-NINOX) during a single study visit.",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[4].description"
+    },
+    {
+      "id": "f26",
+      "category": "intervention",
+      "statement": "Dispositif HEMI : dispositif non invasif évaluant la microcirculation, dont la pression des petits vaisseaux à l'inclusion",
+      "value": null,
+      "quote": "Non-invasive investigational device used to assess microcirculation through physiological signal acquisition and derivation of microvascular parameters, including small vessel pressure at baseline.",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+    },
+    {
+      "id": "f27",
+      "category": "intervention",
+      "statement": "HEMI : mesures supplémentaires possibles après hyperémie post-ischémique et pour la reproductibilité dans des sous-groupes",
+      "value": null,
+      "quote": "In predefined subgroups, additional measurements may be performed after post-ischemic hyperemia and for reproducibility assessment.",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+    },
+    {
+      "id": "f28",
+      "category": "intervention",
+      "statement": "Dispositif SPG-NINOX : dispositif non invasif mesurant débit et volume des petits vaisseaux lors d'une visite unique",
+      "value": null,
+      "quote": "Non-invasive investigational device used to assess microcirculation through physiological signal acquisition and derivation of microvascular parameters, including small vessel flow and volume-related measures. Measurements are performed during a single study visit under standardized conditions.",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+    },
+    {
+      "id": "f29",
+      "category": "outcome",
+      "statement": "Critère principal : pression des petits vaisseaux dérivée de HEMI à l'inclusion",
+      "value": null,
+      "quote": "HEMI-derived small vessel pressure at baseline",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+    },
+    {
+      "id": "f30",
+      "category": "outcome",
+      "statement": "Analyse principale : comparaison entre les cinq groupes en conditions de repos standardisées",
+      "value": null,
+      "quote": "Small vessel pressure derived from the HEMI non-invasive investigational device under standardized resting conditions at baseline. The primary analysis compares values across the five study groups.",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+    },
+    {
+      "id": "f31",
+      "category": "outcome",
+      "statement": "Délai d'évaluation : inclusion, visite unique d'environ 60 minutes",
+      "value": "60 minutes",
+      "quote": "Baseline (single study visit, approximately 60 minutes)",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+    },
+    {
+      "id": "f32",
+      "category": "inclusion",
+      "statement": "Inclusion commune : adultes de plus de 18 ans des deux sexes, affiliés à la sécurité sociale, consentement écrit",
+      "value": "18 years",
+      "quote": "* Adults aged over 18 years, of both sexes\n  * Patients eligible for or affiliated with a social security scheme\n  * Patients who have provided written informed consent to participate in the study",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f33",
+      "category": "exclusion",
+      "statement": "Exclusion commune : incapacité à consentir, protection juridique, barrière linguistique ou refus",
+      "value": null,
+      "quote": "* Inability to give informed consent\n* Persons under legal protection (guardianship, trusteeship, or court protection)\n* Language barrier or psychological refusal to read the information",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f34",
+      "category": "exclusion",
+      "statement": "Exclusion : espérance de vie < 1 an",
+      "value": "1 year",
+      "quote": "* Medical conditions with a life expectancy \\< 1 year according to clinical judgment",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f35",
+      "category": "exclusion",
+      "statement": "Exclusion : restriction due à une autre étude en cours",
+      "value": null,
+      "quote": "* Ongoing participation restriction due to another clinical research study",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f36",
+      "category": "exclusion",
+      "statement": "Exclusion : femmes enceintes (modifications hémodynamiques)",
+      "value": null,
+      "quote": "* Pregnant women (due to physiological hemodynamic changes in blood pressure and arterial stiffness during pregnancy)",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f37",
+      "category": "exclusion",
+      "statement": "Exclusion : fibrillation atriale actuelle ou bloc atrioventriculaire de haut degré",
+      "value": null,
+      "quote": "* Cardiac arrhythmias: current atrial fibrillation or high-degree atrioventricular block",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f38",
+      "category": "inclusion",
+      "statement": "Groupe HTA : diagnostic préalable d'HTA et traitement cardiovasculaire stable depuis 1 mois",
+      "value": "1 month",
+      "quote": "* Inclusion: Prior diagnosis of arterial hypertension\n  * Stable cardiovascular treatment in the previous 1 month",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f39",
+      "category": "exclusion",
+      "statement": "Groupe HTA exclusion : MRC avec DFG < 60 mL/min, ACR > 30 mg/mmol, diabète de type 2",
+      "value": "60 mL/min",
+      "quote": "* CKD with GFR \\<60 mL/min\n    * ACR \\> 30 mg/mmol\n    * Type 2 diabetes",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f40",
+      "category": "inclusion",
+      "statement": "Groupe diabète de type 2 : diagnostic préalable et traitement cardiovasculaire stable depuis 1 mois",
+      "value": "1 month",
+      "quote": "* Prior diagnosis of type 2 diabetes\n  * Stable cardiovascular treatment in the previous 1 month",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f41",
+      "category": "exclusion",
+      "statement": "Groupe diabète exclusion : MRC avec DFG < 60 mL/min, ACR > 30 mg/mmol",
+      "value": "30 mg/mmol",
+      "quote": "* CKD with GFR \\< 60 mL/min\n    * ACR \\> 30 mg/mmol Moderate CKD Group",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f42",
+      "category": "inclusion",
+      "statement": "Groupe MRC modérée : DFGe entre 30 et 60 mL/min (CKD-EPI), évaluation de la rigidité artérielle prévue en soins courants, traitement stable",
+      "value": "30-60 mL/min",
+      "quote": "* Moderate CKD (eGFR between 30 and 60 mL/min) (CKD-EPI)\n  * Patients scheduled for arterial stiffness assessment as part of routine care\n  * Stable cardiovascular treatment in the previous 1 month",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f43",
+      "category": "inclusion",
+      "statement": "Groupe MRC sévère : DFG < 30 mL/min depuis ≥ 2 mois, évaluation de rigidité artérielle prévue, traitement stable",
+      "value": "30 mL/min",
+      "quote": "* Severe CKD (GFR \\< 30 mL/min for ≥ 2 months)\n    * Patients scheduled for arterial stiffness assessment as part of routine care\n    * Stable cardiovascular treatment the previous 1 month",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f45",
+      "category": "inclusion",
+      "statement": "Volontaires sains : aucune maladie chronique documentée",
+      "value": null,
+      "quote": "* Inclusion: No documented chronic disease",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f46",
+      "category": "exclusion",
+      "statement": "Volontaires sains exclusion : MRC (DFG < 60), HTA, diabète de type 2, traitement cardiovasculaire stable depuis 1 mois",
+      "value": "60 mL/min",
+      "quote": "* Moderate or severe CKD (GFR \\< 60 mL/min) (CKD-EPI)\n    * Hypertension\n    * Type 2 diabetes\n    * Stable cardiovascular treatment in the previous 1 month",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f47",
+      "category": "population",
+      "statement": "Âge minimum : 18 ans",
+      "value": "18 years",
+      "quote": "18 Years",
+      "source_path": "protocolSection.eligibilityModule.minimumAge"
+    },
+    {
+      "id": "f48",
+      "category": "population",
+      "statement": "Les deux sexes éligibles",
+      "value": null,
+      "quote": "ALL",
+      "source_path": "protocolSection.eligibilityModule.sex"
+    },
+    {
+      "id": "f49",
+      "category": "location",
+      "statement": "Site : INSERM U970, Équipe 7, Paris",
+      "value": null,
+      "quote": "INSERM U970, Equipe 7, 56 rue Leblanc",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+    },
+    {
+      "id": "f50",
+      "category": "location",
+      "statement": "Pays du site : France",
+      "value": null,
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+    },
+    {
+      "id": "f51",
+      "category": "location",
+      "statement": "Statut du site : recrutement en cours",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
+    }
+  ],
+  "rejected_facts": [
+    {
+      "fact": {
+        "id": "f44",
+        "category": "exclusion",
+        "statement": "Groupes MRC : pas de critères d'exclusion spécifiques au-delà des exclusions communes",
+        "value": null,
+        "quote": "* Exclusion: No specific exclusion criteria beyond common exclusions",
+        "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+      },
+      "reasons": [
+        "quote_not_in_source_field"
+      ]
+    }
+  ],
+  "readability": {
+    "original": {
+      "lang": "en",
+      "score": 0.0,
+      "raw_score": -24.6,
+      "level": "university_graduate",
+      "method": "flesch_reading_ease",
+      "approximate": true,
+      "words": 166
+    },
+    "simple": {
+      "lang": "fr",
+      "score": 58.36,
+      "raw_score": 58.36,
+      "level": "grade_10_12",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 449
+    },
+    "detailed": {
+      "lang": "fr",
+      "score": 41.24,
+      "raw_score": 41.24,
+      "level": "university",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 802
+    }
+  },
+  "verification": {
+    "simple": {
+      "fact_sentences_checked": 31,
+      "fact_sentences_validated": 31,
+      "fact_sentences_flagged": 0
+    },
+    "detailed": {
+      "fact_sentences_checked": 37,
+      "fact_sentences_validated": 37,
+      "fact_sentences_flagged": 0
+    },
+    "facts_extracted": 51,
+    "quotes_found_in_registry": 50
+  },
+  "sentence_lengths": {
+    "simple": {
+      "sentence_count": 34,
+      "mean_sentence_words": 13.21,
+      "max_sentence_words": 21,
+      "sentences_over_15_words": 12
+    },
+    "detailed": {
+      "sentence_count": 42,
+      "mean_sentence_words": 19.1,
+      "max_sentence_words": 52,
+      "sentences_over_15_words": 21
+    }
+  }
+}

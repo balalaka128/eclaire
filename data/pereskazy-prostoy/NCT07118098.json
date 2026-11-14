@@ -1,0 +1,2489 @@
+{
+  "title": {
+    "text": "Diabète de type 1 : une prise de sang pour les proches",
+    "fact_ids": [
+      "f2",
+      "f3",
+      "f15"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Diabète de type 1 : une prise de sang pour les proches",
+    "original": [
+      {
+        "fact_id": "f2",
+        "quote": "The purpose of INNODIA DETECT is to identify people who are at increased risk of developing T1D. Investigators are doing this by testing for markers in the blood (autoantibodies) that tell them an individuals risk of getting T1D in the future.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      },
+      {
+        "fact_id": "f3",
+        "quote": "The investigators are asking children and adults across Europe, aged between 1 and 45 years, who have either a family member (parent, child, full or half sibling) or close friend diagnosed with T1D before 45 years of age to provided a small blood sample so they can look at these T1D autoantibodies.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      },
+      {
+        "fact_id": "f15",
+        "quote": "Individual will have a blood sample taken and tested for the presence of T1D autoantibodies",
+        "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Une prise de sang recherche des auto-anticorps liés au DT1, une forme de diabète.",
+    "fact_ids": [
+      "f2",
+      "f15"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Une prise de sang recherche des auto-anticorps liés au DT1, une forme de diabète.",
+    "original": [
+      {
+        "fact_id": "f2",
+        "quote": "The purpose of INNODIA DETECT is to identify people who are at increased risk of developing T1D. Investigators are doing this by testing for markers in the blood (autoantibodies) that tell them an individuals risk of getting T1D in the future.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      },
+      {
+        "fact_id": "f15",
+        "quote": "Individual will have a blood sample taken and tested for the presence of T1D autoantibodies",
+        "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+      }
+    ]
+  },
+  "correction_attempted": true,
+  "corrected_sentences": 9,
+  "initially_flagged_sentences": 9,
+  "correction_error": null,
+  "status": "validated",
+  "sections": [
+    {
+      "heading": "Explique-moi ce projet",
+      "simple": [
+        {
+          "text": "INNODIA DETECT cherche les personnes plus à risque d'avoir un diabète DT1.",
+          "fact_ids": [
+            "f1",
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "INNODIA DETECT cherche les personnes plus à risque d'avoir un diabète DT1.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "INNODIA DETECT",
+              "source_path": "protocolSection.identificationModule.acronym"
+            },
+            {
+              "fact_id": "f2",
+              "quote": "The purpose of INNODIA DETECT is to identify people who are at increased risk of developing T1D. Investigators are doing this by testing for markers in the blood (autoantibodies) that tell them an individuals risk of getting T1D in the future.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Pour cela, une prise de sang permet de rechercher des auto-anticorps.",
+          "fact_ids": [
+            "f2",
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pour cela, une prise de sang permet de rechercher des auto-anticorps.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "The purpose of INNODIA DETECT is to identify people who are at increased risk of developing T1D. Investigators are doing this by testing for markers in the blood (autoantibodies) that tell them an individuals risk of getting T1D in the future.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "Individual will have a blood sample taken and tested for the presence of T1D autoantibodies",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Les auto-anticorps sont des substances du sang qui s'attaquent par erreur au propre corps de la personne.",
+          "fact_ids": [
+            "f2",
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les auto-anticorps sont des substances du sang qui s'attaquent par erreur au propre corps de la personne.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "The purpose of INNODIA DETECT is to identify people who are at increased risk of developing T1D. Investigators are doing this by testing for markers in the blood (autoantibodies) that tell them an individuals risk of getting T1D in the future.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "Individual will have a blood sample taken and tested for the presence of T1D autoantibodies",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Avec un parent, un enfant, un frère ou une sœur atteint, le risque sur la vie est 15 fois plus élevé.",
+          "fact_ids": [
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Avec un parent, un enfant, un frère ou une sœur atteint, le risque sur la vie est 15 fois plus élevé.",
+          "original": [
+            {
+              "fact_id": "f14",
+              "quote": "Individuals with a first-degree relative with T1D have a 15-fold higher relative lifetime risk of T1D compared to the general population.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Les chercheurs observent seulement, donc aucun traitement n'est testé.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les chercheurs observent seulement, donc aucun traitement n'est testé.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "OBSERVATIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "INNODIA DETECT est une étude qui vise à identifier les personnes à risque accru de développer un DT1, une forme de diabète.",
+          "fact_ids": [
+            "f1",
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "INNODIA DETECT est une étude qui vise à identifier les personnes à risque accru de développer un DT1, une forme de diabète.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "INNODIA DETECT",
+              "source_path": "protocolSection.identificationModule.acronym"
+            },
+            {
+              "fact_id": "f2",
+              "quote": "The purpose of INNODIA DETECT is to identify people who are at increased risk of developing T1D. Investigators are doing this by testing for markers in the blood (autoantibodies) that tell them an individuals risk of getting T1D in the future.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Pour cela, les chercheurs recherchent dans un échantillon de sang des marqueurs appelés auto-anticorps, qui renseignent sur le risque d'avoir un DT1 plus tard.",
+          "fact_ids": [
+            "f2",
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pour cela, les chercheurs recherchent dans un échantillon de sang des marqueurs appelés auto-anticorps, qui renseignent sur le risque d'avoir un DT1 plus tard.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "The purpose of INNODIA DETECT is to identify people who are at increased risk of developing T1D. Investigators are doing this by testing for markers in the blood (autoantibodies) that tell them an individuals risk of getting T1D in the future.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "Individual will have a blood sample taken and tested for the presence of T1D autoantibodies",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Le critère principal de l'étude est la présence d'auto-anticorps du DT1 dans le sang.",
+          "fact_ids": [
+            "f16"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le critère principal de l'étude est la présence d'auto-anticorps du DT1 dans le sang.",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "Presence of one or more T1D IAb",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            }
+          ]
+        },
+        {
+          "text": "Pour situer le contexte, les personnes dont un apparenté au premier degré a un DT1 ont un risque relatif sur la vie 15 fois plus élevé que la population générale.",
+          "fact_ids": [
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pour situer le contexte, les personnes dont un apparenté au premier degré a un DT1 ont un risque relatif sur la vie 15 fois plus élevé que la population générale.",
+          "original": [
+            {
+              "fact_id": "f14",
+              "quote": "Individuals with a first-degree relative with T1D have a 15-fold higher relative lifetime risk of T1D compared to the general population.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Il s'agit d'une étude observationnelle de cohorte prospective : elle suit un groupe de personnes dans le temps, sans tester de traitement.",
+          "fact_ids": [
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il s'agit d'une étude observationnelle de cohorte prospective : elle suit un groupe de personnes dans le temps, sans tester de traitement.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "OBSERVATIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            },
+            {
+              "fact_id": "f8",
+              "quote": "COHORT",
+              "source_path": "protocolSection.designModule.designInfo.observationalModel"
+            },
+            {
+              "fact_id": "f9",
+              "quote": "PROSPECTIVE",
+              "source_path": "protocolSection.designModule.designInfo.timePerspective"
+            }
+          ]
+        },
+        {
+          "text": "Les maladies étudiées sont le diabète de type 1 et le prédiabète.",
+          "fact_ids": [
+            "f11",
+            "f12"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les maladies étudiées sont le diabète de type 1 et le prédiabète.",
+          "original": [
+            {
+              "fact_id": "f11",
+              "quote": "Type 1 Diabetes (T1D)",
+              "source_path": "protocolSection.conditionsModule.conditions[0]"
+            },
+            {
+              "fact_id": "f12",
+              "quote": "Pre Diabetes",
+              "source_path": "protocolSection.conditionsModule.conditions[1]"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f1",
+          "quote": "INNODIA DETECT",
+          "source_path": "protocolSection.identificationModule.acronym"
+        },
+        {
+          "fact_id": "f2",
+          "quote": "The purpose of INNODIA DETECT is to identify people who are at increased risk of developing T1D. Investigators are doing this by testing for markers in the blood (autoantibodies) that tell them an individuals risk of getting T1D in the future.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "Individual will have a blood sample taken and tested for the presence of T1D autoantibodies",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+        },
+        {
+          "fact_id": "f14",
+          "quote": "Individuals with a first-degree relative with T1D have a 15-fold higher relative lifetime risk of T1D compared to the general population.",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+        },
+        {
+          "fact_id": "f7",
+          "quote": "OBSERVATIONAL",
+          "source_path": "protocolSection.designModule.studyType"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "Presence of one or more T1D IAb",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f8",
+          "quote": "COHORT",
+          "source_path": "protocolSection.designModule.designInfo.observationalModel"
+        },
+        {
+          "fact_id": "f9",
+          "quote": "PROSPECTIVE",
+          "source_path": "protocolSection.designModule.designInfo.timePerspective"
+        },
+        {
+          "fact_id": "f11",
+          "quote": "Type 1 Diabetes (T1D)",
+          "source_path": "protocolSection.conditionsModule.conditions[0]"
+        },
+        {
+          "fact_id": "f12",
+          "quote": "Pre Diabetes",
+          "source_path": "protocolSection.conditionsModule.conditions[1]"
+        }
+      ]
+    },
+    {
+      "heading": "Pour qui est-ce fait ?",
+      "simple": [
+        {
+          "text": "L'étude s'adresse aux enfants et aux adultes de 1 à 45 ans, en Europe, femmes comme hommes.",
+          "fact_ids": [
+            "f3",
+            "f20",
+            "f24"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude s'adresse aux enfants et aux adultes de 1 à 45 ans, en Europe, femmes comme hommes.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "The investigators are asking children and adults across Europe, aged between 1 and 45 years, who have either a family member (parent, child, full or half sibling) or close friend diagnosed with T1D before 45 years of age to provided a small blood sample so they can look at these T1D autoantibodies.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "2. Be aged between 1 and 45 years",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f24",
+              "quote": "ALL",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            }
+          ]
+        },
+        {
+          "text": "Un membre de la famille ou un ami proche doit avoir un diabète de type 1 découvert avant 45 ans.",
+          "fact_ids": [
+            "f3",
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un membre de la famille ou un ami proche doit avoir un diabète de type 1 découvert avant 45 ans.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "The investigators are asking children and adults across Europe, aged between 1 and 45 years, who have either a family member (parent, child, full or half sibling) or close friend diagnosed with T1D before 45 years of age to provided a small blood sample so they can look at these T1D autoantibodies.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f21",
+              "quote": "3. Have a family relative with T1D or close friend diagnosed with symptomatic T1D at age \\<45 years",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "La famille comprend ici les parents, les enfants, les frères et sœurs, et les demi-frères et demi-sœurs.",
+          "fact_ids": [
+            "f3"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La famille comprend ici les parents, les enfants, les frères et sœurs, et les demi-frères et demi-sœurs.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "The investigators are asking children and adults across Europe, aged between 1 and 45 years, who have either a family member (parent, child, full or half sibling) or close friend diagnosed with T1D before 45 years of age to provided a small blood sample so they can look at these T1D autoantibodies.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Les chercheurs s'intéressent particulièrement aux personnes ayant une maladie auto-immune, où le corps s'attaque lui-même.",
+          "fact_ids": [
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les chercheurs s'intéressent particulièrement aux personnes ayant une maladie auto-immune, où le corps s'attaque lui-même.",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "Family and friends of people living with type 1 Diabetes. People with autoimmune disorders are of particular interest",
+              "source_path": "protocolSection.eligibilityModule.studyPopulation"
+            }
+          ]
+        },
+        {
+          "text": "Ne peuvent pas participer les personnes avec un diabète de type 1 au stade 3, c'est-à-dire déjà déclaré, ou un autre diabète.",
+          "fact_ids": [
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ne peuvent pas participer les personnes avec un diabète de type 1 au stade 3, c'est-à-dire déjà déclaré, ou un autre diabète.",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "1. Previous diagnosis of stage 3 T1D or other forms of diabetes",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Un accord écrit, appelé consentement, est nécessaire pour participer.",
+          "fact_ids": [
+            "f19",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un accord écrit, appelé consentement, est nécessaire pour participer.",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "1. Have given written informed consent to participate",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "2. Unable/unwilling to consent to participation",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude s'adresse aux enfants et aux adultes en Europe, âgés de 1 à 45 ans, quel que soit leur sexe.",
+          "fact_ids": [
+            "f3",
+            "f20",
+            "f24"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude s'adresse aux enfants et aux adultes en Europe, âgés de 1 à 45 ans, quel que soit leur sexe.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "The investigators are asking children and adults across Europe, aged between 1 and 45 years, who have either a family member (parent, child, full or half sibling) or close friend diagnosed with T1D before 45 years of age to provided a small blood sample so they can look at these T1D autoantibodies.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "2. Be aged between 1 and 45 years",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f24",
+              "quote": "ALL",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            }
+          ]
+        },
+        {
+          "text": "Les participants doivent avoir un membre de la famille (parent, enfant, frère ou sœur, demi-frère ou demi-sœur) ou un ami proche chez qui un diabète de type 1 avec symptômes a été diagnostiqué avant 45 ans.",
+          "fact_ids": [
+            "f3",
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participants doivent avoir un membre de la famille (parent, enfant, frère ou sœur, demi-frère ou demi-sœur) ou un ami proche chez qui un diabète de type 1 avec symptômes a été diagnostiqué avant 45 ans.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "The investigators are asking children and adults across Europe, aged between 1 and 45 years, who have either a family member (parent, child, full or half sibling) or close friend diagnosed with T1D before 45 years of age to provided a small blood sample so they can look at these T1D autoantibodies.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f21",
+              "quote": "3. Have a family relative with T1D or close friend diagnosed with symptomatic T1D at age \\<45 years",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les personnes atteintes de maladies auto-immunes présentent un intérêt particulier pour les chercheurs.",
+          "fact_ids": [
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les personnes atteintes de maladies auto-immunes présentent un intérêt particulier pour les chercheurs.",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "Family and friends of people living with type 1 Diabetes. People with autoimmune disorders are of particular interest",
+              "source_path": "protocolSection.eligibilityModule.studyPopulation"
+            }
+          ]
+        },
+        {
+          "text": "Un consentement éclairé écrit est nécessaire, et les personnes qui ne peuvent pas ou ne veulent pas donner leur consentement ne peuvent pas participer.",
+          "fact_ids": [
+            "f19",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un consentement éclairé écrit est nécessaire, et les personnes qui ne peuvent pas ou ne veulent pas donner leur consentement ne peuvent pas participer.",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "1. Have given written informed consent to participate",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "2. Unable/unwilling to consent to participation",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les personnes ayant déjà reçu un diagnostic de diabète de type 1 au stade 3 ou d'une autre forme de diabète ne peuvent pas participer.",
+          "fact_ids": [
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les personnes ayant déjà reçu un diagnostic de diabète de type 1 au stade 3 ou d'une autre forme de diabète ne peuvent pas participer.",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "1. Previous diagnosis of stage 3 T1D or other forms of diabetes",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f3",
+          "quote": "The investigators are asking children and adults across Europe, aged between 1 and 45 years, who have either a family member (parent, child, full or half sibling) or close friend diagnosed with T1D before 45 years of age to provided a small blood sample so they can look at these T1D autoantibodies.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "2. Be aged between 1 and 45 years",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "ALL",
+          "source_path": "protocolSection.eligibilityModule.sex"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "3. Have a family relative with T1D or close friend diagnosed with symptomatic T1D at age \\<45 years",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "Family and friends of people living with type 1 Diabetes. People with autoimmune disorders are of particular interest",
+          "source_path": "protocolSection.eligibilityModule.studyPopulation"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "1. Previous diagnosis of stage 3 T1D or other forms of diabetes",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "1. Have given written informed consent to participate",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "2. Unable/unwilling to consent to participation",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        }
+      ]
+    },
+    {
+      "heading": "À quoi ressemblera ma participation ?",
+      "simple": [
+        {
+          "text": "Si vous participez, un petit échantillon de sang est prélevé puis analysé pour chercher des auto-anticorps.",
+          "fact_ids": [
+            "f3",
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Si vous participez, un petit échantillon de sang est prélevé puis analysé pour chercher des auto-anticorps.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "The investigators are asking children and adults across Europe, aged between 1 and 45 years, who have either a family member (parent, child, full or half sibling) or close friend diagnosed with T1D before 45 years of age to provided a small blood sample so they can look at these T1D autoantibodies.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "Individual will have a blood sample taken and tested for the presence of T1D autoantibodies",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Quand aucun auto-anticorps n'est trouvé, aucun autre test n'est nécessaire et la participation s'arrête.",
+          "fact_ids": [
+            "f4"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quand aucun auto-anticorps n'est trouvé, aucun autre test n'est nécessaire et la participation s'arrête.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "If a participant's autoantibody results are negative, this means they do not have autoantibodies and are at low risk of developing T1D. No further tests will be required, and they will exit the program.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Avec au moins 1 auto-anticorps trouvé, l'équipe vous invite à l'hôpital pour une prise de sang dans une veine.",
+          "fact_ids": [
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Avec au moins 1 auto-anticorps trouvé, l'équipe vous invite à l'hôpital pour une prise de sang dans une veine.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "If results indicate a participant has 1 or more positive T1D autoantibodies, a member of the clinical team will contact and invite them to the hospital for a venous blood sample to confirm the result. This confirmation test will be done as part of routine clinical care by the participants clinical team.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Le but de la seconde prise de sang est de confirmer le résultat, lors des soins habituels.",
+          "fact_ids": [
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le but de la seconde prise de sang est de confirmer le résultat, lors des soins habituels.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "If results indicate a participant has 1 or more positive T1D autoantibodies, a member of the clinical team will contact and invite them to the hospital for a venous blood sample to confirm the result. This confirmation test will be done as part of routine clinical care by the participants clinical team.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "INNODIA DETECT prend fin après la confirmation.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "INNODIA DETECT prend fin après la confirmation.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "INNODIA DETECT will end here and, if confirmed positive, the participant will be invited to attend further follow-up by entering in a separate protocol (named INNODIA MONITOR).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "En cas de résultat confirmé, une autre étude de suivi, appelée INNODIA MONITOR, vous sera proposée.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "En cas de résultat confirmé, une autre étude de suivi, appelée INNODIA MONITOR, vous sera proposée.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "INNODIA DETECT will end here and, if confirmed positive, the participant will be invited to attend further follow-up by entering in a separate protocol (named INNODIA MONITOR).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "La participation commence par un petit échantillon de sang, testé pour rechercher les auto-anticorps du diabète de type 1.",
+          "fact_ids": [
+            "f3",
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La participation commence par un petit échantillon de sang, testé pour rechercher les auto-anticorps du diabète de type 1.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "The investigators are asking children and adults across Europe, aged between 1 and 45 years, who have either a family member (parent, child, full or half sibling) or close friend diagnosed with T1D before 45 years of age to provided a small blood sample so they can look at these T1D autoantibodies.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "Individual will have a blood sample taken and tested for the presence of T1D autoantibodies",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Le sang est analysé pour rechercher les auto-anticorps anti-GAD, anti-IA-2, anti-insuline et anti-ZnT8.",
+          "fact_ids": [
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le sang est analysé pour rechercher les auto-anticorps anti-GAD, anti-IA-2, anti-insuline et anti-ZnT8.",
+          "original": [
+            {
+              "fact_id": "f17",
+              "quote": "Blood sample will be tested for anti-GAD, anti-IA-2, anti-insulin, and anti-ZnT8,",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Si le résultat est négatif, aucun autre test n'est nécessaire et la personne quitte le programme.",
+          "fact_ids": [
+            "f4"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Si le résultat est négatif, aucun autre test n'est nécessaire et la personne quitte le programme.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "If a participant's autoantibody results are negative, this means they do not have autoantibodies and are at low risk of developing T1D. No further tests will be required, and they will exit the program.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Si 1 ou plusieurs auto-anticorps sont positifs, un membre de l'équipe clinique contacte la personne et l'invite à l'hôpital pour une prise de sang dans une veine afin de confirmer le résultat.",
+          "fact_ids": [
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Si 1 ou plusieurs auto-anticorps sont positifs, un membre de l'équipe clinique contacte la personne et l'invite à l'hôpital pour une prise de sang dans une veine afin de confirmer le résultat.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "If results indicate a participant has 1 or more positive T1D autoantibodies, a member of the clinical team will contact and invite them to the hospital for a venous blood sample to confirm the result. This confirmation test will be done as part of routine clinical care by the participants clinical team.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Ce test de confirmation est réalisé par l'équipe clinique dans le cadre des soins courants.",
+          "fact_ids": [
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ce test de confirmation est réalisé par l'équipe clinique dans le cadre des soins courants.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "If results indicate a participant has 1 or more positive T1D autoantibodies, a member of the clinical team will contact and invite them to the hospital for a venous blood sample to confirm the result. This confirmation test will be done as part of routine clinical care by the participants clinical team.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "INNODIA DETECT prend fin à cette étape, et les personnes dont le résultat positif est confirmé sont invitées à un suivi dans un protocole séparé appelé INNODIA MONITOR.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "INNODIA DETECT prend fin à cette étape, et les personnes dont le résultat positif est confirmé sont invitées à un suivi dans un protocole séparé appelé INNODIA MONITOR.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "INNODIA DETECT will end here and, if confirmed positive, the participant will be invited to attend further follow-up by entering in a separate protocol (named INNODIA MONITOR).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f3",
+          "quote": "The investigators are asking children and adults across Europe, aged between 1 and 45 years, who have either a family member (parent, child, full or half sibling) or close friend diagnosed with T1D before 45 years of age to provided a small blood sample so they can look at these T1D autoantibodies.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "Individual will have a blood sample taken and tested for the presence of T1D autoantibodies",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+        },
+        {
+          "fact_id": "f4",
+          "quote": "If a participant's autoantibody results are negative, this means they do not have autoantibodies and are at low risk of developing T1D. No further tests will be required, and they will exit the program.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f5",
+          "quote": "If results indicate a participant has 1 or more positive T1D autoantibodies, a member of the clinical team will contact and invite them to the hospital for a venous blood sample to confirm the result. This confirmation test will be done as part of routine clinical care by the participants clinical team.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f6",
+          "quote": "INNODIA DETECT will end here and, if confirmed positive, the participant will be invited to attend further follow-up by entering in a separate protocol (named INNODIA MONITOR).",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "Blood sample will be tested for anti-GAD, anti-IA-2, anti-insulin, and anti-ZnT8,",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        }
+      ]
+    },
+    {
+      "heading": "Pourquoi participer ?",
+      "simple": [
+        {
+          "text": "Le test peut montrer des auto-anticorps liés au DT1, une forme de diabète.",
+          "fact_ids": [
+            "f2",
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le test peut montrer des auto-anticorps liés au DT1, une forme de diabète.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "The purpose of INNODIA DETECT is to identify people who are at increased risk of developing T1D. Investigators are doing this by testing for markers in the blood (autoantibodies) that tell them an individuals risk of getting T1D in the future.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "Individual will have a blood sample taken and tested for the presence of T1D autoantibodies",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Ces auto-anticorps donnent une indication sur le risque d'avoir ce diabète plus tard.",
+          "fact_ids": [
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ces auto-anticorps donnent une indication sur le risque d'avoir ce diabète plus tard.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "The purpose of INNODIA DETECT is to identify people who are at increased risk of developing T1D. Investigators are doing this by testing for markers in the blood (autoantibodies) that tell them an individuals risk of getting T1D in the future.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Après un résultat positif confirmé, un suivi est proposé dans l'étude INNODIA MONITOR.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Après un résultat positif confirmé, un suivi est proposé dans l'étude INNODIA MONITOR.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "INNODIA DETECT will end here and, if confirmed positive, the participant will be invited to attend further follow-up by entering in a separate protocol (named INNODIA MONITOR).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude vise à identifier les personnes à risque accru de DT1, une forme de diabète, grâce à une recherche d'auto-anticorps dans le sang.",
+          "fact_ids": [
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude vise à identifier les personnes à risque accru de DT1, une forme de diabète, grâce à une recherche d'auto-anticorps dans le sang.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "The purpose of INNODIA DETECT is to identify people who are at increased risk of developing T1D. Investigators are doing this by testing for markers in the blood (autoantibodies) that tell them an individuals risk of getting T1D in the future.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Un résultat négatif signifie qu'aucun autre test n'est requis dans le cadre du programme.",
+          "fact_ids": [
+            "f4"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un résultat négatif signifie qu'aucun autre test n'est requis dans le cadre du programme.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "If a participant's autoantibody results are negative, this means they do not have autoantibodies and are at low risk of developing T1D. No further tests will be required, and they will exit the program.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Un résultat positif est vérifié par une prise de sang à l'hôpital, réalisée dans le cadre des soins courants.",
+          "fact_ids": [
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un résultat positif est vérifié par une prise de sang à l'hôpital, réalisée dans le cadre des soins courants.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "If results indicate a participant has 1 or more positive T1D autoantibodies, a member of the clinical team will contact and invite them to the hospital for a venous blood sample to confirm the result. This confirmation test will be done as part of routine clinical care by the participants clinical team.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Les personnes dont le résultat positif est confirmé sont invitées à un suivi dans le protocole INNODIA MONITOR.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les personnes dont le résultat positif est confirmé sont invitées à un suivi dans le protocole INNODIA MONITOR.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "INNODIA DETECT will end here and, if confirmed positive, the participant will be invited to attend further follow-up by entering in a separate protocol (named INNODIA MONITOR).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Comme il s'agit d'une étude observationnelle, aucun traitement n'y est testé.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comme il s'agit d'une étude observationnelle, aucun traitement n'y est testé.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "OBSERVATIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f2",
+          "quote": "The purpose of INNODIA DETECT is to identify people who are at increased risk of developing T1D. Investigators are doing this by testing for markers in the blood (autoantibodies) that tell them an individuals risk of getting T1D in the future.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "Individual will have a blood sample taken and tested for the presence of T1D autoantibodies",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+        },
+        {
+          "fact_id": "f6",
+          "quote": "INNODIA DETECT will end here and, if confirmed positive, the participant will be invited to attend further follow-up by entering in a separate protocol (named INNODIA MONITOR).",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f4",
+          "quote": "If a participant's autoantibody results are negative, this means they do not have autoantibodies and are at low risk of developing T1D. No further tests will be required, and they will exit the program.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f5",
+          "quote": "If results indicate a participant has 1 or more positive T1D autoantibodies, a member of the clinical team will contact and invite them to the hospital for a venous blood sample to confirm the result. This confirmation test will be done as part of routine clinical care by the participants clinical team.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f7",
+          "quote": "OBSERVATIONAL",
+          "source_path": "protocolSection.designModule.studyType"
+        }
+      ]
+    },
+    {
+      "heading": "Que demander à votre médecin ?",
+      "simple": [
+        {
+          "text": "Le diabète de type 1 de mon proche, découvert avant 45 ans, correspond-il aux conditions de l'étude ?",
+          "fact_ids": [
+            "f3",
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le diabète de type 1 de mon proche, découvert avant 45 ans, correspond-il aux conditions de l'étude ?",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "The investigators are asking children and adults across Europe, aged between 1 and 45 years, who have either a family member (parent, child, full or half sibling) or close friend diagnosed with T1D before 45 years of age to provided a small blood sample so they can look at these T1D autoantibodies.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f21",
+              "quote": "3. Have a family relative with T1D or close friend diagnosed with symptomatic T1D at age \\<45 years",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Que signifierait la présence d'au moins 1 auto-anticorps dans mon sang ?",
+          "fact_ids": [
+            "f5",
+            "f16"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Que signifierait la présence d'au moins 1 auto-anticorps dans mon sang ?",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "If results indicate a participant has 1 or more positive T1D autoantibodies, a member of the clinical team will contact and invite them to the hospital for a venous blood sample to confirm the result. This confirmation test will be done as part of routine clinical care by the participants clinical team.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f16",
+              "quote": "Presence of one or more T1D IAb",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            }
+          ]
+        },
+        {
+          "text": "Où et quand aurait lieu la prise de sang de confirmation à l'hôpital ?",
+          "fact_ids": [
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Où et quand aurait lieu la prise de sang de confirmation à l'hôpital ?",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "If results indicate a participant has 1 or more positive T1D autoantibodies, a member of the clinical team will contact and invite them to the hospital for a venous blood sample to confirm the result. This confirmation test will be done as part of routine clinical care by the participants clinical team.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        },
+        {
+          "text": "Comment organiser les déplacements et les rendez-vous ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Mon proche, de la famille ou ami, a-t-il reçu un diagnostic de diabète de type 1 avec symptômes avant 45 ans, comme le demande l'étude ?",
+          "fact_ids": [
+            "f3",
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mon proche, de la famille ou ami, a-t-il reçu un diagnostic de diabète de type 1 avec symptômes avant 45 ans, comme le demande l'étude ?",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "The investigators are asking children and adults across Europe, aged between 1 and 45 years, who have either a family member (parent, child, full or half sibling) or close friend diagnosed with T1D before 45 years of age to provided a small blood sample so they can look at these T1D autoantibodies.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f21",
+              "quote": "3. Have a family relative with T1D or close friend diagnosed with symptomatic T1D at age \\<45 years",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Un diagnostic antérieur de diabète de type 1 au stade 3 ou d'une autre forme de diabète me concerne-t-il ?",
+          "fact_ids": [
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un diagnostic antérieur de diabète de type 1 au stade 3 ou d'une autre forme de diabète me concerne-t-il ?",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "1. Previous diagnosis of stage 3 T1D or other forms of diabetes",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Que signifie la présence d'un ou plusieurs auto-anticorps, comme anti-GAD, anti-IA-2, anti-insuline ou anti-ZnT8 ?",
+          "fact_ids": [
+            "f16",
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Que signifie la présence d'un ou plusieurs auto-anticorps, comme anti-GAD, anti-IA-2, anti-insuline ou anti-ZnT8 ?",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "Presence of one or more T1D IAb",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "Blood sample will be tested for anti-GAD, anti-IA-2, anti-insulin, and anti-ZnT8,",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Comment serai-je contacté si un auto-anticorps est trouvé, et où aurait lieu la prise de sang de confirmation ?",
+          "fact_ids": [
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment serai-je contacté si un auto-anticorps est trouvé, et où aurait lieu la prise de sang de confirmation ?",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "If results indicate a participant has 1 or more positive T1D autoantibodies, a member of the clinical team will contact and invite them to the hospital for a venous blood sample to confirm the result. This confirmation test will be done as part of routine clinical care by the participants clinical team.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "En quoi consisterait le suivi proposé dans INNODIA MONITOR si le résultat positif est confirmé ?",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "En quoi consisterait le suivi proposé dans INNODIA MONITOR si le résultat positif est confirmé ?",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "INNODIA DETECT will end here and, if confirmed positive, the participant will be invited to attend further follow-up by entering in a separate protocol (named INNODIA MONITOR).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        },
+        {
+          "text": "Qui contacter en cas de problème pendant l'étude ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Qui contacter en cas de problème pendant l'étude ?",
+          "original": []
+        },
+        {
+          "text": "Discutez de toute décision avec votre médecin.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Discutez de toute décision avec votre médecin.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f3",
+          "quote": "The investigators are asking children and adults across Europe, aged between 1 and 45 years, who have either a family member (parent, child, full or half sibling) or close friend diagnosed with T1D before 45 years of age to provided a small blood sample so they can look at these T1D autoantibodies.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "3. Have a family relative with T1D or close friend diagnosed with symptomatic T1D at age \\<45 years",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f5",
+          "quote": "If results indicate a participant has 1 or more positive T1D autoantibodies, a member of the clinical team will contact and invite them to the hospital for a venous blood sample to confirm the result. This confirmation test will be done as part of routine clinical care by the participants clinical team.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "Presence of one or more T1D IAb",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "1. Previous diagnosis of stage 3 T1D or other forms of diabetes",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "Blood sample will be tested for anti-GAD, anti-IA-2, anti-insulin, and anti-ZnT8,",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f6",
+          "quote": "INNODIA DETECT will end here and, if confirmed positive, the participant will be invited to attend further follow-up by entering in a separate protocol (named INNODIA MONITOR).",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        }
+      ]
+    },
+    {
+      "heading": "Où ?",
+      "simple": [
+        {
+          "text": "L'étude recrute actuellement des participants.",
+          "fact_ids": [
+            "f29"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude recrute actuellement des participants.",
+          "original": [
+            {
+              "fact_id": "f29",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            }
+          ]
+        },
+        {
+          "text": "En France, elle a lieu à Angers, Bobigny, Bondy, Corbeil-Essonnes, Lyon, Nice, Paris et Vandœuvre-lès-Nancy.",
+          "fact_ids": [
+            "f36",
+            "f37",
+            "f38",
+            "f39",
+            "f40",
+            "f41",
+            "f42",
+            "f43",
+            "f44",
+            "f45",
+            "f46",
+            "f47",
+            "f48",
+            "f49"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "En France, elle a lieu à Angers, Bobigny, Bondy, Corbeil-Essonnes, Lyon, Nice, Paris et Vandœuvre-lès-Nancy.",
+          "original": [
+            {
+              "fact_id": "f36",
+              "quote": "Angers University Hospital Center (CHU Angers)",
+              "source_path": "protocolSection.contactsLocationsModule.locations[3].facility"
+            },
+            {
+              "fact_id": "f37",
+              "quote": "Avicenne Hospital",
+              "source_path": "protocolSection.contactsLocationsModule.locations[4].facility"
+            },
+            {
+              "fact_id": "f38",
+              "quote": "Jean Verdier Hospital",
+              "source_path": "protocolSection.contactsLocationsModule.locations[5].facility"
+            },
+            {
+              "fact_id": "f39",
+              "quote": "Centre Hospitalier Sud Francilien (CHSF)",
+              "source_path": "protocolSection.contactsLocationsModule.locations[6].facility"
+            },
+            {
+              "fact_id": "f40",
+              "quote": "DIAB-eCARE Hospices Civils de Lyon",
+              "source_path": "protocolSection.contactsLocationsModule.locations[7].facility"
+            },
+            {
+              "fact_id": "f41",
+              "quote": "Centre Hospitalier Universitaire (CHU) de Nice",
+              "source_path": "protocolSection.contactsLocationsModule.locations[8].facility"
+            },
+            {
+              "fact_id": "f42",
+              "quote": "Nice-Lenval Pediatric Hospitals",
+              "source_path": "protocolSection.contactsLocationsModule.locations[9].facility"
+            },
+            {
+              "fact_id": "f43",
+              "quote": "Hospital Lariboisière APHP",
+              "source_path": "protocolSection.contactsLocationsModule.locations[10].facility"
+            },
+            {
+              "fact_id": "f44",
+              "quote": "Hôpital Pitié-Salpêtrière",
+              "source_path": "protocolSection.contactsLocationsModule.locations[11].facility"
+            },
+            {
+              "fact_id": "f45",
+              "quote": "Hôpital Européen Georges-Pompidou",
+              "source_path": "protocolSection.contactsLocationsModule.locations[12].facility"
+            },
+            {
+              "fact_id": "f46",
+              "quote": "Hôpital Necker-Enfants Malades",
+              "source_path": "protocolSection.contactsLocationsModule.locations[13].facility"
+            },
+            {
+              "fact_id": "f47",
+              "quote": "Robert Debre University Hospital",
+              "source_path": "protocolSection.contactsLocationsModule.locations[14].facility"
+            },
+            {
+              "fact_id": "f48",
+              "quote": "Institut National de la Santé et de la Recherche Médicale",
+              "source_path": "protocolSection.contactsLocationsModule.locations[15].facility"
+            },
+            {
+              "fact_id": "f49",
+              "quote": "CHRU de Nancy Hôpital de Brabois Enfant",
+              "source_path": "protocolSection.contactsLocationsModule.locations[16].facility"
+            }
+          ]
+        },
+        {
+          "text": "D'autres centres se trouvent en Autriche, Belgique, Tchéquie, Allemagne, Italie, Pologne et Slovénie.",
+          "fact_ids": [
+            "f33",
+            "f34",
+            "f35",
+            "f50",
+            "f51",
+            "f52",
+            "f54"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres centres se trouvent en Autriche, Belgique, Tchéquie, Allemagne, Italie, Pologne et Slovénie.",
+          "original": [
+            {
+              "fact_id": "f33",
+              "quote": "Medical University of Vienna",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "Katholieke Universiteit Leuven",
+              "source_path": "protocolSection.contactsLocationsModule.locations[1].facility"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "Motol University Hospital",
+              "source_path": "protocolSection.contactsLocationsModule.locations[2].facility"
+            },
+            {
+              "fact_id": "f50",
+              "quote": "Kompetenzzentrum Diabetes Karlsburg",
+              "source_path": "protocolSection.contactsLocationsModule.locations[17].facility"
+            },
+            {
+              "fact_id": "f51",
+              "quote": "San Raffaele Hospital",
+              "source_path": "protocolSection.contactsLocationsModule.locations[18].facility"
+            },
+            {
+              "fact_id": "f52",
+              "quote": "Medical University of Silesia",
+              "source_path": "protocolSection.contactsLocationsModule.locations[19].facility"
+            },
+            {
+              "fact_id": "f54",
+              "quote": "University Medical Center Ljubljana",
+              "source_path": "protocolSection.contactsLocationsModule.locations[20].facility"
+            }
+          ]
+        },
+        {
+          "text": "Le centre de Katowice, en Pologne, ne recrute pas encore.",
+          "fact_ids": [
+            "f52",
+            "f53"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le centre de Katowice, en Pologne, ne recrute pas encore.",
+          "original": [
+            {
+              "fact_id": "f52",
+              "quote": "Medical University of Silesia",
+              "source_path": "protocolSection.contactsLocationsModule.locations[19].facility"
+            },
+            {
+              "fact_id": "f53",
+              "quote": "NOT_YET_RECRUITING",
+              "source_path": "protocolSection.contactsLocationsModule.locations[19].status"
+            }
+          ]
+        },
+        {
+          "text": "Commencée le 25 juin 2025, l'étude devrait se terminer en décembre 2027, selon les prévisions.",
+          "fact_ids": [
+            "f30",
+            "f32"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Commencée le 25 juin 2025, l'étude devrait se terminer en décembre 2027, selon les prévisions.",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "2025-06-25",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            },
+            {
+              "fact_id": "f32",
+              "quote": "2027-12",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude est actuellement en recrutement ; elle a débuté le 25 juin 2025 et sa fin est estimée à décembre 2027.",
+          "fact_ids": [
+            "f29",
+            "f30",
+            "f31",
+            "f32"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude est actuellement en recrutement ; elle a débuté le 25 juin 2025 et sa fin est estimée à décembre 2027.",
+          "original": [
+            {
+              "fact_id": "f29",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            },
+            {
+              "fact_id": "f30",
+              "quote": "2025-06-25",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "2027-12",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f32",
+              "quote": "2027-12",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "En France, les centres sont le CHU Angers, l'Hôpital Avicenne à Bobigny, l'Hôpital Jean Verdier à Bondy, le CHSF à Corbeil-Essonnes, DIAB-eCARE Hospices Civils de Lyon, le CHU de Nice, les Hôpitaux pédiatriques Nice-Lenval et le CHRU de Nancy Hôpital de Brabois Enfant à Vandœuvre-lès-Nancy.",
+          "fact_ids": [
+            "f36",
+            "f37",
+            "f38",
+            "f39",
+            "f40",
+            "f41",
+            "f42",
+            "f49"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "En France, les centres sont le CHU Angers, l'Hôpital Avicenne à Bobigny, l'Hôpital Jean Verdier à Bondy, le CHSF à Corbeil-Essonnes, DIAB-eCARE Hospices Civils de Lyon, le CHU de Nice, les Hôpitaux pédiatriques Nice-Lenval et le CHRU de Nancy Hôpital de Brabois Enfant à Vandœuvre-lès-Nancy.",
+          "original": [
+            {
+              "fact_id": "f36",
+              "quote": "Angers University Hospital Center (CHU Angers)",
+              "source_path": "protocolSection.contactsLocationsModule.locations[3].facility"
+            },
+            {
+              "fact_id": "f37",
+              "quote": "Avicenne Hospital",
+              "source_path": "protocolSection.contactsLocationsModule.locations[4].facility"
+            },
+            {
+              "fact_id": "f38",
+              "quote": "Jean Verdier Hospital",
+              "source_path": "protocolSection.contactsLocationsModule.locations[5].facility"
+            },
+            {
+              "fact_id": "f39",
+              "quote": "Centre Hospitalier Sud Francilien (CHSF)",
+              "source_path": "protocolSection.contactsLocationsModule.locations[6].facility"
+            },
+            {
+              "fact_id": "f40",
+              "quote": "DIAB-eCARE Hospices Civils de Lyon",
+              "source_path": "protocolSection.contactsLocationsModule.locations[7].facility"
+            },
+            {
+              "fact_id": "f41",
+              "quote": "Centre Hospitalier Universitaire (CHU) de Nice",
+              "source_path": "protocolSection.contactsLocationsModule.locations[8].facility"
+            },
+            {
+              "fact_id": "f42",
+              "quote": "Nice-Lenval Pediatric Hospitals",
+              "source_path": "protocolSection.contactsLocationsModule.locations[9].facility"
+            },
+            {
+              "fact_id": "f49",
+              "quote": "CHRU de Nancy Hôpital de Brabois Enfant",
+              "source_path": "protocolSection.contactsLocationsModule.locations[16].facility"
+            }
+          ]
+        },
+        {
+          "text": "À Paris, l'étude a lieu à l'Hôpital Lariboisière APHP, à l'Hôpital Pitié-Salpêtrière, à l'Hôpital Européen Georges-Pompidou, à l'Hôpital Necker-Enfants Malades, à l'Hôpital universitaire Robert Debré et à l'INSERM.",
+          "fact_ids": [
+            "f43",
+            "f44",
+            "f45",
+            "f46",
+            "f47",
+            "f48"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "À Paris, l'étude a lieu à l'Hôpital Lariboisière APHP, à l'Hôpital Pitié-Salpêtrière, à l'Hôpital Européen Georges-Pompidou, à l'Hôpital Necker-Enfants Malades, à l'Hôpital universitaire Robert Debré et à l'INSERM.",
+          "original": [
+            {
+              "fact_id": "f43",
+              "quote": "Hospital Lariboisière APHP",
+              "source_path": "protocolSection.contactsLocationsModule.locations[10].facility"
+            },
+            {
+              "fact_id": "f44",
+              "quote": "Hôpital Pitié-Salpêtrière",
+              "source_path": "protocolSection.contactsLocationsModule.locations[11].facility"
+            },
+            {
+              "fact_id": "f45",
+              "quote": "Hôpital Européen Georges-Pompidou",
+              "source_path": "protocolSection.contactsLocationsModule.locations[12].facility"
+            },
+            {
+              "fact_id": "f46",
+              "quote": "Hôpital Necker-Enfants Malades",
+              "source_path": "protocolSection.contactsLocationsModule.locations[13].facility"
+            },
+            {
+              "fact_id": "f47",
+              "quote": "Robert Debre University Hospital",
+              "source_path": "protocolSection.contactsLocationsModule.locations[14].facility"
+            },
+            {
+              "fact_id": "f48",
+              "quote": "Institut National de la Santé et de la Recherche Médicale",
+              "source_path": "protocolSection.contactsLocationsModule.locations[15].facility"
+            }
+          ]
+        },
+        {
+          "text": "Ailleurs en Europe, les centres sont la Medical University of Vienna (Autriche), la Katholieke Universiteit Leuven (Belgique), le Motol University Hospital à Prague (Tchéquie), le Kompetenzzentrum Diabetes Karlsburg à Greifswald (Allemagne), le San Raffaele Hospital à Milan (Italie) et l'University Medical Center Ljubljana (Slovénie).",
+          "fact_ids": [
+            "f33",
+            "f34",
+            "f35",
+            "f50",
+            "f51",
+            "f54"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ailleurs en Europe, les centres sont la Medical University of Vienna (Autriche), la Katholieke Universiteit Leuven (Belgique), le Motol University Hospital à Prague (Tchéquie), le Kompetenzzentrum Diabetes Karlsburg à Greifswald (Allemagne), le San Raffaele Hospital à Milan (Italie) et l'University Medical Center Ljubljana (Slovénie).",
+          "original": [
+            {
+              "fact_id": "f33",
+              "quote": "Medical University of Vienna",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "Katholieke Universiteit Leuven",
+              "source_path": "protocolSection.contactsLocationsModule.locations[1].facility"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "Motol University Hospital",
+              "source_path": "protocolSection.contactsLocationsModule.locations[2].facility"
+            },
+            {
+              "fact_id": "f50",
+              "quote": "Kompetenzzentrum Diabetes Karlsburg",
+              "source_path": "protocolSection.contactsLocationsModule.locations[17].facility"
+            },
+            {
+              "fact_id": "f51",
+              "quote": "San Raffaele Hospital",
+              "source_path": "protocolSection.contactsLocationsModule.locations[18].facility"
+            },
+            {
+              "fact_id": "f54",
+              "quote": "University Medical Center Ljubljana",
+              "source_path": "protocolSection.contactsLocationsModule.locations[20].facility"
+            }
+          ]
+        },
+        {
+          "text": "Le centre de la Medical University of Silesia, à Katowice (Pologne), n'est pas encore en recrutement.",
+          "fact_ids": [
+            "f52",
+            "f53"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le centre de la Medical University of Silesia, à Katowice (Pologne), n'est pas encore en recrutement.",
+          "original": [
+            {
+              "fact_id": "f52",
+              "quote": "Medical University of Silesia",
+              "source_path": "protocolSection.contactsLocationsModule.locations[19].facility"
+            },
+            {
+              "fact_id": "f53",
+              "quote": "NOT_YET_RECRUITING",
+              "source_path": "protocolSection.contactsLocationsModule.locations[19].status"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f29",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.statusModule.overallStatus"
+        },
+        {
+          "fact_id": "f36",
+          "quote": "Angers University Hospital Center (CHU Angers)",
+          "source_path": "protocolSection.contactsLocationsModule.locations[3].facility"
+        },
+        {
+          "fact_id": "f37",
+          "quote": "Avicenne Hospital",
+          "source_path": "protocolSection.contactsLocationsModule.locations[4].facility"
+        },
+        {
+          "fact_id": "f38",
+          "quote": "Jean Verdier Hospital",
+          "source_path": "protocolSection.contactsLocationsModule.locations[5].facility"
+        },
+        {
+          "fact_id": "f39",
+          "quote": "Centre Hospitalier Sud Francilien (CHSF)",
+          "source_path": "protocolSection.contactsLocationsModule.locations[6].facility"
+        },
+        {
+          "fact_id": "f40",
+          "quote": "DIAB-eCARE Hospices Civils de Lyon",
+          "source_path": "protocolSection.contactsLocationsModule.locations[7].facility"
+        },
+        {
+          "fact_id": "f41",
+          "quote": "Centre Hospitalier Universitaire (CHU) de Nice",
+          "source_path": "protocolSection.contactsLocationsModule.locations[8].facility"
+        },
+        {
+          "fact_id": "f42",
+          "quote": "Nice-Lenval Pediatric Hospitals",
+          "source_path": "protocolSection.contactsLocationsModule.locations[9].facility"
+        },
+        {
+          "fact_id": "f43",
+          "quote": "Hospital Lariboisière APHP",
+          "source_path": "protocolSection.contactsLocationsModule.locations[10].facility"
+        },
+        {
+          "fact_id": "f44",
+          "quote": "Hôpital Pitié-Salpêtrière",
+          "source_path": "protocolSection.contactsLocationsModule.locations[11].facility"
+        },
+        {
+          "fact_id": "f45",
+          "quote": "Hôpital Européen Georges-Pompidou",
+          "source_path": "protocolSection.contactsLocationsModule.locations[12].facility"
+        },
+        {
+          "fact_id": "f46",
+          "quote": "Hôpital Necker-Enfants Malades",
+          "source_path": "protocolSection.contactsLocationsModule.locations[13].facility"
+        },
+        {
+          "fact_id": "f47",
+          "quote": "Robert Debre University Hospital",
+          "source_path": "protocolSection.contactsLocationsModule.locations[14].facility"
+        },
+        {
+          "fact_id": "f48",
+          "quote": "Institut National de la Santé et de la Recherche Médicale",
+          "source_path": "protocolSection.contactsLocationsModule.locations[15].facility"
+        },
+        {
+          "fact_id": "f49",
+          "quote": "CHRU de Nancy Hôpital de Brabois Enfant",
+          "source_path": "protocolSection.contactsLocationsModule.locations[16].facility"
+        },
+        {
+          "fact_id": "f33",
+          "quote": "Medical University of Vienna",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+        },
+        {
+          "fact_id": "f34",
+          "quote": "Katholieke Universiteit Leuven",
+          "source_path": "protocolSection.contactsLocationsModule.locations[1].facility"
+        },
+        {
+          "fact_id": "f35",
+          "quote": "Motol University Hospital",
+          "source_path": "protocolSection.contactsLocationsModule.locations[2].facility"
+        },
+        {
+          "fact_id": "f50",
+          "quote": "Kompetenzzentrum Diabetes Karlsburg",
+          "source_path": "protocolSection.contactsLocationsModule.locations[17].facility"
+        },
+        {
+          "fact_id": "f51",
+          "quote": "San Raffaele Hospital",
+          "source_path": "protocolSection.contactsLocationsModule.locations[18].facility"
+        },
+        {
+          "fact_id": "f52",
+          "quote": "Medical University of Silesia",
+          "source_path": "protocolSection.contactsLocationsModule.locations[19].facility"
+        },
+        {
+          "fact_id": "f54",
+          "quote": "University Medical Center Ljubljana",
+          "source_path": "protocolSection.contactsLocationsModule.locations[20].facility"
+        },
+        {
+          "fact_id": "f53",
+          "quote": "NOT_YET_RECRUITING",
+          "source_path": "protocolSection.contactsLocationsModule.locations[19].status"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "2025-06-25",
+          "source_path": "protocolSection.statusModule.startDateStruct.date"
+        },
+        {
+          "fact_id": "f32",
+          "quote": "2027-12",
+          "source_path": "protocolSection.statusModule.completionDateStruct.date"
+        },
+        {
+          "fact_id": "f31",
+          "quote": "2027-12",
+          "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+        }
+      ]
+    }
+  ],
+  "flagged_sentences": 0,
+  "scope": "Contrôle automatique des citations, références, nombres et conseils génériques. Il ne prouve pas l'exactitude du sens médical ni l'exhaustivité du résumé.",
+  "registry_id": "NCT07118098",
+  "registry_url": "https://clinicaltrials.gov/study/NCT07118098",
+  "official_title": "INNODIA Family & Friends Early-Stage T1D Detection Protocol",
+  "content_hash": "sha256:bdbd3d63798cc0a29f7385b564b91445e10f14e2e215a5f16a31d884513292ab",
+  "version": "explanation-v3",
+  "label": "Résumé généré par IA — voir l'original",
+  "safety_notice": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude. Discutez de toute décision avec votre médecin.",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "identification",
+      "statement": "Acronyme de l'étude : INNODIA DETECT",
+      "value": null,
+      "quote": "INNODIA DETECT",
+      "source_path": "protocolSection.identificationModule.acronym"
+    },
+    {
+      "id": "f2",
+      "category": "purpose",
+      "statement": "L'objectif est d'identifier les personnes à risque accru de développer un DT1 en recherchant des auto-anticorps dans le sang.",
+      "value": null,
+      "quote": "The purpose of INNODIA DETECT is to identify people who are at increased risk of developing T1D. Investigators are doing this by testing for markers in the blood (autoantibodies) that tell them an individuals risk of getting T1D in the future.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f3",
+      "category": "population",
+      "statement": "Enfants et adultes en Europe âgés de 1 à 45 ans ayant un membre de la famille ou un ami proche diagnostiqué avec un DT1 avant 45 ans; un petit échantillon de sang est demandé.",
+      "value": null,
+      "quote": "The investigators are asking children and adults across Europe, aged between 1 and 45 years, who have either a family member (parent, child, full or half sibling) or close friend diagnosed with T1D before 45 years of age to provided a small blood sample so they can look at these T1D autoantibodies.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f4",
+      "category": "procedures",
+      "statement": "Si les auto-anticorps sont négatifs, aucun autre test n'est requis et le participant sort du programme.",
+      "value": null,
+      "quote": "If a participant's autoantibody results are negative, this means they do not have autoantibodies and are at low risk of developing T1D. No further tests will be required, and they will exit the program.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f5",
+      "category": "procedures",
+      "statement": "Si ≥1 auto-anticorps positif, invitation à l'hôpital pour un prélèvement veineux de confirmation dans le cadre des soins courants.",
+      "value": null,
+      "quote": "If results indicate a participant has 1 or more positive T1D autoantibodies, a member of the clinical team will contact and invite them to the hospital for a venous blood sample to confirm the result. This confirmation test will be done as part of routine clinical care by the participants clinical team.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f6",
+      "category": "procedures",
+      "statement": "INNODIA DETECT se termine après confirmation; les positifs confirmés sont invités dans un protocole séparé (INNODIA MONITOR).",
+      "value": null,
+      "quote": "INNODIA DETECT will end here and, if confirmed positive, the participant will be invited to attend further follow-up by entering in a separate protocol (named INNODIA MONITOR).",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f7",
+      "category": "design",
+      "statement": "Type d'étude : observationnelle",
+      "value": null,
+      "quote": "OBSERVATIONAL",
+      "source_path": "protocolSection.designModule.studyType"
+    },
+    {
+      "id": "f8",
+      "category": "design",
+      "statement": "Modèle observationnel : cohorte",
+      "value": null,
+      "quote": "COHORT",
+      "source_path": "protocolSection.designModule.designInfo.observationalModel"
+    },
+    {
+      "id": "f9",
+      "category": "design",
+      "statement": "Perspective temporelle : prospective",
+      "value": null,
+      "quote": "PROSPECTIVE",
+      "source_path": "protocolSection.designModule.designInfo.timePerspective"
+    },
+    {
+      "id": "f10",
+      "category": "design",
+      "statement": "Échantillonnage non probabiliste",
+      "value": null,
+      "quote": "NON_PROBABILITY_SAMPLE",
+      "source_path": "protocolSection.eligibilityModule.samplingMethod"
+    },
+    {
+      "id": "f11",
+      "category": "conditions",
+      "statement": "Pathologie étudiée : diabète de type 1",
+      "value": null,
+      "quote": "Type 1 Diabetes (T1D)",
+      "source_path": "protocolSection.conditionsModule.conditions[0]"
+    },
+    {
+      "id": "f12",
+      "category": "conditions",
+      "statement": "Pathologie étudiée : prédiabète",
+      "value": null,
+      "quote": "Pre Diabetes",
+      "source_path": "protocolSection.conditionsModule.conditions[1]"
+    },
+    {
+      "id": "f13",
+      "category": "arm",
+      "statement": "Groupe : famille et amis de personnes atteintes de DT1",
+      "value": null,
+      "quote": "Family and friends of people with Type 1 diabetes",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+    },
+    {
+      "id": "f14",
+      "category": "background",
+      "statement": "Les apparentés au premier degré ont un risque relatif de DT1 sur la vie 15 fois plus élevé que la population générale (contexte, non résultat).",
+      "value": "15-fold",
+      "quote": "Individuals with a first-degree relative with T1D have a 15-fold higher relative lifetime risk of T1D compared to the general population.",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+    },
+    {
+      "id": "f15",
+      "category": "intervention",
+      "statement": "Les individus auront un prélèvement sanguin testé pour la présence d'auto-anticorps du DT1.",
+      "value": null,
+      "quote": "Individual will have a blood sample taken and tested for the presence of T1D autoantibodies",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+    },
+    {
+      "id": "f16",
+      "category": "primary_outcome",
+      "statement": "Critère principal : présence d'un ou plusieurs auto-anticorps du DT1",
+      "value": null,
+      "quote": "Presence of one or more T1D IAb",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+    },
+    {
+      "id": "f17",
+      "category": "primary_outcome",
+      "statement": "Auto-anticorps testés : anti-GAD, anti-IA-2, anti-insuline et anti-ZnT8",
+      "value": null,
+      "quote": "Blood sample will be tested for anti-GAD, anti-IA-2, anti-insulin, and anti-ZnT8,",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+    },
+    {
+      "id": "f19",
+      "category": "inclusion",
+      "statement": "Inclusion : consentement éclairé écrit",
+      "value": null,
+      "quote": "1. Have given written informed consent to participate",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f20",
+      "category": "inclusion",
+      "statement": "Inclusion : âge entre 1 et 45 ans",
+      "value": null,
+      "quote": "2. Be aged between 1 and 45 years",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f21",
+      "category": "inclusion",
+      "statement": "Inclusion : parent ou ami proche diagnostiqué avec un DT1 symptomatique avant 45 ans",
+      "value": null,
+      "quote": "3. Have a family relative with T1D or close friend diagnosed with symptomatic T1D at age \\<45 years",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f22",
+      "category": "exclusion",
+      "statement": "Exclusion : diagnostic antérieur de DT1 stade 3 ou autre forme de diabète",
+      "value": null,
+      "quote": "1. Previous diagnosis of stage 3 T1D or other forms of diabetes",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f23",
+      "category": "exclusion",
+      "statement": "Exclusion : incapacité ou refus de consentir",
+      "value": null,
+      "quote": "2. Unable/unwilling to consent to participation",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f24",
+      "category": "population",
+      "statement": "Sexe : tous",
+      "value": null,
+      "quote": "ALL",
+      "source_path": "protocolSection.eligibilityModule.sex"
+    },
+    {
+      "id": "f25",
+      "category": "population",
+      "statement": "Âge minimum : 1 an",
+      "value": "1 year",
+      "quote": "1 Year",
+      "source_path": "protocolSection.eligibilityModule.minimumAge"
+    },
+    {
+      "id": "f26",
+      "category": "population",
+      "statement": "Âge maximum : 45 ans",
+      "value": "45 years",
+      "quote": "45 Years",
+      "source_path": "protocolSection.eligibilityModule.maximumAge"
+    },
+    {
+      "id": "f27",
+      "category": "population",
+      "statement": "Population : famille et amis de personnes avec DT1; les personnes atteintes de maladies auto-immunes présentent un intérêt particulier.",
+      "value": null,
+      "quote": "Family and friends of people living with type 1 Diabetes. People with autoimmune disorders are of particular interest",
+      "source_path": "protocolSection.eligibilityModule.studyPopulation"
+    },
+    {
+      "id": "f28",
+      "category": "enrollment",
+      "statement": "Effectif : type estimé (nombre non fourni)",
+      "value": null,
+      "quote": "ESTIMATED",
+      "source_path": "protocolSection.designModule.enrollmentInfo.type"
+    },
+    {
+      "id": "f29",
+      "category": "status",
+      "statement": "Statut global : en recrutement",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.statusModule.overallStatus"
+    },
+    {
+      "id": "f30",
+      "category": "dates",
+      "statement": "Date de début réelle : 2025-06-25",
+      "value": "2025-06-25",
+      "quote": "2025-06-25",
+      "source_path": "protocolSection.statusModule.startDateStruct.date"
+    },
+    {
+      "id": "f31",
+      "category": "dates",
+      "statement": "Date d'achèvement principal estimée : 2027-12",
+      "value": "2027-12",
+      "quote": "2027-12",
+      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+    },
+    {
+      "id": "f32",
+      "category": "dates",
+      "statement": "Date d'achèvement de l'étude estimée : 2027-12",
+      "value": "2027-12",
+      "quote": "2027-12",
+      "source_path": "protocolSection.statusModule.completionDateStruct.date"
+    },
+    {
+      "id": "f33",
+      "category": "location",
+      "statement": "Site : Medical University of Vienna (Autriche)",
+      "value": null,
+      "quote": "Medical University of Vienna",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+    },
+    {
+      "id": "f34",
+      "category": "location",
+      "statement": "Site : Katholieke Universiteit Leuven (Belgique)",
+      "value": null,
+      "quote": "Katholieke Universiteit Leuven",
+      "source_path": "protocolSection.contactsLocationsModule.locations[1].facility"
+    },
+    {
+      "id": "f35",
+      "category": "location",
+      "statement": "Site : Motol University Hospital, Prague (Tchéquie)",
+      "value": null,
+      "quote": "Motol University Hospital",
+      "source_path": "protocolSection.contactsLocationsModule.locations[2].facility"
+    },
+    {
+      "id": "f36",
+      "category": "location",
+      "statement": "Site : CHU Angers (France)",
+      "value": null,
+      "quote": "Angers University Hospital Center (CHU Angers)",
+      "source_path": "protocolSection.contactsLocationsModule.locations[3].facility"
+    },
+    {
+      "id": "f37",
+      "category": "location",
+      "statement": "Site : Hôpital Avicenne, Bobigny (France)",
+      "value": null,
+      "quote": "Avicenne Hospital",
+      "source_path": "protocolSection.contactsLocationsModule.locations[4].facility"
+    },
+    {
+      "id": "f38",
+      "category": "location",
+      "statement": "Site : Hôpital Jean Verdier, Bondy (France)",
+      "value": null,
+      "quote": "Jean Verdier Hospital",
+      "source_path": "protocolSection.contactsLocationsModule.locations[5].facility"
+    },
+    {
+      "id": "f39",
+      "category": "location",
+      "statement": "Site : CHSF, Corbeil-Essonnes (France)",
+      "value": null,
+      "quote": "Centre Hospitalier Sud Francilien (CHSF)",
+      "source_path": "protocolSection.contactsLocationsModule.locations[6].facility"
+    },
+    {
+      "id": "f40",
+      "category": "location",
+      "statement": "Site : DIAB-eCARE Hospices Civils de Lyon (France)",
+      "value": null,
+      "quote": "DIAB-eCARE Hospices Civils de Lyon",
+      "source_path": "protocolSection.contactsLocationsModule.locations[7].facility"
+    },
+    {
+      "id": "f41",
+      "category": "location",
+      "statement": "Site : CHU de Nice (France)",
+      "value": null,
+      "quote": "Centre Hospitalier Universitaire (CHU) de Nice",
+      "source_path": "protocolSection.contactsLocationsModule.locations[8].facility"
+    },
+    {
+      "id": "f42",
+      "category": "location",
+      "statement": "Site : Hôpitaux pédiatriques Nice-Lenval (France)",
+      "value": null,
+      "quote": "Nice-Lenval Pediatric Hospitals",
+      "source_path": "protocolSection.contactsLocationsModule.locations[9].facility"
+    },
+    {
+      "id": "f43",
+      "category": "location",
+      "statement": "Site : Hôpital Lariboisière APHP, Paris",
+      "value": null,
+      "quote": "Hospital Lariboisière APHP",
+      "source_path": "protocolSection.contactsLocationsModule.locations[10].facility"
+    },
+    {
+      "id": "f44",
+      "category": "location",
+      "statement": "Site : Hôpital Pitié-Salpêtrière, Paris",
+      "value": null,
+      "quote": "Hôpital Pitié-Salpêtrière",
+      "source_path": "protocolSection.contactsLocationsModule.locations[11].facility"
+    },
+    {
+      "id": "f45",
+      "category": "location",
+      "statement": "Site : Hôpital Européen Georges-Pompidou, Paris",
+      "value": null,
+      "quote": "Hôpital Européen Georges-Pompidou",
+      "source_path": "protocolSection.contactsLocationsModule.locations[12].facility"
+    },
+    {
+      "id": "f46",
+      "category": "location",
+      "statement": "Site : Hôpital Necker-Enfants Malades, Paris",
+      "value": null,
+      "quote": "Hôpital Necker-Enfants Malades",
+      "source_path": "protocolSection.contactsLocationsModule.locations[13].facility"
+    },
+    {
+      "id": "f47",
+      "category": "location",
+      "statement": "Site : Hôpital universitaire Robert Debré, Paris",
+      "value": null,
+      "quote": "Robert Debre University Hospital",
+      "source_path": "protocolSection.contactsLocationsModule.locations[14].facility"
+    },
+    {
+      "id": "f48",
+      "category": "location",
+      "statement": "Site : INSERM, Paris",
+      "value": null,
+      "quote": "Institut National de la Santé et de la Recherche Médicale",
+      "source_path": "protocolSection.contactsLocationsModule.locations[15].facility"
+    },
+    {
+      "id": "f49",
+      "category": "location",
+      "statement": "Site : CHRU de Nancy Hôpital de Brabois Enfant, Vandœuvre-lès-Nancy",
+      "value": null,
+      "quote": "CHRU de Nancy Hôpital de Brabois Enfant",
+      "source_path": "protocolSection.contactsLocationsModule.locations[16].facility"
+    },
+    {
+      "id": "f50",
+      "category": "location",
+      "statement": "Site : Kompetenzzentrum Diabetes Karlsburg, Greifswald (Allemagne)",
+      "value": null,
+      "quote": "Kompetenzzentrum Diabetes Karlsburg",
+      "source_path": "protocolSection.contactsLocationsModule.locations[17].facility"
+    },
+    {
+      "id": "f51",
+      "category": "location",
+      "statement": "Site : San Raffaele Hospital, Milan (Italie)",
+      "value": null,
+      "quote": "San Raffaele Hospital",
+      "source_path": "protocolSection.contactsLocationsModule.locations[18].facility"
+    },
+    {
+      "id": "f52",
+      "category": "location",
+      "statement": "Site : Medical University of Silesia, Katowice (Pologne)",
+      "value": null,
+      "quote": "Medical University of Silesia",
+      "source_path": "protocolSection.contactsLocationsModule.locations[19].facility"
+    },
+    {
+      "id": "f53",
+      "category": "location",
+      "statement": "Le site de Katowice n'est pas encore en recrutement",
+      "value": null,
+      "quote": "NOT_YET_RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[19].status"
+    },
+    {
+      "id": "f54",
+      "category": "location",
+      "statement": "Site : University Medical Center Ljubljana (Slovénie)",
+      "value": null,
+      "quote": "University Medical Center Ljubljana",
+      "source_path": "protocolSection.contactsLocationsModule.locations[20].facility"
+    }
+  ],
+  "rejected_facts": [
+    {
+      "fact": {
+        "id": "f18",
+        "category": "primary_outcome",
+        "statement": "Délai d'évaluation du critère principal : fin 2027",
+        "value": "2027-12",
+        "quote": "End of 2027",
+        "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+      },
+      "reasons": [
+        "normalized_value_not_in_quote"
+      ]
+    }
+  ],
+  "readability": {
+    "original": {
+      "lang": "en",
+      "score": 48.34,
+      "raw_score": 48.34,
+      "level": "university",
+      "method": "flesch_reading_ease",
+      "approximate": true,
+      "words": 399
+    },
+    "simple": {
+      "lang": "fr",
+      "score": 57.3,
+      "raw_score": 57.3,
+      "level": "grade_10_12",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 452
+    },
+    "detailed": {
+      "lang": "fr",
+      "score": 46.49,
+      "raw_score": 46.49,
+      "level": "university",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 777
+    }
+  },
+  "verification": {
+    "simple": {
+      "fact_sentences_checked": 30,
+      "fact_sentences_validated": 30,
+      "fact_sentences_flagged": 0
+    },
+    "detailed": {
+      "fact_sentences_checked": 34,
+      "fact_sentences_validated": 34,
+      "fact_sentences_flagged": 0
+    },
+    "facts_extracted": 54,
+    "quotes_found_in_registry": 54
+  },
+  "sentence_lengths": {
+    "simple": {
+      "sentence_count": 33,
+      "mean_sentence_words": 13.7,
+      "max_sentence_words": 22,
+      "sentences_over_15_words": 12
+    },
+    "detailed": {
+      "sentence_count": 39,
+      "mean_sentence_words": 19.92,
+      "max_sentence_words": 50,
+      "sentences_over_15_words": 25
+    }
+  }
+}

@@ -1,0 +1,226 @@
+[
+  {
+    "name": "50-vote-reload-settled",
+    "text": "eclaire\nTouchez une personne pour voter.\nQui accompagnons-nous ?\nClaire\n01\nSa fille\n02\nSon médecin\n03\n\nSans nom, sans inscription."
+  },
+  {
+    "name": "51-vote-repeated",
+    "text": "eclaire\nMerci. Votre lumière s'envole vers l'écran.\n\nLa prochaine question arrive. Gardez votre téléphone en main.\n\nSans nom, sans inscription."
+  },
+  {
+    "votesAfterRepeat": {
+      "question": "hero:1794650624406:3a6d53t",
+      "counts": {
+        "claire": 1
+      },
+      "total": 1
+    }
+  },
+  {
+    "name": "52-room-reload-mid",
+    "text": "eclaire\nUne lumière pour avancer\nRépondez à sa place, depuis votre téléphone.\nQui allons-nous accompagner ?\n01\nClaire\n\nClaire, 58 ans, Lyon. Diabète de type 2, et beaucoup de questions.\n\n0 votes\n02\nSa fille\n\nSa fille. Elle veut aider, sans savoir par où commencer.\n\n0 votes\n03\nSon médecin\n\nSon médecin, qui décidera avec elle.\n\n0 votes\nÀ vous de choisir\n\nScannez, puis votez depuis votre téléphone.\n\nhttp://127.0.0.1:4361/vote?session=edges1794650623934\n0 personnes ont voté\nRecommencer la séance\n1 · 2 · 3 pour choisir · Entrée pour continuer\n↺"
+  },
+  {
+    "name": "53-phone-reload-mid",
+    "text": "eclaire\nRépondez à sa place, depuis votre téléphone.\nQuel est le diagnostic de Claire ?\nDiabète de type 2\n01\nJe ne sais pas\n02\n\nSans nom, sans inscription."
+  },
+  {
+    "nextText": "Recommencer la séance"
+  },
+  {
+    "name": "54-room-resume-after-reload",
+    "text": "eclaire\nUne lumière pour avancer\nRépondez à sa place, depuis votre téléphone.\nQui allons-nous accompagner ?\n01\nClaire\n\nClaire, 58 ans, Lyon. Diabète de type 2, et beaucoup de questions.\n\n0 votes\n02\nSa fille\n\nSa fille. Elle veut aider, sans savoir par où commencer.\n\n0 votes\n03\nSon médecin\n\nSon médecin, qui décidera avec elle.\n\n0 votes\nÀ vous de choisir\n\nScannez, puis votez depuis votre téléphone.\n\nhttp://127.0.0.1:4361/vote?session=edges1794650623934\n0 personnes ont voté\nSuivre cette lumière ↗\n1 · 2 · 3 pour choisir · Entrée pour continuer\n↺"
+  },
+  {
+    "name": "55-phone-resume-after-reload",
+    "text": "eclaire\nTouchez une personne pour voter.\nQui accompagnons-nous ?\nClaire\n01\nSa fille\n02\nSon médecin\n03\n\nSans nom, sans inscription."
+  },
+  {
+    "name": "56-final-settled-1440",
+    "text": "eclaire\nUne lumière pour avancer\nÀ moins de 100 km\n6 études près de chez vous\n\nLa brume s'est levée : 6 études, près de Lyon.\n\nÉVALUER\n01\n\nElle teste un traitement\n\nDiabète de type 2 : comment suivre l'évolution du foie ?\nLyon · 2 km\nÉVALUER\n02\n\nElle teste un traitement · placebo possible\n\nLe vicadrostat peut-il réduire les risques pour le cœur ?\nLyon · 2 km\nÉVALUER\n03\n\nElle teste un traitement\n\nDiabète de type 2 et poids : un traitement hebdomadaire testé\nLyon · 2 km\nÉVALUER\n04\n\nElle teste un traitement\n\nSleeve ou bypass : quelle opération pour le diabète de type 2 ?\nVilleurbanne · 3 km\nOBSERVER\n05\n\nElle observe, sans nouveau traitement\n\nDiabète et cœur : que peuvent révéler certains globules blancs ?\nBron · 7 km\nÉVALUER\n06\n\nElle teste un traitement\n\nRéduire l'estomac par endoscopie : quel effet sur le diabète ?\nLa Tronche · 94 km\nÀ demander à mon médecin\n2\nClinicalTrials.gov · 14.11.2026\nRecommencer ↗"
+  },
+  {
+    "cards1440": [
+      {
+        "text": "ÉVALUER\n01\n\nElle teste un traitement\n\nDiabète de type 2 : comment suivre l'évolution du foie ?\nLyon · 2 km",
+        "rect": {
+          "x": 108,
+          "y": 248.59375,
+          "width": 396,
+          "height": 267.796875,
+          "top": 248.59375,
+          "right": 504,
+          "bottom": 516.390625,
+          "left": 108
+        },
+        "font": "25px"
+      },
+      {
+        "text": "ÉVALUER\n02\n\nElle teste un traitement · placebo possible\n\nLe vicadrostat peut-il réduire les risques pour le cœur ?\nLyon · 2 km",
+        "rect": {
+          "x": 522,
+          "y": 248.59375,
+          "width": 396,
+          "height": 267.796875,
+          "top": 248.59375,
+          "right": 918,
+          "bottom": 516.390625,
+          "left": 522
+        },
+        "font": "25px"
+      },
+      {
+        "text": "ÉVALUER\n03\n\nElle teste un traitement\n\nDiabète de type 2 et poids : un traitement hebdomadaire testé\nLyon · 2 km",
+        "rect": {
+          "x": 936,
+          "y": 248.59375,
+          "width": 396,
+          "height": 267.796875,
+          "top": 248.59375,
+          "right": 1332,
+          "bottom": 516.390625,
+          "left": 936
+        },
+        "font": "25px"
+      },
+      {
+        "text": "ÉVALUER\n04\n\nElle teste un traitement\n\nSleeve ou bypass : quelle opération pour le diabète de type 2 ?\nVilleurbanne · 3 km",
+        "rect": {
+          "x": 108,
+          "y": 534.390625,
+          "width": 396,
+          "height": 267.796875,
+          "top": 534.390625,
+          "right": 504,
+          "bottom": 802.1875,
+          "left": 108
+        },
+        "font": "25px"
+      },
+      {
+        "text": "OBSERVER\n05\n\nElle observe, sans nouveau traitement\n\nDiabète et cœur : que peuvent révéler certains globules blancs ?\nBron · 7 km",
+        "rect": {
+          "x": 522,
+          "y": 534.390625,
+          "width": 396,
+          "height": 267.796875,
+          "top": 534.390625,
+          "right": 918,
+          "bottom": 802.1875,
+          "left": 522
+        },
+        "font": "25px"
+      },
+      {
+        "text": "ÉVALUER\n06\n\nElle teste un traitement\n\nRéduire l'estomac par endoscopie : quel effet sur le diabète ?\nLa Tronche · 94 km",
+        "rect": {
+          "x": 936,
+          "y": 534.390625,
+          "width": 396,
+          "height": 267.796875,
+          "top": 534.390625,
+          "right": 1332,
+          "bottom": 802.1875,
+          "left": 936
+        },
+        "font": "25px"
+      }
+    ]
+  },
+  {
+    "name": "57-final-settled-1920",
+    "text": "eclaire\nUne lumière pour avancer\nÀ moins de 100 km\n6 études près de chez vous\n\nLa brume s'est levée : 6 études, près de Lyon.\n\nÉVALUER\n01\n\nElle teste un traitement\n\nDiabète de type 2 : comment suivre l'évolution du foie ?\nLyon · 2 km\nÉVALUER\n02\n\nElle teste un traitement · placebo possible\n\nLe vicadrostat peut-il réduire les risques pour le cœur ?\nLyon · 2 km\nÉVALUER\n03\n\nElle teste un traitement\n\nDiabète de type 2 et poids : un traitement hebdomadaire testé\nLyon · 2 km\nÉVALUER\n04\n\nElle teste un traitement\n\nSleeve ou bypass : quelle opération pour le diabète de type 2 ?\nVilleurbanne · 3 km\nOBSERVER\n05\n\nElle observe, sans nouveau traitement\n\nDiabète et cœur : que peuvent révéler certains globules blancs ?\nBron · 7 km\nÉVALUER\n06\n\nElle teste un traitement\n\nRéduire l'estomac par endoscopie : quel effet sur le diabète ?\nLa Tronche · 94 km\nÀ demander à mon médecin\n2\nClinicalTrials.gov · 14.11.2026\nRecommencer ↗"
+  },
+  {
+    "cards1920": [
+      {
+        "text": "ÉVALUER\n01\n\nElle teste un traitement\n\nDiabète de type 2 : comment suivre l'évolution du foie ?\nLyon · 2 km",
+        "rect": {
+          "x": 233,
+          "y": 248.59375,
+          "width": 472.65625,
+          "height": 240.796875,
+          "top": 248.59375,
+          "right": 705.65625,
+          "bottom": 489.390625,
+          "left": 233
+        },
+        "font": "25px"
+      },
+      {
+        "text": "ÉVALUER\n02\n\nElle teste un traitement · placebo possible\n\nLe vicadrostat peut-il réduire les risques pour le cœur ?\nLyon · 2 km",
+        "rect": {
+          "x": 723.65625,
+          "y": 248.59375,
+          "width": 472.671875,
+          "height": 240.796875,
+          "top": 248.59375,
+          "right": 1196.328125,
+          "bottom": 489.390625,
+          "left": 723.65625
+        },
+        "font": "25px"
+      },
+      {
+        "text": "ÉVALUER\n03\n\nElle teste un traitement\n\nDiabète de type 2 et poids : un traitement hebdomadaire testé\nLyon · 2 km",
+        "rect": {
+          "x": 1214.328125,
+          "y": 248.59375,
+          "width": 472.671875,
+          "height": 240.796875,
+          "top": 248.59375,
+          "right": 1687,
+          "bottom": 489.390625,
+          "left": 1214.328125
+        },
+        "font": "25px"
+      },
+      {
+        "text": "ÉVALUER\n04\n\nElle teste un traitement\n\nSleeve ou bypass : quelle opération pour le diabète de type 2 ?\nVilleurbanne · 3 km",
+        "rect": {
+          "x": 233,
+          "y": 507.390625,
+          "width": 472.65625,
+          "height": 240.796875,
+          "top": 507.390625,
+          "right": 705.65625,
+          "bottom": 748.1875,
+          "left": 233
+        },
+        "font": "25px"
+      },
+      {
+        "text": "OBSERVER\n05\n\nElle observe, sans nouveau traitement\n\nDiabète et cœur : que peuvent révéler certains globules blancs ?\nBron · 7 km",
+        "rect": {
+          "x": 723.65625,
+          "y": 507.390625,
+          "width": 472.671875,
+          "height": 240.796875,
+          "top": 507.390625,
+          "right": 1196.328125,
+          "bottom": 748.1875,
+          "left": 723.65625
+        },
+        "font": "25px"
+      },
+      {
+        "text": "ÉVALUER\n06\n\nElle teste un traitement\n\nRéduire l'estomac par endoscopie : quel effet sur le diabète ?\nLa Tronche · 94 km",
+        "rect": {
+          "x": 1214.328125,
+          "y": 507.390625,
+          "width": 472.671875,
+          "height": 240.796875,
+          "top": 507.390625,
+          "right": 1687,
+          "bottom": 748.1875,
+          "left": 1214.328125
+        },
+        "font": "25px"
+      }
+    ]
+  },
+  {
+    "name": "58-room-doctor-sheet",
+    "text": "Aller au contenu\neclaire.\nVotre carnet de route\nParler\nMes études\nComprendre\nPréparer\nPRÉPARER\nQuestions pour votre médecin\n\nVous pouvez imprimer ces questions et en parler avec votre médecin.\n\nÀ emporter chez le médecin\nVos questions pour votre médecin\nComment se déroule une étude clinique ?\nQuels critères dois-je vérifier avec l’équipe ?\nAjouter une question\n\nImprimer mes questions\nRetour aux résultats\nUn pas à la fois.\nÀ propos et confidentialité\nCe n'est pas un avis médical.\nQuestions pour votre médecin"
+  }
+]

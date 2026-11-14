@@ -1,0 +1,1936 @@
+{
+  "title": {
+    "text": "Diabète de type 2 et migration : comment voyez-vous l'alimentation ?",
+    "fact_ids": [
+      "f1",
+      "f3"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Diabète de type 2 et migration : comment voyez-vous l'alimentation ?",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "This observational and monocentric study aims to explore how migrant patients with type 2 diabetes perceive and represent food in the context of their diabetes care.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      },
+      {
+        "fact_id": "f3",
+        "quote": "Diabetes Mellitus, Type 2",
+        "source_path": "protocolSection.conditionsModule.conditions[0]"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Des migrants avec un diabète de type 2 parlent de l'alimentation dans leurs soins.",
+    "fact_ids": [
+      "f1",
+      "f3",
+      "f23"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Des migrants avec un diabète de type 2 parlent de l'alimentation dans leurs soins.",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "This observational and monocentric study aims to explore how migrant patients with type 2 diabetes perceive and represent food in the context of their diabetes care.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      },
+      {
+        "fact_id": "f3",
+        "quote": "Diabetes Mellitus, Type 2",
+        "source_path": "protocolSection.conditionsModule.conditions[0]"
+      },
+      {
+        "fact_id": "f23",
+        "quote": "Through semi-structured interviews, the study will evaluate whether the food-related aspects of care are understood, accepted, and applied in practice by the migrant population, considering cultural and socio-economic factors.",
+        "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+      }
+    ]
+  },
+  "correction_attempted": true,
+  "corrected_sentences": 4,
+  "initially_flagged_sentences": 4,
+  "correction_error": null,
+  "status": "validated",
+  "sections": [
+    {
+      "heading": "Explique-moi ce projet",
+      "simple": [
+        {
+          "text": "Ce projet s'intéresse aux personnes migrantes qui ont un diabète de type 2.",
+          "fact_ids": [
+            "f1",
+            "f3"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ce projet s'intéresse aux personnes migrantes qui ont un diabète de type 2.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "This observational and monocentric study aims to explore how migrant patients with type 2 diabetes perceive and represent food in the context of their diabetes care.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f3",
+              "quote": "Diabetes Mellitus, Type 2",
+              "source_path": "protocolSection.conditionsModule.conditions[0]"
+            }
+          ]
+        },
+        {
+          "text": "Il cherche à comprendre comment elles voient l'alimentation dans les soins de leur diabète.",
+          "fact_ids": [
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il cherche à comprendre comment elles voient l'alimentation dans les soins de leur diabète.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "This observational and monocentric study aims to explore how migrant patients with type 2 diabetes perceive and represent food in the context of their diabetes care.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "C'est une étude d'observation : les chercheurs écoutent et observent, sans tester de traitement.",
+          "fact_ids": [
+            "f4"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "C'est une étude d'observation : les chercheurs écoutent et observent, sans tester de traitement.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "OBSERVATIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            }
+          ]
+        },
+        {
+          "text": "Ils veulent savoir si les conseils sur l'alimentation sont compris, acceptés et appliqués.",
+          "fact_ids": [
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ils veulent savoir si les conseils sur l'alimentation sont compris, acceptés et appliqués.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "Through semi-structured interviews, the study will evaluate whether the food-related aspects of care are understood, accepted, and applied in practice by the migrant population, considering cultural and socio-economic factors.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Le but est de mieux comprendre les habitudes des patients, pour adapter les soins à leur culture.",
+          "fact_ids": [
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le but est de mieux comprendre les habitudes des patients, pour adapter les soins à leur culture.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "The goal is to improve the understanding of patient behaviors and support more culturally adapted care strategies.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Cette étude explore la façon dont des patients migrants atteints de diabète de type 2 perçoivent et se représentent l'alimentation dans le cadre de leurs soins.",
+          "fact_ids": [
+            "f1",
+            "f3"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Cette étude explore la façon dont des patients migrants atteints de diabète de type 2 perçoivent et se représentent l'alimentation dans le cadre de leurs soins.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "This observational and monocentric study aims to explore how migrant patients with type 2 diabetes perceive and represent food in the context of their diabetes care.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f3",
+              "quote": "Diabetes Mellitus, Type 2",
+              "source_path": "protocolSection.conditionsModule.conditions[0]"
+            }
+          ]
+        },
+        {
+          "text": "Il s'agit d'une étude d'observation : elle ne teste pas de traitement, elle recueille l'expérience des personnes.",
+          "fact_ids": [
+            "f4"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il s'agit d'une étude d'observation : elle ne teste pas de traitement, elle recueille l'expérience des personnes.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "OBSERVATIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            }
+          ]
+        },
+        {
+          "text": "Elle porte sur un seul groupe, appelé groupe des migrants diabétiques de type 2.",
+          "fact_ids": [
+            "f9",
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle porte sur un seul groupe, appelé groupe des migrants diabétiques de type 2.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "Type 2 Diabetic Migrants Group",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+            },
+            {
+              "fact_id": "f5",
+              "quote": "CASE_ONLY",
+              "source_path": "protocolSection.designModule.designInfo.observationalModel"
+            }
+          ]
+        },
+        {
+          "text": "Le principal point étudié est la place de l'alimentation dans les soins du diabète chez les personnes migrantes.",
+          "fact_ids": [
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le principal point étudié est la place de l'alimentation dans les soins du diabète chez les personnes migrantes.",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "Representation of food in the care of diabetes in migrants Description",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            }
+          ]
+        },
+        {
+          "text": "Les chercheurs veulent savoir si les aspects alimentaires des soins sont compris, acceptés et appliqués au quotidien, en tenant compte des facteurs culturels, sociaux et économiques.",
+          "fact_ids": [
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les chercheurs veulent savoir si les aspects alimentaires des soins sont compris, acceptés et appliqués au quotidien, en tenant compte des facteurs culturels, sociaux et économiques.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "Through semi-structured interviews, the study will evaluate whether the food-related aspects of care are understood, accepted, and applied in practice by the migrant population, considering cultural and socio-economic factors.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "L'objectif est de mieux comprendre les comportements des patients et de soutenir des soins mieux adaptés à leur culture.",
+          "fact_ids": [
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'objectif est de mieux comprendre les comportements des patients et de soutenir des soins mieux adaptés à leur culture.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "The goal is to improve the understanding of patient behaviors and support more culturally adapted care strategies.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f1",
+          "quote": "This observational and monocentric study aims to explore how migrant patients with type 2 diabetes perceive and represent food in the context of their diabetes care.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f3",
+          "quote": "Diabetes Mellitus, Type 2",
+          "source_path": "protocolSection.conditionsModule.conditions[0]"
+        },
+        {
+          "fact_id": "f4",
+          "quote": "OBSERVATIONAL",
+          "source_path": "protocolSection.designModule.studyType"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "Through semi-structured interviews, the study will evaluate whether the food-related aspects of care are understood, accepted, and applied in practice by the migrant population, considering cultural and socio-economic factors.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f2",
+          "quote": "The goal is to improve the understanding of patient behaviors and support more culturally adapted care strategies.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f9",
+          "quote": "Type 2 Diabetic Migrants Group",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+        },
+        {
+          "fact_id": "f5",
+          "quote": "CASE_ONLY",
+          "source_path": "protocolSection.designModule.designInfo.observationalModel"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "Representation of food in the care of diabetes in migrants Description",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        }
+      ]
+    },
+    {
+      "heading": "Pour qui est-ce fait ?",
+      "simple": [
+        {
+          "text": "L'étude concerne des adultes de 18 ans ou plus, femmes et hommes.",
+          "fact_ids": [
+            "f12",
+            "f18",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude concerne des adultes de 18 ans ou plus, femmes et hommes.",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "Adult patient (age 18)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f18",
+              "quote": "ALL",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "18 Years",
+              "source_path": "protocolSection.eligibilityModule.minimumAge"
+            }
+          ]
+        },
+        {
+          "text": "Il faut avoir un diabète de type 2 depuis au moins 3 mois.",
+          "fact_ids": [
+            "f10"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il faut avoir un diabète de type 2 depuis au moins 3 mois.",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "Type 2 diabetic for at least 3 months",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les personnes doivent être arrivées en France depuis moins de 7 ans et parler français ou anglais.",
+          "fact_ids": [
+            "f11",
+            "f13"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les personnes doivent être arrivées en France depuis moins de 7 ans et parler français ou anglais.",
+          "original": [
+            {
+              "fact_id": "f11",
+              "quote": "Arrived in France less than 7 years ago",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "Speaking French or English",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ne peuvent pas participer : les mineurs, les personnes avec un diabète de type 1 ou ne parlant ni français ni anglais.",
+          "fact_ids": [
+            "f14",
+            "f15",
+            "f16"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ne peuvent pas participer : les mineurs, les personnes avec un diabète de type 1 ou ne parlant ni français ni anglais.",
+          "original": [
+            {
+              "fact_id": "f14",
+              "quote": "Minor patient (age \\< 18 years)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "Type 1 diabetes",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f16",
+              "quote": "Does not speak French or English",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Une personne qui refuse de participer, ou refuse l'utilisation de ses données, ne sera pas incluse.",
+          "fact_ids": [
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une personne qui refuse de participer, ou refuse l'utilisation de ses données, ne sera pas incluse.",
+          "original": [
+            {
+              "fact_id": "f17",
+              "quote": "Patient who has expressed opposition to the use of his data, or his refusal to participate",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Les participants sont choisis parmi les patients atteints de diabète de type 2 suivis au Centre Hospitalier de Saint-Denis.",
+          "fact_ids": [
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participants sont choisis parmi les patients atteints de diabète de type 2 suivis au Centre Hospitalier de Saint-Denis.",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "The study participants will be selected from patients diagnosed with type 2 diabetes who are attending the Centre Hospitalier St Denis.",
+              "source_path": "protocolSection.eligibilityModule.studyPopulation"
+            }
+          ]
+        },
+        {
+          "text": "Ce sont surtout des personnes migrantes en situation sociale et économique difficile, qui peuvent rencontrer des obstacles de langue, de culture ou d'accès aux soins.",
+          "fact_ids": [
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ce sont surtout des personnes migrantes en situation sociale et économique difficile, qui peuvent rencontrer des obstacles de langue, de culture ou d'accès aux soins.",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "The population will primarily consist of migrants from socioeconomically disadvantaged backgrounds, including those who may face barriers such as language differences, cultural challenges, and limited access to healthcare.",
+              "source_path": "protocolSection.eligibilityModule.studyPopulation"
+            }
+          ]
+        },
+        {
+          "text": "Pour participer, il faut être adulte (18 ans ou plus), avoir un diabète de type 2 depuis au moins 3 mois, être arrivé en France depuis moins de 7 ans et parler français ou anglais.",
+          "fact_ids": [
+            "f10",
+            "f11",
+            "f12",
+            "f13",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pour participer, il faut être adulte (18 ans ou plus), avoir un diabète de type 2 depuis au moins 3 mois, être arrivé en France depuis moins de 7 ans et parler français ou anglais.",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "Type 2 diabetic for at least 3 months",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f11",
+              "quote": "Arrived in France less than 7 years ago",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f12",
+              "quote": "Adult patient (age 18)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "Speaking French or English",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "18 Years",
+              "source_path": "protocolSection.eligibilityModule.minimumAge"
+            }
+          ]
+        },
+        {
+          "text": "L'étude est ouverte aux femmes comme aux hommes.",
+          "fact_ids": [
+            "f18"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude est ouverte aux femmes comme aux hommes.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "ALL",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            }
+          ]
+        },
+        {
+          "text": "Ne peuvent pas participer les personnes de moins de 18 ans, celles qui ont un diabète de type 1 et celles qui ne parlent ni français ni anglais.",
+          "fact_ids": [
+            "f14",
+            "f15",
+            "f16"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ne peuvent pas participer les personnes de moins de 18 ans, celles qui ont un diabète de type 1 et celles qui ne parlent ni français ni anglais.",
+          "original": [
+            {
+              "fact_id": "f14",
+              "quote": "Minor patient (age \\< 18 years)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "Type 1 diabetes",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f16",
+              "quote": "Does not speak French or English",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Une personne qui s'oppose à l'utilisation de ses données ou qui refuse de participer n'est pas incluse.",
+          "fact_ids": [
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une personne qui s'oppose à l'utilisation de ses données ou qui refuse de participer n'est pas incluse.",
+          "original": [
+            {
+              "fact_id": "f17",
+              "quote": "Patient who has expressed opposition to the use of his data, or his refusal to participate",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "D'autres critères existent, le centre les vérifiera.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres critères existent, le centre les vérifiera.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f12",
+          "quote": "Adult patient (age 18)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "ALL",
+          "source_path": "protocolSection.eligibilityModule.sex"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "18 Years",
+          "source_path": "protocolSection.eligibilityModule.minimumAge"
+        },
+        {
+          "fact_id": "f10",
+          "quote": "Type 2 diabetic for at least 3 months",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f11",
+          "quote": "Arrived in France less than 7 years ago",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "Speaking French or English",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f14",
+          "quote": "Minor patient (age \\< 18 years)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "Type 1 diabetes",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "Does not speak French or English",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "Patient who has expressed opposition to the use of his data, or his refusal to participate",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "The study participants will be selected from patients diagnosed with type 2 diabetes who are attending the Centre Hospitalier St Denis.",
+          "source_path": "protocolSection.eligibilityModule.studyPopulation"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "The population will primarily consist of migrants from socioeconomically disadvantaged backgrounds, including those who may face barriers such as language differences, cultural challenges, and limited access to healthcare.",
+          "source_path": "protocolSection.eligibilityModule.studyPopulation"
+        }
+      ]
+    },
+    {
+      "heading": "À quoi ressemblera ma participation ?",
+      "simple": [
+        {
+          "text": "La participation repose sur un entretien semi-dirigé.",
+          "fact_ids": [
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La participation repose sur un entretien semi-dirigé.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "Through semi-structured interviews, the study will evaluate whether the food-related aspects of care are understood, accepted, and applied in practice by the migrant population, considering cultural and socio-economic factors.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Un entretien semi-dirigé est une conversation guidée par quelques questions ouvertes.",
+          "fact_ids": [
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un entretien semi-dirigé est une conversation guidée par quelques questions ouvertes.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "Through semi-structured interviews, the study will evaluate whether the food-related aspects of care are understood, accepted, and applied in practice by the migrant population, considering cultural and socio-economic factors.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Vous y parlez de l'alimentation dans les soins de votre diabète.",
+          "fact_ids": [
+            "f22",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Vous y parlez de l'alimentation dans les soins de votre diabète.",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "Representation of food in the care of diabetes in migrants Description",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "Through semi-structured interviews, the study will evaluate whether the food-related aspects of care are understood, accepted, and applied in practice by the migrant population, considering cultural and socio-economic factors.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Les questions tiennent compte de votre culture et de votre situation sociale et économique.",
+          "fact_ids": [
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les questions tiennent compte de votre culture et de votre situation sociale et économique.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "Through semi-structured interviews, the study will evaluate whether the food-related aspects of care are understood, accepted, and applied in practice by the migrant population, considering cultural and socio-economic factors.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "L'entretien a lieu au moment de l'entrée dans l'étude.",
+          "fact_ids": [
+            "f24"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'entretien a lieu au moment de l'entrée dans l'étude.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "enrollment",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "La participation passe par des entretiens semi-dirigés, c'est-à-dire des conversations guidées par des questions ouvertes.",
+          "fact_ids": [
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La participation passe par des entretiens semi-dirigés, c'est-à-dire des conversations guidées par des questions ouvertes.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "Through semi-structured interviews, the study will evaluate whether the food-related aspects of care are understood, accepted, and applied in practice by the migrant population, considering cultural and socio-economic factors.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Ces entretiens portent sur la compréhension, l'acceptation et l'application au quotidien des conseils alimentaires liés au diabète.",
+          "fact_ids": [
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ces entretiens portent sur la compréhension, l'acceptation et l'application au quotidien des conseils alimentaires liés au diabète.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "Through semi-structured interviews, the study will evaluate whether the food-related aspects of care are understood, accepted, and applied in practice by the migrant population, considering cultural and socio-economic factors.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Les facteurs culturels, sociaux et économiques de chaque personne sont pris en compte.",
+          "fact_ids": [
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les facteurs culturels, sociaux et économiques de chaque personne sont pris en compte.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "Through semi-structured interviews, the study will evaluate whether the food-related aspects of care are understood, accepted, and applied in practice by the migrant population, considering cultural and socio-economic factors.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Le principal point étudié est évalué au moment de l'entrée dans l'étude.",
+          "fact_ids": [
+            "f24"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le principal point étudié est évalué au moment de l'entrée dans l'étude.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "enrollment",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Toutes les personnes participantes font partie d'un seul groupe : il n'y a pas de tirage au sort entre plusieurs groupes.",
+          "fact_ids": [
+            "f9",
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Toutes les personnes participantes font partie d'un seul groupe : il n'y a pas de tirage au sort entre plusieurs groupes.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "Type 2 Diabetic Migrants Group",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+            },
+            {
+              "fact_id": "f5",
+              "quote": "CASE_ONLY",
+              "source_path": "protocolSection.designModule.designInfo.observationalModel"
+            }
+          ]
+        },
+        {
+          "text": "Comme il s'agit d'une étude d'observation, aucun traitement n'est testé.",
+          "fact_ids": [
+            "f4"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comme il s'agit d'une étude d'observation, aucun traitement n'est testé.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "OBSERVATIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f23",
+          "quote": "Through semi-structured interviews, the study will evaluate whether the food-related aspects of care are understood, accepted, and applied in practice by the migrant population, considering cultural and socio-economic factors.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "Representation of food in the care of diabetes in migrants Description",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "enrollment",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f9",
+          "quote": "Type 2 Diabetic Migrants Group",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+        },
+        {
+          "fact_id": "f5",
+          "quote": "CASE_ONLY",
+          "source_path": "protocolSection.designModule.designInfo.observationalModel"
+        },
+        {
+          "fact_id": "f4",
+          "quote": "OBSERVATIONAL",
+          "source_path": "protocolSection.designModule.studyType"
+        }
+      ]
+    },
+    {
+      "heading": "Pourquoi participer ?",
+      "simple": [
+        {
+          "text": "L'étude veut mieux comprendre les comportements des patients face à l'alimentation.",
+          "fact_ids": [
+            "f2",
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude veut mieux comprendre les comportements des patients face à l'alimentation.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "The goal is to improve the understanding of patient behaviors and support more culturally adapted care strategies.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f1",
+              "quote": "This observational and monocentric study aims to explore how migrant patients with type 2 diabetes perceive and represent food in the context of their diabetes care.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Les personnes visées sont surtout des migrants en situation sociale difficile.",
+          "fact_ids": [
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les personnes visées sont surtout des migrants en situation sociale difficile.",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "The population will primarily consist of migrants from socioeconomically disadvantaged backgrounds, including those who may face barriers such as language differences, cultural challenges, and limited access to healthcare.",
+              "source_path": "protocolSection.eligibilityModule.studyPopulation"
+            }
+          ]
+        },
+        {
+          "text": "Certaines peuvent rencontrer des obstacles de langue, de culture ou d'accès aux soins.",
+          "fact_ids": [
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Certaines peuvent rencontrer des obstacles de langue, de culture ou d'accès aux soins.",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "The population will primarily consist of migrants from socioeconomically disadvantaged backgrounds, including those who may face barriers such as language differences, cultural challenges, and limited access to healthcare.",
+              "source_path": "protocolSection.eligibilityModule.studyPopulation"
+            }
+          ]
+        },
+        {
+          "text": "Le but est de soutenir des soins mieux adaptés à la culture de chacun.",
+          "fact_ids": [
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le but est de soutenir des soins mieux adaptés à la culture de chacun.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "The goal is to improve the understanding of patient behaviors and support more culturally adapted care strategies.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Cette étude cherche à mieux comprendre comment les patients migrants vivent les conseils alimentaires liés à leur diabète de type 2.",
+          "fact_ids": [
+            "f1",
+            "f2",
+            "f3"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Cette étude cherche à mieux comprendre comment les patients migrants vivent les conseils alimentaires liés à leur diabète de type 2.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "This observational and monocentric study aims to explore how migrant patients with type 2 diabetes perceive and represent food in the context of their diabetes care.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f2",
+              "quote": "The goal is to improve the understanding of patient behaviors and support more culturally adapted care strategies.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f3",
+              "quote": "Diabetes Mellitus, Type 2",
+              "source_path": "protocolSection.conditionsModule.conditions[0]"
+            }
+          ]
+        },
+        {
+          "text": "Elle s'adresse surtout à des personnes migrantes en situation sociale et économique difficile, qui peuvent faire face à des obstacles de langue, de culture ou d'accès aux soins.",
+          "fact_ids": [
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle s'adresse surtout à des personnes migrantes en situation sociale et économique difficile, qui peuvent faire face à des obstacles de langue, de culture ou d'accès aux soins.",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "The population will primarily consist of migrants from socioeconomically disadvantaged backgrounds, including those who may face barriers such as language differences, cultural challenges, and limited access to healthcare.",
+              "source_path": "protocolSection.eligibilityModule.studyPopulation"
+            }
+          ]
+        },
+        {
+          "text": "Les informations recueillies doivent aider à comprendre si les aspects alimentaires des soins sont compris, acceptés et appliqués.",
+          "fact_ids": [
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les informations recueillies doivent aider à comprendre si les aspects alimentaires des soins sont compris, acceptés et appliqués.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "Through semi-structured interviews, the study will evaluate whether the food-related aspects of care are understood, accepted, and applied in practice by the migrant population, considering cultural and socio-economic factors.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "L'objectif à plus long terme est de soutenir des stratégies de soins mieux adaptées à la culture des patients.",
+          "fact_ids": [
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'objectif à plus long terme est de soutenir des stratégies de soins mieux adaptées à la culture des patients.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "The goal is to improve the understanding of patient behaviors and support more culturally adapted care strategies.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f2",
+          "quote": "The goal is to improve the understanding of patient behaviors and support more culturally adapted care strategies.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f1",
+          "quote": "This observational and monocentric study aims to explore how migrant patients with type 2 diabetes perceive and represent food in the context of their diabetes care.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "The population will primarily consist of migrants from socioeconomically disadvantaged backgrounds, including those who may face barriers such as language differences, cultural challenges, and limited access to healthcare.",
+          "source_path": "protocolSection.eligibilityModule.studyPopulation"
+        },
+        {
+          "fact_id": "f3",
+          "quote": "Diabetes Mellitus, Type 2",
+          "source_path": "protocolSection.conditionsModule.conditions[0]"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "Through semi-structured interviews, the study will evaluate whether the food-related aspects of care are understood, accepted, and applied in practice by the migrant population, considering cultural and socio-economic factors.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        }
+      ]
+    },
+    {
+      "heading": "Que demander à votre médecin ?",
+      "simple": [
+        {
+          "text": "Mon diabète de type 2 est-il connu depuis au moins 3 mois, comme le demande l'étude ?",
+          "fact_ids": [
+            "f10"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mon diabète de type 2 est-il connu depuis au moins 3 mois, comme le demande l'étude ?",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "Type 2 diabetic for at least 3 months",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Combien de temps dure l'entretien sur l'alimentation, et où a-t-il lieu ?",
+          "fact_ids": [
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Combien de temps dure l'entretien sur l'alimentation, et où a-t-il lieu ?",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "Through semi-structured interviews, the study will evaluate whether the food-related aspects of care are understood, accepted, and applied in practice by the migrant population, considering cultural and socio-economic factors.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Puis-je faire l'entretien en anglais plutôt qu'en français ?",
+          "fact_ids": [
+            "f13"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Puis-je faire l'entretien en anglais plutôt qu'en français ?",
+          "original": [
+            {
+              "fact_id": "f13",
+              "quote": "Speaking French or English",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Comment organiser les déplacements et les rendez-vous ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
+          "original": []
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Mon diabète de type 2 est-il connu depuis au moins 3 mois, comme le demande l'étude ?",
+          "fact_ids": [
+            "f10"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mon diabète de type 2 est-il connu depuis au moins 3 mois, comme le demande l'étude ?",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "Type 2 diabetic for at least 3 months",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Comment savoir si mon diabète est bien de type 2, et non de type 1 ?",
+          "fact_ids": [
+            "f3",
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment savoir si mon diabète est bien de type 2, et non de type 1 ?",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "Diabetes Mellitus, Type 2",
+              "source_path": "protocolSection.conditionsModule.conditions[0]"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "Type 1 diabetes",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Combien de temps dure l'entretien semi-dirigé sur l'alimentation, et à quel moment a-t-il lieu ?",
+          "fact_ids": [
+            "f23",
+            "f24"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Combien de temps dure l'entretien semi-dirigé sur l'alimentation, et à quel moment a-t-il lieu ?",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "Through semi-structured interviews, the study will evaluate whether the food-related aspects of care are understood, accepted, and applied in practice by the migrant population, considering cultural and socio-economic factors.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            },
+            {
+              "fact_id": "f24",
+              "quote": "enrollment",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Puis-je choisir de faire l'entretien en français ou en anglais ?",
+          "fact_ids": [
+            "f13",
+            "f16"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Puis-je choisir de faire l'entretien en français ou en anglais ?",
+          "original": [
+            {
+              "fact_id": "f13",
+              "quote": "Speaking French or English",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f16",
+              "quote": "Does not speak French or English",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Comment puis-je m'opposer à l'utilisation de mes données si je change d'avis ?",
+          "fact_ids": [
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment puis-je m'opposer à l'utilisation de mes données si je change d'avis ?",
+          "original": [
+            {
+              "fact_id": "f17",
+              "quote": "Patient who has expressed opposition to the use of his data, or his refusal to participate",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Comment organiser les déplacements et les rendez-vous ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
+          "original": []
+        },
+        {
+          "text": "Qui contacter en cas de problème pendant l'étude ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Qui contacter en cas de problème pendant l'étude ?",
+          "original": []
+        },
+        {
+          "text": "Discutez de toute décision avec votre médecin.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Discutez de toute décision avec votre médecin.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f10",
+          "quote": "Type 2 diabetic for at least 3 months",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "Through semi-structured interviews, the study will evaluate whether the food-related aspects of care are understood, accepted, and applied in practice by the migrant population, considering cultural and socio-economic factors.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "Speaking French or English",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f3",
+          "quote": "Diabetes Mellitus, Type 2",
+          "source_path": "protocolSection.conditionsModule.conditions[0]"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "Type 1 diabetes",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "enrollment",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "Does not speak French or English",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "Patient who has expressed opposition to the use of his data, or his refusal to participate",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        }
+      ]
+    },
+    {
+      "heading": "Où ?",
+      "simple": [
+        {
+          "text": "L'étude se déroule à Saint-Denis, en France.",
+          "fact_ids": [
+            "f29",
+            "f30"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude se déroule à Saint-Denis, en France.",
+          "original": [
+            {
+              "fact_id": "f29",
+              "quote": "Centre Hospitalier (CH) de Saint-Denis",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            },
+            {
+              "fact_id": "f30",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+            }
+          ]
+        },
+        {
+          "text": "Elle recrute des participants.",
+          "fact_ids": [
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle recrute des participants.",
+          "original": [
+            {
+              "fact_id": "f28",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            }
+          ]
+        },
+        {
+          "text": "L'étude a commencé le 2024-09-01.",
+          "fact_ids": [
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude a commencé le 2024-09-01.",
+          "original": [
+            {
+              "fact_id": "f25",
+              "quote": "2024-09-01",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "Sa fin était prévue pour le 2025-09-01.",
+          "fact_ids": [
+            "f26",
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sa fin était prévue pour le 2025-09-01.",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "2025-09-01",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f27",
+              "quote": "2025-09-01",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude a lieu au Centre Hospitalier de Saint-Denis, en France.",
+          "fact_ids": [
+            "f29",
+            "f30"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude a lieu au Centre Hospitalier de Saint-Denis, en France.",
+          "original": [
+            {
+              "fact_id": "f29",
+              "quote": "Centre Hospitalier (CH) de Saint-Denis",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            },
+            {
+              "fact_id": "f30",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+            }
+          ]
+        },
+        {
+          "text": "Les participants sont choisis parmi les patients atteints de diabète de type 2 suivis dans cet hôpital.",
+          "fact_ids": [
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participants sont choisis parmi les patients atteints de diabète de type 2 suivis dans cet hôpital.",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "The study participants will be selected from patients diagnosed with type 2 diabetes who are attending the Centre Hospitalier St Denis.",
+              "source_path": "protocolSection.eligibilityModule.studyPopulation"
+            }
+          ]
+        },
+        {
+          "text": "L'étude est en cours de recrutement.",
+          "fact_ids": [
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude est en cours de recrutement.",
+          "original": [
+            {
+              "fact_id": "f28",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            }
+          ]
+        },
+        {
+          "text": "L'étude a commencé le 2024-09-01.",
+          "fact_ids": [
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude a commencé le 2024-09-01.",
+          "original": [
+            {
+              "fact_id": "f25",
+              "quote": "2024-09-01",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "La fin du recueil principal et la fin de l'étude étaient toutes deux prévues pour le 2025-09-01.",
+          "fact_ids": [
+            "f26",
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La fin du recueil principal et la fin de l'étude étaient toutes deux prévues pour le 2025-09-01.",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "2025-09-01",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f27",
+              "quote": "2025-09-01",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f29",
+          "quote": "Centre Hospitalier (CH) de Saint-Denis",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "France",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+        },
+        {
+          "fact_id": "f28",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.statusModule.overallStatus"
+        },
+        {
+          "fact_id": "f25",
+          "quote": "2024-09-01",
+          "source_path": "protocolSection.statusModule.startDateStruct.date"
+        },
+        {
+          "fact_id": "f26",
+          "quote": "2025-09-01",
+          "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "2025-09-01",
+          "source_path": "protocolSection.statusModule.completionDateStruct.date"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "The study participants will be selected from patients diagnosed with type 2 diabetes who are attending the Centre Hospitalier St Denis.",
+          "source_path": "protocolSection.eligibilityModule.studyPopulation"
+        }
+      ]
+    }
+  ],
+  "flagged_sentences": 0,
+  "scope": "Contrôle automatique des citations, références, nombres et conseils génériques. Il ne prouve pas l'exactitude du sens médical ni l'exhaustivité du résumé.",
+  "registry_id": "NCT06969391",
+  "registry_url": "https://clinicaltrials.gov/study/NCT06969391",
+  "official_title": "Representation of Diet in the Management of Type 2 Diabetes in Migrant Patients at CHSD",
+  "content_hash": "sha256:604b3b6799679fc72313ea557acbdcdbae16ce5ff36b7203a588042364e24969",
+  "version": "explanation-v3",
+  "label": "Résumé généré par IA — voir l'original",
+  "safety_notice": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude. Discutez de toute décision avec votre médecin.",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "purpose",
+      "statement": "Study explores how migrant patients with type 2 diabetes perceive and represent food in their diabetes care.",
+      "value": null,
+      "quote": "This observational and monocentric study aims to explore how migrant patients with type 2 diabetes perceive and represent food in the context of their diabetes care.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f2",
+      "category": "purpose",
+      "statement": "Goal is to improve understanding of patient behaviors and support culturally adapted care strategies.",
+      "value": null,
+      "quote": "The goal is to improve the understanding of patient behaviors and support more culturally adapted care strategies.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f3",
+      "category": "condition",
+      "statement": "Condition studied: type 2 diabetes mellitus.",
+      "value": null,
+      "quote": "Diabetes Mellitus, Type 2",
+      "source_path": "protocolSection.conditionsModule.conditions[0]"
+    },
+    {
+      "id": "f4",
+      "category": "design",
+      "statement": "Observational study.",
+      "value": null,
+      "quote": "OBSERVATIONAL",
+      "source_path": "protocolSection.designModule.studyType"
+    },
+    {
+      "id": "f5",
+      "category": "design",
+      "statement": "Case-only observational model.",
+      "value": null,
+      "quote": "CASE_ONLY",
+      "source_path": "protocolSection.designModule.designInfo.observationalModel"
+    },
+    {
+      "id": "f6",
+      "category": "design",
+      "statement": "Prospective time perspective.",
+      "value": null,
+      "quote": "PROSPECTIVE",
+      "source_path": "protocolSection.designModule.designInfo.timePerspective"
+    },
+    {
+      "id": "f7",
+      "category": "design",
+      "statement": "Non-probability sampling.",
+      "value": null,
+      "quote": "NON_PROBABILITY_SAMPLE",
+      "source_path": "protocolSection.eligibilityModule.samplingMethod"
+    },
+    {
+      "id": "f8",
+      "category": "design",
+      "statement": "Enrollment type is estimated (no number provided).",
+      "value": null,
+      "quote": "ESTIMATED",
+      "source_path": "protocolSection.designModule.enrollmentInfo.type"
+    },
+    {
+      "id": "f9",
+      "category": "arm",
+      "statement": "Single group: Type 2 Diabetic Migrants Group.",
+      "value": null,
+      "quote": "Type 2 Diabetic Migrants Group",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+    },
+    {
+      "id": "f10",
+      "category": "inclusion",
+      "statement": "Inclusion: type 2 diabetic for at least 3 months.",
+      "value": "3 months",
+      "quote": "Type 2 diabetic for at least 3 months",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f11",
+      "category": "inclusion",
+      "statement": "Inclusion: arrived in France less than 7 years ago.",
+      "value": "7 years",
+      "quote": "Arrived in France less than 7 years ago",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f12",
+      "category": "inclusion",
+      "statement": "Inclusion: adult patient (age 18).",
+      "value": "18 years",
+      "quote": "Adult patient (age 18)",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f13",
+      "category": "inclusion",
+      "statement": "Inclusion: speaks French or English.",
+      "value": null,
+      "quote": "Speaking French or English",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f14",
+      "category": "exclusion",
+      "statement": "Exclusion: minor patient (<18 years).",
+      "value": "18 years",
+      "quote": "Minor patient (age \\< 18 years)",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f15",
+      "category": "exclusion",
+      "statement": "Exclusion: type 1 diabetes.",
+      "value": null,
+      "quote": "Type 1 diabetes",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f16",
+      "category": "exclusion",
+      "statement": "Exclusion: does not speak French or English.",
+      "value": null,
+      "quote": "Does not speak French or English",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f17",
+      "category": "exclusion",
+      "statement": "Exclusion: patient opposed to data use or refusing participation.",
+      "value": null,
+      "quote": "Patient who has expressed opposition to the use of his data, or his refusal to participate",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f18",
+      "category": "population",
+      "statement": "Sex: all.",
+      "value": null,
+      "quote": "ALL",
+      "source_path": "protocolSection.eligibilityModule.sex"
+    },
+    {
+      "id": "f19",
+      "category": "population",
+      "statement": "Minimum age 18 years.",
+      "value": "18 years",
+      "quote": "18 Years",
+      "source_path": "protocolSection.eligibilityModule.minimumAge"
+    },
+    {
+      "id": "f20",
+      "category": "population",
+      "statement": "Participants selected from type 2 diabetes patients attending Centre Hospitalier St Denis.",
+      "value": null,
+      "quote": "The study participants will be selected from patients diagnosed with type 2 diabetes who are attending the Centre Hospitalier St Denis.",
+      "source_path": "protocolSection.eligibilityModule.studyPopulation"
+    },
+    {
+      "id": "f21",
+      "category": "population",
+      "statement": "Population primarily migrants from socioeconomically disadvantaged backgrounds, possibly facing language, cultural and healthcare access barriers.",
+      "value": null,
+      "quote": "The population will primarily consist of migrants from socioeconomically disadvantaged backgrounds, including those who may face barriers such as language differences, cultural challenges, and limited access to healthcare.",
+      "source_path": "protocolSection.eligibilityModule.studyPopulation"
+    },
+    {
+      "id": "f22",
+      "category": "outcome",
+      "statement": "Primary outcome: representation of food in diabetes care in migrants.",
+      "value": null,
+      "quote": "Representation of food in the care of diabetes in migrants Description",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+    },
+    {
+      "id": "f23",
+      "category": "outcome",
+      "statement": "Primary outcome assessed via semi-structured interviews on understanding, acceptance and application of dietary aspects of care.",
+      "value": null,
+      "quote": "Through semi-structured interviews, the study will evaluate whether the food-related aspects of care are understood, accepted, and applied in practice by the migrant population, considering cultural and socio-economic factors.",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+    },
+    {
+      "id": "f24",
+      "category": "outcome",
+      "statement": "Primary outcome time frame: enrollment.",
+      "value": null,
+      "quote": "enrollment",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+    },
+    {
+      "id": "f25",
+      "category": "dates",
+      "statement": "Actual start date 2024-09-01.",
+      "value": "2024-09-01",
+      "quote": "2024-09-01",
+      "source_path": "protocolSection.statusModule.startDateStruct.date"
+    },
+    {
+      "id": "f26",
+      "category": "dates",
+      "statement": "Estimated primary completion date 2025-09-01.",
+      "value": "2025-09-01",
+      "quote": "2025-09-01",
+      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+    },
+    {
+      "id": "f27",
+      "category": "dates",
+      "statement": "Estimated study completion date 2025-09-01.",
+      "value": "2025-09-01",
+      "quote": "2025-09-01",
+      "source_path": "protocolSection.statusModule.completionDateStruct.date"
+    },
+    {
+      "id": "f28",
+      "category": "status",
+      "statement": "Overall status: recruiting (verified 2025-05).",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.statusModule.overallStatus"
+    },
+    {
+      "id": "f29",
+      "category": "location",
+      "statement": "Site: Centre Hospitalier de Saint-Denis.",
+      "value": null,
+      "quote": "Centre Hospitalier (CH) de Saint-Denis",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+    },
+    {
+      "id": "f30",
+      "category": "location",
+      "statement": "Country: France.",
+      "value": null,
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+    }
+  ],
+  "rejected_facts": [],
+  "readability": {
+    "original": {
+      "lang": "en",
+      "score": 24.53,
+      "raw_score": 24.53,
+      "level": "university_graduate",
+      "method": "flesch_reading_ease",
+      "approximate": true,
+      "words": 73
+    },
+    "simple": {
+      "lang": "fr",
+      "score": 59.71,
+      "raw_score": 59.71,
+      "level": "grade_10_12",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 353
+    },
+    "detailed": {
+      "lang": "fr",
+      "score": 54.8,
+      "raw_score": 54.8,
+      "level": "grade_10_12",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 604
+    }
+  },
+  "verification": {
+    "simple": {
+      "fact_sentences_checked": 28,
+      "fact_sentences_validated": 28,
+      "fact_sentences_flagged": 0
+    },
+    "detailed": {
+      "fact_sentences_checked": 34,
+      "fact_sentences_validated": 34,
+      "fact_sentences_flagged": 0
+    },
+    "facts_extracted": 30,
+    "quotes_found_in_registry": 30
+  },
+  "sentence_lengths": {
+    "simple": {
+      "sentence_count": 31,
+      "mean_sentence_words": 11.39,
+      "max_sentence_words": 20,
+      "sentences_over_15_words": 4
+    },
+    "detailed": {
+      "sentence_count": 39,
+      "mean_sentence_words": 15.49,
+      "max_sentence_words": 31,
+      "sentences_over_15_words": 20
+    }
+  }
+}

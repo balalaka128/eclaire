@@ -1,0 +1,2250 @@
+{
+  "title": {
+    "text": "Le sonlicromanol peut-il réduire la fatigue liée à la mutation m.3243A>G ?",
+    "fact_ids": [
+      "f1",
+      "f5"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Le sonlicromanol peut-il réduire la fatigue liée à la mutation m.3243A>G ?",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "A Phase III, Randomised, Double-blind, Placebo-controlled, Parallel-group, Pivotal Trial to Assess the Efficacy and Safety of Sonlicromanol in Adult Subjects With a Genetically Confirmed Mitochondrial DNA tRNALeu(UUR) m.3243A>G Variant",
+        "source_path": "protocolSection.identificationModule.officialTitle"
+      },
+      {
+        "fact_id": "f5",
+        "quote": "The KHENERFIN study aims to determine whether the study medicine, sonlicromanol, is able to reduce symptoms of fatigue and the impact of fatigue on daily life, and whether sonlicromanol is able to improve physical abilities of people like balance control and lower limb skeletal muscle strength in people with mitochondrial disease.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Une étude compare le sonlicromanol à un placebo chez des adultes porteurs de m.3243A>G.",
+    "fact_ids": [
+      "f1",
+      "f8"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Une étude compare le sonlicromanol à un placebo chez des adultes porteurs de m.3243A>G.",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "A Phase III, Randomised, Double-blind, Placebo-controlled, Parallel-group, Pivotal Trial to Assess the Efficacy and Safety of Sonlicromanol in Adult Subjects With a Genetically Confirmed Mitochondrial DNA tRNALeu(UUR) m.3243A>G Variant",
+        "source_path": "protocolSection.identificationModule.officialTitle"
+      },
+      {
+        "fact_id": "f8",
+        "quote": "220 subjects, with a confirmed mitochondrial DNA tRNALeu(UUR) 3243A\\>G mutation will be randomised in a 1:1 ratio to receive oral administration of 90 mg sonlicromanol (100 mg sonlicromanol.HCl) or placebo twice daily.",
+        "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+      }
+    ]
+  },
+  "correction_attempted": false,
+  "corrected_sentences": 0,
+  "initially_flagged_sentences": 0,
+  "correction_error": null,
+  "status": "validated",
+  "sections": [
+    {
+      "heading": "Explique-moi ce projet",
+      "simple": [
+        {
+          "text": "L'étude cherche à savoir si le sonlicromanol réduit la fatigue et son poids sur la vie quotidienne.",
+          "fact_ids": [
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude cherche à savoir si le sonlicromanol réduit la fatigue et son poids sur la vie quotidienne.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "The KHENERFIN study aims to determine whether the study medicine, sonlicromanol, is able to reduce symptoms of fatigue and the impact of fatigue on daily life, and whether sonlicromanol is able to improve physical abilities of people like balance control and lower limb skeletal muscle strength in people with mitochondrial disease.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Elle vérifie en plus si ce médicament améliore l'équilibre et la force des muscles des jambes.",
+          "fact_ids": [
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle vérifie en plus si ce médicament améliore l'équilibre et la force des muscles des jambes.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "The KHENERFIN study aims to determine whether the study medicine, sonlicromanol, is able to reduce symptoms of fatigue and the impact of fatigue on daily life, and whether sonlicromanol is able to improve physical abilities of people like balance control and lower limb skeletal muscle strength in people with mitochondrial disease.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Le sonlicromanol est comparé à un placebo, c'est-à-dire un faux médicament, sans produit actif.",
+          "fact_ids": [
+            "f1",
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le sonlicromanol est comparé à un placebo, c'est-à-dire un faux médicament, sans produit actif.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "A Phase III, Randomised, Double-blind, Placebo-controlled, Parallel-group, Pivotal Trial to Assess the Efficacy and Safety of Sonlicromanol in Adult Subjects With a Genetically Confirmed Mitochondrial DNA tRNALeu(UUR) m.3243A>G Variant",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            },
+            {
+              "fact_id": "f8",
+              "quote": "220 subjects, with a confirmed mitochondrial DNA tRNALeu(UUR) 3243A\\>G mutation will be randomised in a 1:1 ratio to receive oral administration of 90 mg sonlicromanol (100 mg sonlicromanol.HCl) or placebo twice daily.",
+              "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+            }
+          ]
+        },
+        {
+          "text": "Les groupes sont formés par tirage au sort, donc ce n'est ni vous ni le médecin qui choisissez.",
+          "fact_ids": [
+            "f1",
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les groupes sont formés par tirage au sort, donc ce n'est ni vous ni le médecin qui choisissez.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "A Phase III, Randomised, Double-blind, Placebo-controlled, Parallel-group, Pivotal Trial to Assess the Efficacy and Safety of Sonlicromanol in Adult Subjects With a Genetically Confirmed Mitochondrial DNA tRNALeu(UUR) m.3243A>G Variant",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            },
+            {
+              "fact_id": "f8",
+              "quote": "220 subjects, with a confirmed mitochondrial DNA tRNALeu(UUR) 3243A\\>G mutation will be randomised in a 1:1 ratio to receive oral administration of 90 mg sonlicromanol (100 mg sonlicromanol.HCl) or placebo twice daily.",
+              "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+            }
+          ]
+        },
+        {
+          "text": "Pendant l'étude, ni les participants ni l'équipe ne savent qui reçoit le vrai médicament.",
+          "fact_ids": [
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pendant l'étude, ni les participants ni l'équipe ne savent qui reçoit le vrai médicament.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "Trial personnel and subjects will be blinded to treatment until the database is locked.",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.maskingDescription"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Cette étude cherche à déterminer si le sonlicromanol réduit les symptômes de fatigue et leur impact sur la vie quotidienne, et s'il améliore l'équilibre et la force musculaire des membres inférieurs.",
+          "fact_ids": [
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Cette étude cherche à déterminer si le sonlicromanol réduit les symptômes de fatigue et leur impact sur la vie quotidienne, et s'il améliore l'équilibre et la force musculaire des membres inférieurs.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "The KHENERFIN study aims to determine whether the study medicine, sonlicromanol, is able to reduce symptoms of fatigue and the impact of fatigue on daily life, and whether sonlicromanol is able to improve physical abilities of people like balance control and lower limb skeletal muscle strength in people with mitochondrial disease.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Il s'agit d'un essai de phase III, randomisé, en double aveugle, contrôlé contre placebo et en groupes parallèles, chez des adultes porteurs du variant m.3243A>G.",
+          "fact_ids": [
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il s'agit d'un essai de phase III, randomisé, en double aveugle, contrôlé contre placebo et en groupes parallèles, chez des adultes porteurs du variant m.3243A>G.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "A Phase III, Randomised, Double-blind, Placebo-controlled, Parallel-group, Pivotal Trial to Assess the Efficacy and Safety of Sonlicromanol in Adult Subjects With a Genetically Confirmed Mitochondrial DNA tRNALeu(UUR) m.3243A>G Variant",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            }
+          ]
+        },
+        {
+          "text": "Au total, 220 participants doivent être répartis par tirage au sort, à parts égales (1:1), entre le sonlicromanol 90 mg et un placebo, pris deux fois par jour, dans plusieurs centres.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Au total, 220 participants doivent être répartis par tirage au sort, à parts égales (1:1), entre le sonlicromanol 90 mg et un placebo, pris deux fois par jour, dans plusieurs centres.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "220 subjects, with a confirmed mitochondrial DNA tRNALeu(UUR) 3243A\\>G mutation will be randomised in a 1:1 ratio to receive oral administration of 90 mg sonlicromanol (100 mg sonlicromanol.HCl) or placebo twice daily.",
+              "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+            }
+          ]
+        },
+        {
+          "text": "Les participants comme l'équipe de l'étude ignorent quel produit est reçu, jusqu'au verrouillage de la base de données.",
+          "fact_ids": [
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participants comme l'équipe de l'étude ignorent quel produit est reçu, jusqu'au verrouillage de la base de données.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "Trial personnel and subjects will be blinded to treatment until the database is locked.",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.maskingDescription"
+            }
+          ]
+        },
+        {
+          "text": "Les deux critères principaux sont l'évolution du score de fatigue Neuro-QoL Fatigue SF v1 et l'évolution du temps nécessaire au test 5xSST, comparées au placebo à la semaine 52.",
+          "fact_ids": [
+            "f12",
+            "f13"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les deux critères principaux sont l'évolution du score de fatigue Neuro-QoL Fatigue SF v1 et l'évolution du temps nécessaire au test 5xSST, comparées au placebo à la semaine 52.",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "Change from baseline compared to placebo at week 52 and at other relevant study visits of the Quality of Life in Neurological Disorders Fatigue Short Form version 1 (Neuro-QoL Fatigue - SF v1)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "Change from Baseline compared to placebo at week 52 and at other relevant study visits of the 5xSST in total time (in seconds) to complete the 5xSTS.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].description"
+            }
+          ]
+        },
+        {
+          "text": "D'autres questionnaires et échelles sont prévus : SF-36, PROMIS Fatigue PMD SF, BDI-2, PGI-S et CGI-S, ainsi que l'échelle exploratoire NMDAS.",
+          "fact_ids": [
+            "f15",
+            "f16",
+            "f17",
+            "f18",
+            "f19",
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres questionnaires et échelles sont prévus : SF-36, PROMIS Fatigue PMD SF, BDI-2, PGI-S et CGI-S, ainsi que l'échelle exploratoire NMDAS.",
+          "original": [
+            {
+              "fact_id": "f15",
+              "quote": "36-Item Short Form Survey (SF-36)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f16",
+              "quote": "The PROMIS Fatigue Primary Mitochondrial Disease Short Form (PROMIS) Fatigue PMD SF)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "Beck Depression Inventory-2 (BDI-2)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+            },
+            {
+              "fact_id": "f18",
+              "quote": "Patient-scored Global Impression of Severity scale (PGI-S)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].measure"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "Clinician-scored Global Impression of Severity (CGI-S)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].measure"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "Newcastle Mitochondrial Disease Adult Scale (NMDAS)",
+              "source_path": "protocolSection.outcomesModule.otherOutcomes[0].measure"
+            }
+          ]
+        },
+        {
+          "text": "Ces critères décrivent ce qui sera mesuré pendant l'étude, et non des résultats déjà observés.",
+          "fact_ids": [
+            "f12",
+            "f13"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ces critères décrivent ce qui sera mesuré pendant l'étude, et non des résultats déjà observés.",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "Change from baseline compared to placebo at week 52 and at other relevant study visits of the Quality of Life in Neurological Disorders Fatigue Short Form version 1 (Neuro-QoL Fatigue - SF v1)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "Change from Baseline compared to placebo at week 52 and at other relevant study visits of the 5xSST in total time (in seconds) to complete the 5xSTS.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].description"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f5",
+          "quote": "The KHENERFIN study aims to determine whether the study medicine, sonlicromanol, is able to reduce symptoms of fatigue and the impact of fatigue on daily life, and whether sonlicromanol is able to improve physical abilities of people like balance control and lower limb skeletal muscle strength in people with mitochondrial disease.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f1",
+          "quote": "A Phase III, Randomised, Double-blind, Placebo-controlled, Parallel-group, Pivotal Trial to Assess the Efficacy and Safety of Sonlicromanol in Adult Subjects With a Genetically Confirmed Mitochondrial DNA tRNALeu(UUR) m.3243A>G Variant",
+          "source_path": "protocolSection.identificationModule.officialTitle"
+        },
+        {
+          "fact_id": "f8",
+          "quote": "220 subjects, with a confirmed mitochondrial DNA tRNALeu(UUR) 3243A\\>G mutation will be randomised in a 1:1 ratio to receive oral administration of 90 mg sonlicromanol (100 mg sonlicromanol.HCl) or placebo twice daily.",
+          "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+        },
+        {
+          "fact_id": "f9",
+          "quote": "Trial personnel and subjects will be blinded to treatment until the database is locked.",
+          "source_path": "protocolSection.designModule.designInfo.maskingInfo.maskingDescription"
+        },
+        {
+          "fact_id": "f12",
+          "quote": "Change from baseline compared to placebo at week 52 and at other relevant study visits of the Quality of Life in Neurological Disorders Fatigue Short Form version 1 (Neuro-QoL Fatigue - SF v1)",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "Change from Baseline compared to placebo at week 52 and at other relevant study visits of the 5xSST in total time (in seconds) to complete the 5xSTS.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].description"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "36-Item Short Form Survey (SF-36)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "The PROMIS Fatigue Primary Mitochondrial Disease Short Form (PROMIS) Fatigue PMD SF)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "Beck Depression Inventory-2 (BDI-2)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "Patient-scored Global Impression of Severity scale (PGI-S)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].measure"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "Clinician-scored Global Impression of Severity (CGI-S)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].measure"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "Newcastle Mitochondrial Disease Adult Scale (NMDAS)",
+          "source_path": "protocolSection.outcomesModule.otherOutcomes[0].measure"
+        }
+      ]
+    },
+    {
+      "heading": "Pour qui est-ce fait ?",
+      "simple": [
+        {
+          "text": "L'étude concerne des hommes et des femmes de 18 ans ou plus, avec une maladie mitochondriale primaire touchant plusieurs organes.",
+          "fact_ids": [
+            "f24"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude concerne des hommes et des femmes de 18 ans ou plus, avec une maladie mitochondriale primaire touchant plusieurs organes.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "Males and females aged ≥18 years with a multi-system primary mitochondrial disease.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "La mutation m.3243A>G doit être confirmée et présente dans au moins 20 % de l'ADN des globules blancs, chiffre ajusté à l'âge.",
+          "fact_ids": [
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La mutation m.3243A>G doit être confirmée et présente dans au moins 20 % de l'ADN des globules blancs, chiffre ajusté à l'âge.",
+          "original": [
+            {
+              "fact_id": "f25",
+              "quote": "A confirmed mitochondrial DNA tRNALeu(UUR) m.3243A\\>G mutation (m.3243A\\>G PMD) plus an age adjusted heteroplasmy percentage ≥ 20% in white blood cells",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Il faut une fatigue durable depuis au moins 3 mois, et un score supérieur à 22 au questionnaire de fatigue Neuro-QoL.",
+          "fact_ids": [
+            "f26",
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il faut une fatigue durable depuis au moins 3 mois, et un score supérieur à 22 au questionnaire de fatigue Neuro-QoL.",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "Patient self-reported chronic fatigue for at least 3 months prior to the Screening Visit and recorded in the clinical patient files",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f27",
+              "quote": "Presence of fatigue (raw total score \\>22), assessed by Neuro-QoL SFv1-F at Screening.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Pour le test du lever de chaise 5 fois de suite, il faut mettre au moins 11 secondes, mais moins de 30 secondes.",
+          "fact_ids": [
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pour le test du lever de chaise 5 fois de suite, il faut mettre au moins 11 secondes, mais moins de 30 secondes.",
+          "original": [
+            {
+              "fact_id": "f28",
+              "quote": "5xSST at Screening and Baseline should be ≥ 11 seconds and participant must demonstrate the ability to complete the test at baseline (i.e., complete the test within 30 seconds).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ne peuvent pas participer les personnes ayant pris un médicament expérimental dans les 3 derniers mois.",
+          "fact_ids": [
+            "f29"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ne peuvent pas participer les personnes ayant pris un médicament expérimental dans les 3 derniers mois.",
+          "original": [
+            {
+              "fact_id": "f29",
+              "quote": "Treatment with any IMP within 3 months (or 5 times the half-life of the IMP, whichever is longer) prior to screening",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Sont exclues les personnes avec une maladie importante du cœur ou des poumons, ou un cœur soudain défaillant depuis moins de 3 mois.",
+          "fact_ids": [
+            "f30",
+            "f33"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sont exclues les personnes avec une maladie importante du cœur ou des poumons, ou un cœur soudain défaillant depuis moins de 3 mois.",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "Clinically significant respiratory disease and/or cardiac disease (medical history or current clinical findings) in the opinion of the investigator.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f33",
+              "quote": "History of acute heart failure (within the last 3 months).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "D'autres troubles cardiaques excluent : un cœur qui pompe trop faiblement, un rythme électrique anormal à l'électrocardiogramme ou un blocage important du signal électrique du cœur.",
+          "fact_ids": [
+            "f31",
+            "f32",
+            "f34"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres troubles cardiaques excluent : un cœur qui pompe trop faiblement, un rythme électrique anormal à l'électrocardiogramme ou un blocage important du signal électrique du cœur.",
+          "original": [
+            {
+              "fact_id": "f31",
+              "quote": "Left ventricular dysfunction (LVEF \\<52% in men and \\< 54% in women)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f32",
+              "quote": "Abnormal QTcF interval \\[QTcF \\> 450 msec (men) or QTcF \\> 470 msec (women) = abnormally long QTcF",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "Higher degree of AV-blocks (AVB II° or III°).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude s'adresse aux hommes et aux femmes de 18 ans ou plus atteints d'une maladie mitochondriale primaire multisystémique, c'est-à-dire touchant plusieurs organes.",
+          "fact_ids": [
+            "f24"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude s'adresse aux hommes et aux femmes de 18 ans ou plus atteints d'une maladie mitochondriale primaire multisystémique, c'est-à-dire touchant plusieurs organes.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "Males and females aged ≥18 years with a multi-system primary mitochondrial disease.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "La mutation m.3243A>G doit être confirmée, avec une hétéroplasmie ajustée à l'âge d'au moins 20 % dans les globules blancs, c'est-à-dire la part de l'ADN mitochondrial qui porte la mutation.",
+          "fact_ids": [
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La mutation m.3243A>G doit être confirmée, avec une hétéroplasmie ajustée à l'âge d'au moins 20 % dans les globules blancs, c'est-à-dire la part de l'ADN mitochondrial qui porte la mutation.",
+          "original": [
+            {
+              "fact_id": "f25",
+              "quote": "A confirmed mitochondrial DNA tRNALeu(UUR) m.3243A\\>G mutation (m.3243A\\>G PMD) plus an age adjusted heteroplasmy percentage ≥ 20% in white blood cells",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Une fatigue chronique, déclarée par la personne depuis au moins 3 mois et notée dans son dossier médical, est nécessaire, avec un score brut de fatigue Neuro-QoL supérieur à 22 au dépistage.",
+          "fact_ids": [
+            "f26",
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une fatigue chronique, déclarée par la personne depuis au moins 3 mois et notée dans son dossier médical, est nécessaire, avec un score brut de fatigue Neuro-QoL supérieur à 22 au dépistage.",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "Patient self-reported chronic fatigue for at least 3 months prior to the Screening Visit and recorded in the clinical patient files",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f27",
+              "quote": "Presence of fatigue (raw total score \\>22), assessed by Neuro-QoL SFv1-F at Screening.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Le test 5xSST, qui consiste à se lever 5 fois d'une chaise, doit durer au moins 11 secondes au dépistage et à l'inclusion, et être réalisé en moins de 30 secondes.",
+          "fact_ids": [
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le test 5xSST, qui consiste à se lever 5 fois d'une chaise, doit durer au moins 11 secondes au dépistage et à l'inclusion, et être réalisé en moins de 30 secondes.",
+          "original": [
+            {
+              "fact_id": "f28",
+              "quote": "5xSST at Screening and Baseline should be ≥ 11 seconds and participant must demonstrate the ability to complete the test at baseline (i.e., complete the test within 30 seconds).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ne peuvent pas participer les personnes traitées par un médicament expérimental dans les 3 mois précédents, ou ayant une maladie respiratoire ou cardiaque cliniquement significative.",
+          "fact_ids": [
+            "f29",
+            "f30"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ne peuvent pas participer les personnes traitées par un médicament expérimental dans les 3 mois précédents, ou ayant une maladie respiratoire ou cardiaque cliniquement significative.",
+          "original": [
+            {
+              "fact_id": "f29",
+              "quote": "Treatment with any IMP within 3 months (or 5 times the half-life of the IMP, whichever is longer) prior to screening",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f30",
+              "quote": "Clinically significant respiratory disease and/or cardiac disease (medical history or current clinical findings) in the opinion of the investigator.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Certains problèmes cardiaques excluent aussi : une insuffisance cardiaque aiguë dans les 3 derniers mois, une fraction d'éjection du ventricule gauche, qui mesure la force de pompage du cœur, inférieure à 52 % chez les hommes ou à 54 % chez les femmes, ou un bloc auriculo-ventriculaire de degré II ou III.",
+          "fact_ids": [
+            "f33",
+            "f31",
+            "f34"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Certains problèmes cardiaques excluent aussi : une insuffisance cardiaque aiguë dans les 3 derniers mois, une fraction d'éjection du ventricule gauche, qui mesure la force de pompage du cœur, inférieure à 52 % chez les hommes ou à 54 % chez les femmes, ou un bloc auriculo-ventriculaire de degré II ou III.",
+          "original": [
+            {
+              "fact_id": "f33",
+              "quote": "History of acute heart failure (within the last 3 months).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "Left ventricular dysfunction (LVEF \\<52% in men and \\< 54% in women)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "Higher degree of AV-blocks (AVB II° or III°).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Un intervalle QTcF anormalement long à l'électrocardiogramme, soit plus de 450 ms chez les hommes ou plus de 470 ms chez les femmes, empêche également la participation.",
+          "fact_ids": [
+            "f32"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un intervalle QTcF anormalement long à l'électrocardiogramme, soit plus de 450 ms chez les hommes ou plus de 470 ms chez les femmes, empêche également la participation.",
+          "original": [
+            {
+              "fact_id": "f32",
+              "quote": "Abnormal QTcF interval \\[QTcF \\> 450 msec (men) or QTcF \\> 470 msec (women) = abnormally long QTcF",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "D'autres critères existent, le centre les vérifiera.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres critères existent, le centre les vérifiera.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f24",
+          "quote": "Males and females aged ≥18 years with a multi-system primary mitochondrial disease.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f25",
+          "quote": "A confirmed mitochondrial DNA tRNALeu(UUR) m.3243A\\>G mutation (m.3243A\\>G PMD) plus an age adjusted heteroplasmy percentage ≥ 20% in white blood cells",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f26",
+          "quote": "Patient self-reported chronic fatigue for at least 3 months prior to the Screening Visit and recorded in the clinical patient files",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "Presence of fatigue (raw total score \\>22), assessed by Neuro-QoL SFv1-F at Screening.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f28",
+          "quote": "5xSST at Screening and Baseline should be ≥ 11 seconds and participant must demonstrate the ability to complete the test at baseline (i.e., complete the test within 30 seconds).",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f29",
+          "quote": "Treatment with any IMP within 3 months (or 5 times the half-life of the IMP, whichever is longer) prior to screening",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "Clinically significant respiratory disease and/or cardiac disease (medical history or current clinical findings) in the opinion of the investigator.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f33",
+          "quote": "History of acute heart failure (within the last 3 months).",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f31",
+          "quote": "Left ventricular dysfunction (LVEF \\<52% in men and \\< 54% in women)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f32",
+          "quote": "Abnormal QTcF interval \\[QTcF \\> 450 msec (men) or QTcF \\> 470 msec (women) = abnormally long QTcF",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f34",
+          "quote": "Higher degree of AV-blocks (AVB II° or III°).",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        }
+      ]
+    },
+    {
+      "heading": "À quoi ressemblera ma participation ?",
+      "simple": [
+        {
+          "text": "La participation dure environ 60 semaines au total.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La participation dure environ 60 semaines au total.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "A final follow-up visit is scheduled 2 weeks after taking the last dose of study medication. Total study duration is approximately 60 weeks.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "D'abord, une période de vérification de 4 semaines maximum permet de voir si la personne peut participer.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'abord, une période de vérification de 4 semaines maximum permet de voir si la personne peut participer.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "During the screening period, which lasts a maximum of 4 weeks, it is assessed whether the potential participant meets all requirements to participate in the study.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Ensuite, le sonlicromanol 90 mg ou le placebo se prend deux fois par jour pendant 52 semaines.",
+          "fact_ids": [
+            "f10",
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ensuite, le sonlicromanol 90 mg ou le placebo se prend deux fois par jour pendant 52 semaines.",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "Administration of 90 mg sonlicromanol (100 mg sonlicromanol.HCl) twice daily during 52 weeks",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f11",
+              "quote": "Administration of 100 mg placebo twice daily during 52 weeks",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Des mesures sont prévues au dépistage, au jour 1, puis aux semaines 13, 26, 39 et 52.",
+          "fact_ids": [
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Des mesures sont prévues au dépistage, au jour 1, puis aux semaines 13, 26, 39 et 52.",
+          "original": [
+            {
+              "fact_id": "f14",
+              "quote": "Screening, Baseline (Day 1), Weeks 13, 26, 39, 52 (End of Trial Visit)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Votre cœur est surveillé par électrocardiogramme, un enregistrement de son activité électrique.",
+          "fact_ids": [
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Votre cœur est surveillé par électrocardiogramme, un enregistrement de son activité électrique.",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "12 lead ECG parameter data QTcF (Fridericia) will be summarised.",
+              "source_path": "protocolSection.outcomesModule.otherOutcomes[9].description"
+            }
+          ]
+        },
+        {
+          "text": "Une dernière visite de suivi a lieu 2 semaines après la dernière dose.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une dernière visite de suivi a lieu 2 semaines après la dernière dose.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "A final follow-up visit is scheduled 2 weeks after taking the last dose of study medication. Total study duration is approximately 60 weeks.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "La participation commence par une période de dépistage de 4 semaines maximum, pendant laquelle l'équipe vérifie que toutes les conditions sont remplies.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La participation commence par une période de dépistage de 4 semaines maximum, pendant laquelle l'équipe vérifie que toutes les conditions sont remplies.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "During the screening period, which lasts a maximum of 4 weeks, it is assessed whether the potential participant meets all requirements to participate in the study.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Le groupe expérimental reçoit 90 mg de sonlicromanol (100 mg de chlorhydrate de sonlicromanol) deux fois par jour pendant 52 semaines.",
+          "fact_ids": [
+            "f10"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le groupe expérimental reçoit 90 mg de sonlicromanol (100 mg de chlorhydrate de sonlicromanol) deux fois par jour pendant 52 semaines.",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "Administration of 90 mg sonlicromanol (100 mg sonlicromanol.HCl) twice daily during 52 weeks",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Le groupe comparateur reçoit un placebo de 100 mg deux fois par jour pendant 52 semaines.",
+          "fact_ids": [
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le groupe comparateur reçoit un placebo de 100 mg deux fois par jour pendant 52 semaines.",
+          "original": [
+            {
+              "fact_id": "f11",
+              "quote": "Administration of 100 mg placebo twice daily during 52 weeks",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Les critères principaux sont évalués au dépistage, au jour 1, puis aux semaines 13, 26, 39 et 52, cette dernière étant la visite de fin d'essai.",
+          "fact_ids": [
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les critères principaux sont évalués au dépistage, au jour 1, puis aux semaines 13, 26, 39 et 52, cette dernière étant la visite de fin d'essai.",
+          "original": [
+            {
+              "fact_id": "f14",
+              "quote": "Screening, Baseline (Day 1), Weeks 13, 26, 39, 52 (End of Trial Visit)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "À la semaine 39, des mesures de la quantité de médicament dans le sang sont prévues avant la prise, puis 1, 2, 4, 6 et 8 heures après.",
+          "fact_ids": [
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "À la semaine 39, des mesures de la quantité de médicament dans le sang sont prévues avant la prise, puis 1, 2, 4, 6 et 8 heures après.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "Week 39: pre-dose, and at 1, 2, 4, 6, 8 hours post dosing.",
+              "source_path": "protocolSection.outcomesModule.otherOutcomes[16].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "La sécurité est suivie par la nature, la fréquence et la sévérité des effets indésirables apparus depuis le début du traitement jusqu'à 14 jours après la dernière dose, ainsi que par le paramètre QTcF de l'électrocardiogramme.",
+          "fact_ids": [
+            "f21",
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La sécurité est suivie par la nature, la fréquence et la sévérité des effets indésirables apparus depuis le début du traitement jusqu'à 14 jours après la dernière dose, ainsi que par le paramètre QTcF de l'électrocardiogramme.",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "A TEAE is defined as an adverse event (AE) observed after starting administration of the investigational product (IP) to 14 days after last dose of IP.",
+              "source_path": "protocolSection.outcomesModule.otherOutcomes[6].description"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "12 lead ECG parameter data QTcF (Fridericia) will be summarised.",
+              "source_path": "protocolSection.outcomesModule.otherOutcomes[9].description"
+            }
+          ]
+        },
+        {
+          "text": "Une visite finale de suivi a lieu 2 semaines après la dernière dose, pour une durée totale d'environ 60 semaines.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une visite finale de suivi a lieu 2 semaines après la dernière dose, pour une durée totale d'environ 60 semaines.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "A final follow-up visit is scheduled 2 weeks after taking the last dose of study medication. Total study duration is approximately 60 weeks.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f7",
+          "quote": "A final follow-up visit is scheduled 2 weeks after taking the last dose of study medication. Total study duration is approximately 60 weeks.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f6",
+          "quote": "During the screening period, which lasts a maximum of 4 weeks, it is assessed whether the potential participant meets all requirements to participate in the study.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f10",
+          "quote": "Administration of 90 mg sonlicromanol (100 mg sonlicromanol.HCl) twice daily during 52 weeks",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f11",
+          "quote": "Administration of 100 mg placebo twice daily during 52 weeks",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+        },
+        {
+          "fact_id": "f14",
+          "quote": "Screening, Baseline (Day 1), Weeks 13, 26, 39, 52 (End of Trial Visit)",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "12 lead ECG parameter data QTcF (Fridericia) will be summarised.",
+          "source_path": "protocolSection.outcomesModule.otherOutcomes[9].description"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "Week 39: pre-dose, and at 1, 2, 4, 6, 8 hours post dosing.",
+          "source_path": "protocolSection.outcomesModule.otherOutcomes[16].timeFrame"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "A TEAE is defined as an adverse event (AE) observed after starting administration of the investigational product (IP) to 14 days after last dose of IP.",
+          "source_path": "protocolSection.outcomesModule.otherOutcomes[6].description"
+        }
+      ]
+    },
+    {
+      "heading": "Pourquoi participer ?",
+      "simple": [
+        {
+          "text": "Participer aide à savoir si le sonlicromanol réduit la fatigue et améliore l'équilibre et la force des jambes.",
+          "fact_ids": [
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Participer aide à savoir si le sonlicromanol réduit la fatigue et améliore l'équilibre et la force des jambes.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "The KHENERFIN study aims to determine whether the study medicine, sonlicromanol, is able to reduce symptoms of fatigue and the impact of fatigue on daily life, and whether sonlicromanol is able to improve physical abilities of people like balance control and lower limb skeletal muscle strength in people with mitochondrial disease.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "La fatigue est mesurée par un questionnaire, et la force par le temps mis pour se lever 5 fois d'une chaise.",
+          "fact_ids": [
+            "f12",
+            "f13"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La fatigue est mesurée par un questionnaire, et la force par le temps mis pour se lever 5 fois d'une chaise.",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "Change from baseline compared to placebo at week 52 and at other relevant study visits of the Quality of Life in Neurological Disorders Fatigue Short Form version 1 (Neuro-QoL Fatigue - SF v1)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "Change from Baseline compared to placebo at week 52 and at other relevant study visits of the 5xSST in total time (in seconds) to complete the 5xSTS.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Avec le tirage au sort, une partie des participants reçoit le placebo, sans produit actif.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Avec le tirage au sort, une partie des participants reçoit le placebo, sans produit actif.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "220 subjects, with a confirmed mitochondrial DNA tRNALeu(UUR) 3243A\\>G mutation will be randomised in a 1:1 ratio to receive oral administration of 90 mg sonlicromanol (100 mg sonlicromanol.HCl) or placebo twice daily.",
+              "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+            }
+          ]
+        },
+        {
+          "text": "Les effets indésirables, c'est-à-dire les problèmes de santé apparus pendant le traitement, sont suivis jusqu'à 14 jours après la dernière dose.",
+          "fact_ids": [
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les effets indésirables, c'est-à-dire les problèmes de santé apparus pendant le traitement, sont suivis jusqu'à 14 jours après la dernière dose.",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "A TEAE is defined as an adverse event (AE) observed after starting administration of the investigational product (IP) to 14 days after last dose of IP.",
+              "source_path": "protocolSection.outcomesModule.otherOutcomes[6].description"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude vise à déterminer si le sonlicromanol réduit la fatigue et son impact sur la vie quotidienne, et s'il améliore l'équilibre et la force musculaire des membres inférieurs.",
+          "fact_ids": [
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude vise à déterminer si le sonlicromanol réduit la fatigue et son impact sur la vie quotidienne, et s'il améliore l'équilibre et la force musculaire des membres inférieurs.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "The KHENERFIN study aims to determine whether the study medicine, sonlicromanol, is able to reduce symptoms of fatigue and the impact of fatigue on daily life, and whether sonlicromanol is able to improve physical abilities of people like balance control and lower limb skeletal muscle strength in people with mitochondrial disease.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Il s'agit d'un objectif à vérifier : les effets sont évalués en comparant l'évolution du score de fatigue Neuro-QoL et du temps au test 5xSST avec le placebo à la semaine 52.",
+          "fact_ids": [
+            "f5",
+            "f12",
+            "f13"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il s'agit d'un objectif à vérifier : les effets sont évalués en comparant l'évolution du score de fatigue Neuro-QoL et du temps au test 5xSST avec le placebo à la semaine 52.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "The KHENERFIN study aims to determine whether the study medicine, sonlicromanol, is able to reduce symptoms of fatigue and the impact of fatigue on daily life, and whether sonlicromanol is able to improve physical abilities of people like balance control and lower limb skeletal muscle strength in people with mitochondrial disease.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f12",
+              "quote": "Change from baseline compared to placebo at week 52 and at other relevant study visits of the Quality of Life in Neurological Disorders Fatigue Short Form version 1 (Neuro-QoL Fatigue - SF v1)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "Change from Baseline compared to placebo at week 52 and at other relevant study visits of the 5xSST in total time (in seconds) to complete the 5xSTS.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Comme la répartition se fait par tirage au sort à parts égales, une partie des participants reçoit le placebo pendant 52 semaines.",
+          "fact_ids": [
+            "f8",
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comme la répartition se fait par tirage au sort à parts égales, une partie des participants reçoit le placebo pendant 52 semaines.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "220 subjects, with a confirmed mitochondrial DNA tRNALeu(UUR) 3243A\\>G mutation will be randomised in a 1:1 ratio to receive oral administration of 90 mg sonlicromanol (100 mg sonlicromanol.HCl) or placebo twice daily.",
+              "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+            },
+            {
+              "fact_id": "f11",
+              "quote": "Administration of 100 mg placebo twice daily during 52 weeks",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Les effets indésirables survenus après le début du traitement et jusqu'à 14 jours après la dernière dose sont relevés selon leur nature, leur fréquence et leur sévérité.",
+          "fact_ids": [
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les effets indésirables survenus après le début du traitement et jusqu'à 14 jours après la dernière dose sont relevés selon leur nature, leur fréquence et leur sévérité.",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "A TEAE is defined as an adverse event (AE) observed after starting administration of the investigational product (IP) to 14 days after last dose of IP.",
+              "source_path": "protocolSection.outcomesModule.otherOutcomes[6].description"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f5",
+          "quote": "The KHENERFIN study aims to determine whether the study medicine, sonlicromanol, is able to reduce symptoms of fatigue and the impact of fatigue on daily life, and whether sonlicromanol is able to improve physical abilities of people like balance control and lower limb skeletal muscle strength in people with mitochondrial disease.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f12",
+          "quote": "Change from baseline compared to placebo at week 52 and at other relevant study visits of the Quality of Life in Neurological Disorders Fatigue Short Form version 1 (Neuro-QoL Fatigue - SF v1)",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "Change from Baseline compared to placebo at week 52 and at other relevant study visits of the 5xSST in total time (in seconds) to complete the 5xSTS.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].description"
+        },
+        {
+          "fact_id": "f8",
+          "quote": "220 subjects, with a confirmed mitochondrial DNA tRNALeu(UUR) 3243A\\>G mutation will be randomised in a 1:1 ratio to receive oral administration of 90 mg sonlicromanol (100 mg sonlicromanol.HCl) or placebo twice daily.",
+          "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "A TEAE is defined as an adverse event (AE) observed after starting administration of the investigational product (IP) to 14 days after last dose of IP.",
+          "source_path": "protocolSection.outcomesModule.otherOutcomes[6].description"
+        },
+        {
+          "fact_id": "f11",
+          "quote": "Administration of 100 mg placebo twice daily during 52 weeks",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+        }
+      ]
+    },
+    {
+      "heading": "Que demander à votre médecin ?",
+      "simple": [
+        {
+          "text": "Mon score de fatigue et mon temps au test du lever de chaise correspondent-ils aux critères de l'étude ?",
+          "fact_ids": [
+            "f27",
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mon score de fatigue et mon temps au test du lever de chaise correspondent-ils aux critères de l'étude ?",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "Presence of fatigue (raw total score \\>22), assessed by Neuro-QoL SFv1-F at Screening.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f28",
+              "quote": "5xSST at Screening and Baseline should be ≥ 11 seconds and participant must demonstrate the ability to complete the test at baseline (i.e., complete the test within 30 seconds).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Mon cœur, et notamment mon électrocardiogramme, permet-il d'envisager cette étude ?",
+          "fact_ids": [
+            "f30",
+            "f32"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mon cœur, et notamment mon électrocardiogramme, permet-il d'envisager cette étude ?",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "Clinically significant respiratory disease and/or cardiac disease (medical history or current clinical findings) in the opinion of the investigator.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f32",
+              "quote": "Abnormal QTcF interval \\[QTcF \\> 450 msec (men) or QTcF \\> 470 msec (women) = abnormally long QTcF",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Combien de visites sur place faut-il prévoir, notamment à la semaine 39 avec des prises de sang sur 8 heures ?",
+          "fact_ids": [
+            "f14",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Combien de visites sur place faut-il prévoir, notamment à la semaine 39 avec des prises de sang sur 8 heures ?",
+          "original": [
+            {
+              "fact_id": "f14",
+              "quote": "Screening, Baseline (Day 1), Weeks 13, 26, 39, 52 (End of Trial Visit)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "Week 39: pre-dose, and at 1, 2, 4, 6, 8 hours post dosing.",
+              "source_path": "protocolSection.outcomesModule.otherOutcomes[16].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Comment organiser les déplacements et les rendez-vous ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
+          "original": []
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Mon test génétique confirme-t-il la mutation m.3243A>G avec une hétéroplasmie d'au moins 20 % dans les globules blancs ?",
+          "fact_ids": [
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mon test génétique confirme-t-il la mutation m.3243A>G avec une hétéroplasmie d'au moins 20 % dans les globules blancs ?",
+          "original": [
+            {
+              "fact_id": "f25",
+              "quote": "A confirmed mitochondrial DNA tRNALeu(UUR) m.3243A\\>G mutation (m.3243A\\>G PMD) plus an age adjusted heteroplasmy percentage ≥ 20% in white blood cells",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Mes examens du cœur, comme la fraction d'éjection et l'intervalle QTcF, sont-ils compatibles avec les critères de l'étude ?",
+          "fact_ids": [
+            "f31",
+            "f32"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mes examens du cœur, comme la fraction d'éjection et l'intervalle QTcF, sont-ils compatibles avec les critères de l'étude ?",
+          "original": [
+            {
+              "fact_id": "f31",
+              "quote": "Left ventricular dysfunction (LVEF \\<52% in men and \\< 54% in women)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f32",
+              "quote": "Abnormal QTcF interval \\[QTcF \\> 450 msec (men) or QTcF \\> 470 msec (women) = abnormally long QTcF",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Un médicament expérimental pris récemment pourrait-il poser problème, compte tenu du délai de 3 mois ?",
+          "fact_ids": [
+            "f29"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un médicament expérimental pris récemment pourrait-il poser problème, compte tenu du délai de 3 mois ?",
+          "original": [
+            {
+              "fact_id": "f29",
+              "quote": "Treatment with any IMP within 3 months (or 5 times the half-life of the IMP, whichever is longer) prior to screening",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Comment se déroulent les visites des semaines 13, 26, 39 et 52, et combien de temps dure la journée de prélèvements de la semaine 39 ?",
+          "fact_ids": [
+            "f14",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment se déroulent les visites des semaines 13, 26, 39 et 52, et combien de temps dure la journée de prélèvements de la semaine 39 ?",
+          "original": [
+            {
+              "fact_id": "f14",
+              "quote": "Screening, Baseline (Day 1), Weeks 13, 26, 39, 52 (End of Trial Visit)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "Week 39: pre-dose, and at 1, 2, 4, 6, 8 hours post dosing.",
+              "source_path": "protocolSection.outcomesModule.otherOutcomes[16].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Que faire si un problème de santé survient pendant le traitement ou dans les 14 jours après la dernière dose ?",
+          "fact_ids": [
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Que faire si un problème de santé survient pendant le traitement ou dans les 14 jours après la dernière dose ?",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "A TEAE is defined as an adverse event (AE) observed after starting administration of the investigational product (IP) to 14 days after last dose of IP.",
+              "source_path": "protocolSection.outcomesModule.otherOutcomes[6].description"
+            }
+          ]
+        },
+        {
+          "text": "Quels risques faut-il prendre en compte ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels risques faut-il prendre en compte ?",
+          "original": []
+        },
+        {
+          "text": "Quelles autres possibilités puis-je envisager avec mon médecin ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quelles autres possibilités puis-je envisager avec mon médecin ?",
+          "original": []
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f27",
+          "quote": "Presence of fatigue (raw total score \\>22), assessed by Neuro-QoL SFv1-F at Screening.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f28",
+          "quote": "5xSST at Screening and Baseline should be ≥ 11 seconds and participant must demonstrate the ability to complete the test at baseline (i.e., complete the test within 30 seconds).",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "Clinically significant respiratory disease and/or cardiac disease (medical history or current clinical findings) in the opinion of the investigator.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f32",
+          "quote": "Abnormal QTcF interval \\[QTcF \\> 450 msec (men) or QTcF \\> 470 msec (women) = abnormally long QTcF",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f14",
+          "quote": "Screening, Baseline (Day 1), Weeks 13, 26, 39, 52 (End of Trial Visit)",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "Week 39: pre-dose, and at 1, 2, 4, 6, 8 hours post dosing.",
+          "source_path": "protocolSection.outcomesModule.otherOutcomes[16].timeFrame"
+        },
+        {
+          "fact_id": "f25",
+          "quote": "A confirmed mitochondrial DNA tRNALeu(UUR) m.3243A\\>G mutation (m.3243A\\>G PMD) plus an age adjusted heteroplasmy percentage ≥ 20% in white blood cells",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f31",
+          "quote": "Left ventricular dysfunction (LVEF \\<52% in men and \\< 54% in women)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f29",
+          "quote": "Treatment with any IMP within 3 months (or 5 times the half-life of the IMP, whichever is longer) prior to screening",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "A TEAE is defined as an adverse event (AE) observed after starting administration of the investigational product (IP) to 14 days after last dose of IP.",
+          "source_path": "protocolSection.outcomesModule.otherOutcomes[6].description"
+        }
+      ]
+    },
+    {
+      "heading": "Où ?",
+      "simple": [
+        {
+          "text": "L'étude a lieu dans plusieurs centres, notamment à Boston, Copenhague, Paris, Nimègue et Londres.",
+          "fact_ids": [
+            "f8",
+            "f35",
+            "f36",
+            "f37",
+            "f38",
+            "f39"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude a lieu dans plusieurs centres, notamment à Boston, Copenhague, Paris, Nimègue et Londres.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "220 subjects, with a confirmed mitochondrial DNA tRNALeu(UUR) 3243A\\>G mutation will be randomised in a 1:1 ratio to receive oral administration of 90 mg sonlicromanol (100 mg sonlicromanol.HCl) or placebo twice daily.",
+              "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "Massachusetts General Hospital",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            },
+            {
+              "fact_id": "f36",
+              "quote": "Rigshospitalet, University of Copenhagen",
+              "source_path": "protocolSection.contactsLocationsModule.locations[3].facility"
+            },
+            {
+              "fact_id": "f37",
+              "quote": "Groupe Hospitalier Pitie-Salpetriere - Charles-Foix Clinical Investigation Center Paris-Est",
+              "source_path": "protocolSection.contactsLocationsModule.locations[5].facility"
+            },
+            {
+              "fact_id": "f38",
+              "quote": "Radboud University Medical Center",
+              "source_path": "protocolSection.contactsLocationsModule.locations[8].facility"
+            },
+            {
+              "fact_id": "f39",
+              "quote": "University College London Hospitals NHS Foundation Trust National Hospital for Neurology and Neurosurgery",
+              "source_path": "protocolSection.contactsLocationsModule.locations[9].facility"
+            }
+          ]
+        },
+        {
+          "text": "En France, un centre participe à Paris.",
+          "fact_ids": [
+            "f37"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "En France, un centre participe à Paris.",
+          "original": [
+            {
+              "fact_id": "f37",
+              "quote": "Groupe Hospitalier Pitie-Salpetriere - Charles-Foix Clinical Investigation Center Paris-Est",
+              "source_path": "protocolSection.contactsLocationsModule.locations[5].facility"
+            }
+          ]
+        },
+        {
+          "text": "Commencée le 14 avril 2026, l'étude recrute actuellement des participants.",
+          "fact_ids": [
+            "f2",
+            "f3"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Commencée le 14 avril 2026, l'étude recrute actuellement des participants.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            },
+            {
+              "fact_id": "f3",
+              "quote": "2026-04-14",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "Le centre de Boston ne recrute pas encore.",
+          "fact_ids": [
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le centre de Boston ne recrute pas encore.",
+          "original": [
+            {
+              "fact_id": "f35",
+              "quote": "Massachusetts General Hospital",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            }
+          ]
+        },
+        {
+          "text": "La fin de l'étude est prévue vers septembre 2029.",
+          "fact_ids": [
+            "f4"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La fin de l'étude est prévue vers septembre 2029.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "2029-09",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude est multicentrique et a débuté le 14 avril 2026 ; elle est actuellement en recrutement.",
+          "fact_ids": [
+            "f8",
+            "f2",
+            "f3"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude est multicentrique et a débuté le 14 avril 2026 ; elle est actuellement en recrutement.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "220 subjects, with a confirmed mitochondrial DNA tRNALeu(UUR) 3243A\\>G mutation will be randomised in a 1:1 ratio to receive oral administration of 90 mg sonlicromanol (100 mg sonlicromanol.HCl) or placebo twice daily.",
+              "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+            },
+            {
+              "fact_id": "f2",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            },
+            {
+              "fact_id": "f3",
+              "quote": "2026-04-14",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "En France, elle se déroule au Groupe Hospitalier Pitié-Salpêtrière, à Paris.",
+          "fact_ids": [
+            "f37"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "En France, elle se déroule au Groupe Hospitalier Pitié-Salpêtrière, à Paris.",
+          "original": [
+            {
+              "fact_id": "f37",
+              "quote": "Groupe Hospitalier Pitie-Salpetriere - Charles-Foix Clinical Investigation Center Paris-Est",
+              "source_path": "protocolSection.contactsLocationsModule.locations[5].facility"
+            }
+          ]
+        },
+        {
+          "text": "D'autres centres participent : le Rigshospitalet à Copenhague (Danemark), le Radboud University Medical Center à Nimègue (Pays-Bas) et l'UCLH National Hospital for Neurology and Neurosurgery à Londres.",
+          "fact_ids": [
+            "f36",
+            "f38",
+            "f39"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres centres participent : le Rigshospitalet à Copenhague (Danemark), le Radboud University Medical Center à Nimègue (Pays-Bas) et l'UCLH National Hospital for Neurology and Neurosurgery à Londres.",
+          "original": [
+            {
+              "fact_id": "f36",
+              "quote": "Rigshospitalet, University of Copenhagen",
+              "source_path": "protocolSection.contactsLocationsModule.locations[3].facility"
+            },
+            {
+              "fact_id": "f38",
+              "quote": "Radboud University Medical Center",
+              "source_path": "protocolSection.contactsLocationsModule.locations[8].facility"
+            },
+            {
+              "fact_id": "f39",
+              "quote": "University College London Hospitals NHS Foundation Trust National Hospital for Neurology and Neurosurgery",
+              "source_path": "protocolSection.contactsLocationsModule.locations[9].facility"
+            }
+          ]
+        },
+        {
+          "text": "Le Massachusetts General Hospital, à Boston, fait partie des centres mais ne recrute pas encore.",
+          "fact_ids": [
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le Massachusetts General Hospital, à Boston, fait partie des centres mais ne recrute pas encore.",
+          "original": [
+            {
+              "fact_id": "f35",
+              "quote": "Massachusetts General Hospital",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            }
+          ]
+        },
+        {
+          "text": "La fin de l'étude est estimée à septembre 2029.",
+          "fact_ids": [
+            "f4"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La fin de l'étude est estimée à septembre 2029.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "2029-09",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f8",
+          "quote": "220 subjects, with a confirmed mitochondrial DNA tRNALeu(UUR) 3243A\\>G mutation will be randomised in a 1:1 ratio to receive oral administration of 90 mg sonlicromanol (100 mg sonlicromanol.HCl) or placebo twice daily.",
+          "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+        },
+        {
+          "fact_id": "f35",
+          "quote": "Massachusetts General Hospital",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+        },
+        {
+          "fact_id": "f36",
+          "quote": "Rigshospitalet, University of Copenhagen",
+          "source_path": "protocolSection.contactsLocationsModule.locations[3].facility"
+        },
+        {
+          "fact_id": "f37",
+          "quote": "Groupe Hospitalier Pitie-Salpetriere - Charles-Foix Clinical Investigation Center Paris-Est",
+          "source_path": "protocolSection.contactsLocationsModule.locations[5].facility"
+        },
+        {
+          "fact_id": "f38",
+          "quote": "Radboud University Medical Center",
+          "source_path": "protocolSection.contactsLocationsModule.locations[8].facility"
+        },
+        {
+          "fact_id": "f39",
+          "quote": "University College London Hospitals NHS Foundation Trust National Hospital for Neurology and Neurosurgery",
+          "source_path": "protocolSection.contactsLocationsModule.locations[9].facility"
+        },
+        {
+          "fact_id": "f2",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.statusModule.overallStatus"
+        },
+        {
+          "fact_id": "f3",
+          "quote": "2026-04-14",
+          "source_path": "protocolSection.statusModule.startDateStruct.date"
+        },
+        {
+          "fact_id": "f4",
+          "quote": "2029-09",
+          "source_path": "protocolSection.statusModule.completionDateStruct.date"
+        }
+      ]
+    }
+  ],
+  "flagged_sentences": 0,
+  "scope": "Contrôle automatique des citations, références, nombres et conseils génériques. Il ne prouve pas l'exactitude du sens médical ni l'exhaustivité du résumé.",
+  "registry_id": "NCT06451757",
+  "registry_url": "https://clinicaltrials.gov/study/NCT06451757",
+  "official_title": "KHENERFIN Study: A Trial to Evaluate the Efficacy and Safety of Sonlicromanol in Primary Mitochondrial Diseases",
+  "content_hash": "sha256:fdc7474a5677ba7a9f0ed32ef40ec80d73ce4967ae0760d11277ef75327af243",
+  "version": "explanation-v3",
+  "label": "Résumé généré par IA — voir l'original",
+  "safety_notice": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude. Discutez de toute décision avec votre médecin.",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "design",
+      "statement": "Essai de phase III, randomisé, double aveugle, contrôlé contre placebo, en groupes parallèles, chez des adultes porteurs du variant m.3243A>G",
+      "value": null,
+      "quote": "A Phase III, Randomised, Double-blind, Placebo-controlled, Parallel-group, Pivotal Trial to Assess the Efficacy and Safety of Sonlicromanol in Adult Subjects With a Genetically Confirmed Mitochondrial DNA tRNALeu(UUR) m.3243A>G Variant",
+      "source_path": "protocolSection.identificationModule.officialTitle"
+    },
+    {
+      "id": "f2",
+      "category": "recruitment_status",
+      "statement": "Statut global : en recrutement",
+      "value": "RECRUITING",
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.statusModule.overallStatus"
+    },
+    {
+      "id": "f3",
+      "category": "dates",
+      "statement": "Date de début réelle : 14 avril 2026",
+      "value": "2026-04-14",
+      "quote": "2026-04-14",
+      "source_path": "protocolSection.statusModule.startDateStruct.date"
+    },
+    {
+      "id": "f4",
+      "category": "dates",
+      "statement": "Date estimée de fin de l'étude : septembre 2029",
+      "value": "2029-09",
+      "quote": "2029-09",
+      "source_path": "protocolSection.statusModule.completionDateStruct.date"
+    },
+    {
+      "id": "f5",
+      "category": "purpose",
+      "statement": "Objectif : déterminer si le sonlicromanol réduit la fatigue et son impact, et améliore l'équilibre et la force musculaire des membres inférieurs",
+      "value": null,
+      "quote": "The KHENERFIN study aims to determine whether the study medicine, sonlicromanol, is able to reduce symptoms of fatigue and the impact of fatigue on daily life, and whether sonlicromanol is able to improve physical abilities of people like balance control and lower limb skeletal muscle strength in people with mitochondrial disease.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f6",
+      "category": "visits_duration",
+      "statement": "Dépistage de 4 semaines maximum, suivi final 2 semaines après la dernière dose ; durée totale d'environ 60 semaines",
+      "value": null,
+      "quote": "During the screening period, which lasts a maximum of 4 weeks, it is assessed whether the potential participant meets all requirements to participate in the study.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f7",
+      "category": "visits_duration",
+      "statement": "Durée totale de l'étude environ 60 semaines",
+      "value": "60 weeks",
+      "quote": "A final follow-up visit is scheduled 2 weeks after taking the last dose of study medication. Total study duration is approximately 60 weeks.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f8",
+      "category": "design",
+      "statement": "220 sujets randomisés 1:1 sonlicromanol 90 mg ou placebo deux fois par jour, étude multicentrique",
+      "value": 220,
+      "quote": "220 subjects, with a confirmed mitochondrial DNA tRNALeu(UUR) 3243A\\>G mutation will be randomised in a 1:1 ratio to receive oral administration of 90 mg sonlicromanol (100 mg sonlicromanol.HCl) or placebo twice daily.",
+      "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+    },
+    {
+      "id": "f9",
+      "category": "design",
+      "statement": "Masquage quadruple ; aveugle jusqu'au verrouillage de la base de données",
+      "value": null,
+      "quote": "Trial personnel and subjects will be blinded to treatment until the database is locked.",
+      "source_path": "protocolSection.designModule.designInfo.maskingInfo.maskingDescription"
+    },
+    {
+      "id": "f10",
+      "category": "intervention",
+      "statement": "Bras expérimental : sonlicromanol 90 mg (100 mg de chlorhydrate) deux fois par jour pendant 52 semaines",
+      "value": "90 mg",
+      "quote": "Administration of 90 mg sonlicromanol (100 mg sonlicromanol.HCl) twice daily during 52 weeks",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+    },
+    {
+      "id": "f11",
+      "category": "comparator",
+      "statement": "Comparateur : placebo 100 mg deux fois par jour pendant 52 semaines",
+      "value": null,
+      "quote": "Administration of 100 mg placebo twice daily during 52 weeks",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+    },
+    {
+      "id": "f12",
+      "category": "primary_outcome",
+      "statement": "Critère principal : variation du Neuro-QoL Fatigue SF v1 vs placebo à la semaine 52",
+      "value": null,
+      "quote": "Change from baseline compared to placebo at week 52 and at other relevant study visits of the Quality of Life in Neurological Disorders Fatigue Short Form version 1 (Neuro-QoL Fatigue - SF v1)",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+    },
+    {
+      "id": "f13",
+      "category": "primary_outcome",
+      "statement": "Critère principal : variation du temps au test 5xSST vs placebo à la semaine 52",
+      "value": null,
+      "quote": "Change from Baseline compared to placebo at week 52 and at other relevant study visits of the 5xSST in total time (in seconds) to complete the 5xSTS.",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].description"
+    },
+    {
+      "id": "f14",
+      "category": "visits_duration",
+      "statement": "Évaluations des critères principaux : dépistage, J1, semaines 13, 26, 39, 52",
+      "value": null,
+      "quote": "Screening, Baseline (Day 1), Weeks 13, 26, 39, 52 (End of Trial Visit)",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+    },
+    {
+      "id": "f15",
+      "category": "secondary_outcome",
+      "statement": "Critère secondaire : SF-36",
+      "value": null,
+      "quote": "36-Item Short Form Survey (SF-36)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+    },
+    {
+      "id": "f16",
+      "category": "secondary_outcome",
+      "statement": "Critère secondaire : PROMIS Fatigue PMD SF",
+      "value": null,
+      "quote": "The PROMIS Fatigue Primary Mitochondrial Disease Short Form (PROMIS) Fatigue PMD SF)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+    },
+    {
+      "id": "f17",
+      "category": "secondary_outcome",
+      "statement": "Critère secondaire : BDI-2",
+      "value": null,
+      "quote": "Beck Depression Inventory-2 (BDI-2)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+    },
+    {
+      "id": "f18",
+      "category": "secondary_outcome",
+      "statement": "Critère secondaire : PGI-S",
+      "value": null,
+      "quote": "Patient-scored Global Impression of Severity scale (PGI-S)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].measure"
+    },
+    {
+      "id": "f19",
+      "category": "secondary_outcome",
+      "statement": "Critère secondaire : CGI-S",
+      "value": null,
+      "quote": "Clinician-scored Global Impression of Severity (CGI-S)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].measure"
+    },
+    {
+      "id": "f20",
+      "category": "other_outcome",
+      "statement": "Critère exploratoire : NMDAS",
+      "value": null,
+      "quote": "Newcastle Mitochondrial Disease Adult Scale (NMDAS)",
+      "source_path": "protocolSection.outcomesModule.otherOutcomes[0].measure"
+    },
+    {
+      "id": "f21",
+      "category": "safety_outcome",
+      "statement": "Sécurité évaluée par nature, fréquence et sévérité des EIAT ; EIAT défini jusqu'à 14 jours après la dernière dose",
+      "value": null,
+      "quote": "A TEAE is defined as an adverse event (AE) observed after starting administration of the investigational product (IP) to 14 days after last dose of IP.",
+      "source_path": "protocolSection.outcomesModule.otherOutcomes[6].description"
+    },
+    {
+      "id": "f22",
+      "category": "safety_outcome",
+      "statement": "Paramètre ECG suivi : QTcF (Fridericia)",
+      "value": null,
+      "quote": "12 lead ECG parameter data QTcF (Fridericia) will be summarised.",
+      "source_path": "protocolSection.outcomesModule.otherOutcomes[9].description"
+    },
+    {
+      "id": "f23",
+      "category": "pharmacokinetics",
+      "statement": "PK à la semaine 39 : pré-dose et 1, 2, 4, 6, 8 h après dose",
+      "value": null,
+      "quote": "Week 39: pre-dose, and at 1, 2, 4, 6, 8 hours post dosing.",
+      "source_path": "protocolSection.outcomesModule.otherOutcomes[16].timeFrame"
+    },
+    {
+      "id": "f24",
+      "category": "inclusion",
+      "statement": "Hommes et femmes ≥18 ans avec maladie mitochondriale primaire multisystémique",
+      "value": null,
+      "quote": "Males and females aged ≥18 years with a multi-system primary mitochondrial disease.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f25",
+      "category": "inclusion",
+      "statement": "Mutation m.3243A>G confirmée avec hétéroplasmie ajustée à l'âge ≥ 20 %",
+      "value": "≥20 %",
+      "quote": "A confirmed mitochondrial DNA tRNALeu(UUR) m.3243A\\>G mutation (m.3243A\\>G PMD) plus an age adjusted heteroplasmy percentage ≥ 20% in white blood cells",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f26",
+      "category": "inclusion",
+      "statement": "Fatigue chronique auto-déclarée depuis au moins 3 mois",
+      "value": null,
+      "quote": "Patient self-reported chronic fatigue for at least 3 months prior to the Screening Visit and recorded in the clinical patient files",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f27",
+      "category": "inclusion",
+      "statement": "Score brut Neuro-QoL fatigue >22 au dépistage",
+      "value": ">22",
+      "quote": "Presence of fatigue (raw total score \\>22), assessed by Neuro-QoL SFv1-F at Screening.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f28",
+      "category": "inclusion",
+      "statement": "Myopathie : 5xSST ≥ 11 s au dépistage et à l'inclusion, test réalisé en moins de 30 s",
+      "value": "≥11 s",
+      "quote": "5xSST at Screening and Baseline should be ≥ 11 seconds and participant must demonstrate the ability to complete the test at baseline (i.e., complete the test within 30 seconds).",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f29",
+      "category": "exclusion",
+      "statement": "Exclusion : traitement par un médicament expérimental dans les 3 mois précédents",
+      "value": null,
+      "quote": "Treatment with any IMP within 3 months (or 5 times the half-life of the IMP, whichever is longer) prior to screening",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f30",
+      "category": "exclusion",
+      "statement": "Exclusion : maladie respiratoire et/ou cardiaque cliniquement significative",
+      "value": null,
+      "quote": "Clinically significant respiratory disease and/or cardiac disease (medical history or current clinical findings) in the opinion of the investigator.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f31",
+      "category": "exclusion",
+      "statement": "Exclusion : dysfonction ventriculaire gauche (FEVG <52 % hommes, <54 % femmes)",
+      "value": null,
+      "quote": "Left ventricular dysfunction (LVEF \\<52% in men and \\< 54% in women)",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f32",
+      "category": "exclusion",
+      "statement": "Exclusion : QTcF anormalement long (>450 ms hommes, >470 ms femmes)",
+      "value": null,
+      "quote": "Abnormal QTcF interval \\[QTcF \\> 450 msec (men) or QTcF \\> 470 msec (women) = abnormally long QTcF",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f33",
+      "category": "exclusion",
+      "statement": "Exclusion : insuffisance cardiaque aiguë dans les 3 derniers mois",
+      "value": null,
+      "quote": "History of acute heart failure (within the last 3 months).",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f34",
+      "category": "exclusion",
+      "statement": "Exclusion : BAV de haut degré (II° ou III°)",
+      "value": null,
+      "quote": "Higher degree of AV-blocks (AVB II° or III°).",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f35",
+      "category": "location",
+      "statement": "Site : Massachusetts General Hospital, Boston (pas encore en recrutement)",
+      "value": null,
+      "quote": "Massachusetts General Hospital",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+    },
+    {
+      "id": "f36",
+      "category": "location",
+      "statement": "Site : Rigshospitalet, Copenhague, Danemark",
+      "value": null,
+      "quote": "Rigshospitalet, University of Copenhagen",
+      "source_path": "protocolSection.contactsLocationsModule.locations[3].facility"
+    },
+    {
+      "id": "f37",
+      "category": "location",
+      "statement": "Site : Pitié-Salpêtrière, Paris, France",
+      "value": null,
+      "quote": "Groupe Hospitalier Pitie-Salpetriere - Charles-Foix Clinical Investigation Center Paris-Est",
+      "source_path": "protocolSection.contactsLocationsModule.locations[5].facility"
+    },
+    {
+      "id": "f38",
+      "category": "location",
+      "statement": "Site : Radboud University Medical Center, Nijmegen, Pays-Bas",
+      "value": null,
+      "quote": "Radboud University Medical Center",
+      "source_path": "protocolSection.contactsLocationsModule.locations[8].facility"
+    },
+    {
+      "id": "f39",
+      "category": "location",
+      "statement": "Site : UCLH National Hospital for Neurology and Neurosurgery, Londres",
+      "value": null,
+      "quote": "University College London Hospitals NHS Foundation Trust National Hospital for Neurology and Neurosurgery",
+      "source_path": "protocolSection.contactsLocationsModule.locations[9].facility"
+    }
+  ],
+  "rejected_facts": [],
+  "readability": {
+    "original": {
+      "lang": "en",
+      "score": 11.7,
+      "raw_score": 11.7,
+      "level": "university_graduate",
+      "method": "flesch_reading_ease",
+      "approximate": true,
+      "words": 119
+    },
+    "simple": {
+      "lang": "fr",
+      "score": 55.96,
+      "raw_score": 55.96,
+      "level": "grade_10_12",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 523
+    },
+    "detailed": {
+      "lang": "fr",
+      "score": 45.98,
+      "raw_score": 45.98,
+      "level": "university",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 874
+    }
+  },
+  "verification": {
+    "simple": {
+      "fact_sentences_checked": 32,
+      "fact_sentences_validated": 32,
+      "fact_sentences_flagged": 0
+    },
+    "detailed": {
+      "fact_sentences_checked": 37,
+      "fact_sentences_validated": 37,
+      "fact_sentences_flagged": 0
+    },
+    "facts_extracted": 39,
+    "quotes_found_in_registry": 39
+  },
+  "sentence_lengths": {
+    "simple": {
+      "sentence_count": 38,
+      "mean_sentence_words": 13.76,
+      "max_sentence_words": 25,
+      "sentences_over_15_words": 16
+    },
+    "detailed": {
+      "sentence_count": 47,
+      "mean_sentence_words": 18.6,
+      "max_sentence_words": 47,
+      "sentences_over_15_words": 27
+    }
+  }
+}

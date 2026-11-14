@@ -1,0 +1,2920 @@
+{
+  "title": {
+    "text": "Comment mieux repérer la MASLD chez les médecins de proximité ?",
+    "fact_ids": [
+      "f1"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Comment mieux repérer la MASLD chez les médecins de proximité ?",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "The primary objective is to implement a transmural patient care pathway, in order to identify patients with MASLD and its progressive form metabolic dysfunction-associated steatohepatitis (MASH) in primary care centres and clinics in 10 European countries.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Une étude européenne suit pendant 5 ans des adultes à risque de MASLD.",
+    "fact_ids": [
+      "f1",
+      "f11"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Une étude européenne suit pendant 5 ans des adultes à risque de MASLD.",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "The primary objective is to implement a transmural patient care pathway, in order to identify patients with MASLD and its progressive form metabolic dysfunction-associated steatohepatitis (MASH) in primary care centres and clinics in 10 European countries.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      },
+      {
+        "fact_id": "f11",
+        "quote": "Long-term follow-up of 5 years in all participants will provide insight into the natural history of the disease.",
+        "source_path": "protocolSection.descriptionModule.detailedDescription"
+      }
+    ]
+  },
+  "correction_attempted": true,
+  "corrected_sentences": 3,
+  "initially_flagged_sentences": 3,
+  "correction_error": null,
+  "status": "validated",
+  "sections": [
+    {
+      "heading": "Explique-moi ce projet",
+      "simple": [
+        {
+          "text": "Cette étude veut mieux repérer la MASLD et la MASH dans des centres de soins de proximité de 10 pays européens.",
+          "fact_ids": [
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Cette étude veut mieux repérer la MASLD et la MASH dans des centres de soins de proximité de 10 pays européens.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "The primary objective is to implement a transmural patient care pathway, in order to identify patients with MASLD and its progressive form metabolic dysfunction-associated steatohepatitis (MASH) in primary care centres and clinics in 10 European countries.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "La MASH est la forme de cette maladie du foie qui peut s'aggraver.",
+          "fact_ids": [
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La MASH est la forme de cette maladie du foie qui peut s'aggraver.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "The primary objective is to implement a transmural patient care pathway, in order to identify patients with MASLD and its progressive form metabolic dysfunction-associated steatohepatitis (MASH) in primary care centres and clinics in 10 European countries.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Il s'agit d'une étude d'observation : les chercheurs observent et mesurent, sans donner de traitement à tester.",
+          "fact_ids": [
+            "f3"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il s'agit d'une étude d'observation : les chercheurs observent et mesurent, sans donner de traitement à tester.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "OBSERVATIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            }
+          ]
+        },
+        {
+          "text": "Les chercheurs veulent savoir combien de personnes à risque ont de la graisse ou des cicatrices dans le foie.",
+          "fact_ids": [
+            "f19",
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les chercheurs veulent savoir combien de personnes à risque ont de la graisse ou des cicatrices dans le foie.",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "Prevalence of liver steatosis and MASLD estimated by FibroScan CAP in patients at risk",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "Prevalence of liver fibrosis estimated by FibroScan LSM in patients at risk",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].measure"
+            }
+          ]
+        },
+        {
+          "text": "Ils comparent par ailleurs un parcours en 2 étapes avec le FibroScan seul, un examen qui mesure la dureté du foie.",
+          "fact_ids": [
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ils comparent par ailleurs un parcours en 2 étapes avec le FibroScan seul, un examen qui mesure la dureté du foie.",
+          "original": [
+            {
+              "fact_id": "f25",
+              "quote": "Evaluate added value of a 2-step pathway as compared to FibroScan only for detection of high-risk patients",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[5].measure"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'objectif principal est de mettre en place un parcours de soins reliant médecine de proximité et hôpital, pour repérer la MASLD et sa forme évolutive, la MASH, dans des centres de soins primaires et des cliniques de 10 pays européens.",
+          "fact_ids": [
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'objectif principal est de mettre en place un parcours de soins reliant médecine de proximité et hôpital, pour repérer la MASLD et sa forme évolutive, la MASH, dans des centres de soins primaires et des cliniques de 10 pays européens.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "The primary objective is to implement a transmural patient care pathway, in order to identify patients with MASLD and its progressive form metabolic dysfunction-associated steatohepatitis (MASH) in primary care centres and clinics in 10 European countries.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Le projet aide les professionnels de santé à appliquer le parcours recommandé par l'Association européenne pour l'étude du foie (EASL), afin de repérer les personnes à risque de forme grave et de mieux faire connaître la maladie.",
+          "fact_ids": [
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le projet aide les professionnels de santé à appliquer le parcours recommandé par l'Association européenne pour l'étude du foie (EASL), afin de repérer les personnes à risque de forme grave et de mieux faire connaître la maladie.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "GRIPonMASH will assist (primary) health care providers clinicians to implement the latest patient care pathway, as described by the European Association for the Study of the Liver (EASL), to identify patients at risk of severe metabolic dysfunction-associated steatotic liver disease (MASLD) and to raise awareness.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Il s'agit d'une étude observationnelle de cohorte prospective : un groupe de personnes est suivi dans le temps, sans traitement à tester.",
+          "fact_ids": [
+            "f3",
+            "f4",
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il s'agit d'une étude observationnelle de cohorte prospective : un groupe de personnes est suivi dans le temps, sans traitement à tester.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "OBSERVATIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            },
+            {
+              "fact_id": "f4",
+              "quote": "COHORT",
+              "source_path": "protocolSection.designModule.designInfo.observationalModel"
+            },
+            {
+              "fact_id": "f5",
+              "quote": "PROSPECTIVE",
+              "source_path": "protocolSection.designModule.designInfo.timePerspective"
+            }
+          ]
+        },
+        {
+          "text": "Au début de l'étude, les chercheurs veulent mesurer la fréquence de la graisse dans le foie (stéatose) et de la fibrose, c'est-à-dire des cicatrices dans le foie, grâce au FibroScan.",
+          "fact_ids": [
+            "f19",
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Au début de l'étude, les chercheurs veulent mesurer la fréquence de la graisse dans le foie (stéatose) et de la fibrose, c'est-à-dire des cicatrices dans le foie, grâce au FibroScan.",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "Prevalence of liver steatosis and MASLD estimated by FibroScan CAP in patients at risk",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "Prevalence of liver fibrosis estimated by FibroScan LSM in patients at risk",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].measure"
+            }
+          ]
+        },
+        {
+          "text": "Ils veulent aussi estimer la fréquence de la MASH à risque avec le score FAST, puis comparer ces fréquences entre les pays participants.",
+          "fact_ids": [
+            "f21",
+            "f24"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ils veulent aussi estimer la fréquence de la MASH à risque avec le score FAST, puis comparer ces fréquences entre les pays participants.",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "Prevalence of at-risk MASH estimated by FAST score in patients at risk",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].measure"
+            },
+            {
+              "fact_id": "f24",
+              "quote": "Comparison of the prevalence of MASLD, liver fibrosis and (at-risk) MASH between the participating countries",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[4].measure"
+            }
+          ]
+        },
+        {
+          "text": "L'étude évalue l'intérêt d'un parcours en 2 étapes par rapport au FibroScan seul pour repérer les patients à haut risque.",
+          "fact_ids": [
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude évalue l'intérêt d'un parcours en 2 étapes par rapport au FibroScan seul pour repérer les patients à haut risque.",
+          "original": [
+            {
+              "fact_id": "f25",
+              "quote": "Evaluate added value of a 2-step pathway as compared to FibroScan only for detection of high-risk patients",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[5].measure"
+            }
+          ]
+        },
+        {
+          "text": "La valeur du score FIB-4 pour prévoir les résultats du FibroScan et de la biopsie du foie sera analysée.",
+          "fact_ids": [
+            "f10"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La valeur du score FIB-4 pour prévoir les résultats du FibroScan et de la biopsie du foie sera analysée.",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "The predictive value of FIB-4 in relation to FibroScan results and liver biopsy will be analysed.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Les chercheurs souhaitent enfin construire un modèle pour identifier les patients atteints de MASH dans une population à haut risque.",
+          "fact_ids": [
+            "f26"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les chercheurs souhaitent enfin construire un modèle pour identifier les patients atteints de MASH dans une population à haut risque.",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "Build diagnostic model to identify MASH patients in a high-risk population",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f1",
+          "quote": "The primary objective is to implement a transmural patient care pathway, in order to identify patients with MASLD and its progressive form metabolic dysfunction-associated steatohepatitis (MASH) in primary care centres and clinics in 10 European countries.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f3",
+          "quote": "OBSERVATIONAL",
+          "source_path": "protocolSection.designModule.studyType"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "Prevalence of liver steatosis and MASLD estimated by FibroScan CAP in patients at risk",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "Prevalence of liver fibrosis estimated by FibroScan LSM in patients at risk",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].measure"
+        },
+        {
+          "fact_id": "f25",
+          "quote": "Evaluate added value of a 2-step pathway as compared to FibroScan only for detection of high-risk patients",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[5].measure"
+        },
+        {
+          "fact_id": "f2",
+          "quote": "GRIPonMASH will assist (primary) health care providers clinicians to implement the latest patient care pathway, as described by the European Association for the Study of the Liver (EASL), to identify patients at risk of severe metabolic dysfunction-associated steatotic liver disease (MASLD) and to raise awareness.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f4",
+          "quote": "COHORT",
+          "source_path": "protocolSection.designModule.designInfo.observationalModel"
+        },
+        {
+          "fact_id": "f5",
+          "quote": "PROSPECTIVE",
+          "source_path": "protocolSection.designModule.designInfo.timePerspective"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "Prevalence of at-risk MASH estimated by FAST score in patients at risk",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].measure"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "Comparison of the prevalence of MASLD, liver fibrosis and (at-risk) MASH between the participating countries",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[4].measure"
+        },
+        {
+          "fact_id": "f10",
+          "quote": "The predictive value of FIB-4 in relation to FibroScan results and liver biopsy will be analysed.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f26",
+          "quote": "Build diagnostic model to identify MASH patients in a high-risk population",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+        }
+      ]
+    },
+    {
+      "heading": "Pour qui est-ce fait ?",
+      "simple": [
+        {
+          "text": "L'étude concerne des adultes de 18 à 75 ans, hommes et femmes.",
+          "fact_ids": [
+            "f49",
+            "f50",
+            "f51"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude concerne des adultes de 18 à 75 ans, hommes et femmes.",
+          "original": [
+            {
+              "fact_id": "f49",
+              "quote": "18 Years",
+              "source_path": "protocolSection.eligibilityModule.minimumAge"
+            },
+            {
+              "fact_id": "f50",
+              "quote": "75 Years",
+              "source_path": "protocolSection.eligibilityModule.maximumAge"
+            },
+            {
+              "fact_id": "f51",
+              "quote": "ALL",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            }
+          ]
+        },
+        {
+          "text": "Il faut avoir un diabète de type 2, un syndrome métabolique, une obésité ou une tension artérielle élevée.",
+          "fact_ids": [
+            "f36",
+            "f37"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il faut avoir un diabète de type 2, un syndrome métabolique, une obésité ou une tension artérielle élevée.",
+          "original": [
+            {
+              "fact_id": "f36",
+              "quote": "Newly diagnosed subjects should fulfil criteria for diagnosis of type 2 diabetes mellitus or metabolic syndrome or obesity or arterial hypertension, following the study definitions.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f37",
+              "quote": "Subjects that are currently being treated for type 2 diabetes mellitus or metabolic syndrome or obesity or arterial hypertension, should have had a prior diagnosis based on study definitions.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Le syndrome métabolique associe un tour de taille élevé à d'autres troubles, comme un sucre ou une tension élevés.",
+          "fact_ids": [
+            "f41"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le syndrome métabolique associe un tour de taille élevé à d'autres troubles, comme un sucre ou une tension élevés.",
+          "original": [
+            {
+              "fact_id": "f41",
+              "quote": "AND any two of the following:",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Pour l'obésité, l'étude retient par exemple un IMC, le rapport entre le poids et la taille, supérieur à 30.",
+          "fact_ids": [
+            "f39"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pour l'obésité, l'étude retient par exemple un IMC, le rapport entre le poids et la taille, supérieur à 30.",
+          "original": [
+            {
+              "fact_id": "f39",
+              "quote": "* Body mass index (BMI) \\> 30",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ne peuvent pas participer les personnes avec : hépatite B ou C, VIH, autre maladie du foie ou pouvant l'abîmer.",
+          "fact_ids": [
+            "f42",
+            "f43"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ne peuvent pas participer les personnes avec : hépatite B ou C, VIH, autre maladie du foie ou pouvant l'abîmer.",
+          "original": [
+            {
+              "fact_id": "f42",
+              "quote": "The patient is known with hepatitis B, C or HIV or any other liver condition (like hemochromatosis, sarcoidosis, Wilson's disease etc);",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f43",
+              "quote": "The patient is known with any other condition that may lead to liver fibrosis or cirrhosis;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Une grossesse, un allaitement ou une opération de l'obésité dans les 12 derniers mois empêchent de participer.",
+          "fact_ids": [
+            "f46",
+            "f47"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une grossesse, un allaitement ou une opération de l'obésité dans les 12 derniers mois empêchent de participer.",
+          "original": [
+            {
+              "fact_id": "f46",
+              "quote": "The patient is pregnant or breastfeeding.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f47",
+              "quote": "The patient underwent bariatric surgery in the last 12 months.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Boire trop d'alcool chaque jour empêche aussi de participer.",
+          "fact_ids": [
+            "f44"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Boire trop d'alcool chaque jour empêche aussi de participer.",
+          "original": [
+            {
+              "fact_id": "f44",
+              "quote": "The patient engages in (excessive) alcohol use: \\> 3 units/day in males \\[30 grams/day\\] and \\> 2 units/day in females \\[20 grams/day\\];",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude concerne des hommes et des femmes de 18 à 75 ans, inclus dans des centres de soins primaires de l'un des 10 pays participants.",
+          "fact_ids": [
+            "f49",
+            "f50",
+            "f51",
+            "f52"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude concerne des hommes et des femmes de 18 à 75 ans, inclus dans des centres de soins primaires de l'un des 10 pays participants.",
+          "original": [
+            {
+              "fact_id": "f49",
+              "quote": "18 Years",
+              "source_path": "protocolSection.eligibilityModule.minimumAge"
+            },
+            {
+              "fact_id": "f50",
+              "quote": "75 Years",
+              "source_path": "protocolSection.eligibilityModule.maximumAge"
+            },
+            {
+              "fact_id": "f51",
+              "quote": "ALL",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            },
+            {
+              "fact_id": "f52",
+              "quote": "Subjects who meet the inclusion and exclusion criteria will be enrolled at primary care centers in one of the 10 countries.",
+              "source_path": "protocolSection.eligibilityModule.studyPopulation"
+            }
+          ]
+        },
+        {
+          "text": "Les personnes doivent avoir un diabète de type 2, un syndrome métabolique, une obésité ou une hypertension artérielle, diagnostiqué récemment ou déjà traité, selon les définitions de l'étude.",
+          "fact_ids": [
+            "f36",
+            "f37"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les personnes doivent avoir un diabète de type 2, un syndrome métabolique, une obésité ou une hypertension artérielle, diagnostiqué récemment ou déjà traité, selon les définitions de l'étude.",
+          "original": [
+            {
+              "fact_id": "f36",
+              "quote": "Newly diagnosed subjects should fulfil criteria for diagnosis of type 2 diabetes mellitus or metabolic syndrome or obesity or arterial hypertension, following the study definitions.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f37",
+              "quote": "Subjects that are currently being treated for type 2 diabetes mellitus or metabolic syndrome or obesity or arterial hypertension, should have had a prior diagnosis based on study definitions.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Le diabète de type 2 est défini par une glycémie à jeun supérieure à 7,0 mmol/L au moins 2 fois, une glycémie supérieure à 11,1 mmol/L 2 heures après une épreuve de charge en sucre (HGPO), ou une HbA1c d'au moins 48 mmol/mol.",
+          "fact_ids": [
+            "f38"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le diabète de type 2 est défini par une glycémie à jeun supérieure à 7,0 mmol/L au moins 2 fois, une glycémie supérieure à 11,1 mmol/L 2 heures après une épreuve de charge en sucre (HGPO), ou une HbA1c d'au moins 48 mmol/mol.",
+          "original": [
+            {
+              "fact_id": "f38",
+              "quote": "* At least 2 times a fasting glucose \\> 7,0 mmol/L\n* Or elevated non-fasting glucose \\>11,1 mmol/L 2 hrs after OGTT\n* Or HbA1c ≥48 mmol/mol (≥6.5%)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "L'obésité correspond à un IMC supérieur à 30 ou à un tour de taille au-dessus de seuils propres à l'origine ethnique, et l'hypertension à une pression systolique d'au moins 140 mmHg et/ou diastolique d'au moins 90 mmHg, ou à un traitement en cours.",
+          "fact_ids": [
+            "f39",
+            "f40"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'obésité correspond à un IMC supérieur à 30 ou à un tour de taille au-dessus de seuils propres à l'origine ethnique, et l'hypertension à une pression systolique d'au moins 140 mmHg et/ou diastolique d'au moins 90 mmHg, ou à un traitement en cours.",
+          "original": [
+            {
+              "fact_id": "f39",
+              "quote": "* Body mass index (BMI) \\> 30",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f40",
+              "quote": "* Systolic BP ≥ 140 mmHg and/or diastolic BP ≥ 90 mmHg",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Le syndrome métabolique associe une obésité abdominale à deux des éléments suivants : triglycérides élevés, HDL bas, tension élevée ou glycémie à jeun élevée.",
+          "fact_ids": [
+            "f41"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le syndrome métabolique associe une obésité abdominale à deux des éléments suivants : triglycérides élevés, HDL bas, tension élevée ou glycémie à jeun élevée.",
+          "original": [
+            {
+              "fact_id": "f41",
+              "quote": "AND any two of the following:",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Sont exclues les personnes connues pour une hépatite B ou C, un VIH, une autre maladie du foie ou toute autre maladie pouvant entraîner une fibrose ou une cirrhose.",
+          "fact_ids": [
+            "f42",
+            "f43"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sont exclues les personnes connues pour une hépatite B ou C, un VIH, une autre maladie du foie ou toute autre maladie pouvant entraîner une fibrose ou une cirrhose.",
+          "original": [
+            {
+              "fact_id": "f42",
+              "quote": "The patient is known with hepatitis B, C or HIV or any other liver condition (like hemochromatosis, sarcoidosis, Wilson's disease etc);",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f43",
+              "quote": "The patient is known with any other condition that may lead to liver fibrosis or cirrhosis;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Sont aussi exclues les personnes qui boivent trop d'alcool (plus de 3 unités par jour, soit 30 grammes par jour, pour un homme ; plus de 2 unités par jour, soit 20 grammes par jour, pour une femme), les femmes enceintes ou qui allaitent, et les personnes opérées de l'obésité dans les 12 derniers mois.",
+          "fact_ids": [
+            "f44",
+            "f46",
+            "f47"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sont aussi exclues les personnes qui boivent trop d'alcool (plus de 3 unités par jour, soit 30 grammes par jour, pour un homme ; plus de 2 unités par jour, soit 20 grammes par jour, pour une femme), les femmes enceintes ou qui allaitent, et les personnes opérées de l'obésité dans les 12 derniers mois.",
+          "original": [
+            {
+              "fact_id": "f44",
+              "quote": "The patient engages in (excessive) alcohol use: \\> 3 units/day in males \\[30 grams/day\\] and \\> 2 units/day in females \\[20 grams/day\\];",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f46",
+              "quote": "The patient is pregnant or breastfeeding.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f47",
+              "quote": "The patient underwent bariatric surgery in the last 12 months.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ne peuvent pas non plus participer les personnes incapables de comprendre le protocole ou de donner leur consentement écrit, ni le personnel du centre et les proches des investigateurs ou du promoteur.",
+          "fact_ids": [
+            "f45",
+            "f48"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ne peuvent pas non plus participer les personnes incapables de comprendre le protocole ou de donner leur consentement écrit, ni le personnel du centre et les proches des investigateurs ou du promoteur.",
+          "original": [
+            {
+              "fact_id": "f45",
+              "quote": "The patient is not able to understand the details of the protocol and/or is not able to provide written informed consent;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f48",
+              "quote": "The patient is an employee or contractor of the facility that is conducting the study or is a family member of the Investigator, sub-Investigator, or any Sponsor personnel;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "D'autres critères existent, le centre les vérifiera.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres critères existent, le centre les vérifiera.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f49",
+          "quote": "18 Years",
+          "source_path": "protocolSection.eligibilityModule.minimumAge"
+        },
+        {
+          "fact_id": "f50",
+          "quote": "75 Years",
+          "source_path": "protocolSection.eligibilityModule.maximumAge"
+        },
+        {
+          "fact_id": "f51",
+          "quote": "ALL",
+          "source_path": "protocolSection.eligibilityModule.sex"
+        },
+        {
+          "fact_id": "f36",
+          "quote": "Newly diagnosed subjects should fulfil criteria for diagnosis of type 2 diabetes mellitus or metabolic syndrome or obesity or arterial hypertension, following the study definitions.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f37",
+          "quote": "Subjects that are currently being treated for type 2 diabetes mellitus or metabolic syndrome or obesity or arterial hypertension, should have had a prior diagnosis based on study definitions.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f41",
+          "quote": "AND any two of the following:",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f39",
+          "quote": "* Body mass index (BMI) \\> 30",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f42",
+          "quote": "The patient is known with hepatitis B, C or HIV or any other liver condition (like hemochromatosis, sarcoidosis, Wilson's disease etc);",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f43",
+          "quote": "The patient is known with any other condition that may lead to liver fibrosis or cirrhosis;",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f46",
+          "quote": "The patient is pregnant or breastfeeding.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f47",
+          "quote": "The patient underwent bariatric surgery in the last 12 months.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f44",
+          "quote": "The patient engages in (excessive) alcohol use: \\> 3 units/day in males \\[30 grams/day\\] and \\> 2 units/day in females \\[20 grams/day\\];",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f52",
+          "quote": "Subjects who meet the inclusion and exclusion criteria will be enrolled at primary care centers in one of the 10 countries.",
+          "source_path": "protocolSection.eligibilityModule.studyPopulation"
+        },
+        {
+          "fact_id": "f38",
+          "quote": "* At least 2 times a fasting glucose \\> 7,0 mmol/L\n* Or elevated non-fasting glucose \\>11,1 mmol/L 2 hrs after OGTT\n* Or HbA1c ≥48 mmol/mol (≥6.5%)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f40",
+          "quote": "* Systolic BP ≥ 140 mmHg and/or diastolic BP ≥ 90 mmHg",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f45",
+          "quote": "The patient is not able to understand the details of the protocol and/or is not able to provide written informed consent;",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f48",
+          "quote": "The patient is an employee or contractor of the facility that is conducting the study or is a family member of the Investigator, sub-Investigator, or any Sponsor personnel;",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        }
+      ]
+    },
+    {
+      "heading": "À quoi ressemblera ma participation ?",
+      "simple": [
+        {
+          "text": "Les participants sont suivis pendant 5 ans, avec des bilans à 3 ans et à 5 ans.",
+          "fact_ids": [
+            "f11",
+            "f31"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participants sont suivis pendant 5 ans, avec des bilans à 3 ans et à 5 ans.",
+          "original": [
+            {
+              "fact_id": "f11",
+              "quote": "Long-term follow-up of 5 years in all participants will provide insight into the natural history of the disease.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "Throughout follow-up (at 3 and 5 years)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Le FibroScan mesure la graisse et la dureté du foie, sans opération.",
+          "fact_ids": [
+            "f19",
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le FibroScan mesure la graisse et la dureté du foie, sans opération.",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "Prevalence of liver steatosis and MASLD estimated by FibroScan CAP in patients at risk",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "Prevalence of liver fibrosis estimated by FibroScan LSM in patients at risk",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].measure"
+            }
+          ]
+        },
+        {
+          "text": "Des prises de sang sont prévues, et l'ADN, le matériel génétique, est conservé.",
+          "fact_ids": [
+            "f8",
+            "f13",
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Des prises de sang sont prévues, et l'ADN, le matériel génétique, est conservé.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "Blood samples and liver biopsy material will be collected.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "SAMPLES_WITH_DNA",
+              "source_path": "protocolSection.designModule.bioSpec.retention"
+            },
+            {
+              "fact_id": "f14",
+              "quote": "Blood (plasma, serum, whole blood, DNA), liver tissue",
+              "source_path": "protocolSection.designModule.bioSpec.description"
+            }
+          ]
+        },
+        {
+          "text": "Pour certaines personnes, un deuxième FibroScan est prévu à 14 semaines.",
+          "fact_ids": [
+            "f33",
+            "f34"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pour certaines personnes, un deuxième FibroScan est prévu à 14 semaines.",
+          "original": [
+            {
+              "fact_id": "f33",
+              "quote": "*Subset of patients: Second FibroScan examination",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].measure"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "14 weeks",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Une biopsie, c'est-à-dire le prélèvement d'un petit morceau de foie, concerne seulement certains patients.",
+          "fact_ids": [
+            "f8",
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une biopsie, c'est-à-dire le prélèvement d'un petit morceau de foie, concerne seulement certains patients.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "Blood samples and liver biopsy material will be collected.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "MASH diagnosis confirmed by histology (NAS/SAF criteria) upon liver biopsy; only in patients with \\>12 kPa at 1st FibroScan or \\>=8 kPa at 2nd FibroScan",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[3].description"
+            }
+          ]
+        },
+        {
+          "text": "Elle est prévue si la dureté du foie, mesurée en kPa, dépasse 12 au 1er FibroScan ou atteint au moins 8 au 2e.",
+          "fact_ids": [
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle est prévue si la dureté du foie, mesurée en kPa, dépasse 12 au 1er FibroScan ou atteint au moins 8 au 2e.",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "MASH diagnosis confirmed by histology (NAS/SAF criteria) upon liver biopsy; only in patients with \\>12 kPa at 1st FibroScan or \\>=8 kPa at 2nd FibroScan",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[3].description"
+            }
+          ]
+        },
+        {
+          "text": "Des questionnaires portent enfin sur l'alimentation et le mode de vie.",
+          "fact_ids": [
+            "f32"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Des questionnaires portent enfin sur l'alimentation et le mode de vie.",
+          "original": [
+            {
+              "fact_id": "f32",
+              "quote": "14 item Mediterranean Diet Score; lifestyle surveys",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].description"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Tous les participants ont un suivi de longue durée de 5 ans, avec des évaluations à 3 ans et à 5 ans.",
+          "fact_ids": [
+            "f11",
+            "f12",
+            "f31"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Tous les participants ont un suivi de longue durée de 5 ans, avec des évaluations à 3 ans et à 5 ans.",
+          "original": [
+            {
+              "fact_id": "f11",
+              "quote": "Long-term follow-up of 5 years in all participants will provide insight into the natural history of the disease.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            },
+            {
+              "fact_id": "f12",
+              "quote": "5 Years",
+              "source_path": "protocolSection.designModule.targetDuration"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "Throughout follow-up (at 3 and 5 years)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Le FibroScan mesure la graisse dans le foie (CAP) et la dureté du foie (LSM), et ces mesures, ainsi que le score FAST, sont répétées au fil du temps.",
+          "fact_ids": [
+            "f19",
+            "f20",
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le FibroScan mesure la graisse dans le foie (CAP) et la dureté du foie (LSM), et ces mesures, ainsi que le score FAST, sont répétées au fil du temps.",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "Prevalence of liver steatosis and MASLD estimated by FibroScan CAP in patients at risk",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "Prevalence of liver fibrosis estimated by FibroScan LSM in patients at risk",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].measure"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "Repeated CAP, LSM by VCTE and FAST measurements over time",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[7].description"
+            }
+          ]
+        },
+        {
+          "text": "Des échantillons de sang (plasma, sérum, sang total, ADN) et, si une biopsie est faite, du tissu de foie sont prélevés et conservés avec l'ADN.",
+          "fact_ids": [
+            "f8",
+            "f13",
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Des échantillons de sang (plasma, sérum, sang total, ADN) et, si une biopsie est faite, du tissu de foie sont prélevés et conservés avec l'ADN.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "Blood samples and liver biopsy material will be collected.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "SAMPLES_WITH_DNA",
+              "source_path": "protocolSection.designModule.bioSpec.retention"
+            },
+            {
+              "fact_id": "f14",
+              "quote": "Blood (plasma, serum, whole blood, DNA), liver tissue",
+              "source_path": "protocolSection.designModule.bioSpec.description"
+            }
+          ]
+        },
+        {
+          "text": "Pour une partie des patients, un deuxième FibroScan a lieu à 14 semaines.",
+          "fact_ids": [
+            "f33",
+            "f34"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pour une partie des patients, un deuxième FibroScan a lieu à 14 semaines.",
+          "original": [
+            {
+              "fact_id": "f33",
+              "quote": "*Subset of patients: Second FibroScan examination",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].measure"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "14 weeks",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Une biopsie du foie n'est réalisée que chez les patients dont la mesure dépasse 12 kPa au 1er FibroScan ou atteint au moins 8 kPa au 2e, afin de confirmer la MASH par l'analyse du tissu.",
+          "fact_ids": [
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une biopsie du foie n'est réalisée que chez les patients dont la mesure dépasse 12 kPa au 1er FibroScan ou atteint au moins 8 kPa au 2e, afin de confirmer la MASH par l'analyse du tissu.",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "MASH diagnosis confirmed by histology (NAS/SAF criteria) upon liver biopsy; only in patients with \\>12 kPa at 1st FibroScan or \\>=8 kPa at 2nd FibroScan",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[3].description"
+            }
+          ]
+        },
+        {
+          "text": "Ce diagnostic par biopsie est prévu à 16 ou 30 semaines.",
+          "fact_ids": [
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ce diagnostic par biopsie est prévu à 16 ou 30 semaines.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "16 or 30 weeks",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[3].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "L'alimentation et le mode de vie sont évalués avec un score de régime méditerranéen en 14 questions et des questionnaires.",
+          "fact_ids": [
+            "f32"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'alimentation et le mode de vie sont évalués avec un score de régime méditerranéen en 14 questions et des questionnaires.",
+          "original": [
+            {
+              "fact_id": "f32",
+              "quote": "14 item Mediterranean Diet Score; lifestyle surveys",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].description"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f11",
+          "quote": "Long-term follow-up of 5 years in all participants will provide insight into the natural history of the disease.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f31",
+          "quote": "Throughout follow-up (at 3 and 5 years)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].timeFrame"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "Prevalence of liver steatosis and MASLD estimated by FibroScan CAP in patients at risk",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "Prevalence of liver fibrosis estimated by FibroScan LSM in patients at risk",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].measure"
+        },
+        {
+          "fact_id": "f8",
+          "quote": "Blood samples and liver biopsy material will be collected.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "SAMPLES_WITH_DNA",
+          "source_path": "protocolSection.designModule.bioSpec.retention"
+        },
+        {
+          "fact_id": "f14",
+          "quote": "Blood (plasma, serum, whole blood, DNA), liver tissue",
+          "source_path": "protocolSection.designModule.bioSpec.description"
+        },
+        {
+          "fact_id": "f33",
+          "quote": "*Subset of patients: Second FibroScan examination",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].measure"
+        },
+        {
+          "fact_id": "f34",
+          "quote": "14 weeks",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].timeFrame"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "MASH diagnosis confirmed by histology (NAS/SAF criteria) upon liver biopsy; only in patients with \\>12 kPa at 1st FibroScan or \\>=8 kPa at 2nd FibroScan",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[3].description"
+        },
+        {
+          "fact_id": "f32",
+          "quote": "14 item Mediterranean Diet Score; lifestyle surveys",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].description"
+        },
+        {
+          "fact_id": "f12",
+          "quote": "5 Years",
+          "source_path": "protocolSection.designModule.targetDuration"
+        },
+        {
+          "fact_id": "f35",
+          "quote": "Repeated CAP, LSM by VCTE and FAST measurements over time",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[7].description"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "16 or 30 weeks",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[3].timeFrame"
+        }
+      ]
+    },
+    {
+      "heading": "Pourquoi participer ?",
+      "simple": [
+        {
+          "text": "L'étude veut aider les médecins à repérer les personnes à risque de forme grave de la maladie.",
+          "fact_ids": [
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude veut aider les médecins à repérer les personnes à risque de forme grave de la maladie.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "GRIPonMASH will assist (primary) health care providers clinicians to implement the latest patient care pathway, as described by the European Association for the Study of the Liver (EASL), to identify patients at risk of severe metabolic dysfunction-associated steatotic liver disease (MASLD) and to raise awareness.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Elle cherche des marqueurs, des signes mesurables dans le sang, qui aideraient à repérer la MASH.",
+          "fact_ids": [
+            "f9",
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle cherche des marqueurs, des signes mesurables dans le sang, qui aideraient à repérer la MASH.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "Genomic, proteomic, metabolomic, lipidomic and fluxomic studies will be applied to gain a better understanding of the pathophysiology of MASLD and to identify (bio)markers that will help to detect patients at-risk.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            },
+            {
+              "fact_id": "f28",
+              "quote": "(Non-invasive) metabolite biomarkers identifying MASH in patients at risk: Exploratory",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+            }
+          ]
+        },
+        {
+          "text": "Le suivi sur 5 ans sert à chercher des signes annonçant des complications.",
+          "fact_ids": [
+            "f30"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le suivi sur 5 ans sert à chercher des signes annonçant des complications.",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "Identify prognostic factors/biomarkers for complications in patients with MASLD and MASH by 5 years follow up",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].measure"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Le projet vise à aider les professionnels de santé à repérer les personnes à risque de forme grave de MASLD et à mieux faire connaître la maladie.",
+          "fact_ids": [
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le projet vise à aider les professionnels de santé à repérer les personnes à risque de forme grave de MASLD et à mieux faire connaître la maladie.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "GRIPonMASH will assist (primary) health care providers clinicians to implement the latest patient care pathway, as described by the European Association for the Study of the Liver (EASL), to identify patients at risk of severe metabolic dysfunction-associated steatotic liver disease (MASLD) and to raise awareness.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Des analyses génétiques et biologiques poussées (génomique, protéomique, métabolomique, lipidomique et fluxomique) doivent aider à comprendre les mécanismes de la MASLD et à trouver des marqueurs biologiques.",
+          "fact_ids": [
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Des analyses génétiques et biologiques poussées (génomique, protéomique, métabolomique, lipidomique et fluxomique) doivent aider à comprendre les mécanismes de la MASLD et à trouver des marqueurs biologiques.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "Genomic, proteomic, metabolomic, lipidomic and fluxomic studies will be applied to gain a better understanding of the pathophysiology of MASLD and to identify (bio)markers that will help to detect patients at-risk.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "De façon exploratoire, les chercheurs étudient les profils génétiques liés à la MASH et des marqueurs sanguins non invasifs de la MASH.",
+          "fact_ids": [
+            "f27",
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "De façon exploratoire, les chercheurs étudient les profils génétiques liés à la MASH et des marqueurs sanguins non invasifs de la MASH.",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "Genotypes related to MASH in different European countries: Exploratory",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+            },
+            {
+              "fact_id": "f28",
+              "quote": "(Non-invasive) metabolite biomarkers identifying MASH in patients at risk: Exploratory",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+            }
+          ]
+        },
+        {
+          "text": "Ils comparent la fréquence des autres maladies et de leurs traitements, surtout cardiovasculaires, entre patients avec et sans MASH.",
+          "fact_ids": [
+            "f29"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ils comparent la fréquence des autres maladies et de leurs traitements, surtout cardiovasculaires, entre patients avec et sans MASH.",
+          "original": [
+            {
+              "fact_id": "f29",
+              "quote": "Prevalence of co-morbidities and associated therapies (especially for CVD) in patients with MASH compared to those without, in high-risk patient populations",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].measure"
+            }
+          ]
+        },
+        {
+          "text": "Le suivi sur 5 ans doit permettre d'identifier des facteurs annonçant des complications chez les patients atteints de MASLD et de MASH.",
+          "fact_ids": [
+            "f30"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le suivi sur 5 ans doit permettre d'identifier des facteurs annonçant des complications chez les patients atteints de MASLD et de MASH.",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "Identify prognostic factors/biomarkers for complications in patients with MASLD and MASH by 5 years follow up",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].measure"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f2",
+          "quote": "GRIPonMASH will assist (primary) health care providers clinicians to implement the latest patient care pathway, as described by the European Association for the Study of the Liver (EASL), to identify patients at risk of severe metabolic dysfunction-associated steatotic liver disease (MASLD) and to raise awareness.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f9",
+          "quote": "Genomic, proteomic, metabolomic, lipidomic and fluxomic studies will be applied to gain a better understanding of the pathophysiology of MASLD and to identify (bio)markers that will help to detect patients at-risk.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f28",
+          "quote": "(Non-invasive) metabolite biomarkers identifying MASH in patients at risk: Exploratory",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "Identify prognostic factors/biomarkers for complications in patients with MASLD and MASH by 5 years follow up",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].measure"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "Genotypes related to MASH in different European countries: Exploratory",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+        },
+        {
+          "fact_id": "f29",
+          "quote": "Prevalence of co-morbidities and associated therapies (especially for CVD) in patients with MASH compared to those without, in high-risk patient populations",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].measure"
+        }
+      ]
+    },
+    {
+      "heading": "Que demander à votre médecin ?",
+      "simple": [
+        {
+          "text": "Dans quels cas mes résultats de FibroScan pourraient-ils conduire à une biopsie du foie ?",
+          "fact_ids": [
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Dans quels cas mes résultats de FibroScan pourraient-ils conduire à une biopsie du foie ?",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "MASH diagnosis confirmed by histology (NAS/SAF criteria) upon liver biopsy; only in patients with \\>12 kPa at 1st FibroScan or \\>=8 kPa at 2nd FibroScan",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[3].description"
+            }
+          ]
+        },
+        {
+          "text": "Combien de visites sont prévues pendant les 5 ans de suivi ?",
+          "fact_ids": [
+            "f11",
+            "f31"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Combien de visites sont prévues pendant les 5 ans de suivi ?",
+          "original": [
+            {
+              "fact_id": "f11",
+              "quote": "Long-term follow-up of 5 years in all participants will provide insight into the natural history of the disease.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "Throughout follow-up (at 3 and 5 years)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Comment mes échantillons de sang et mon ADN seront-ils conservés ?",
+          "fact_ids": [
+            "f13",
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment mes échantillons de sang et mon ADN seront-ils conservés ?",
+          "original": [
+            {
+              "fact_id": "f13",
+              "quote": "SAMPLES_WITH_DNA",
+              "source_path": "protocolSection.designModule.bioSpec.retention"
+            },
+            {
+              "fact_id": "f14",
+              "quote": "Blood (plasma, serum, whole blood, DNA), liver tissue",
+              "source_path": "protocolSection.designModule.bioSpec.description"
+            }
+          ]
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        },
+        {
+          "text": "Comment organiser les déplacements et les rendez-vous ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Mes antécédents de diabète de type 2, de syndrome métabolique, d'obésité ou d'hypertension correspondent-ils aux définitions de l'étude ?",
+          "fact_ids": [
+            "f36",
+            "f37",
+            "f38",
+            "f39",
+            "f40",
+            "f41"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mes antécédents de diabète de type 2, de syndrome métabolique, d'obésité ou d'hypertension correspondent-ils aux définitions de l'étude ?",
+          "original": [
+            {
+              "fact_id": "f36",
+              "quote": "Newly diagnosed subjects should fulfil criteria for diagnosis of type 2 diabetes mellitus or metabolic syndrome or obesity or arterial hypertension, following the study definitions.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f37",
+              "quote": "Subjects that are currently being treated for type 2 diabetes mellitus or metabolic syndrome or obesity or arterial hypertension, should have had a prior diagnosis based on study definitions.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f38",
+              "quote": "* At least 2 times a fasting glucose \\> 7,0 mmol/L\n* Or elevated non-fasting glucose \\>11,1 mmol/L 2 hrs after OGTT\n* Or HbA1c ≥48 mmol/mol (≥6.5%)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f39",
+              "quote": "* Body mass index (BMI) \\> 30",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f40",
+              "quote": "* Systolic BP ≥ 140 mmHg and/or diastolic BP ≥ 90 mmHg",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f41",
+              "quote": "AND any two of the following:",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ma consommation d'alcool ou une chirurgie de l'obésité récente pourrait-elle empêcher ma participation ?",
+          "fact_ids": [
+            "f44",
+            "f47"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ma consommation d'alcool ou une chirurgie de l'obésité récente pourrait-elle empêcher ma participation ?",
+          "original": [
+            {
+              "fact_id": "f44",
+              "quote": "The patient engages in (excessive) alcohol use: \\> 3 units/day in males \\[30 grams/day\\] and \\> 2 units/day in females \\[20 grams/day\\];",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f47",
+              "quote": "The patient underwent bariatric surgery in the last 12 months.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Dans quels cas une biopsie du foie serait-elle proposée, selon les mesures du FibroScan, et à quel moment ?",
+          "fact_ids": [
+            "f22",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Dans quels cas une biopsie du foie serait-elle proposée, selon les mesures du FibroScan, et à quel moment ?",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "MASH diagnosis confirmed by histology (NAS/SAF criteria) upon liver biopsy; only in patients with \\>12 kPa at 1st FibroScan or \\>=8 kPa at 2nd FibroScan",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[3].description"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "16 or 30 weeks",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[3].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Combien de visites sont prévues sur les 5 ans, notamment à 3 ans et à 5 ans ?",
+          "fact_ids": [
+            "f11",
+            "f31"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Combien de visites sont prévues sur les 5 ans, notamment à 3 ans et à 5 ans ?",
+          "original": [
+            {
+              "fact_id": "f11",
+              "quote": "Long-term follow-up of 5 years in all participants will provide insight into the natural history of the disease.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "Throughout follow-up (at 3 and 5 years)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Comment mes échantillons de sang, d'ADN et de foie seront-ils conservés et utilisés ?",
+          "fact_ids": [
+            "f9",
+            "f13",
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment mes échantillons de sang, d'ADN et de foie seront-ils conservés et utilisés ?",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "Genomic, proteomic, metabolomic, lipidomic and fluxomic studies will be applied to gain a better understanding of the pathophysiology of MASLD and to identify (bio)markers that will help to detect patients at-risk.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "SAMPLES_WITH_DNA",
+              "source_path": "protocolSection.designModule.bioSpec.retention"
+            },
+            {
+              "fact_id": "f14",
+              "quote": "Blood (plasma, serum, whole blood, DNA), liver tissue",
+              "source_path": "protocolSection.designModule.bioSpec.description"
+            }
+          ]
+        },
+        {
+          "text": "Quels risques faut-il prendre en compte ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels risques faut-il prendre en compte ?",
+          "original": []
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        },
+        {
+          "text": "Discutez de toute décision avec votre médecin.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Discutez de toute décision avec votre médecin.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f22",
+          "quote": "MASH diagnosis confirmed by histology (NAS/SAF criteria) upon liver biopsy; only in patients with \\>12 kPa at 1st FibroScan or \\>=8 kPa at 2nd FibroScan",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[3].description"
+        },
+        {
+          "fact_id": "f11",
+          "quote": "Long-term follow-up of 5 years in all participants will provide insight into the natural history of the disease.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f31",
+          "quote": "Throughout follow-up (at 3 and 5 years)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].timeFrame"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "SAMPLES_WITH_DNA",
+          "source_path": "protocolSection.designModule.bioSpec.retention"
+        },
+        {
+          "fact_id": "f14",
+          "quote": "Blood (plasma, serum, whole blood, DNA), liver tissue",
+          "source_path": "protocolSection.designModule.bioSpec.description"
+        },
+        {
+          "fact_id": "f36",
+          "quote": "Newly diagnosed subjects should fulfil criteria for diagnosis of type 2 diabetes mellitus or metabolic syndrome or obesity or arterial hypertension, following the study definitions.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f37",
+          "quote": "Subjects that are currently being treated for type 2 diabetes mellitus or metabolic syndrome or obesity or arterial hypertension, should have had a prior diagnosis based on study definitions.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f38",
+          "quote": "* At least 2 times a fasting glucose \\> 7,0 mmol/L\n* Or elevated non-fasting glucose \\>11,1 mmol/L 2 hrs after OGTT\n* Or HbA1c ≥48 mmol/mol (≥6.5%)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f39",
+          "quote": "* Body mass index (BMI) \\> 30",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f40",
+          "quote": "* Systolic BP ≥ 140 mmHg and/or diastolic BP ≥ 90 mmHg",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f41",
+          "quote": "AND any two of the following:",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f44",
+          "quote": "The patient engages in (excessive) alcohol use: \\> 3 units/day in males \\[30 grams/day\\] and \\> 2 units/day in females \\[20 grams/day\\];",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f47",
+          "quote": "The patient underwent bariatric surgery in the last 12 months.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "16 or 30 weeks",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[3].timeFrame"
+        },
+        {
+          "fact_id": "f9",
+          "quote": "Genomic, proteomic, metabolomic, lipidomic and fluxomic studies will be applied to gain a better understanding of the pathophysiology of MASLD and to identify (bio)markers that will help to detect patients at-risk.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        }
+      ]
+    },
+    {
+      "heading": "Où ?",
+      "simple": [
+        {
+          "text": "L'étude se déroule dans 10 pays européens, auprès de centres de soins de proximité.",
+          "fact_ids": [
+            "f1",
+            "f52"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude se déroule dans 10 pays européens, auprès de centres de soins de proximité.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "The primary objective is to implement a transmural patient care pathway, in order to identify patients with MASLD and its progressive form metabolic dysfunction-associated steatohepatitis (MASH) in primary care centres and clinics in 10 European countries.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f52",
+              "quote": "Subjects who meet the inclusion and exclusion criteria will be enrolled at primary care centers in one of the 10 countries.",
+              "source_path": "protocolSection.eligibilityModule.studyPopulation"
+            }
+          ]
+        },
+        {
+          "text": "Des centres se trouvent en Belgique, Tchéquie, France, Allemagne, Grèce, Italie, Pays-Bas, Portugal, Roumanie et Espagne.",
+          "fact_ids": [
+            "f54",
+            "f55",
+            "f57",
+            "f58",
+            "f59",
+            "f60",
+            "f61",
+            "f62",
+            "f63",
+            "f64",
+            "f65",
+            "f66",
+            "f67"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Des centres se trouvent en Belgique, Tchéquie, France, Allemagne, Grèce, Italie, Pays-Bas, Portugal, Roumanie et Espagne.",
+          "original": [
+            {
+              "fact_id": "f54",
+              "quote": "Hôpital Erasme, Cliniques Universitaires De Bruxelles",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            },
+            {
+              "fact_id": "f55",
+              "quote": "Antwerp University Hospital",
+              "source_path": "protocolSection.contactsLocationsModule.locations[1].facility"
+            },
+            {
+              "fact_id": "f57",
+              "quote": "4th internal clinic General University Hospital",
+              "source_path": "protocolSection.contactsLocationsModule.locations[2].facility"
+            },
+            {
+              "fact_id": "f58",
+              "quote": "Hôpital de la Pitié Salpêtrière",
+              "source_path": "protocolSection.contactsLocationsModule.locations[3].facility"
+            },
+            {
+              "fact_id": "f59",
+              "quote": "Universitätsmedizin Mainz",
+              "source_path": "protocolSection.contactsLocationsModule.locations[4].facility"
+            },
+            {
+              "fact_id": "f60",
+              "quote": "Universitätsklinikum des Saarlandes",
+              "source_path": "protocolSection.contactsLocationsModule.locations[5].facility"
+            },
+            {
+              "fact_id": "f61",
+              "quote": "Harokopio University of Athens",
+              "source_path": "protocolSection.contactsLocationsModule.locations[6].facility"
+            },
+            {
+              "fact_id": "f62",
+              "quote": "Fondazione Policlinico Universitario Agostino Gemelli IRCCS (FPG), Università Cattolica del Sacro Cuore (UCSC)",
+              "source_path": "protocolSection.contactsLocationsModule.locations[7].facility"
+            },
+            {
+              "fact_id": "f63",
+              "quote": "Amsterdam UMC",
+              "source_path": "protocolSection.contactsLocationsModule.locations[8].facility"
+            },
+            {
+              "fact_id": "f64",
+              "quote": "Franciscus Gasthuis & Vlietland",
+              "source_path": "protocolSection.contactsLocationsModule.locations[9].facility"
+            },
+            {
+              "fact_id": "f65",
+              "quote": "ULSSM - Unidade Local de Saúde Santa Maria, E.P.E",
+              "source_path": "protocolSection.contactsLocationsModule.locations[10].facility"
+            },
+            {
+              "fact_id": "f66",
+              "quote": "Sacele Municipal Hospital",
+              "source_path": "protocolSection.contactsLocationsModule.locations[11].facility"
+            },
+            {
+              "fact_id": "f67",
+              "quote": "Hospital Universitario Virgen del Rocío",
+              "source_path": "protocolSection.contactsLocationsModule.locations[12].facility"
+            }
+          ]
+        },
+        {
+          "text": "En France, le centre participant se trouve à Paris.",
+          "fact_ids": [
+            "f58"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "En France, le centre participant se trouve à Paris.",
+          "original": [
+            {
+              "fact_id": "f58",
+              "quote": "Hôpital de la Pitié Salpêtrière",
+              "source_path": "protocolSection.contactsLocationsModule.locations[3].facility"
+            }
+          ]
+        },
+        {
+          "text": "Les inclusions sont en cours, et l'étude a commencé le 30 juin 2023.",
+          "fact_ids": [
+            "f15",
+            "f16"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les inclusions sont en cours, et l'étude a commencé le 30 juin 2023.",
+          "original": [
+            {
+              "fact_id": "f15",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            },
+            {
+              "fact_id": "f16",
+              "quote": "2023-06-30",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "La fin de l'étude est prévue le 31 mars 2031.",
+          "fact_ids": [
+            "f17",
+            "f18"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La fin de l'étude est prévue le 31 mars 2031.",
+          "original": [
+            {
+              "fact_id": "f17",
+              "quote": "2031-03-31",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f18",
+              "quote": "2031-03-31",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude recrute actuellement des participants dans des centres de soins primaires de 10 pays européens.",
+          "fact_ids": [
+            "f15",
+            "f52",
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude recrute actuellement des participants dans des centres de soins primaires de 10 pays européens.",
+          "original": [
+            {
+              "fact_id": "f15",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            },
+            {
+              "fact_id": "f52",
+              "quote": "Subjects who meet the inclusion and exclusion criteria will be enrolled at primary care centers in one of the 10 countries.",
+              "source_path": "protocolSection.eligibilityModule.studyPopulation"
+            },
+            {
+              "fact_id": "f1",
+              "quote": "The primary objective is to implement a transmural patient care pathway, in order to identify patients with MASLD and its progressive form metabolic dysfunction-associated steatohepatitis (MASH) in primary care centres and clinics in 10 European countries.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "En Belgique, elle a lieu à l'Hôpital Erasme de Bruxelles et à l'Antwerp University Hospital, ce dernier centre restant actif sans recruter de nouveaux participants.",
+          "fact_ids": [
+            "f54",
+            "f55",
+            "f56"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "En Belgique, elle a lieu à l'Hôpital Erasme de Bruxelles et à l'Antwerp University Hospital, ce dernier centre restant actif sans recruter de nouveaux participants.",
+          "original": [
+            {
+              "fact_id": "f54",
+              "quote": "Hôpital Erasme, Cliniques Universitaires De Bruxelles",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            },
+            {
+              "fact_id": "f55",
+              "quote": "Antwerp University Hospital",
+              "source_path": "protocolSection.contactsLocationsModule.locations[1].facility"
+            },
+            {
+              "fact_id": "f56",
+              "quote": "ACTIVE_NOT_RECRUITING",
+              "source_path": "protocolSection.contactsLocationsModule.locations[1].status"
+            }
+          ]
+        },
+        {
+          "text": "Elle a lieu au General University Hospital de Prague en Tchéquie et à l'Hôpital de la Pitié Salpêtrière à Paris.",
+          "fact_ids": [
+            "f57",
+            "f58"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle a lieu au General University Hospital de Prague en Tchéquie et à l'Hôpital de la Pitié Salpêtrière à Paris.",
+          "original": [
+            {
+              "fact_id": "f57",
+              "quote": "4th internal clinic General University Hospital",
+              "source_path": "protocolSection.contactsLocationsModule.locations[2].facility"
+            },
+            {
+              "fact_id": "f58",
+              "quote": "Hôpital de la Pitié Salpêtrière",
+              "source_path": "protocolSection.contactsLocationsModule.locations[3].facility"
+            }
+          ]
+        },
+        {
+          "text": "En Allemagne, les centres sont l'Universitätsmedizin Mainz et l'Universitätsklinikum des Saarlandes à Homburg.",
+          "fact_ids": [
+            "f59",
+            "f60"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "En Allemagne, les centres sont l'Universitätsmedizin Mainz et l'Universitätsklinikum des Saarlandes à Homburg.",
+          "original": [
+            {
+              "fact_id": "f59",
+              "quote": "Universitätsmedizin Mainz",
+              "source_path": "protocolSection.contactsLocationsModule.locations[4].facility"
+            },
+            {
+              "fact_id": "f60",
+              "quote": "Universitätsklinikum des Saarlandes",
+              "source_path": "protocolSection.contactsLocationsModule.locations[5].facility"
+            }
+          ]
+        },
+        {
+          "text": "D'autres centres se trouvent à l'Université Harokopio d'Athènes en Grèce, à la Fondazione Policlinico Universitario Agostino Gemelli de Rome en Italie, à l'Amsterdam UMC et au Franciscus Gasthuis & Vlietland de Rotterdam aux Pays-Bas.",
+          "fact_ids": [
+            "f61",
+            "f62",
+            "f63",
+            "f64"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres centres se trouvent à l'Université Harokopio d'Athènes en Grèce, à la Fondazione Policlinico Universitario Agostino Gemelli de Rome en Italie, à l'Amsterdam UMC et au Franciscus Gasthuis & Vlietland de Rotterdam aux Pays-Bas.",
+          "original": [
+            {
+              "fact_id": "f61",
+              "quote": "Harokopio University of Athens",
+              "source_path": "protocolSection.contactsLocationsModule.locations[6].facility"
+            },
+            {
+              "fact_id": "f62",
+              "quote": "Fondazione Policlinico Universitario Agostino Gemelli IRCCS (FPG), Università Cattolica del Sacro Cuore (UCSC)",
+              "source_path": "protocolSection.contactsLocationsModule.locations[7].facility"
+            },
+            {
+              "fact_id": "f63",
+              "quote": "Amsterdam UMC",
+              "source_path": "protocolSection.contactsLocationsModule.locations[8].facility"
+            },
+            {
+              "fact_id": "f64",
+              "quote": "Franciscus Gasthuis & Vlietland",
+              "source_path": "protocolSection.contactsLocationsModule.locations[9].facility"
+            }
+          ]
+        },
+        {
+          "text": "L'étude se déroule enfin à l'ULSSM Santa Maria de Lisbonne au Portugal, au Sacele Municipal Hospital en Roumanie et à l'Hospital Universitario Virgen del Rocío de Séville en Espagne.",
+          "fact_ids": [
+            "f65",
+            "f66",
+            "f67"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude se déroule enfin à l'ULSSM Santa Maria de Lisbonne au Portugal, au Sacele Municipal Hospital en Roumanie et à l'Hospital Universitario Virgen del Rocío de Séville en Espagne.",
+          "original": [
+            {
+              "fact_id": "f65",
+              "quote": "ULSSM - Unidade Local de Saúde Santa Maria, E.P.E",
+              "source_path": "protocolSection.contactsLocationsModule.locations[10].facility"
+            },
+            {
+              "fact_id": "f66",
+              "quote": "Sacele Municipal Hospital",
+              "source_path": "protocolSection.contactsLocationsModule.locations[11].facility"
+            },
+            {
+              "fact_id": "f67",
+              "quote": "Hospital Universitario Virgen del Rocío",
+              "source_path": "protocolSection.contactsLocationsModule.locations[12].facility"
+            }
+          ]
+        },
+        {
+          "text": "L'étude a commencé le 30 juin 2023, et la fin est prévue le 31 mars 2031.",
+          "fact_ids": [
+            "f16",
+            "f17",
+            "f18"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude a commencé le 30 juin 2023, et la fin est prévue le 31 mars 2031.",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "2023-06-30",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "2031-03-31",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f18",
+              "quote": "2031-03-31",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f1",
+          "quote": "The primary objective is to implement a transmural patient care pathway, in order to identify patients with MASLD and its progressive form metabolic dysfunction-associated steatohepatitis (MASH) in primary care centres and clinics in 10 European countries.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f52",
+          "quote": "Subjects who meet the inclusion and exclusion criteria will be enrolled at primary care centers in one of the 10 countries.",
+          "source_path": "protocolSection.eligibilityModule.studyPopulation"
+        },
+        {
+          "fact_id": "f54",
+          "quote": "Hôpital Erasme, Cliniques Universitaires De Bruxelles",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+        },
+        {
+          "fact_id": "f55",
+          "quote": "Antwerp University Hospital",
+          "source_path": "protocolSection.contactsLocationsModule.locations[1].facility"
+        },
+        {
+          "fact_id": "f57",
+          "quote": "4th internal clinic General University Hospital",
+          "source_path": "protocolSection.contactsLocationsModule.locations[2].facility"
+        },
+        {
+          "fact_id": "f58",
+          "quote": "Hôpital de la Pitié Salpêtrière",
+          "source_path": "protocolSection.contactsLocationsModule.locations[3].facility"
+        },
+        {
+          "fact_id": "f59",
+          "quote": "Universitätsmedizin Mainz",
+          "source_path": "protocolSection.contactsLocationsModule.locations[4].facility"
+        },
+        {
+          "fact_id": "f60",
+          "quote": "Universitätsklinikum des Saarlandes",
+          "source_path": "protocolSection.contactsLocationsModule.locations[5].facility"
+        },
+        {
+          "fact_id": "f61",
+          "quote": "Harokopio University of Athens",
+          "source_path": "protocolSection.contactsLocationsModule.locations[6].facility"
+        },
+        {
+          "fact_id": "f62",
+          "quote": "Fondazione Policlinico Universitario Agostino Gemelli IRCCS (FPG), Università Cattolica del Sacro Cuore (UCSC)",
+          "source_path": "protocolSection.contactsLocationsModule.locations[7].facility"
+        },
+        {
+          "fact_id": "f63",
+          "quote": "Amsterdam UMC",
+          "source_path": "protocolSection.contactsLocationsModule.locations[8].facility"
+        },
+        {
+          "fact_id": "f64",
+          "quote": "Franciscus Gasthuis & Vlietland",
+          "source_path": "protocolSection.contactsLocationsModule.locations[9].facility"
+        },
+        {
+          "fact_id": "f65",
+          "quote": "ULSSM - Unidade Local de Saúde Santa Maria, E.P.E",
+          "source_path": "protocolSection.contactsLocationsModule.locations[10].facility"
+        },
+        {
+          "fact_id": "f66",
+          "quote": "Sacele Municipal Hospital",
+          "source_path": "protocolSection.contactsLocationsModule.locations[11].facility"
+        },
+        {
+          "fact_id": "f67",
+          "quote": "Hospital Universitario Virgen del Rocío",
+          "source_path": "protocolSection.contactsLocationsModule.locations[12].facility"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.statusModule.overallStatus"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "2023-06-30",
+          "source_path": "protocolSection.statusModule.startDateStruct.date"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "2031-03-31",
+          "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "2031-03-31",
+          "source_path": "protocolSection.statusModule.completionDateStruct.date"
+        },
+        {
+          "fact_id": "f56",
+          "quote": "ACTIVE_NOT_RECRUITING",
+          "source_path": "protocolSection.contactsLocationsModule.locations[1].status"
+        }
+      ]
+    }
+  ],
+  "flagged_sentences": 0,
+  "scope": "Contrôle automatique des citations, références, nombres et conseils génériques. Il ne prouve pas l'exactitude du sens médical ni l'exhaustivité du résumé.",
+  "registry_id": "NCT05651724",
+  "registry_url": "https://clinicaltrials.gov/study/NCT05651724",
+  "official_title": "Global Research Initiative for Patients Screening on MASH",
+  "content_hash": "sha256:1cd4fa17c51025759cc0b1675ede6a2df2e69aec733ac6267b09a23296691781",
+  "version": "explanation-v3",
+  "label": "Résumé généré par IA — voir l'original",
+  "safety_notice": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude. Discutez de toute décision avec votre médecin.",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "purpose",
+      "statement": "The primary objective is to implement a transmural care pathway to identify MASLD and MASH patients in primary care centres and clinics in 10 European countries.",
+      "value": 10,
+      "quote": "The primary objective is to implement a transmural patient care pathway, in order to identify patients with MASLD and its progressive form metabolic dysfunction-associated steatohepatitis (MASH) in primary care centres and clinics in 10 European countries.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f2",
+      "category": "purpose",
+      "statement": "The study will help (primary) health care providers implement the EASL patient care pathway to identify patients at risk of severe MASLD and to raise awareness.",
+      "value": null,
+      "quote": "GRIPonMASH will assist (primary) health care providers clinicians to implement the latest patient care pathway, as described by the European Association for the Study of the Liver (EASL), to identify patients at risk of severe metabolic dysfunction-associated steatotic liver disease (MASLD) and to raise awareness.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f3",
+      "category": "design",
+      "statement": "This is an observational study.",
+      "value": null,
+      "quote": "OBSERVATIONAL",
+      "source_path": "protocolSection.designModule.studyType"
+    },
+    {
+      "id": "f4",
+      "category": "design",
+      "statement": "The observational model is a cohort.",
+      "value": null,
+      "quote": "COHORT",
+      "source_path": "protocolSection.designModule.designInfo.observationalModel"
+    },
+    {
+      "id": "f5",
+      "category": "design",
+      "statement": "The time perspective is prospective.",
+      "value": null,
+      "quote": "PROSPECTIVE",
+      "source_path": "protocolSection.designModule.designInfo.timePerspective"
+    },
+    {
+      "id": "f7",
+      "category": "design",
+      "statement": "The enrollment figure is an estimate.",
+      "value": null,
+      "quote": "ESTIMATED",
+      "source_path": "protocolSection.designModule.enrollmentInfo.type"
+    },
+    {
+      "id": "f8",
+      "category": "intervention",
+      "statement": "Blood samples and liver biopsy material will be collected.",
+      "value": null,
+      "quote": "Blood samples and liver biopsy material will be collected.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f9",
+      "category": "design",
+      "statement": "Genomic, proteomic, metabolomic, lipidomic and fluxomic studies will be performed to understand MASLD pathophysiology and to identify biomarkers.",
+      "value": null,
+      "quote": "Genomic, proteomic, metabolomic, lipidomic and fluxomic studies will be applied to gain a better understanding of the pathophysiology of MASLD and to identify (bio)markers that will help to detect patients at-risk.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f10",
+      "category": "design",
+      "statement": "The predictive value of FIB-4 relative to FibroScan results and liver biopsy will be analysed.",
+      "value": null,
+      "quote": "The predictive value of FIB-4 in relation to FibroScan results and liver biopsy will be analysed.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f11",
+      "category": "visits/duration",
+      "statement": "All participants will have long-term follow-up for 5 years.",
+      "value": "5 years",
+      "quote": "Long-term follow-up of 5 years in all participants will provide insight into the natural history of the disease.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f12",
+      "category": "visits/duration",
+      "statement": "The target duration is 5 years.",
+      "value": "5 years",
+      "quote": "5 Years",
+      "source_path": "protocolSection.designModule.targetDuration"
+    },
+    {
+      "id": "f13",
+      "category": "design",
+      "statement": "Biospecimens are retained with DNA.",
+      "value": null,
+      "quote": "SAMPLES_WITH_DNA",
+      "source_path": "protocolSection.designModule.bioSpec.retention"
+    },
+    {
+      "id": "f14",
+      "category": "design",
+      "statement": "Biospecimens include blood (plasma, serum, whole blood, DNA) and liver tissue.",
+      "value": null,
+      "quote": "Blood (plasma, serum, whole blood, DNA), liver tissue",
+      "source_path": "protocolSection.designModule.bioSpec.description"
+    },
+    {
+      "id": "f15",
+      "category": "recruitment status",
+      "statement": "The overall status is recruiting.",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.statusModule.overallStatus"
+    },
+    {
+      "id": "f16",
+      "category": "dates",
+      "statement": "The actual start date was 2023-06-30.",
+      "value": "2023-06-30",
+      "quote": "2023-06-30",
+      "source_path": "protocolSection.statusModule.startDateStruct.date"
+    },
+    {
+      "id": "f17",
+      "category": "dates",
+      "statement": "The estimated primary completion date is 2031-03-31.",
+      "value": "2031-03-31",
+      "quote": "2031-03-31",
+      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+    },
+    {
+      "id": "f18",
+      "category": "dates",
+      "statement": "The estimated overall completion date is 2031-03-31.",
+      "value": "2031-03-31",
+      "quote": "2031-03-31",
+      "source_path": "protocolSection.statusModule.completionDateStruct.date"
+    },
+    {
+      "id": "f19",
+      "category": "outcomes",
+      "statement": "Primary outcome: prevalence of liver steatosis and MASLD estimated by FibroScan CAP in at-risk patients, assessed at baseline.",
+      "value": null,
+      "quote": "Prevalence of liver steatosis and MASLD estimated by FibroScan CAP in patients at risk",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+    },
+    {
+      "id": "f20",
+      "category": "outcomes",
+      "statement": "Primary outcome: prevalence of liver fibrosis estimated by FibroScan LSM in at-risk patients, assessed at baseline.",
+      "value": null,
+      "quote": "Prevalence of liver fibrosis estimated by FibroScan LSM in patients at risk",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].measure"
+    },
+    {
+      "id": "f21",
+      "category": "outcomes",
+      "statement": "Primary outcome: prevalence of at-risk MASH estimated by FAST score, assessed at baseline.",
+      "value": null,
+      "quote": "Prevalence of at-risk MASH estimated by FAST score in patients at risk",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].measure"
+    },
+    {
+      "id": "f22",
+      "category": "outcomes",
+      "statement": "Primary outcome (subset of patients): histologically confirmed MASH (NAS/SAF), with biopsy only if >12 kPa at the 1st FibroScan or >=8 kPa at the 2nd.",
+      "value": null,
+      "quote": "MASH diagnosis confirmed by histology (NAS/SAF criteria) upon liver biopsy; only in patients with \\>12 kPa at 1st FibroScan or \\>=8 kPa at 2nd FibroScan",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[3].description"
+    },
+    {
+      "id": "f23",
+      "category": "outcomes",
+      "statement": "The time frame for biopsy-confirmed MASH is 16 or 30 weeks.",
+      "value": null,
+      "quote": "16 or 30 weeks",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[3].timeFrame"
+    },
+    {
+      "id": "f24",
+      "category": "outcomes",
+      "statement": "Primary outcome: comparison of the prevalence of MASLD, fibrosis and (at-risk) MASH across countries.",
+      "value": null,
+      "quote": "Comparison of the prevalence of MASLD, liver fibrosis and (at-risk) MASH between the participating countries",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[4].measure"
+    },
+    {
+      "id": "f25",
+      "category": "outcomes",
+      "statement": "Primary outcome: added value of a 2-step pathway compared with FibroScan alone for detecting high-risk patients.",
+      "value": null,
+      "quote": "Evaluate added value of a 2-step pathway as compared to FibroScan only for detection of high-risk patients",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[5].measure"
+    },
+    {
+      "id": "f26",
+      "category": "outcomes",
+      "statement": "Secondary outcome: building a diagnostic model to identify MASH patients in a high-risk population.",
+      "value": null,
+      "quote": "Build diagnostic model to identify MASH patients in a high-risk population",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+    },
+    {
+      "id": "f27",
+      "category": "outcomes",
+      "statement": "Exploratory secondary outcome: genotypes related to MASH, using GWAS and proteomics.",
+      "value": null,
+      "quote": "Genotypes related to MASH in different European countries: Exploratory",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+    },
+    {
+      "id": "f28",
+      "category": "outcomes",
+      "statement": "Exploratory secondary outcome: non-invasive metabolite biomarkers of MASH.",
+      "value": null,
+      "quote": "(Non-invasive) metabolite biomarkers identifying MASH in patients at risk: Exploratory",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+    },
+    {
+      "id": "f29",
+      "category": "outcomes",
+      "statement": "Secondary outcome: prevalence of comorbidities and associated therapies, especially for CVD, in patients with versus without MASH.",
+      "value": null,
+      "quote": "Prevalence of co-morbidities and associated therapies (especially for CVD) in patients with MASH compared to those without, in high-risk patient populations",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].measure"
+    },
+    {
+      "id": "f30",
+      "category": "outcomes",
+      "statement": "Secondary outcome: prognostic factors/biomarkers for complications over 5 years of follow-up.",
+      "value": null,
+      "quote": "Identify prognostic factors/biomarkers for complications in patients with MASLD and MASH by 5 years follow up",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].measure"
+    },
+    {
+      "id": "f31",
+      "category": "visits/duration",
+      "statement": "Follow-up assessments are at 3 and 5 years.",
+      "value": null,
+      "quote": "Throughout follow-up (at 3 and 5 years)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].timeFrame"
+    },
+    {
+      "id": "f32",
+      "category": "outcomes",
+      "statement": "Secondary outcome: diet and lifestyle, assessed with a 14-item Mediterranean Diet Score and lifestyle surveys.",
+      "value": null,
+      "quote": "14 item Mediterranean Diet Score; lifestyle surveys",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].description"
+    },
+    {
+      "id": "f33",
+      "category": "outcomes",
+      "statement": "Secondary outcome (subset of patients): a second FibroScan at 14 weeks.",
+      "value": null,
+      "quote": "*Subset of patients: Second FibroScan examination",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].measure"
+    },
+    {
+      "id": "f34",
+      "category": "visits/duration",
+      "statement": "The second FibroScan takes place at 14 weeks.",
+      "value": "14 weeks",
+      "quote": "14 weeks",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].timeFrame"
+    },
+    {
+      "id": "f35",
+      "category": "outcomes",
+      "statement": "Secondary outcome: longitudinal changes in CAP, LSM and FAST.",
+      "value": null,
+      "quote": "Repeated CAP, LSM by VCTE and FAST measurements over time",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[7].description"
+    },
+    {
+      "id": "f36",
+      "category": "inclusion",
+      "statement": "Newly diagnosed subjects must meet the study definitions for type 2 diabetes, metabolic syndrome, obesity or arterial hypertension.",
+      "value": null,
+      "quote": "Newly diagnosed subjects should fulfil criteria for diagnosis of type 2 diabetes mellitus or metabolic syndrome or obesity or arterial hypertension, following the study definitions.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f37",
+      "category": "inclusion",
+      "statement": "Subjects currently being treated must have had a prior diagnosis based on the study definitions.",
+      "value": null,
+      "quote": "Subjects that are currently being treated for type 2 diabetes mellitus or metabolic syndrome or obesity or arterial hypertension, should have had a prior diagnosis based on study definitions.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f38",
+      "category": "inclusion",
+      "statement": "Type 2 diabetes definition: fasting glucose >7.0 mmol/L at least twice, glucose >11.1 mmol/L 2 h after OGTT, or HbA1c ≥48 mmol/mol.",
+      "value": null,
+      "quote": "* At least 2 times a fasting glucose \\> 7,0 mmol/L\n* Or elevated non-fasting glucose \\>11,1 mmol/L 2 hrs after OGTT\n* Or HbA1c ≥48 mmol/mol (≥6.5%)",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f39",
+      "category": "inclusion",
+      "statement": "Obesity definition: BMI >30, or a waist circumference above ethnicity-specific thresholds.",
+      "value": 30,
+      "quote": "* Body mass index (BMI) \\> 30",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f40",
+      "category": "inclusion",
+      "statement": "Arterial hypertension definition: systolic BP ≥140 mmHg and/or diastolic BP ≥90 mmHg, or active treatment.",
+      "value": null,
+      "quote": "* Systolic BP ≥ 140 mmHg and/or diastolic BP ≥ 90 mmHg",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f41",
+      "category": "inclusion",
+      "statement": "Metabolic syndrome definition: central obesity plus any two of raised triglycerides, reduced HDL, raised BP or raised fasting glucose.",
+      "value": null,
+      "quote": "AND any two of the following:",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f42",
+      "category": "exclusion",
+      "statement": "Patients with known hepatitis B or C, HIV, or any other liver condition are excluded.",
+      "value": null,
+      "quote": "The patient is known with hepatitis B, C or HIV or any other liver condition (like hemochromatosis, sarcoidosis, Wilson's disease etc);",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f43",
+      "category": "exclusion",
+      "statement": "Patients with any other known condition that can cause liver fibrosis or cirrhosis are excluded.",
+      "value": null,
+      "quote": "The patient is known with any other condition that may lead to liver fibrosis or cirrhosis;",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f44",
+      "category": "exclusion",
+      "statement": "Excessive alcohol use excludes patients: >3 units/day in males and >2 units/day in females.",
+      "value": null,
+      "quote": "The patient engages in (excessive) alcohol use: \\> 3 units/day in males \\[30 grams/day\\] and \\> 2 units/day in females \\[20 grams/day\\];",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f45",
+      "category": "exclusion",
+      "statement": "Patients unable to understand the protocol or give written informed consent are excluded.",
+      "value": null,
+      "quote": "The patient is not able to understand the details of the protocol and/or is not able to provide written informed consent;",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f46",
+      "category": "exclusion",
+      "statement": "Pregnant or breastfeeding patients are excluded.",
+      "value": null,
+      "quote": "The patient is pregnant or breastfeeding.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f47",
+      "category": "exclusion",
+      "statement": "Patients who had bariatric surgery in the last 12 months are excluded.",
+      "value": "12 months",
+      "quote": "The patient underwent bariatric surgery in the last 12 months.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f48",
+      "category": "exclusion",
+      "statement": "Employees or contractors of the study facility and family members of investigators or sponsor personnel are excluded.",
+      "value": null,
+      "quote": "The patient is an employee or contractor of the facility that is conducting the study or is a family member of the Investigator, sub-Investigator, or any Sponsor personnel;",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f49",
+      "category": "population",
+      "statement": "Minimum age is 18 years.",
+      "value": "18 years",
+      "quote": "18 Years",
+      "source_path": "protocolSection.eligibilityModule.minimumAge"
+    },
+    {
+      "id": "f50",
+      "category": "population",
+      "statement": "Maximum age is 75 years.",
+      "value": "75 years",
+      "quote": "75 Years",
+      "source_path": "protocolSection.eligibilityModule.maximumAge"
+    },
+    {
+      "id": "f51",
+      "category": "population",
+      "statement": "Both sexes are eligible.",
+      "value": null,
+      "quote": "ALL",
+      "source_path": "protocolSection.eligibilityModule.sex"
+    },
+    {
+      "id": "f52",
+      "category": "population",
+      "statement": "Participants are enrolled at primary care centers in one of the 10 countries.",
+      "value": null,
+      "quote": "Subjects who meet the inclusion and exclusion criteria will be enrolled at primary care centers in one of the 10 countries.",
+      "source_path": "protocolSection.eligibilityModule.studyPopulation"
+    },
+    {
+      "id": "f53",
+      "category": "design",
+      "statement": "Non-probability sampling is used.",
+      "value": null,
+      "quote": "NON_PROBABILITY_SAMPLE",
+      "source_path": "protocolSection.eligibilityModule.samplingMethod"
+    },
+    {
+      "id": "f54",
+      "category": "locations",
+      "statement": "Site: Hôpital Erasme, Brussels, Belgium.",
+      "value": null,
+      "quote": "Hôpital Erasme, Cliniques Universitaires De Bruxelles",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+    },
+    {
+      "id": "f55",
+      "category": "locations",
+      "statement": "Site: Antwerp University Hospital, Belgium.",
+      "value": null,
+      "quote": "Antwerp University Hospital",
+      "source_path": "protocolSection.contactsLocationsModule.locations[1].facility"
+    },
+    {
+      "id": "f56",
+      "category": "locations",
+      "statement": "The Antwerp site is active but not recruiting.",
+      "value": null,
+      "quote": "ACTIVE_NOT_RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[1].status"
+    },
+    {
+      "id": "f57",
+      "category": "locations",
+      "statement": "Site: General University Hospital, Prague, Czechia.",
+      "value": null,
+      "quote": "4th internal clinic General University Hospital",
+      "source_path": "protocolSection.contactsLocationsModule.locations[2].facility"
+    },
+    {
+      "id": "f58",
+      "category": "locations",
+      "statement": "Site: Hôpital de la Pitié Salpêtrière, Paris, France.",
+      "value": null,
+      "quote": "Hôpital de la Pitié Salpêtrière",
+      "source_path": "protocolSection.contactsLocationsModule.locations[3].facility"
+    },
+    {
+      "id": "f59",
+      "category": "locations",
+      "statement": "Site: Universitätsmedizin Mainz, Germany.",
+      "value": null,
+      "quote": "Universitätsmedizin Mainz",
+      "source_path": "protocolSection.contactsLocationsModule.locations[4].facility"
+    },
+    {
+      "id": "f60",
+      "category": "locations",
+      "statement": "Site: Universitätsklinikum des Saarlandes, Homburg, Germany.",
+      "value": null,
+      "quote": "Universitätsklinikum des Saarlandes",
+      "source_path": "protocolSection.contactsLocationsModule.locations[5].facility"
+    },
+    {
+      "id": "f61",
+      "category": "locations",
+      "statement": "Site: Harokopio University of Athens, Greece.",
+      "value": null,
+      "quote": "Harokopio University of Athens",
+      "source_path": "protocolSection.contactsLocationsModule.locations[6].facility"
+    },
+    {
+      "id": "f62",
+      "category": "locations",
+      "statement": "Site: Fondazione Policlinico Universitario Agostino Gemelli, Rome, Italy.",
+      "value": null,
+      "quote": "Fondazione Policlinico Universitario Agostino Gemelli IRCCS (FPG), Università Cattolica del Sacro Cuore (UCSC)",
+      "source_path": "protocolSection.contactsLocationsModule.locations[7].facility"
+    },
+    {
+      "id": "f63",
+      "category": "locations",
+      "statement": "Site: Amsterdam UMC, Netherlands.",
+      "value": null,
+      "quote": "Amsterdam UMC",
+      "source_path": "protocolSection.contactsLocationsModule.locations[8].facility"
+    },
+    {
+      "id": "f64",
+      "category": "locations",
+      "statement": "Site: Franciscus Gasthuis & Vlietland, Rotterdam, Netherlands.",
+      "value": null,
+      "quote": "Franciscus Gasthuis & Vlietland",
+      "source_path": "protocolSection.contactsLocationsModule.locations[9].facility"
+    },
+    {
+      "id": "f65",
+      "category": "locations",
+      "statement": "Site: ULSSM Santa Maria, Lisbon, Portugal.",
+      "value": null,
+      "quote": "ULSSM - Unidade Local de Saúde Santa Maria, E.P.E",
+      "source_path": "protocolSection.contactsLocationsModule.locations[10].facility"
+    },
+    {
+      "id": "f66",
+      "category": "locations",
+      "statement": "Site: Sacele Municipal Hospital, Romania.",
+      "value": null,
+      "quote": "Sacele Municipal Hospital",
+      "source_path": "protocolSection.contactsLocationsModule.locations[11].facility"
+    },
+    {
+      "id": "f67",
+      "category": "locations",
+      "statement": "Site: Hospital Universitario Virgen del Rocío, Seville, Spain.",
+      "value": null,
+      "quote": "Hospital Universitario Virgen del Rocío",
+      "source_path": "protocolSection.contactsLocationsModule.locations[12].facility"
+    }
+  ],
+  "rejected_facts": [
+    {
+      "fact": {
+        "id": "f6",
+        "category": "population",
+        "statement": "About 10,000 high-risk patients in 10 European countries will be screened for MASLD, liver fibrosis and at-risk MASH using at least two non-invasive tests: FIB-4 and FibroScan.",
+        "value": 10000,
+        "quote": "GRIPonMASH is an observational study in which 10.000 high risk patients (type 2 diabetes mellitus, metabolic syndrome, obesity or arterial hypertension) in 10 different European countries will be screened for the presence of MASLD, liver fibrosis and (at-rsik) MASH using at least two non-invasive tests (FIB-4 and FibroScan).",
+        "source_path": "protocolSection.descriptionModule.detailedDescription"
+      },
+      "reasons": [
+        "normalized_value_not_in_quote"
+      ]
+    }
+  ],
+  "readability": {
+    "original": {
+      "lang": "en",
+      "score": 0.0,
+      "raw_score": -1.92,
+      "level": "university_graduate",
+      "method": "flesch_reading_ease",
+      "approximate": true,
+      "words": 82
+    },
+    "simple": {
+      "lang": "fr",
+      "score": 61.52,
+      "raw_score": 61.52,
+      "level": "grade_8_9",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 480
+    },
+    "detailed": {
+      "lang": "fr",
+      "score": 48.72,
+      "raw_score": 48.72,
+      "level": "university",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 1025
+    }
+  },
+  "verification": {
+    "simple": {
+      "fact_sentences_checked": 32,
+      "fact_sentences_validated": 32,
+      "fact_sentences_flagged": 0
+    },
+    "detailed": {
+      "fact_sentences_checked": 42,
+      "fact_sentences_validated": 42,
+      "fact_sentences_flagged": 0
+    },
+    "facts_extracted": 67,
+    "quotes_found_in_registry": 67
+  },
+  "sentence_lengths": {
+    "simple": {
+      "sentence_count": 35,
+      "mean_sentence_words": 13.71,
+      "max_sentence_words": 21,
+      "sentences_over_15_words": 14
+    },
+    "detailed": {
+      "sentence_count": 47,
+      "mean_sentence_words": 21.81,
+      "max_sentence_words": 49,
+      "sentences_over_15_words": 32
+    }
+  }
+}

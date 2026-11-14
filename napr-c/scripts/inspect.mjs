@@ -8,7 +8,7 @@ const browser=await engine.launch({executablePath,headless:true,env:{...process.
 const context=await browser.newContext({viewport:{width:390,height:844},deviceScaleFactor:3,isMobile:true,hasTouch:true});
 const page=await context.newPage();
 const errors=[];page.on('pageerror',error=>errors.push(error.message));
-await page.goto('http://127.0.0.1:4331',{waitUntil:'networkidle'});
+await page.goto('http://127.0.0.1:4347',{waitUntil:'networkidle'});
 await page.screenshot({path:`.tmp/${kind}-home.png`});
 await page.locator('[data-action="start"][data-value="type2"]').click();
 for(const v of ['me','type2','55–64','Lyon','any']){await page.waitForTimeout(650);await page.locator(`[data-action="answer"][data-value="${v}"]`).click();if(v==='55–64')await page.screenshot({path:`.tmp/${kind}-talk.png`});}

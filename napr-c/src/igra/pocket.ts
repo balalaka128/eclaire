@@ -1,0 +1,20 @@
+import {t,$,esc,dialog,fly,elementCenter,reduced,playMotion,french} from '../ui';
+import type {Study,CardData} from '../game-types';
+type CopyKey=Parameters<typeof t>[0];
+export class Pocket {
+ unknownAge=false;unknownDiagnosis=false;keys=new Set<CopyKey>();studies:Study[]=[];cards:Record<string,CardData>={};button:HTMLButtonElement;
+ constructor(host:HTMLElement){
+  host.innerHTML=`<button class="pocket" aria-label="${t('pocket')}"><svg viewBox="0 0 68 52" aria-hidden="true"><path class="envelope-back" d="M4 8Q4 5 8 5H60Q64 5 64 8V45H4Z"/><path class="envelope-letter" d="M12 3H56V36H12Z"/><path class="envelope-front" d="M4 11L34 30 64 11V45H4Z"/><path class="envelope-seam" d="M4 45L28 26M64 45L40 26"/></svg><span class="pocket-count">0</span><span class="pocket-label">${t('pocket')}</span></button>`;
+  this.button=$('button',host);this.button.onclick=()=>this.open();
+ }
+ target(){return this.button.offsetParent?this.button:document.querySelector<HTMLElement>(".open-sheet")||this.button;}
+ add(key:CopyKey,from?:Element){if(this.keys.has(key))return;this.keys.add(key);const arrive=()=>{$('.pocket-count',this.button).textContent=String(this.keys.size);const badge=document.querySelector('.sheet-count');if(badge)badge.textContent=String(this.keys.size);this.button.setAttribute('aria-label',`${t('pocket')}, ${this.keys.size}`);if(from&&!reduced())playMotion($('svg',this.button),[{transform:'rotate(0)'},{transform:'rotate(-7deg) scale(1.07)'},{transform:'rotate(3deg)'},{transform:'rotate(0)'}],{duration:420});};if(from)fly(elementCenter(from),elementCenter(this.target()),arrive);else arrive();}
+ term(key:'clinical'|'criteria'|'placebo'|'randomised',origin:HTMLElement){const explanations={clinical:'clinicalExplanation',criteria:'criteriaExplanation',placebo:'placeboExplanation',randomised:'randomisedExplanation'} as const;const questions={clinical:'doctorClinical',criteria:'doctorCriteria',placebo:'doctorPlacebo',randomised:'doctorRandomised'} as const;const d=dialog(`<span class="eyebrow">${t('clinical')}</span><h2>${t(key)}</h2><p>${t(explanations[key])}</p><button class="primary ask">${t('askDoctor')} ${'↗'}</button>`,origin);$('.ask',d).addEventListener('click',()=>{const rect=elementCenter($('.ask',d));d.close();this.add(questions[key]);fly(rect,elementCenter(this.target()));});}
+ terms(text:string){return esc(french(text)).replace(/études? cliniques?|critères|placebos?|faux comprimé|randomis(?:ation|ées?|és?)/gi,word=>`<button class="term inline-term" data-term="${/randomis/i.test(word)?"randomised":/critères/i.test(word)?"criteria":/placebo|faux comprimé/i.test(word)?"placebo":"clinical"}">${word}</button>`);}
+ bindTerms(root:ParentNode){for(const b of root.querySelectorAll<HTMLElement>("[data-term]"))b.onclick=()=>this.term(b.dataset.term as "clinical"|"criteria"|"placebo"|"randomised",b);}
+ open(origin:HTMLElement=this.button){
+  const d=dialog(`<div class="sheet-top"><span class="eyebrow">${t('brand')}</span><span class="sheet-mark" aria-hidden="true">✳</span></div><h2>${t('doctorTitle')}</h2><p>${t('doctorIntro')}</p>${this.unknownAge?`<p>${t('ageCheck')}</p>`:''}${this.unknownDiagnosis?`<p>${t('diagnosisCheck')}</p>`:''}<section class="sheet-questions"><h3>${t('questionsLabel')}</h3>${this.keys.size?`<ol>${[...this.keys].map(k=>`<li>${t(k)}</li>`).join('')}</ol>`:`<p>${t('pocketEmpty')}</p>`}</section>${this.studies.length?`<section class="sheet-studies"><h3>${t('studiesLabel')}</h3>${this.studies.map(s=>`<p><b>${esc(this.cards[s.id]?.title||s.title)}</b><br><small>${s.id} · ${esc(s.city)}</small>${s.id==='NCT06630182'?`<br>${t('ageCheck')}`:''}</p>`).join('')}</section>`:''}<button class="primary print">${t('print')} ↗</button><p class="source">${t('source')}</p>`,origin);
+  d.classList.add('doctor-sheet');$('.print',d).addEventListener('click',()=>window.print());
+  if(!reduced()){const a=elementCenter(origin),b=d.getBoundingClientRect();playMotion(d,[{transform:`translate(${a.x-b.x-b.width/2}px,${a.y-b.y-b.height/2}px) scale(.09)`,opacity:.35},{transform:'none',opacity:1}],{duration:700,easing:'cubic-bezier(.2,.7,.2,1)'});}
+ }
+}

@@ -1,0 +1,2079 @@
+{
+  "title": {
+    "text": "Diabète de type 2 : quels risques pour le cœur et la mémoire ?",
+    "fact_ids": [
+      "f1"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Diabète de type 2 : quels risques pour le cœur et la mémoire ?",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "Prediction of Heart Failure and Cognitive Decline in Type 2 Diabetes : Longitudinal Cohort Study of Immuno-inflammation, Cardiac Energetics and Cognition.PreciDIAB-HEART&BRAIN",
+        "source_path": "protocolSection.identificationModule.officialTitle"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Une étude suit des adultes diabétiques pour repérer les risques pour le cœur et la mémoire.",
+    "fact_ids": [
+      "f1",
+      "f6",
+      "f7",
+      "f9"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Une étude suit des adultes diabétiques pour repérer les risques pour le cœur et la mémoire.",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "Prediction of Heart Failure and Cognitive Decline in Type 2 Diabetes : Longitudinal Cohort Study of Immuno-inflammation, Cardiac Energetics and Cognition.PreciDIAB-HEART&BRAIN",
+        "source_path": "protocolSection.identificationModule.officialTitle"
+      },
+      {
+        "fact_id": "f6",
+        "quote": "Our aim is to identify diabetic patients at risk of heart failure in order to develop personalized preventive strategies.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      },
+      {
+        "fact_id": "f7",
+        "quote": "Our aim is to identify diabetic patients at risk of cognitive decline in order to develop personalized preventive strategies",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      },
+      {
+        "fact_id": "f9",
+        "quote": "OBSERVATIONAL",
+        "source_path": "protocolSection.designModule.studyType"
+      }
+    ]
+  },
+  "correction_attempted": false,
+  "corrected_sentences": 0,
+  "initially_flagged_sentences": 0,
+  "correction_error": null,
+  "status": "validated",
+  "sections": [
+    {
+      "heading": "Explique-moi ce projet",
+      "simple": [
+        {
+          "text": "L'insuffisance cardiaque veut dire que le cœur ne pompe plus assez bien le sang.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'insuffisance cardiaque veut dire que le cœur ne pompe plus assez bien le sang.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "Heart failure at its early stage is often silent. At present, primary prevention for heart failure is not available.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Au début, elle passe souvent inaperçue, et aucun moyen de la prévenir n'existe encore.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Au début, elle passe souvent inaperçue, et aucun moyen de la prévenir n'existe encore.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "Heart failure at its early stage is often silent. At present, primary prevention for heart failure is not available.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Des chercheurs suivent donc des adultes avec un diabète de type 2, sans tester de traitement.",
+          "fact_ids": [
+            "f9",
+            "f10",
+            "f24"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Des chercheurs suivent donc des adultes avec un diabète de type 2, sans tester de traitement.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "OBSERVATIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            },
+            {
+              "fact_id": "f10",
+              "quote": "COHORT",
+              "source_path": "protocolSection.designModule.designInfo.observationalModel"
+            },
+            {
+              "fact_id": "f24",
+              "quote": "* Type 2 diabetic patient free of heart failure ≥stade B",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Le but est de repérer les personnes à risque pour le cœur ou pour la mémoire et la réflexion.",
+          "fact_ids": [
+            "f6",
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le but est de repérer les personnes à risque pour le cœur ou pour la mémoire et la réflexion.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "Our aim is to identify diabetic patients at risk of heart failure in order to develop personalized preventive strategies.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f7",
+              "quote": "Our aim is to identify diabetic patients at risk of cognitive decline in order to develop personalized preventive strategies",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Ensuite, ces connaissances doivent servir à créer une prévention adaptée à chaque personne.",
+          "fact_ids": [
+            "f6",
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ensuite, ces connaissances doivent servir à créer une prévention adaptée à chaque personne.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "Our aim is to identify diabetic patients at risk of heart failure in order to develop personalized preventive strategies.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f7",
+              "quote": "Our aim is to identify diabetic patients at risk of cognitive decline in order to develop personalized preventive strategies",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "PreciDIAB-H&B est une étude sur la prédiction de l'insuffisance cardiaque et du déclin cognitif chez les personnes avec un diabète de type 2.",
+          "fact_ids": [
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "PreciDIAB-H&B est une étude sur la prédiction de l'insuffisance cardiaque et du déclin cognitif chez les personnes avec un diabète de type 2.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Prediction of Heart Failure and Cognitive Decline in Type 2 Diabetes : Longitudinal Cohort Study of Immuno-inflammation, Cardiac Energetics and Cognition.PreciDIAB-HEART&BRAIN",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            }
+          ]
+        },
+        {
+          "text": "À un stade précoce, l'insuffisance cardiaque est souvent silencieuse, et aucune prévention primaire, c'est-à-dire aucun moyen d'empêcher son apparition, n'est disponible aujourd'hui.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "À un stade précoce, l'insuffisance cardiaque est souvent silencieuse, et aucune prévention primaire, c'est-à-dire aucun moyen d'empêcher son apparition, n'est disponible aujourd'hui.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "Heart failure at its early stage is often silent. At present, primary prevention for heart failure is not available.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "L'objectif est d'identifier les patients diabétiques à risque d'insuffisance cardiaque, afin de développer des stratégies de prévention personnalisées.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'objectif est d'identifier les patients diabétiques à risque d'insuffisance cardiaque, afin de développer des stratégies de prévention personnalisées.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "Our aim is to identify diabetic patients at risk of heart failure in order to develop personalized preventive strategies.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "L'étude cherche de la même façon à repérer les patients à risque de déclin cognitif, c'est-à-dire de baisse de capacités comme la mémoire ou l'attention.",
+          "fact_ids": [
+            "f7",
+            "f18"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude cherche de la même façon à repérer les patients à risque de déclin cognitif, c'est-à-dire de baisse de capacités comme la mémoire ou l'attention.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "Our aim is to identify diabetic patients at risk of cognitive decline in order to develop personalized preventive strategies",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f18",
+              "quote": "a decrease in cognitive performance quantified at 1.5 standard deviation on at least 1 neuropsychological test within a cognitive domain (attention and speed of information processing, memory, executive functions) compared to the neuropsychological assessment performed at inclusion.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Il s'agit d'une étude observationnelle de cohorte prospective : un groupe de personnes est suivi dans le temps, sans traitement testé.",
+          "fact_ids": [
+            "f9",
+            "f10",
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il s'agit d'une étude observationnelle de cohorte prospective : un groupe de personnes est suivi dans le temps, sans traitement testé.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "OBSERVATIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            },
+            {
+              "fact_id": "f10",
+              "quote": "COHORT",
+              "source_path": "protocolSection.designModule.designInfo.observationalModel"
+            },
+            {
+              "fact_id": "f11",
+              "quote": "PROSPECTIVE",
+              "source_path": "protocolSection.designModule.designInfo.timePerspective"
+            }
+          ]
+        },
+        {
+          "text": "Le critère principal est l'apparition d'une insuffisance cardiaque au stade B ou plus, évaluée à 48 mois.",
+          "fact_ids": [
+            "f15",
+            "f16"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le critère principal est l'apparition d'une insuffisance cardiaque au stade B ou plus, évaluée à 48 mois.",
+          "original": [
+            {
+              "fact_id": "f15",
+              "quote": "Heart failure (≥ stade B).",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f16",
+              "quote": "at 48 months",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f8",
+          "quote": "Heart failure at its early stage is often silent. At present, primary prevention for heart failure is not available.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f9",
+          "quote": "OBSERVATIONAL",
+          "source_path": "protocolSection.designModule.studyType"
+        },
+        {
+          "fact_id": "f10",
+          "quote": "COHORT",
+          "source_path": "protocolSection.designModule.designInfo.observationalModel"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "* Type 2 diabetic patient free of heart failure ≥stade B",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f6",
+          "quote": "Our aim is to identify diabetic patients at risk of heart failure in order to develop personalized preventive strategies.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f7",
+          "quote": "Our aim is to identify diabetic patients at risk of cognitive decline in order to develop personalized preventive strategies",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f1",
+          "quote": "Prediction of Heart Failure and Cognitive Decline in Type 2 Diabetes : Longitudinal Cohort Study of Immuno-inflammation, Cardiac Energetics and Cognition.PreciDIAB-HEART&BRAIN",
+          "source_path": "protocolSection.identificationModule.officialTitle"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "a decrease in cognitive performance quantified at 1.5 standard deviation on at least 1 neuropsychological test within a cognitive domain (attention and speed of information processing, memory, executive functions) compared to the neuropsychological assessment performed at inclusion.",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f11",
+          "quote": "PROSPECTIVE",
+          "source_path": "protocolSection.designModule.designInfo.timePerspective"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "Heart failure (≥ stade B).",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "at 48 months",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        }
+      ]
+    },
+    {
+      "heading": "Pour qui est-ce fait ?",
+      "simple": [
+        {
+          "text": "L'étude concerne des femmes et des hommes de 18 ans ou plus, avec un diabète de type 2.",
+          "fact_ids": [
+            "f24",
+            "f30",
+            "f31"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude concerne des femmes et des hommes de 18 ans ou plus, avec un diabète de type 2.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "* Type 2 diabetic patient free of heart failure ≥stade B",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f30",
+              "quote": "18 Years",
+              "source_path": "protocolSection.eligibilityModule.minimumAge"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "ALL",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            }
+          ]
+        },
+        {
+          "text": "Les participants ne doivent pas avoir d'insuffisance cardiaque au stade B ou plus avancé.",
+          "fact_ids": [
+            "f24",
+            "f29"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participants ne doivent pas avoir d'insuffisance cardiaque au stade B ou plus avancé.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "* Type 2 diabetic patient free of heart failure ≥stade B",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f29",
+              "quote": "* Patient with at least one of the criteria for heart failure ≥stade B",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Le stade B veut dire que le cœur est déjà atteint, parfois sans gêne ressentie.",
+          "fact_ids": [
+            "f24",
+            "f29"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le stade B veut dire que le cœur est déjà atteint, parfois sans gêne ressentie.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "* Type 2 diabetic patient free of heart failure ≥stade B",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f29",
+              "quote": "* Patient with at least one of the criteria for heart failure ≥stade B",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ne peuvent pas participer les personnes avec une démence, c'est-à-dire une perte importante de la mémoire et de l'autonomie.",
+          "fact_ids": [
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ne peuvent pas participer les personnes avec une démence, c'est-à-dire une perte importante de la mémoire et de l'autonomie.",
+          "original": [
+            {
+              "fact_id": "f28",
+              "quote": "* Patient with dementia",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Pour entrer, il faut comprendre l'information, être affilié à la sécurité sociale et signer un accord écrit.",
+          "fact_ids": [
+            "f25",
+            "f26",
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pour entrer, il faut comprendre l'information, être affilié à la sécurité sociale et signer un accord écrit.",
+          "original": [
+            {
+              "fact_id": "f25",
+              "quote": "* Persons able to understand and object to the information provided.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f26",
+              "quote": "* Patient affiliated with a social security scheme.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f27",
+              "quote": "* Patient agreeing to sign the informed consent form",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude concerne des adultes de 18 ans ou plus, des deux sexes, atteints de diabète de type 2 et sans insuffisance cardiaque au stade B ou plus.",
+          "fact_ids": [
+            "f24",
+            "f30",
+            "f31"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude concerne des adultes de 18 ans ou plus, des deux sexes, atteints de diabète de type 2 et sans insuffisance cardiaque au stade B ou plus.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "* Type 2 diabetic patient free of heart failure ≥stade B",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f30",
+              "quote": "18 Years",
+              "source_path": "protocolSection.eligibilityModule.minimumAge"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "ALL",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            }
+          ]
+        },
+        {
+          "text": "Les personnes doivent pouvoir comprendre l'information donnée et s'y opposer, être affiliées à la sécurité sociale et accepter de signer le consentement éclairé.",
+          "fact_ids": [
+            "f25",
+            "f26",
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les personnes doivent pouvoir comprendre l'information donnée et s'y opposer, être affiliées à la sécurité sociale et accepter de signer le consentement éclairé.",
+          "original": [
+            {
+              "fact_id": "f25",
+              "quote": "* Persons able to understand and object to the information provided.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f26",
+              "quote": "* Patient affiliated with a social security scheme.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f27",
+              "quote": "* Patient agreeing to sign the informed consent form",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les personnes atteintes de démence ne peuvent pas participer.",
+          "fact_ids": [
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les personnes atteintes de démence ne peuvent pas participer.",
+          "original": [
+            {
+              "fact_id": "f28",
+              "quote": "* Patient with dementia",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Une personne présentant au moins un critère d'insuffisance cardiaque au stade B ou plus est également exclue.",
+          "fact_ids": [
+            "f29"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une personne présentant au moins un critère d'insuffisance cardiaque au stade B ou plus est également exclue.",
+          "original": [
+            {
+              "fact_id": "f29",
+              "quote": "* Patient with at least one of the criteria for heart failure ≥stade B",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les participants sont choisis par échantillonnage probabiliste, une méthode de sélection fondée sur le hasard.",
+          "fact_ids": [
+            "f32"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participants sont choisis par échantillonnage probabiliste, une méthode de sélection fondée sur le hasard.",
+          "original": [
+            {
+              "fact_id": "f32",
+              "quote": "PROBABILITY_SAMPLE",
+              "source_path": "protocolSection.eligibilityModule.samplingMethod"
+            }
+          ]
+        },
+        {
+          "text": "D'autres critères existent, le centre les vérifiera.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres critères existent, le centre les vérifiera.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f24",
+          "quote": "* Type 2 diabetic patient free of heart failure ≥stade B",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "18 Years",
+          "source_path": "protocolSection.eligibilityModule.minimumAge"
+        },
+        {
+          "fact_id": "f31",
+          "quote": "ALL",
+          "source_path": "protocolSection.eligibilityModule.sex"
+        },
+        {
+          "fact_id": "f29",
+          "quote": "* Patient with at least one of the criteria for heart failure ≥stade B",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f28",
+          "quote": "* Patient with dementia",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f25",
+          "quote": "* Persons able to understand and object to the information provided.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f26",
+          "quote": "* Patient affiliated with a social security scheme.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "* Patient agreeing to sign the informed consent form",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f32",
+          "quote": "PROBABILITY_SAMPLE",
+          "source_path": "protocolSection.eligibilityModule.samplingMethod"
+        }
+      ]
+    },
+    {
+      "heading": "À quoi ressemblera ma participation ?",
+      "simple": [
+        {
+          "text": "Les chercheurs observent l'évolution de votre santé au fil du temps.",
+          "fact_ids": [
+            "f9",
+            "f10",
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les chercheurs observent l'évolution de votre santé au fil du temps.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "OBSERVATIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            },
+            {
+              "fact_id": "f10",
+              "quote": "COHORT",
+              "source_path": "protocolSection.designModule.designInfo.observationalModel"
+            },
+            {
+              "fact_id": "f11",
+              "quote": "PROSPECTIVE",
+              "source_path": "protocolSection.designModule.designInfo.timePerspective"
+            }
+          ]
+        },
+        {
+          "text": "Une prise de sang est prévue.",
+          "fact_ids": [
+            "f13"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une prise de sang est prévue.",
+          "original": [
+            {
+              "fact_id": "f13",
+              "quote": "Blood sample",
+              "source_path": "protocolSection.designModule.bioSpec.description"
+            }
+          ]
+        },
+        {
+          "text": "Les échantillons sont conservés avec l'ADN, c'est-à-dire le matériel génétique de vos cellules.",
+          "fact_ids": [
+            "f12"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les échantillons sont conservés avec l'ADN, c'est-à-dire le matériel génétique de vos cellules.",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "SAMPLES_WITH_DNA",
+              "source_path": "protocolSection.designModule.bioSpec.retention"
+            }
+          ]
+        },
+        {
+          "text": "Des tests de mémoire, d'attention et de réflexion sont faits au début, puis comparés plus tard.",
+          "fact_ids": [
+            "f18",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Des tests de mémoire, d'attention et de réflexion sont faits au début, puis comparés plus tard.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "a decrease in cognitive performance quantified at 1.5 standard deviation on at least 1 neuropsychological test within a cognitive domain (attention and speed of information processing, memory, executive functions) compared to the neuropsychological assessment performed at inclusion.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "Appearance of dementia defined as a cognitive disorder highlighted in the neuropsychological evaluation carried out at the end of the study leading to a loss of functional autonomy in activities of daily living defined by the loss of at least 1 point on the activities of daily living ADL scale (DSM V).",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "L'étude relève des événements graves : décès, crise cardiaque, accident vasculaire cérébral, artère bouchée dans un membre ou reins qui fonctionnent beaucoup moins bien.",
+          "fact_ids": [
+            "f21",
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude relève des événements graves : décès, crise cardiaque, accident vasculaire cérébral, artère bouchée dans un membre ou reins qui fonctionnent beaucoup moins bien.",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "Major cardio-neuro-vascular events",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "cardioneurovascular event (composite endpoint) defined by the occurrence of death from any cause, myocardial infarction, stroke (ischemic or hemorrhagic), acute limb ischemia or a doubling of creatinine.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Le cœur, la mémoire et ces événements graves sont évalués à 48 mois.",
+          "fact_ids": [
+            "f16",
+            "f20",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le cœur, la mémoire et ces événements graves sont évalués à 48 mois.",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "at 48 months",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "at 48 months",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].timeFrame"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "at 48 months",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "La participation consiste à être suivi dans le temps, dans le cadre d'une étude observationnelle.",
+          "fact_ids": [
+            "f9",
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La participation consiste à être suivi dans le temps, dans le cadre d'une étude observationnelle.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "OBSERVATIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            },
+            {
+              "fact_id": "f11",
+              "quote": "PROSPECTIVE",
+              "source_path": "protocolSection.designModule.designInfo.timePerspective"
+            }
+          ]
+        },
+        {
+          "text": "Un prélèvement sanguin est prévu, et les échantillons sont conservés avec l'ADN.",
+          "fact_ids": [
+            "f12",
+            "f13"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un prélèvement sanguin est prévu, et les échantillons sont conservés avec l'ADN.",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "SAMPLES_WITH_DNA",
+              "source_path": "protocolSection.designModule.bioSpec.retention"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "Blood sample",
+              "source_path": "protocolSection.designModule.bioSpec.description"
+            }
+          ]
+        },
+        {
+          "text": "Une évaluation neuropsychologique est réalisée à l'inclusion : elle teste l'attention, la vitesse de traitement de l'information, la mémoire et les fonctions exécutives.",
+          "fact_ids": [
+            "f18"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une évaluation neuropsychologique est réalisée à l'inclusion : elle teste l'attention, la vitesse de traitement de l'information, la mémoire et les fonctions exécutives.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "a decrease in cognitive performance quantified at 1.5 standard deviation on at least 1 neuropsychological test within a cognitive domain (attention and speed of information processing, memory, executive functions) compared to the neuropsychological assessment performed at inclusion.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Le déclin cognitif est défini par une baisse de 1,5 écart-type sur au moins 1 test d'un domaine cognitif, par rapport à l'évaluation faite à l'inclusion.",
+          "fact_ids": [
+            "f18"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le déclin cognitif est défini par une baisse de 1,5 écart-type sur au moins 1 test d'un domaine cognitif, par rapport à l'évaluation faite à l'inclusion.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "a decrease in cognitive performance quantified at 1.5 standard deviation on at least 1 neuropsychological test within a cognitive domain (attention and speed of information processing, memory, executive functions) compared to the neuropsychological assessment performed at inclusion.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "L'apparition d'une démence en fin d'étude est définie par un trouble cognitif entraînant la perte d'au moins 1 point sur l'échelle ADL, qui mesure l'autonomie dans les activités de la vie quotidienne.",
+          "fact_ids": [
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'apparition d'une démence en fin d'étude est définie par un trouble cognitif entraînant la perte d'au moins 1 point sur l'échelle ADL, qui mesure l'autonomie dans les activités de la vie quotidienne.",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "Appearance of dementia defined as a cognitive disorder highlighted in the neuropsychological evaluation carried out at the end of the study leading to a loss of functional autonomy in activities of daily living defined by the loss of at least 1 point on the activities of daily living ADL scale (DSM V).",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Les événements cardio-neuro-vasculaires majeurs sont relevés : décès toutes causes, infarctus du myocarde, AVC ischémique ou hémorragique, ischémie aiguë de membre ou doublement de la créatinine.",
+          "fact_ids": [
+            "f21",
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les événements cardio-neuro-vasculaires majeurs sont relevés : décès toutes causes, infarctus du myocarde, AVC ischémique ou hémorragique, ischémie aiguë de membre ou doublement de la créatinine.",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "Major cardio-neuro-vascular events",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "cardioneurovascular event (composite endpoint) defined by the occurrence of death from any cause, myocardial infarction, stroke (ischemic or hemorrhagic), acute limb ischemia or a doubling of creatinine.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].description"
+            }
+          ]
+        },
+        {
+          "text": "L'insuffisance cardiaque, le déclin cognitif et ces événements sont évalués à 48 mois.",
+          "fact_ids": [
+            "f16",
+            "f20",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'insuffisance cardiaque, le déclin cognitif et ces événements sont évalués à 48 mois.",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "at 48 months",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "at 48 months",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].timeFrame"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "at 48 months",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f9",
+          "quote": "OBSERVATIONAL",
+          "source_path": "protocolSection.designModule.studyType"
+        },
+        {
+          "fact_id": "f10",
+          "quote": "COHORT",
+          "source_path": "protocolSection.designModule.designInfo.observationalModel"
+        },
+        {
+          "fact_id": "f11",
+          "quote": "PROSPECTIVE",
+          "source_path": "protocolSection.designModule.designInfo.timePerspective"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "Blood sample",
+          "source_path": "protocolSection.designModule.bioSpec.description"
+        },
+        {
+          "fact_id": "f12",
+          "quote": "SAMPLES_WITH_DNA",
+          "source_path": "protocolSection.designModule.bioSpec.retention"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "a decrease in cognitive performance quantified at 1.5 standard deviation on at least 1 neuropsychological test within a cognitive domain (attention and speed of information processing, memory, executive functions) compared to the neuropsychological assessment performed at inclusion.",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "Appearance of dementia defined as a cognitive disorder highlighted in the neuropsychological evaluation carried out at the end of the study leading to a loss of functional autonomy in activities of daily living defined by the loss of at least 1 point on the activities of daily living ADL scale (DSM V).",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "Major cardio-neuro-vascular events",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "cardioneurovascular event (composite endpoint) defined by the occurrence of death from any cause, myocardial infarction, stroke (ischemic or hemorrhagic), acute limb ischemia or a doubling of creatinine.",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].description"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "at 48 months",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "at 48 months",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "at 48 months",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
+        }
+      ]
+    },
+    {
+      "heading": "Pourquoi participer ?",
+      "simple": [
+        {
+          "text": "Aujourd'hui, rien ne permet de prévenir l'insuffisance cardiaque avant son apparition.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aujourd'hui, rien ne permet de prévenir l'insuffisance cardiaque avant son apparition.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "Heart failure at its early stage is often silent. At present, primary prevention for heart failure is not available.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "L'étude cherche à mieux repérer les personnes diabétiques à risque pour le cœur ou la mémoire.",
+          "fact_ids": [
+            "f6",
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude cherche à mieux repérer les personnes diabétiques à risque pour le cœur ou la mémoire.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "Our aim is to identify diabetic patients at risk of heart failure in order to develop personalized preventive strategies.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f7",
+              "quote": "Our aim is to identify diabetic patients at risk of cognitive decline in order to develop personalized preventive strategies",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Ces connaissances sont destinées à préparer une prévention adaptée à chaque personne.",
+          "fact_ids": [
+            "f6",
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ces connaissances sont destinées à préparer une prévention adaptée à chaque personne.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "Our aim is to identify diabetic patients at risk of heart failure in order to develop personalized preventive strategies.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f7",
+              "quote": "Our aim is to identify diabetic patients at risk of cognitive decline in order to develop personalized preventive strategies",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'insuffisance cardiaque précoce est souvent silencieuse, et aucune prévention primaire n'est actuellement disponible.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'insuffisance cardiaque précoce est souvent silencieuse, et aucune prévention primaire n'est actuellement disponible.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "Heart failure at its early stage is often silent. At present, primary prevention for heart failure is not available.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "L'étude vise à identifier les patients diabétiques à risque d'insuffisance cardiaque pour développer des stratégies préventives personnalisées.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude vise à identifier les patients diabétiques à risque d'insuffisance cardiaque pour développer des stratégies préventives personnalisées.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "Our aim is to identify diabetic patients at risk of heart failure in order to develop personalized preventive strategies.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Elle vise aussi à identifier ceux qui sont à risque de déclin cognitif, dans le même but de prévention personnalisée.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle vise aussi à identifier ceux qui sont à risque de déclin cognitif, dans le même but de prévention personnalisée.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "Our aim is to identify diabetic patients at risk of cognitive decline in order to develop personalized preventive strategies",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Il s'agit d'une étude observationnelle, qui ne teste pas de traitement.",
+          "fact_ids": [
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il s'agit d'une étude observationnelle, qui ne teste pas de traitement.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "OBSERVATIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f8",
+          "quote": "Heart failure at its early stage is often silent. At present, primary prevention for heart failure is not available.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f6",
+          "quote": "Our aim is to identify diabetic patients at risk of heart failure in order to develop personalized preventive strategies.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f7",
+          "quote": "Our aim is to identify diabetic patients at risk of cognitive decline in order to develop personalized preventive strategies",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f9",
+          "quote": "OBSERVATIONAL",
+          "source_path": "protocolSection.designModule.studyType"
+        }
+      ]
+    },
+    {
+      "heading": "Que demander à votre médecin ?",
+      "simple": [
+        {
+          "text": "Quels examens montrent si mon cœur est atteint au stade B ou plus ?",
+          "fact_ids": [
+            "f24",
+            "f29"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels examens montrent si mon cœur est atteint au stade B ou plus ?",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "* Type 2 diabetic patient free of heart failure ≥stade B",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f29",
+              "quote": "* Patient with at least one of the criteria for heart failure ≥stade B",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Comment se passent les tests de mémoire et d'attention, et combien de temps durent-ils ?",
+          "fact_ids": [
+            "f18"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment se passent les tests de mémoire et d'attention, et combien de temps durent-ils ?",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "a decrease in cognitive performance quantified at 1.5 standard deviation on at least 1 neuropsychological test within a cognitive domain (attention and speed of information processing, memory, executive functions) compared to the neuropsychological assessment performed at inclusion.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Que deviennent mes échantillons de sang et mon ADN conservés ?",
+          "fact_ids": [
+            "f12",
+            "f13"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Que deviennent mes échantillons de sang et mon ADN conservés ?",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "SAMPLES_WITH_DNA",
+              "source_path": "protocolSection.designModule.bioSpec.retention"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "Blood sample",
+              "source_path": "protocolSection.designModule.bioSpec.description"
+            }
+          ]
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        },
+        {
+          "text": "Comment organiser les déplacements et les rendez-vous ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Quels examens permettent de savoir si mon cœur présente un critère d'insuffisance cardiaque au stade B ou plus ?",
+          "fact_ids": [
+            "f24",
+            "f29"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels examens permettent de savoir si mon cœur présente un critère d'insuffisance cardiaque au stade B ou plus ?",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "* Type 2 diabetic patient free of heart failure ≥stade B",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f29",
+              "quote": "* Patient with at least one of the criteria for heart failure ≥stade B",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Comment des antécédents de troubles de la mémoire sont-ils pris en compte pour l'inclusion ?",
+          "fact_ids": [
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment des antécédents de troubles de la mémoire sont-ils pris en compte pour l'inclusion ?",
+          "original": [
+            {
+              "fact_id": "f28",
+              "quote": "* Patient with dementia",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "À quels moments ont lieu les tests neuropsychologiques, et combien de temps durent-ils ?",
+          "fact_ids": [
+            "f18",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "À quels moments ont lieu les tests neuropsychologiques, et combien de temps durent-ils ?",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "a decrease in cognitive performance quantified at 1.5 standard deviation on at least 1 neuropsychological test within a cognitive domain (attention and speed of information processing, memory, executive functions) compared to the neuropsychological assessment performed at inclusion.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "Appearance of dementia defined as a cognitive disorder highlighted in the neuropsychological evaluation carried out at the end of the study leading to a loss of functional autonomy in activities of daily living defined by the loss of at least 1 point on the activities of daily living ADL scale (DSM V).",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Comment mes échantillons de sang et mon ADN seront-ils conservés et utilisés ?",
+          "fact_ids": [
+            "f12",
+            "f13"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment mes échantillons de sang et mon ADN seront-ils conservés et utilisés ?",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "SAMPLES_WITH_DNA",
+              "source_path": "protocolSection.designModule.bioSpec.retention"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "Blood sample",
+              "source_path": "protocolSection.designModule.bioSpec.description"
+            }
+          ]
+        },
+        {
+          "text": "Quel suivi est prévu jusqu'à l'évaluation à 48 mois ?",
+          "fact_ids": [
+            "f16"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quel suivi est prévu jusqu'à l'évaluation à 48 mois ?",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "at 48 months",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        },
+        {
+          "text": "Comment organiser les déplacements et les rendez-vous ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
+          "original": []
+        },
+        {
+          "text": "Discutez de toute décision avec votre médecin.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Discutez de toute décision avec votre médecin.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f24",
+          "quote": "* Type 2 diabetic patient free of heart failure ≥stade B",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f29",
+          "quote": "* Patient with at least one of the criteria for heart failure ≥stade B",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "a decrease in cognitive performance quantified at 1.5 standard deviation on at least 1 neuropsychological test within a cognitive domain (attention and speed of information processing, memory, executive functions) compared to the neuropsychological assessment performed at inclusion.",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f12",
+          "quote": "SAMPLES_WITH_DNA",
+          "source_path": "protocolSection.designModule.bioSpec.retention"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "Blood sample",
+          "source_path": "protocolSection.designModule.bioSpec.description"
+        },
+        {
+          "fact_id": "f28",
+          "quote": "* Patient with dementia",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "Appearance of dementia defined as a cognitive disorder highlighted in the neuropsychological evaluation carried out at the end of the study leading to a loss of functional autonomy in activities of daily living defined by the loss of at least 1 point on the activities of daily living ADL scale (DSM V).",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "at 48 months",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        }
+      ]
+    },
+    {
+      "heading": "Où ?",
+      "simple": [
+        {
+          "text": "L'étude se déroule à Lille, en France.",
+          "fact_ids": [
+            "f33",
+            "f34"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude se déroule à Lille, en France.",
+          "original": [
+            {
+              "fact_id": "f33",
+              "quote": "Hopital Roger Salengro, CHU Lille",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+            }
+          ]
+        },
+        {
+          "text": "Le site de Lille recrute actuellement des participants.",
+          "fact_ids": [
+            "f2",
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le site de Lille recrute actuellement des participants.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
+            }
+          ]
+        },
+        {
+          "text": "Elle a commencé le 22 juin 2021.",
+          "fact_ids": [
+            "f3"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle a commencé le 22 juin 2021.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "2021-06-22",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "Sa fin est prévue en juin 2026.",
+          "fact_ids": [
+            "f4",
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sa fin est prévue en juin 2026.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "2026-06",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f5",
+              "quote": "2026-06",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude a lieu à l'Hôpital Roger Salengro, au CHU de Lille, en France.",
+          "fact_ids": [
+            "f33",
+            "f34"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude a lieu à l'Hôpital Roger Salengro, au CHU de Lille, en France.",
+          "original": [
+            {
+              "fact_id": "f33",
+              "quote": "Hopital Roger Salengro, CHU Lille",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+            }
+          ]
+        },
+        {
+          "text": "Ce site recrute actuellement des participants.",
+          "fact_ids": [
+            "f2",
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ce site recrute actuellement des participants.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
+            }
+          ]
+        },
+        {
+          "text": "L'étude a débuté le 22 juin 2021.",
+          "fact_ids": [
+            "f3"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude a débuté le 22 juin 2021.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "2021-06-22",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "La fin de l'évaluation principale et la fin de l'étude sont estimées à juin 2026.",
+          "fact_ids": [
+            "f4",
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La fin de l'évaluation principale et la fin de l'étude sont estimées à juin 2026.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "2026-06",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f5",
+              "quote": "2026-06",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f33",
+          "quote": "Hopital Roger Salengro, CHU Lille",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+        },
+        {
+          "fact_id": "f34",
+          "quote": "France",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+        },
+        {
+          "fact_id": "f2",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.statusModule.overallStatus"
+        },
+        {
+          "fact_id": "f35",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
+        },
+        {
+          "fact_id": "f3",
+          "quote": "2021-06-22",
+          "source_path": "protocolSection.statusModule.startDateStruct.date"
+        },
+        {
+          "fact_id": "f4",
+          "quote": "2026-06",
+          "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+        },
+        {
+          "fact_id": "f5",
+          "quote": "2026-06",
+          "source_path": "protocolSection.statusModule.completionDateStruct.date"
+        }
+      ]
+    }
+  ],
+  "flagged_sentences": 0,
+  "scope": "Contrôle automatique des citations, références, nombres et conseils génériques. Il ne prouve pas l'exactitude du sens médical ni l'exhaustivité du résumé.",
+  "registry_id": "NCT04583800",
+  "registry_url": "https://clinicaltrials.gov/study/NCT04583800",
+  "official_title": "Prediction of Heart Failure and Cognitive Decline in Type 2 Diabetes",
+  "content_hash": "sha256:ce4142b45ffc995cd04794342f5278196c7ab19d324c84e6bb56e7c8c491f0d2",
+  "version": "explanation-v3",
+  "label": "Résumé généré par IA — voir l'original",
+  "safety_notice": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude. Discutez de toute décision avec votre médecin.",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "identification",
+      "statement": "Étude PreciDIAB-H&B : prédiction de l'insuffisance cardiaque et du déclin cognitif dans le diabète de type 2.",
+      "value": null,
+      "quote": "Prediction of Heart Failure and Cognitive Decline in Type 2 Diabetes : Longitudinal Cohort Study of Immuno-inflammation, Cardiac Energetics and Cognition.PreciDIAB-HEART&BRAIN",
+      "source_path": "protocolSection.identificationModule.officialTitle"
+    },
+    {
+      "id": "f2",
+      "category": "status",
+      "statement": "L'étude est en cours de recrutement.",
+      "value": "RECRUITING",
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.statusModule.overallStatus"
+    },
+    {
+      "id": "f3",
+      "category": "dates",
+      "statement": "Date de début réelle : 22 juin 2021.",
+      "value": "2021-06-22",
+      "quote": "2021-06-22",
+      "source_path": "protocolSection.statusModule.startDateStruct.date"
+    },
+    {
+      "id": "f4",
+      "category": "dates",
+      "statement": "Date estimée d'achèvement principal : juin 2026.",
+      "value": "2026-06",
+      "quote": "2026-06",
+      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+    },
+    {
+      "id": "f5",
+      "category": "dates",
+      "statement": "Date estimée d'achèvement de l'étude : juin 2026.",
+      "value": "2026-06",
+      "quote": "2026-06",
+      "source_path": "protocolSection.statusModule.completionDateStruct.date"
+    },
+    {
+      "id": "f6",
+      "category": "purpose",
+      "statement": "Objectif : identifier les patients diabétiques à risque d'insuffisance cardiaque pour développer des stratégies préventives personnalisées.",
+      "value": null,
+      "quote": "Our aim is to identify diabetic patients at risk of heart failure in order to develop personalized preventive strategies.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f7",
+      "category": "purpose",
+      "statement": "Objectif : identifier les patients diabétiques à risque de déclin cognitif pour développer des stratégies préventives personnalisées.",
+      "value": null,
+      "quote": "Our aim is to identify diabetic patients at risk of cognitive decline in order to develop personalized preventive strategies",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f8",
+      "category": "background",
+      "statement": "Aucune prévention primaire de l'insuffisance cardiaque n'est actuellement disponible ; l'IC précoce est souvent silencieuse.",
+      "value": null,
+      "quote": "Heart failure at its early stage is often silent. At present, primary prevention for heart failure is not available.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f9",
+      "category": "design",
+      "statement": "Étude observationnelle.",
+      "value": "OBSERVATIONAL",
+      "quote": "OBSERVATIONAL",
+      "source_path": "protocolSection.designModule.studyType"
+    },
+    {
+      "id": "f10",
+      "category": "design",
+      "statement": "Modèle de cohorte.",
+      "value": "COHORT",
+      "quote": "COHORT",
+      "source_path": "protocolSection.designModule.designInfo.observationalModel"
+    },
+    {
+      "id": "f11",
+      "category": "design",
+      "statement": "Perspective temporelle prospective.",
+      "value": "PROSPECTIVE",
+      "quote": "PROSPECTIVE",
+      "source_path": "protocolSection.designModule.designInfo.timePerspective"
+    },
+    {
+      "id": "f12",
+      "category": "biospecimen",
+      "statement": "Échantillons conservés avec ADN.",
+      "value": null,
+      "quote": "SAMPLES_WITH_DNA",
+      "source_path": "protocolSection.designModule.bioSpec.retention"
+    },
+    {
+      "id": "f13",
+      "category": "biospecimen",
+      "statement": "Prélèvement sanguin.",
+      "value": null,
+      "quote": "Blood sample",
+      "source_path": "protocolSection.designModule.bioSpec.description"
+    },
+    {
+      "id": "f14",
+      "category": "enrollment",
+      "statement": "Le recrutement est de type estimé (effectif non précisé).",
+      "value": null,
+      "quote": "ESTIMATED",
+      "source_path": "protocolSection.designModule.enrollmentInfo.type"
+    },
+    {
+      "id": "f15",
+      "category": "primary_outcome",
+      "statement": "Critère principal : insuffisance cardiaque (≥ stade B).",
+      "value": null,
+      "quote": "Heart failure (≥ stade B).",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+    },
+    {
+      "id": "f16",
+      "category": "primary_outcome",
+      "statement": "Critère principal évalué à 48 mois.",
+      "value": "48 months",
+      "quote": "at 48 months",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+    },
+    {
+      "id": "f17",
+      "category": "secondary_outcome",
+      "statement": "Critère secondaire : déclin cognitif (critère composite).",
+      "value": null,
+      "quote": "Cognitive decline (composite endpoint)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+    },
+    {
+      "id": "f18",
+      "category": "secondary_outcome",
+      "statement": "Déclin cognitif : baisse de 1,5 écart-type sur au moins 1 test neuropsychologique d'un domaine cognitif par rapport à l'inclusion.",
+      "value": "1.5 SD",
+      "quote": "a decrease in cognitive performance quantified at 1.5 standard deviation on at least 1 neuropsychological test within a cognitive domain (attention and speed of information processing, memory, executive functions) compared to the neuropsychological assessment performed at inclusion.",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+    },
+    {
+      "id": "f19",
+      "category": "secondary_outcome",
+      "statement": "Démence : trouble cognitif en fin d'étude avec perte d'au moins 1 point sur l'échelle ADL.",
+      "value": "1 point",
+      "quote": "Appearance of dementia defined as a cognitive disorder highlighted in the neuropsychological evaluation carried out at the end of the study leading to a loss of functional autonomy in activities of daily living defined by the loss of at least 1 point on the activities of daily living ADL scale (DSM V).",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+    },
+    {
+      "id": "f20",
+      "category": "secondary_outcome",
+      "statement": "Déclin cognitif évalué à 48 mois.",
+      "value": "48 months",
+      "quote": "at 48 months",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].timeFrame"
+    },
+    {
+      "id": "f21",
+      "category": "secondary_outcome",
+      "statement": "Critère secondaire : événements cardio-neuro-vasculaires majeurs.",
+      "value": null,
+      "quote": "Major cardio-neuro-vascular events",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+    },
+    {
+      "id": "f22",
+      "category": "secondary_outcome",
+      "statement": "Composite : décès toutes causes, infarctus du myocarde, AVC, ischémie aiguë de membre ou doublement de la créatinine.",
+      "value": null,
+      "quote": "cardioneurovascular event (composite endpoint) defined by the occurrence of death from any cause, myocardial infarction, stroke (ischemic or hemorrhagic), acute limb ischemia or a doubling of creatinine.",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].description"
+    },
+    {
+      "id": "f23",
+      "category": "secondary_outcome",
+      "statement": "Événements cardio-neuro-vasculaires évalués à 48 mois.",
+      "value": "48 months",
+      "quote": "at 48 months",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
+    },
+    {
+      "id": "f24",
+      "category": "inclusion",
+      "statement": "Inclusion : adultes diabétiques de type 2 sans insuffisance cardiaque ≥ stade B.",
+      "value": null,
+      "quote": "* Type 2 diabetic patient free of heart failure ≥stade B",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f25",
+      "category": "inclusion",
+      "statement": "Inclusion : personnes capables de comprendre l'information et de s'y opposer.",
+      "value": null,
+      "quote": "* Persons able to understand and object to the information provided.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f26",
+      "category": "inclusion",
+      "statement": "Inclusion : affiliation à la sécurité sociale.",
+      "value": null,
+      "quote": "* Patient affiliated with a social security scheme.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f27",
+      "category": "inclusion",
+      "statement": "Inclusion : accord pour signer le consentement éclairé.",
+      "value": null,
+      "quote": "* Patient agreeing to sign the informed consent form",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f28",
+      "category": "exclusion",
+      "statement": "Exclusion : patient atteint de démence.",
+      "value": null,
+      "quote": "* Patient with dementia",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f29",
+      "category": "exclusion",
+      "statement": "Exclusion : au moins un critère d'insuffisance cardiaque ≥ stade B.",
+      "value": null,
+      "quote": "* Patient with at least one of the criteria for heart failure ≥stade B",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f30",
+      "category": "population",
+      "statement": "Âge minimum : 18 ans.",
+      "value": "18 years",
+      "quote": "18 Years",
+      "source_path": "protocolSection.eligibilityModule.minimumAge"
+    },
+    {
+      "id": "f31",
+      "category": "population",
+      "statement": "Les deux sexes sont éligibles.",
+      "value": null,
+      "quote": "ALL",
+      "source_path": "protocolSection.eligibilityModule.sex"
+    },
+    {
+      "id": "f32",
+      "category": "population",
+      "statement": "Échantillonnage probabiliste.",
+      "value": null,
+      "quote": "PROBABILITY_SAMPLE",
+      "source_path": "protocolSection.eligibilityModule.samplingMethod"
+    },
+    {
+      "id": "f33",
+      "category": "location",
+      "statement": "Site : Hôpital Roger Salengro, CHU Lille.",
+      "value": null,
+      "quote": "Hopital Roger Salengro, CHU Lille",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+    },
+    {
+      "id": "f34",
+      "category": "location",
+      "statement": "Le site est situé en France.",
+      "value": null,
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+    },
+    {
+      "id": "f35",
+      "category": "location",
+      "statement": "Le site de Lille recrute.",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
+    }
+  ],
+  "rejected_facts": [],
+  "readability": {
+    "original": {
+      "lang": "en",
+      "score": 28.93,
+      "raw_score": 28.93,
+      "level": "university_graduate",
+      "method": "flesch_reading_ease",
+      "approximate": true,
+      "words": 94
+    },
+    "simple": {
+      "lang": "fr",
+      "score": 60.71,
+      "raw_score": 60.71,
+      "level": "grade_8_9",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 397
+    },
+    "detailed": {
+      "lang": "fr",
+      "score": 41.04,
+      "raw_score": 41.04,
+      "level": "university",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 596
+    }
+  },
+  "verification": {
+    "simple": {
+      "fact_sentences_checked": 28,
+      "fact_sentences_validated": 28,
+      "fact_sentences_flagged": 0
+    },
+    "detailed": {
+      "fact_sentences_checked": 33,
+      "fact_sentences_validated": 33,
+      "fact_sentences_flagged": 0
+    },
+    "facts_extracted": 35,
+    "quotes_found_in_registry": 35
+  },
+  "sentence_lengths": {
+    "simple": {
+      "sentence_count": 31,
+      "mean_sentence_words": 12.81,
+      "max_sentence_words": 23,
+      "sentences_over_15_words": 8
+    },
+    "detailed": {
+      "sentence_count": 38,
+      "mean_sentence_words": 15.68,
+      "max_sentence_words": 31,
+      "sentences_over_15_words": 17
+    }
+  }
+}

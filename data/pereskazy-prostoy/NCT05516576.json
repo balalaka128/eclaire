@@ -1,0 +1,2388 @@
+{
+  "title": {
+    "text": "Réduire l'estomac par endoscopie : quel effet sur le diabète ?",
+    "fact_ids": [
+      "f1",
+      "f7"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Réduire l'estomac par endoscopie : quel effet sur le diabète ?",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "Endoscopic Sutured Gastroplasty with Endomina® Device Versus Standard of Care in Patients with Type 2 Diabetes and Class I Obesity: a Multi-center, Randomized Controlled Trial",
+        "source_path": "protocolSection.identificationModule.officialTitle"
+      },
+      {
+        "fact_id": "f7",
+        "quote": "The primary objective of this study is to assess the efficacy of endoscopic gastric reduction with the endomina® device, in combination with standard of care, compared to standard of care alone, on the remission of diabetes 24 months after surgery, in patients with type-2 diabetes and class I obesity.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      }
+    ]
+  },
+  "summary": {
+    "text": "ESTIME compare une réduction de l'estomac par endoscopie au traitement habituel du diabète.",
+    "fact_ids": [
+      "f1",
+      "f2",
+      "f7"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "ESTIME compare une réduction de l'estomac par endoscopie au traitement habituel du diabète.",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "Endoscopic Sutured Gastroplasty with Endomina® Device Versus Standard of Care in Patients with Type 2 Diabetes and Class I Obesity: a Multi-center, Randomized Controlled Trial",
+        "source_path": "protocolSection.identificationModule.officialTitle"
+      },
+      {
+        "fact_id": "f2",
+        "quote": "ESTIME",
+        "source_path": "protocolSection.identificationModule.acronym"
+      },
+      {
+        "fact_id": "f7",
+        "quote": "The primary objective of this study is to assess the efficacy of endoscopic gastric reduction with the endomina® device, in combination with standard of care, compared to standard of care alone, on the remission of diabetes 24 months after surgery, in patients with type-2 diabetes and class I obesity.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      }
+    ]
+  },
+  "correction_attempted": true,
+  "corrected_sentences": 2,
+  "initially_flagged_sentences": 2,
+  "correction_error": null,
+  "status": "validated",
+  "sections": [
+    {
+      "heading": "Explique-moi ce projet",
+      "simple": [
+        {
+          "text": "L'étude ESTIME teste une réduction de la taille de l'estomac, appelée gastroplastie endoscopique.",
+          "fact_ids": [
+            "f1",
+            "f2",
+            "f16"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude ESTIME teste une réduction de la taille de l'estomac, appelée gastroplastie endoscopique.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Endoscopic Sutured Gastroplasty with Endomina® Device Versus Standard of Care in Patients with Type 2 Diabetes and Class I Obesity: a Multi-center, Randomized Controlled Trial",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            },
+            {
+              "fact_id": "f2",
+              "quote": "ESTIME",
+              "source_path": "protocolSection.identificationModule.acronym"
+            },
+            {
+              "fact_id": "f16",
+              "quote": "Endoscopic gastroplasty",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Le médecin fait des points de couture dans l'estomac avec un tube souple passé par la bouche et un dispositif appelé Endomina®.",
+          "fact_ids": [
+            "f1",
+            "f16"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le médecin fait des points de couture dans l'estomac avec un tube souple passé par la bouche et un dispositif appelé Endomina®.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Endoscopic Sutured Gastroplasty with Endomina® Device Versus Standard of Care in Patients with Type 2 Diabetes and Class I Obesity: a Multi-center, Randomized Controlled Trial",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            },
+            {
+              "fact_id": "f16",
+              "quote": "Endoscopic gastroplasty",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Par tirage au sort, un groupe reçoit cette intervention en plus du traitement habituel.",
+          "fact_ids": [
+            "f7",
+            "f11",
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Par tirage au sort, un groupe reçoit cette intervention en plus du traitement habituel.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "The primary objective of this study is to assess the efficacy of endoscopic gastric reduction with the endomina® device, in combination with standard of care, compared to standard of care alone, on the remission of diabetes 24 months after surgery, in patients with type-2 diabetes and class I obesity.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f11",
+              "quote": "RANDOMIZED",
+              "source_path": "protocolSection.designModule.designInfo.allocation"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "endoscopic gastroplasty with endomina®",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+            }
+          ]
+        },
+        {
+          "text": "L'autre groupe garde seulement son traitement habituel, sans intervention.",
+          "fact_ids": [
+            "f7",
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'autre groupe garde seulement son traitement habituel, sans intervention.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "The primary objective of this study is to assess the efficacy of endoscopic gastric reduction with the endomina® device, in combination with standard of care, compared to standard of care alone, on the remission of diabetes 24 months after surgery, in patients with type-2 diabetes and class I obesity.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "NO_INTERVENTION",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].type"
+            }
+          ]
+        },
+        {
+          "text": "Le but est de voir si le diabète passe plus souvent en rémission 24 mois après l'intervention.",
+          "fact_ids": [
+            "f7",
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le but est de voir si le diabète passe plus souvent en rémission 24 mois après l'intervention.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "The primary objective of this study is to assess the efficacy of endoscopic gastric reduction with the endomina® device, in combination with standard of care, compared to standard of care alone, on the remission of diabetes 24 months after surgery, in patients with type-2 diabetes and class I obesity.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "24 months",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'essai ESTIME compare une gastroplastie endoscopique suturée avec le dispositif Endomina® au traitement standard, chez des patients ayant un diabète de type 2 et une obésité de classe I.",
+          "fact_ids": [
+            "f1",
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'essai ESTIME compare une gastroplastie endoscopique suturée avec le dispositif Endomina® au traitement standard, chez des patients ayant un diabète de type 2 et une obésité de classe I.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Endoscopic Sutured Gastroplasty with Endomina® Device Versus Standard of Care in Patients with Type 2 Diabetes and Class I Obesity: a Multi-center, Randomized Controlled Trial",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            },
+            {
+              "fact_id": "f2",
+              "quote": "ESTIME",
+              "source_path": "protocolSection.identificationModule.acronym"
+            }
+          ]
+        },
+        {
+          "text": "La gastroplastie endoscopique réduit le volume de l'estomac grâce à des points de suture faits de l'intérieur, avec un tube souple introduit par la bouche.",
+          "fact_ids": [
+            "f1",
+            "f16"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La gastroplastie endoscopique réduit le volume de l'estomac grâce à des points de suture faits de l'intérieur, avec un tube souple introduit par la bouche.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Endoscopic Sutured Gastroplasty with Endomina® Device Versus Standard of Care in Patients with Type 2 Diabetes and Class I Obesity: a Multi-center, Randomized Controlled Trial",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            },
+            {
+              "fact_id": "f16",
+              "quote": "Endoscopic gastroplasty",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "L'objectif principal est d'évaluer si cette réduction de l'estomac, associée au traitement standard, permet davantage de rémissions du diabète que le traitement standard seul, 24 mois après l'intervention.",
+          "fact_ids": [
+            "f7",
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'objectif principal est d'évaluer si cette réduction de l'estomac, associée au traitement standard, permet davantage de rémissions du diabète que le traitement standard seul, 24 mois après l'intervention.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "The primary objective of this study is to assess the efficacy of endoscopic gastric reduction with the endomina® device, in combination with standard of care, compared to standard of care alone, on the remission of diabetes 24 months after surgery, in patients with type-2 diabetes and class I obesity.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "24 months",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "La rémission est définie par une HbA1c inférieure à 6,5 % sans médicament antidiabétique pendant au moins 3 mois.",
+          "fact_ids": [
+            "f18",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La rémission est définie par une HbA1c inférieure à 6,5 % sans médicament antidiabétique pendant au moins 3 mois.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "Remission of diabetes after endoscopic gastroplasty with endomina, in patients with type-2 diabetes and class I obesity",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "Remission is defined as HbA1c \\< 6.5% without antidiabetic drug for at least 3 months",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Il s'agit d'une étude interventionnelle dans laquelle les participants sont répartis par tirage au sort entre deux groupes suivis en parallèle.",
+          "fact_ids": [
+            "f10",
+            "f11",
+            "f12"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il s'agit d'une étude interventionnelle dans laquelle les participants sont répartis par tirage au sort entre deux groupes suivis en parallèle.",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "INTERVENTIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            },
+            {
+              "fact_id": "f11",
+              "quote": "RANDOMIZED",
+              "source_path": "protocolSection.designModule.designInfo.allocation"
+            },
+            {
+              "fact_id": "f12",
+              "quote": "PARALLEL",
+              "source_path": "protocolSection.designModule.designInfo.interventionModel"
+            }
+          ]
+        },
+        {
+          "text": "L'étude est menée en ouvert : les participants et les médecins savent quel traitement chacun reçoit.",
+          "fact_ids": [
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude est menée en ouvert : les participants et les médecins savent quel traitement chacun reçoit.",
+          "original": [
+            {
+              "fact_id": "f14",
+              "quote": "NONE",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f1",
+          "quote": "Endoscopic Sutured Gastroplasty with Endomina® Device Versus Standard of Care in Patients with Type 2 Diabetes and Class I Obesity: a Multi-center, Randomized Controlled Trial",
+          "source_path": "protocolSection.identificationModule.officialTitle"
+        },
+        {
+          "fact_id": "f2",
+          "quote": "ESTIME",
+          "source_path": "protocolSection.identificationModule.acronym"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "Endoscopic gastroplasty",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f7",
+          "quote": "The primary objective of this study is to assess the efficacy of endoscopic gastric reduction with the endomina® device, in combination with standard of care, compared to standard of care alone, on the remission of diabetes 24 months after surgery, in patients with type-2 diabetes and class I obesity.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f11",
+          "quote": "RANDOMIZED",
+          "source_path": "protocolSection.designModule.designInfo.allocation"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "endoscopic gastroplasty with endomina®",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "NO_INTERVENTION",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[1].type"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "24 months",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "Remission of diabetes after endoscopic gastroplasty with endomina, in patients with type-2 diabetes and class I obesity",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "Remission is defined as HbA1c \\< 6.5% without antidiabetic drug for at least 3 months",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f10",
+          "quote": "INTERVENTIONAL",
+          "source_path": "protocolSection.designModule.studyType"
+        },
+        {
+          "fact_id": "f12",
+          "quote": "PARALLEL",
+          "source_path": "protocolSection.designModule.designInfo.interventionModel"
+        },
+        {
+          "fact_id": "f14",
+          "quote": "NONE",
+          "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+        }
+      ]
+    },
+    {
+      "heading": "Pour qui est-ce fait ?",
+      "simple": [
+        {
+          "text": "L'étude concerne les femmes et les hommes de 18 à 65 ans ayant un diabète de type 2 depuis 10 ans ou moins.",
+          "fact_ids": [
+            "f21",
+            "f22",
+            "f41"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude concerne les femmes et les hommes de 18 à 65 ans ayant un diabète de type 2 depuis 10 ans ou moins.",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "Age between 18-65 years;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "Recently diagnosed Type 2 Diabetes (\\<= 10 years):",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f41",
+              "quote": "ALL",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            }
+          ]
+        },
+        {
+          "text": "Il faut un traitement du diabète sans insuline, stable depuis 3 mois.",
+          "fact_ids": [
+            "f24",
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il faut un traitement du diabète sans insuline, stable depuis 3 mois.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "Under non-insulin anti-diabetic treatment, i.e., metformin, sulfonylurea, glinide, DPP4i, GLP1-RA, SGLT2i, alone or in combination",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f25",
+              "quote": "Anti-diabetic therapy stable during the last 3 months before inclusion",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "L'HbA1c, qui reflète la moyenne du sucre dans le sang, doit être inférieure à 9 %.",
+          "fact_ids": [
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'HbA1c, qui reflète la moyenne du sucre dans le sang, doit être inférieure à 9 %.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "HbA1c \\< 9%:",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "L'IMC, rapport poids-taille, doit être de 30 à 34,9 kg/m², ou 27,5 à 32,5 kg/m² chez les personnes asiatiques.",
+          "fact_ids": [
+            "f26"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'IMC, rapport poids-taille, doit être de 30 à 34,9 kg/m², ou 27,5 à 32,5 kg/m² chez les personnes asiatiques.",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "BMI between 30-34.9 kg/m² with adaptation for Asian population 27.5-32.5kg/m²",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Une atteinte des yeux due au diabète, non stabilisée, empêche de participer.",
+          "fact_ids": [
+            "f31"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une atteinte des yeux due au diabète, non stabilisée, empêche de participer.",
+          "original": [
+            {
+              "fact_id": "f31",
+              "quote": "Unstable diabetic retinopathy",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Une maladie grave des reins, du foie ou des poumons, ou un cancer dans les 5 dernières années, empêche de participer.",
+          "fact_ids": [
+            "f32"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une maladie grave des reins, du foie ou des poumons, ou un cancer dans les 5 dernières années, empêche de participer.",
+          "original": [
+            {
+              "fact_id": "f32",
+              "quote": "Severe kidney (stage 4-5), hepatic (child B and C cirrhosis), pulmonary disease or cancer (cancer in the past 5 years);",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "La participation n'est pas possible non plus en cas d'addiction à l'alcool ou aux drogues, de maladie mentale sévère ou de boulimie.",
+          "fact_ids": [
+            "f37",
+            "f38"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La participation n'est pas possible non plus en cas d'addiction à l'alcool ou aux drogues, de maladie mentale sévère ou de boulimie.",
+          "original": [
+            {
+              "fact_id": "f37",
+              "quote": "Patients having alcoholic or drug addiction;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f38",
+              "quote": "Patients having a severe mental illness such as psychosis, bipolar disorders, severe, current depression or eating disorder such as bulimia nervosa or binge eating disorder;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude s'adresse aux femmes et aux hommes de 18 à 65 ans, avec un diabète de type 2 diagnostiqué depuis 10 ans ou moins.",
+          "fact_ids": [
+            "f21",
+            "f22",
+            "f41"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude s'adresse aux femmes et aux hommes de 18 à 65 ans, avec un diabète de type 2 diagnostiqué depuis 10 ans ou moins.",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "Age between 18-65 years;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "Recently diagnosed Type 2 Diabetes (\\<= 10 years):",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f41",
+              "quote": "ALL",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            }
+          ]
+        },
+        {
+          "text": "L'HbA1c doit être inférieure à 9 %, avec un traitement antidiabétique non insulinique, seul ou en association, resté stable durant les 3 derniers mois avant l'inclusion.",
+          "fact_ids": [
+            "f23",
+            "f24",
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'HbA1c doit être inférieure à 9 %, avec un traitement antidiabétique non insulinique, seul ou en association, resté stable durant les 3 derniers mois avant l'inclusion.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "HbA1c \\< 9%:",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f24",
+              "quote": "Under non-insulin anti-diabetic treatment, i.e., metformin, sulfonylurea, glinide, DPP4i, GLP1-RA, SGLT2i, alone or in combination",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f25",
+              "quote": "Anti-diabetic therapy stable during the last 3 months before inclusion",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "L'IMC doit se situer entre 30 et 34,9 kg/m², ou entre 27,5 et 32,5 kg/m² pour la population asiatique.",
+          "fact_ids": [
+            "f26"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'IMC doit se situer entre 30 et 34,9 kg/m², ou entre 27,5 et 32,5 kg/m² pour la population asiatique.",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "BMI between 30-34.9 kg/m² with adaptation for Asian population 27.5-32.5kg/m²",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les participants doivent pouvoir respecter le traitement attribué par tirage au sort, le suivi diététique, les visites et les procédures, et donner un consentement écrit.",
+          "fact_ids": [
+            "f27",
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participants doivent pouvoir respecter le traitement attribué par tirage au sort, le suivi diététique, les visites et les procédures, et donner un consentement écrit.",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "Must be able to comply with all study requirements for the duration of the study as outlined in the protocol (including compliance to randomization treatment, dietary follow up, visits schedule and all study specific procedures);",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f28",
+              "quote": "Must be able to understand and be willing to provide written informed consent.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Sont exclues les personnes ayant un diabète de type I, une rétinopathie diabétique instable, une maladie sévère des reins, du foie ou des poumons, un cancer dans les 5 dernières années, ou une maladie grave limitant l'espérance de vie à moins de 5 ans.",
+          "fact_ids": [
+            "f30",
+            "f31",
+            "f32",
+            "f33"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sont exclues les personnes ayant un diabète de type I, une rétinopathie diabétique instable, une maladie sévère des reins, du foie ou des poumons, un cancer dans les 5 dernières années, ou une maladie grave limitant l'espérance de vie à moins de 5 ans.",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "Type I diabetes characterized by C peptide \\<0.2 nmol/l or presence of anti-GAD, anti IA2, anti-ZNT8",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "Unstable diabetic retinopathy",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f32",
+              "quote": "Severe kidney (stage 4-5), hepatic (child B and C cirrhosis), pulmonary disease or cancer (cancer in the past 5 years);",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f33",
+              "quote": "Short-term prognosis due to a proven serious comorbidity including severe macrovascular complications and / or a limited life expectancy (\\<5 years)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Une contre-indication à Endomina®, à TAPES ou à la gastroplastie endoscopique, une chirurgie de l'estomac prévue dans les 60 jours suivant l'intervention ou la participation à une autre étude interventionnelle excluent également.",
+          "fact_ids": [
+            "f29",
+            "f34",
+            "f35",
+            "f36"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une contre-indication à Endomina®, à TAPES ou à la gastroplastie endoscopique, une chirurgie de l'estomac prévue dans les 60 jours suivant l'intervention ou la participation à une autre étude interventionnelle excluent également.",
+          "original": [
+            {
+              "fact_id": "f29",
+              "quote": "Contra-indication to the use of endomina® and TAPES according to their Instruction for Use (IFU).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "Contra-indication to endoscopic gastroplasty (...)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "Impending gastric surgery 60 days post intervention;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f36",
+              "quote": "Participant involved in another interventional clinical study",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ne peuvent pas non plus participer les personnes ayant une addiction à l'alcool ou aux drogues, une maladie mentale sévère ou un trouble du comportement alimentaire, ainsi que les personnes privées de liberté par décision judiciaire ou sous tutelle ou curatelle.",
+          "fact_ids": [
+            "f37",
+            "f38",
+            "f39",
+            "f40"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ne peuvent pas non plus participer les personnes ayant une addiction à l'alcool ou aux drogues, une maladie mentale sévère ou un trouble du comportement alimentaire, ainsi que les personnes privées de liberté par décision judiciaire ou sous tutelle ou curatelle.",
+          "original": [
+            {
+              "fact_id": "f37",
+              "quote": "Patients having alcoholic or drug addiction;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f38",
+              "quote": "Patients having a severe mental illness such as psychosis, bipolar disorders, severe, current depression or eating disorder such as bulimia nervosa or binge eating disorder;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f39",
+              "quote": "Person deprived of liberty by judicial order",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f40",
+              "quote": "Person under guardianship or curatorship",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "D'autres critères existent, le centre les vérifiera.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres critères existent, le centre les vérifiera.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f21",
+          "quote": "Age between 18-65 years;",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "Recently diagnosed Type 2 Diabetes (\\<= 10 years):",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f41",
+          "quote": "ALL",
+          "source_path": "protocolSection.eligibilityModule.sex"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "Under non-insulin anti-diabetic treatment, i.e., metformin, sulfonylurea, glinide, DPP4i, GLP1-RA, SGLT2i, alone or in combination",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f25",
+          "quote": "Anti-diabetic therapy stable during the last 3 months before inclusion",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "HbA1c \\< 9%:",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f26",
+          "quote": "BMI between 30-34.9 kg/m² with adaptation for Asian population 27.5-32.5kg/m²",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f31",
+          "quote": "Unstable diabetic retinopathy",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f32",
+          "quote": "Severe kidney (stage 4-5), hepatic (child B and C cirrhosis), pulmonary disease or cancer (cancer in the past 5 years);",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f37",
+          "quote": "Patients having alcoholic or drug addiction;",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f38",
+          "quote": "Patients having a severe mental illness such as psychosis, bipolar disorders, severe, current depression or eating disorder such as bulimia nervosa or binge eating disorder;",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "Must be able to comply with all study requirements for the duration of the study as outlined in the protocol (including compliance to randomization treatment, dietary follow up, visits schedule and all study specific procedures);",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f28",
+          "quote": "Must be able to understand and be willing to provide written informed consent.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "Type I diabetes characterized by C peptide \\<0.2 nmol/l or presence of anti-GAD, anti IA2, anti-ZNT8",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f33",
+          "quote": "Short-term prognosis due to a proven serious comorbidity including severe macrovascular complications and / or a limited life expectancy (\\<5 years)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f29",
+          "quote": "Contra-indication to the use of endomina® and TAPES according to their Instruction for Use (IFU).",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f34",
+          "quote": "Contra-indication to endoscopic gastroplasty (...)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f35",
+          "quote": "Impending gastric surgery 60 days post intervention;",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f36",
+          "quote": "Participant involved in another interventional clinical study",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f39",
+          "quote": "Person deprived of liberty by judicial order",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f40",
+          "quote": "Person under guardianship or curatorship",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        }
+      ]
+    },
+    {
+      "heading": "À quoi ressemblera ma participation ?",
+      "simple": [
+        {
+          "text": "Si vous participez, un tirage au sort décide de votre groupe.",
+          "fact_ids": [
+            "f11",
+            "f12"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Si vous participez, un tirage au sort décide de votre groupe.",
+          "original": [
+            {
+              "fact_id": "f11",
+              "quote": "RANDOMIZED",
+              "source_path": "protocolSection.designModule.designInfo.allocation"
+            },
+            {
+              "fact_id": "f12",
+              "quote": "PARALLEL",
+              "source_path": "protocolSection.designModule.designInfo.interventionModel"
+            }
+          ]
+        },
+        {
+          "text": "Un groupe reçoit la réduction de l'estomac avec Endomina®, en plus du traitement habituel.",
+          "fact_ids": [
+            "f7",
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un groupe reçoit la réduction de l'estomac avec Endomina®, en plus du traitement habituel.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "The primary objective of this study is to assess the efficacy of endoscopic gastric reduction with the endomina® device, in combination with standard of care, compared to standard of care alone, on the remission of diabetes 24 months after surgery, in patients with type-2 diabetes and class I obesity.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "endoscopic gastroplasty with endomina®",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+            }
+          ]
+        },
+        {
+          "text": "L'autre groupe garde le traitement habituel, sans intervention.",
+          "fact_ids": [
+            "f7",
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'autre groupe garde le traitement habituel, sans intervention.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "The primary objective of this study is to assess the efficacy of endoscopic gastric reduction with the endomina® device, in combination with standard of care, compared to standard of care alone, on the remission of diabetes 24 months after surgery, in patients with type-2 diabetes and class I obesity.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "NO_INTERVENTION",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].type"
+            }
+          ]
+        },
+        {
+          "text": "Vous et les médecins savez dans quel groupe vous êtes.",
+          "fact_ids": [
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Vous et les médecins savez dans quel groupe vous êtes.",
+          "original": [
+            {
+              "fact_id": "f14",
+              "quote": "NONE",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+            }
+          ]
+        },
+        {
+          "text": "Il faut suivre les visites, les examens et un suivi diététique, c'est-à-dire des conseils sur l'alimentation.",
+          "fact_ids": [
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il faut suivre les visites, les examens et un suivi diététique, c'est-à-dire des conseils sur l'alimentation.",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "Must be able to comply with all study requirements for the duration of the study as outlined in the protocol (including compliance to randomization treatment, dietary follow up, visits schedule and all study specific procedures);",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Le diabète est évalué 24 mois après l'intervention, pour voir s'il reste contrôlé sans médicament pendant au moins 3 mois.",
+          "fact_ids": [
+            "f19",
+            "f20",
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le diabète est évalué 24 mois après l'intervention, pour voir s'il reste contrôlé sans médicament pendant au moins 3 mois.",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "Remission is defined as HbA1c \\< 6.5% without antidiabetic drug for at least 3 months",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "24 months",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            },
+            {
+              "fact_id": "f7",
+              "quote": "The primary objective of this study is to assess the efficacy of endoscopic gastric reduction with the endomina® device, in combination with standard of care, compared to standard of care alone, on the remission of diabetes 24 months after surgery, in patients with type-2 diabetes and class I obesity.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Les participants sont répartis par tirage au sort entre deux groupes suivis en parallèle.",
+          "fact_ids": [
+            "f11",
+            "f12"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participants sont répartis par tirage au sort entre deux groupes suivis en parallèle.",
+          "original": [
+            {
+              "fact_id": "f11",
+              "quote": "RANDOMIZED",
+              "source_path": "protocolSection.designModule.designInfo.allocation"
+            },
+            {
+              "fact_id": "f12",
+              "quote": "PARALLEL",
+              "source_path": "protocolSection.designModule.designInfo.interventionModel"
+            }
+          ]
+        },
+        {
+          "text": "Le groupe expérimental reçoit une gastroplastie endoscopique avec le dispositif Endomina®, en plus du traitement standard.",
+          "fact_ids": [
+            "f7",
+            "f15",
+            "f16"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le groupe expérimental reçoit une gastroplastie endoscopique avec le dispositif Endomina®, en plus du traitement standard.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "The primary objective of this study is to assess the efficacy of endoscopic gastric reduction with the endomina® device, in combination with standard of care, compared to standard of care alone, on the remission of diabetes 24 months after surgery, in patients with type-2 diabetes and class I obesity.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "endoscopic gastroplasty with endomina®",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+            },
+            {
+              "fact_id": "f16",
+              "quote": "Endoscopic gastroplasty",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Le groupe contrôle ne reçoit pas d'intervention et poursuit le traitement standard seul.",
+          "fact_ids": [
+            "f7",
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le groupe contrôle ne reçoit pas d'intervention et poursuit le traitement standard seul.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "The primary objective of this study is to assess the efficacy of endoscopic gastric reduction with the endomina® device, in combination with standard of care, compared to standard of care alone, on the remission of diabetes 24 months after surgery, in patients with type-2 diabetes and class I obesity.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "NO_INTERVENTION",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].type"
+            }
+          ]
+        },
+        {
+          "text": "Aucun masquage n'est prévu : chacun sait dans quel groupe il se trouve.",
+          "fact_ids": [
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun masquage n'est prévu : chacun sait dans quel groupe il se trouve.",
+          "original": [
+            {
+              "fact_id": "f14",
+              "quote": "NONE",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+            }
+          ]
+        },
+        {
+          "text": "La participation demande de respecter le traitement attribué, le suivi diététique, le calendrier des visites et toutes les procédures de l'étude.",
+          "fact_ids": [
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La participation demande de respecter le traitement attribué, le suivi diététique, le calendrier des visites et toutes les procédures de l'étude.",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "Must be able to comply with all study requirements for the duration of the study as outlined in the protocol (including compliance to randomization treatment, dietary follow up, visits schedule and all study specific procedures);",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Le critère principal est la rémission du diabète, mesurée à 24 mois et définie par une HbA1c inférieure à 6,5 % sans médicament antidiabétique pendant au moins 3 mois.",
+          "fact_ids": [
+            "f18",
+            "f19",
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le critère principal est la rémission du diabète, mesurée à 24 mois et définie par une HbA1c inférieure à 6,5 % sans médicament antidiabétique pendant au moins 3 mois.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "Remission of diabetes after endoscopic gastroplasty with endomina, in patients with type-2 diabetes and class I obesity",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "Remission is defined as HbA1c \\< 6.5% without antidiabetic drug for at least 3 months",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "24 months",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f11",
+          "quote": "RANDOMIZED",
+          "source_path": "protocolSection.designModule.designInfo.allocation"
+        },
+        {
+          "fact_id": "f12",
+          "quote": "PARALLEL",
+          "source_path": "protocolSection.designModule.designInfo.interventionModel"
+        },
+        {
+          "fact_id": "f7",
+          "quote": "The primary objective of this study is to assess the efficacy of endoscopic gastric reduction with the endomina® device, in combination with standard of care, compared to standard of care alone, on the remission of diabetes 24 months after surgery, in patients with type-2 diabetes and class I obesity.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "endoscopic gastroplasty with endomina®",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "NO_INTERVENTION",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[1].type"
+        },
+        {
+          "fact_id": "f14",
+          "quote": "NONE",
+          "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "Must be able to comply with all study requirements for the duration of the study as outlined in the protocol (including compliance to randomization treatment, dietary follow up, visits schedule and all study specific procedures);",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "Remission is defined as HbA1c \\< 6.5% without antidiabetic drug for at least 3 months",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "24 months",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "Endoscopic gastroplasty",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "Remission of diabetes after endoscopic gastroplasty with endomina, in patients with type-2 diabetes and class I obesity",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        }
+      ]
+    },
+    {
+      "heading": "Pourquoi participer ?",
+      "simple": [
+        {
+          "text": "L'étude cherche à savoir si la réduction de l'estomac permet plus souvent une rémission du diabète.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude cherche à savoir si la réduction de l'estomac permet plus souvent une rémission du diabète.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "The primary objective of this study is to assess the efficacy of endoscopic gastric reduction with the endomina® device, in combination with standard of care, compared to standard of care alone, on the remission of diabetes 24 months after surgery, in patients with type-2 diabetes and class I obesity.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Personne ne sait encore si l'intervention fait mieux que le traitement habituel seul.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Personne ne sait encore si l'intervention fait mieux que le traitement habituel seul.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "The primary objective of this study is to assess the efficacy of endoscopic gastric reduction with the endomina® device, in combination with standard of care, compared to standard of care alone, on the remission of diabetes 24 months after surgery, in patients with type-2 diabetes and class I obesity.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Votre participation permettrait de comparer ces deux façons de soigner.",
+          "fact_ids": [
+            "f7",
+            "f12"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Votre participation permettrait de comparer ces deux façons de soigner.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "The primary objective of this study is to assess the efficacy of endoscopic gastric reduction with the endomina® device, in combination with standard of care, compared to standard of care alone, on the remission of diabetes 24 months after surgery, in patients with type-2 diabetes and class I obesity.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f12",
+              "quote": "PARALLEL",
+              "source_path": "protocolSection.designModule.designInfo.interventionModel"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "La finalité principale de l'étude est le traitement.",
+          "fact_ids": [
+            "f13"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La finalité principale de l'étude est le traitement.",
+          "original": [
+            {
+              "fact_id": "f13",
+              "quote": "TREATMENT",
+              "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+            }
+          ]
+        },
+        {
+          "text": "Elle vise à évaluer l'efficacité de la réduction gastrique endoscopique avec Endomina®, associée au traitement standard, par rapport au traitement standard seul.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle vise à évaluer l'efficacité de la réduction gastrique endoscopique avec Endomina®, associée au traitement standard, par rapport au traitement standard seul.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "The primary objective of this study is to assess the efficacy of endoscopic gastric reduction with the endomina® device, in combination with standard of care, compared to standard of care alone, on the remission of diabetes 24 months after surgery, in patients with type-2 diabetes and class I obesity.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Il s'agit d'un objectif à vérifier : l'effet de l'intervention sur la rémission du diabète à 24 mois n'est pas encore connu.",
+          "fact_ids": [
+            "f7",
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il s'agit d'un objectif à vérifier : l'effet de l'intervention sur la rémission du diabète à 24 mois n'est pas encore connu.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "The primary objective of this study is to assess the efficacy of endoscopic gastric reduction with the endomina® device, in combination with standard of care, compared to standard of care alone, on the remission of diabetes 24 months after surgery, in patients with type-2 diabetes and class I obesity.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "24 months",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "En participant, vous contribuez à comparer deux groupes suivis en parallèle chez des personnes ayant un diabète de type 2 et une obésité de classe I.",
+          "fact_ids": [
+            "f1",
+            "f12"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "En participant, vous contribuez à comparer deux groupes suivis en parallèle chez des personnes ayant un diabète de type 2 et une obésité de classe I.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Endoscopic Sutured Gastroplasty with Endomina® Device Versus Standard of Care in Patients with Type 2 Diabetes and Class I Obesity: a Multi-center, Randomized Controlled Trial",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            },
+            {
+              "fact_id": "f12",
+              "quote": "PARALLEL",
+              "source_path": "protocolSection.designModule.designInfo.interventionModel"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f7",
+          "quote": "The primary objective of this study is to assess the efficacy of endoscopic gastric reduction with the endomina® device, in combination with standard of care, compared to standard of care alone, on the remission of diabetes 24 months after surgery, in patients with type-2 diabetes and class I obesity.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f12",
+          "quote": "PARALLEL",
+          "source_path": "protocolSection.designModule.designInfo.interventionModel"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "TREATMENT",
+          "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "24 months",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f1",
+          "quote": "Endoscopic Sutured Gastroplasty with Endomina® Device Versus Standard of Care in Patients with Type 2 Diabetes and Class I Obesity: a Multi-center, Randomized Controlled Trial",
+          "source_path": "protocolSection.identificationModule.officialTitle"
+        }
+      ]
+    },
+    {
+      "heading": "Que demander à votre médecin ?",
+      "simple": [
+        {
+          "text": "Mon taux d'HbA1c et mon IMC correspondent-ils aux limites fixées par l'étude ?",
+          "fact_ids": [
+            "f23",
+            "f26"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mon taux d'HbA1c et mon IMC correspondent-ils aux limites fixées par l'étude ?",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "HbA1c \\< 9%:",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f26",
+              "quote": "BMI between 30-34.9 kg/m² with adaptation for Asian population 27.5-32.5kg/m²",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ai-je une contre-indication à la gastroplastie endoscopique avec Endomina® ?",
+          "fact_ids": [
+            "f29",
+            "f34"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ai-je une contre-indication à la gastroplastie endoscopique avec Endomina® ?",
+          "original": [
+            {
+              "fact_id": "f29",
+              "quote": "Contra-indication to the use of endomina® and TAPES according to their Instruction for Use (IFU).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "Contra-indication to endoscopic gastroplasty (...)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Combien de visites et de rendez-vous de suivi diététique sont prévus jusqu'à l'évaluation à 24 mois ?",
+          "fact_ids": [
+            "f27",
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Combien de visites et de rendez-vous de suivi diététique sont prévus jusqu'à l'évaluation à 24 mois ?",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "Must be able to comply with all study requirements for the duration of the study as outlined in the protocol (including compliance to randomization treatment, dietary follow up, visits schedule and all study specific procedures);",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "24 months",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        },
+        {
+          "text": "Comment organiser les déplacements et les rendez-vous ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'ancienneté de mon diabète, mon HbA1c et mon IMC correspondent-ils aux critères de l'étude ?",
+          "fact_ids": [
+            "f22",
+            "f23",
+            "f26"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'ancienneté de mon diabète, mon HbA1c et mon IMC correspondent-ils aux critères de l'étude ?",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "Recently diagnosed Type 2 Diabetes (\\<= 10 years):",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "HbA1c \\< 9%:",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f26",
+              "quote": "BMI between 30-34.9 kg/m² with adaptation for Asian population 27.5-32.5kg/m²",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Mon traitement antidiabétique sans insuline a-t-il été assez stable durant les 3 derniers mois ?",
+          "fact_ids": [
+            "f24",
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mon traitement antidiabétique sans insuline a-t-il été assez stable durant les 3 derniers mois ?",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "Under non-insulin anti-diabetic treatment, i.e., metformin, sulfonylurea, glinide, DPP4i, GLP1-RA, SGLT2i, alone or in combination",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f25",
+              "quote": "Anti-diabetic therapy stable during the last 3 months before inclusion",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ai-je une contre-indication à Endomina®, à TAPES ou à la gastroplastie endoscopique, ou une chirurgie de l'estomac prévue ?",
+          "fact_ids": [
+            "f29",
+            "f34",
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ai-je une contre-indication à Endomina®, à TAPES ou à la gastroplastie endoscopique, ou une chirurgie de l'estomac prévue ?",
+          "original": [
+            {
+              "fact_id": "f29",
+              "quote": "Contra-indication to the use of endomina® and TAPES according to their Instruction for Use (IFU).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "Contra-indication to endoscopic gastroplasty (...)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "Impending gastric surgery 60 days post intervention;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Quels risques faut-il prendre en compte ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels risques faut-il prendre en compte ?",
+          "original": []
+        },
+        {
+          "text": "Quelles autres possibilités puis-je envisager avec mon médecin ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quelles autres possibilités puis-je envisager avec mon médecin ?",
+          "original": []
+        },
+        {
+          "text": "Comment se déroulent les visites, le suivi diététique et les procédures prévues par l'étude ?",
+          "fact_ids": [
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment se déroulent les visites, le suivi diététique et les procédures prévues par l'étude ?",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "Must be able to comply with all study requirements for the duration of the study as outlined in the protocol (including compliance to randomization treatment, dietary follow up, visits schedule and all study specific procedures);",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f23",
+          "quote": "HbA1c \\< 9%:",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f26",
+          "quote": "BMI between 30-34.9 kg/m² with adaptation for Asian population 27.5-32.5kg/m²",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f29",
+          "quote": "Contra-indication to the use of endomina® and TAPES according to their Instruction for Use (IFU).",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f34",
+          "quote": "Contra-indication to endoscopic gastroplasty (...)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "Must be able to comply with all study requirements for the duration of the study as outlined in the protocol (including compliance to randomization treatment, dietary follow up, visits schedule and all study specific procedures);",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "24 months",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "Recently diagnosed Type 2 Diabetes (\\<= 10 years):",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "Under non-insulin anti-diabetic treatment, i.e., metformin, sulfonylurea, glinide, DPP4i, GLP1-RA, SGLT2i, alone or in combination",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f25",
+          "quote": "Anti-diabetic therapy stable during the last 3 months before inclusion",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f35",
+          "quote": "Impending gastric surgery 60 days post intervention;",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        }
+      ]
+    },
+    {
+      "heading": "Où ?",
+      "simple": [
+        {
+          "text": "L'étude se déroule en France, à La Tronche.",
+          "fact_ids": [
+            "f43",
+            "f44"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude se déroule en France, à La Tronche.",
+          "original": [
+            {
+              "fact_id": "f43",
+              "quote": "La Tronche",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+            },
+            {
+              "fact_id": "f44",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+            }
+          ]
+        },
+        {
+          "text": "Elle recrute actuellement des participants.",
+          "fact_ids": [
+            "f3",
+            "f45"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle recrute actuellement des participants.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            },
+            {
+              "fact_id": "f45",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
+            }
+          ]
+        },
+        {
+          "text": "Le début a eu lieu le 29 septembre 2023.",
+          "fact_ids": [
+            "f4"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le début a eu lieu le 29 septembre 2023.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "2023-09-29",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "La fin de l'étude principale est prévue en novembre 2028, puis la fin complète en décembre 2028.",
+          "fact_ids": [
+            "f5",
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La fin de l'étude principale est prévue en novembre 2028, puis la fin complète en décembre 2028.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "2028-11",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f6",
+              "quote": "2028-12",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude se déroule au CHU Grenoble Alpes, à La Tronche, en France.",
+          "fact_ids": [
+            "f42",
+            "f43",
+            "f44"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude se déroule au CHU Grenoble Alpes, à La Tronche, en France.",
+          "original": [
+            {
+              "fact_id": "f42",
+              "quote": "Chu Grenoble Alpes",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            },
+            {
+              "fact_id": "f43",
+              "quote": "La Tronche",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+            },
+            {
+              "fact_id": "f44",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+            }
+          ]
+        },
+        {
+          "text": "Ce centre recrute actuellement des participants.",
+          "fact_ids": [
+            "f3",
+            "f45"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ce centre recrute actuellement des participants.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            },
+            {
+              "fact_id": "f45",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
+            }
+          ]
+        },
+        {
+          "text": "L'étude a commencé le 29 septembre 2023.",
+          "fact_ids": [
+            "f4"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude a commencé le 29 septembre 2023.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "2023-09-29",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "La fin de l'étude principale est estimée en novembre 2028, et la fin de l'étude en décembre 2028.",
+          "fact_ids": [
+            "f5",
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La fin de l'étude principale est estimée en novembre 2028, et la fin de l'étude en décembre 2028.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "2028-11",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f6",
+              "quote": "2028-12",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f43",
+          "quote": "La Tronche",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+        },
+        {
+          "fact_id": "f44",
+          "quote": "France",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+        },
+        {
+          "fact_id": "f3",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.statusModule.overallStatus"
+        },
+        {
+          "fact_id": "f45",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
+        },
+        {
+          "fact_id": "f4",
+          "quote": "2023-09-29",
+          "source_path": "protocolSection.statusModule.startDateStruct.date"
+        },
+        {
+          "fact_id": "f5",
+          "quote": "2028-11",
+          "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+        },
+        {
+          "fact_id": "f6",
+          "quote": "2028-12",
+          "source_path": "protocolSection.statusModule.completionDateStruct.date"
+        },
+        {
+          "fact_id": "f42",
+          "quote": "Chu Grenoble Alpes",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+        }
+      ]
+    }
+  ],
+  "flagged_sentences": 0,
+  "scope": "Contrôle automatique des citations, références, nombres et conseils génériques. Il ne prouve pas l'exactitude du sens médical ni l'exhaustivité du résumé.",
+  "registry_id": "NCT05516576",
+  "registry_url": "https://clinicaltrials.gov/study/NCT05516576",
+  "official_title": "Endoscopic Sutured Gastroplasty with Endomina® Device Versus Standard of Care in Patients with Type 2 Diabetes and Class I Obesity: a Multi-center, Randomized Controlled Trial",
+  "content_hash": "sha256:de3bafaea9d8e2a72a7b82e631b2088ff5e5dfc1f7bc43e0be1fe0614845c89d",
+  "version": "explanation-v3",
+  "label": "Résumé généré par IA — voir l'original",
+  "safety_notice": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude. Discutez de toute décision avec votre médecin.",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "identification",
+      "statement": "Essai ESTIME : gastroplastie endoscopique suturée avec le dispositif Endomina® comparée au traitement standard chez des patients ayant un diabète de type 2 et une obésité de classe I.",
+      "value": null,
+      "quote": "Endoscopic Sutured Gastroplasty with Endomina® Device Versus Standard of Care in Patients with Type 2 Diabetes and Class I Obesity: a Multi-center, Randomized Controlled Trial",
+      "source_path": "protocolSection.identificationModule.officialTitle"
+    },
+    {
+      "id": "f2",
+      "category": "identification",
+      "statement": "Acronyme de l'étude : ESTIME.",
+      "value": "ESTIME",
+      "quote": "ESTIME",
+      "source_path": "protocolSection.identificationModule.acronym"
+    },
+    {
+      "id": "f3",
+      "category": "recruitment_status",
+      "statement": "L'étude est en cours de recrutement.",
+      "value": "RECRUITING",
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.statusModule.overallStatus"
+    },
+    {
+      "id": "f4",
+      "category": "dates",
+      "statement": "Date de début réelle : 29 septembre 2023.",
+      "value": "2023-09-29",
+      "quote": "2023-09-29",
+      "source_path": "protocolSection.statusModule.startDateStruct.date"
+    },
+    {
+      "id": "f5",
+      "category": "dates",
+      "statement": "Fin de l'étude principale estimée en novembre 2028.",
+      "value": "2028-11",
+      "quote": "2028-11",
+      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+    },
+    {
+      "id": "f6",
+      "category": "dates",
+      "statement": "Fin de l'étude estimée en décembre 2028.",
+      "value": "2028-12",
+      "quote": "2028-12",
+      "source_path": "protocolSection.statusModule.completionDateStruct.date"
+    },
+    {
+      "id": "f7",
+      "category": "purpose",
+      "statement": "Objectif principal : évaluer l'efficacité de la réduction gastrique endoscopique avec endomina® associée au traitement standard, comparée au traitement standard seul, sur la rémission du diabète 24 mois après l'intervention.",
+      "value": null,
+      "quote": "The primary objective of this study is to assess the efficacy of endoscopic gastric reduction with the endomina® device, in combination with standard of care, compared to standard of care alone, on the remission of diabetes 24 months after surgery, in patients with type-2 diabetes and class I obesity.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f8",
+      "category": "conditions",
+      "statement": "Pathologie étudiée : diabète de type 2.",
+      "value": null,
+      "quote": "Diabetes Mellitus, Type 2",
+      "source_path": "protocolSection.conditionsModule.conditions[0]"
+    },
+    {
+      "id": "f9",
+      "category": "conditions",
+      "statement": "Pathologie étudiée : obésité.",
+      "value": null,
+      "quote": "Obesity",
+      "source_path": "protocolSection.conditionsModule.conditions[1]"
+    },
+    {
+      "id": "f10",
+      "category": "design",
+      "statement": "Étude interventionnelle.",
+      "value": null,
+      "quote": "INTERVENTIONAL",
+      "source_path": "protocolSection.designModule.studyType"
+    },
+    {
+      "id": "f11",
+      "category": "design",
+      "statement": "Allocation randomisée.",
+      "value": null,
+      "quote": "RANDOMIZED",
+      "source_path": "protocolSection.designModule.designInfo.allocation"
+    },
+    {
+      "id": "f12",
+      "category": "design",
+      "statement": "Modèle en groupes parallèles.",
+      "value": null,
+      "quote": "PARALLEL",
+      "source_path": "protocolSection.designModule.designInfo.interventionModel"
+    },
+    {
+      "id": "f13",
+      "category": "design",
+      "statement": "Finalité principale : traitement.",
+      "value": null,
+      "quote": "TREATMENT",
+      "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+    },
+    {
+      "id": "f14",
+      "category": "design",
+      "statement": "Aucun masquage (étude en ouvert).",
+      "value": null,
+      "quote": "NONE",
+      "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+    },
+    {
+      "id": "f15",
+      "category": "intervention",
+      "statement": "Bras expérimental : gastroplastie endoscopique avec endomina®.",
+      "value": null,
+      "quote": "endoscopic gastroplasty with endomina®",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+    },
+    {
+      "id": "f16",
+      "category": "intervention",
+      "statement": "Intervention de type dispositif : endomina®, gastroplastie endoscopique.",
+      "value": null,
+      "quote": "Endoscopic gastroplasty",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+    },
+    {
+      "id": "f17",
+      "category": "comparator",
+      "statement": "Bras contrôle sans intervention.",
+      "value": null,
+      "quote": "NO_INTERVENTION",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[1].type"
+    },
+    {
+      "id": "f18",
+      "category": "outcome",
+      "statement": "Critère principal : rémission du diabète après gastroplastie endoscopique avec endomina.",
+      "value": null,
+      "quote": "Remission of diabetes after endoscopic gastroplasty with endomina, in patients with type-2 diabetes and class I obesity",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+    },
+    {
+      "id": "f19",
+      "category": "outcome",
+      "statement": "Rémission définie par HbA1c < 6,5 % sans médicament antidiabétique pendant au moins 3 mois.",
+      "value": "6.5%",
+      "quote": "Remission is defined as HbA1c \\< 6.5% without antidiabetic drug for at least 3 months",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+    },
+    {
+      "id": "f20",
+      "category": "outcome",
+      "statement": "Critère principal évalué à 24 mois.",
+      "value": "24 months",
+      "quote": "24 months",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+    },
+    {
+      "id": "f21",
+      "category": "inclusion",
+      "statement": "Âge entre 18 et 65 ans.",
+      "value": "18-65 years",
+      "quote": "Age between 18-65 years;",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f22",
+      "category": "inclusion",
+      "statement": "Diabète de type 2 diagnostiqué depuis 10 ans ou moins.",
+      "value": "<= 10 years",
+      "quote": "Recently diagnosed Type 2 Diabetes (\\<= 10 years):",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f23",
+      "category": "inclusion",
+      "statement": "HbA1c < 9 %.",
+      "value": "9%",
+      "quote": "HbA1c \\< 9%:",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f24",
+      "category": "inclusion",
+      "statement": "Sous traitement antidiabétique non insulinique, seul ou en association.",
+      "value": null,
+      "quote": "Under non-insulin anti-diabetic treatment, i.e., metformin, sulfonylurea, glinide, DPP4i, GLP1-RA, SGLT2i, alone or in combination",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f25",
+      "category": "inclusion",
+      "statement": "Traitement antidiabétique stable durant les 3 derniers mois avant l'inclusion.",
+      "value": "3 months",
+      "quote": "Anti-diabetic therapy stable during the last 3 months before inclusion",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f26",
+      "category": "inclusion",
+      "statement": "IMC entre 30 et 34,9 kg/m², adapté à 27,5-32,5 kg/m² pour la population asiatique.",
+      "value": "30-34.9 kg/m²",
+      "quote": "BMI between 30-34.9 kg/m² with adaptation for Asian population 27.5-32.5kg/m²",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f27",
+      "category": "inclusion",
+      "statement": "Capacité à respecter toutes les exigences de l'étude (traitement randomisé, suivi diététique, visites, procédures).",
+      "value": null,
+      "quote": "Must be able to comply with all study requirements for the duration of the study as outlined in the protocol (including compliance to randomization treatment, dietary follow up, visits schedule and all study specific procedures);",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f28",
+      "category": "inclusion",
+      "statement": "Consentement éclairé écrit requis.",
+      "value": null,
+      "quote": "Must be able to understand and be willing to provide written informed consent.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f29",
+      "category": "exclusion",
+      "statement": "Exclusion : contre-indication à endomina® et TAPES selon leur notice.",
+      "value": null,
+      "quote": "Contra-indication to the use of endomina® and TAPES according to their Instruction for Use (IFU).",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f30",
+      "category": "exclusion",
+      "statement": "Exclusion : diabète de type 1 (peptide C < 0,2 nmol/l ou présence d'anticorps anti-GAD, anti-IA2, anti-ZNT8).",
+      "value": "0.2 nmol/l",
+      "quote": "Type I diabetes characterized by C peptide \\<0.2 nmol/l or presence of anti-GAD, anti IA2, anti-ZNT8",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f31",
+      "category": "exclusion",
+      "statement": "Exclusion : rétinopathie diabétique instable.",
+      "value": null,
+      "quote": "Unstable diabetic retinopathy",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f32",
+      "category": "exclusion",
+      "statement": "Exclusion : maladie rénale sévère (stade 4-5), hépatique (cirrhose Child B et C), pulmonaire ou cancer dans les 5 dernières années.",
+      "value": null,
+      "quote": "Severe kidney (stage 4-5), hepatic (child B and C cirrhosis), pulmonary disease or cancer (cancer in the past 5 years);",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f33",
+      "category": "exclusion",
+      "statement": "Exclusion : pronostic à court terme lié à une comorbidité grave ou espérance de vie < 5 ans.",
+      "value": "5 years",
+      "quote": "Short-term prognosis due to a proven serious comorbidity including severe macrovascular complications and / or a limited life expectancy (\\<5 years)",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f34",
+      "category": "exclusion",
+      "statement": "Exclusion : contre-indication à la gastroplastie endoscopique.",
+      "value": null,
+      "quote": "Contra-indication to endoscopic gastroplasty (...)",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f35",
+      "category": "exclusion",
+      "statement": "Exclusion : chirurgie gastrique prévue dans les 60 jours suivant l'intervention.",
+      "value": "60 days",
+      "quote": "Impending gastric surgery 60 days post intervention;",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f36",
+      "category": "exclusion",
+      "statement": "Exclusion : participation à une autre étude interventionnelle.",
+      "value": null,
+      "quote": "Participant involved in another interventional clinical study",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f37",
+      "category": "exclusion",
+      "statement": "Exclusion : addiction à l'alcool ou aux drogues.",
+      "value": null,
+      "quote": "Patients having alcoholic or drug addiction;",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f38",
+      "category": "exclusion",
+      "statement": "Exclusion : maladie mentale sévère ou trouble du comportement alimentaire (boulimie, hyperphagie boulimique).",
+      "value": null,
+      "quote": "Patients having a severe mental illness such as psychosis, bipolar disorders, severe, current depression or eating disorder such as bulimia nervosa or binge eating disorder;",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f39",
+      "category": "exclusion",
+      "statement": "Exclusion : personne privée de liberté par décision judiciaire.",
+      "value": null,
+      "quote": "Person deprived of liberty by judicial order",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f40",
+      "category": "exclusion",
+      "statement": "Exclusion : personne sous tutelle ou curatelle.",
+      "value": null,
+      "quote": "Person under guardianship or curatorship",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f41",
+      "category": "population",
+      "statement": "Les deux sexes sont éligibles.",
+      "value": null,
+      "quote": "ALL",
+      "source_path": "protocolSection.eligibilityModule.sex"
+    },
+    {
+      "id": "f42",
+      "category": "location",
+      "statement": "Site : CHU Grenoble Alpes.",
+      "value": null,
+      "quote": "Chu Grenoble Alpes",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+    },
+    {
+      "id": "f43",
+      "category": "location",
+      "statement": "Ville du site : La Tronche.",
+      "value": null,
+      "quote": "La Tronche",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+    },
+    {
+      "id": "f44",
+      "category": "location",
+      "statement": "Pays du site : France.",
+      "value": null,
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+    },
+    {
+      "id": "f45",
+      "category": "location",
+      "statement": "Le site de Grenoble recrute.",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
+    }
+  ],
+  "rejected_facts": [],
+  "readability": {
+    "original": {
+      "lang": "en",
+      "score": 3.02,
+      "raw_score": 3.02,
+      "level": "university_graduate",
+      "method": "flesch_reading_ease",
+      "approximate": true,
+      "words": 48
+    },
+    "simple": {
+      "lang": "fr",
+      "score": 55.83,
+      "raw_score": 55.83,
+      "level": "grade_10_12",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 433
+    },
+    "detailed": {
+      "lang": "fr",
+      "score": 40.28,
+      "raw_score": 40.28,
+      "level": "university",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 678
+    }
+  },
+  "verification": {
+    "simple": {
+      "fact_sentences_checked": 30,
+      "fact_sentences_validated": 30,
+      "fact_sentences_flagged": 0
+    },
+    "detailed": {
+      "fact_sentences_checked": 33,
+      "fact_sentences_validated": 33,
+      "fact_sentences_flagged": 0
+    },
+    "facts_extracted": 45,
+    "quotes_found_in_registry": 45
+  },
+  "sentence_lengths": {
+    "simple": {
+      "sentence_count": 33,
+      "mean_sentence_words": 13.12,
+      "max_sentence_words": 22,
+      "sentences_over_15_words": 10
+    },
+    "detailed": {
+      "sentence_count": 38,
+      "mean_sentence_words": 17.84,
+      "max_sentence_words": 42,
+      "sentences_over_15_words": 21
+    }
+  }
+}

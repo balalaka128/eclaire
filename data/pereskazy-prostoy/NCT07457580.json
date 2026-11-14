@@ -1,0 +1,2478 @@
+{
+  "title": {
+    "text": "Téplizumab et diabète de type 1 : que montrent les dossiers médicaux ?",
+    "fact_ids": [
+      "f1",
+      "f6"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Téplizumab et diabète de type 1 : que montrent les dossiers médicaux ?",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "A Real-World Retrospective Observational Study Characterizing Patients With Stage 2 Type 1 Diabetes Treated With Teplizumab as Part of Managed Access Programs (MAPs)",
+        "source_path": "protocolSection.identificationModule.officialTitle"
+      },
+      {
+        "fact_id": "f6",
+        "quote": "This study is a multi-country, multi-center retrospective observational cohort study based on secondary data collected via chart review",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Une étude relit les dossiers de personnes traitées par téplizumab pour décrire leur suivi.",
+    "fact_ids": [
+      "f1",
+      "f6",
+      "f7"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Une étude relit les dossiers de personnes traitées par téplizumab pour décrire leur suivi.",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "A Real-World Retrospective Observational Study Characterizing Patients With Stage 2 Type 1 Diabetes Treated With Teplizumab as Part of Managed Access Programs (MAPs)",
+        "source_path": "protocolSection.identificationModule.officialTitle"
+      },
+      {
+        "fact_id": "f6",
+        "quote": "This study is a multi-country, multi-center retrospective observational cohort study based on secondary data collected via chart review",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      },
+      {
+        "fact_id": "f7",
+        "quote": "with the aim of describing patient characteristics (including relevant comorbidities), monitoring and treatment practices related to Type 1 diabetes mellitus (T1D) progression, and time to T1D progression in participants who received teplizumab as part of Managed Access Programs (MAPs)",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      }
+    ]
+  },
+  "correction_attempted": true,
+  "corrected_sentences": 2,
+  "initially_flagged_sentences": 2,
+  "correction_error": null,
+  "status": "validated",
+  "sections": [
+    {
+      "heading": "Explique-moi ce projet",
+      "simple": [
+        {
+          "text": "Cette étude concerne des personnes avec un diabète de type 1 de stade 2 traitées par téplizumab.",
+          "fact_ids": [
+            "f1",
+            "f13"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Cette étude concerne des personnes avec un diabète de type 1 de stade 2 traitées par téplizumab.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "A Real-World Retrospective Observational Study Characterizing Patients With Stage 2 Type 1 Diabetes Treated With Teplizumab as Part of Managed Access Programs (MAPs)",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "Patients with Stage 2 Type 1 Diabetes (T1D) who received Teplizumab",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+            }
+          ]
+        },
+        {
+          "text": "Elles ont reçu ce médicament dans des programmes d'accès gérés, qui encadrent l'accès à un médicament.",
+          "fact_ids": [
+            "f1",
+            "f37"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elles ont reçu ce médicament dans des programmes d'accès gérés, qui encadrent l'accès à un médicament.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "A Real-World Retrospective Observational Study Characterizing Patients With Stage 2 Type 1 Diabetes Treated With Teplizumab as Part of Managed Access Programs (MAPs)",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            },
+            {
+              "fact_id": "f37",
+              "quote": "Patient received ≥ 1 day of teplizumab treatment as part of MAPs.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "L'étude ne donne aucun traitement, mais observe celui prescrit par les médecins.",
+          "fact_ids": [
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude ne donne aucun traitement, mais observe celui prescrit par les médecins.",
+          "original": [
+            {
+              "fact_id": "f14",
+              "quote": "This study will not administer any treatment, only observe the treatment as prescribed in real-world clinical practice.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Pour cela, l'équipe relit des informations déjà notées dans les dossiers médicaux.",
+          "fact_ids": [
+            "f6",
+            "f12"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pour cela, l'équipe relit des informations déjà notées dans les dossiers médicaux.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "This study is a multi-country, multi-center retrospective observational cohort study based on secondary data collected via chart review",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f12",
+              "quote": "RETROSPECTIVE",
+              "source_path": "protocolSection.designModule.designInfo.timePerspective"
+            }
+          ]
+        },
+        {
+          "text": "Le but est de décrire les patients, leur suivi et le temps avant que le diabète progresse.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le but est de décrire les patients, leur suivi et le temps avant que le diabète progresse.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "with the aim of describing patient characteristics (including relevant comorbidities), monitoring and treatment practices related to Type 1 diabetes mellitus (T1D) progression, and time to T1D progression in participants who received teplizumab as part of Managed Access Programs (MAPs)",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Il s'agit d'une étude observationnelle rétrospective en vie réelle, chez des patients avec un diabète de type 1 de stade 2 traités par téplizumab dans le cadre de programmes d'accès gérés (MAPs).",
+          "fact_ids": [
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il s'agit d'une étude observationnelle rétrospective en vie réelle, chez des patients avec un diabète de type 1 de stade 2 traités par téplizumab dans le cadre de programmes d'accès gérés (MAPs).",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "A Real-World Retrospective Observational Study Characterizing Patients With Stage 2 Type 1 Diabetes Treated With Teplizumab as Part of Managed Access Programs (MAPs)",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            }
+          ]
+        },
+        {
+          "text": "L'étude n'administre aucun traitement : elle observe le téplizumab tel qu'il est prescrit en pratique clinique réelle.",
+          "fact_ids": [
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude n'administre aucun traitement : elle observe le téplizumab tel qu'il est prescrit en pratique clinique réelle.",
+          "original": [
+            {
+              "fact_id": "f14",
+              "quote": "This study will not administer any treatment, only observe the treatment as prescribed in real-world clinical practice.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Elle repose sur des données déjà existantes, recueillies par la relecture des dossiers médicaux, dans plusieurs pays et plusieurs centres.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle repose sur des données déjà existantes, recueillies par la relecture des dossiers médicaux, dans plusieurs pays et plusieurs centres.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "This study is a multi-country, multi-center retrospective observational cohort study based on secondary data collected via chart review",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Son objectif est de décrire les caractéristiques des patients, les pratiques de suivi et de traitement liées à la progression du diabète de type 1, et le délai avant cette progression.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Son objectif est de décrire les caractéristiques des patients, les pratiques de suivi et de traitement liées à la progression du diabète de type 1, et le délai avant cette progression.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "with the aim of describing patient characteristics (including relevant comorbidities), monitoring and treatment practices related to Type 1 diabetes mellitus (T1D) progression, and time to T1D progression in participants who received teplizumab as part of Managed Access Programs (MAPs)",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Ce type d'étude a été choisi pour obtenir rapidement des informations sur l'utilisation actuelle du téplizumab en pratique clinique.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ce type d'étude a été choisi pour obtenir rapidement des informations sur l'utilisation actuelle du téplizumab en pratique clinique.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "This study design was chosen in order to gain rapid insight into the current use of teplizumab in clinical practice and the characteristics of patients who received the treatment.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Tous les participants forment un seul groupe : les patients avec un diabète de type 1 de stade 2 ayant reçu du téplizumab.",
+          "fact_ids": [
+            "f13"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Tous les participants forment un seul groupe : les patients avec un diabète de type 1 de stade 2 ayant reçu du téplizumab.",
+          "original": [
+            {
+              "fact_id": "f13",
+              "quote": "Patients with Stage 2 Type 1 Diabetes (T1D) who received Teplizumab",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f1",
+          "quote": "A Real-World Retrospective Observational Study Characterizing Patients With Stage 2 Type 1 Diabetes Treated With Teplizumab as Part of Managed Access Programs (MAPs)",
+          "source_path": "protocolSection.identificationModule.officialTitle"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "Patients with Stage 2 Type 1 Diabetes (T1D) who received Teplizumab",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+        },
+        {
+          "fact_id": "f37",
+          "quote": "Patient received ≥ 1 day of teplizumab treatment as part of MAPs.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f14",
+          "quote": "This study will not administer any treatment, only observe the treatment as prescribed in real-world clinical practice.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f6",
+          "quote": "This study is a multi-country, multi-center retrospective observational cohort study based on secondary data collected via chart review",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f12",
+          "quote": "RETROSPECTIVE",
+          "source_path": "protocolSection.designModule.designInfo.timePerspective"
+        },
+        {
+          "fact_id": "f7",
+          "quote": "with the aim of describing patient characteristics (including relevant comorbidities), monitoring and treatment practices related to Type 1 diabetes mellitus (T1D) progression, and time to T1D progression in participants who received teplizumab as part of Managed Access Programs (MAPs)",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f8",
+          "quote": "This study design was chosen in order to gain rapid insight into the current use of teplizumab in clinical practice and the characteristics of patients who received the treatment.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        }
+      ]
+    },
+    {
+      "heading": "Pour qui est-ce fait ?",
+      "simple": [
+        {
+          "text": "L'étude s'adresse aux personnes avec un diabète de type 1 de stade 2.",
+          "fact_ids": [
+            "f40"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude s'adresse aux personnes avec un diabète de type 1 de stade 2.",
+          "original": [
+            {
+              "fact_id": "f40",
+              "quote": "Patients diagnosed with Stage 2 T1D who have received at least 1 teplizumab infusion within 6 weeks prior to enrollment.",
+              "source_path": "protocolSection.eligibilityModule.studyPopulation"
+            }
+          ]
+        },
+        {
+          "text": "Il faut avoir reçu au moins 1 perfusion de téplizumab dans les 6 semaines avant l'entrée dans l'étude.",
+          "fact_ids": [
+            "f40"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il faut avoir reçu au moins 1 perfusion de téplizumab dans les 6 semaines avant l'entrée dans l'étude.",
+          "original": [
+            {
+              "fact_id": "f40",
+              "quote": "Patients diagnosed with Stage 2 T1D who have received at least 1 teplizumab infusion within 6 weeks prior to enrollment.",
+              "source_path": "protocolSection.eligibilityModule.studyPopulation"
+            }
+          ]
+        },
+        {
+          "text": "Une perfusion est un médicament donné lentement dans une veine.",
+          "fact_ids": [
+            "f40"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une perfusion est un médicament donné lentement dans une veine.",
+          "original": [
+            {
+              "fact_id": "f40",
+              "quote": "Patients diagnosed with Stage 2 T1D who have received at least 1 teplizumab infusion within 6 weeks prior to enrollment.",
+              "source_path": "protocolSection.eligibilityModule.studyPopulation"
+            }
+          ]
+        },
+        {
+          "text": "Enfants, adultes et personnes âgées peuvent être concernés, quel que soit leur sexe.",
+          "fact_ids": [
+            "f39"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Enfants, adultes et personnes âgées peuvent être concernés, quel que soit leur sexe.",
+          "original": [
+            {
+              "fact_id": "f39",
+              "quote": "ALL",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            }
+          ]
+        },
+        {
+          "text": "Avant toute activité de l'étude, un accord écrit ou électronique est demandé, y compris aux moins de 18 ans.",
+          "fact_ids": [
+            "f36"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Avant toute activité de l'étude, un accord écrit ou électronique est demandé, y compris aux moins de 18 ans.",
+          "original": [
+            {
+              "fact_id": "f36",
+              "quote": "Patient written or electronic informed consent or assent (for patients \\< 18 years old) according to local regulations or appropriate informed consent waivers prior to any study related activity.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ne peuvent pas participer les personnes déjà dans une autre étude qui teste un traitement, à la date de référence.",
+          "fact_ids": [
+            "f38"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ne peuvent pas participer les personnes déjà dans une autre étude qui teste un traitement, à la date de référence.",
+          "original": [
+            {
+              "fact_id": "f38",
+              "quote": "Participation in an interventional clinical study on the index date.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude concerne des patients avec un diabète de type 1 de stade 2 ayant reçu au moins 1 perfusion de téplizumab dans les 6 semaines précédant l'inclusion.",
+          "fact_ids": [
+            "f40"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude concerne des patients avec un diabète de type 1 de stade 2 ayant reçu au moins 1 perfusion de téplizumab dans les 6 semaines précédant l'inclusion.",
+          "original": [
+            {
+              "fact_id": "f40",
+              "quote": "Patients diagnosed with Stage 2 T1D who have received at least 1 teplizumab infusion within 6 weeks prior to enrollment.",
+              "source_path": "protocolSection.eligibilityModule.studyPopulation"
+            }
+          ]
+        },
+        {
+          "text": "Il faut avoir reçu au moins 1 jour de traitement par téplizumab dans le cadre des programmes d'accès gérés.",
+          "fact_ids": [
+            "f37"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il faut avoir reçu au moins 1 jour de traitement par téplizumab dans le cadre des programmes d'accès gérés.",
+          "original": [
+            {
+              "fact_id": "f37",
+              "quote": "Patient received ≥ 1 day of teplizumab treatment as part of MAPs.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les personnes de tout sexe peuvent être concernées, qu'il s'agisse d'enfants, d'adultes ou de personnes âgées.",
+          "fact_ids": [
+            "f39"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les personnes de tout sexe peuvent être concernées, qu'il s'agisse d'enfants, d'adultes ou de personnes âgées.",
+          "original": [
+            {
+              "fact_id": "f39",
+              "quote": "ALL",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            }
+          ]
+        },
+        {
+          "text": "Avant toute activité de l'étude, un consentement écrit ou électronique est demandé, ou un assentiment pour les moins de 18 ans, selon les règles locales ou avec une dispense appropriée.",
+          "fact_ids": [
+            "f36"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Avant toute activité de l'étude, un consentement écrit ou électronique est demandé, ou un assentiment pour les moins de 18 ans, selon les règles locales ou avec une dispense appropriée.",
+          "original": [
+            {
+              "fact_id": "f36",
+              "quote": "Patient written or electronic informed consent or assent (for patients \\< 18 years old) according to local regulations or appropriate informed consent waivers prior to any study related activity.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les personnes qui participent à une étude clinique testant un traitement à la date de référence ne peuvent pas être incluses.",
+          "fact_ids": [
+            "f38"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les personnes qui participent à une étude clinique testant un traitement à la date de référence ne peuvent pas être incluses.",
+          "original": [
+            {
+              "fact_id": "f38",
+              "quote": "Participation in an interventional clinical study on the index date.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "D'autres critères existent, le centre les vérifiera.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres critères existent, le centre les vérifiera.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f40",
+          "quote": "Patients diagnosed with Stage 2 T1D who have received at least 1 teplizumab infusion within 6 weeks prior to enrollment.",
+          "source_path": "protocolSection.eligibilityModule.studyPopulation"
+        },
+        {
+          "fact_id": "f39",
+          "quote": "ALL",
+          "source_path": "protocolSection.eligibilityModule.sex"
+        },
+        {
+          "fact_id": "f36",
+          "quote": "Patient written or electronic informed consent or assent (for patients \\< 18 years old) according to local regulations or appropriate informed consent waivers prior to any study related activity.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f38",
+          "quote": "Participation in an interventional clinical study on the index date.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f37",
+          "quote": "Patient received ≥ 1 day of teplizumab treatment as part of MAPs.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        }
+      ]
+    },
+    {
+      "heading": "À quoi ressemblera ma participation ?",
+      "simple": [
+        {
+          "text": "L'équipe recueille des informations déjà notées dans les dossiers médicaux.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'équipe recueille des informations déjà notées dans les dossiers médicaux.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "This study is a multi-country, multi-center retrospective observational cohort study based on secondary data collected via chart review",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Elle relève par exemple l'âge, la taille, le poids et l'IMC, c'est-à-dire le rapport entre le poids et la taille.",
+          "fact_ids": [
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle relève par exemple l'âge, la taille, le poids et l'IMC, c'est-à-dire le rapport entre le poids et la taille.",
+          "original": [
+            {
+              "fact_id": "f15",
+              "quote": "Age, sex at birth, height, weight, Body mass index (BMI), body surface area",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "L'étude note le diabète chez les proches et des résultats génétiques.",
+          "fact_ids": [
+            "f16",
+            "f17",
+            "f18"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude note le diabète chez les proches et des résultats génétiques.",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "First- and second-degree relatives with T1D",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].description"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "Genetic risk score",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].description"
+            },
+            {
+              "fact_id": "f18",
+              "quote": "Human Leukocyte Antigen (HLA)-haplotype",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[3].description"
+            }
+          ]
+        },
+        {
+          "text": "Des résultats de sucre dans le sang sont étudiés, comme l'HbA1c, qui reflète la moyenne du sucre dans le sang.",
+          "fact_ids": [
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Des résultats de sucre dans le sang sont étudiés, comme l'HbA1c, qui reflète la moyenne du sucre dans le sang.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "Assessment of blood glucose test results: Glycated hemoglobin (HbA1c)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+            }
+          ]
+        },
+        {
+          "text": "Ces mesures vont de 6 mois avant le début du téplizumab jusqu'à 30 mois après le traitement.",
+          "fact_ids": [
+            "f24"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ces mesures vont de 6 mois avant le début du téplizumab jusqu'à 30 mois après le traitement.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "At screening (6 months before teplizumab initiation), within 6 weeks prior to teplizumab initiation, during teplizumab infusion (2 weeks), following completion of teplizumab treatment (through study completion, up to 30 months)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Ensuite, l'équipe regarde qui utilise de l'insuline ou d'autres traitements pour baisser le sucre.",
+          "fact_ids": [
+            "f34",
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ensuite, l'équipe regarde qui utilise de l'insuline ou d'autres traitements pour baisser le sucre.",
+          "original": [
+            {
+              "fact_id": "f34",
+              "quote": "Proportion of participants using insulin during the study period",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[11].measure"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "Proportion of participants using other glucose lowering therapies during the study period",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[12].measure"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "La participation repose sur la relecture des dossiers médicaux, et l'étude n'administre aucun traitement.",
+          "fact_ids": [
+            "f6",
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La participation repose sur la relecture des dossiers médicaux, et l'étude n'administre aucun traitement.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "This study is a multi-country, multi-center retrospective observational cohort study based on secondary data collected via chart review",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f14",
+              "quote": "This study will not administer any treatment, only observe the treatment as prescribed in real-world clinical practice.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Au début du téplizumab (Jour 1), l'équipe relève l'âge, le sexe à la naissance, la taille, le poids, l'IMC et la surface corporelle.",
+          "fact_ids": [
+            "f15",
+            "f33"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Au début du téplizumab (Jour 1), l'équipe relève l'âge, le sexe à la naissance, la taille, le poids, l'IMC et la surface corporelle.",
+          "original": [
+            {
+              "fact_id": "f15",
+              "quote": "Age, sex at birth, height, weight, Body mass index (BMI), body surface area",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            },
+            {
+              "fact_id": "f33",
+              "quote": "At Day 1 (first dose of teplizumab) until end of follow-up, up to 24 months",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[10].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Elle note les antécédents familiaux de diabète et de maladies auto-immunes, ainsi qu'un score de risque génétique et l'haplotype HLA, un ensemble de gènes liés au risque de diabète.",
+          "fact_ids": [
+            "f16",
+            "f17",
+            "f18"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle note les antécédents familiaux de diabète et de maladies auto-immunes, ainsi qu'un score de risque génétique et l'haplotype HLA, un ensemble de gènes liés au risque de diabète.",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "First- and second-degree relatives with T1D",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].description"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "Genetic risk score",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].description"
+            },
+            {
+              "fact_id": "f18",
+              "quote": "Human Leukocyte Antigen (HLA)-haplotype",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[3].description"
+            }
+          ]
+        },
+        {
+          "text": "Les antécédents médicaux, comme la date de confirmation du stade 1 et celle de la dysglycémie, sont recueillis de 6 mois avant la première dose jusqu'à la date de relecture des dossiers, soit environ 3-4 ans.",
+          "fact_ids": [
+            "f19",
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les antécédents médicaux, comme la date de confirmation du stade 1 et celle de la dysglycémie, sont recueillis de 6 mois avant la première dose jusqu'à la date de relecture des dossiers, soit environ 3-4 ans.",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "Date of stage 1 confirmation, date of dysglycemia confirmation",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[4].description"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "From 6 months prior to the first dose of teplizumab (teplizumab initiation) (or the earliest date of all data contributing to Stage 2 T1D diagnosis, whichever is earlier) up to medical records abstraction date, approximately 3-4 years",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[4].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Plusieurs résultats d'analyses sont étudiés : HbA1c, glycémie à jeun, HGPO, glycémie aléatoire, glycémie après le repas, surveillance continue du glucose, peptide C et auto-anticorps (anti-GAD65, IAA, anti-IA-2, ICA, anti-ZnT8).",
+          "fact_ids": [
+            "f23",
+            "f25",
+            "f26",
+            "f27",
+            "f28",
+            "f29",
+            "f30",
+            "f31"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Plusieurs résultats d'analyses sont étudiés : HbA1c, glycémie à jeun, HGPO, glycémie aléatoire, glycémie après le repas, surveillance continue du glucose, peptide C et auto-anticorps (anti-GAD65, IAA, anti-IA-2, ICA, anti-ZnT8).",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "Assessment of blood glucose test results: Glycated hemoglobin (HbA1c)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+            },
+            {
+              "fact_id": "f25",
+              "quote": "Assessment of blood glucose test results: Fasting Plasma Glucose (FPG)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].measure"
+            },
+            {
+              "fact_id": "f26",
+              "quote": "Assessment of blood glucose test results: Oral Glucose Tolerance Test (OGTT)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].measure"
+            },
+            {
+              "fact_id": "f27",
+              "quote": "Assessment of blood glucose test results: Random Plasma Glucose (PG)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].measure"
+            },
+            {
+              "fact_id": "f28",
+              "quote": "Assessment of blood glucose test results: Post-prandial Glucose (PPG)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].measure"
+            },
+            {
+              "fact_id": "f29",
+              "quote": "Assessment of blood glucose test results: Continuous glucose monitoring (CGM)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[7].measure"
+            },
+            {
+              "fact_id": "f30",
+              "quote": "Assessment of C-peptide test results",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[8].measure"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "Anti-GAD65, IAA, Anti-IA-2, ICA, Anti-ZnT8",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[9].description"
+            }
+          ]
+        },
+        {
+          "text": "Les mesures de sucre sont relevées au dépistage (6 mois avant), dans les 6 semaines avant le téplizumab, pendant la perfusion (2 semaines), puis après le traitement jusqu'à 30 mois.",
+          "fact_ids": [
+            "f24"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les mesures de sucre sont relevées au dépistage (6 mois avant), dans les 6 semaines avant le téplizumab, pendant la perfusion (2 semaines), puis après le traitement jusqu'à 30 mois.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "At screening (6 months before teplizumab initiation), within 6 weeks prior to teplizumab initiation, during teplizumab infusion (2 weeks), following completion of teplizumab treatment (through study completion, up to 30 months)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "L'équipe mesure aussi le délai entre la confirmation du stade 1 et celle du stade 2, uniquement chez les participants ayant une date de stade 1, puis le délai jusqu'au début du téplizumab.",
+          "fact_ids": [
+            "f21",
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'équipe mesure aussi le délai entre la confirmation du stade 1 et celle du stade 2, uniquement chez les participants ayant une date de stade 1, puis le délai jusqu'au début du téplizumab.",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "Only participants with a date of Stage 1 T1D confirmation will be included in this analysis.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "Time from Stage 2 T1D confirmation to teplizumab initiation",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+            }
+          ]
+        },
+        {
+          "text": "Du Jour 1 jusqu'à 24 mois, elle décrit la proportion de participants qui terminent le traitement, ainsi que l'usage d'insuline ou d'autres traitements hypoglycémiants.",
+          "fact_ids": [
+            "f32",
+            "f33",
+            "f34",
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Du Jour 1 jusqu'à 24 mois, elle décrit la proportion de participants qui terminent le traitement, ainsi que l'usage d'insuline ou d'autres traitements hypoglycémiants.",
+          "original": [
+            {
+              "fact_id": "f32",
+              "quote": "Proportion of participants who complete teplizumab treatment course",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[10].measure"
+            },
+            {
+              "fact_id": "f33",
+              "quote": "At Day 1 (first dose of teplizumab) until end of follow-up, up to 24 months",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[10].timeFrame"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "Proportion of participants using insulin during the study period",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[11].measure"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "Proportion of participants using other glucose lowering therapies during the study period",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[12].measure"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f6",
+          "quote": "This study is a multi-country, multi-center retrospective observational cohort study based on secondary data collected via chart review",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "Age, sex at birth, height, weight, Body mass index (BMI), body surface area",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "First- and second-degree relatives with T1D",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].description"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "Genetic risk score",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].description"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "Human Leukocyte Antigen (HLA)-haplotype",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[3].description"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "Assessment of blood glucose test results: Glycated hemoglobin (HbA1c)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "At screening (6 months before teplizumab initiation), within 6 weeks prior to teplizumab initiation, during teplizumab infusion (2 weeks), following completion of teplizumab treatment (through study completion, up to 30 months)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].timeFrame"
+        },
+        {
+          "fact_id": "f34",
+          "quote": "Proportion of participants using insulin during the study period",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[11].measure"
+        },
+        {
+          "fact_id": "f35",
+          "quote": "Proportion of participants using other glucose lowering therapies during the study period",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[12].measure"
+        },
+        {
+          "fact_id": "f14",
+          "quote": "This study will not administer any treatment, only observe the treatment as prescribed in real-world clinical practice.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f33",
+          "quote": "At Day 1 (first dose of teplizumab) until end of follow-up, up to 24 months",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[10].timeFrame"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "Date of stage 1 confirmation, date of dysglycemia confirmation",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[4].description"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "From 6 months prior to the first dose of teplizumab (teplizumab initiation) (or the earliest date of all data contributing to Stage 2 T1D diagnosis, whichever is earlier) up to medical records abstraction date, approximately 3-4 years",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[4].timeFrame"
+        },
+        {
+          "fact_id": "f25",
+          "quote": "Assessment of blood glucose test results: Fasting Plasma Glucose (FPG)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].measure"
+        },
+        {
+          "fact_id": "f26",
+          "quote": "Assessment of blood glucose test results: Oral Glucose Tolerance Test (OGTT)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].measure"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "Assessment of blood glucose test results: Random Plasma Glucose (PG)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].measure"
+        },
+        {
+          "fact_id": "f28",
+          "quote": "Assessment of blood glucose test results: Post-prandial Glucose (PPG)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].measure"
+        },
+        {
+          "fact_id": "f29",
+          "quote": "Assessment of blood glucose test results: Continuous glucose monitoring (CGM)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[7].measure"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "Assessment of C-peptide test results",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[8].measure"
+        },
+        {
+          "fact_id": "f31",
+          "quote": "Anti-GAD65, IAA, Anti-IA-2, ICA, Anti-ZnT8",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[9].description"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "Only participants with a date of Stage 1 T1D confirmation will be included in this analysis.",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "Time from Stage 2 T1D confirmation to teplizumab initiation",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+        },
+        {
+          "fact_id": "f32",
+          "quote": "Proportion of participants who complete teplizumab treatment course",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[10].measure"
+        }
+      ]
+    },
+    {
+      "heading": "Pourquoi participer ?",
+      "simple": [
+        {
+          "text": "Les informations recueillies servent à mieux connaître l'usage actuel du téplizumab par les médecins.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les informations recueillies servent à mieux connaître l'usage actuel du téplizumab par les médecins.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "This study design was chosen in order to gain rapid insight into the current use of teplizumab in clinical practice and the characteristics of patients who received the treatment.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "L'étude décrit le temps avant que le diabète de type 1 progresse chez les personnes traitées.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude décrit le temps avant que le diabète de type 1 progresse chez les personnes traitées.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "with the aim of describing patient characteristics (including relevant comorbidities), monitoring and treatment practices related to Type 1 diabetes mellitus (T1D) progression, and time to T1D progression in participants who received teplizumab as part of Managed Access Programs (MAPs)",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Aucun médicament n'est donné par l'étude, qui observe seulement le traitement prescrit.",
+          "fact_ids": [
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun médicament n'est donné par l'étude, qui observe seulement le traitement prescrit.",
+          "original": [
+            {
+              "fact_id": "f14",
+              "quote": "This study will not administer any treatment, only observe the treatment as prescribed in real-world clinical practice.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude cherche à obtenir rapidement des informations sur l'utilisation actuelle du téplizumab en pratique clinique et sur les patients qui l'ont reçu.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude cherche à obtenir rapidement des informations sur l'utilisation actuelle du téplizumab en pratique clinique et sur les patients qui l'ont reçu.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "This study design was chosen in order to gain rapid insight into the current use of teplizumab in clinical practice and the characteristics of patients who received the treatment.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Elle vise à décrire les pratiques de suivi et de traitement liées à la progression du diabète de type 1, ainsi que le délai avant cette progression.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle vise à décrire les pratiques de suivi et de traitement liées à la progression du diabète de type 1, ainsi que le délai avant cette progression.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "with the aim of describing patient characteristics (including relevant comorbidities), monitoring and treatment practices related to Type 1 diabetes mellitus (T1D) progression, and time to T1D progression in participants who received teplizumab as part of Managed Access Programs (MAPs)",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Elle n'administre aucun traitement et se limite à observer le téplizumab prescrit en pratique réelle.",
+          "fact_ids": [
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle n'administre aucun traitement et se limite à observer le téplizumab prescrit en pratique réelle.",
+          "original": [
+            {
+              "fact_id": "f14",
+              "quote": "This study will not administer any treatment, only observe the treatment as prescribed in real-world clinical practice.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f8",
+          "quote": "This study design was chosen in order to gain rapid insight into the current use of teplizumab in clinical practice and the characteristics of patients who received the treatment.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f7",
+          "quote": "with the aim of describing patient characteristics (including relevant comorbidities), monitoring and treatment practices related to Type 1 diabetes mellitus (T1D) progression, and time to T1D progression in participants who received teplizumab as part of Managed Access Programs (MAPs)",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f14",
+          "quote": "This study will not administer any treatment, only observe the treatment as prescribed in real-world clinical practice.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        }
+      ]
+    },
+    {
+      "heading": "Que demander à votre médecin ?",
+      "simple": [
+        {
+          "text": "Le téplizumab que j'ai reçu dans un programme d'accès géré correspond-il aux conditions de l'étude ?",
+          "fact_ids": [
+            "f37",
+            "f40"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le téplizumab que j'ai reçu dans un programme d'accès géré correspond-il aux conditions de l'étude ?",
+          "original": [
+            {
+              "fact_id": "f37",
+              "quote": "Patient received ≥ 1 day of teplizumab treatment as part of MAPs.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f40",
+              "quote": "Patients diagnosed with Stage 2 T1D who have received at least 1 teplizumab infusion within 6 weeks prior to enrollment.",
+              "source_path": "protocolSection.eligibilityModule.studyPopulation"
+            }
+          ]
+        },
+        {
+          "text": "Quelles informations de mon dossier, comme mes résultats de sucre ou de gènes, seraient utilisées ?",
+          "fact_ids": [
+            "f6",
+            "f17",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quelles informations de mon dossier, comme mes résultats de sucre ou de gènes, seraient utilisées ?",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "This study is a multi-country, multi-center retrospective observational cohort study based on secondary data collected via chart review",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "Genetic risk score",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].description"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "Assessment of blood glucose test results: Glycated hemoglobin (HbA1c)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+            }
+          ]
+        },
+        {
+          "text": "Faut-il venir au centre, ou l'étude utilise-t-elle seulement mon dossier médical ?",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Faut-il venir au centre, ou l'étude utilise-t-elle seulement mon dossier médical ?",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "This study is a multi-country, multi-center retrospective observational cohort study based on secondary data collected via chart review",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Ma perfusion de téplizumab, reçue dans un programme d'accès géré, a-t-elle eu lieu dans la période demandée par l'étude ?",
+          "fact_ids": [
+            "f37",
+            "f40"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ma perfusion de téplizumab, reçue dans un programme d'accès géré, a-t-elle eu lieu dans la période demandée par l'étude ?",
+          "original": [
+            {
+              "fact_id": "f37",
+              "quote": "Patient received ≥ 1 day of teplizumab treatment as part of MAPs.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f40",
+              "quote": "Patients diagnosed with Stage 2 T1D who have received at least 1 teplizumab infusion within 6 weeks prior to enrollment.",
+              "source_path": "protocolSection.eligibilityModule.studyPopulation"
+            }
+          ]
+        },
+        {
+          "text": "Les dates de confirmation du stade 1 et de la dysglycémie figurent-elles dans mon dossier ?",
+          "fact_ids": [
+            "f19",
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les dates de confirmation du stade 1 et de la dysglycémie figurent-elles dans mon dossier ?",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "Date of stage 1 confirmation, date of dysglycemia confirmation",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[4].description"
+            },
+            {
+              "fact_id": "f21",
+              "quote": "Only participants with a date of Stage 1 T1D confirmation will be included in this analysis.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Ma participation à une autre étude clinique testant un traitement serait-elle un obstacle ?",
+          "fact_ids": [
+            "f38"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ma participation à une autre étude clinique testant un traitement serait-elle un obstacle ?",
+          "original": [
+            {
+              "fact_id": "f38",
+              "quote": "Participation in an interventional clinical study on the index date.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Quelles parties de mon dossier seraient relues, et sur quelle période ?",
+          "fact_ids": [
+            "f6",
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quelles parties de mon dossier seraient relues, et sur quelle période ?",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "This study is a multi-country, multi-center retrospective observational cohort study based on secondary data collected via chart review",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "From 6 months prior to the first dose of teplizumab (teplizumab initiation) (or the earliest date of all data contributing to Stage 2 T1D diagnosis, whichever is earlier) up to medical records abstraction date, approximately 3-4 years",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[4].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Comment donner mon accord, par écrit ou par voie électronique ?",
+          "fact_ids": [
+            "f36"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment donner mon accord, par écrit ou par voie électronique ?",
+          "original": [
+            {
+              "fact_id": "f36",
+              "quote": "Patient written or electronic informed consent or assent (for patients \\< 18 years old) according to local regulations or appropriate informed consent waivers prior to any study related activity.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        },
+        {
+          "text": "Qui contacter en cas de problème pendant l'étude ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Qui contacter en cas de problème pendant l'étude ?",
+          "original": []
+        },
+        {
+          "text": "Discutez de toute décision avec votre médecin.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Discutez de toute décision avec votre médecin.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f37",
+          "quote": "Patient received ≥ 1 day of teplizumab treatment as part of MAPs.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f40",
+          "quote": "Patients diagnosed with Stage 2 T1D who have received at least 1 teplizumab infusion within 6 weeks prior to enrollment.",
+          "source_path": "protocolSection.eligibilityModule.studyPopulation"
+        },
+        {
+          "fact_id": "f6",
+          "quote": "This study is a multi-country, multi-center retrospective observational cohort study based on secondary data collected via chart review",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "Genetic risk score",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].description"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "Assessment of blood glucose test results: Glycated hemoglobin (HbA1c)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "Date of stage 1 confirmation, date of dysglycemia confirmation",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[4].description"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "Only participants with a date of Stage 1 T1D confirmation will be included in this analysis.",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f38",
+          "quote": "Participation in an interventional clinical study on the index date.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "From 6 months prior to the first dose of teplizumab (teplizumab initiation) (or the earliest date of all data contributing to Stage 2 T1D diagnosis, whichever is earlier) up to medical records abstraction date, approximately 3-4 years",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[4].timeFrame"
+        },
+        {
+          "fact_id": "f36",
+          "quote": "Patient written or electronic informed consent or assent (for patients \\< 18 years old) according to local regulations or appropriate informed consent waivers prior to any study related activity.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        }
+      ]
+    },
+    {
+      "heading": "Où ?",
+      "simple": [
+        {
+          "text": "L'étude recrute actuellement des participants.",
+          "fact_ids": [
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude recrute actuellement des participants.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            }
+          ]
+        },
+        {
+          "text": "Environ 60 participants sont prévus au total, dans environ 15 centres d'au moins 5 pays.",
+          "fact_ids": [
+            "f41"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Environ 60 participants sont prévus au total, dans environ 15 centres d'au moins 5 pays.",
+          "original": [
+            {
+              "fact_id": "f41",
+              "quote": "Approximately 60 participants, in approximately 15 sites across at least 5 countries will be enrolled.",
+              "source_path": "protocolSection.eligibilityModule.studyPopulation"
+            }
+          ]
+        },
+        {
+          "text": "En France, des centres se trouvent à Bron et à Paris.",
+          "fact_ids": [
+            "f44",
+            "f45"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "En France, des centres se trouvent à Bron et à Paris.",
+          "original": [
+            {
+              "fact_id": "f44",
+              "quote": "Bron",
+              "source_path": "protocolSection.contactsLocationsModule.locations[1].city"
+            },
+            {
+              "fact_id": "f45",
+              "quote": "Paris",
+              "source_path": "protocolSection.contactsLocationsModule.locations[2].city"
+            }
+          ]
+        },
+        {
+          "text": "D'autres centres sont situés en Allemagne, en Italie, en Espagne et au Royaume-Uni.",
+          "fact_ids": [
+            "f46",
+            "f47",
+            "f48",
+            "f49",
+            "f50",
+            "f51",
+            "f52",
+            "f53",
+            "f54",
+            "f55",
+            "f56"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres centres sont situés en Allemagne, en Italie, en Espagne et au Royaume-Uni.",
+          "original": [
+            {
+              "fact_id": "f46",
+              "quote": "Augsburg",
+              "source_path": "protocolSection.contactsLocationsModule.locations[4].city"
+            },
+            {
+              "fact_id": "f47",
+              "quote": "Munich",
+              "source_path": "protocolSection.contactsLocationsModule.locations[7].city"
+            },
+            {
+              "fact_id": "f48",
+              "quote": "Frankfurt",
+              "source_path": "protocolSection.contactsLocationsModule.locations[5].city"
+            },
+            {
+              "fact_id": "f49",
+              "quote": "Hanover",
+              "source_path": "protocolSection.contactsLocationsModule.locations[6].city"
+            },
+            {
+              "fact_id": "f50",
+              "quote": "Ancona",
+              "source_path": "protocolSection.contactsLocationsModule.locations[8].city"
+            },
+            {
+              "fact_id": "f51",
+              "quote": "Palermo",
+              "source_path": "protocolSection.contactsLocationsModule.locations[9].city"
+            },
+            {
+              "fact_id": "f52",
+              "quote": "Verona",
+              "source_path": "protocolSection.contactsLocationsModule.locations[10].city"
+            },
+            {
+              "fact_id": "f53",
+              "quote": "Madrid",
+              "source_path": "protocolSection.contactsLocationsModule.locations[11].city"
+            },
+            {
+              "fact_id": "f54",
+              "quote": "Zaragoza",
+              "source_path": "protocolSection.contactsLocationsModule.locations[13].city"
+            },
+            {
+              "fact_id": "f55",
+              "quote": "Birmingham",
+              "source_path": "protocolSection.contactsLocationsModule.locations[14].city"
+            },
+            {
+              "fact_id": "f56",
+              "quote": "London",
+              "source_path": "protocolSection.contactsLocationsModule.locations[15].city"
+            }
+          ]
+        },
+        {
+          "text": "Le centre de Leuven, en Belgique, a terminé sa participation.",
+          "fact_ids": [
+            "f43"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le centre de Leuven, en Belgique, a terminé sa participation.",
+          "original": [
+            {
+              "fact_id": "f43",
+              "quote": "Leuven",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+            }
+          ]
+        },
+        {
+          "text": "L'étude a commencé le 16 mars 2026 et devrait se terminer vers le 30 novembre 2026.",
+          "fact_ids": [
+            "f3",
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude a commencé le 16 mars 2026 et devrait se terminer vers le 30 novembre 2026.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "2026-03-16",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            },
+            {
+              "fact_id": "f5",
+              "quote": "2026-11-30",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude est en cours de recrutement, avec environ 60 participants prévus dans environ 15 centres d'au moins 5 pays.",
+          "fact_ids": [
+            "f2",
+            "f41"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude est en cours de recrutement, avec environ 60 participants prévus dans environ 15 centres d'au moins 5 pays.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            },
+            {
+              "fact_id": "f41",
+              "quote": "Approximately 60 participants, in approximately 15 sites across at least 5 countries will be enrolled.",
+              "source_path": "protocolSection.eligibilityModule.studyPopulation"
+            }
+          ]
+        },
+        {
+          "text": "En France, des centres se trouvent à Bron et à Paris.",
+          "fact_ids": [
+            "f44",
+            "f45"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "En France, des centres se trouvent à Bron et à Paris.",
+          "original": [
+            {
+              "fact_id": "f44",
+              "quote": "Bron",
+              "source_path": "protocolSection.contactsLocationsModule.locations[1].city"
+            },
+            {
+              "fact_id": "f45",
+              "quote": "Paris",
+              "source_path": "protocolSection.contactsLocationsModule.locations[2].city"
+            }
+          ]
+        },
+        {
+          "text": "En Allemagne, des centres se trouvent à Augsburg et Munich, qui recrutent, ainsi qu'à Frankfurt et Hanover.",
+          "fact_ids": [
+            "f46",
+            "f47",
+            "f48",
+            "f49"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "En Allemagne, des centres se trouvent à Augsburg et Munich, qui recrutent, ainsi qu'à Frankfurt et Hanover.",
+          "original": [
+            {
+              "fact_id": "f46",
+              "quote": "Augsburg",
+              "source_path": "protocolSection.contactsLocationsModule.locations[4].city"
+            },
+            {
+              "fact_id": "f47",
+              "quote": "Munich",
+              "source_path": "protocolSection.contactsLocationsModule.locations[7].city"
+            },
+            {
+              "fact_id": "f48",
+              "quote": "Frankfurt",
+              "source_path": "protocolSection.contactsLocationsModule.locations[5].city"
+            },
+            {
+              "fact_id": "f49",
+              "quote": "Hanover",
+              "source_path": "protocolSection.contactsLocationsModule.locations[6].city"
+            }
+          ]
+        },
+        {
+          "text": "En Italie, les centres sont à Ancona, Palermo et Verona ; en Espagne, à Madrid et Zaragoza ; au Royaume-Uni, à Birmingham et London.",
+          "fact_ids": [
+            "f50",
+            "f51",
+            "f52",
+            "f53",
+            "f54",
+            "f55",
+            "f56"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "En Italie, les centres sont à Ancona, Palermo et Verona ; en Espagne, à Madrid et Zaragoza ; au Royaume-Uni, à Birmingham et London.",
+          "original": [
+            {
+              "fact_id": "f50",
+              "quote": "Ancona",
+              "source_path": "protocolSection.contactsLocationsModule.locations[8].city"
+            },
+            {
+              "fact_id": "f51",
+              "quote": "Palermo",
+              "source_path": "protocolSection.contactsLocationsModule.locations[9].city"
+            },
+            {
+              "fact_id": "f52",
+              "quote": "Verona",
+              "source_path": "protocolSection.contactsLocationsModule.locations[10].city"
+            },
+            {
+              "fact_id": "f53",
+              "quote": "Madrid",
+              "source_path": "protocolSection.contactsLocationsModule.locations[11].city"
+            },
+            {
+              "fact_id": "f54",
+              "quote": "Zaragoza",
+              "source_path": "protocolSection.contactsLocationsModule.locations[13].city"
+            },
+            {
+              "fact_id": "f55",
+              "quote": "Birmingham",
+              "source_path": "protocolSection.contactsLocationsModule.locations[14].city"
+            },
+            {
+              "fact_id": "f56",
+              "quote": "London",
+              "source_path": "protocolSection.contactsLocationsModule.locations[15].city"
+            }
+          ]
+        },
+        {
+          "text": "Le centre de Leuven, en Belgique, a terminé sa participation.",
+          "fact_ids": [
+            "f43"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le centre de Leuven, en Belgique, a terminé sa participation.",
+          "original": [
+            {
+              "fact_id": "f43",
+              "quote": "Leuven",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+            }
+          ]
+        },
+        {
+          "text": "L'étude a débuté le 16 mars 2026, et la fin de la collecte principale comme celle de l'étude sont estimées au 30 novembre 2026.",
+          "fact_ids": [
+            "f3",
+            "f4",
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude a débuté le 16 mars 2026, et la fin de la collecte principale comme celle de l'étude sont estimées au 30 novembre 2026.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "2026-03-16",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            },
+            {
+              "fact_id": "f4",
+              "quote": "2026-11-30",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f5",
+              "quote": "2026-11-30",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f2",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.statusModule.overallStatus"
+        },
+        {
+          "fact_id": "f41",
+          "quote": "Approximately 60 participants, in approximately 15 sites across at least 5 countries will be enrolled.",
+          "source_path": "protocolSection.eligibilityModule.studyPopulation"
+        },
+        {
+          "fact_id": "f44",
+          "quote": "Bron",
+          "source_path": "protocolSection.contactsLocationsModule.locations[1].city"
+        },
+        {
+          "fact_id": "f45",
+          "quote": "Paris",
+          "source_path": "protocolSection.contactsLocationsModule.locations[2].city"
+        },
+        {
+          "fact_id": "f46",
+          "quote": "Augsburg",
+          "source_path": "protocolSection.contactsLocationsModule.locations[4].city"
+        },
+        {
+          "fact_id": "f47",
+          "quote": "Munich",
+          "source_path": "protocolSection.contactsLocationsModule.locations[7].city"
+        },
+        {
+          "fact_id": "f48",
+          "quote": "Frankfurt",
+          "source_path": "protocolSection.contactsLocationsModule.locations[5].city"
+        },
+        {
+          "fact_id": "f49",
+          "quote": "Hanover",
+          "source_path": "protocolSection.contactsLocationsModule.locations[6].city"
+        },
+        {
+          "fact_id": "f50",
+          "quote": "Ancona",
+          "source_path": "protocolSection.contactsLocationsModule.locations[8].city"
+        },
+        {
+          "fact_id": "f51",
+          "quote": "Palermo",
+          "source_path": "protocolSection.contactsLocationsModule.locations[9].city"
+        },
+        {
+          "fact_id": "f52",
+          "quote": "Verona",
+          "source_path": "protocolSection.contactsLocationsModule.locations[10].city"
+        },
+        {
+          "fact_id": "f53",
+          "quote": "Madrid",
+          "source_path": "protocolSection.contactsLocationsModule.locations[11].city"
+        },
+        {
+          "fact_id": "f54",
+          "quote": "Zaragoza",
+          "source_path": "protocolSection.contactsLocationsModule.locations[13].city"
+        },
+        {
+          "fact_id": "f55",
+          "quote": "Birmingham",
+          "source_path": "protocolSection.contactsLocationsModule.locations[14].city"
+        },
+        {
+          "fact_id": "f56",
+          "quote": "London",
+          "source_path": "protocolSection.contactsLocationsModule.locations[15].city"
+        },
+        {
+          "fact_id": "f43",
+          "quote": "Leuven",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+        },
+        {
+          "fact_id": "f3",
+          "quote": "2026-03-16",
+          "source_path": "protocolSection.statusModule.startDateStruct.date"
+        },
+        {
+          "fact_id": "f5",
+          "quote": "2026-11-30",
+          "source_path": "protocolSection.statusModule.completionDateStruct.date"
+        },
+        {
+          "fact_id": "f4",
+          "quote": "2026-11-30",
+          "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+        }
+      ]
+    }
+  ],
+  "flagged_sentences": 0,
+  "scope": "Contrôle automatique des citations, références, nombres et conseils génériques. Il ne prouve pas l'exactitude du sens médical ni l'exhaustivité du résumé.",
+  "registry_id": "NCT07457580",
+  "registry_url": "https://clinicaltrials.gov/study/NCT07457580",
+  "official_title": "Real-World Study of Patients With Type 1 Diabetes Treated With Teplizumab as Part of Managed Access Programs (MAPs)",
+  "content_hash": "sha256:88a404b7a9dd8df434cf93043830d2538a91f570bdcd4324efebe28f05fd68e8",
+  "version": "explanation-v3",
+  "label": "Résumé généré par IA — voir l'original",
+  "safety_notice": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude. Discutez de toute décision avec votre médecin.",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "design",
+      "statement": "Étude observationnelle rétrospective en vie réelle chez des patients avec DT1 de stade 2 traités par téplizumab dans le cadre de programmes d'accès gérés (MAPs).",
+      "value": null,
+      "quote": "A Real-World Retrospective Observational Study Characterizing Patients With Stage 2 Type 1 Diabetes Treated With Teplizumab as Part of Managed Access Programs (MAPs)",
+      "source_path": "protocolSection.identificationModule.officialTitle"
+    },
+    {
+      "id": "f2",
+      "category": "recruitment_status",
+      "statement": "Statut global : en recrutement.",
+      "value": "RECRUITING",
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.statusModule.overallStatus"
+    },
+    {
+      "id": "f3",
+      "category": "dates",
+      "statement": "Date de début réelle : 2026-03-16.",
+      "value": "2026-03-16",
+      "quote": "2026-03-16",
+      "source_path": "protocolSection.statusModule.startDateStruct.date"
+    },
+    {
+      "id": "f4",
+      "category": "dates",
+      "statement": "Date d'achèvement primaire estimée : 2026-11-30.",
+      "value": "2026-11-30",
+      "quote": "2026-11-30",
+      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+    },
+    {
+      "id": "f5",
+      "category": "dates",
+      "statement": "Date d'achèvement de l'étude estimée : 2026-11-30.",
+      "value": "2026-11-30",
+      "quote": "2026-11-30",
+      "source_path": "protocolSection.statusModule.completionDateStruct.date"
+    },
+    {
+      "id": "f6",
+      "category": "design",
+      "statement": "Étude de cohorte observationnelle rétrospective multinationale et multicentrique fondée sur des données secondaires issues de revue de dossiers.",
+      "value": null,
+      "quote": "This study is a multi-country, multi-center retrospective observational cohort study based on secondary data collected via chart review",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f7",
+      "category": "purpose",
+      "statement": "Objectif : décrire les caractéristiques des patients, les pratiques de suivi et de traitement liées à la progression du DT1, et le délai de progression du DT1 chez les participants ayant reçu du téplizumab via les MAPs.",
+      "value": null,
+      "quote": "with the aim of describing patient characteristics (including relevant comorbidities), monitoring and treatment practices related to Type 1 diabetes mellitus (T1D) progression, and time to T1D progression in participants who received teplizumab as part of Managed Access Programs (MAPs)",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f8",
+      "category": "purpose",
+      "statement": "Ce design a été choisi pour obtenir rapidement des informations sur l'utilisation actuelle du téplizumab en pratique clinique.",
+      "value": null,
+      "quote": "This study design was chosen in order to gain rapid insight into the current use of teplizumab in clinical practice and the characteristics of patients who received the treatment.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f9",
+      "category": "condition",
+      "statement": "Pathologie étudiée : diabète de type 1.",
+      "value": null,
+      "quote": "Type 1 Diabetes",
+      "source_path": "protocolSection.conditionsModule.conditions[0]"
+    },
+    {
+      "id": "f10",
+      "category": "design",
+      "statement": "Type d'étude : observationnelle.",
+      "value": "OBSERVATIONAL",
+      "quote": "OBSERVATIONAL",
+      "source_path": "protocolSection.designModule.studyType"
+    },
+    {
+      "id": "f11",
+      "category": "design",
+      "statement": "Modèle observationnel : cohorte.",
+      "value": "COHORT",
+      "quote": "COHORT",
+      "source_path": "protocolSection.designModule.designInfo.observationalModel"
+    },
+    {
+      "id": "f12",
+      "category": "design",
+      "statement": "Perspective temporelle : rétrospective.",
+      "value": "RETROSPECTIVE",
+      "quote": "RETROSPECTIVE",
+      "source_path": "protocolSection.designModule.designInfo.timePerspective"
+    },
+    {
+      "id": "f13",
+      "category": "arms",
+      "statement": "Groupe unique : patients avec DT1 de stade 2 ayant reçu du téplizumab.",
+      "value": null,
+      "quote": "Patients with Stage 2 Type 1 Diabetes (T1D) who received Teplizumab",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+    },
+    {
+      "id": "f14",
+      "category": "intervention",
+      "statement": "L'étude n'administre aucun traitement ; elle observe le téplizumab prescrit en pratique clinique réelle.",
+      "value": null,
+      "quote": "This study will not administer any treatment, only observe the treatment as prescribed in real-world clinical practice.",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+    },
+    {
+      "id": "f15",
+      "category": "primary_outcome",
+      "statement": "Critère principal : données démographiques (âge, sexe à la naissance, taille, poids, IMC, surface corporelle) à l'initiation du téplizumab (Jour 1).",
+      "value": null,
+      "quote": "Age, sex at birth, height, weight, Body mass index (BMI), body surface area",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+    },
+    {
+      "id": "f16",
+      "category": "primary_outcome",
+      "statement": "Critère principal : antécédents familiaux de DT1 et de maladies auto-immunes (parents au 1er et 2e degré avec DT1).",
+      "value": null,
+      "quote": "First- and second-degree relatives with T1D",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].description"
+    },
+    {
+      "id": "f17",
+      "category": "primary_outcome",
+      "statement": "Critère principal : présence de gènes de susceptibilité au DT1 – score de risque génétique.",
+      "value": null,
+      "quote": "Genetic risk score",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].description"
+    },
+    {
+      "id": "f18",
+      "category": "primary_outcome",
+      "statement": "Critère principal : présence de gènes de susceptibilité au DT1 – haplotype HLA.",
+      "value": null,
+      "quote": "Human Leukocyte Antigen (HLA)-haplotype",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[3].description"
+    },
+    {
+      "id": "f19",
+      "category": "primary_outcome",
+      "statement": "Critère principal : antécédents médicaux (date de confirmation du stade 1, date de confirmation de la dysglycémie).",
+      "value": null,
+      "quote": "Date of stage 1 confirmation, date of dysglycemia confirmation",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[4].description"
+    },
+    {
+      "id": "f20",
+      "category": "timeframe",
+      "statement": "Période des antécédents médicaux : de 6 mois avant la première dose jusqu'à la date d'extraction des dossiers, environ 3-4 ans.",
+      "value": null,
+      "quote": "From 6 months prior to the first dose of teplizumab (teplizumab initiation) (or the earliest date of all data contributing to Stage 2 T1D diagnosis, whichever is earlier) up to medical records abstraction date, approximately 3-4 years",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[4].timeFrame"
+    },
+    {
+      "id": "f21",
+      "category": "secondary_outcome",
+      "statement": "Critère secondaire : délai entre confirmation du stade 1 et du stade 2 ; seuls les participants avec une date de confirmation du stade 1 seront inclus dans cette analyse.",
+      "value": null,
+      "quote": "Only participants with a date of Stage 1 T1D confirmation will be included in this analysis.",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+    },
+    {
+      "id": "f22",
+      "category": "secondary_outcome",
+      "statement": "Critère secondaire : délai entre confirmation du stade 2 et initiation du téplizumab.",
+      "value": null,
+      "quote": "Time from Stage 2 T1D confirmation to teplizumab initiation",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+    },
+    {
+      "id": "f23",
+      "category": "secondary_outcome",
+      "statement": "Critère secondaire : HbA1c.",
+      "value": null,
+      "quote": "Assessment of blood glucose test results: Glycated hemoglobin (HbA1c)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+    },
+    {
+      "id": "f24",
+      "category": "timeframe",
+      "statement": "Calendrier des mesures glycémiques : dépistage (6 mois avant), dans les 6 semaines avant, pendant la perfusion (2 semaines), après traitement jusqu'à 30 mois.",
+      "value": "30 months",
+      "quote": "At screening (6 months before teplizumab initiation), within 6 weeks prior to teplizumab initiation, during teplizumab infusion (2 weeks), following completion of teplizumab treatment (through study completion, up to 30 months)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].timeFrame"
+    },
+    {
+      "id": "f25",
+      "category": "secondary_outcome",
+      "statement": "Critère secondaire : glycémie à jeun (FPG).",
+      "value": null,
+      "quote": "Assessment of blood glucose test results: Fasting Plasma Glucose (FPG)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].measure"
+    },
+    {
+      "id": "f26",
+      "category": "secondary_outcome",
+      "statement": "Critère secondaire : HGPO (OGTT).",
+      "value": null,
+      "quote": "Assessment of blood glucose test results: Oral Glucose Tolerance Test (OGTT)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].measure"
+    },
+    {
+      "id": "f27",
+      "category": "secondary_outcome",
+      "statement": "Critère secondaire : glycémie aléatoire.",
+      "value": null,
+      "quote": "Assessment of blood glucose test results: Random Plasma Glucose (PG)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].measure"
+    },
+    {
+      "id": "f28",
+      "category": "secondary_outcome",
+      "statement": "Critère secondaire : glycémie postprandiale.",
+      "value": null,
+      "quote": "Assessment of blood glucose test results: Post-prandial Glucose (PPG)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].measure"
+    },
+    {
+      "id": "f29",
+      "category": "secondary_outcome",
+      "statement": "Critère secondaire : surveillance continue du glucose (CGM).",
+      "value": null,
+      "quote": "Assessment of blood glucose test results: Continuous glucose monitoring (CGM)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[7].measure"
+    },
+    {
+      "id": "f30",
+      "category": "secondary_outcome",
+      "statement": "Critère secondaire : peptide C.",
+      "value": null,
+      "quote": "Assessment of C-peptide test results",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[8].measure"
+    },
+    {
+      "id": "f31",
+      "category": "secondary_outcome",
+      "statement": "Critère secondaire : auto-anticorps (anti-GAD65, IAA, anti-IA-2, ICA, anti-ZnT8).",
+      "value": null,
+      "quote": "Anti-GAD65, IAA, Anti-IA-2, ICA, Anti-ZnT8",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[9].description"
+    },
+    {
+      "id": "f32",
+      "category": "secondary_outcome",
+      "statement": "Critère secondaire : proportion de participants terminant le traitement par téplizumab.",
+      "value": null,
+      "quote": "Proportion of participants who complete teplizumab treatment course",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[10].measure"
+    },
+    {
+      "id": "f33",
+      "category": "timeframe",
+      "statement": "Période : du Jour 1 jusqu'à la fin du suivi, jusqu'à 24 mois.",
+      "value": "24 months",
+      "quote": "At Day 1 (first dose of teplizumab) until end of follow-up, up to 24 months",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[10].timeFrame"
+    },
+    {
+      "id": "f34",
+      "category": "secondary_outcome",
+      "statement": "Critère secondaire : proportion de participants utilisant de l'insuline.",
+      "value": null,
+      "quote": "Proportion of participants using insulin during the study period",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[11].measure"
+    },
+    {
+      "id": "f35",
+      "category": "secondary_outcome",
+      "statement": "Critère secondaire : proportion utilisant d'autres traitements hypoglycémiants.",
+      "value": null,
+      "quote": "Proportion of participants using other glucose lowering therapies during the study period",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[12].measure"
+    },
+    {
+      "id": "f36",
+      "category": "inclusion",
+      "statement": "Inclusion : consentement ou assentiment (<18 ans) écrit ou électronique, ou dispense appropriée, avant toute activité de l'étude.",
+      "value": null,
+      "quote": "Patient written or electronic informed consent or assent (for patients \\< 18 years old) according to local regulations or appropriate informed consent waivers prior to any study related activity.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f37",
+      "category": "inclusion",
+      "statement": "Inclusion : avoir reçu ≥ 1 jour de téplizumab dans le cadre des MAPs.",
+      "value": "≥1 day",
+      "quote": "Patient received ≥ 1 day of teplizumab treatment as part of MAPs.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f38",
+      "category": "exclusion",
+      "statement": "Exclusion : participation à une étude clinique interventionnelle à la date index.",
+      "value": null,
+      "quote": "Participation in an interventional clinical study on the index date.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f39",
+      "category": "population",
+      "statement": "Sexe : tous ; âges : enfants, adultes, personnes âgées.",
+      "value": null,
+      "quote": "ALL",
+      "source_path": "protocolSection.eligibilityModule.sex"
+    },
+    {
+      "id": "f40",
+      "category": "population",
+      "statement": "Population : patients avec DT1 de stade 2 ayant reçu au moins 1 perfusion de téplizumab dans les 6 semaines précédant l'inclusion.",
+      "value": null,
+      "quote": "Patients diagnosed with Stage 2 T1D who have received at least 1 teplizumab infusion within 6 weeks prior to enrollment.",
+      "source_path": "protocolSection.eligibilityModule.studyPopulation"
+    },
+    {
+      "id": "f41",
+      "category": "enrollment",
+      "statement": "Environ 60 participants prévus dans environ 15 sites dans au moins 5 pays (effectif estimé).",
+      "value": 60,
+      "quote": "Approximately 60 participants, in approximately 15 sites across at least 5 countries will be enrolled.",
+      "source_path": "protocolSection.eligibilityModule.studyPopulation"
+    },
+    {
+      "id": "f42",
+      "category": "design",
+      "statement": "Échantillonnage non probabiliste.",
+      "value": null,
+      "quote": "NON_PROBABILITY_SAMPLE",
+      "source_path": "protocolSection.eligibilityModule.samplingMethod"
+    },
+    {
+      "id": "f43",
+      "category": "location",
+      "statement": "Site en Belgique (Leuven), statut terminé.",
+      "value": null,
+      "quote": "Leuven",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+    },
+    {
+      "id": "f44",
+      "category": "location",
+      "statement": "Sites en France : Bron.",
+      "value": null,
+      "quote": "Bron",
+      "source_path": "protocolSection.contactsLocationsModule.locations[1].city"
+    },
+    {
+      "id": "f45",
+      "category": "location",
+      "statement": "Sites en France : Paris.",
+      "value": null,
+      "quote": "Paris",
+      "source_path": "protocolSection.contactsLocationsModule.locations[2].city"
+    },
+    {
+      "id": "f46",
+      "category": "location",
+      "statement": "Site en Allemagne : Augsburg, en recrutement.",
+      "value": null,
+      "quote": "Augsburg",
+      "source_path": "protocolSection.contactsLocationsModule.locations[4].city"
+    },
+    {
+      "id": "f47",
+      "category": "location",
+      "statement": "Site en Allemagne : Munich, en recrutement.",
+      "value": null,
+      "quote": "Munich",
+      "source_path": "protocolSection.contactsLocationsModule.locations[7].city"
+    },
+    {
+      "id": "f48",
+      "category": "location",
+      "statement": "Site en Allemagne : Frankfurt.",
+      "value": null,
+      "quote": "Frankfurt",
+      "source_path": "protocolSection.contactsLocationsModule.locations[5].city"
+    },
+    {
+      "id": "f49",
+      "category": "location",
+      "statement": "Site en Allemagne : Hanover.",
+      "value": null,
+      "quote": "Hanover",
+      "source_path": "protocolSection.contactsLocationsModule.locations[6].city"
+    },
+    {
+      "id": "f50",
+      "category": "location",
+      "statement": "Sites en Italie : Ancona.",
+      "value": null,
+      "quote": "Ancona",
+      "source_path": "protocolSection.contactsLocationsModule.locations[8].city"
+    },
+    {
+      "id": "f51",
+      "category": "location",
+      "statement": "Site en Italie : Palermo.",
+      "value": null,
+      "quote": "Palermo",
+      "source_path": "protocolSection.contactsLocationsModule.locations[9].city"
+    },
+    {
+      "id": "f52",
+      "category": "location",
+      "statement": "Site en Italie : Verona.",
+      "value": null,
+      "quote": "Verona",
+      "source_path": "protocolSection.contactsLocationsModule.locations[10].city"
+    },
+    {
+      "id": "f53",
+      "category": "location",
+      "statement": "Sites en Espagne : Madrid.",
+      "value": null,
+      "quote": "Madrid",
+      "source_path": "protocolSection.contactsLocationsModule.locations[11].city"
+    },
+    {
+      "id": "f54",
+      "category": "location",
+      "statement": "Site en Espagne : Zaragoza.",
+      "value": null,
+      "quote": "Zaragoza",
+      "source_path": "protocolSection.contactsLocationsModule.locations[13].city"
+    },
+    {
+      "id": "f55",
+      "category": "location",
+      "statement": "Site au Royaume-Uni : Birmingham.",
+      "value": null,
+      "quote": "Birmingham",
+      "source_path": "protocolSection.contactsLocationsModule.locations[14].city"
+    },
+    {
+      "id": "f56",
+      "category": "location",
+      "statement": "Site au Royaume-Uni : London.",
+      "value": null,
+      "quote": "London",
+      "source_path": "protocolSection.contactsLocationsModule.locations[15].city"
+    }
+  ],
+  "rejected_facts": [],
+  "readability": {
+    "original": {
+      "lang": "en",
+      "score": 0.0,
+      "raw_score": -5.63,
+      "level": "university_graduate",
+      "method": "flesch_reading_ease",
+      "approximate": true,
+      "words": 89
+    },
+    "simple": {
+      "lang": "fr",
+      "score": 54.38,
+      "raw_score": 54.38,
+      "level": "grade_10_12",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 445
+    },
+    "detailed": {
+      "lang": "fr",
+      "score": 43.57,
+      "raw_score": 43.57,
+      "level": "university",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 748
+    }
+  },
+  "verification": {
+    "simple": {
+      "fact_sentences_checked": 31,
+      "fact_sentences_validated": 31,
+      "fact_sentences_flagged": 0
+    },
+    "detailed": {
+      "fact_sentences_checked": 35,
+      "fact_sentences_validated": 35,
+      "fact_sentences_flagged": 0
+    },
+    "facts_extracted": 56,
+    "quotes_found_in_registry": 56
+  },
+  "sentence_lengths": {
+    "simple": {
+      "sentence_count": 33,
+      "mean_sentence_words": 13.48,
+      "max_sentence_words": 22,
+      "sentences_over_15_words": 8
+    },
+    "detailed": {
+      "sentence_count": 40,
+      "mean_sentence_words": 18.7,
+      "max_sentence_words": 34,
+      "sentences_over_15_words": 25
+    }
+  }
+}

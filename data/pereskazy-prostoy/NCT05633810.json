@@ -1,0 +1,2245 @@
+{
+  "title": {
+    "text": "Colchicine et aspirine pour protéger le cœur avec un diabète ?",
+    "fact_ids": [
+      "f1"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Colchicine et aspirine pour protéger le cœur avec un diabète ?",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "To evaluate the efficacy and safety of colchicine and non-enteric coated aspirin, combined or alone, to improve cardiovascular outcomes in high-risk patients with type 2 diabetes.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Une étude teste la colchicine et l'aspirine chez des personnes avec un diabète de type 2.",
+    "fact_ids": [
+      "f1"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Une étude teste la colchicine et l'aspirine chez des personnes avec un diabète de type 2.",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "To evaluate the efficacy and safety of colchicine and non-enteric coated aspirin, combined or alone, to improve cardiovascular outcomes in high-risk patients with type 2 diabetes.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      }
+    ]
+  },
+  "correction_attempted": false,
+  "corrected_sentences": 0,
+  "initially_flagged_sentences": 0,
+  "correction_error": null,
+  "status": "validated",
+  "sections": [
+    {
+      "heading": "Explique-moi ce projet",
+      "simple": [
+        {
+          "text": "Les chercheurs veulent savoir si la colchicine et l'aspirine, seules ou ensemble, sont efficaces et sûres pour le cœur.",
+          "fact_ids": [
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les chercheurs veulent savoir si la colchicine et l'aspirine, seules ou ensemble, sont efficaces et sûres pour le cœur.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "To evaluate the efficacy and safety of colchicine and non-enteric coated aspirin, combined or alone, to improve cardiovascular outcomes in high-risk patients with type 2 diabetes.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "L'étude concerne des personnes avec un diabète de type 2 qui ont un risque élevé de problèmes cardiaques.",
+          "fact_ids": [
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude concerne des personnes avec un diabète de type 2 qui ont un risque élevé de problèmes cardiaques.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "To evaluate the efficacy and safety of colchicine and non-enteric coated aspirin, combined or alone, to improve cardiovascular outcomes in high-risk patients with type 2 diabetes.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Chaque médicament est comparé à un placebo, c'est-à-dire un faux comprimé sans produit actif.",
+          "fact_ids": [
+            "f13",
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Chaque médicament est comparé à un placebo, c'est-à-dire un faux comprimé sans produit actif.",
+          "original": [
+            {
+              "fact_id": "f13",
+              "quote": "non-enteric-coated tablet taken twice daily.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "tablet taken once daily.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[3].description"
+            }
+          ]
+        },
+        {
+          "text": "Les groupes sont formés par tirage au sort, et ni les participants ni l'équipe ne savent qui reçoit quoi.",
+          "fact_ids": [
+            "f6",
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les groupes sont formés par tirage au sort, et ni les participants ni l'équipe ne savent qui reçoit quoi.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "RANDOMIZED",
+              "source_path": "protocolSection.designModule.designInfo.allocation"
+            },
+            {
+              "fact_id": "f9",
+              "quote": "QUADRUPLE",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+            }
+          ]
+        },
+        {
+          "text": "Le but est de prévenir des problèmes graves, par exemple une crise cardiaque ou un accident vasculaire cérébral.",
+          "fact_ids": [
+            "f8",
+            "f16"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le but est de prévenir des problèmes graves, par exemple une crise cardiaque ou un accident vasculaire cérébral.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "PREVENTION",
+              "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+            },
+            {
+              "fact_id": "f16",
+              "quote": "First event of the composite of cardiovascular death, resuscitated cardiac arrest, non-fatal myocardial infarction, non-fatal stroke, or urgent hospitalization for angina requiring coronary revascularization.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Cette étude évalue l'efficacité et la sécurité de la colchicine et de l'aspirine non gastro-résistante, combinées ou seules, chez des patients diabétiques de type 2 à haut risque.",
+          "fact_ids": [
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Cette étude évalue l'efficacité et la sécurité de la colchicine et de l'aspirine non gastro-résistante, combinées ou seules, chez des patients diabétiques de type 2 à haut risque.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "To evaluate the efficacy and safety of colchicine and non-enteric coated aspirin, combined or alone, to improve cardiovascular outcomes in high-risk patients with type 2 diabetes.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Il s'agit d'un essai de phase 3, dont l'objectif principal est la prévention.",
+          "fact_ids": [
+            "f5",
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il s'agit d'un essai de phase 3, dont l'objectif principal est la prévention.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "PHASE3",
+              "source_path": "protocolSection.designModule.phases[0]"
+            },
+            {
+              "fact_id": "f8",
+              "quote": "PREVENTION",
+              "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+            }
+          ]
+        },
+        {
+          "text": "Les participants sont répartis par tirage au sort selon un plan factoriel, dans lequel l'aspirine et la colchicine sont chacune comparées à leur propre placebo.",
+          "fact_ids": [
+            "f6",
+            "f7",
+            "f13",
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participants sont répartis par tirage au sort selon un plan factoriel, dans lequel l'aspirine et la colchicine sont chacune comparées à leur propre placebo.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "RANDOMIZED",
+              "source_path": "protocolSection.designModule.designInfo.allocation"
+            },
+            {
+              "fact_id": "f7",
+              "quote": "FACTORIAL",
+              "source_path": "protocolSection.designModule.designInfo.interventionModel"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "non-enteric-coated tablet taken twice daily.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "tablet taken once daily.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[3].description"
+            }
+          ]
+        },
+        {
+          "text": "Ni le participant, ni le soignant, ni l'investigateur, ni la personne qui évalue les résultats ne savent quel traitement est reçu.",
+          "fact_ids": [
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ni le participant, ni le soignant, ni l'investigateur, ni la personne qui évalue les résultats ne savent quel traitement est reçu.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "QUADRUPLE",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+            }
+          ]
+        },
+        {
+          "text": "Le critère principal est le premier événement parmi : décès cardiovasculaire, arrêt cardiaque réanimé, infarctus non fatal, AVC non fatal ou hospitalisation urgente pour angine de poitrine nécessitant de déboucher une artère du cœur.",
+          "fact_ids": [
+            "f16"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le critère principal est le premier événement parmi : décès cardiovasculaire, arrêt cardiaque réanimé, infarctus non fatal, AVC non fatal ou hospitalisation urgente pour angine de poitrine nécessitant de déboucher une artère du cœur.",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "First event of the composite of cardiovascular death, resuscitated cardiac arrest, non-fatal myocardial infarction, non-fatal stroke, or urgent hospitalization for angina requiring coronary revascularization.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            }
+          ]
+        },
+        {
+          "text": "Ces événements sont suivis de la randomisation jusqu'au premier événement, jusqu'à 60 mois.",
+          "fact_ids": [
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ces événements sont suivis de la randomisation jusqu'au premier événement, jusqu'à 60 mois.",
+          "original": [
+            {
+              "fact_id": "f17",
+              "quote": "From randomization to occurrence of first event, assessed up to 60 months.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f1",
+          "quote": "To evaluate the efficacy and safety of colchicine and non-enteric coated aspirin, combined or alone, to improve cardiovascular outcomes in high-risk patients with type 2 diabetes.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "non-enteric-coated tablet taken twice daily.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "tablet taken once daily.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[3].description"
+        },
+        {
+          "fact_id": "f6",
+          "quote": "RANDOMIZED",
+          "source_path": "protocolSection.designModule.designInfo.allocation"
+        },
+        {
+          "fact_id": "f9",
+          "quote": "QUADRUPLE",
+          "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+        },
+        {
+          "fact_id": "f8",
+          "quote": "PREVENTION",
+          "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "First event of the composite of cardiovascular death, resuscitated cardiac arrest, non-fatal myocardial infarction, non-fatal stroke, or urgent hospitalization for angina requiring coronary revascularization.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f5",
+          "quote": "PHASE3",
+          "source_path": "protocolSection.designModule.phases[0]"
+        },
+        {
+          "fact_id": "f7",
+          "quote": "FACTORIAL",
+          "source_path": "protocolSection.designModule.designInfo.interventionModel"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "From randomization to occurrence of first event, assessed up to 60 months.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        }
+      ]
+    },
+    {
+      "heading": "Pour qui est-ce fait ?",
+      "simple": [
+        {
+          "text": "L'étude s'adresse à des hommes et des femmes de 55 à 80 ans avec un diabète de type 2.",
+          "fact_ids": [
+            "f22",
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude s'adresse à des hommes et des femmes de 55 à 80 ans avec un diabète de type 2.",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "Men and women aged 55 to 80 years",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f1",
+              "quote": "To evaluate the efficacy and safety of colchicine and non-enteric coated aspirin, combined or alone, to improve cardiovascular outcomes in high-risk patients with type 2 diabetes.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Les participants ne doivent jamais avoir eu de problème lié aux artères du cœur.",
+          "fact_ids": [
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participants ne doivent jamais avoir eu de problème lié aux artères du cœur.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "No previous history of coronary artery disease-related clinical event",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Il faut au moins un facteur de risque, par exemple un diabète depuis 5 ans ou plus, ou une hs-CRP supérieure à 2,0 mg/L.",
+          "fact_ids": [
+            "f24",
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il faut au moins un facteur de risque, par exemple un diabète depuis 5 ans ou plus, ou une hs-CRP supérieure à 2,0 mg/L.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "Duration of diabetes of 5 years or more,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f25",
+              "quote": "High hs-CRP (\\> 2.0 mg/L),",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "La hs-CRP est une prise de sang qui mesure l'inflammation, exprimée en milligrammes par litre (mg/L).",
+          "fact_ids": [
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La hs-CRP est une prise de sang qui mesure l'inflammation, exprimée en milligrammes par litre (mg/L).",
+          "original": [
+            {
+              "fact_id": "f25",
+              "quote": "High hs-CRP (\\> 2.0 mg/L),",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ne peuvent pas participer les personnes ayant eu un infarctus, une angine de poitrine, un AVC ou un AIT, c'est-à-dire un AVC passager.",
+          "fact_ids": [
+            "f26"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ne peuvent pas participer les personnes ayant eu un infarctus, une angine de poitrine, un AVC ou un AIT, c'est-à-dire un AVC passager.",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "Any prior history of myocardial infarction, angina, coronary revascularization, coronary stenosis \\>30%, stroke, transient ischemic attack, or known heart failure",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Sont exclues également les personnes avec : une artère du cœur rétrécie de plus de 30 % ou déjà débouchée, une insuffisance cardiaque connue ou des reins qui filtrent très mal.",
+          "fact_ids": [
+            "f26",
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sont exclues également les personnes avec : une artère du cœur rétrécie de plus de 30 % ou déjà débouchée, une insuffisance cardiaque connue ou des reins qui filtrent très mal.",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "Any prior history of myocardial infarction, angina, coronary revascularization, coronary stenosis \\>30%, stroke, transient ischemic attack, or known heart failure",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f27",
+              "quote": "Known chronic renal insufficiency defined as an estimated glomerular filtration rate (eGFR), using the MDRD equation, of \\< 35 mL/min/1.73m2",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Une grossesse, l'allaitement, une maladie inflammatoire de l'intestin, une diarrhée chronique ou la prise actuelle de colchicine empêchent la participation.",
+          "fact_ids": [
+            "f30",
+            "f31",
+            "f32"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une grossesse, l'allaitement, une maladie inflammatoire de l'intestin, une diarrhée chronique ou la prise actuelle de colchicine empêchent la participation.",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "Current use of colchicine for other indications (mainly chronic indications consisting of Familial Mediterranean Fever or gout)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "Inflammatory bowel disease (Crohn's disease or ulcerative colitis) or chronic diarrhea",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f32",
+              "quote": "Female patient who is pregnant, or breast-feeding or is considering becoming pregnant during the study or for 6 months after the last dose of study medication",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude concerne des hommes et des femmes de 55 à 80 ans ayant un diabète de type 2 et un risque cardiovasculaire élevé.",
+          "fact_ids": [
+            "f22",
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude concerne des hommes et des femmes de 55 à 80 ans ayant un diabète de type 2 et un risque cardiovasculaire élevé.",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "Men and women aged 55 to 80 years",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f1",
+              "quote": "To evaluate the efficacy and safety of colchicine and non-enteric coated aspirin, combined or alone, to improve cardiovascular outcomes in high-risk patients with type 2 diabetes.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Les participants ne doivent avoir aucun antécédent d'événement clinique lié à une maladie des artères du cœur.",
+          "fact_ids": [
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participants ne doivent avoir aucun antécédent d'événement clinique lié à une maladie des artères du cœur.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "No previous history of coronary artery disease-related clinical event",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Au moins un facteur de risque est demandé, par exemple un diabète présent depuis 5 ans ou plus, ou une hs-CRP, marqueur d'inflammation dans le sang, supérieure à 2,0 mg/L.",
+          "fact_ids": [
+            "f24",
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Au moins un facteur de risque est demandé, par exemple un diabète présent depuis 5 ans ou plus, ou une hs-CRP, marqueur d'inflammation dans le sang, supérieure à 2,0 mg/L.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "Duration of diabetes of 5 years or more,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f25",
+              "quote": "High hs-CRP (\\> 2.0 mg/L),",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Sont exclues les personnes ayant déjà eu un infarctus, une angine de poitrine, une revascularisation coronaire, un rétrécissement d'une artère du cœur de plus de 30 %, un AVC, un accident ischémique transitoire ou une insuffisance cardiaque connue.",
+          "fact_ids": [
+            "f26"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sont exclues les personnes ayant déjà eu un infarctus, une angine de poitrine, une revascularisation coronaire, un rétrécissement d'une artère du cœur de plus de 30 %, un AVC, un accident ischémique transitoire ou une insuffisance cardiaque connue.",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "Any prior history of myocardial infarction, angina, coronary revascularization, coronary stenosis \\>30%, stroke, transient ischemic attack, or known heart failure",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Une insuffisance rénale avec un débit de filtration estimé (DFGe) inférieur à 35 mL/min/1,73m2, une prise actuelle de colchicine pour une autre raison, une maladie inflammatoire chronique de l'intestin ou une diarrhée chronique excluent aussi la participation.",
+          "fact_ids": [
+            "f27",
+            "f30",
+            "f31"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une insuffisance rénale avec un débit de filtration estimé (DFGe) inférieur à 35 mL/min/1,73m2, une prise actuelle de colchicine pour une autre raison, une maladie inflammatoire chronique de l'intestin ou une diarrhée chronique excluent aussi la participation.",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "Known chronic renal insufficiency defined as an estimated glomerular filtration rate (eGFR), using the MDRD equation, of \\< 35 mL/min/1.73m2",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f30",
+              "quote": "Current use of colchicine for other indications (mainly chronic indications consisting of Familial Mediterranean Fever or gout)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "Inflammatory bowel disease (Crohn's disease or ulcerative colitis) or chronic diarrhea",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les femmes enceintes ou qui allaitent ne peuvent pas participer.",
+          "fact_ids": [
+            "f32"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les femmes enceintes ou qui allaitent ne peuvent pas participer.",
+          "original": [
+            {
+              "fact_id": "f32",
+              "quote": "Female patient who is pregnant, or breast-feeding or is considering becoming pregnant during the study or for 6 months after the last dose of study medication",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "D'autres critères existent, le centre les vérifiera.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres critères existent, le centre les vérifiera.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f22",
+          "quote": "Men and women aged 55 to 80 years",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f1",
+          "quote": "To evaluate the efficacy and safety of colchicine and non-enteric coated aspirin, combined or alone, to improve cardiovascular outcomes in high-risk patients with type 2 diabetes.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "No previous history of coronary artery disease-related clinical event",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "Duration of diabetes of 5 years or more,",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f25",
+          "quote": "High hs-CRP (\\> 2.0 mg/L),",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f26",
+          "quote": "Any prior history of myocardial infarction, angina, coronary revascularization, coronary stenosis \\>30%, stroke, transient ischemic attack, or known heart failure",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "Known chronic renal insufficiency defined as an estimated glomerular filtration rate (eGFR), using the MDRD equation, of \\< 35 mL/min/1.73m2",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "Current use of colchicine for other indications (mainly chronic indications consisting of Familial Mediterranean Fever or gout)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f31",
+          "quote": "Inflammatory bowel disease (Crohn's disease or ulcerative colitis) or chronic diarrhea",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f32",
+          "quote": "Female patient who is pregnant, or breast-feeding or is considering becoming pregnant during the study or for 6 months after the last dose of study medication",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        }
+      ]
+    },
+    {
+      "heading": "À quoi ressemblera ma participation ?",
+      "simple": [
+        {
+          "text": "Les participants prennent des comprimés chaque jour sans savoir s'il s'agit du vrai médicament ou d'un placebo.",
+          "fact_ids": [
+            "f9",
+            "f13",
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participants prennent des comprimés chaque jour sans savoir s'il s'agit du vrai médicament ou d'un placebo.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "QUADRUPLE",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "non-enteric-coated tablet taken twice daily.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "tablet taken once daily.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[3].description"
+            }
+          ]
+        },
+        {
+          "text": "L'aspirine testée se prend deux fois par jour, en comprimé de 40 milligrammes (mg), sans enrobage protecteur pour l'estomac.",
+          "fact_ids": [
+            "f12"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'aspirine testée se prend deux fois par jour, en comprimé de 40 milligrammes (mg), sans enrobage protecteur pour l'estomac.",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "40 mg non-enteric-coated tablet taken twice daily.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "La colchicine se prend une fois par jour, en comprimé de 0,5 mg.",
+          "fact_ids": [
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La colchicine se prend une fois par jour, en comprimé de 0,5 mg.",
+          "original": [
+            {
+              "fact_id": "f14",
+              "quote": "0.5 mg tablet taken once daily",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[2].description"
+            }
+          ]
+        },
+        {
+          "text": "Le placebo d'aspirine se prend deux fois par jour, et celui de colchicine une fois par jour.",
+          "fact_ids": [
+            "f13",
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le placebo d'aspirine se prend deux fois par jour, et celui de colchicine une fois par jour.",
+          "original": [
+            {
+              "fact_id": "f13",
+              "quote": "non-enteric-coated tablet taken twice daily.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "tablet taken once daily.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[3].description"
+            }
+          ]
+        },
+        {
+          "text": "Les personnes qui prennent déjà de l'aspirine ou un médicament anti-caillots, ou qui ont eu un ulcère ou un saignement digestif, ne reçoivent pas l'aspirine de l'étude.",
+          "fact_ids": [
+            "f28",
+            "f29"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les personnes qui prennent déjà de l'aspirine ou un médicament anti-caillots, ou qui ont eu un ulcère ou un saignement digestif, ne reçoivent pas l'aspirine de l'étude.",
+          "original": [
+            {
+              "fact_id": "f28",
+              "quote": "Peptic ulcer diagnosed within the last 24 months or previous gastro-intestinal bleeding, except for mild hemorrhoidal bleeding more than 5 years ago which is permitted (patients meeting this exclusion criterion will not be randomized to receive aspirin or placebo but can be randomized to receive colchicine or placebo)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f29",
+              "quote": "Current chronic treatment with aspirin or another antiplatelet agent (patients meeting this exclusion criterion will not be randomized to receive aspirin or placebo but can be randomized to receive colchicine or placebo)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Elles peuvent toutefois recevoir la colchicine ou son placebo.",
+          "fact_ids": [
+            "f28",
+            "f29",
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elles peuvent toutefois recevoir la colchicine ou son placebo.",
+          "original": [
+            {
+              "fact_id": "f28",
+              "quote": "Peptic ulcer diagnosed within the last 24 months or previous gastro-intestinal bleeding, except for mild hemorrhoidal bleeding more than 5 years ago which is permitted (patients meeting this exclusion criterion will not be randomized to receive aspirin or placebo but can be randomized to receive colchicine or placebo)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f29",
+              "quote": "Current chronic treatment with aspirin or another antiplatelet agent (patients meeting this exclusion criterion will not be randomized to receive aspirin or placebo but can be randomized to receive colchicine or placebo)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f11",
+              "quote": "For patients ineligible for aspirin therapy arm.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[2].description"
+            }
+          ]
+        },
+        {
+          "text": "Le suivi peut durer jusqu'à 60 mois après le tirage au sort, avec un test de mémoire appelé MoCA lors de visites annuelles.",
+          "fact_ids": [
+            "f17",
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le suivi peut durer jusqu'à 60 mois après le tirage au sort, avec un test de mémoire appelé MoCA lors de visites annuelles.",
+          "original": [
+            {
+              "fact_id": "f17",
+              "quote": "From randomization to occurrence of first event, assessed up to 60 months.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            },
+            {
+              "fact_id": "f21",
+              "quote": "Change from randomization in MoCA score at yearly follow-ups (excluding the first-year visit) until the end-of-study visit.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[8].description"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Un bras anti-thrombotique est prévu pour les patients pouvant prendre de l'aspirine, et un bras anti-inflammatoire pour ceux qui ne le peuvent pas.",
+          "fact_ids": [
+            "f10",
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un bras anti-thrombotique est prévu pour les patients pouvant prendre de l'aspirine, et un bras anti-inflammatoire pour ceux qui ne le peuvent pas.",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "For patients eligible for aspirin therapy arm.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            },
+            {
+              "fact_id": "f11",
+              "quote": "For patients ineligible for aspirin therapy arm.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[2].description"
+            }
+          ]
+        },
+        {
+          "text": "Un ulcère peptique diagnostiqué dans les 24 derniers mois, un saignement digestif passé ou un traitement chronique actuel par aspirine ou autre antiplaquettaire empêchent le tirage au sort aspirine/placebo, mais pas le tirage au sort colchicine/placebo.",
+          "fact_ids": [
+            "f28",
+            "f29"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un ulcère peptique diagnostiqué dans les 24 derniers mois, un saignement digestif passé ou un traitement chronique actuel par aspirine ou autre antiplaquettaire empêchent le tirage au sort aspirine/placebo, mais pas le tirage au sort colchicine/placebo.",
+          "original": [
+            {
+              "fact_id": "f28",
+              "quote": "Peptic ulcer diagnosed within the last 24 months or previous gastro-intestinal bleeding, except for mild hemorrhoidal bleeding more than 5 years ago which is permitted (patients meeting this exclusion criterion will not be randomized to receive aspirin or placebo but can be randomized to receive colchicine or placebo)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f29",
+              "quote": "Current chronic treatment with aspirin or another antiplatelet agent (patients meeting this exclusion criterion will not be randomized to receive aspirin or placebo but can be randomized to receive colchicine or placebo)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "L'aspirine est un comprimé non gastro-résistant de 40 mg pris deux fois par jour, et la colchicine un comprimé de 0,5 mg pris une fois par jour.",
+          "fact_ids": [
+            "f12",
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'aspirine est un comprimé non gastro-résistant de 40 mg pris deux fois par jour, et la colchicine un comprimé de 0,5 mg pris une fois par jour.",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "40 mg non-enteric-coated tablet taken twice daily.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f14",
+              "quote": "0.5 mg tablet taken once daily",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[2].description"
+            }
+          ]
+        },
+        {
+          "text": "Les placebos suivent le même rythme : deux fois par jour pour celui de l'aspirine, une fois par jour pour celui de la colchicine.",
+          "fact_ids": [
+            "f13",
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les placebos suivent le même rythme : deux fois par jour pour celui de l'aspirine, une fois par jour pour celui de la colchicine.",
+          "original": [
+            {
+              "fact_id": "f13",
+              "quote": "non-enteric-coated tablet taken twice daily.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "tablet taken once daily.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[3].description"
+            }
+          ]
+        },
+        {
+          "text": "Les événements cardiovasculaires sont suivis de la randomisation jusqu'au premier événement, jusqu'à 60 mois.",
+          "fact_ids": [
+            "f16",
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les événements cardiovasculaires sont suivis de la randomisation jusqu'au premier événement, jusqu'à 60 mois.",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "First event of the composite of cardiovascular death, resuscitated cardiac arrest, non-fatal myocardial infarction, non-fatal stroke, or urgent hospitalization for angina requiring coronary revascularization.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "From randomization to occurrence of first event, assessed up to 60 months.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "L'étude observe aussi les décès cardiovasculaires, un premier épisode de fibrillation atriale, un trouble du rythme du cœur, et une première hospitalisation pour insuffisance cardiaque.",
+          "fact_ids": [
+            "f18",
+            "f19",
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude observe aussi les décès cardiovasculaires, un premier épisode de fibrillation atriale, un trouble du rythme du cœur, et une première hospitalisation pour insuffisance cardiaque.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "Cardiovascular Death",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "First Event of Atrial Fibrillation",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].measure"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "First Occurrence of Heart Failure Hospitalization",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].measure"
+            }
+          ]
+        },
+        {
+          "text": "Un test de mémoire et de réflexion, le score MoCA, est suivi lors des visites annuelles, hors visite de première année.",
+          "fact_ids": [
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un test de mémoire et de réflexion, le score MoCA, est suivi lors des visites annuelles, hors visite de première année.",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "Change from randomization in MoCA score at yearly follow-ups (excluding the first-year visit) until the end-of-study visit.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[8].description"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f9",
+          "quote": "QUADRUPLE",
+          "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "non-enteric-coated tablet taken twice daily.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "tablet taken once daily.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[3].description"
+        },
+        {
+          "fact_id": "f12",
+          "quote": "40 mg non-enteric-coated tablet taken twice daily.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f14",
+          "quote": "0.5 mg tablet taken once daily",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[2].description"
+        },
+        {
+          "fact_id": "f28",
+          "quote": "Peptic ulcer diagnosed within the last 24 months or previous gastro-intestinal bleeding, except for mild hemorrhoidal bleeding more than 5 years ago which is permitted (patients meeting this exclusion criterion will not be randomized to receive aspirin or placebo but can be randomized to receive colchicine or placebo)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f29",
+          "quote": "Current chronic treatment with aspirin or another antiplatelet agent (patients meeting this exclusion criterion will not be randomized to receive aspirin or placebo but can be randomized to receive colchicine or placebo)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f11",
+          "quote": "For patients ineligible for aspirin therapy arm.",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[2].description"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "From randomization to occurrence of first event, assessed up to 60 months.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "Change from randomization in MoCA score at yearly follow-ups (excluding the first-year visit) until the end-of-study visit.",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[8].description"
+        },
+        {
+          "fact_id": "f10",
+          "quote": "For patients eligible for aspirin therapy arm.",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "First event of the composite of cardiovascular death, resuscitated cardiac arrest, non-fatal myocardial infarction, non-fatal stroke, or urgent hospitalization for angina requiring coronary revascularization.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "Cardiovascular Death",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "First Event of Atrial Fibrillation",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].measure"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "First Occurrence of Heart Failure Hospitalization",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].measure"
+        }
+      ]
+    },
+    {
+      "heading": "Pourquoi participer ?",
+      "simple": [
+        {
+          "text": "Cette recherche veut savoir si deux médicaments peuvent prévenir des problèmes du cœur et des vaisseaux.",
+          "fact_ids": [
+            "f1",
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Cette recherche veut savoir si deux médicaments peuvent prévenir des problèmes du cœur et des vaisseaux.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "To evaluate the efficacy and safety of colchicine and non-enteric coated aspirin, combined or alone, to improve cardiovascular outcomes in high-risk patients with type 2 diabetes.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f8",
+              "quote": "PREVENTION",
+              "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+            }
+          ]
+        },
+        {
+          "text": "Les chercheurs comptent surtout les décès d'origine cardiaque, les crises cardiaques, les AVC et certaines hospitalisations urgentes.",
+          "fact_ids": [
+            "f16"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les chercheurs comptent surtout les décès d'origine cardiaque, les crises cardiaques, les AVC et certaines hospitalisations urgentes.",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "First event of the composite of cardiovascular death, resuscitated cardiac arrest, non-fatal myocardial infarction, non-fatal stroke, or urgent hospitalization for angina requiring coronary revascularization.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            }
+          ]
+        },
+        {
+          "text": "Un AVC survient quand un vaisseau du cerveau se bouche ou se rompt.",
+          "fact_ids": [
+            "f16"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un AVC survient quand un vaisseau du cerveau se bouche ou se rompt.",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "First event of the composite of cardiovascular death, resuscitated cardiac arrest, non-fatal myocardial infarction, non-fatal stroke, or urgent hospitalization for angina requiring coronary revascularization.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            }
+          ]
+        },
+        {
+          "text": "La sécurité des deux médicaments fait partie des questions étudiées.",
+          "fact_ids": [
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La sécurité des deux médicaments fait partie des questions étudiées.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "To evaluate the efficacy and safety of colchicine and non-enteric coated aspirin, combined or alone, to improve cardiovascular outcomes in high-risk patients with type 2 diabetes.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude cherche à savoir si la colchicine et l'aspirine, seules ou combinées, améliorent les résultats cardiovasculaires chez des diabétiques de type 2 à haut risque.",
+          "fact_ids": [
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude cherche à savoir si la colchicine et l'aspirine, seules ou combinées, améliorent les résultats cardiovasculaires chez des diabétiques de type 2 à haut risque.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "To evaluate the efficacy and safety of colchicine and non-enteric coated aspirin, combined or alone, to improve cardiovascular outcomes in high-risk patients with type 2 diabetes.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Il s'agit d'un objectif de recherche : l'efficacité et la sécurité de ces traitements sont précisément ce qui est évalué.",
+          "fact_ids": [
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il s'agit d'un objectif de recherche : l'efficacité et la sécurité de ces traitements sont précisément ce qui est évalué.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "To evaluate the efficacy and safety of colchicine and non-enteric coated aspirin, combined or alone, to improve cardiovascular outcomes in high-risk patients with type 2 diabetes.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Le critère principal regroupe décès cardiovasculaire, arrêt cardiaque réanimé, infarctus non fatal, AVC non fatal et hospitalisation urgente pour angine de poitrine nécessitant une revascularisation.",
+          "fact_ids": [
+            "f16"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le critère principal regroupe décès cardiovasculaire, arrêt cardiaque réanimé, infarctus non fatal, AVC non fatal et hospitalisation urgente pour angine de poitrine nécessitant une revascularisation.",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "First event of the composite of cardiovascular death, resuscitated cardiac arrest, non-fatal myocardial infarction, non-fatal stroke, or urgent hospitalization for angina requiring coronary revascularization.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            }
+          ]
+        },
+        {
+          "text": "D'autres mesures prévues concernent la fibrillation atriale, les hospitalisations pour insuffisance cardiaque et l'évolution du score MoCA.",
+          "fact_ids": [
+            "f19",
+            "f20",
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres mesures prévues concernent la fibrillation atriale, les hospitalisations pour insuffisance cardiaque et l'évolution du score MoCA.",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "First Event of Atrial Fibrillation",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].measure"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "First Occurrence of Heart Failure Hospitalization",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].measure"
+            },
+            {
+              "fact_id": "f21",
+              "quote": "Change from randomization in MoCA score at yearly follow-ups (excluding the first-year visit) until the end-of-study visit.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[8].description"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f1",
+          "quote": "To evaluate the efficacy and safety of colchicine and non-enteric coated aspirin, combined or alone, to improve cardiovascular outcomes in high-risk patients with type 2 diabetes.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f8",
+          "quote": "PREVENTION",
+          "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "First event of the composite of cardiovascular death, resuscitated cardiac arrest, non-fatal myocardial infarction, non-fatal stroke, or urgent hospitalization for angina requiring coronary revascularization.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "First Event of Atrial Fibrillation",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].measure"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "First Occurrence of Heart Failure Hospitalization",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].measure"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "Change from randomization in MoCA score at yearly follow-ups (excluding the first-year visit) until the end-of-study visit.",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[8].description"
+        }
+      ]
+    },
+    {
+      "heading": "Que demander à votre médecin ?",
+      "simple": [
+        {
+          "text": "Un ancien ulcère ou un saignement digestif change-t-il le groupe possible pour moi ?",
+          "fact_ids": [
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un ancien ulcère ou un saignement digestif change-t-il le groupe possible pour moi ?",
+          "original": [
+            {
+              "fact_id": "f28",
+              "quote": "Peptic ulcer diagnosed within the last 24 months or previous gastro-intestinal bleeding, except for mild hemorrhoidal bleeding more than 5 years ago which is permitted (patients meeting this exclusion criterion will not be randomized to receive aspirin or placebo but can be randomized to receive colchicine or placebo)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Si je prends déjà de l'aspirine, seule la colchicine ou son placebo serait-elle possible ?",
+          "fact_ids": [
+            "f29",
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Si je prends déjà de l'aspirine, seule la colchicine ou son placebo serait-elle possible ?",
+          "original": [
+            {
+              "fact_id": "f29",
+              "quote": "Current chronic treatment with aspirin or another antiplatelet agent (patients meeting this exclusion criterion will not be randomized to receive aspirin or placebo but can be randomized to receive colchicine or placebo)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f11",
+              "quote": "For patients ineligible for aspirin therapy arm.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[2].description"
+            }
+          ]
+        },
+        {
+          "text": "Combien de comprimés faudrait-il prendre chaque jour, et pendant combien de temps ?",
+          "fact_ids": [
+            "f12",
+            "f13",
+            "f14",
+            "f15",
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Combien de comprimés faudrait-il prendre chaque jour, et pendant combien de temps ?",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "40 mg non-enteric-coated tablet taken twice daily.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "non-enteric-coated tablet taken twice daily.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            },
+            {
+              "fact_id": "f14",
+              "quote": "0.5 mg tablet taken once daily",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[2].description"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "tablet taken once daily.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[3].description"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "From randomization to occurrence of first event, assessed up to 60 months.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        },
+        {
+          "text": "Comment organiser les déplacements et les rendez-vous ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "La durée de mon diabète ou mon taux de hs-CRP correspondent-ils aux facteurs de risque demandés ?",
+          "fact_ids": [
+            "f24",
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La durée de mon diabète ou mon taux de hs-CRP correspondent-ils aux facteurs de risque demandés ?",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "Duration of diabetes of 5 years or more,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f25",
+              "quote": "High hs-CRP (\\> 2.0 mg/L),",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ma fonction rénale (DFGe) a-t-elle été mesurée, et quel est son résultat par rapport au seuil de 35 mL/min/1,73m2 ?",
+          "fact_ids": [
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ma fonction rénale (DFGe) a-t-elle été mesurée, et quel est son résultat par rapport au seuil de 35 mL/min/1,73m2 ?",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "Known chronic renal insufficiency defined as an estimated glomerular filtration rate (eGFR), using the MDRD equation, of \\< 35 mL/min/1.73m2",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Un ulcère, un saignement digestif ou un traitement antiplaquettaire actuel limiteraient-ils ma participation au seul bras colchicine/placebo ?",
+          "fact_ids": [
+            "f28",
+            "f29",
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un ulcère, un saignement digestif ou un traitement antiplaquettaire actuel limiteraient-ils ma participation au seul bras colchicine/placebo ?",
+          "original": [
+            {
+              "fact_id": "f28",
+              "quote": "Peptic ulcer diagnosed within the last 24 months or previous gastro-intestinal bleeding, except for mild hemorrhoidal bleeding more than 5 years ago which is permitted (patients meeting this exclusion criterion will not be randomized to receive aspirin or placebo but can be randomized to receive colchicine or placebo)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f29",
+              "quote": "Current chronic treatment with aspirin or another antiplatelet agent (patients meeting this exclusion criterion will not be randomized to receive aspirin or placebo but can be randomized to receive colchicine or placebo)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f11",
+              "quote": "For patients ineligible for aspirin therapy arm.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[2].description"
+            }
+          ]
+        },
+        {
+          "text": "Comment se déroulent les visites annuelles et le test MoCA ?",
+          "fact_ids": [
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment se déroulent les visites annuelles et le test MoCA ?",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "Change from randomization in MoCA score at yearly follow-ups (excluding the first-year visit) until the end-of-study visit.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[8].description"
+            }
+          ]
+        },
+        {
+          "text": "Combien de comprimés faudrait-il prendre chaque jour, et jusqu'à quand ?",
+          "fact_ids": [
+            "f12",
+            "f13",
+            "f14",
+            "f15",
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Combien de comprimés faudrait-il prendre chaque jour, et jusqu'à quand ?",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "40 mg non-enteric-coated tablet taken twice daily.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "non-enteric-coated tablet taken twice daily.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            },
+            {
+              "fact_id": "f14",
+              "quote": "0.5 mg tablet taken once daily",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[2].description"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "tablet taken once daily.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[3].description"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "From randomization to occurrence of first event, assessed up to 60 months.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Quels risques faut-il prendre en compte ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels risques faut-il prendre en compte ?",
+          "original": []
+        },
+        {
+          "text": "Quelles autres possibilités puis-je envisager avec mon médecin ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quelles autres possibilités puis-je envisager avec mon médecin ?",
+          "original": []
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f28",
+          "quote": "Peptic ulcer diagnosed within the last 24 months or previous gastro-intestinal bleeding, except for mild hemorrhoidal bleeding more than 5 years ago which is permitted (patients meeting this exclusion criterion will not be randomized to receive aspirin or placebo but can be randomized to receive colchicine or placebo)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f29",
+          "quote": "Current chronic treatment with aspirin or another antiplatelet agent (patients meeting this exclusion criterion will not be randomized to receive aspirin or placebo but can be randomized to receive colchicine or placebo)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f11",
+          "quote": "For patients ineligible for aspirin therapy arm.",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[2].description"
+        },
+        {
+          "fact_id": "f12",
+          "quote": "40 mg non-enteric-coated tablet taken twice daily.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "non-enteric-coated tablet taken twice daily.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+        },
+        {
+          "fact_id": "f14",
+          "quote": "0.5 mg tablet taken once daily",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[2].description"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "tablet taken once daily.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[3].description"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "From randomization to occurrence of first event, assessed up to 60 months.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "Duration of diabetes of 5 years or more,",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f25",
+          "quote": "High hs-CRP (\\> 2.0 mg/L),",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "Known chronic renal insufficiency defined as an estimated glomerular filtration rate (eGFR), using the MDRD equation, of \\< 35 mL/min/1.73m2",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "Change from randomization in MoCA score at yearly follow-ups (excluding the first-year visit) until the end-of-study visit.",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[8].description"
+        }
+      ]
+    },
+    {
+      "heading": "Où ?",
+      "simple": [
+        {
+          "text": "L'étude recrute actuellement des participants.",
+          "fact_ids": [
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude recrute actuellement des participants.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            }
+          ]
+        },
+        {
+          "text": "Elle a lieu notamment au Canada, en Australie et en France.",
+          "fact_ids": [
+            "f33",
+            "f34",
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle a lieu notamment au Canada, en Australie et en France.",
+          "original": [
+            {
+              "fact_id": "f33",
+              "quote": "Montreal Heart Institute",
+              "source_path": "protocolSection.contactsLocationsModule.locations[2].facility"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "Curtin University",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "CHU de Montpellier",
+              "source_path": "protocolSection.contactsLocationsModule.locations[13].facility"
+            }
+          ]
+        },
+        {
+          "text": "En France, un centre se trouve à Montpellier, et au Canada, à Montréal.",
+          "fact_ids": [
+            "f33",
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "En France, un centre se trouve à Montpellier, et au Canada, à Montréal.",
+          "original": [
+            {
+              "fact_id": "f33",
+              "quote": "Montreal Heart Institute",
+              "source_path": "protocolSection.contactsLocationsModule.locations[2].facility"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "CHU de Montpellier",
+              "source_path": "protocolSection.contactsLocationsModule.locations[13].facility"
+            }
+          ]
+        },
+        {
+          "text": "Elle a commencé le 21 décembre 2022, et la fin de la partie principale est estimée à décembre 2027.",
+          "fact_ids": [
+            "f3",
+            "f4"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle a commencé le 21 décembre 2022, et la fin de la partie principale est estimée à décembre 2027.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "2022-12-21",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            },
+            {
+              "fact_id": "f4",
+              "quote": "2027-12",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude est actuellement en cours de recrutement.",
+          "fact_ids": [
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude est actuellement en cours de recrutement.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            }
+          ]
+        },
+        {
+          "text": "En France, elle se déroule notamment au CHU de Montpellier.",
+          "fact_ids": [
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "En France, elle se déroule notamment au CHU de Montpellier.",
+          "original": [
+            {
+              "fact_id": "f35",
+              "quote": "CHU de Montpellier",
+              "source_path": "protocolSection.contactsLocationsModule.locations[13].facility"
+            }
+          ]
+        },
+        {
+          "text": "Elle a aussi lieu au Montreal Heart Institute, à Montréal au Canada, et à la Curtin University en Australie.",
+          "fact_ids": [
+            "f33",
+            "f34"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle a aussi lieu au Montreal Heart Institute, à Montréal au Canada, et à la Curtin University en Australie.",
+          "original": [
+            {
+              "fact_id": "f33",
+              "quote": "Montreal Heart Institute",
+              "source_path": "protocolSection.contactsLocationsModule.locations[2].facility"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "Curtin University",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            }
+          ]
+        },
+        {
+          "text": "L'étude a commencé le 21 décembre 2022, et la fin de sa partie principale est estimée à décembre 2027.",
+          "fact_ids": [
+            "f3",
+            "f4"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude a commencé le 21 décembre 2022, et la fin de sa partie principale est estimée à décembre 2027.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "2022-12-21",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            },
+            {
+              "fact_id": "f4",
+              "quote": "2027-12",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f2",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.statusModule.overallStatus"
+        },
+        {
+          "fact_id": "f33",
+          "quote": "Montreal Heart Institute",
+          "source_path": "protocolSection.contactsLocationsModule.locations[2].facility"
+        },
+        {
+          "fact_id": "f34",
+          "quote": "Curtin University",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+        },
+        {
+          "fact_id": "f35",
+          "quote": "CHU de Montpellier",
+          "source_path": "protocolSection.contactsLocationsModule.locations[13].facility"
+        },
+        {
+          "fact_id": "f3",
+          "quote": "2022-12-21",
+          "source_path": "protocolSection.statusModule.startDateStruct.date"
+        },
+        {
+          "fact_id": "f4",
+          "quote": "2027-12",
+          "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+        }
+      ]
+    }
+  ],
+  "flagged_sentences": 0,
+  "scope": "Contrôle automatique des citations, références, nombres et conseils génériques. Il ne prouve pas l'exactitude du sens médical ni l'exhaustivité du résumé.",
+  "registry_id": "NCT05633810",
+  "registry_url": "https://clinicaltrials.gov/study/NCT05633810",
+  "official_title": "COLchicine and Non-enteric Coated Aspirin in the Cardiovascular Outcomes Trial of Patients With Type 2 Diabetes",
+  "content_hash": "sha256:da43b898a1797467b61bd8ffc8046737190f1cf0fda2f80abb5d9758fbb8615a",
+  "version": "explanation-v3",
+  "label": "Résumé généré par IA — voir l'original",
+  "safety_notice": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude. Discutez de toute décision avec votre médecin.",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "purpose",
+      "statement": "Évaluer l'efficacité et la sécurité de la colchicine et de l'aspirine non gastro-résistante, combinées ou seules, chez des patients diabétiques de type 2 à haut risque.",
+      "value": null,
+      "quote": "To evaluate the efficacy and safety of colchicine and non-enteric coated aspirin, combined or alone, to improve cardiovascular outcomes in high-risk patients with type 2 diabetes.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f2",
+      "category": "recruitment_status",
+      "statement": "Statut global : en recrutement.",
+      "value": "RECRUITING",
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.statusModule.overallStatus"
+    },
+    {
+      "id": "f3",
+      "category": "dates",
+      "statement": "Date de début réelle : 2022-12-21.",
+      "value": "2022-12-21",
+      "quote": "2022-12-21",
+      "source_path": "protocolSection.statusModule.startDateStruct.date"
+    },
+    {
+      "id": "f4",
+      "category": "dates",
+      "statement": "Fin primaire estimée : 2027-12.",
+      "value": "2027-12",
+      "quote": "2027-12",
+      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+    },
+    {
+      "id": "f5",
+      "category": "design",
+      "statement": "Essai interventionnel de phase 3.",
+      "value": "PHASE3",
+      "quote": "PHASE3",
+      "source_path": "protocolSection.designModule.phases[0]"
+    },
+    {
+      "id": "f6",
+      "category": "design",
+      "statement": "Allocation randomisée.",
+      "value": null,
+      "quote": "RANDOMIZED",
+      "source_path": "protocolSection.designModule.designInfo.allocation"
+    },
+    {
+      "id": "f7",
+      "category": "design",
+      "statement": "Modèle d'intervention factoriel.",
+      "value": null,
+      "quote": "FACTORIAL",
+      "source_path": "protocolSection.designModule.designInfo.interventionModel"
+    },
+    {
+      "id": "f8",
+      "category": "design",
+      "statement": "Objectif principal : prévention.",
+      "value": null,
+      "quote": "PREVENTION",
+      "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+    },
+    {
+      "id": "f9",
+      "category": "design",
+      "statement": "Masquage quadruple (participant, soignant, investigateur, évaluateur).",
+      "value": null,
+      "quote": "QUADRUPLE",
+      "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+    },
+    {
+      "id": "f10",
+      "category": "arms",
+      "statement": "Bras anti-thrombotique (comparateur actif) pour patients éligibles à l'aspirine.",
+      "value": null,
+      "quote": "For patients eligible for aspirin therapy arm.",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+    },
+    {
+      "id": "f11",
+      "category": "arms",
+      "statement": "Bras anti-inflammatoire (comparateur actif) pour patients non éligibles à l'aspirine.",
+      "value": null,
+      "quote": "For patients ineligible for aspirin therapy arm.",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[2].description"
+    },
+    {
+      "id": "f12",
+      "category": "intervention",
+      "statement": "Aspirine 40 mg non gastro-résistante deux fois par jour.",
+      "value": "40 mg",
+      "quote": "40 mg non-enteric-coated tablet taken twice daily.",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+    },
+    {
+      "id": "f13",
+      "category": "comparator",
+      "statement": "Placebo d'aspirine, comprimé deux fois par jour.",
+      "value": null,
+      "quote": "non-enteric-coated tablet taken twice daily.",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+    },
+    {
+      "id": "f14",
+      "category": "intervention",
+      "statement": "Colchicine 0,5 mg une fois par jour.",
+      "value": "0.5 mg",
+      "quote": "0.5 mg tablet taken once daily",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[2].description"
+    },
+    {
+      "id": "f15",
+      "category": "comparator",
+      "statement": "Placebo de colchicine, comprimé une fois par jour.",
+      "value": null,
+      "quote": "tablet taken once daily.",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[3].description"
+    },
+    {
+      "id": "f16",
+      "category": "outcome_primary",
+      "statement": "Critère principal : premier événement du composite décès CV, arrêt cardiaque réanimé, IDM non fatal, AVC non fatal ou hospitalisation urgente pour angor nécessitant revascularisation.",
+      "value": null,
+      "quote": "First event of the composite of cardiovascular death, resuscitated cardiac arrest, non-fatal myocardial infarction, non-fatal stroke, or urgent hospitalization for angina requiring coronary revascularization.",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+    },
+    {
+      "id": "f17",
+      "category": "outcome_primary",
+      "statement": "Délai : de la randomisation au premier événement, jusqu'à 60 mois.",
+      "value": "60 months",
+      "quote": "From randomization to occurrence of first event, assessed up to 60 months.",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+    },
+    {
+      "id": "f18",
+      "category": "outcome_secondary",
+      "statement": "Critère secondaire : décès cardiovasculaire.",
+      "value": null,
+      "quote": "Cardiovascular Death",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+    },
+    {
+      "id": "f19",
+      "category": "outcome_secondary",
+      "statement": "Critère secondaire : premier épisode de fibrillation atriale.",
+      "value": null,
+      "quote": "First Event of Atrial Fibrillation",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].measure"
+    },
+    {
+      "id": "f20",
+      "category": "outcome_secondary",
+      "statement": "Critère secondaire : première hospitalisation pour insuffisance cardiaque.",
+      "value": null,
+      "quote": "First Occurrence of Heart Failure Hospitalization",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].measure"
+    },
+    {
+      "id": "f21",
+      "category": "outcome_secondary",
+      "statement": "Critère secondaire : évolution du score MoCA aux suivis annuels (hors visite de première année).",
+      "value": null,
+      "quote": "Change from randomization in MoCA score at yearly follow-ups (excluding the first-year visit) until the end-of-study visit.",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[8].description"
+    },
+    {
+      "id": "f22",
+      "category": "inclusion",
+      "statement": "Hommes et femmes de 55 à 80 ans.",
+      "value": "55-80 years",
+      "quote": "Men and women aged 55 to 80 years",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f23",
+      "category": "inclusion",
+      "statement": "Aucun antécédent d'événement clinique lié à une maladie coronarienne.",
+      "value": null,
+      "quote": "No previous history of coronary artery disease-related clinical event",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f24",
+      "category": "inclusion",
+      "statement": "Au moins un facteur de risque, p. ex. diabète depuis 5 ans ou plus.",
+      "value": null,
+      "quote": "Duration of diabetes of 5 years or more,",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f25",
+      "category": "inclusion",
+      "statement": "Facteur de risque : hs-CRP > 2,0 mg/L.",
+      "value": "2.0 mg/L",
+      "quote": "High hs-CRP (\\> 2.0 mg/L),",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f26",
+      "category": "exclusion",
+      "statement": "Exclusion : antécédent d'IDM, angor, revascularisation coronaire, sténose >30 %, AVC, AIT ou insuffisance cardiaque connue.",
+      "value": null,
+      "quote": "Any prior history of myocardial infarction, angina, coronary revascularization, coronary stenosis \\>30%, stroke, transient ischemic attack, or known heart failure",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f27",
+      "category": "exclusion",
+      "statement": "Exclusion : DFGe < 35 mL/min/1,73m2 (MDRD).",
+      "value": "35 mL/min/1.73m2",
+      "quote": "Known chronic renal insufficiency defined as an estimated glomerular filtration rate (eGFR), using the MDRD equation, of \\< 35 mL/min/1.73m2",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f28",
+      "category": "exclusion",
+      "statement": "Ulcère peptique <24 mois ou saignement GI : pas de randomisation aspirine/placebo mais possible pour colchicine/placebo.",
+      "value": null,
+      "quote": "Peptic ulcer diagnosed within the last 24 months or previous gastro-intestinal bleeding, except for mild hemorrhoidal bleeding more than 5 years ago which is permitted (patients meeting this exclusion criterion will not be randomized to receive aspirin or placebo but can be randomized to receive colchicine or placebo)",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f29",
+      "category": "exclusion",
+      "statement": "Traitement chronique actuel par aspirine ou antiplaquettaire : exclu de la randomisation aspirine seulement.",
+      "value": null,
+      "quote": "Current chronic treatment with aspirin or another antiplatelet agent (patients meeting this exclusion criterion will not be randomized to receive aspirin or placebo but can be randomized to receive colchicine or placebo)",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f30",
+      "category": "exclusion",
+      "statement": "Exclusion : utilisation actuelle de colchicine pour d'autres indications.",
+      "value": null,
+      "quote": "Current use of colchicine for other indications (mainly chronic indications consisting of Familial Mediterranean Fever or gout)",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f31",
+      "category": "exclusion",
+      "statement": "Exclusion : MICI ou diarrhée chronique.",
+      "value": null,
+      "quote": "Inflammatory bowel disease (Crohn's disease or ulcerative colitis) or chronic diarrhea",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f32",
+      "category": "exclusion",
+      "statement": "Exclusion : grossesse ou allaitement.",
+      "value": null,
+      "quote": "Female patient who is pregnant, or breast-feeding or is considering becoming pregnant during the study or for 6 months after the last dose of study medication",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f33",
+      "category": "location",
+      "statement": "Site : Montreal Heart Institute, Montréal, Canada.",
+      "value": null,
+      "quote": "Montreal Heart Institute",
+      "source_path": "protocolSection.contactsLocationsModule.locations[2].facility"
+    },
+    {
+      "id": "f34",
+      "category": "location",
+      "statement": "Site : Curtin University, Australie.",
+      "value": null,
+      "quote": "Curtin University",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+    },
+    {
+      "id": "f35",
+      "category": "location",
+      "statement": "Site : CHU de Montpellier, France.",
+      "value": null,
+      "quote": "CHU de Montpellier",
+      "source_path": "protocolSection.contactsLocationsModule.locations[13].facility"
+    }
+  ],
+  "rejected_facts": [],
+  "readability": {
+    "original": {
+      "lang": "en",
+      "score": 10.23,
+      "raw_score": 10.23,
+      "level": "university_graduate",
+      "method": "flesch_reading_ease",
+      "approximate": true,
+      "words": 27
+    },
+    "simple": {
+      "lang": "fr",
+      "score": 56.06,
+      "raw_score": 56.06,
+      "level": "grade_10_12",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 552
+    },
+    "detailed": {
+      "lang": "fr",
+      "score": 39.57,
+      "raw_score": 39.57,
+      "level": "university",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 735
+    }
+  },
+  "verification": {
+    "simple": {
+      "fact_sentences_checked": 32,
+      "fact_sentences_validated": 32,
+      "fact_sentences_flagged": 0
+    },
+    "detailed": {
+      "fact_sentences_checked": 34,
+      "fact_sentences_validated": 34,
+      "fact_sentences_flagged": 0
+    },
+    "facts_extracted": 35,
+    "quotes_found_in_registry": 35
+  },
+  "sentence_lengths": {
+    "simple": {
+      "sentence_count": 35,
+      "mean_sentence_words": 15.77,
+      "max_sentence_words": 28,
+      "sentences_over_15_words": 19
+    },
+    "detailed": {
+      "sentence_count": 39,
+      "mean_sentence_words": 18.85,
+      "max_sentence_words": 38,
+      "sentences_over_15_words": 24
+    }
+  }
+}

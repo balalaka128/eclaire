@@ -1,17 +1,20 @@
-import { readFile, mkdir, writeFile } from 'node:fs/promises';
-import { execFileSync } from 'node:child_process';
-const run = args => execFileSync('/usr/bin/ffmpeg',['-hide_banner','-loglevel','error','-y',...args],{stdio:'inherit'});
-const timeline=JSON.parse(await readFile('.tmp/video-timeline.json','utf8'));
-await mkdir('.tmp/frames',{recursive:true});
-run(['-i',timeline.source,'-an','-c:v','libx264','-preset','medium','-crf','19','-pix_fmt','yuv420p','-movflags','+faststart','video/parcours.mp4']);
-const font='/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf';
-const bold='/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf';
-for(const [i,frame] of timeline.frames.entries()){
-  const n=String(i+1).padStart(2,'0');
-  await writeFile(`.tmp/frames/label-${n}.txt`,frame.label.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace('·','/').replace('×','x')+'\n');
-  run(['-i',frame.capture,'-frames:v','1','-vf',`pad=390:890:0:46:color=0xf7f5ed,drawtext=fontfile=${font}:textfile=.tmp/frames/label-${n}.txt:text_shaping=0:fontsize=16:fontcolor=0x293b35:x=12:y=15`,`.tmp/frames/${n}.png`]);
+import {execFileSync} from 'node:child_process';
+import {writeFileSync} from 'node:fs';
+const skill=process.env.FFMPEG_SKILL_DIR||'/home/claude/.codex/skills/ffmpeg-skill';
+const run=(name,args)=>{
+ const result=execFileSync('python3',[`${skill}/scripts/${name}.py`,...args],{encoding:'utf8',stdio:['ignore','pipe','inherit']});
+ return JSON.parse(result.replace(/"mtime_ns":\s*(\d+)/g, '"mtime_ns":"$1"'));
+};
+const checked=[];
+for(const [name,aspect] of [['parcours','195:422'],['zal','8:5']]){
+ const output=`video/${name}.mp4`;
+ run('probe',[`.tmp/${name}.webm`,'--json']);
+ run('export',[`.tmp/${name}.webm`,'--preset','youtube','--no-scale','--crf','19','-o',output,'--overwrite','--dry-run','--json']);
+ const result=run('export',[`.tmp/${name}.webm`,'--preset','youtube','--no-scale','--crf','19','-o',output,'--overwrite','--json']);
+ const identity=result.output_identity;
+ const check=run('check',[output,'--platform','custom','--aspect',aspect,'--no-loudness','--expect-identity',`${identity.size}:${identity.mtime_ns}`,'--json']);
+ checked.push({output,summary:result.probe||result.summary,check});
+ run('look',[output,'--tiles',name==='parcours'?'4x3':'3x2','--width',name==='parcours'?'1560':'1440','--no-timecode','-o',name==='parcours'?'video/kadry.jpg':'video/zal-kadry.jpg','--overwrite','--json']);
+ console.log(JSON.stringify({output,ok:check.ok}));
 }
-await writeFile('.tmp/frames/title.txt','ECLAIRE / CARNET DE ROUTE\n');
-await writeFile('.tmp/frames/subtitle.txt','Parcours patient / WebKit / 390 x 844 / DPR 3 / 14 novembre 2026\n');
-run(['-framerate','1','-start_number','1','-i','.tmp/frames/%02d.png','-vf',`tile=4x3:padding=20:margin=24:color=0xe8e8de,pad=iw:ih+122:0:122:color=0xe8e8de,drawtext=fontfile=${bold}:textfile=.tmp/frames/title.txt:text_shaping=0:fontsize=32:fontcolor=0x293b35:x=24:y=25,drawtext=fontfile=${font}:textfile=.tmp/frames/subtitle.txt:text_shaping=0:fontsize=20:fontcolor=0x4b5c48:x=24:y=78`,'-frames:v','1','-q:v','2','video/kadry.jpg']);
-console.log('Créés : video/parcours.mp4 et video/kadry.jpg');
+writeFileSync('video/media-checks.json',JSON.stringify(checked,null,2));

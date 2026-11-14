@@ -1,0 +1,2450 @@
+{
+  "title": {
+    "text": "Diabète de type 2 : une prise de sang pour comprendre le calcium des artères ?",
+    "fact_ids": [
+      "f1",
+      "f7",
+      "f10"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Diabète de type 2 : une prise de sang pour comprendre le calcium des artères ?",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "Role of Circulating Pyrophosphate as a Biomarker of Mediacalcinosis in Type 2 Diabetic Patients",
+        "source_path": "protocolSection.identificationModule.briefTitle"
+      },
+      {
+        "fact_id": "f7",
+        "quote": "We propose to test this hypothesis in a pilot study characterizing plasma PPi levels, in relation to ENPP1 activity, in type 2 diabetic patients.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      },
+      {
+        "fact_id": "f10",
+        "quote": "Type 2 Diabetes",
+        "source_path": "protocolSection.conditionsModule.conditions[0]"
+      }
+    ]
+  },
+  "summary": {
+    "text": "L'étude mesure une substance du sang et le calcium dans les artères.",
+    "fact_ids": [
+      "f7",
+      "f8",
+      "f16"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "L'étude mesure une substance du sang et le calcium dans les artères.",
+    "original": [
+      {
+        "fact_id": "f7",
+        "quote": "We propose to test this hypothesis in a pilot study characterizing plasma PPi levels, in relation to ENPP1 activity, in type 2 diabetic patients.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      },
+      {
+        "fact_id": "f8",
+        "quote": "The aim of the study is also to determine if there is a link between blood PPi levels and the progression of calcifications in arteries.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      },
+      {
+        "fact_id": "f16",
+        "quote": "Plasmatic PPi level, ENPI level and CT-scan of coronary arteries and lower limbs arteries",
+        "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+      }
+    ]
+  },
+  "correction_attempted": true,
+  "corrected_sentences": 2,
+  "initially_flagged_sentences": 2,
+  "correction_error": null,
+  "status": "validated",
+  "sections": [
+    {
+      "heading": "Explique-moi ce projet",
+      "simple": [
+        {
+          "text": "Chez les personnes avec un diabète de type 2, du calcium peut se déposer dans la paroi des artères.",
+          "fact_ids": [
+            "f1",
+            "f10"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Chez les personnes avec un diabète de type 2, du calcium peut se déposer dans la paroi des artères.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Role of Circulating Pyrophosphate as a Biomarker of Mediacalcinosis in Type 2 Diabetic Patients",
+              "source_path": "protocolSection.identificationModule.briefTitle"
+            },
+            {
+              "fact_id": "f10",
+              "quote": "Type 2 Diabetes",
+              "source_path": "protocolSection.conditionsModule.conditions[0]"
+            }
+          ]
+        },
+        {
+          "text": "Selon les chercheurs, une baisse du pyrophosphate, une substance présente dans le sang, pourrait favoriser ces dépôts.",
+          "fact_ids": [
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Selon les chercheurs, une baisse du pyrophosphate, une substance présente dans le sang, pourrait favoriser ces dépôts.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "ENPP1 activity is decreased and APL activity increased in insulin-resistant subjects, which could contribute to a decrease in tissue and circulating PPi, and thus favor a tissue pro-calcifying balance.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "L'étude mesure donc ce pyrophosphate par une prise de sang et le compare à une valeur de référence.",
+          "fact_ids": [
+            "f17",
+            "f18"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude mesure donc ce pyrophosphate par une prise de sang et le compare à une valeur de référence.",
+          "original": [
+            {
+              "fact_id": "f17",
+              "quote": "Plasmatic PPi level dosage at visit 1",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f18",
+              "quote": "Measurement of plasma inorganic pyrophosphate level in Type 2 diabetes patients and comparaison with a laboratory reference value",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Elle cherche ensuite un lien entre ce taux sanguin et l'évolution du calcium dans les artères.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle cherche ensuite un lien entre ce taux sanguin et l'évolution du calcium dans les artères.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "The aim of the study is also to determine if there is a link between blood PPi levels and the progression of calcifications in arteries.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "L'étude recrute actuellement des participants.",
+          "fact_ids": [
+            "f3"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude recrute actuellement des participants.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude PPi-Diab porte sur le pyrophosphate circulant, une substance du sang, chez les patients avec un diabète de type 2.",
+          "fact_ids": [
+            "f1",
+            "f2",
+            "f10"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude PPi-Diab porte sur le pyrophosphate circulant, une substance du sang, chez les patients avec un diabète de type 2.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Role of Circulating Pyrophosphate as a Biomarker of Mediacalcinosis in Type 2 Diabetic Patients",
+              "source_path": "protocolSection.identificationModule.briefTitle"
+            },
+            {
+              "fact_id": "f2",
+              "quote": "PPi-Diab",
+              "source_path": "protocolSection.identificationModule.acronym"
+            },
+            {
+              "fact_id": "f10",
+              "quote": "Type 2 Diabetes",
+              "source_path": "protocolSection.conditionsModule.conditions[0]"
+            }
+          ]
+        },
+        {
+          "text": "Elle cherche à savoir si ce pyrophosphate peut servir de marqueur biologique de la médiacalcinose, c'est-à-dire des dépôts de calcium dans la paroi des artères.",
+          "fact_ids": [
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle cherche à savoir si ce pyrophosphate peut servir de marqueur biologique de la médiacalcinose, c'est-à-dire des dépôts de calcium dans la paroi des artères.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Role of Circulating Pyrophosphate as a Biomarker of Mediacalcinosis in Type 2 Diabetic Patients",
+              "source_path": "protocolSection.identificationModule.briefTitle"
+            }
+          ]
+        },
+        {
+          "text": "Chez les personnes résistantes à l'insuline, l'activité de l'enzyme ENPP1 est diminuée et celle de l'enzyme ALP est augmentée.",
+          "fact_ids": [
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Chez les personnes résistantes à l'insuline, l'activité de l'enzyme ENPP1 est diminuée et celle de l'enzyme ALP est augmentée.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "ENPP1 activity is decreased and APL activity increased in insulin-resistant subjects, which could contribute to a decrease in tissue and circulating PPi, and thus favor a tissue pro-calcifying balance.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Selon l'hypothèse des chercheurs, cela pourrait faire baisser le pyrophosphate et favoriser le dépôt de calcium dans les tissus.",
+          "fact_ids": [
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Selon l'hypothèse des chercheurs, cela pourrait faire baisser le pyrophosphate et favoriser le dépôt de calcium dans les tissus.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "ENPP1 activity is decreased and APL activity increased in insulin-resistant subjects, which could contribute to a decrease in tissue and circulating PPi, and thus favor a tissue pro-calcifying balance.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Il s'agit d'une étude pilote qui décrit le taux de pyrophosphate dans le plasma en lien avec l'activité de l'ENPP1.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il s'agit d'une étude pilote qui décrit le taux de pyrophosphate dans le plasma en lien avec l'activité de l'ENPP1.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "We propose to test this hypothesis in a pilot study characterizing plasma PPi levels, in relation to ENPP1 activity, in type 2 diabetic patients.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Le taux mesuré sera comparé à une valeur de référence du laboratoire.",
+          "fact_ids": [
+            "f18"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le taux mesuré sera comparé à une valeur de référence du laboratoire.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "Measurement of plasma inorganic pyrophosphate level in Type 2 diabetes patients and comparaison with a laboratory reference value",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "L'étude veut aussi savoir s'il existe un lien entre le taux sanguin de pyrophosphate et l'évolution des calcifications dans les artères.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude veut aussi savoir s'il existe un lien entre le taux sanguin de pyrophosphate et l'évolution des calcifications dans les artères.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "The aim of the study is also to determine if there is a link between blood PPi levels and the progression of calcifications in arteries.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "L'étude recrute actuellement des participants.",
+          "fact_ids": [
+            "f3"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude recrute actuellement des participants.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f1",
+          "quote": "Role of Circulating Pyrophosphate as a Biomarker of Mediacalcinosis in Type 2 Diabetic Patients",
+          "source_path": "protocolSection.identificationModule.briefTitle"
+        },
+        {
+          "fact_id": "f10",
+          "quote": "Type 2 Diabetes",
+          "source_path": "protocolSection.conditionsModule.conditions[0]"
+        },
+        {
+          "fact_id": "f9",
+          "quote": "ENPP1 activity is decreased and APL activity increased in insulin-resistant subjects, which could contribute to a decrease in tissue and circulating PPi, and thus favor a tissue pro-calcifying balance.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "Plasmatic PPi level dosage at visit 1",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "Measurement of plasma inorganic pyrophosphate level in Type 2 diabetes patients and comparaison with a laboratory reference value",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f8",
+          "quote": "The aim of the study is also to determine if there is a link between blood PPi levels and the progression of calcifications in arteries.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f3",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.statusModule.overallStatus"
+        },
+        {
+          "fact_id": "f2",
+          "quote": "PPi-Diab",
+          "source_path": "protocolSection.identificationModule.acronym"
+        },
+        {
+          "fact_id": "f7",
+          "quote": "We propose to test this hypothesis in a pilot study characterizing plasma PPi levels, in relation to ENPP1 activity, in type 2 diabetic patients.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        }
+      ]
+    },
+    {
+      "heading": "Pour qui est-ce fait ?",
+      "simple": [
+        {
+          "text": "L'étude concerne des hommes âgés de 40 à 70 ans.",
+          "fact_ids": [
+            "f22",
+            "f42"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude concerne des hommes âgés de 40 à 70 ans.",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "Adult men (between 40 and 70 years of age).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f42",
+              "quote": "MALE",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            }
+          ]
+        },
+        {
+          "text": "Le traitement doit inclure au moins un iSGLT2, une famille de médicaments du diabète, avec ou sans insuline.",
+          "fact_ids": [
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le traitement doit inclure au moins un iSGLT2, une famille de médicaments du diabète, avec ou sans insuline.",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "Treated with insulin therapy (single or multi-injections) or not. - Whose treatment includes at least one iSGLT2.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "L'HbA1c, qui reflète la moyenne du sucre dans le sang, doit être sous 8 % ou au-dessus de 9 %.",
+          "fact_ids": [
+            "f26"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'HbA1c, qui reflète la moyenne du sucre dans le sang, doit être sous 8 % ou au-dessus de 9 %.",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "Balanced with HbA1c \\< 8% according to patient's personalized objectives, or unbalanced with HbA1c \\> 9%.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Une maladie grave empêche de participer : cirrhose avancée du foie, maladie des reins dès le stade 3, cancer ou inflammation active.",
+          "fact_ids": [
+            "f33",
+            "f34",
+            "f39",
+            "f40"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une maladie grave empêche de participer : cirrhose avancée du foie, maladie des reins dès le stade 3, cancer ou inflammation active.",
+          "original": [
+            {
+              "fact_id": "f33",
+              "quote": "Patient with decompensated hepatic cirrhosis (Child C and above, score 10 to 15 points).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "Patients with chronic kidney disease (from stage 3, i.e. GFR \\< 59 ml/min/1.73 m2).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f39",
+              "quote": "Patient with active cancer.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f40",
+              "quote": "Patient with an active inflammatory pathology.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Une fracture de moins de 3 mois, une ostéoporose traitée (os fragiles) ou un manque de vitamine D non compensé excluent la participation.",
+          "fact_ids": [
+            "f35",
+            "f37",
+            "f38"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une fracture de moins de 3 mois, une ostéoporose traitée (os fragiles) ou un manque de vitamine D non compensé excluent la participation.",
+          "original": [
+            {
+              "fact_id": "f35",
+              "quote": "Patient with a recent fracture (within the last 3 months).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f37",
+              "quote": "Patient with known, treated osteoporosis.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f38",
+              "quote": "Patient with unsupplemented vitamin D deficiency.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les hommes traités par AVK, un médicament qui fluidifie le sang, ou par bisphosphonates, pour les os, sont exclus.",
+          "fact_ids": [
+            "f36"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les hommes traités par AVK, un médicament qui fluidifie le sang, ou par bisphosphonates, pour les os, sont exclus.",
+          "original": [
+            {
+              "fact_id": "f36",
+              "quote": "Patient treated with AVK or biphosphonates.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Il faut habiter les Alpes-Maritimes ou le Var, sans être sous tutelle ou curatelle, ni déjà dans une autre étude.",
+          "fact_ids": [
+            "f29",
+            "f30",
+            "f32"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il faut habiter les Alpes-Maritimes ou le Var, sans être sous tutelle ou curatelle, ni déjà dans une autre étude.",
+          "original": [
+            {
+              "fact_id": "f29",
+              "quote": "Patient already included in another study.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f30",
+              "quote": "Patient living in a department other than Alpes-Maritimes or Var.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f32",
+              "quote": "Patient deprived of liberty by administrative or judicial decision, under guardianship or curatorship.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude s'adresse à des hommes adultes de 40 à 70 ans, ayant un diabète de type deux depuis plus de 6 mois, défini selon les critères de l'ADA ou de la HAS.",
+          "fact_ids": [
+            "f22",
+            "f23",
+            "f42",
+            "f43",
+            "f44"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude s'adresse à des hommes adultes de 40 à 70 ans, ayant un diabète de type deux depuis plus de 6 mois, défini selon les critères de l'ADA ou de la HAS.",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "Adult men (between 40 and 70 years of age).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "T2DM defined according to ADA or HAS criteria, evolving for more than 6 months",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f42",
+              "quote": "MALE",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            },
+            {
+              "fact_id": "f43",
+              "quote": "40 Years",
+              "source_path": "protocolSection.eligibilityModule.minimumAge"
+            },
+            {
+              "fact_id": "f44",
+              "quote": "70 Years",
+              "source_path": "protocolSection.eligibilityModule.maximumAge"
+            }
+          ]
+        },
+        {
+          "text": "Le diabète peut être compliqué d'une atteinte des yeux (rétinopathie), des reins avec une clairance de la créatinine supérieure à 60 ml/min, des artères des jambes, du cœur, ou d'un accident vasculaire cérébral.",
+          "fact_ids": [
+            "f24"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le diabète peut être compliqué d'une atteinte des yeux (rétinopathie), des reins avec une clairance de la créatinine supérieure à 60 ml/min, des artères des jambes, du cœur, ou d'un accident vasculaire cérébral.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "Complicated by diabetic retinopathy and/or diabetic nephropathy (creatinine clearance \\> 60 ml/min) and/or peripheral arterial disease and/or ischemic heart disease and/or stroke.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les participants peuvent avoir un excès de cholestérol (LDLc supérieur à 1,90) et/ou fumer ou avoir fumé.",
+          "fact_ids": [
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participants peuvent avoir un excès de cholestérol (LDLc supérieur à 1,90) et/ou fumer ou avoir fumé.",
+          "original": [
+            {
+              "fact_id": "f25",
+              "quote": "With dyslipidemia (LDLc \\> 1.90) and/or a history of past or active smoking.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Le diabète peut être équilibré, avec une HbA1c inférieure à 8 % selon les objectifs personnels, ou déséquilibré, avec une HbA1c supérieure à 9 %.",
+          "fact_ids": [
+            "f26"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le diabète peut être équilibré, avec une HbA1c inférieure à 8 % selon les objectifs personnels, ou déséquilibré, avec une HbA1c supérieure à 9 %.",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "Balanced with HbA1c \\< 8% according to patient's personalized objectives, or unbalanced with HbA1c \\> 9%.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Le traitement doit comprendre au moins un iSGLT2, avec ou sans insuline en une ou plusieurs injections.",
+          "fact_ids": [
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le traitement doit comprendre au moins un iSGLT2, avec ou sans insuline en une ou plusieurs injections.",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "Treated with insulin therapy (single or multi-injections) or not. - Whose treatment includes at least one iSGLT2.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Sont exclues les personnes avec une cirrhose du foie décompensée (Child C et plus), une maladie rénale chronique à partir du stade 3 (DFG inférieur à 59 ml/min/1,73 m2), un cancer actif ou une maladie inflammatoire active.",
+          "fact_ids": [
+            "f33",
+            "f34",
+            "f39",
+            "f40"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sont exclues les personnes avec une cirrhose du foie décompensée (Child C et plus), une maladie rénale chronique à partir du stade 3 (DFG inférieur à 59 ml/min/1,73 m2), un cancer actif ou une maladie inflammatoire active.",
+          "original": [
+            {
+              "fact_id": "f33",
+              "quote": "Patient with decompensated hepatic cirrhosis (Child C and above, score 10 to 15 points).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "Patients with chronic kidney disease (from stage 3, i.e. GFR \\< 59 ml/min/1.73 m2).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f39",
+              "quote": "Patient with active cancer.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f40",
+              "quote": "Patient with an active inflammatory pathology.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ne peuvent pas non plus participer les personnes avec une fracture dans les 3 derniers mois, une ostéoporose connue et traitée, un manque de vitamine D non supplémenté, ou traitées par AVK ou bisphosphonates.",
+          "fact_ids": [
+            "f35",
+            "f36",
+            "f37",
+            "f38"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ne peuvent pas non plus participer les personnes avec une fracture dans les 3 derniers mois, une ostéoporose connue et traitée, un manque de vitamine D non supplémenté, ou traitées par AVK ou bisphosphonates.",
+          "original": [
+            {
+              "fact_id": "f35",
+              "quote": "Patient with a recent fracture (within the last 3 months).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f36",
+              "quote": "Patient treated with AVK or biphosphonates.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f37",
+              "quote": "Patient with known, treated osteoporosis.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f38",
+              "quote": "Patient with unsupplemented vitamin D deficiency.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Enfin, sont exclues les personnes déjà incluses dans une autre étude, vivant hors des Alpes-Maritimes et du Var, refusant leur consentement, privées de liberté, sous tutelle ou curatelle, ou dans une situation jugée incompatible par l'investigateur.",
+          "fact_ids": [
+            "f29",
+            "f30",
+            "f31",
+            "f32",
+            "f41"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Enfin, sont exclues les personnes déjà incluses dans une autre étude, vivant hors des Alpes-Maritimes et du Var, refusant leur consentement, privées de liberté, sous tutelle ou curatelle, ou dans une situation jugée incompatible par l'investigateur.",
+          "original": [
+            {
+              "fact_id": "f29",
+              "quote": "Patient already included in another study.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f30",
+              "quote": "Patient living in a department other than Alpes-Maritimes or Var.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "Patient refusing to give consent.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f32",
+              "quote": "Patient deprived of liberty by administrative or judicial decision, under guardianship or curatorship.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f41",
+              "quote": "Patient in a particular situation judged incompatible with the study by the investigator.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f22",
+          "quote": "Adult men (between 40 and 70 years of age).",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f42",
+          "quote": "MALE",
+          "source_path": "protocolSection.eligibilityModule.sex"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "Treated with insulin therapy (single or multi-injections) or not. - Whose treatment includes at least one iSGLT2.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f26",
+          "quote": "Balanced with HbA1c \\< 8% according to patient's personalized objectives, or unbalanced with HbA1c \\> 9%.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f33",
+          "quote": "Patient with decompensated hepatic cirrhosis (Child C and above, score 10 to 15 points).",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f34",
+          "quote": "Patients with chronic kidney disease (from stage 3, i.e. GFR \\< 59 ml/min/1.73 m2).",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f39",
+          "quote": "Patient with active cancer.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f40",
+          "quote": "Patient with an active inflammatory pathology.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f35",
+          "quote": "Patient with a recent fracture (within the last 3 months).",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f37",
+          "quote": "Patient with known, treated osteoporosis.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f38",
+          "quote": "Patient with unsupplemented vitamin D deficiency.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f36",
+          "quote": "Patient treated with AVK or biphosphonates.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f29",
+          "quote": "Patient already included in another study.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "Patient living in a department other than Alpes-Maritimes or Var.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f32",
+          "quote": "Patient deprived of liberty by administrative or judicial decision, under guardianship or curatorship.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "T2DM defined according to ADA or HAS criteria, evolving for more than 6 months",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f43",
+          "quote": "40 Years",
+          "source_path": "protocolSection.eligibilityModule.minimumAge"
+        },
+        {
+          "fact_id": "f44",
+          "quote": "70 Years",
+          "source_path": "protocolSection.eligibilityModule.maximumAge"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "Complicated by diabetic retinopathy and/or diabetic nephropathy (creatinine clearance \\> 60 ml/min) and/or peripheral arterial disease and/or ischemic heart disease and/or stroke.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f25",
+          "quote": "With dyslipidemia (LDLc \\> 1.90) and/or a history of past or active smoking.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f31",
+          "quote": "Patient refusing to give consent.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f41",
+          "quote": "Patient in a particular situation judged incompatible with the study by the investigator.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        }
+      ]
+    },
+    {
+      "heading": "À quoi ressemblera ma participation ?",
+      "simple": [
+        {
+          "text": "Tous les participants suivent le même programme, dans un seul groupe.",
+          "fact_ids": [
+            "f12",
+            "f16"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Tous les participants suivent le même programme, dans un seul groupe.",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "SINGLE_GROUP",
+              "source_path": "protocolSection.designModule.designInfo.interventionModel"
+            },
+            {
+              "fact_id": "f16",
+              "quote": "Plasmatic PPi level, ENPI level and CT-scan of coronary arteries and lower limbs arteries",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+            }
+          ]
+        },
+        {
+          "text": "Lors de la première visite, une prise de sang est faite le matin, à jeun, c'est-à-dire sans avoir mangé.",
+          "fact_ids": [
+            "f17",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Lors de la première visite, une prise de sang est faite le matin, à jeun, c'est-à-dire sans avoir mangé.",
+          "original": [
+            {
+              "fact_id": "f17",
+              "quote": "Plasmatic PPi level dosage at visit 1",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "Blood samples are taken during first visit, in the morning, after fasting",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Cette prise de sang mesure le pyrophosphate et l'activité de l'ENPP1, une protéine du corps liée au pyrophosphate.",
+          "fact_ids": [
+            "f7",
+            "f9",
+            "f16"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Cette prise de sang mesure le pyrophosphate et l'activité de l'ENPP1, une protéine du corps liée au pyrophosphate.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "We propose to test this hypothesis in a pilot study characterizing plasma PPi levels, in relation to ENPP1 activity, in type 2 diabetic patients.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f9",
+              "quote": "ENPP1 activity is decreased and APL activity increased in insulin-resistant subjects, which could contribute to a decrease in tissue and circulating PPi, and thus favor a tissue pro-calcifying balance.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f16",
+              "quote": "Plasmatic PPi level, ENPI level and CT-scan of coronary arteries and lower limbs arteries",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+            }
+          ]
+        },
+        {
+          "text": "Un scanner, un examen d'imagerie aux rayons X, observe les artères du cœur et des jambes.",
+          "fact_ids": [
+            "f16",
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un scanner, un examen d'imagerie aux rayons X, observe les artères du cœur et des jambes.",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "Plasmatic PPi level, ENPI level and CT-scan of coronary arteries and lower limbs arteries",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "The coronary and lower limb calcification score will be determined using a non-contrast Computed tomography scan of the coronary arteries and lower limbs",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Pour ce scanner, aucun produit de contraste n'est injecté pour colorer les vaisseaux.",
+          "fact_ids": [
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pour ce scanner, aucun produit de contraste n'est injecté pour colorer les vaisseaux.",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "The coronary and lower limb calcification score will be determined using a non-contrast Computed tomography scan of the coronary arteries and lower limbs",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Les images servent à calculer un score de calcium dans ces artères.",
+          "fact_ids": [
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les images servent à calculer un score de calcium dans ces artères.",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "The coronary and lower limb calcification score will be determined using a non-contrast Computed tomography scan of the coronary arteries and lower limbs",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Tous les participants font partie d'un seul groupe et savent quels examens ils passent.",
+          "fact_ids": [
+            "f12",
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Tous les participants font partie d'un seul groupe et savent quels examens ils passent.",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "SINGLE_GROUP",
+              "source_path": "protocolSection.designModule.designInfo.interventionModel"
+            },
+            {
+              "fact_id": "f14",
+              "quote": "NONE",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+            }
+          ]
+        },
+        {
+          "text": "L'étude a un but diagnostique et ne correspond pas à une phase de développement d'un médicament.",
+          "fact_ids": [
+            "f13",
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude a un but diagnostique et ne correspond pas à une phase de développement d'un médicament.",
+          "original": [
+            {
+              "fact_id": "f13",
+              "quote": "DIAGNOSTIC",
+              "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "NA",
+              "source_path": "protocolSection.designModule.phases[0]"
+            }
+          ]
+        },
+        {
+          "text": "Lors de la première visite, une prise de sang est réalisée le matin, à jeun.",
+          "fact_ids": [
+            "f17",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Lors de la première visite, une prise de sang est réalisée le matin, à jeun.",
+          "original": [
+            {
+              "fact_id": "f17",
+              "quote": "Plasmatic PPi level dosage at visit 1",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "Blood samples are taken during first visit, in the morning, after fasting",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Elle permet de mesurer le taux de pyrophosphate inorganique dans le plasma, ainsi que le niveau d'ENPI.",
+          "fact_ids": [
+            "f16",
+            "f18"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle permet de mesurer le taux de pyrophosphate inorganique dans le plasma, ainsi que le niveau d'ENPI.",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "Plasmatic PPi level, ENPI level and CT-scan of coronary arteries and lower limbs arteries",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+            },
+            {
+              "fact_id": "f18",
+              "quote": "Measurement of plasma inorganic pyrophosphate level in Type 2 diabetes patients and comparaison with a laboratory reference value",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Un scanner sans produit de contraste des artères du cœur (coronaires) et des membres inférieurs est également prévu.",
+          "fact_ids": [
+            "f16",
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un scanner sans produit de contraste des artères du cœur (coronaires) et des membres inférieurs est également prévu.",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "Plasmatic PPi level, ENPI level and CT-scan of coronary arteries and lower limbs arteries",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "The coronary and lower limb calcification score will be determined using a non-contrast Computed tomography scan of the coronary arteries and lower limbs",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Ce scanner sert à déterminer un score de calcification des artères coronaires et des membres inférieurs.",
+          "fact_ids": [
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ce scanner sert à déterminer un score de calcification des artères coronaires et des membres inférieurs.",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "The coronary and lower limb calcification score will be determined using a non-contrast Computed tomography scan of the coronary arteries and lower limbs",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f12",
+          "quote": "SINGLE_GROUP",
+          "source_path": "protocolSection.designModule.designInfo.interventionModel"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "Plasmatic PPi level, ENPI level and CT-scan of coronary arteries and lower limbs arteries",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "Plasmatic PPi level dosage at visit 1",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "Blood samples are taken during first visit, in the morning, after fasting",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f7",
+          "quote": "We propose to test this hypothesis in a pilot study characterizing plasma PPi levels, in relation to ENPP1 activity, in type 2 diabetic patients.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f9",
+          "quote": "ENPP1 activity is decreased and APL activity increased in insulin-resistant subjects, which could contribute to a decrease in tissue and circulating PPi, and thus favor a tissue pro-calcifying balance.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "The coronary and lower limb calcification score will be determined using a non-contrast Computed tomography scan of the coronary arteries and lower limbs",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f14",
+          "quote": "NONE",
+          "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "DIAGNOSTIC",
+          "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "NA",
+          "source_path": "protocolSection.designModule.phases[0]"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "Measurement of plasma inorganic pyrophosphate level in Type 2 diabetes patients and comparaison with a laboratory reference value",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        }
+      ]
+    },
+    {
+      "heading": "Pourquoi participer ?",
+      "simple": [
+        {
+          "text": "L'étude veut mieux comprendre le rôle du pyrophosphate chez les hommes avec un diabète de type 2.",
+          "fact_ids": [
+            "f7",
+            "f10"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude veut mieux comprendre le rôle du pyrophosphate chez les hommes avec un diabète de type 2.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "We propose to test this hypothesis in a pilot study characterizing plasma PPi levels, in relation to ENPP1 activity, in type 2 diabetic patients.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f10",
+              "quote": "Type 2 Diabetes",
+              "source_path": "protocolSection.conditionsModule.conditions[0]"
+            }
+          ]
+        },
+        {
+          "text": "C'est une étude pilote, donc une première étude pour décrire ce taux sanguin.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "C'est une étude pilote, donc une première étude pour décrire ce taux sanguin.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "We propose to test this hypothesis in a pilot study characterizing plasma PPi levels, in relation to ENPP1 activity, in type 2 diabetic patients.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Son but est de savoir si ce taux peut signaler la présence de calcium dans les artères.",
+          "fact_ids": [
+            "f1",
+            "f13"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Son but est de savoir si ce taux peut signaler la présence de calcium dans les artères.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Role of Circulating Pyrophosphate as a Biomarker of Mediacalcinosis in Type 2 Diabetic Patients",
+              "source_path": "protocolSection.identificationModule.briefTitle"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "DIAGNOSTIC",
+              "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude vise à mieux comprendre le lien entre le pyrophosphate sanguin et les dépôts de calcium des artères chez les personnes avec un diabète de type 2.",
+          "fact_ids": [
+            "f1",
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude vise à mieux comprendre le lien entre le pyrophosphate sanguin et les dépôts de calcium des artères chez les personnes avec un diabète de type 2.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Role of Circulating Pyrophosphate as a Biomarker of Mediacalcinosis in Type 2 Diabetic Patients",
+              "source_path": "protocolSection.identificationModule.briefTitle"
+            },
+            {
+              "fact_id": "f8",
+              "quote": "The aim of the study is also to determine if there is a link between blood PPi levels and the progression of calcifications in arteries.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Elle a un but diagnostique : savoir si ce pyrophosphate peut servir de marqueur biologique de la médiacalcinose.",
+          "fact_ids": [
+            "f1",
+            "f13"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle a un but diagnostique : savoir si ce pyrophosphate peut servir de marqueur biologique de la médiacalcinose.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Role of Circulating Pyrophosphate as a Biomarker of Mediacalcinosis in Type 2 Diabetic Patients",
+              "source_path": "protocolSection.identificationModule.briefTitle"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "DIAGNOSTIC",
+              "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+            }
+          ]
+        },
+        {
+          "text": "Comme étude pilote, elle sert d'abord à décrire les taux de pyrophosphate en lien avec l'activité de l'ENPP1.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comme étude pilote, elle sert d'abord à décrire les taux de pyrophosphate en lien avec l'activité de l'ENPP1.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "We propose to test this hypothesis in a pilot study characterizing plasma PPi levels, in relation to ENPP1 activity, in type 2 diabetic patients.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Les participants passent un scanner qui détermine un score de calcification de leurs artères coronaires et des membres inférieurs.",
+          "fact_ids": [
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participants passent un scanner qui détermine un score de calcification de leurs artères coronaires et des membres inférieurs.",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "The coronary and lower limb calcification score will be determined using a non-contrast Computed tomography scan of the coronary arteries and lower limbs",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f7",
+          "quote": "We propose to test this hypothesis in a pilot study characterizing plasma PPi levels, in relation to ENPP1 activity, in type 2 diabetic patients.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f10",
+          "quote": "Type 2 Diabetes",
+          "source_path": "protocolSection.conditionsModule.conditions[0]"
+        },
+        {
+          "fact_id": "f1",
+          "quote": "Role of Circulating Pyrophosphate as a Biomarker of Mediacalcinosis in Type 2 Diabetic Patients",
+          "source_path": "protocolSection.identificationModule.briefTitle"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "DIAGNOSTIC",
+          "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+        },
+        {
+          "fact_id": "f8",
+          "quote": "The aim of the study is also to determine if there is a link between blood PPi levels and the progression of calcifications in arteries.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "The coronary and lower limb calcification score will be determined using a non-contrast Computed tomography scan of the coronary arteries and lower limbs",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+        }
+      ]
+    },
+    {
+      "heading": "Que demander à votre médecin ?",
+      "simple": [
+        {
+          "text": "Mon HbA1c, la moyenne du sucre dans le sang, correspond-elle aux valeurs demandées ?",
+          "fact_ids": [
+            "f26"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mon HbA1c, la moyenne du sucre dans le sang, correspond-elle aux valeurs demandées ?",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "Balanced with HbA1c \\< 8% according to patient's personalized objectives, or unbalanced with HbA1c \\> 9%.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Mon iSGLT2 et mes autres médicaments sont-ils compatibles avec l'étude ?",
+          "fact_ids": [
+            "f27",
+            "f36"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mon iSGLT2 et mes autres médicaments sont-ils compatibles avec l'étude ?",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "Treated with insulin therapy (single or multi-injections) or not. - Whose treatment includes at least one iSGLT2.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f36",
+              "quote": "Patient treated with AVK or biphosphonates.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Comment se passent la prise de sang à jeun et le scanner des artères ?",
+          "fact_ids": [
+            "f16",
+            "f19",
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment se passent la prise de sang à jeun et le scanner des artères ?",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "Plasmatic PPi level, ENPI level and CT-scan of coronary arteries and lower limbs arteries",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "Blood samples are taken during first visit, in the morning, after fasting",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "The coronary and lower limb calcification score will be determined using a non-contrast Computed tomography scan of the coronary arteries and lower limbs",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        },
+        {
+          "text": "Comment organiser les déplacements et les rendez-vous ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'ancienneté de mon diabète et mon HbA1c correspondent-elles aux critères de l'étude ?",
+          "fact_ids": [
+            "f23",
+            "f26"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'ancienneté de mon diabète et mon HbA1c correspondent-elles aux critères de l'étude ?",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "T2DM defined according to ADA or HAS criteria, evolving for more than 6 months",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f26",
+              "quote": "Balanced with HbA1c \\< 8% according to patient's personalized objectives, or unbalanced with HbA1c \\> 9%.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Mes médicaments, comme un iSGLT2, un AVK ou un bisphosphonate, sont-ils compatibles avec l'étude ?",
+          "fact_ids": [
+            "f27",
+            "f36"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mes médicaments, comme un iSGLT2, un AVK ou un bisphosphonate, sont-ils compatibles avec l'étude ?",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "Treated with insulin therapy (single or multi-injections) or not. - Whose treatment includes at least one iSGLT2.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f36",
+              "quote": "Patient treated with AVK or biphosphonates.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "L'état de mes reins, de mon foie ou de mes os pourrait-il empêcher la participation ?",
+          "fact_ids": [
+            "f33",
+            "f34",
+            "f35",
+            "f37"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'état de mes reins, de mon foie ou de mes os pourrait-il empêcher la participation ?",
+          "original": [
+            {
+              "fact_id": "f33",
+              "quote": "Patient with decompensated hepatic cirrhosis (Child C and above, score 10 to 15 points).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "Patients with chronic kidney disease (from stage 3, i.e. GFR \\< 59 ml/min/1.73 m2).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "Patient with a recent fracture (within the last 3 months).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f37",
+              "quote": "Patient with known, treated osteoporosis.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Comment se déroule la première visite, avec la prise de sang le matin à jeun ?",
+          "fact_ids": [
+            "f17",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment se déroule la première visite, avec la prise de sang le matin à jeun ?",
+          "original": [
+            {
+              "fact_id": "f17",
+              "quote": "Plasmatic PPi level dosage at visit 1",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "Blood samples are taken during first visit, in the morning, after fasting",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Comment se passe le scanner des artères du cœur et des jambes, et a-t-il lieu le même jour ?",
+          "fact_ids": [
+            "f16",
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment se passe le scanner des artères du cœur et des jambes, et a-t-il lieu le même jour ?",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "Plasmatic PPi level, ENPI level and CT-scan of coronary arteries and lower limbs arteries",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "The coronary and lower limb calcification score will be determined using a non-contrast Computed tomography scan of the coronary arteries and lower limbs",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Comment organiser les déplacements et les rendez-vous ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
+          "original": []
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        },
+        {
+          "text": "Discutez de toute décision avec votre médecin.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Discutez de toute décision avec votre médecin.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f26",
+          "quote": "Balanced with HbA1c \\< 8% according to patient's personalized objectives, or unbalanced with HbA1c \\> 9%.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "Treated with insulin therapy (single or multi-injections) or not. - Whose treatment includes at least one iSGLT2.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f36",
+          "quote": "Patient treated with AVK or biphosphonates.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "Plasmatic PPi level, ENPI level and CT-scan of coronary arteries and lower limbs arteries",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "Blood samples are taken during first visit, in the morning, after fasting",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "The coronary and lower limb calcification score will be determined using a non-contrast Computed tomography scan of the coronary arteries and lower limbs",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "T2DM defined according to ADA or HAS criteria, evolving for more than 6 months",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f33",
+          "quote": "Patient with decompensated hepatic cirrhosis (Child C and above, score 10 to 15 points).",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f34",
+          "quote": "Patients with chronic kidney disease (from stage 3, i.e. GFR \\< 59 ml/min/1.73 m2).",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f35",
+          "quote": "Patient with a recent fracture (within the last 3 months).",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f37",
+          "quote": "Patient with known, treated osteoporosis.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "Plasmatic PPi level dosage at visit 1",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        }
+      ]
+    },
+    {
+      "heading": "Où ?",
+      "simple": [
+        {
+          "text": "L'étude se déroule à Nice, en France.",
+          "fact_ids": [
+            "f46",
+            "f47"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude se déroule à Nice, en France.",
+          "original": [
+            {
+              "fact_id": "f46",
+              "quote": "Nice",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+            },
+            {
+              "fact_id": "f47",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+            }
+          ]
+        },
+        {
+          "text": "Seuls les habitants des Alpes-Maritimes ou du Var sont concernés.",
+          "fact_ids": [
+            "f30"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Seuls les habitants des Alpes-Maritimes ou du Var sont concernés.",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "Patient living in a department other than Alpes-Maritimes or Var.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "L'étude a commencé le 18 juin 2025.",
+          "fact_ids": [
+            "f4"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude a commencé le 18 juin 2025.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "2025-06-18",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "Sa fin est prévue le 18 juillet 2026.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sa fin est prévue le 18 juillet 2026.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "2026-07-18",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude se déroule au CHU de Nice, à Nice, en France.",
+          "fact_ids": [
+            "f45",
+            "f46",
+            "f47"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude se déroule au CHU de Nice, à Nice, en France.",
+          "original": [
+            {
+              "fact_id": "f45",
+              "quote": "CHU de Nice",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            },
+            {
+              "fact_id": "f46",
+              "quote": "Nice",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+            },
+            {
+              "fact_id": "f47",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+            }
+          ]
+        },
+        {
+          "text": "Seules les personnes vivant dans les Alpes-Maritimes ou le Var peuvent participer.",
+          "fact_ids": [
+            "f30"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Seules les personnes vivant dans les Alpes-Maritimes ou le Var peuvent participer.",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "Patient living in a department other than Alpes-Maritimes or Var.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "L'étude a commencé le 18 juin 2025.",
+          "fact_ids": [
+            "f4"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude a commencé le 18 juin 2025.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "2025-06-18",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "La fin du recueil des principaux résultats et la fin de l'étude sont prévues le 18 juillet 2026.",
+          "fact_ids": [
+            "f5",
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La fin du recueil des principaux résultats et la fin de l'étude sont prévues le 18 juillet 2026.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "2026-07-18",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f6",
+              "quote": "2026-07-18",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f46",
+          "quote": "Nice",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+        },
+        {
+          "fact_id": "f47",
+          "quote": "France",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "Patient living in a department other than Alpes-Maritimes or Var.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f4",
+          "quote": "2025-06-18",
+          "source_path": "protocolSection.statusModule.startDateStruct.date"
+        },
+        {
+          "fact_id": "f6",
+          "quote": "2026-07-18",
+          "source_path": "protocolSection.statusModule.completionDateStruct.date"
+        },
+        {
+          "fact_id": "f45",
+          "quote": "CHU de Nice",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+        },
+        {
+          "fact_id": "f5",
+          "quote": "2026-07-18",
+          "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+        }
+      ]
+    }
+  ],
+  "flagged_sentences": 0,
+  "scope": "Contrôle automatique des citations, références, nombres et conseils génériques. Il ne prouve pas l'exactitude du sens médical ni l'exhaustivité du résumé.",
+  "registry_id": "NCT07005986",
+  "registry_url": "https://clinicaltrials.gov/study/NCT07005986",
+  "official_title": "Role of Circulating Pyrophosphate as a Biomarker of Mediacalcinosis in Type 2 Diabetic Patients",
+  "content_hash": "sha256:7d5b038b3fd1e698623fb6031086569ad111b4a8d7279f96294fd3d62e792e73",
+  "version": "explanation-v3",
+  "label": "Résumé généré par IA — voir l'original",
+  "safety_notice": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude. Discutez de toute décision avec votre médecin.",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "identification",
+      "statement": "Study acronym is PPi-Diab, on circulating pyrophosphate as biomarker of mediacalcinosis in type 2 diabetic patients",
+      "value": null,
+      "quote": "Role of Circulating Pyrophosphate as a Biomarker of Mediacalcinosis in Type 2 Diabetic Patients",
+      "source_path": "protocolSection.identificationModule.briefTitle"
+    },
+    {
+      "id": "f2",
+      "category": "identification",
+      "statement": "Acronym PPi-Diab",
+      "value": null,
+      "quote": "PPi-Diab",
+      "source_path": "protocolSection.identificationModule.acronym"
+    },
+    {
+      "id": "f3",
+      "category": "status",
+      "statement": "Overall status is recruiting",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.statusModule.overallStatus"
+    },
+    {
+      "id": "f4",
+      "category": "dates",
+      "statement": "Actual start date 2025-06-18",
+      "value": "2025-06-18",
+      "quote": "2025-06-18",
+      "source_path": "protocolSection.statusModule.startDateStruct.date"
+    },
+    {
+      "id": "f5",
+      "category": "dates",
+      "statement": "Estimated primary completion date 2026-07-18",
+      "value": "2026-07-18",
+      "quote": "2026-07-18",
+      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+    },
+    {
+      "id": "f6",
+      "category": "dates",
+      "statement": "Estimated study completion date 2026-07-18",
+      "value": "2026-07-18",
+      "quote": "2026-07-18",
+      "source_path": "protocolSection.statusModule.completionDateStruct.date"
+    },
+    {
+      "id": "f7",
+      "category": "purpose",
+      "statement": "Pilot study characterizing plasma PPi levels in relation to ENPP1 activity in type 2 diabetic patients",
+      "value": null,
+      "quote": "We propose to test this hypothesis in a pilot study characterizing plasma PPi levels, in relation to ENPP1 activity, in type 2 diabetic patients.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f8",
+      "category": "purpose",
+      "statement": "Also aims to determine whether blood PPi levels are linked to progression of arterial calcifications",
+      "value": null,
+      "quote": "The aim of the study is also to determine if there is a link between blood PPi levels and the progression of calcifications in arteries.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f9",
+      "category": "background",
+      "statement": "Hypothesis: decreased ENPP1 and increased ALP activity in insulin-resistant subjects could reduce PPi and favor calcification",
+      "value": null,
+      "quote": "ENPP1 activity is decreased and APL activity increased in insulin-resistant subjects, which could contribute to a decrease in tissue and circulating PPi, and thus favor a tissue pro-calcifying balance.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f10",
+      "category": "condition",
+      "statement": "Condition studied: type 2 diabetes",
+      "value": null,
+      "quote": "Type 2 Diabetes",
+      "source_path": "protocolSection.conditionsModule.conditions[0]"
+    },
+    {
+      "id": "f11",
+      "category": "design",
+      "statement": "Interventional study",
+      "value": null,
+      "quote": "INTERVENTIONAL",
+      "source_path": "protocolSection.designModule.studyType"
+    },
+    {
+      "id": "f12",
+      "category": "design",
+      "statement": "Single-group intervention model",
+      "value": null,
+      "quote": "SINGLE_GROUP",
+      "source_path": "protocolSection.designModule.designInfo.interventionModel"
+    },
+    {
+      "id": "f13",
+      "category": "design",
+      "statement": "Primary purpose is diagnostic",
+      "value": null,
+      "quote": "DIAGNOSTIC",
+      "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+    },
+    {
+      "id": "f14",
+      "category": "design",
+      "statement": "No masking (open label)",
+      "value": null,
+      "quote": "NONE",
+      "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+    },
+    {
+      "id": "f15",
+      "category": "design",
+      "statement": "Phase not applicable",
+      "value": null,
+      "quote": "NA",
+      "source_path": "protocolSection.designModule.phases[0]"
+    },
+    {
+      "id": "f16",
+      "category": "arm",
+      "statement": "Single experimental arm: plasma PPi level, ENPI level and CT scan of coronary and lower limb arteries",
+      "value": null,
+      "quote": "Plasmatic PPi level, ENPI level and CT-scan of coronary arteries and lower limbs arteries",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+    },
+    {
+      "id": "f17",
+      "category": "intervention",
+      "statement": "Diagnostic test: plasma PPi level measured at visit 1",
+      "value": null,
+      "quote": "Plasmatic PPi level dosage at visit 1",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+    },
+    {
+      "id": "f18",
+      "category": "primary_outcome",
+      "statement": "Primary outcome: plasma inorganic pyrophosphate level in T2D patients compared with a laboratory reference value",
+      "value": null,
+      "quote": "Measurement of plasma inorganic pyrophosphate level in Type 2 diabetes patients and comparaison with a laboratory reference value",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+    },
+    {
+      "id": "f19",
+      "category": "primary_outcome",
+      "statement": "Blood samples taken at first visit, morning, fasting",
+      "value": null,
+      "quote": "Blood samples are taken during first visit, in the morning, after fasting",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+    },
+    {
+      "id": "f20",
+      "category": "secondary_outcome",
+      "statement": "Secondary outcome: coronary and lower limb calcification score by non-contrast CT",
+      "value": null,
+      "quote": "The coronary and lower limb calcification score will be determined using a non-contrast Computed tomography scan of the coronary arteries and lower limbs",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+    },
+    {
+      "id": "f22",
+      "category": "inclusion",
+      "statement": "Adult men aged 40 to 70 years",
+      "value": null,
+      "quote": "Adult men (between 40 and 70 years of age).",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f23",
+      "category": "inclusion",
+      "statement": "T2DM per ADA or HAS criteria, evolving for more than 6 months",
+      "value": "6 months",
+      "quote": "T2DM defined according to ADA or HAS criteria, evolving for more than 6 months",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f24",
+      "category": "inclusion",
+      "statement": "Diabetes may be complicated (retinopathy, nephropathy with clearance >60 ml/min, PAD, ischemic heart disease, stroke)",
+      "value": null,
+      "quote": "Complicated by diabetic retinopathy and/or diabetic nephropathy (creatinine clearance \\> 60 ml/min) and/or peripheral arterial disease and/or ischemic heart disease and/or stroke.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f25",
+      "category": "inclusion",
+      "statement": "May have dyslipidemia (LDLc > 1.90) and/or past or active smoking",
+      "value": null,
+      "quote": "With dyslipidemia (LDLc \\> 1.90) and/or a history of past or active smoking.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f26",
+      "category": "inclusion",
+      "statement": "Balanced (HbA1c <8%) or unbalanced (HbA1c >9%)",
+      "value": null,
+      "quote": "Balanced with HbA1c \\< 8% according to patient's personalized objectives, or unbalanced with HbA1c \\> 9%.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f27",
+      "category": "inclusion",
+      "statement": "With or without insulin therapy; treatment includes at least one SGLT2 inhibitor",
+      "value": null,
+      "quote": "Treated with insulin therapy (single or multi-injections) or not. - Whose treatment includes at least one iSGLT2.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f29",
+      "category": "exclusion",
+      "statement": "Excluded: already included in another study",
+      "value": null,
+      "quote": "Patient already included in another study.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f30",
+      "category": "exclusion",
+      "statement": "Excluded: living outside Alpes-Maritimes or Var",
+      "value": null,
+      "quote": "Patient living in a department other than Alpes-Maritimes or Var.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f31",
+      "category": "exclusion",
+      "statement": "Excluded: refusing consent",
+      "value": null,
+      "quote": "Patient refusing to give consent.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f32",
+      "category": "exclusion",
+      "statement": "Excluded: deprived of liberty, under guardianship or curatorship",
+      "value": null,
+      "quote": "Patient deprived of liberty by administrative or judicial decision, under guardianship or curatorship.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f33",
+      "category": "exclusion",
+      "statement": "Excluded: decompensated hepatic cirrhosis Child C and above",
+      "value": null,
+      "quote": "Patient with decompensated hepatic cirrhosis (Child C and above, score 10 to 15 points).",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f34",
+      "category": "exclusion",
+      "statement": "Excluded: CKD stage 3 or more (GFR <59 ml/min/1.73 m2)",
+      "value": null,
+      "quote": "Patients with chronic kidney disease (from stage 3, i.e. GFR \\< 59 ml/min/1.73 m2).",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f35",
+      "category": "exclusion",
+      "statement": "Excluded: fracture within last 3 months",
+      "value": "3 months",
+      "quote": "Patient with a recent fracture (within the last 3 months).",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f36",
+      "category": "exclusion",
+      "statement": "Excluded: treated with AVK or bisphosphonates",
+      "value": null,
+      "quote": "Patient treated with AVK or biphosphonates.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f37",
+      "category": "exclusion",
+      "statement": "Excluded: known treated osteoporosis",
+      "value": null,
+      "quote": "Patient with known, treated osteoporosis.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f38",
+      "category": "exclusion",
+      "statement": "Excluded: unsupplemented vitamin D deficiency",
+      "value": null,
+      "quote": "Patient with unsupplemented vitamin D deficiency.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f39",
+      "category": "exclusion",
+      "statement": "Excluded: active cancer",
+      "value": null,
+      "quote": "Patient with active cancer.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f40",
+      "category": "exclusion",
+      "statement": "Excluded: active inflammatory pathology",
+      "value": null,
+      "quote": "Patient with an active inflammatory pathology.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f41",
+      "category": "exclusion",
+      "statement": "Excluded: situation judged incompatible by investigator",
+      "value": null,
+      "quote": "Patient in a particular situation judged incompatible with the study by the investigator.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f42",
+      "category": "population",
+      "statement": "Male participants only",
+      "value": null,
+      "quote": "MALE",
+      "source_path": "protocolSection.eligibilityModule.sex"
+    },
+    {
+      "id": "f43",
+      "category": "population",
+      "statement": "Minimum age 40 years",
+      "value": "40 years",
+      "quote": "40 Years",
+      "source_path": "protocolSection.eligibilityModule.minimumAge"
+    },
+    {
+      "id": "f44",
+      "category": "population",
+      "statement": "Maximum age 70 years",
+      "value": "70 years",
+      "quote": "70 Years",
+      "source_path": "protocolSection.eligibilityModule.maximumAge"
+    },
+    {
+      "id": "f45",
+      "category": "location",
+      "statement": "Site: CHU de Nice",
+      "value": null,
+      "quote": "CHU de Nice",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+    },
+    {
+      "id": "f46",
+      "category": "location",
+      "statement": "Site located in Nice",
+      "value": null,
+      "quote": "Nice",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+    },
+    {
+      "id": "f47",
+      "category": "location",
+      "statement": "Site in France",
+      "value": null,
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+    },
+    {
+      "id": "f48",
+      "category": "location",
+      "statement": "Site recruitment status: recruiting",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
+    }
+  ],
+  "rejected_facts": [
+    {
+      "fact": {
+        "id": "f21",
+        "category": "visits",
+        "statement": "CT scan within two weeks after first visit",
+        "value": "2 weeks",
+        "quote": "The Computed tomography scan will be performed within two weeks after fisrt visit",
+        "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].timeFrame"
+      },
+      "reasons": [
+        "normalized_value_not_in_quote"
+      ]
+    },
+    {
+      "fact": {
+        "id": "f28",
+        "category": "inclusion",
+        "statement": "Affiliated with French social security",
+        "value": null,
+        "quote": "Member of 'Sécurité Sociale\\\"",
+        "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+      },
+      "reasons": [
+        "quote_not_in_source_field"
+      ]
+    }
+  ],
+  "readability": {
+    "original": {
+      "lang": "en",
+      "score": 28.73,
+      "raw_score": 28.73,
+      "level": "university_graduate",
+      "method": "flesch_reading_ease",
+      "approximate": true,
+      "words": 182
+    },
+    "simple": {
+      "lang": "fr",
+      "score": 61.37,
+      "raw_score": 61.37,
+      "level": "grade_8_9",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 457
+    },
+    "detailed": {
+      "lang": "fr",
+      "score": 50.51,
+      "raw_score": 50.51,
+      "level": "grade_10_12",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 727
+    }
+  },
+  "verification": {
+    "simple": {
+      "fact_sentences_checked": 30,
+      "fact_sentences_validated": 30,
+      "fact_sentences_flagged": 0
+    },
+    "detailed": {
+      "fact_sentences_checked": 37,
+      "fact_sentences_validated": 37,
+      "fact_sentences_flagged": 0
+    },
+    "facts_extracted": 48,
+    "quotes_found_in_registry": 47
+  },
+  "sentence_lengths": {
+    "simple": {
+      "sentence_count": 33,
+      "mean_sentence_words": 13.85,
+      "max_sentence_words": 22,
+      "sentences_over_15_words": 15
+    },
+    "detailed": {
+      "sentence_count": 41,
+      "mean_sentence_words": 17.73,
+      "max_sentence_words": 37,
+      "sentences_over_15_words": 25
+    }
+  }
+}

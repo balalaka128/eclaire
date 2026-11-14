@@ -1,0 +1,2279 @@
+{
+  "title": {
+    "text": "Diabète de type 1 et hypoglycémies graves : deux traitements à l'étude",
+    "fact_ids": [
+      "f1"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Diabète de type 1 et hypoglycémies graves : deux traitements à l'étude",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "This study will evaluate the safety, tolerability and efficacy of VX-880 infusion and VX-017 infusion in participants with type 1 diabetes (T1D) and impaired awareness of hypoglycemia (IAH) and severe hypoglycemia.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Cette étude teste VX-880 et VX-017 chez des adultes ayant des hypoglycémies graves.",
+    "fact_ids": [
+      "f1",
+      "f38"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Cette étude teste VX-880 et VX-017 chez des adultes ayant des hypoglycémies graves.",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "This study will evaluate the safety, tolerability and efficacy of VX-880 infusion and VX-017 infusion in participants with type 1 diabetes (T1D) and impaired awareness of hypoglycemia (IAH) and severe hypoglycemia.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      },
+      {
+        "fact_id": "f38",
+        "quote": "18 Years",
+        "source_path": "protocolSection.eligibilityModule.minimumAge"
+      }
+    ]
+  },
+  "correction_attempted": true,
+  "corrected_sentences": 1,
+  "initially_flagged_sentences": 1,
+  "correction_error": null,
+  "status": "validated",
+  "sections": [
+    {
+      "heading": "Explique-moi ce projet",
+      "simple": [
+        {
+          "text": "Cette recherche concerne le diabète de type 1 avec des hypoglycémies graves, mal ressenties par la personne.",
+          "fact_ids": [
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Cette recherche concerne le diabète de type 1 avec des hypoglycémies graves, mal ressenties par la personne.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "This study will evaluate the safety, tolerability and efficacy of VX-880 infusion and VX-017 infusion in participants with type 1 diabetes (T1D) and impaired awareness of hypoglycemia (IAH) and severe hypoglycemia.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Cette étude évalue la sécurité, la tolérance et l'efficacité de deux produits, VX-880 et VX-017, chez des personnes atteintes de diabète de type 1.",
+          "fact_ids": [
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Cette étude évalue la sécurité, la tolérance et l'efficacité de deux produits, VX-880 et VX-017, chez des personnes atteintes de diabète de type 1.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "This study will evaluate the safety, tolerability and efficacy of VX-880 infusion and VX-017 infusion in participants with type 1 diabetes (T1D) and impaired awareness of hypoglycemia (IAH) and severe hypoglycemia.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Elle concerne des personnes qui ont des hypoglycémies graves, c'est-à-dire des baisses importantes du sucre dans le sang, et qui ressentent mal l'arrivée de ces hypoglycémies.",
+          "fact_ids": [
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle concerne des personnes qui ont des hypoglycémies graves, c'est-à-dire des baisses importantes du sucre dans le sang, et qui ressentent mal l'arrivée de ces hypoglycémies.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "This study will evaluate the safety, tolerability and efficacy of VX-880 infusion and VX-017 infusion in participants with type 1 diabetes (T1D) and impaired awareness of hypoglycemia (IAH) and severe hypoglycemia.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "VX-880 est aussi appelé zimislecel et portait auparavant le nom STx-02.",
+          "fact_ids": [
+            "f13",
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "VX-880 est aussi appelé zimislecel et portait auparavant le nom STx-02.",
+          "original": [
+            {
+              "fact_id": "f13",
+              "quote": "Zimislecel",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].otherNames[0]"
+            },
+            {
+              "fact_id": "f14",
+              "quote": "Formerly known as STx-02",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].otherNames[1]"
+            }
+          ]
+        },
+        {
+          "text": "Les deux produits sont administrés par perfusion dans la veine porte, la veine qui conduit le sang vers le foie.",
+          "fact_ids": [
+            "f12",
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les deux produits sont administrés par perfusion dans la veine porte, la veine qui conduit le sang vers le foie.",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "Infused into the hepatic portal vein.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "Infused into the hepatic portal vein.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Le projet regroupe une étude de phase 1/2/3 pour VX-880 et une étude de phase 1/2 pour VX-017.",
+          "fact_ids": [
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le projet regroupe une étude de phase 1/2/3 pour VX-880 et une étude de phase 1/2 pour VX-017.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "A Phase 1/2/3 Study of VX-880 and a Phase 1/2 Study of VX-017",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            }
+          ]
+        },
+        {
+          "text": "Les phases désignent les étapes successives de la recherche sur un nouveau traitement.",
+          "fact_ids": [
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les phases désignent les étapes successives de la recherche sur un nouveau traitement.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "A Phase 1/2/3 Study of VX-880 and a Phase 1/2 Study of VX-017",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f1",
+          "quote": "This study will evaluate the safety, tolerability and efficacy of VX-880 infusion and VX-017 infusion in participants with type 1 diabetes (T1D) and impaired awareness of hypoglycemia (IAH) and severe hypoglycemia.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "Zimislecel",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].otherNames[0]"
+        },
+        {
+          "fact_id": "f14",
+          "quote": "Formerly known as STx-02",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].otherNames[1]"
+        },
+        {
+          "fact_id": "f12",
+          "quote": "Infused into the hepatic portal vein.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "Infused into the hepatic portal vein.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+        },
+        {
+          "fact_id": "f2",
+          "quote": "A Phase 1/2/3 Study of VX-880 and a Phase 1/2 Study of VX-017",
+          "source_path": "protocolSection.identificationModule.officialTitle"
+        }
+      ]
+    },
+    {
+      "heading": "Pour qui est-ce fait ?",
+      "simple": [
+        {
+          "text": "L'étude s'adresse aux adultes de 18 à 65 ans, femmes et hommes.",
+          "fact_ids": [
+            "f38",
+            "f39",
+            "f40"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude s'adresse aux adultes de 18 à 65 ans, femmes et hommes.",
+          "original": [
+            {
+              "fact_id": "f38",
+              "quote": "18 Years",
+              "source_path": "protocolSection.eligibilityModule.minimumAge"
+            },
+            {
+              "fact_id": "f39",
+              "quote": "65 Years",
+              "source_path": "protocolSection.eligibilityModule.maximumAge"
+            },
+            {
+              "fact_id": "f40",
+              "quote": "ALL",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            }
+          ]
+        },
+        {
+          "text": "Le diabète doit être traité par insuline depuis au moins 5 ans, avec un traitement stable.",
+          "fact_ids": [
+            "f32",
+            "f34"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le diabète doit être traité par insuline depuis au moins 5 ans, avec un traitement stable.",
+          "original": [
+            {
+              "fact_id": "f32",
+              "quote": "Clinical history of T1D with \\>=5 years of duration of insulin dependence",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "Stable diabetic treatment",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Un capteur de glucose en continu, qui mesure le sucre en permanence, doit être utilisé depuis au moins 3 mois.",
+          "fact_ids": [
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un capteur de glucose en continu, qui mesure le sucre en permanence, doit être utilisé depuis au moins 3 mois.",
+          "original": [
+            {
+              "fact_id": "f35",
+              "quote": "Consistent use of continuous glucose monitor (CGM) for at least 3 months before Screening and willingness to use CGM for the duration of the study",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ce capteur devra ensuite être porté pendant toute la durée de l'étude.",
+          "fact_ids": [
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ce capteur devra ensuite être porté pendant toute la durée de l'étude.",
+          "original": [
+            {
+              "fact_id": "f35",
+              "quote": "Consistent use of continuous glucose monitor (CGM) for at least 3 months before Screening and willingness to use CGM for the duration of the study",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ne peuvent pas participer les personnes ayant déjà reçu une greffe d'îlots, une greffe d'organe ou une thérapie cellulaire.",
+          "fact_ids": [
+            "f36"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ne peuvent pas participer les personnes ayant déjà reçu une greffe d'îlots, une greffe d'organe ou une thérapie cellulaire.",
+          "original": [
+            {
+              "fact_id": "f36",
+              "quote": "Prior islet cell transplant, organ transplant, or cell therapy",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les îlots sont des groupes de cellules du pancréas qui fabriquent l'insuline, et une thérapie cellulaire est un traitement fait à partir de cellules.",
+          "fact_ids": [
+            "f36"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les îlots sont des groupes de cellules du pancréas qui fabriquent l'insuline, et une thérapie cellulaire est un traitement fait à partir de cellules.",
+          "original": [
+            {
+              "fact_id": "f36",
+              "quote": "Prior islet cell transplant, organ transplant, or cell therapy",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "D'autres conditions prévues par l'étude peuvent s'appliquer.",
+          "fact_ids": [
+            "f37"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres conditions prévues par l'étude peuvent s'appliquer.",
+          "original": [
+            {
+              "fact_id": "f37",
+              "quote": "Other protocol-defined Inclusion/Exclusion criteria may apply",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude s'adresse aux adultes de 18 à 65 ans, quel que soit leur sexe.",
+          "fact_ids": [
+            "f38",
+            "f39",
+            "f40"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude s'adresse aux adultes de 18 à 65 ans, quel que soit leur sexe.",
+          "original": [
+            {
+              "fact_id": "f38",
+              "quote": "18 Years",
+              "source_path": "protocolSection.eligibilityModule.minimumAge"
+            },
+            {
+              "fact_id": "f39",
+              "quote": "65 Years",
+              "source_path": "protocolSection.eligibilityModule.maximumAge"
+            },
+            {
+              "fact_id": "f40",
+              "quote": "ALL",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            }
+          ]
+        },
+        {
+          "text": "Elle vise des personnes ayant un diabète de type 1 avec des hypoglycémies graves et une mauvaise perception de ces hypoglycémies.",
+          "fact_ids": [
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle vise des personnes ayant un diabète de type 1 avec des hypoglycémies graves et une mauvaise perception de ces hypoglycémies.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "This study will evaluate the safety, tolerability and efficacy of VX-880 infusion and VX-017 infusion in participants with type 1 diabetes (T1D) and impaired awareness of hypoglycemia (IAH) and severe hypoglycemia.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Le diabète doit dépendre de l'insuline depuis au moins 5 ans, et le traitement du diabète doit être stable.",
+          "fact_ids": [
+            "f32",
+            "f34"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le diabète doit dépendre de l'insuline depuis au moins 5 ans, et le traitement du diabète doit être stable.",
+          "original": [
+            {
+              "fact_id": "f32",
+              "quote": "Clinical history of T1D with \\>=5 years of duration of insulin dependence",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "Stable diabetic treatment",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Il faut utiliser régulièrement un capteur de glucose en continu depuis au moins 3 mois avant la sélection et accepter de le porter pendant toute l'étude.",
+          "fact_ids": [
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il faut utiliser régulièrement un capteur de glucose en continu depuis au moins 3 mois avant la sélection et accepter de le porter pendant toute l'étude.",
+          "original": [
+            {
+              "fact_id": "f35",
+              "quote": "Consistent use of continuous glucose monitor (CGM) for at least 3 months before Screening and willingness to use CGM for the duration of the study",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les personnes ayant déjà reçu une greffe d'îlots (cellules du pancréas qui fabriquent l'insuline), une greffe d'organe ou une thérapie cellulaire ne peuvent pas participer.",
+          "fact_ids": [
+            "f36"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les personnes ayant déjà reçu une greffe d'îlots (cellules du pancréas qui fabriquent l'insuline), une greffe d'organe ou une thérapie cellulaire ne peuvent pas participer.",
+          "original": [
+            {
+              "fact_id": "f36",
+              "quote": "Prior islet cell transplant, organ transplant, or cell therapy",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "D'autres critères existent, le centre les vérifiera.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres critères existent, le centre les vérifiera.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f38",
+          "quote": "18 Years",
+          "source_path": "protocolSection.eligibilityModule.minimumAge"
+        },
+        {
+          "fact_id": "f39",
+          "quote": "65 Years",
+          "source_path": "protocolSection.eligibilityModule.maximumAge"
+        },
+        {
+          "fact_id": "f40",
+          "quote": "ALL",
+          "source_path": "protocolSection.eligibilityModule.sex"
+        },
+        {
+          "fact_id": "f32",
+          "quote": "Clinical history of T1D with \\>=5 years of duration of insulin dependence",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f34",
+          "quote": "Stable diabetic treatment",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f35",
+          "quote": "Consistent use of continuous glucose monitor (CGM) for at least 3 months before Screening and willingness to use CGM for the duration of the study",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f36",
+          "quote": "Prior islet cell transplant, organ transplant, or cell therapy",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f37",
+          "quote": "Other protocol-defined Inclusion/Exclusion criteria may apply",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f1",
+          "quote": "This study will evaluate the safety, tolerability and efficacy of VX-880 infusion and VX-017 infusion in participants with type 1 diabetes (T1D) and impaired awareness of hypoglycemia (IAH) and severe hypoglycemia.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        }
+      ]
+    },
+    {
+      "heading": "À quoi ressemblera ma participation ?",
+      "simple": [
+        {
+          "text": "Les groupes ne sont pas formés par tirage au sort : un groupe reçoit VX-880, l'autre VX-017.",
+          "fact_ids": [
+            "f4",
+            "f16",
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les groupes ne sont pas formés par tirage au sort : un groupe reçoit VX-880, l'autre VX-017.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "NON_RANDOMIZED",
+              "source_path": "protocolSection.designModule.designInfo.allocation"
+            },
+            {
+              "fact_id": "f16",
+              "quote": "VX-880",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "VX-017",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
+            }
+          ]
+        },
+        {
+          "text": "Les participants et l'équipe savent quel produit est donné.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participants et l'équipe savent quel produit est donné.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "NONE",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+            }
+          ]
+        },
+        {
+          "text": "Le suivi dure au moins 5 ans après la perfusion.",
+          "fact_ids": [
+            "f19",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le suivi dure au moins 5 ans après la perfusion.",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "From VX-880 infusion to end of study (at least 5 years)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "From VX-017 infusion to end of study (at least 5 years)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "L'équipe compte les effets indésirables, c'est-à-dire les problèmes de santé survenus pendant l'étude.",
+          "fact_ids": [
+            "f18",
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'équipe compte les effets indésirables, c'est-à-dire les problèmes de santé survenus pendant l'étude.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "Part A: Safety and Tolerability as Assessed by Number of Participants With Adverse Events (AEs)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "Part D: Safety and Tolerability as Assessed by Number of Participants With Adverse Events (AEs)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].measure"
+            }
+          ]
+        },
+        {
+          "text": "Pour VX-880, elle observe qui peut se passer d'insuline sans avoir d'hypoglycémie grave.",
+          "fact_ids": [
+            "f20",
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pour VX-880, elle observe qui peut se passer d'insuline sans avoir d'hypoglycémie grave.",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "Parts B and C: Proportion of Participants who are Insulin Independent with Absence of Severe Hypoglycemic Events (SHEs)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].measure"
+            },
+            {
+              "fact_id": "f21",
+              "quote": "1 year after achieving insulin independence (following VX-880 infusion)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Avec VX-017, le peptide C est mesuré 90 jours après la perfusion.",
+          "fact_ids": [
+            "f30",
+            "f31"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Avec VX-017, le peptide C est mesuré 90 jours après la perfusion.",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "Part D: Change from baseline in peak C-peptide during mixed-meal tolerance test (MMTT)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].measure"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "At Day 90 after VX-017 infusion",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Le peptide C montre si le corps fabrique lui-même de l'insuline.",
+          "fact_ids": [
+            "f30"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le peptide C montre si le corps fabrique lui-même de l'insuline.",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "Part D: Change from baseline in peak C-peptide during mixed-meal tolerance test (MMTT)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].measure"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude comprend deux groupes expérimentaux menés en parallèle : l'un reçoit VX-880, l'autre VX-017.",
+          "fact_ids": [
+            "f5",
+            "f16",
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude comprend deux groupes expérimentaux menés en parallèle : l'un reçoit VX-880, l'autre VX-017.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "PARALLEL",
+              "source_path": "protocolSection.designModule.designInfo.interventionModel"
+            },
+            {
+              "fact_id": "f16",
+              "quote": "VX-880",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "VX-017",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
+            }
+          ]
+        },
+        {
+          "text": "Les groupes ne sont pas formés par tirage au sort, et les participants comme l'équipe savent quel produit est donné.",
+          "fact_ids": [
+            "f4",
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les groupes ne sont pas formés par tirage au sort, et les participants comme l'équipe savent quel produit est donné.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "NON_RANDOMIZED",
+              "source_path": "protocolSection.designModule.designInfo.allocation"
+            },
+            {
+              "fact_id": "f6",
+              "quote": "NONE",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+            }
+          ]
+        },
+        {
+          "text": "Dans les parties A et D, l'équipe compte les participants ayant des effets indésirables, de la perfusion jusqu'à la fin de l'étude, soit au moins 5 ans.",
+          "fact_ids": [
+            "f18",
+            "f19",
+            "f22",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Dans les parties A et D, l'équipe compte les participants ayant des effets indésirables, de la perfusion jusqu'à la fin de l'étude, soit au moins 5 ans.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "Part A: Safety and Tolerability as Assessed by Number of Participants With Adverse Events (AEs)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "From VX-880 infusion to end of study (at least 5 years)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "Part D: Safety and Tolerability as Assessed by Number of Participants With Adverse Events (AEs)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].measure"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "From VX-017 infusion to end of study (at least 5 years)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Dans les parties B et C, le critère principal est la proportion de participants qui n'ont plus besoin d'insuline et n'ont pas d'hypoglycémie grave, 1 an après être devenus indépendants de l'insuline à la suite de la perfusion de VX-880.",
+          "fact_ids": [
+            "f20",
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Dans les parties B et C, le critère principal est la proportion de participants qui n'ont plus besoin d'insuline et n'ont pas d'hypoglycémie grave, 1 an après être devenus indépendants de l'insuline à la suite de la perfusion de VX-880.",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "Parts B and C: Proportion of Participants who are Insulin Independent with Absence of Severe Hypoglycemic Events (SHEs)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].measure"
+            },
+            {
+              "fact_id": "f21",
+              "quote": "1 year after achieving insulin independence (following VX-880 infusion)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "D'autres mesures sont prévues pour VX-880 : l'indépendance à l'insuline à 1 an, son maintien pendant au moins 1 an, et l'absence d'hypoglycémie grave du jour 90 jusqu'à 1 an avec une HbA1c inférieure à 7,0 % à 1 an.",
+          "fact_ids": [
+            "f24",
+            "f25",
+            "f26",
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres mesures sont prévues pour VX-880 : l'indépendance à l'insuline à 1 an, son maintien pendant au moins 1 an, et l'absence d'hypoglycémie grave du jour 90 jusqu'à 1 an avec une HbA1c inférieure à 7,0 % à 1 an.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "Parts B and C: Proportion of Participants who are Insulin Independent",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f25",
+              "quote": "Parts B and C: Proportion of Participants Free from SHEs with a Glycated Hemoglobin (HbA1c) less than (<) 7.0%",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+            },
+            {
+              "fact_id": "f26",
+              "quote": "SHEs: from Day 90 through 1 year (inclusive) after VX-880 infusion; HbA1c < 7% at 1 year after VX-880 infusion",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
+            },
+            {
+              "fact_id": "f28",
+              "quote": "Parts B and C: Proportion of Participants Who Maintain Insulin Independence for at least 1 year",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].measure"
+            }
+          ]
+        },
+        {
+          "text": "Dans les parties B et C, l'étude mesure l'évolution de l'HbA1c (hémoglobine glyquée) par rapport au début de l'étude.",
+          "fact_ids": [
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Dans les parties B et C, l'étude mesure l'évolution de l'HbA1c (hémoglobine glyquée) par rapport au début de l'étude.",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "Parts B and C: Change From Baseline in Glycated Hemoglobin (HbA1c)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+            }
+          ]
+        },
+        {
+          "text": "Les effets indésirables sont également suivis dans les parties B et C.",
+          "fact_ids": [
+            "f29"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les effets indésirables sont également suivis dans les parties B et C.",
+          "original": [
+            {
+              "fact_id": "f29",
+              "quote": "Parts B and C: Safety and Tolerability as Assessed by Number of Participants With Adverse Events (AEs)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].measure"
+            }
+          ]
+        },
+        {
+          "text": "Pour VX-017, l'équipe mesure l'évolution du pic de peptide C pendant un test de repas mixte, 90 jours après la perfusion.",
+          "fact_ids": [
+            "f30",
+            "f31"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pour VX-017, l'équipe mesure l'évolution du pic de peptide C pendant un test de repas mixte, 90 jours après la perfusion.",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "Part D: Change from baseline in peak C-peptide during mixed-meal tolerance test (MMTT)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].measure"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "At Day 90 after VX-017 infusion",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].timeFrame"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f4",
+          "quote": "NON_RANDOMIZED",
+          "source_path": "protocolSection.designModule.designInfo.allocation"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "VX-880",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "VX-017",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
+        },
+        {
+          "fact_id": "f6",
+          "quote": "NONE",
+          "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "From VX-880 infusion to end of study (at least 5 years)",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "From VX-017 infusion to end of study (at least 5 years)",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].timeFrame"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "Part A: Safety and Tolerability as Assessed by Number of Participants With Adverse Events (AEs)",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "Part D: Safety and Tolerability as Assessed by Number of Participants With Adverse Events (AEs)",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].measure"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "Parts B and C: Proportion of Participants who are Insulin Independent with Absence of Severe Hypoglycemic Events (SHEs)",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].measure"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "1 year after achieving insulin independence (following VX-880 infusion)",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].timeFrame"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "Part D: Change from baseline in peak C-peptide during mixed-meal tolerance test (MMTT)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].measure"
+        },
+        {
+          "fact_id": "f31",
+          "quote": "At Day 90 after VX-017 infusion",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].timeFrame"
+        },
+        {
+          "fact_id": "f5",
+          "quote": "PARALLEL",
+          "source_path": "protocolSection.designModule.designInfo.interventionModel"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "Parts B and C: Proportion of Participants who are Insulin Independent",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f25",
+          "quote": "Parts B and C: Proportion of Participants Free from SHEs with a Glycated Hemoglobin (HbA1c) less than (<) 7.0%",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+        },
+        {
+          "fact_id": "f26",
+          "quote": "SHEs: from Day 90 through 1 year (inclusive) after VX-880 infusion; HbA1c < 7% at 1 year after VX-880 infusion",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
+        },
+        {
+          "fact_id": "f28",
+          "quote": "Parts B and C: Proportion of Participants Who Maintain Insulin Independence for at least 1 year",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].measure"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "Parts B and C: Change From Baseline in Glycated Hemoglobin (HbA1c)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+        },
+        {
+          "fact_id": "f29",
+          "quote": "Parts B and C: Safety and Tolerability as Assessed by Number of Participants With Adverse Events (AEs)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].measure"
+        }
+      ]
+    },
+    {
+      "heading": "Pourquoi participer ?",
+      "simple": [
+        {
+          "text": "L'étude cherche à mieux connaître la sécurité et l'efficacité de VX-880 et VX-017.",
+          "fact_ids": [
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude cherche à mieux connaître la sécurité et l'efficacité de VX-880 et VX-017.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "This study will evaluate the safety, tolerability and efficacy of VX-880 infusion and VX-017 infusion in participants with type 1 diabetes (T1D) and impaired awareness of hypoglycemia (IAH) and severe hypoglycemia.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Les effets indésirables sont suivis pendant au moins 5 ans pour vérifier la sécurité des produits.",
+          "fact_ids": [
+            "f1",
+            "f19",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les effets indésirables sont suivis pendant au moins 5 ans pour vérifier la sécurité des produits.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "This study will evaluate the safety, tolerability and efficacy of VX-880 infusion and VX-017 infusion in participants with type 1 diabetes (T1D) and impaired awareness of hypoglycemia (IAH) and severe hypoglycemia.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "From VX-880 infusion to end of study (at least 5 years)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "From VX-017 infusion to end of study (at least 5 years)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Ne plus avoir besoin d'insuline est un objectif mesuré, pas un résultat garanti.",
+          "fact_ids": [
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ne plus avoir besoin d'insuline est un objectif mesuré, pas un résultat garanti.",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "Parts B and C: Proportion of Participants who are Insulin Independent with Absence of Severe Hypoglycemic Events (SHEs)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].measure"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Participer contribue à évaluer la sécurité, la tolérance et l'efficacité de VX-880 et VX-017.",
+          "fact_ids": [
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Participer contribue à évaluer la sécurité, la tolérance et l'efficacité de VX-880 et VX-017.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "This study will evaluate the safety, tolerability and efficacy of VX-880 infusion and VX-017 infusion in participants with type 1 diabetes (T1D) and impaired awareness of hypoglycemia (IAH) and severe hypoglycemia.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "L'indépendance à l'insuline et l'absence d'hypoglycémie grave sont des objectifs mesurés, pas des résultats déjà observés.",
+          "fact_ids": [
+            "f20",
+            "f24",
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'indépendance à l'insuline et l'absence d'hypoglycémie grave sont des objectifs mesurés, pas des résultats déjà observés.",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "Parts B and C: Proportion of Participants who are Insulin Independent with Absence of Severe Hypoglycemic Events (SHEs)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].measure"
+            },
+            {
+              "fact_id": "f24",
+              "quote": "Parts B and C: Proportion of Participants who are Insulin Independent",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f25",
+              "quote": "Parts B and C: Proportion of Participants Free from SHEs with a Glycated Hemoglobin (HbA1c) less than (<) 7.0%",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+            }
+          ]
+        },
+        {
+          "text": "La sécurité est suivie pendant au moins 5 ans après la perfusion.",
+          "fact_ids": [
+            "f19",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La sécurité est suivie pendant au moins 5 ans après la perfusion.",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "From VX-880 infusion to end of study (at least 5 years)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "From VX-017 infusion to end of study (at least 5 years)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "La fin de la collecte des données principales est estimée au 31 décembre 2027.",
+          "fact_ids": [
+            "f10"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La fin de la collecte des données principales est estimée au 31 décembre 2027.",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "2027-12-31",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f1",
+          "quote": "This study will evaluate the safety, tolerability and efficacy of VX-880 infusion and VX-017 infusion in participants with type 1 diabetes (T1D) and impaired awareness of hypoglycemia (IAH) and severe hypoglycemia.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "From VX-880 infusion to end of study (at least 5 years)",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "From VX-017 infusion to end of study (at least 5 years)",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].timeFrame"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "Parts B and C: Proportion of Participants who are Insulin Independent with Absence of Severe Hypoglycemic Events (SHEs)",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].measure"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "Parts B and C: Proportion of Participants who are Insulin Independent",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f25",
+          "quote": "Parts B and C: Proportion of Participants Free from SHEs with a Glycated Hemoglobin (HbA1c) less than (<) 7.0%",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+        },
+        {
+          "fact_id": "f10",
+          "quote": "2027-12-31",
+          "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+        }
+      ]
+    },
+    {
+      "heading": "Que demander à votre médecin ?",
+      "simple": [
+        {
+          "text": "Mon diabète et mes hypoglycémies graves correspondent-ils aux conditions de l'étude ?",
+          "fact_ids": [
+            "f1",
+            "f32"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mon diabète et mes hypoglycémies graves correspondent-ils aux conditions de l'étude ?",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "This study will evaluate the safety, tolerability and efficacy of VX-880 infusion and VX-017 infusion in participants with type 1 diabetes (T1D) and impaired awareness of hypoglycemia (IAH) and severe hypoglycemia.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f32",
+              "quote": "Clinical history of T1D with \\>=5 years of duration of insulin dependence",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Comment se passe la perfusion dans la veine qui va vers le foie ?",
+          "fact_ids": [
+            "f12",
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment se passe la perfusion dans la veine qui va vers le foie ?",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "Infused into the hepatic portal vein.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "Infused into the hepatic portal vein.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Comment utiliser le capteur de glucose en continu pendant toute l'étude ?",
+          "fact_ids": [
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment utiliser le capteur de glucose en continu pendant toute l'étude ?",
+          "original": [
+            {
+              "fact_id": "f35",
+              "quote": "Consistent use of continuous glucose monitor (CGM) for at least 3 months before Screening and willingness to use CGM for the duration of the study",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        },
+        {
+          "text": "Comment organiser les déplacements et les rendez-vous ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Mon diabète de type 1, traité par insuline depuis au moins 5 ans, et mes hypoglycémies graves correspondent-ils aux critères de l'étude ?",
+          "fact_ids": [
+            "f1",
+            "f32"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mon diabète de type 1, traité par insuline depuis au moins 5 ans, et mes hypoglycémies graves correspondent-ils aux critères de l'étude ?",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "This study will evaluate the safety, tolerability and efficacy of VX-880 infusion and VX-017 infusion in participants with type 1 diabetes (T1D) and impaired awareness of hypoglycemia (IAH) and severe hypoglycemia.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f32",
+              "quote": "Clinical history of T1D with \\>=5 years of duration of insulin dependence",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Une greffe ou une thérapie cellulaire reçue dans le passé empêche-t-elle de participer ?",
+          "fact_ids": [
+            "f36"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une greffe ou une thérapie cellulaire reçue dans le passé empêche-t-elle de participer ?",
+          "original": [
+            {
+              "fact_id": "f36",
+              "quote": "Prior islet cell transplant, organ transplant, or cell therapy",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Comment se déroule la perfusion dans la veine porte, et quels effets indésirables sont surveillés ensuite ?",
+          "fact_ids": [
+            "f12",
+            "f15",
+            "f18",
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment se déroule la perfusion dans la veine porte, et quels effets indésirables sont surveillés ensuite ?",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "Infused into the hepatic portal vein.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "Infused into the hepatic portal vein.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            },
+            {
+              "fact_id": "f18",
+              "quote": "Part A: Safety and Tolerability as Assessed by Number of Participants With Adverse Events (AEs)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "Part D: Safety and Tolerability as Assessed by Number of Participants With Adverse Events (AEs)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].measure"
+            }
+          ]
+        },
+        {
+          "text": "Comment utiliser le capteur de glucose en continu pendant toute la durée de l'étude ?",
+          "fact_ids": [
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment utiliser le capteur de glucose en continu pendant toute la durée de l'étude ?",
+          "original": [
+            {
+              "fact_id": "f35",
+              "quote": "Consistent use of continuous glucose monitor (CGM) for at least 3 months before Screening and willingness to use CGM for the duration of the study",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Comment le suivi est-il organisé pendant au moins 5 ans après la perfusion ?",
+          "fact_ids": [
+            "f19",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment le suivi est-il organisé pendant au moins 5 ans après la perfusion ?",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "From VX-880 infusion to end of study (at least 5 years)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "From VX-017 infusion to end of study (at least 5 years)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Quels risques faut-il prendre en compte ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels risques faut-il prendre en compte ?",
+          "original": []
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        },
+        {
+          "text": "Comment organiser les déplacements et les rendez-vous ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f1",
+          "quote": "This study will evaluate the safety, tolerability and efficacy of VX-880 infusion and VX-017 infusion in participants with type 1 diabetes (T1D) and impaired awareness of hypoglycemia (IAH) and severe hypoglycemia.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f32",
+          "quote": "Clinical history of T1D with \\>=5 years of duration of insulin dependence",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f12",
+          "quote": "Infused into the hepatic portal vein.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "Infused into the hepatic portal vein.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+        },
+        {
+          "fact_id": "f35",
+          "quote": "Consistent use of continuous glucose monitor (CGM) for at least 3 months before Screening and willingness to use CGM for the duration of the study",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f36",
+          "quote": "Prior islet cell transplant, organ transplant, or cell therapy",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "Part A: Safety and Tolerability as Assessed by Number of Participants With Adverse Events (AEs)",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "Part D: Safety and Tolerability as Assessed by Number of Participants With Adverse Events (AEs)",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].measure"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "From VX-880 infusion to end of study (at least 5 years)",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "From VX-017 infusion to end of study (at least 5 years)",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].timeFrame"
+        }
+      ]
+    },
+    {
+      "heading": "Où ?",
+      "simple": [
+        {
+          "text": "L'étude recrute actuellement des participants.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude recrute actuellement des participants.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            }
+          ]
+        },
+        {
+          "text": "En France, elle se déroule à Lille et à Strasbourg.",
+          "fact_ids": [
+            "f44",
+            "f45"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "En France, elle se déroule à Lille et à Strasbourg.",
+          "original": [
+            {
+              "fact_id": "f44",
+              "quote": "CHU Lille",
+              "source_path": "protocolSection.contactsLocationsModule.locations[16].facility"
+            },
+            {
+              "fact_id": "f45",
+              "quote": "Centre de recherche en Biomédecine de Strasbourg",
+              "source_path": "protocolSection.contactsLocationsModule.locations[17].facility"
+            }
+          ]
+        },
+        {
+          "text": "Un autre centre se trouve à Duarte.",
+          "fact_ids": [
+            "f41"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un autre centre se trouve à Duarte.",
+          "original": [
+            {
+              "fact_id": "f41",
+              "quote": "City of Hope",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            }
+          ]
+        },
+        {
+          "text": "Les centres de Chicago, Baltimore et Genève ont terminé leur part de l'étude.",
+          "fact_ids": [
+            "f42",
+            "f43",
+            "f46"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les centres de Chicago, Baltimore et Genève ont terminé leur part de l'étude.",
+          "original": [
+            {
+              "fact_id": "f42",
+              "quote": "Northwestern Organ Transplant Center",
+              "source_path": "protocolSection.contactsLocationsModule.locations[3].facility"
+            },
+            {
+              "fact_id": "f43",
+              "quote": "Johns Hopkins University",
+              "source_path": "protocolSection.contactsLocationsModule.locations[5].facility"
+            },
+            {
+              "fact_id": "f46",
+              "quote": "Hopiteaux Universitaires de Geneve",
+              "source_path": "protocolSection.contactsLocationsModule.locations[24].facility"
+            }
+          ]
+        },
+        {
+          "text": "L'étude a commencé le 29 mars 2021 et devrait finir le 31 décembre 2031.",
+          "fact_ids": [
+            "f9",
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude a commencé le 29 mars 2021 et devrait finir le 31 décembre 2031.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "2021-03-29",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            },
+            {
+              "fact_id": "f11",
+              "quote": "2031-12-31",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude recrute actuellement des participants.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude recrute actuellement des participants.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            }
+          ]
+        },
+        {
+          "text": "En France, les centres sont le CHU de Lille et le Centre de recherche en Biomédecine de Strasbourg.",
+          "fact_ids": [
+            "f44",
+            "f45"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "En France, les centres sont le CHU de Lille et le Centre de recherche en Biomédecine de Strasbourg.",
+          "original": [
+            {
+              "fact_id": "f44",
+              "quote": "CHU Lille",
+              "source_path": "protocolSection.contactsLocationsModule.locations[16].facility"
+            },
+            {
+              "fact_id": "f45",
+              "quote": "Centre de recherche en Biomédecine de Strasbourg",
+              "source_path": "protocolSection.contactsLocationsModule.locations[17].facility"
+            }
+          ]
+        },
+        {
+          "text": "Un autre centre, City of Hope, se trouve à Duarte.",
+          "fact_ids": [
+            "f41"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un autre centre, City of Hope, se trouve à Duarte.",
+          "original": [
+            {
+              "fact_id": "f41",
+              "quote": "City of Hope",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            }
+          ]
+        },
+        {
+          "text": "Le Northwestern Organ Transplant Center à Chicago, l'université Johns Hopkins à Baltimore et les Hôpitaux universitaires de Genève ont terminé leur participation.",
+          "fact_ids": [
+            "f42",
+            "f43",
+            "f46"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le Northwestern Organ Transplant Center à Chicago, l'université Johns Hopkins à Baltimore et les Hôpitaux universitaires de Genève ont terminé leur participation.",
+          "original": [
+            {
+              "fact_id": "f42",
+              "quote": "Northwestern Organ Transplant Center",
+              "source_path": "protocolSection.contactsLocationsModule.locations[3].facility"
+            },
+            {
+              "fact_id": "f43",
+              "quote": "Johns Hopkins University",
+              "source_path": "protocolSection.contactsLocationsModule.locations[5].facility"
+            },
+            {
+              "fact_id": "f46",
+              "quote": "Hopiteaux Universitaires de Geneve",
+              "source_path": "protocolSection.contactsLocationsModule.locations[24].facility"
+            }
+          ]
+        },
+        {
+          "text": "L'étude a commencé le 29 mars 2021 ; la fin de la collecte des données principales est estimée au 31 décembre 2027 et la fin de l'étude au 31 décembre 2031.",
+          "fact_ids": [
+            "f9",
+            "f10",
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude a commencé le 29 mars 2021 ; la fin de la collecte des données principales est estimée au 31 décembre 2027 et la fin de l'étude au 31 décembre 2031.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "2021-03-29",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            },
+            {
+              "fact_id": "f10",
+              "quote": "2027-12-31",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f11",
+              "quote": "2031-12-31",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f8",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.statusModule.overallStatus"
+        },
+        {
+          "fact_id": "f44",
+          "quote": "CHU Lille",
+          "source_path": "protocolSection.contactsLocationsModule.locations[16].facility"
+        },
+        {
+          "fact_id": "f45",
+          "quote": "Centre de recherche en Biomédecine de Strasbourg",
+          "source_path": "protocolSection.contactsLocationsModule.locations[17].facility"
+        },
+        {
+          "fact_id": "f41",
+          "quote": "City of Hope",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+        },
+        {
+          "fact_id": "f42",
+          "quote": "Northwestern Organ Transplant Center",
+          "source_path": "protocolSection.contactsLocationsModule.locations[3].facility"
+        },
+        {
+          "fact_id": "f43",
+          "quote": "Johns Hopkins University",
+          "source_path": "protocolSection.contactsLocationsModule.locations[5].facility"
+        },
+        {
+          "fact_id": "f46",
+          "quote": "Hopiteaux Universitaires de Geneve",
+          "source_path": "protocolSection.contactsLocationsModule.locations[24].facility"
+        },
+        {
+          "fact_id": "f9",
+          "quote": "2021-03-29",
+          "source_path": "protocolSection.statusModule.startDateStruct.date"
+        },
+        {
+          "fact_id": "f11",
+          "quote": "2031-12-31",
+          "source_path": "protocolSection.statusModule.completionDateStruct.date"
+        },
+        {
+          "fact_id": "f10",
+          "quote": "2027-12-31",
+          "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+        }
+      ]
+    }
+  ],
+  "flagged_sentences": 0,
+  "scope": "Contrôle automatique des citations, références, nombres et conseils génériques. Il ne prouve pas l'exactitude du sens médical ni l'exhaustivité du résumé.",
+  "registry_id": "NCT04786262",
+  "registry_url": "https://clinicaltrials.gov/study/NCT04786262",
+  "official_title": "A Safety, Tolerability, and Efficacy Study of VX-880 and VX-017 in Participants With Type 1 Diabetes",
+  "content_hash": "sha256:89b9bcfa5e691d3dd5bd44fd8b3c3e7367294bfe28d036b45d86e529489eafbc",
+  "version": "explanation-v3",
+  "label": "Résumé généré par IA — voir l'original",
+  "safety_notice": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude. Discutez de toute décision avec votre médecin.",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "purpose",
+      "statement": "Study evaluates safety, tolerability and efficacy of VX-880 and VX-017 infusion in T1D with IAH and severe hypoglycemia.",
+      "value": null,
+      "quote": "This study will evaluate the safety, tolerability and efficacy of VX-880 infusion and VX-017 infusion in participants with type 1 diabetes (T1D) and impaired awareness of hypoglycemia (IAH) and severe hypoglycemia.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f2",
+      "category": "design",
+      "statement": "Master protocol: Phase 1/2/3 study of VX-880 and Phase 1/2 study of VX-017.",
+      "value": null,
+      "quote": "A Phase 1/2/3 Study of VX-880 and a Phase 1/2 Study of VX-017",
+      "source_path": "protocolSection.identificationModule.officialTitle"
+    },
+    {
+      "id": "f3",
+      "category": "design",
+      "statement": "Registered phase: Phase 3.",
+      "value": null,
+      "quote": "PHASE3",
+      "source_path": "protocolSection.designModule.phases[0]"
+    },
+    {
+      "id": "f4",
+      "category": "design",
+      "statement": "Non-randomized allocation.",
+      "value": null,
+      "quote": "NON_RANDOMIZED",
+      "source_path": "protocolSection.designModule.designInfo.allocation"
+    },
+    {
+      "id": "f5",
+      "category": "design",
+      "statement": "Parallel intervention model.",
+      "value": null,
+      "quote": "PARALLEL",
+      "source_path": "protocolSection.designModule.designInfo.interventionModel"
+    },
+    {
+      "id": "f6",
+      "category": "design",
+      "statement": "Open-label (no masking).",
+      "value": null,
+      "quote": "NONE",
+      "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+    },
+    {
+      "id": "f7",
+      "category": "design",
+      "statement": "Primary purpose: treatment.",
+      "value": null,
+      "quote": "TREATMENT",
+      "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+    },
+    {
+      "id": "f8",
+      "category": "recruitment_status",
+      "statement": "Overall status: recruiting.",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.statusModule.overallStatus"
+    },
+    {
+      "id": "f9",
+      "category": "dates",
+      "statement": "Actual study start date 2021-03-29.",
+      "value": "2021-03-29",
+      "quote": "2021-03-29",
+      "source_path": "protocolSection.statusModule.startDateStruct.date"
+    },
+    {
+      "id": "f10",
+      "category": "dates",
+      "statement": "Estimated primary completion 2027-12-31.",
+      "value": "2027-12-31",
+      "quote": "2027-12-31",
+      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+    },
+    {
+      "id": "f11",
+      "category": "dates",
+      "statement": "Estimated study completion 2031-12-31.",
+      "value": "2031-12-31",
+      "quote": "2031-12-31",
+      "source_path": "protocolSection.statusModule.completionDateStruct.date"
+    },
+    {
+      "id": "f12",
+      "category": "intervention",
+      "statement": "VX-880 (zimislecel) is infused into the hepatic portal vein.",
+      "value": null,
+      "quote": "Infused into the hepatic portal vein.",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+    },
+    {
+      "id": "f13",
+      "category": "intervention",
+      "statement": "VX-880 is also known as zimislecel.",
+      "value": null,
+      "quote": "Zimislecel",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[0].otherNames[0]"
+    },
+    {
+      "id": "f14",
+      "category": "intervention",
+      "statement": "VX-880 formerly known as STx-02.",
+      "value": null,
+      "quote": "Formerly known as STx-02",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[0].otherNames[1]"
+    },
+    {
+      "id": "f15",
+      "category": "intervention",
+      "statement": "VX-017 is infused into the hepatic portal vein.",
+      "value": null,
+      "quote": "Infused into the hepatic portal vein.",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+    },
+    {
+      "id": "f16",
+      "category": "arms",
+      "statement": "Experimental arm VX-880.",
+      "value": null,
+      "quote": "VX-880",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+    },
+    {
+      "id": "f17",
+      "category": "arms",
+      "statement": "Experimental arm VX-017.",
+      "value": null,
+      "quote": "VX-017",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
+    },
+    {
+      "id": "f18",
+      "category": "primary_outcome",
+      "statement": "Part A primary outcome: number of participants with AEs.",
+      "value": null,
+      "quote": "Part A: Safety and Tolerability as Assessed by Number of Participants With Adverse Events (AEs)",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+    },
+    {
+      "id": "f19",
+      "category": "primary_outcome",
+      "statement": "Part A timeframe: from VX-880 infusion to end of study (at least 5 years).",
+      "value": "≥5 years",
+      "quote": "From VX-880 infusion to end of study (at least 5 years)",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+    },
+    {
+      "id": "f20",
+      "category": "primary_outcome",
+      "statement": "Parts B and C primary outcome: proportion insulin independent without severe hypoglycemic events.",
+      "value": null,
+      "quote": "Parts B and C: Proportion of Participants who are Insulin Independent with Absence of Severe Hypoglycemic Events (SHEs)",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].measure"
+    },
+    {
+      "id": "f21",
+      "category": "primary_outcome",
+      "statement": "Timeframe: 1 year after achieving insulin independence following VX-880.",
+      "value": "1 year",
+      "quote": "1 year after achieving insulin independence (following VX-880 infusion)",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].timeFrame"
+    },
+    {
+      "id": "f22",
+      "category": "primary_outcome",
+      "statement": "Part D primary outcome: number of participants with AEs.",
+      "value": null,
+      "quote": "Part D: Safety and Tolerability as Assessed by Number of Participants With Adverse Events (AEs)",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].measure"
+    },
+    {
+      "id": "f23",
+      "category": "primary_outcome",
+      "statement": "Part D timeframe: from VX-017 infusion to end of study (at least 5 years).",
+      "value": "≥5 years",
+      "quote": "From VX-017 infusion to end of study (at least 5 years)",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].timeFrame"
+    },
+    {
+      "id": "f24",
+      "category": "secondary_outcome",
+      "statement": "Parts B/C secondary: proportion insulin independent at 1 year after VX-880.",
+      "value": null,
+      "quote": "Parts B and C: Proportion of Participants who are Insulin Independent",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+    },
+    {
+      "id": "f25",
+      "category": "secondary_outcome",
+      "statement": "Parts B/C secondary: proportion free from SHEs with HbA1c <7.0%.",
+      "value": "<7.0%",
+      "quote": "Parts B and C: Proportion of Participants Free from SHEs with a Glycated Hemoglobin (HbA1c) less than (<) 7.0%",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+    },
+    {
+      "id": "f26",
+      "category": "secondary_outcome",
+      "statement": "SHEs assessed Day 90 through 1 year; HbA1c at 1 year after VX-880.",
+      "value": null,
+      "quote": "SHEs: from Day 90 through 1 year (inclusive) after VX-880 infusion; HbA1c < 7% at 1 year after VX-880 infusion",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
+    },
+    {
+      "id": "f27",
+      "category": "secondary_outcome",
+      "statement": "Parts B/C secondary: change from baseline in HbA1c at 1 year.",
+      "value": null,
+      "quote": "Parts B and C: Change From Baseline in Glycated Hemoglobin (HbA1c)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+    },
+    {
+      "id": "f28",
+      "category": "secondary_outcome",
+      "statement": "Parts B/C secondary: proportion maintaining insulin independence ≥1 year.",
+      "value": null,
+      "quote": "Parts B and C: Proportion of Participants Who Maintain Insulin Independence for at least 1 year",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].measure"
+    },
+    {
+      "id": "f29",
+      "category": "secondary_outcome",
+      "statement": "Parts B/C secondary: number of participants with AEs.",
+      "value": null,
+      "quote": "Parts B and C: Safety and Tolerability as Assessed by Number of Participants With Adverse Events (AEs)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].measure"
+    },
+    {
+      "id": "f30",
+      "category": "secondary_outcome",
+      "statement": "Part D secondary: change from baseline in peak C-peptide during MMTT.",
+      "value": null,
+      "quote": "Part D: Change from baseline in peak C-peptide during mixed-meal tolerance test (MMTT)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].measure"
+    },
+    {
+      "id": "f31",
+      "category": "secondary_outcome",
+      "statement": "Part D C-peptide assessed at Day 90 after VX-017 infusion.",
+      "value": "90 days",
+      "quote": "At Day 90 after VX-017 infusion",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].timeFrame"
+    },
+    {
+      "id": "f32",
+      "category": "inclusion",
+      "statement": "T1D with ≥5 years of insulin dependence.",
+      "value": "≥5 years",
+      "quote": "Clinical history of T1D with \\>=5 years of duration of insulin dependence",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f34",
+      "category": "inclusion",
+      "statement": "Stable diabetic treatment required.",
+      "value": null,
+      "quote": "Stable diabetic treatment",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f35",
+      "category": "inclusion",
+      "statement": "Consistent CGM use ≥3 months before screening and willingness to use CGM during study.",
+      "value": "≥3 months",
+      "quote": "Consistent use of continuous glucose monitor (CGM) for at least 3 months before Screening and willingness to use CGM for the duration of the study",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f36",
+      "category": "exclusion",
+      "statement": "Excluded: prior islet cell transplant, organ transplant, or cell therapy.",
+      "value": null,
+      "quote": "Prior islet cell transplant, organ transplant, or cell therapy",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f37",
+      "category": "eligibility",
+      "statement": "Other protocol-defined criteria may apply.",
+      "value": null,
+      "quote": "Other protocol-defined Inclusion/Exclusion criteria may apply",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f38",
+      "category": "population",
+      "statement": "Minimum age 18 years.",
+      "value": "18 years",
+      "quote": "18 Years",
+      "source_path": "protocolSection.eligibilityModule.minimumAge"
+    },
+    {
+      "id": "f39",
+      "category": "population",
+      "statement": "Maximum age 65 years.",
+      "value": "65 years",
+      "quote": "65 Years",
+      "source_path": "protocolSection.eligibilityModule.maximumAge"
+    },
+    {
+      "id": "f40",
+      "category": "population",
+      "statement": "All sexes eligible.",
+      "value": null,
+      "quote": "ALL",
+      "source_path": "protocolSection.eligibilityModule.sex"
+    },
+    {
+      "id": "f41",
+      "category": "location",
+      "statement": "Site: City of Hope, Duarte, recruiting.",
+      "value": null,
+      "quote": "City of Hope",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+    },
+    {
+      "id": "f42",
+      "category": "location",
+      "statement": "Site: Northwestern Organ Transplant Center, Chicago (site status completed).",
+      "value": null,
+      "quote": "Northwestern Organ Transplant Center",
+      "source_path": "protocolSection.contactsLocationsModule.locations[3].facility"
+    },
+    {
+      "id": "f43",
+      "category": "location",
+      "statement": "Site: Johns Hopkins University, Baltimore (site status completed).",
+      "value": null,
+      "quote": "Johns Hopkins University",
+      "source_path": "protocolSection.contactsLocationsModule.locations[5].facility"
+    },
+    {
+      "id": "f44",
+      "category": "location",
+      "statement": "French site: CHU Lille.",
+      "value": null,
+      "quote": "CHU Lille",
+      "source_path": "protocolSection.contactsLocationsModule.locations[16].facility"
+    },
+    {
+      "id": "f45",
+      "category": "location",
+      "statement": "French site: Centre de recherche en Biomédecine de Strasbourg.",
+      "value": null,
+      "quote": "Centre de recherche en Biomédecine de Strasbourg",
+      "source_path": "protocolSection.contactsLocationsModule.locations[17].facility"
+    },
+    {
+      "id": "f46",
+      "category": "location",
+      "statement": "Site: Hopiteaux Universitaires de Geneve (site status completed).",
+      "value": null,
+      "quote": "Hopiteaux Universitaires de Geneve",
+      "source_path": "protocolSection.contactsLocationsModule.locations[24].facility"
+    },
+    {
+      "id": "f47",
+      "category": "enrollment",
+      "statement": "Enrollment type estimated (no count given).",
+      "value": null,
+      "quote": "ESTIMATED",
+      "source_path": "protocolSection.designModule.enrollmentInfo.type"
+    }
+  ],
+  "rejected_facts": [
+    {
+      "fact": {
+        "id": "f33",
+        "category": "inclusion",
+        "statement": "At least two documented severe hypoglycemia episodes in prior 12 months.",
+        "value": "≥2 episodes",
+        "quote": "At least two episodes of documented severe hypoglycemia in the 12 months prior to enrollment",
+        "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+      },
+      "reasons": [
+        "normalized_value_not_in_quote"
+      ]
+    }
+  ],
+  "readability": {
+    "original": {
+      "lang": "en",
+      "score": 0.0,
+      "raw_score": -7.48,
+      "level": "university_graduate",
+      "method": "flesch_reading_ease",
+      "approximate": true,
+      "words": 31
+    },
+    "simple": {
+      "lang": "fr",
+      "score": 54.82,
+      "raw_score": 54.82,
+      "level": "grade_10_12",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 378
+    },
+    "detailed": {
+      "lang": "fr",
+      "score": 50.45,
+      "raw_score": 50.45,
+      "level": "grade_10_12",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 668
+    }
+  },
+  "verification": {
+    "simple": {
+      "fact_sentences_checked": 28,
+      "fact_sentences_validated": 28,
+      "fact_sentences_flagged": 0
+    },
+    "detailed": {
+      "fact_sentences_checked": 35,
+      "fact_sentences_validated": 35,
+      "fact_sentences_flagged": 0
+    },
+    "facts_extracted": 47,
+    "quotes_found_in_registry": 47
+  },
+  "sentence_lengths": {
+    "simple": {
+      "sentence_count": 31,
+      "mean_sentence_words": 12.19,
+      "max_sentence_words": 24,
+      "sentences_over_15_words": 5
+    },
+    "detailed": {
+      "sentence_count": 40,
+      "mean_sentence_words": 16.7,
+      "max_sentence_words": 39,
+      "sentences_over_15_words": 20
+    }
+  }
+}

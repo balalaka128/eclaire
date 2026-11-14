@@ -1,0 +1,2405 @@
+{
+  "title": {
+    "text": "Un suivi par une infirmière peut-il aider à prévenir le diabète ?",
+    "fact_ids": [
+      "f7",
+      "f12",
+      "f13"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Un suivi par une infirmière peut-il aider à prévenir le diabète ?",
+    "original": [
+      {
+        "fact_id": "f7",
+        "quote": "Diabete Type 2",
+        "source_path": "protocolSection.conditionsModule.conditions[0]"
+      },
+      {
+        "fact_id": "f12",
+        "quote": "Compare a group of patient with study-nurse specific regular follow-up versus standard follow-up in France",
+        "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+      },
+      {
+        "fact_id": "f13",
+        "quote": "PREVENTION",
+        "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Une étude compare un suivi infirmier tous les 4 mois au suivi habituel.",
+    "fact_ids": [
+      "f12",
+      "f16",
+      "f18"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Une étude compare un suivi infirmier tous les 4 mois au suivi habituel.",
+    "original": [
+      {
+        "fact_id": "f12",
+        "quote": "Compare a group of patient with study-nurse specific regular follow-up versus standard follow-up in France",
+        "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+      },
+      {
+        "fact_id": "f16",
+        "quote": "Standard TD2 follow-up",
+        "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+      },
+      {
+        "fact_id": "f18",
+        "quote": "Specific study nurse follow-up every 4 months in addition of standard FU.",
+        "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+      }
+    ]
+  },
+  "correction_attempted": true,
+  "corrected_sentences": 5,
+  "initially_flagged_sentences": 5,
+  "correction_error": null,
+  "status": "validated",
+  "sections": [
+    {
+      "heading": "Explique-moi ce projet",
+      "simple": [
+        {
+          "text": "Le projet cherche à prévenir le diabète de type 2 plutôt qu'à le soigner une fois installé.",
+          "fact_ids": [
+            "f3",
+            "f7",
+            "f13"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le projet cherche à prévenir le diabète de type 2 plutôt qu'à le soigner une fois installé.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "This study is part of this context as the starting point a reflection on a different, coordinated management, to know a preventive rather than a curative approach.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f7",
+              "quote": "Diabete Type 2",
+              "source_path": "protocolSection.conditionsModule.conditions[0]"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "PREVENTION",
+              "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+            }
+          ]
+        },
+        {
+          "text": "Les participants sont répartis en groupes par tirage au sort.",
+          "fact_ids": [
+            "f10",
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participants sont répartis en groupes par tirage au sort.",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "RANDOMIZED",
+              "source_path": "protocolSection.designModule.designInfo.allocation"
+            },
+            {
+              "fact_id": "f11",
+              "quote": "PARALLEL",
+              "source_path": "protocolSection.designModule.designInfo.interventionModel"
+            }
+          ]
+        },
+        {
+          "text": "Un groupe garde le suivi habituel, mais l'autre a en plus un contact avec une infirmière tous les 4 mois.",
+          "fact_ids": [
+            "f12",
+            "f16",
+            "f18",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un groupe garde le suivi habituel, mais l'autre a en plus un contact avec une infirmière tous les 4 mois.",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "Compare a group of patient with study-nurse specific regular follow-up versus standard follow-up in France",
+              "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+            },
+            {
+              "fact_id": "f16",
+              "quote": "Standard TD2 follow-up",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            },
+            {
+              "fact_id": "f18",
+              "quote": "Specific study nurse follow-up every 4 months in addition of standard FU.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "Contact everay 4 months with a dedicated study nurse",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Pour comparer les groupes, l'équipe utilise le score FINDRISC, un outil qui estime le risque de diabète sans analyse en laboratoire.",
+          "fact_ids": [
+            "f21",
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pour comparer les groupes, l'équipe utilise le score FINDRISC, un outil qui estime le risque de diabète sans analyse en laboratoire.",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "FINDRISC score",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "FINDRISC is a prediction tool to identify patients at risk of developing diabetes without biological analysis.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Le score FINDRISC est suivi sur une période de 5 ans.",
+          "fact_ids": [
+            "f21",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le score FINDRISC est suivi sur une période de 5 ans.",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "FINDRISC score",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "5 years",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude Proxipart évalue un suivi personnalisé pour prévenir le diabète de type 2.",
+          "fact_ids": [
+            "f1",
+            "f2",
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude Proxipart évalue un suivi personnalisé pour prévenir le diabète de type 2.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Assessment of Personalized Follow-up in Prevention of Type 2 Diabetes",
+              "source_path": "protocolSection.identificationModule.briefTitle"
+            },
+            {
+              "fact_id": "f2",
+              "quote": "Proxipart",
+              "source_path": "protocolSection.identificationModule.acronym"
+            },
+            {
+              "fact_id": "f7",
+              "quote": "Diabete Type 2",
+              "source_path": "protocolSection.conditionsModule.conditions[0]"
+            }
+          ]
+        },
+        {
+          "text": "Elle part d'une réflexion sur une prise en charge différente et coordonnée, tournée vers la prévention plutôt que vers le soin.",
+          "fact_ids": [
+            "f3",
+            "f13"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle part d'une réflexion sur une prise en charge différente et coordonnée, tournée vers la prévention plutôt que vers le soin.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "This study is part of this context as the starting point a reflection on a different, coordinated management, to know a preventive rather than a curative approach.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "PREVENTION",
+              "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+            }
+          ]
+        },
+        {
+          "text": "Elle compare, en France, un groupe suivi régulièrement par une infirmière dédiée à l'étude et un groupe au suivi standard.",
+          "fact_ids": [
+            "f12",
+            "f16",
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle compare, en France, un groupe suivi régulièrement par une infirmière dédiée à l'étude et un groupe au suivi standard.",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "Compare a group of patient with study-nurse specific regular follow-up versus standard follow-up in France",
+              "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+            },
+            {
+              "fact_id": "f16",
+              "quote": "Standard TD2 follow-up",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "ACTIVE_COMPARATOR",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].type"
+            }
+          ]
+        },
+        {
+          "text": "Dans le groupe expérimental, un contact avec l'infirmière de l'étude a lieu tous les 4 mois, en plus du suivi standard.",
+          "fact_ids": [
+            "f18",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Dans le groupe expérimental, un contact avec l'infirmière de l'étude a lieu tous les 4 mois, en plus du suivi standard.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "Specific study nurse follow-up every 4 months in addition of standard FU.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "Contact everay 4 months with a dedicated study nurse",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Les participants sont répartis par tirage au sort entre des groupes suivis en parallèle.",
+          "fact_ids": [
+            "f10",
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participants sont répartis par tirage au sort entre des groupes suivis en parallèle.",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "RANDOMIZED",
+              "source_path": "protocolSection.designModule.designInfo.allocation"
+            },
+            {
+              "fact_id": "f11",
+              "quote": "PARALLEL",
+              "source_path": "protocolSection.designModule.designInfo.interventionModel"
+            }
+          ]
+        },
+        {
+          "text": "Le critère principal est le score FINDRISC, un outil qui repère les personnes à risque de développer un diabète sans analyse biologique.",
+          "fact_ids": [
+            "f21",
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le critère principal est le score FINDRISC, un outil qui repère les personnes à risque de développer un diabète sans analyse biologique.",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "FINDRISC score",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "FINDRISC is a prediction tool to identify patients at risk of developing diabetes without biological analysis.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Ce score est évalué sur une durée de 5 ans.",
+          "fact_ids": [
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ce score est évalué sur une durée de 5 ans.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "5 years",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f3",
+          "quote": "This study is part of this context as the starting point a reflection on a different, coordinated management, to know a preventive rather than a curative approach.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f7",
+          "quote": "Diabete Type 2",
+          "source_path": "protocolSection.conditionsModule.conditions[0]"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "PREVENTION",
+          "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+        },
+        {
+          "fact_id": "f10",
+          "quote": "RANDOMIZED",
+          "source_path": "protocolSection.designModule.designInfo.allocation"
+        },
+        {
+          "fact_id": "f11",
+          "quote": "PARALLEL",
+          "source_path": "protocolSection.designModule.designInfo.interventionModel"
+        },
+        {
+          "fact_id": "f12",
+          "quote": "Compare a group of patient with study-nurse specific regular follow-up versus standard follow-up in France",
+          "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "Standard TD2 follow-up",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "Specific study nurse follow-up every 4 months in addition of standard FU.",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "Contact everay 4 months with a dedicated study nurse",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "FINDRISC score",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "FINDRISC is a prediction tool to identify patients at risk of developing diabetes without biological analysis.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "5 years",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f1",
+          "quote": "Assessment of Personalized Follow-up in Prevention of Type 2 Diabetes",
+          "source_path": "protocolSection.identificationModule.briefTitle"
+        },
+        {
+          "fact_id": "f2",
+          "quote": "Proxipart",
+          "source_path": "protocolSection.identificationModule.acronym"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "ACTIVE_COMPARATOR",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].type"
+        }
+      ]
+    },
+    {
+      "heading": "Pour qui est-ce fait ?",
+      "simple": [
+        {
+          "text": "L'étude concerne les hommes et les femmes âgés de plus de 18 ans et de 75 ans au plus.",
+          "fact_ids": [
+            "f24",
+            "f28",
+            "f36",
+            "f37",
+            "f38"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude concerne les hommes et les femmes âgés de plus de 18 ans et de 75 ans au plus.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "Patient, male or female, over the age of 18",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f28",
+              "quote": "Patient over 75 years old",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f36",
+              "quote": "ALL",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            },
+            {
+              "fact_id": "f37",
+              "quote": "18 Years",
+              "source_path": "protocolSection.eligibilityModule.minimumAge"
+            },
+            {
+              "fact_id": "f38",
+              "quote": "75 Years",
+              "source_path": "protocolSection.eligibilityModule.maximumAge"
+            }
+          ]
+        },
+        {
+          "text": "Il faut un score FINDRISC d'au moins 10 points sur cet outil d'estimation du risque de diabète.",
+          "fact_ids": [
+            "f22",
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il faut un score FINDRISC d'au moins 10 points sur cet outil d'estimation du risque de diabète.",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "FINDRISC is a prediction tool to identify patients at risk of developing diabetes without biological analysis.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            },
+            {
+              "fact_id": "f25",
+              "quote": "Patient with a FINDRISC score ≥10 points",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les participants doivent être couverts par l'assurance maladie française et donner leur accord écrit, libre et éclairé.",
+          "fact_ids": [
+            "f26",
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participants doivent être couverts par l'assurance maladie française et donner leur accord écrit, libre et éclairé.",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "Beneficiary of a French health insurance system",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f27",
+              "quote": "Patient having been informed and having given their consent free, enlightened and written",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ne peuvent pas participer les personnes déjà diagnostiquées avec un diabète de type 2, ou âgées de plus de 75 ans.",
+          "fact_ids": [
+            "f28",
+            "f29"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ne peuvent pas participer les personnes déjà diagnostiquées avec un diabète de type 2, ou âgées de plus de 75 ans.",
+          "original": [
+            {
+              "fact_id": "f28",
+              "quote": "Patient over 75 years old",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f29",
+              "quote": "Patient already diagnosed with type 2 diabetes",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Sont exclues les femmes enceintes, qui allaitent ou qui viennent d'accoucher.",
+          "fact_ids": [
+            "f34"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sont exclues les femmes enceintes, qui allaitent ou qui viennent d'accoucher.",
+          "original": [
+            {
+              "fact_id": "f34",
+              "quote": "Pregnant, breastfeeding or parturient women.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "L'exclusion touche ceux dont la santé physique ou psychologique est très atteinte, ou qui participent à une autre recherche.",
+          "fact_ids": [
+            "f30",
+            "f31",
+            "f32"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'exclusion touche ceux dont la santé physique ou psychologique est très atteinte, ou qui participent à une autre recherche.",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "Patient whose physical and/or psychological health is severely impaired, which according to the investigator may affect the compliance of the study participant.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "Patient participating in another research",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f32",
+              "quote": "Patient in period of exclusion from another research always in progress at the time of inclusion.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les adultes sous protection de la justice, comme la tutelle, et les personnes hospitalisées sans leur accord ne peuvent pas participer.",
+          "fact_ids": [
+            "f33",
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les adultes sous protection de la justice, comme la tutelle, et les personnes hospitalisées sans leur accord ne peuvent pas participer.",
+          "original": [
+            {
+              "fact_id": "f33",
+              "quote": "Protected patient: adult under guardianship, curatorship or other legal protection, deprived of liberty by court order or administration.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "Patient hospitalized without consent",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude s'adresse aux hommes et aux femmes de plus de 18 ans, jusqu'à 75 ans.",
+          "fact_ids": [
+            "f24",
+            "f36",
+            "f37",
+            "f38"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude s'adresse aux hommes et aux femmes de plus de 18 ans, jusqu'à 75 ans.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "Patient, male or female, over the age of 18",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f36",
+              "quote": "ALL",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            },
+            {
+              "fact_id": "f37",
+              "quote": "18 Years",
+              "source_path": "protocolSection.eligibilityModule.minimumAge"
+            },
+            {
+              "fact_id": "f38",
+              "quote": "75 Years",
+              "source_path": "protocolSection.eligibilityModule.maximumAge"
+            }
+          ]
+        },
+        {
+          "text": "Les participants doivent avoir un score FINDRISC d'au moins 10 points, cet outil servant à repérer un risque de diabète.",
+          "fact_ids": [
+            "f22",
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participants doivent avoir un score FINDRISC d'au moins 10 points, cet outil servant à repérer un risque de diabète.",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "FINDRISC is a prediction tool to identify patients at risk of developing diabetes without biological analysis.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            },
+            {
+              "fact_id": "f25",
+              "quote": "Patient with a FINDRISC score ≥10 points",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ils doivent bénéficier de l'assurance maladie française et avoir donné un consentement libre, éclairé et écrit après avoir été informés.",
+          "fact_ids": [
+            "f26",
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ils doivent bénéficier de l'assurance maladie française et avoir donné un consentement libre, éclairé et écrit après avoir été informés.",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "Beneficiary of a French health insurance system",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f27",
+              "quote": "Patient having been informed and having given their consent free, enlightened and written",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ne peuvent pas participer les personnes de plus de 75 ans, celles déjà diagnostiquées avec un diabète de type 2, ainsi que les femmes enceintes, qui allaitent ou qui viennent d'accoucher.",
+          "fact_ids": [
+            "f28",
+            "f29",
+            "f34"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ne peuvent pas participer les personnes de plus de 75 ans, celles déjà diagnostiquées avec un diabète de type 2, ainsi que les femmes enceintes, qui allaitent ou qui viennent d'accoucher.",
+          "original": [
+            {
+              "fact_id": "f28",
+              "quote": "Patient over 75 years old",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f29",
+              "quote": "Patient already diagnosed with type 2 diabetes",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "Pregnant, breastfeeding or parturient women.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Sont exclues les personnes dont la santé physique ou psychologique est gravement atteinte au point, selon le médecin de l'étude, de gêner le respect du suivi.",
+          "fact_ids": [
+            "f30"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sont exclues les personnes dont la santé physique ou psychologique est gravement atteinte au point, selon le médecin de l'étude, de gêner le respect du suivi.",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "Patient whose physical and/or psychological health is severely impaired, which according to the investigator may affect the compliance of the study participant.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Sont exclues les personnes qui participent à une autre recherche ou qui sont dans une période d'exclusion liée à une autre recherche en cours.",
+          "fact_ids": [
+            "f31",
+            "f32"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sont exclues les personnes qui participent à une autre recherche ou qui sont dans une période d'exclusion liée à une autre recherche en cours.",
+          "original": [
+            {
+              "fact_id": "f31",
+              "quote": "Patient participating in another research",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f32",
+              "quote": "Patient in period of exclusion from another research always in progress at the time of inclusion.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les adultes sous tutelle, curatelle ou autre protection juridique, les personnes privées de liberté par décision judiciaire ou administrative et celles hospitalisées sans leur consentement ne peuvent pas participer.",
+          "fact_ids": [
+            "f33",
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les adultes sous tutelle, curatelle ou autre protection juridique, les personnes privées de liberté par décision judiciaire ou administrative et celles hospitalisées sans leur consentement ne peuvent pas participer.",
+          "original": [
+            {
+              "fact_id": "f33",
+              "quote": "Protected patient: adult under guardianship, curatorship or other legal protection, deprived of liberty by court order or administration.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "Patient hospitalized without consent",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f24",
+          "quote": "Patient, male or female, over the age of 18",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f28",
+          "quote": "Patient over 75 years old",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f36",
+          "quote": "ALL",
+          "source_path": "protocolSection.eligibilityModule.sex"
+        },
+        {
+          "fact_id": "f37",
+          "quote": "18 Years",
+          "source_path": "protocolSection.eligibilityModule.minimumAge"
+        },
+        {
+          "fact_id": "f38",
+          "quote": "75 Years",
+          "source_path": "protocolSection.eligibilityModule.maximumAge"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "FINDRISC is a prediction tool to identify patients at risk of developing diabetes without biological analysis.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f25",
+          "quote": "Patient with a FINDRISC score ≥10 points",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f26",
+          "quote": "Beneficiary of a French health insurance system",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "Patient having been informed and having given their consent free, enlightened and written",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f29",
+          "quote": "Patient already diagnosed with type 2 diabetes",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f34",
+          "quote": "Pregnant, breastfeeding or parturient women.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "Patient whose physical and/or psychological health is severely impaired, which according to the investigator may affect the compliance of the study participant.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f31",
+          "quote": "Patient participating in another research",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f32",
+          "quote": "Patient in period of exclusion from another research always in progress at the time of inclusion.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f33",
+          "quote": "Protected patient: adult under guardianship, curatorship or other legal protection, deprived of liberty by court order or administration.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f35",
+          "quote": "Patient hospitalized without consent",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        }
+      ]
+    },
+    {
+      "heading": "À quoi ressemblera ma participation ?",
+      "simple": [
+        {
+          "text": "Votre groupe serait choisi par tirage au sort.",
+          "fact_ids": [
+            "f10"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Votre groupe serait choisi par tirage au sort.",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "RANDOMIZED",
+              "source_path": "protocolSection.designModule.designInfo.allocation"
+            }
+          ]
+        },
+        {
+          "text": "Dans le premier groupe, le suivi standard continue comme d'habitude.",
+          "fact_ids": [
+            "f16"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Dans le premier groupe, le suivi standard continue comme d'habitude.",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "Standard TD2 follow-up",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Le second groupe a, en plus, un contact tous les 4 mois avec une infirmière dédiée à l'étude.",
+          "fact_ids": [
+            "f18",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le second groupe a, en plus, un contact tous les 4 mois avec une infirmière dédiée à l'étude.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "Specific study nurse follow-up every 4 months in addition of standard FU.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "Contact everay 4 months with a dedicated study nurse",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Il s'agit d'un accompagnement, pas d'un médicament.",
+          "fact_ids": [
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il s'agit d'un accompagnement, pas d'un médicament.",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "BEHAVIORAL",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].type"
+            }
+          ]
+        },
+        {
+          "text": "Rien n'est caché : chaque participant sait dans quel groupe il se trouve.",
+          "fact_ids": [
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Rien n'est caché : chaque participant sait dans quel groupe il se trouve.",
+          "original": [
+            {
+              "fact_id": "f14",
+              "quote": "NONE",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+            }
+          ]
+        },
+        {
+          "text": "Pendant 5 ans, l'équipe suit le score FINDRISC des participants.",
+          "fact_ids": [
+            "f21",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pendant 5 ans, l'équipe suit le score FINDRISC des participants.",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "FINDRISC score",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "5 years",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Après l'accord écrit, chaque participant est placé par tirage au sort dans un groupe, les groupes étant suivis en parallèle.",
+          "fact_ids": [
+            "f10",
+            "f11",
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Après l'accord écrit, chaque participant est placé par tirage au sort dans un groupe, les groupes étant suivis en parallèle.",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "RANDOMIZED",
+              "source_path": "protocolSection.designModule.designInfo.allocation"
+            },
+            {
+              "fact_id": "f11",
+              "quote": "PARALLEL",
+              "source_path": "protocolSection.designModule.designInfo.interventionModel"
+            },
+            {
+              "fact_id": "f27",
+              "quote": "Patient having been informed and having given their consent free, enlightened and written",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Le groupe de comparaison reçoit le suivi standard.",
+          "fact_ids": [
+            "f16",
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le groupe de comparaison reçoit le suivi standard.",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "Standard TD2 follow-up",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "ACTIVE_COMPARATOR",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].type"
+            }
+          ]
+        },
+        {
+          "text": "Le groupe expérimental reçoit le même suivi standard, avec en plus un contact tous les 4 mois avec une infirmière dédiée à l'étude.",
+          "fact_ids": [
+            "f18",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le groupe expérimental reçoit le même suivi standard, avec en plus un contact tous les 4 mois avec une infirmière dédiée à l'étude.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "Specific study nurse follow-up every 4 months in addition of standard FU.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "Contact everay 4 months with a dedicated study nurse",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Cette intervention est un accompagnement du comportement et non un médicament.",
+          "fact_ids": [
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Cette intervention est un accompagnement du comportement et non un médicament.",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "BEHAVIORAL",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].type"
+            }
+          ]
+        },
+        {
+          "text": "L'étude est menée en ouvert, ce qui signifie que les participants et l'équipe savent quel suivi chacun reçoit.",
+          "fact_ids": [
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude est menée en ouvert, ce qui signifie que les participants et l'équipe savent quel suivi chacun reçoit.",
+          "original": [
+            {
+              "fact_id": "f14",
+              "quote": "NONE",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+            }
+          ]
+        },
+        {
+          "text": "Le score FINDRISC sert de mesure principale et il est évalué sur 5 ans.",
+          "fact_ids": [
+            "f21",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le score FINDRISC sert de mesure principale et il est évalué sur 5 ans.",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "FINDRISC score",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "5 years",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f10",
+          "quote": "RANDOMIZED",
+          "source_path": "protocolSection.designModule.designInfo.allocation"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "Standard TD2 follow-up",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "Specific study nurse follow-up every 4 months in addition of standard FU.",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "Contact everay 4 months with a dedicated study nurse",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "BEHAVIORAL",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].type"
+        },
+        {
+          "fact_id": "f14",
+          "quote": "NONE",
+          "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "FINDRISC score",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "5 years",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f11",
+          "quote": "PARALLEL",
+          "source_path": "protocolSection.designModule.designInfo.interventionModel"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "Patient having been informed and having given their consent free, enlightened and written",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "ACTIVE_COMPARATOR",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].type"
+        }
+      ]
+    },
+    {
+      "heading": "Pourquoi participer ?",
+      "simple": [
+        {
+          "text": "Le projet veut tester une approche de prévention plutôt que de soin.",
+          "fact_ids": [
+            "f3",
+            "f13"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le projet veut tester une approche de prévention plutôt que de soin.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "This study is part of this context as the starting point a reflection on a different, coordinated management, to know a preventive rather than a curative approach.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "PREVENTION",
+              "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+            }
+          ]
+        },
+        {
+          "text": "On estime que 20 à 30 % des adultes diabétiques n'ont pas été diagnostiqués, donc leur maladie n'a pas été détectée.",
+          "fact_ids": [
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "On estime que 20 à 30 % des adultes diabétiques n'ont pas été diagnostiqués, donc leur maladie n'a pas été détectée.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "it is estimated that 20 to 30% of adults with diabetes do not are not diagnosed. This share decreases with age, falling to 13% among 55-74 year olds.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "L'étude cherche à savoir si un suivi infirmier régulier fait évoluer le score FINDRISC.",
+          "fact_ids": [
+            "f12",
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude cherche à savoir si un suivi infirmier régulier fait évoluer le score FINDRISC.",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "Compare a group of patient with study-nurse specific regular follow-up versus standard follow-up in France",
+              "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+            },
+            {
+              "fact_id": "f21",
+              "quote": "FINDRISC score",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "En France, le diabète touchait environ 5% de la population en 2016, et le diabète de type 2 représentait 90% des cas.",
+          "fact_ids": [
+            "f4"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "En France, le diabète touchait environ 5% de la population en 2016, et le diabète de type 2 représentait 90% des cas.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "In France, the overall prevalence of diabetes was estimated at 5% of population in 2016, type 2 diabetes (T2DM) corresponding to 90% of cases.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "On estime que 20 à 30% des adultes atteints de diabète ne sont pas diagnostiqués, une part qui descend à 13% chez les 55-74 ans.",
+          "fact_ids": [
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "On estime que 20 à 30% des adultes atteints de diabète ne sont pas diagnostiqués, une part qui descend à 13% chez les 55-74 ans.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "it is estimated that 20 to 30% of adults with diabetes do not are not diagnosed. This share decreases with age, falling to 13% among 55-74 year olds.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Le remboursement annuel moyen pour une personne atteinte de diabète de type 2 est de 4890 euros.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le remboursement annuel moyen pour une personne atteinte de diabète de type 2 est de 4890 euros.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "The average annual repayment of a type 2 diabetic patient is 4890 euros.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "L'étude propose de réfléchir à une prise en charge coordonnée et préventive plutôt que curative.",
+          "fact_ids": [
+            "f3",
+            "f13"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude propose de réfléchir à une prise en charge coordonnée et préventive plutôt que curative.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "This study is part of this context as the starting point a reflection on a different, coordinated management, to know a preventive rather than a curative approach.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "PREVENTION",
+              "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+            }
+          ]
+        },
+        {
+          "text": "Elle compare l'effet d'un suivi infirmier régulier et d'un suivi standard sur le score FINDRISC.",
+          "fact_ids": [
+            "f12",
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle compare l'effet d'un suivi infirmier régulier et d'un suivi standard sur le score FINDRISC.",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "Compare a group of patient with study-nurse specific regular follow-up versus standard follow-up in France",
+              "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+            },
+            {
+              "fact_id": "f21",
+              "quote": "FINDRISC score",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f3",
+          "quote": "This study is part of this context as the starting point a reflection on a different, coordinated management, to know a preventive rather than a curative approach.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "PREVENTION",
+          "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+        },
+        {
+          "fact_id": "f5",
+          "quote": "it is estimated that 20 to 30% of adults with diabetes do not are not diagnosed. This share decreases with age, falling to 13% among 55-74 year olds.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f12",
+          "quote": "Compare a group of patient with study-nurse specific regular follow-up versus standard follow-up in France",
+          "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "FINDRISC score",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f4",
+          "quote": "In France, the overall prevalence of diabetes was estimated at 5% of population in 2016, type 2 diabetes (T2DM) corresponding to 90% of cases.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f6",
+          "quote": "The average annual repayment of a type 2 diabetic patient is 4890 euros.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        }
+      ]
+    },
+    {
+      "heading": "Que demander à votre médecin ?",
+      "simple": [
+        {
+          "text": "Mon score FINDRISC atteint-il les 10 points demandés ?",
+          "fact_ids": [
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mon score FINDRISC atteint-il les 10 points demandés ?",
+          "original": [
+            {
+              "fact_id": "f25",
+              "quote": "Patient with a FINDRISC score ≥10 points",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Comment se passent les contacts avec l'infirmière, prévus tous les 4 mois ?",
+          "fact_ids": [
+            "f18",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment se passent les contacts avec l'infirmière, prévus tous les 4 mois ?",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "Specific study nurse follow-up every 4 months in addition of standard FU.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "Contact everay 4 months with a dedicated study nurse",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Quand le score FINDRISC est-il mesuré pendant les 5 ans de l'étude ?",
+          "fact_ids": [
+            "f21",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quand le score FINDRISC est-il mesuré pendant les 5 ans de l'étude ?",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "FINDRISC score",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "5 years",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        },
+        {
+          "text": "Comment organiser les déplacements et les rendez-vous ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Mon score FINDRISC est-il d'au moins 10 points, et comment est-il calculé ?",
+          "fact_ids": [
+            "f22",
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mon score FINDRISC est-il d'au moins 10 points, et comment est-il calculé ?",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "FINDRISC is a prediction tool to identify patients at risk of developing diabetes without biological analysis.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            },
+            {
+              "fact_id": "f25",
+              "quote": "Patient with a FINDRISC score ≥10 points",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ma santé ou ma situation actuelle, par exemple une grossesse ou un allaitement, fait-elle partie des situations exclues ?",
+          "fact_ids": [
+            "f30",
+            "f34"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ma santé ou ma situation actuelle, par exemple une grossesse ou un allaitement, fait-elle partie des situations exclues ?",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "Patient whose physical and/or psychological health is severely impaired, which according to the investigator may affect the compliance of the study participant.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "Pregnant, breastfeeding or parturient women.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Comment se déroulent les contacts avec l'infirmière dédiée, prévus tous les 4 mois ?",
+          "fact_ids": [
+            "f18",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment se déroulent les contacts avec l'infirmière dédiée, prévus tous les 4 mois ?",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "Specific study nurse follow-up every 4 months in addition of standard FU.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "Contact everay 4 months with a dedicated study nurse",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "En quoi consiste le suivi standard si je suis placé dans le groupe de comparaison ?",
+          "fact_ids": [
+            "f16"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "En quoi consiste le suivi standard si je suis placé dans le groupe de comparaison ?",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "Standard TD2 follow-up",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Comment le score FINDRISC est-il suivi au cours des 5 ans ?",
+          "fact_ids": [
+            "f21",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment le score FINDRISC est-il suivi au cours des 5 ans ?",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "FINDRISC score",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "5 years",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Quelles autres possibilités puis-je envisager avec mon médecin ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quelles autres possibilités puis-je envisager avec mon médecin ?",
+          "original": []
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        },
+        {
+          "text": "Qui contacter en cas de problème pendant l'étude ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Qui contacter en cas de problème pendant l'étude ?",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f25",
+          "quote": "Patient with a FINDRISC score ≥10 points",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "Specific study nurse follow-up every 4 months in addition of standard FU.",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "Contact everay 4 months with a dedicated study nurse",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "FINDRISC score",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "5 years",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "FINDRISC is a prediction tool to identify patients at risk of developing diabetes without biological analysis.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "Patient whose physical and/or psychological health is severely impaired, which according to the investigator may affect the compliance of the study participant.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f34",
+          "quote": "Pregnant, breastfeeding or parturient women.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "Standard TD2 follow-up",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+        }
+      ]
+    },
+    {
+      "heading": "Où ?",
+      "simple": [
+        {
+          "text": "L'étude a lieu en France, à Biarritz.",
+          "fact_ids": [
+            "f44",
+            "f45"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude a lieu en France, à Biarritz.",
+          "original": [
+            {
+              "fact_id": "f44",
+              "quote": "Biarritz",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+            },
+            {
+              "fact_id": "f45",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+            }
+          ]
+        },
+        {
+          "text": "Elle a commencé le 20 mars 2022.",
+          "fact_ids": [
+            "f40"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle a commencé le 20 mars 2022.",
+          "original": [
+            {
+              "fact_id": "f40",
+              "quote": "2022-03-20",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "La fin est prévue en avril 2028.",
+          "fact_ids": [
+            "f41",
+            "f42"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La fin est prévue en avril 2028.",
+          "original": [
+            {
+              "fact_id": "f41",
+              "quote": "2028-04-01",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f42",
+              "quote": "2028-04-01",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "Le recrutement des participants est en cours.",
+          "fact_ids": [
+            "f39"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le recrutement des participants est en cours.",
+          "original": [
+            {
+              "fact_id": "f39",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude se déroule à la Clinique Aguiléra, à Biarritz, en France.",
+          "fact_ids": [
+            "f43",
+            "f44",
+            "f45"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude se déroule à la Clinique Aguiléra, à Biarritz, en France.",
+          "original": [
+            {
+              "fact_id": "f43",
+              "quote": "Clinique Aguiléra",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            },
+            {
+              "fact_id": "f44",
+              "quote": "Biarritz",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+            },
+            {
+              "fact_id": "f45",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+            }
+          ]
+        },
+        {
+          "text": "Elle a débuté le 20 mars 2022.",
+          "fact_ids": [
+            "f40"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle a débuté le 20 mars 2022.",
+          "original": [
+            {
+              "fact_id": "f40",
+              "quote": "2022-03-20",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "La fin de l'étude et le recueil du critère principal sont prévus, selon les estimations, pour avril 2028.",
+          "fact_ids": [
+            "f41",
+            "f42"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La fin de l'étude et le recueil du critère principal sont prévus, selon les estimations, pour avril 2028.",
+          "original": [
+            {
+              "fact_id": "f41",
+              "quote": "2028-04-01",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f42",
+              "quote": "2028-04-01",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "Le recrutement des participants est en cours.",
+          "fact_ids": [
+            "f39"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le recrutement des participants est en cours.",
+          "original": [
+            {
+              "fact_id": "f39",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f44",
+          "quote": "Biarritz",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+        },
+        {
+          "fact_id": "f45",
+          "quote": "France",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+        },
+        {
+          "fact_id": "f40",
+          "quote": "2022-03-20",
+          "source_path": "protocolSection.statusModule.startDateStruct.date"
+        },
+        {
+          "fact_id": "f41",
+          "quote": "2028-04-01",
+          "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+        },
+        {
+          "fact_id": "f42",
+          "quote": "2028-04-01",
+          "source_path": "protocolSection.statusModule.completionDateStruct.date"
+        },
+        {
+          "fact_id": "f39",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.statusModule.overallStatus"
+        },
+        {
+          "fact_id": "f43",
+          "quote": "Clinique Aguiléra",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+        }
+      ]
+    }
+  ],
+  "flagged_sentences": 0,
+  "scope": "Contrôle automatique des citations, références, nombres et conseils génériques. Il ne prouve pas l'exactitude du sens médical ni l'exhaustivité du résumé.",
+  "registry_id": "NCT05325710",
+  "registry_url": "https://clinicaltrials.gov/study/NCT05325710",
+  "official_title": "Assessment of Personalized Follow-up in Prevention of Type 2 Diabetes",
+  "content_hash": "sha256:5796de39985931d49c2331dec2671c19e47e5b7078b446a5b6ec740c79bbce23",
+  "version": "explanation-v3",
+  "label": "Résumé généré par IA — voir l'original",
+  "safety_notice": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude. Discutez de toute décision avec votre médecin.",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "identification",
+      "statement": "Study titled Assessment of Personalized Follow-up in Prevention of Type 2 Diabetes, acronym Proxipart",
+      "value": null,
+      "quote": "Assessment of Personalized Follow-up in Prevention of Type 2 Diabetes",
+      "source_path": "protocolSection.identificationModule.briefTitle"
+    },
+    {
+      "id": "f2",
+      "category": "identification",
+      "statement": "Acronym is Proxipart",
+      "value": null,
+      "quote": "Proxipart",
+      "source_path": "protocolSection.identificationModule.acronym"
+    },
+    {
+      "id": "f3",
+      "category": "purpose",
+      "statement": "Study aims at a coordinated, preventive rather than curative approach",
+      "value": null,
+      "quote": "This study is part of this context as the starting point a reflection on a different, coordinated management, to know a preventive rather than a curative approach.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f4",
+      "category": "background",
+      "statement": "Diabetes prevalence in France estimated at 5% in 2016, T2DM 90% of cases",
+      "value": "5%",
+      "quote": "In France, the overall prevalence of diabetes was estimated at 5% of population in 2016, type 2 diabetes (T2DM) corresponding to 90% of cases.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f5",
+      "category": "background",
+      "statement": "Estimated 20-30% of adults with diabetes undiagnosed; 13% among 55-74 year olds",
+      "value": null,
+      "quote": "it is estimated that 20 to 30% of adults with diabetes do not are not diagnosed. This share decreases with age, falling to 13% among 55-74 year olds.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f6",
+      "category": "background",
+      "statement": "Average annual reimbursement of a T2D patient is 4890 euros",
+      "value": "4890 euros",
+      "quote": "The average annual repayment of a type 2 diabetic patient is 4890 euros.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f7",
+      "category": "condition",
+      "statement": "Condition studied: type 2 diabetes",
+      "value": null,
+      "quote": "Diabete Type 2",
+      "source_path": "protocolSection.conditionsModule.conditions[0]"
+    },
+    {
+      "id": "f8",
+      "category": "design",
+      "statement": "Interventional study",
+      "value": null,
+      "quote": "INTERVENTIONAL",
+      "source_path": "protocolSection.designModule.studyType"
+    },
+    {
+      "id": "f9",
+      "category": "design",
+      "statement": "Phase not applicable",
+      "value": null,
+      "quote": "NA",
+      "source_path": "protocolSection.designModule.phases[0]"
+    },
+    {
+      "id": "f10",
+      "category": "design",
+      "statement": "Randomized allocation",
+      "value": null,
+      "quote": "RANDOMIZED",
+      "source_path": "protocolSection.designModule.designInfo.allocation"
+    },
+    {
+      "id": "f11",
+      "category": "design",
+      "statement": "Parallel intervention model",
+      "value": null,
+      "quote": "PARALLEL",
+      "source_path": "protocolSection.designModule.designInfo.interventionModel"
+    },
+    {
+      "id": "f12",
+      "category": "design",
+      "statement": "Compares study-nurse specific regular follow-up versus standard follow-up in France",
+      "value": null,
+      "quote": "Compare a group of patient with study-nurse specific regular follow-up versus standard follow-up in France",
+      "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+    },
+    {
+      "id": "f13",
+      "category": "design",
+      "statement": "Primary purpose: prevention",
+      "value": null,
+      "quote": "PREVENTION",
+      "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+    },
+    {
+      "id": "f14",
+      "category": "design",
+      "statement": "No masking (open label)",
+      "value": null,
+      "quote": "NONE",
+      "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+    },
+    {
+      "id": "f15",
+      "category": "enrollment",
+      "statement": "Enrollment type estimated; no number provided",
+      "value": null,
+      "quote": "ESTIMATED",
+      "source_path": "protocolSection.designModule.enrollmentInfo.type"
+    },
+    {
+      "id": "f16",
+      "category": "comparator",
+      "statement": "Active comparator arm TD2 standard: standard T2D follow-up",
+      "value": null,
+      "quote": "Standard TD2 follow-up",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+    },
+    {
+      "id": "f17",
+      "category": "comparator",
+      "statement": "TD2 standard arm type is active comparator",
+      "value": null,
+      "quote": "ACTIVE_COMPARATOR",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].type"
+    },
+    {
+      "id": "f18",
+      "category": "intervention",
+      "statement": "Experimental arm TD2+ study Nurse: study nurse follow-up every 4 months in addition to standard follow-up",
+      "value": "4 months",
+      "quote": "Specific study nurse follow-up every 4 months in addition of standard FU.",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+    },
+    {
+      "id": "f19",
+      "category": "intervention",
+      "statement": "Behavioral intervention: contact every 4 months with a dedicated study nurse",
+      "value": "4 months",
+      "quote": "Contact everay 4 months with a dedicated study nurse",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+    },
+    {
+      "id": "f20",
+      "category": "intervention",
+      "statement": "Intervention type behavioral",
+      "value": null,
+      "quote": "BEHAVIORAL",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[0].type"
+    },
+    {
+      "id": "f21",
+      "category": "outcome",
+      "statement": "Primary outcome: FINDRISC score",
+      "value": null,
+      "quote": "FINDRISC score",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+    },
+    {
+      "id": "f22",
+      "category": "outcome",
+      "statement": "FINDRISC is a prediction tool for diabetes risk without biological analysis",
+      "value": null,
+      "quote": "FINDRISC is a prediction tool to identify patients at risk of developing diabetes without biological analysis.",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+    },
+    {
+      "id": "f23",
+      "category": "outcome",
+      "statement": "Primary outcome time frame 5 years",
+      "value": "5 years",
+      "quote": "5 years",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+    },
+    {
+      "id": "f24",
+      "category": "inclusion",
+      "statement": "Patients over 18 years, male or female",
+      "value": "18 years",
+      "quote": "Patient, male or female, over the age of 18",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f25",
+      "category": "inclusion",
+      "statement": "FINDRISC score ≥10 points required",
+      "value": "≥10 points",
+      "quote": "Patient with a FINDRISC score ≥10 points",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f26",
+      "category": "inclusion",
+      "statement": "Beneficiary of French health insurance",
+      "value": null,
+      "quote": "Beneficiary of a French health insurance system",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f27",
+      "category": "inclusion",
+      "statement": "Free, informed, written consent required",
+      "value": null,
+      "quote": "Patient having been informed and having given their consent free, enlightened and written",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f28",
+      "category": "exclusion",
+      "statement": "Patients over 75 excluded",
+      "value": "75 years",
+      "quote": "Patient over 75 years old",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f29",
+      "category": "exclusion",
+      "statement": "Patients already diagnosed with T2D excluded",
+      "value": null,
+      "quote": "Patient already diagnosed with type 2 diabetes",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f30",
+      "category": "exclusion",
+      "statement": "Severely impaired physical/psychological health affecting compliance excluded",
+      "value": null,
+      "quote": "Patient whose physical and/or psychological health is severely impaired, which according to the investigator may affect the compliance of the study participant.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f31",
+      "category": "exclusion",
+      "statement": "Participation in another research excluded",
+      "value": null,
+      "quote": "Patient participating in another research",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f32",
+      "category": "exclusion",
+      "statement": "Exclusion period from another research excluded",
+      "value": null,
+      "quote": "Patient in period of exclusion from another research always in progress at the time of inclusion.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f33",
+      "category": "exclusion",
+      "statement": "Legally protected adults excluded",
+      "value": null,
+      "quote": "Protected patient: adult under guardianship, curatorship or other legal protection, deprived of liberty by court order or administration.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f34",
+      "category": "exclusion",
+      "statement": "Pregnant, breastfeeding or parturient women excluded",
+      "value": null,
+      "quote": "Pregnant, breastfeeding or parturient women.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f35",
+      "category": "exclusion",
+      "statement": "Patients hospitalized without consent excluded",
+      "value": null,
+      "quote": "Patient hospitalized without consent",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f36",
+      "category": "population",
+      "statement": "All sexes eligible",
+      "value": null,
+      "quote": "ALL",
+      "source_path": "protocolSection.eligibilityModule.sex"
+    },
+    {
+      "id": "f37",
+      "category": "population",
+      "statement": "Minimum age 18 years",
+      "value": "18 years",
+      "quote": "18 Years",
+      "source_path": "protocolSection.eligibilityModule.minimumAge"
+    },
+    {
+      "id": "f38",
+      "category": "population",
+      "statement": "Maximum age 75 years",
+      "value": "75 years",
+      "quote": "75 Years",
+      "source_path": "protocolSection.eligibilityModule.maximumAge"
+    },
+    {
+      "id": "f39",
+      "category": "status",
+      "statement": "Recruitment status: recruiting (verified 2022-03)",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.statusModule.overallStatus"
+    },
+    {
+      "id": "f40",
+      "category": "dates",
+      "statement": "Actual start date 2022-03-20",
+      "value": "2022-03-20",
+      "quote": "2022-03-20",
+      "source_path": "protocolSection.statusModule.startDateStruct.date"
+    },
+    {
+      "id": "f41",
+      "category": "dates",
+      "statement": "Estimated primary completion date 2028-04-01",
+      "value": "2028-04-01",
+      "quote": "2028-04-01",
+      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+    },
+    {
+      "id": "f42",
+      "category": "dates",
+      "statement": "Estimated study completion date 2028-04-01",
+      "value": "2028-04-01",
+      "quote": "2028-04-01",
+      "source_path": "protocolSection.statusModule.completionDateStruct.date"
+    },
+    {
+      "id": "f43",
+      "category": "location",
+      "statement": "Site: Clinique Aguiléra",
+      "value": null,
+      "quote": "Clinique Aguiléra",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+    },
+    {
+      "id": "f44",
+      "category": "location",
+      "statement": "Site city Biarritz",
+      "value": null,
+      "quote": "Biarritz",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+    },
+    {
+      "id": "f45",
+      "category": "location",
+      "statement": "Site country France",
+      "value": null,
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+    }
+  ],
+  "rejected_facts": [],
+  "readability": {
+    "original": {
+      "lang": "en",
+      "score": 42.3,
+      "raw_score": 42.3,
+      "level": "university",
+      "method": "flesch_reading_ease",
+      "approximate": true,
+      "words": 186
+    },
+    "simple": {
+      "lang": "fr",
+      "score": 61.98,
+      "raw_score": 61.98,
+      "level": "grade_8_9",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 409
+    },
+    "detailed": {
+      "lang": "fr",
+      "score": 53.09,
+      "raw_score": 53.09,
+      "level": "grade_10_12",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 623
+    }
+  },
+  "verification": {
+    "simple": {
+      "fact_sentences_checked": 30,
+      "fact_sentences_validated": 30,
+      "fact_sentences_flagged": 0
+    },
+    "detailed": {
+      "fact_sentences_checked": 36,
+      "fact_sentences_validated": 36,
+      "fact_sentences_flagged": 0
+    },
+    "facts_extracted": 45,
+    "quotes_found_in_registry": 45
+  },
+  "sentence_lengths": {
+    "simple": {
+      "sentence_count": 33,
+      "mean_sentence_words": 12.39,
+      "max_sentence_words": 21,
+      "sentences_over_15_words": 11
+    },
+    "detailed": {
+      "sentence_count": 40,
+      "mean_sentence_words": 15.57,
+      "max_sentence_words": 29,
+      "sentences_over_15_words": 17
+    }
+  }
+}

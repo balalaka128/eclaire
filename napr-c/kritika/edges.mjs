@@ -1,0 +1,14 @@
+import {webkit} from 'playwright';import {writeFile} from 'node:fs/promises';
+const b=await webkit.launch({executablePath:'/home/claude/.cache/ms-playwright/webkit-2370/pw_run.sh',headless:true,env:{...process.env,__EGL_VENDOR_LIBRARY_FILENAMES:process.cwd()+'/scripts/egl-mesa.json',EGL_PLATFORM:'surfaceless',LIBGL_ALWAYS_SOFTWARE:'1'}});const base='http://127.0.0.1:4361';const out=[];const p=await b.newPage({viewport:{width:1440,height:900}});const phone=await b.newPage({viewport:{width:390,height:844},isMobile:true,hasTouch:true});
+async function snap(page,name){await page.screenshot({path:`kritika/${name}.png`,scale:'css'});out.push({name,text:await page.locator('body').innerText()});console.log(name);}
+try{
+const session='edges'+Date.now();await p.goto(`${base}/salle?session=${session}`,{waitUntil:'networkidle'});await phone.goto(`${base}/vote?session=${session}`,{waitUntil:'networkidle'});
+await phone.locator('[data-choice="claire"]').click();await phone.reload({waitUntil:'networkidle'});await phone.waitForTimeout(1800);await snap(phone,'50-vote-reload-settled');await phone.locator('[data-choice="claire"]').click();await phone.waitForTimeout(1400);await snap(phone,'51-vote-repeated');
+const api=async()=>await(await p.request.get(`${base}/api/votes?session=${session}`)).json();out.push({votesAfterRepeat:await api()});
+await p.locator('.host-next').click();await p.waitForTimeout(1300);await p.reload({waitUntil:'networkidle'});await p.waitForTimeout(2500);await snap(p,'52-room-reload-mid');await snap(phone,'53-phone-reload-mid');out.push({nextText:await p.locator('.host-next').innerText()});await p.locator('.host-next').click();await p.waitForTimeout(2000);await snap(p,'54-room-resume-after-reload');await snap(phone,'55-phone-resume-after-reload');
+// Complete fresh host-only route with deliberate single presses.
+await p.goto(`${base}/salle?session=solo${Date.now()}`,{waitUntil:'networkidle'});
+for(let i=0;i<4;i++){await p.keyboard.press('1');await p.keyboard.press('Enter');await p.waitForTimeout(1600);}await p.waitForTimeout(5000);await snap(p,'56-final-settled-1440');out.push({cards1440:await p.locator('.study-card').evaluateAll(es=>es.map(e=>({text:e.innerText,rect:e.getBoundingClientRect().toJSON(),font:getComputedStyle(e.querySelector('h2,h3')).fontSize}))) });
+await p.setViewportSize({width:1920,height:1080});await p.waitForTimeout(1500);await snap(p,'57-final-settled-1920');out.push({cards1920:await p.locator('.study-card').evaluateAll(es=>es.map(e=>({text:e.innerText,rect:e.getBoundingClientRect().toJSON(),font:getComputedStyle(e.querySelector('h2,h3')).fontSize})))});
+await p.locator('.shared-pocket').click();await p.waitForTimeout(1200);await snap(p,'58-room-doctor-sheet');
+} catch(e){out.push({error:e.stack});console.log(e.stack);}finally{await writeFile('kritika/edges-results.json',JSON.stringify(out,null,2));await b.close();}

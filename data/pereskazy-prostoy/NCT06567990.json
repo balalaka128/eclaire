@@ -1,0 +1,2441 @@
+{
+  "title": {
+    "text": "Diabète de type 2 : comment suivre l'évolution du foie ?",
+    "fact_ids": [
+      "f6",
+      "f8"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Diabète de type 2 : comment suivre l'évolution du foie ?",
+    "original": [
+      {
+        "fact_id": "f6",
+        "quote": "Type 2 diabetes (T2DM) patients are at high-risk for advanced fibrosis (AF) due to non-alcoholic fatty liver disease (NAFLD), recently renamed Metabolic dysfunction-Associated Liver Disease (MASLD).",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      },
+      {
+        "fact_id": "f8",
+        "quote": "The main objective of the project is to investigate the ability of baseline non-invasive biomarkers to discriminate patients with a progression of MASLD from patients without progression of MASLD among patients with T2DM and to investigate the association between clinical outcomes related to the natural evolution of MASLD and T2DM and baseline biomarkers.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Une étude française suit l'évolution d'une maladie du foie chez des personnes diabétiques.",
+    "fact_ids": [
+      "f8",
+      "f14",
+      "f49",
+      "f50",
+      "f51",
+      "f52"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Une étude française suit l'évolution d'une maladie du foie chez des personnes diabétiques.",
+    "original": [
+      {
+        "fact_id": "f8",
+        "quote": "The main objective of the project is to investigate the ability of baseline non-invasive biomarkers to discriminate patients with a progression of MASLD from patients without progression of MASLD among patients with T2DM and to investigate the association between clinical outcomes related to the natural evolution of MASLD and T2DM and baseline biomarkers.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      },
+      {
+        "fact_id": "f14",
+        "quote": "Prospective, multi-site, not randomized, national study",
+        "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+      },
+      {
+        "fact_id": "f49",
+        "quote": "Dijon",
+        "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+      },
+      {
+        "fact_id": "f50",
+        "quote": "Endocrinologie, Diabète et Nutrition in Louis PRADEL Hospital",
+        "source_path": "protocolSection.contactsLocationsModule.locations[1].facility"
+      },
+      {
+        "fact_id": "f51",
+        "quote": "Nantes",
+        "source_path": "protocolSection.contactsLocationsModule.locations[2].city"
+      },
+      {
+        "fact_id": "f52",
+        "quote": "Pierre-Bénite",
+        "source_path": "protocolSection.contactsLocationsModule.locations[3].city"
+      }
+    ]
+  },
+  "correction_attempted": true,
+  "corrected_sentences": 5,
+  "initially_flagged_sentences": 5,
+  "correction_error": null,
+  "status": "validated",
+  "sections": [
+    {
+      "heading": "Explique-moi ce projet",
+      "simple": [
+        {
+          "text": "Avec un diabète de type 2, le risque de fibrose avancée du foie, une cicatrisation qui le durcit, est élevé.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Avec un diabète de type 2, le risque de fibrose avancée du foie, une cicatrisation qui le durcit, est élevé.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "Type 2 diabetes (T2DM) patients are at high-risk for advanced fibrosis (AF) due to non-alcoholic fatty liver disease (NAFLD), recently renamed Metabolic dysfunction-Associated Liver Disease (MASLD).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Avec le temps, une fibrose avancée peut mener à une cirrhose, une atteinte grave où le foie est très abîmé.",
+          "fact_ids": [
+            "f6",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Avec le temps, une fibrose avancée peut mener à une cirrhose, une atteinte grave où le foie est très abîmé.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "Type 2 diabetes (T2DM) patients are at high-risk for advanced fibrosis (AF) due to non-alcoholic fatty liver disease (NAFLD), recently renamed Metabolic dysfunction-Associated Liver Disease (MASLD).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "Progression of MASLD for T2D and MASLD patients without AF at baseline (cohort A) or progression to confirmed diagnosis of cirrhosis for T2D and MASLD patients with presence of AF at baseline and without cirrhosis (cohort B).",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            }
+          ]
+        },
+        {
+          "text": "Pour repérer la fibrose, on recommande des prises de sang et une mesure de la dureté du foie.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pour repérer la fibrose, on recommande des prises de sang et une mesure de la dureté du foie.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "a systematic screening for AF is currently recommended in T2DM patients using FIB-4 and liver stiffness measurement (LSM)",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Le but est de savoir si ces tests, faits au départ, aident à prévoir l'aggravation de la maladie du foie.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le but est de savoir si ces tests, faits au départ, aident à prévoir l'aggravation de la maladie du foie.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "The main objective of the project is to investigate the ability of baseline non-invasive biomarkers to discriminate patients with a progression of MASLD from patients without progression of MASLD among patients with T2DM and to investigate the association between clinical outcomes related to the natural evolution of MASLD and T2DM and baseline biomarkers.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Les chercheurs étudient en plus le lien entre ces tests et les problèmes de santé apparus ensuite.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les chercheurs étudient en plus le lien entre ces tests et les problèmes de santé apparus ensuite.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "The main objective of the project is to investigate the ability of baseline non-invasive biomarkers to discriminate patients with a progression of MASLD from patients without progression of MASLD among patients with T2DM and to investigate the association between clinical outcomes related to the natural evolution of MASLD and T2DM and baseline biomarkers.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Les personnes atteintes d'un diabète de type 2 ont un risque élevé de fibrose avancée du foie, due à la maladie autrefois appelée NAFLD et aujourd'hui appelée MASLD.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les personnes atteintes d'un diabète de type 2 ont un risque élevé de fibrose avancée du foie, due à la maladie autrefois appelée NAFLD et aujourd'hui appelée MASLD.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "Type 2 diabetes (T2DM) patients are at high-risk for advanced fibrosis (AF) due to non-alcoholic fatty liver disease (NAFLD), recently renamed Metabolic dysfunction-Associated Liver Disease (MASLD).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Un dépistage systématique de cette fibrose est actuellement recommandé chez ces personnes, avec un score calculé à partir d'une prise de sang, le FIB-4, et une mesure de la dureté du foie.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un dépistage systématique de cette fibrose est actuellement recommandé chez ces personnes, avec un score calculé à partir d'une prise de sang, le FIB-4, et une mesure de la dureté du foie.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "a systematic screening for AF is currently recommended in T2DM patients using FIB-4 and liver stiffness measurement (LSM)",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Pourtant, les données sont très limitées, et aucune donnée recueillie dans le temps n'existe sur l'évolution de la maladie et ses conséquences chez les personnes dépistées avec ces tests non invasifs, c'est-à-dire sans geste qui pénètre dans le corps.",
+          "fact_ids": [
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pourtant, les données sont très limitées, et aucune donnée recueillie dans le temps n'existe sur l'évolution de la maladie et ses conséquences chez les personnes dépistées avec ces tests non invasifs, c'est-à-dire sans geste qui pénètre dans le corps.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "However, there are very limited data and no prospective longitudinal data assessing the progression of MASLD and relevant clinical outcomes in T2DM patients included in liver screening using these NITs.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "L'objectif principal est de savoir si ces tests, faits au départ, permettent de distinguer les personnes dont la maladie du foie progresse de celles dont elle ne progresse pas.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'objectif principal est de savoir si ces tests, faits au départ, permettent de distinguer les personnes dont la maladie du foie progresse de celles dont elle ne progresse pas.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "The main objective of the project is to investigate the ability of baseline non-invasive biomarkers to discriminate patients with a progression of MASLD from patients without progression of MASLD among patients with T2DM and to investigate the association between clinical outcomes related to the natural evolution of MASLD and T2DM and baseline biomarkers.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "L'étude cherche en plus un lien entre ces tests de départ et les problèmes de santé liés à l'évolution naturelle de la maladie du foie et du diabète.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude cherche en plus un lien entre ces tests de départ et les problèmes de santé liés à l'évolution naturelle de la maladie du foie et du diabète.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "The main objective of the project is to investigate the ability of baseline non-invasive biomarkers to discriminate patients with a progression of MASLD from patients without progression of MASLD among patients with T2DM and to investigate the association between clinical outcomes related to the natural evolution of MASLD and T2DM and baseline biomarkers.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Il s'agit d'une étude nationale de dépistage, menée sur plusieurs sites, sans tirage au sort : les participants sont répartis en deux groupes selon l'état de leur foie au départ.",
+          "fact_ids": [
+            "f12",
+            "f14",
+            "f15",
+            "f18",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il s'agit d'une étude nationale de dépistage, menée sur plusieurs sites, sans tirage au sort : les participants sont répartis en deux groupes selon l'état de leur foie au départ.",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "NON_RANDOMIZED",
+              "source_path": "protocolSection.designModule.designInfo.allocation"
+            },
+            {
+              "fact_id": "f14",
+              "quote": "Prospective, multi-site, not randomized, national study",
+              "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "SCREENING",
+              "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+            },
+            {
+              "fact_id": "f18",
+              "quote": "Patients with T2D and MASLD without advanced fibrosis (AF) at baseline in the NAFLD-Care study.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "Patients with T2D and MASLD with presence of advanced fibrosis (AF) and without cirrhosis at baseline in the NAFLD-Care study",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f6",
+          "quote": "Type 2 diabetes (T2DM) patients are at high-risk for advanced fibrosis (AF) due to non-alcoholic fatty liver disease (NAFLD), recently renamed Metabolic dysfunction-Associated Liver Disease (MASLD).",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "Progression of MASLD for T2D and MASLD patients without AF at baseline (cohort A) or progression to confirmed diagnosis of cirrhosis for T2D and MASLD patients with presence of AF at baseline and without cirrhosis (cohort B).",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f7",
+          "quote": "a systematic screening for AF is currently recommended in T2DM patients using FIB-4 and liver stiffness measurement (LSM)",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f8",
+          "quote": "The main objective of the project is to investigate the ability of baseline non-invasive biomarkers to discriminate patients with a progression of MASLD from patients without progression of MASLD among patients with T2DM and to investigate the association between clinical outcomes related to the natural evolution of MASLD and T2DM and baseline biomarkers.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f9",
+          "quote": "However, there are very limited data and no prospective longitudinal data assessing the progression of MASLD and relevant clinical outcomes in T2DM patients included in liver screening using these NITs.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f12",
+          "quote": "NON_RANDOMIZED",
+          "source_path": "protocolSection.designModule.designInfo.allocation"
+        },
+        {
+          "fact_id": "f14",
+          "quote": "Prospective, multi-site, not randomized, national study",
+          "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "SCREENING",
+          "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "Patients with T2D and MASLD without advanced fibrosis (AF) at baseline in the NAFLD-Care study.",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "Patients with T2D and MASLD with presence of advanced fibrosis (AF) and without cirrhosis at baseline in the NAFLD-Care study",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+        }
+      ]
+    },
+    {
+      "heading": "Pour qui est-ce fait ?",
+      "simple": [
+        {
+          "text": "L'étude concerne des femmes et hommes diabétiques de 40 à 80 ans.",
+          "fact_ids": [
+            "f30",
+            "f31",
+            "f48"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude concerne des femmes et hommes diabétiques de 40 à 80 ans.",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "Patients with T2D and meeting the other inclusion criteria of the NAFLD-Care study:",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "Patient aged between 40 and 80 years old,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f48",
+              "quote": "ALL",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            }
+          ]
+        },
+        {
+          "text": "Il faut avoir une stéatose, c'est-à-dire de la graisse dans le foie, vue à l'échographie du ventre.",
+          "fact_ids": [
+            "f32"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il faut avoir une stéatose, c'est-à-dire de la graisse dans le foie, vue à l'échographie du ventre.",
+          "original": [
+            {
+              "fact_id": "f32",
+              "quote": "Patient with hepatic steatosis determined by conventional abdominal ultrasound as defined by the EASL/EASO/EASD European guidelines.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les participants viennent de l'étude NAFLD-Care et forment deux groupes, selon la présence ou non d'une fibrose avancée au départ.",
+          "fact_ids": [
+            "f18",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participants viennent de l'étude NAFLD-Care et forment deux groupes, selon la présence ou non d'une fibrose avancée au départ.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "Patients with T2D and MASLD without advanced fibrosis (AF) at baseline in the NAFLD-Care study.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "Patients with T2D and MASLD with presence of advanced fibrosis (AF) and without cirrhosis at baseline in the NAFLD-Care study",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Ne peuvent pas participer les personnes avec : une cirrhose, une autre maladie du foie comme l'hépatite B ou C, un diabète de type 1 ou le VIH.",
+          "fact_ids": [
+            "f35",
+            "f36",
+            "f37",
+            "f38",
+            "f40",
+            "f44",
+            "f45"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ne peuvent pas participer les personnes avec : une cirrhose, une autre maladie du foie comme l'hépatite B ou C, un diabète de type 1 ou le VIH.",
+          "original": [
+            {
+              "fact_id": "f35",
+              "quote": "Participants with a diagnosis of cirrhosis defined by a liver biopsy with histological stage of fibrosis F4 or a proven diagnosis of cirrhosis by magnetic resonance imaging.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f36",
+              "quote": "Evidence of other causes of chronic liver disease :",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f37",
+              "quote": "Hepatitis B as defined as presence of hepatitis B surface antigen (HBsAg).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f38",
+              "quote": "Previous or current infection with Hepatitis C as defined by presence of hepatitis C virus Ab in serum (anti-HCV Ab).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f40",
+              "quote": "Evidence of cirrhosis or previously known cirrhosis based on the results from previous liver biopsy or history of portal hypertension presented by ascites, hepatic encephalopathy or varices",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f44",
+              "quote": "History of known HIV infection",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f45",
+              "quote": "History of type 1 diabetes",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Une grossesse, l'allaitement, une espérance de vie de moins de 5 ans ou un IMC (rapport poids-taille) d'au moins 45 kg/m2 empêchent la participation.",
+          "fact_ids": [
+            "f42",
+            "f43",
+            "f46"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une grossesse, l'allaitement, une espérance de vie de moins de 5 ans ou un IMC (rapport poids-taille) d'au moins 45 kg/m2 empêchent la participation.",
+          "original": [
+            {
+              "fact_id": "f42",
+              "quote": "The subject is a pregnant or nursing female",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f43",
+              "quote": "Life expectancy less than 5 years",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f46",
+              "quote": "BMI ≥ 45 kg/m2",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Une forte consommation d'alcool sur une longue période exclut de l'étude.",
+          "fact_ids": [
+            "f41"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une forte consommation d'alcool sur une longue période exclut de l'étude.",
+          "original": [
+            {
+              "fact_id": "f41",
+              "quote": "Presence of regular and/or excessive use of alcohol (defined as \\>30g/day for males and \\>15g/day for females) for a period longer than 2 years at any times in the last 10 years",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Prendre, dans les 6 derniers mois, un médicament connu pour donner de la graisse au foie est un autre motif d'exclusion.",
+          "fact_ids": [
+            "f39"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Prendre, dans les 6 derniers mois, un médicament connu pour donner de la graisse au foie est un autre motif d'exclusion.",
+          "original": [
+            {
+              "fact_id": "f39",
+              "quote": "History of ingestion of medications known to produce steatosis in the previous 6 months.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude concerne des femmes et des hommes diabétiques de 40 à 80 ans, qui remplissent les autres critères d'inclusion de l'étude NAFLD-Care.",
+          "fact_ids": [
+            "f30",
+            "f31",
+            "f48"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude concerne des femmes et des hommes diabétiques de 40 à 80 ans, qui remplissent les autres critères d'inclusion de l'étude NAFLD-Care.",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "Patients with T2D and meeting the other inclusion criteria of the NAFLD-Care study:",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "Patient aged between 40 and 80 years old,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f48",
+              "quote": "ALL",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            }
+          ]
+        },
+        {
+          "text": "Ces personnes doivent avoir une stéatose du foie, c'est-à-dire de la graisse dans le foie, vue à l'échographie abdominale classique selon les recommandations européennes.",
+          "fact_ids": [
+            "f32"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ces personnes doivent avoir une stéatose du foie, c'est-à-dire de la graisse dans le foie, vue à l'échographie abdominale classique selon les recommandations européennes.",
+          "original": [
+            {
+              "fact_id": "f32",
+              "quote": "Patient with hepatic steatosis determined by conventional abdominal ultrasound as defined by the EASL/EASO/EASD European guidelines.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Il faut signer un formulaire de consentement et être affilié à une assurance maladie.",
+          "fact_ids": [
+            "f33",
+            "f34"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il faut signer un formulaire de consentement et être affilié à une assurance maladie.",
+          "original": [
+            {
+              "fact_id": "f33",
+              "quote": "Patient who agrees to be included in the study and who signs the informed consent form,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "Patient affiliated to a healthcare insurance plan.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Le groupe A réunit les personnes sans fibrose avancée au départ dans l'étude NAFLD-Care, et le groupe B celles avec une fibrose avancée mais sans cirrhose.",
+          "fact_ids": [
+            "f18",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le groupe A réunit les personnes sans fibrose avancée au départ dans l'étude NAFLD-Care, et le groupe B celles avec une fibrose avancée mais sans cirrhose.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "Patients with T2D and MASLD without advanced fibrosis (AF) at baseline in the NAFLD-Care study.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "Patients with T2D and MASLD with presence of advanced fibrosis (AF) and without cirrhosis at baseline in the NAFLD-Care study",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Sont exclues les personnes avec une cirrhose diagnostiquée par biopsie (stade F4), prouvée par IRM ou déjà connue, un antécédent d'hypertension dans la veine du foie (ascite, encéphalopathie ou varices), ou une autre cause de maladie chronique du foie, comme l'hépatite B, une hépatite C actuelle ou passée, une hépatite auto-immune ou la maladie de Wilson.",
+          "fact_ids": [
+            "f35",
+            "f36",
+            "f37",
+            "f38",
+            "f40"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sont exclues les personnes avec une cirrhose diagnostiquée par biopsie (stade F4), prouvée par IRM ou déjà connue, un antécédent d'hypertension dans la veine du foie (ascite, encéphalopathie ou varices), ou une autre cause de maladie chronique du foie, comme l'hépatite B, une hépatite C actuelle ou passée, une hépatite auto-immune ou la maladie de Wilson.",
+          "original": [
+            {
+              "fact_id": "f35",
+              "quote": "Participants with a diagnosis of cirrhosis defined by a liver biopsy with histological stage of fibrosis F4 or a proven diagnosis of cirrhosis by magnetic resonance imaging.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f36",
+              "quote": "Evidence of other causes of chronic liver disease :",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f37",
+              "quote": "Hepatitis B as defined as presence of hepatitis B surface antigen (HBsAg).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f38",
+              "quote": "Previous or current infection with Hepatitis C as defined by presence of hepatitis C virus Ab in serum (anti-HCV Ab).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f40",
+              "quote": "Evidence of cirrhosis or previously known cirrhosis based on the results from previous liver biopsy or history of portal hypertension presented by ascites, hepatic encephalopathy or varices",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Sont aussi exclues les femmes enceintes ou qui allaitent, les personnes ayant pris dans les 6 derniers mois un médicament connu pour donner de la graisse au foie, et celles ayant eu une consommation régulière ou excessive d'alcool sur une longue période.",
+          "fact_ids": [
+            "f39",
+            "f41",
+            "f42"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sont aussi exclues les femmes enceintes ou qui allaitent, les personnes ayant pris dans les 6 derniers mois un médicament connu pour donner de la graisse au foie, et celles ayant eu une consommation régulière ou excessive d'alcool sur une longue période.",
+          "original": [
+            {
+              "fact_id": "f39",
+              "quote": "History of ingestion of medications known to produce steatosis in the previous 6 months.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f41",
+              "quote": "Presence of regular and/or excessive use of alcohol (defined as \\>30g/day for males and \\>15g/day for females) for a period longer than 2 years at any times in the last 10 years",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f42",
+              "quote": "The subject is a pregnant or nursing female",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Enfin, ne peuvent pas participer les personnes avec une espérance de vie de moins de 5 ans, une infection connue par le VIH, un antécédent de diabète de type 1, un IMC d'au moins 45 kg/m2, ainsi que les personnes sous tutelle, privées de liberté ou qui ne comprennent pas le français ou ne peuvent pas donner leur accord.",
+          "fact_ids": [
+            "f43",
+            "f44",
+            "f45",
+            "f46",
+            "f47"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Enfin, ne peuvent pas participer les personnes avec une espérance de vie de moins de 5 ans, une infection connue par le VIH, un antécédent de diabète de type 1, un IMC d'au moins 45 kg/m2, ainsi que les personnes sous tutelle, privées de liberté ou qui ne comprennent pas le français ou ne peuvent pas donner leur accord.",
+          "original": [
+            {
+              "fact_id": "f43",
+              "quote": "Life expectancy less than 5 years",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f44",
+              "quote": "History of known HIV infection",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f45",
+              "quote": "History of type 1 diabetes",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f46",
+              "quote": "BMI ≥ 45 kg/m2",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f47",
+              "quote": "Patient who does not understand French/ is unable to give consent,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "D'autres critères existent, le centre les vérifiera.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres critères existent, le centre les vérifiera.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f30",
+          "quote": "Patients with T2D and meeting the other inclusion criteria of the NAFLD-Care study:",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f31",
+          "quote": "Patient aged between 40 and 80 years old,",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f48",
+          "quote": "ALL",
+          "source_path": "protocolSection.eligibilityModule.sex"
+        },
+        {
+          "fact_id": "f32",
+          "quote": "Patient with hepatic steatosis determined by conventional abdominal ultrasound as defined by the EASL/EASO/EASD European guidelines.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "Patients with T2D and MASLD without advanced fibrosis (AF) at baseline in the NAFLD-Care study.",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "Patients with T2D and MASLD with presence of advanced fibrosis (AF) and without cirrhosis at baseline in the NAFLD-Care study",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+        },
+        {
+          "fact_id": "f35",
+          "quote": "Participants with a diagnosis of cirrhosis defined by a liver biopsy with histological stage of fibrosis F4 or a proven diagnosis of cirrhosis by magnetic resonance imaging.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f36",
+          "quote": "Evidence of other causes of chronic liver disease :",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f37",
+          "quote": "Hepatitis B as defined as presence of hepatitis B surface antigen (HBsAg).",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f38",
+          "quote": "Previous or current infection with Hepatitis C as defined by presence of hepatitis C virus Ab in serum (anti-HCV Ab).",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f40",
+          "quote": "Evidence of cirrhosis or previously known cirrhosis based on the results from previous liver biopsy or history of portal hypertension presented by ascites, hepatic encephalopathy or varices",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f44",
+          "quote": "History of known HIV infection",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f45",
+          "quote": "History of type 1 diabetes",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f42",
+          "quote": "The subject is a pregnant or nursing female",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f43",
+          "quote": "Life expectancy less than 5 years",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f46",
+          "quote": "BMI ≥ 45 kg/m2",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f41",
+          "quote": "Presence of regular and/or excessive use of alcohol (defined as \\>30g/day for males and \\>15g/day for females) for a period longer than 2 years at any times in the last 10 years",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f39",
+          "quote": "History of ingestion of medications known to produce steatosis in the previous 6 months.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f33",
+          "quote": "Patient who agrees to be included in the study and who signs the informed consent form,",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f34",
+          "quote": "Patient affiliated to a healthcare insurance plan.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f47",
+          "quote": "Patient who does not understand French/ is unable to give consent,",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        }
+      ]
+    },
+    {
+      "heading": "À quoi ressemblera ma participation ?",
+      "simple": [
+        {
+          "text": "Une seule visite est prévue lors du suivi habituel, 4 ans après l'entrée dans l'étude NAFLD-Care, à 6 mois près.",
+          "fact_ids": [
+            "f26"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une seule visite est prévue lors du suivi habituel, 4 ans après l'entrée dans l'étude NAFLD-Care, à 6 mois près.",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "One time visit planned according to standard care at 4 years+/- 6 months after inclusion in the NAFLD-CARE study",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Les tests utilisés ne demandent pas d'opération : ce sont des prises de sang et un FibroScan.",
+          "fact_ids": [
+            "f20",
+            "f21",
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les tests utilisés ne demandent pas d'opération : ce sont des prises de sang et un FibroScan.",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "Non-invasive test for the screening of MASLD-related advanced fibrosis in patients with T2D.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].name"
+            },
+            {
+              "fact_id": "f21",
+              "quote": "Non-invasive blood biological tests = NAFLD Fibrosis Score, FIB-4 score, FNI score, Agile3+ score, FASTscore, ELF, Fibrotest, Fibrometer if performed in clinical care",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "Non-invasive imaging = Transient elastography (FibroScan), Questionnaire assessing alcohol consumption",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Le FibroScan est un appareil posé sur la peau qui mesure la dureté du foie.",
+          "fact_ids": [
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le FibroScan est un appareil posé sur la peau qui mesure la dureté du foie.",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "Non-invasive imaging = Transient elastography (FibroScan), Questionnaire assessing alcohol consumption",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Certaines prises de sang sont faites seulement si elles font partie de vos soins habituels.",
+          "fact_ids": [
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Certaines prises de sang sont faites seulement si elles font partie de vos soins habituels.",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "Non-invasive blood biological tests = NAFLD Fibrosis Score, FIB-4 score, FNI score, Agile3+ score, FASTscore, ELF, Fibrotest, Fibrometer if performed in clinical care",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Vous remplirez en plus un questionnaire sur votre consommation d'alcool.",
+          "fact_ids": [
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Vous remplirez en plus un questionnaire sur votre consommation d'alcool.",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "Non-invasive imaging = Transient elastography (FibroScan), Questionnaire assessing alcohol consumption",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "L'équipe regardera ensuite si la maladie du foie s'est aggravée ou si une cirrhose est apparue.",
+          "fact_ids": [
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'équipe regardera ensuite si la maladie du foie s'est aggravée ou si une cirrhose est apparue.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "Progression of MASLD for T2D and MASLD patients without AF at baseline (cohort A) or progression to confirmed diagnosis of cirrhosis for T2D and MASLD patients with presence of AF at baseline and without cirrhosis (cohort B).",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude utilise des tests de dépistage non invasifs de la fibrose avancée, les mêmes pour les deux groupes.",
+          "fact_ids": [
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude utilise des tests de dépistage non invasifs de la fibrose avancée, les mêmes pour les deux groupes.",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "Non-invasive test for the screening of MASLD-related advanced fibrosis in patients with T2D.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].name"
+            }
+          ]
+        },
+        {
+          "text": "Les prises de sang peuvent comprendre plusieurs scores, comme le NAFLD Fibrosis Score, le FIB-4, le FNI, l'Agile3+, le FASTscore, l'ELF, le Fibrotest ou le Fibrometer, s'ils sont faits dans le cadre des soins habituels.",
+          "fact_ids": [
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les prises de sang peuvent comprendre plusieurs scores, comme le NAFLD Fibrosis Score, le FIB-4, le FNI, l'Agile3+, le FASTscore, l'ELF, le Fibrotest ou le Fibrometer, s'ils sont faits dans le cadre des soins habituels.",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "Non-invasive blood biological tests = NAFLD Fibrosis Score, FIB-4 score, FNI score, Agile3+ score, FASTscore, ELF, Fibrotest, Fibrometer if performed in clinical care",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Un examen par élastographie, le FibroScan, mesure la dureté du foie, et un questionnaire évalue la consommation d'alcool.",
+          "fact_ids": [
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un examen par élastographie, le FibroScan, mesure la dureté du foie, et un questionnaire évalue la consommation d'alcool.",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "Non-invasive imaging = Transient elastography (FibroScan), Questionnaire assessing alcohol consumption",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Une seule visite est prévue, selon le suivi habituel, 4 ans après l'inclusion dans l'étude NAFLD-Care, à 6 mois près.",
+          "fact_ids": [
+            "f26",
+            "f29"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une seule visite est prévue, selon le suivi habituel, 4 ans après l'inclusion dans l'étude NAFLD-Care, à 6 mois près.",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "One time visit planned according to standard care at 4 years+/- 6 months after inclusion in the NAFLD-CARE study",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            },
+            {
+              "fact_id": "f29",
+              "quote": "One time visit planned according to standard care at 4 years+/- 6 months after inclusion in the NAFLD-CARE study",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Dans le groupe A, l'aggravation sera retenue en cas de fibrose de stade F3 ou plus sur une biopsie faite dans le cadre des soins, de Fibrotest d'au moins F3 concordant avec une dureté du foie d'au moins 8 kPa, ou de signes nets de cirrhose à l'échographie, au scanner ou à l'IRM.",
+          "fact_ids": [
+            "f23",
+            "f24"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Dans le groupe A, l'aggravation sera retenue en cas de fibrose de stade F3 ou plus sur une biopsie faite dans le cadre des soins, de Fibrotest d'au moins F3 concordant avec une dureté du foie d'au moins 8 kPa, ou de signes nets de cirrhose à l'échographie, au scanner ou à l'IRM.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "Progression of MASLD for T2D and MASLD patients without AF at baseline (cohort A) or progression to confirmed diagnosis of cirrhosis for T2D and MASLD patients with presence of AF at baseline and without cirrhosis (cohort B).",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f24",
+              "quote": "COHORT A = Composite outcome defined by either histological stage of fibrosis ≥ F3 if a liver biopsy is performed in clinical care or concordant patented Fibrotest≥ F3 and LSM≥ 8 kPa according to EASL guidelines or overt imaging evidence of cirrhosis via ultrasound, computed tomography (CT), or MRI",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Dans le groupe B, l'équipe recherchera une cirrhose confirmée, c'est-à-dire une fibrose de stade 4 à la biopsie ou des signes de cirrhose à l'échographie, au scanner ou à l'IRM.",
+          "fact_ids": [
+            "f23",
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Dans le groupe B, l'équipe recherchera une cirrhose confirmée, c'est-à-dire une fibrose de stade 4 à la biopsie ou des signes de cirrhose à l'échographie, au scanner ou à l'IRM.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "Progression of MASLD for T2D and MASLD patients without AF at baseline (cohort A) or progression to confirmed diagnosis of cirrhosis for T2D and MASLD patients with presence of AF at baseline and without cirrhosis (cohort B).",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f25",
+              "quote": "COHORT B = Histological stage of fibrosis 4 or imaging evidence of cirrhosis via ultrasound, computed tomography (CT), or MRI",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Dans les deux groupes, l'étude relèvera en plus les problèmes de santé liés à l'évolution naturelle de la maladie du foie et du diabète.",
+          "fact_ids": [
+            "f27",
+            "f29"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Dans les deux groupes, l'étude relèvera en plus les problèmes de santé liés à l'évolution naturelle de la maladie du foie et du diabète.",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "Assessment of clinical events associated with the natural history of MASLD and T2D for both cohorts",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f29",
+              "quote": "One time visit planned according to standard care at 4 years+/- 6 months after inclusion in the NAFLD-CARE study",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].timeFrame"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f26",
+          "quote": "One time visit planned according to standard care at 4 years+/- 6 months after inclusion in the NAFLD-CARE study",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "Non-invasive test for the screening of MASLD-related advanced fibrosis in patients with T2D.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].name"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "Non-invasive blood biological tests = NAFLD Fibrosis Score, FIB-4 score, FNI score, Agile3+ score, FASTscore, ELF, Fibrotest, Fibrometer if performed in clinical care",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "Non-invasive imaging = Transient elastography (FibroScan), Questionnaire assessing alcohol consumption",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "Progression of MASLD for T2D and MASLD patients without AF at baseline (cohort A) or progression to confirmed diagnosis of cirrhosis for T2D and MASLD patients with presence of AF at baseline and without cirrhosis (cohort B).",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f29",
+          "quote": "One time visit planned according to standard care at 4 years+/- 6 months after inclusion in the NAFLD-CARE study",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "COHORT A = Composite outcome defined by either histological stage of fibrosis ≥ F3 if a liver biopsy is performed in clinical care or concordant patented Fibrotest≥ F3 and LSM≥ 8 kPa according to EASL guidelines or overt imaging evidence of cirrhosis via ultrasound, computed tomography (CT), or MRI",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f25",
+          "quote": "COHORT B = Histological stage of fibrosis 4 or imaging evidence of cirrhosis via ultrasound, computed tomography (CT), or MRI",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "Assessment of clinical events associated with the natural history of MASLD and T2D for both cohorts",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+        }
+      ]
+    },
+    {
+      "heading": "Pourquoi participer ?",
+      "simple": [
+        {
+          "text": "Les connaissances sur l'évolution du foie chez les personnes diabétiques dépistées sont aujourd'hui très limitées.",
+          "fact_ids": [
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les connaissances sur l'évolution du foie chez les personnes diabétiques dépistées sont aujourd'hui très limitées.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "However, there are very limited data and no prospective longitudinal data assessing the progression of MASLD and relevant clinical outcomes in T2DM patients included in liver screening using these NITs.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Les informations recueillies servent à savoir si les tests du départ repèrent les personnes dont la maladie du foie progresse.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les informations recueillies servent à savoir si les tests du départ repèrent les personnes dont la maladie du foie progresse.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "The main objective of the project is to investigate the ability of baseline non-invasive biomarkers to discriminate patients with a progression of MASLD from patients without progression of MASLD among patients with T2DM and to investigate the association between clinical outcomes related to the natural evolution of MASLD and T2DM and baseline biomarkers.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "L'étude suit par exemple les complications du diabète, les problèmes du cœur, du foie, des reins et les décès.",
+          "fact_ids": [
+            "f27",
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude suit par exemple les complications du diabète, les problèmes du cœur, du foie, des reins et les décès.",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "Assessment of clinical events associated with the natural history of MASLD and T2D for both cohorts",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f28",
+              "quote": "Occurrence of T2D COMPLICATIONS (retinopathy, neuropathy, nephropathy, diabetes foot ulcer ), CARDIOVASCULAR EVENTS (coronary artery disease, myocardial infarction, coronary revascularization, stroke, arteriopathy of the lower limbs), LIVER RELATED EVENTS (ascites, esophageal variceal bleeding or needed prophylactic treatment, liver transplantation, hepatocellular carcinoma), KIDNEY RELATED EVENTS (occurence or progression of diabetic nephropathy), DEATHS (all causes).",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Il existe très peu de données, et aucune donnée suivie dans le temps, sur l'évolution de la maladie du foie et ses conséquences chez les personnes diabétiques dépistées avec ces tests.",
+          "fact_ids": [
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il existe très peu de données, et aucune donnée suivie dans le temps, sur l'évolution de la maladie du foie et ses conséquences chez les personnes diabétiques dépistées avec ces tests.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "However, there are very limited data and no prospective longitudinal data assessing the progression of MASLD and relevant clinical outcomes in T2DM patients included in liver screening using these NITs.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "L'étude veut savoir si les tests faits au départ permettent de distinguer les personnes dont la maladie du foie progresse de celles dont elle ne progresse pas.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude veut savoir si les tests faits au départ permettent de distinguer les personnes dont la maladie du foie progresse de celles dont elle ne progresse pas.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "The main objective of the project is to investigate the ability of baseline non-invasive biomarkers to discriminate patients with a progression of MASLD from patients without progression of MASLD among patients with T2DM and to investigate the association between clinical outcomes related to the natural evolution of MASLD and T2DM and baseline biomarkers.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Les complications du diabète étudiées sont l'atteinte des yeux, des nerfs ou des reins et les plaies du pied, ainsi que l'apparition ou l'aggravation de l'atteinte rénale due au diabète.",
+          "fact_ids": [
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les complications du diabète étudiées sont l'atteinte des yeux, des nerfs ou des reins et les plaies du pied, ainsi que l'apparition ou l'aggravation de l'atteinte rénale due au diabète.",
+          "original": [
+            {
+              "fact_id": "f28",
+              "quote": "Occurrence of T2D COMPLICATIONS (retinopathy, neuropathy, nephropathy, diabetes foot ulcer ), CARDIOVASCULAR EVENTS (coronary artery disease, myocardial infarction, coronary revascularization, stroke, arteriopathy of the lower limbs), LIVER RELATED EVENTS (ascites, esophageal variceal bleeding or needed prophylactic treatment, liver transplantation, hepatocellular carcinoma), KIDNEY RELATED EVENTS (occurence or progression of diabetic nephropathy), DEATHS (all causes).",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Les problèmes du cœur et des vaisseaux étudiés sont la maladie des artères du cœur, l'infarctus, la revascularisation des artères du cœur, l'AVC et l'atteinte des artères des jambes.",
+          "fact_ids": [
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les problèmes du cœur et des vaisseaux étudiés sont la maladie des artères du cœur, l'infarctus, la revascularisation des artères du cœur, l'AVC et l'atteinte des artères des jambes.",
+          "original": [
+            {
+              "fact_id": "f28",
+              "quote": "Occurrence of T2D COMPLICATIONS (retinopathy, neuropathy, nephropathy, diabetes foot ulcer ), CARDIOVASCULAR EVENTS (coronary artery disease, myocardial infarction, coronary revascularization, stroke, arteriopathy of the lower limbs), LIVER RELATED EVENTS (ascites, esophageal variceal bleeding or needed prophylactic treatment, liver transplantation, hepatocellular carcinoma), KIDNEY RELATED EVENTS (occurence or progression of diabetic nephropathy), DEATHS (all causes).",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Pour le foie, l'étude relève l'ascite (liquide dans le ventre), le saignement de varices de l'œsophage ou le besoin d'un traitement préventif, la greffe de foie et le cancer du foie, ainsi que les décès de toutes causes.",
+          "fact_ids": [
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pour le foie, l'étude relève l'ascite (liquide dans le ventre), le saignement de varices de l'œsophage ou le besoin d'un traitement préventif, la greffe de foie et le cancer du foie, ainsi que les décès de toutes causes.",
+          "original": [
+            {
+              "fact_id": "f28",
+              "quote": "Occurrence of T2D COMPLICATIONS (retinopathy, neuropathy, nephropathy, diabetes foot ulcer ), CARDIOVASCULAR EVENTS (coronary artery disease, myocardial infarction, coronary revascularization, stroke, arteriopathy of the lower limbs), LIVER RELATED EVENTS (ascites, esophageal variceal bleeding or needed prophylactic treatment, liver transplantation, hepatocellular carcinoma), KIDNEY RELATED EVENTS (occurence or progression of diabetic nephropathy), DEATHS (all causes).",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f9",
+          "quote": "However, there are very limited data and no prospective longitudinal data assessing the progression of MASLD and relevant clinical outcomes in T2DM patients included in liver screening using these NITs.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f8",
+          "quote": "The main objective of the project is to investigate the ability of baseline non-invasive biomarkers to discriminate patients with a progression of MASLD from patients without progression of MASLD among patients with T2DM and to investigate the association between clinical outcomes related to the natural evolution of MASLD and T2DM and baseline biomarkers.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "Assessment of clinical events associated with the natural history of MASLD and T2D for both cohorts",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f28",
+          "quote": "Occurrence of T2D COMPLICATIONS (retinopathy, neuropathy, nephropathy, diabetes foot ulcer ), CARDIOVASCULAR EVENTS (coronary artery disease, myocardial infarction, coronary revascularization, stroke, arteriopathy of the lower limbs), LIVER RELATED EVENTS (ascites, esophageal variceal bleeding or needed prophylactic treatment, liver transplantation, hepatocellular carcinoma), KIDNEY RELATED EVENTS (occurence or progression of diabetic nephropathy), DEATHS (all causes).",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+        }
+      ]
+    },
+    {
+      "heading": "Que demander à votre médecin ?",
+      "simple": [
+        {
+          "text": "Mon foie correspond-il au groupe sans fibrose avancée ou au groupe avec fibrose avancée ?",
+          "fact_ids": [
+            "f18",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mon foie correspond-il au groupe sans fibrose avancée ou au groupe avec fibrose avancée ?",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "Patients with T2D and MASLD without advanced fibrosis (AF) at baseline in the NAFLD-Care study.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "Patients with T2D and MASLD with presence of advanced fibrosis (AF) and without cirrhosis at baseline in the NAFLD-Care study",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+            }
+          ]
+        },
+        {
+          "text": "La visite prévue 4 ans après l'entrée dans NAFLD-Care aura-t-elle lieu lors d'un rendez-vous habituel ?",
+          "fact_ids": [
+            "f26"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La visite prévue 4 ans après l'entrée dans NAFLD-Care aura-t-elle lieu lors d'un rendez-vous habituel ?",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "One time visit planned according to standard care at 4 years+/- 6 months after inclusion in the NAFLD-CARE study",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Quelles prises de sang et quel FibroScan seront faits lors de cette visite ?",
+          "fact_ids": [
+            "f21",
+            "f22",
+            "f26"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quelles prises de sang et quel FibroScan seront faits lors de cette visite ?",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "Non-invasive blood biological tests = NAFLD Fibrosis Score, FIB-4 score, FNI score, Agile3+ score, FASTscore, ELF, Fibrotest, Fibrometer if performed in clinical care",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "Non-invasive imaging = Transient elastography (FibroScan), Questionnaire assessing alcohol consumption",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f26",
+              "quote": "One time visit planned according to standard care at 4 years+/- 6 months after inclusion in the NAFLD-CARE study",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Mes résultats de FIB-4 et de mesure de la dureté du foie permettent-ils de savoir à quel groupe je correspondrais ?",
+          "fact_ids": [
+            "f7",
+            "f18",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mes résultats de FIB-4 et de mesure de la dureté du foie permettent-ils de savoir à quel groupe je correspondrais ?",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "a systematic screening for AF is currently recommended in T2DM patients using FIB-4 and liver stiffness measurement (LSM)",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f18",
+              "quote": "Patients with T2D and MASLD without advanced fibrosis (AF) at baseline in the NAFLD-Care study.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "Patients with T2D and MASLD with presence of advanced fibrosis (AF) and without cirrhosis at baseline in the NAFLD-Care study",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Un médicament que j'ai pris dans les 6 derniers mois peut-il donner de la graisse au foie et gêner la participation ?",
+          "fact_ids": [
+            "f39"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un médicament que j'ai pris dans les 6 derniers mois peut-il donner de la graisse au foie et gêner la participation ?",
+          "original": [
+            {
+              "fact_id": "f39",
+              "quote": "History of ingestion of medications known to produce steatosis in the previous 6 months.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ma consommation d'alcool des 10 dernières années reste-t-elle dans les limites fixées par l'étude ?",
+          "fact_ids": [
+            "f41"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ma consommation d'alcool des 10 dernières années reste-t-elle dans les limites fixées par l'étude ?",
+          "original": [
+            {
+              "fact_id": "f41",
+              "quote": "Presence of regular and/or excessive use of alcohol (defined as \\>30g/day for males and \\>15g/day for females) for a period longer than 2 years at any times in the last 10 years",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "La visite prévue 4 ans après l'inclusion dans NAFLD-Care, à 6 mois près, aura-t-elle lieu lors d'un rendez-vous de suivi habituel ?",
+          "fact_ids": [
+            "f26"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La visite prévue 4 ans après l'inclusion dans NAFLD-Care, à 6 mois près, aura-t-elle lieu lors d'un rendez-vous de suivi habituel ?",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "One time visit planned according to standard care at 4 years+/- 6 months after inclusion in the NAFLD-CARE study",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Le FibroScan et le questionnaire sur l'alcool seront-ils faits lors de cette même visite ?",
+          "fact_ids": [
+            "f22",
+            "f26"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le FibroScan et le questionnaire sur l'alcool seront-ils faits lors de cette même visite ?",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "Non-invasive imaging = Transient elastography (FibroScan), Questionnaire assessing alcohol consumption",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f26",
+              "quote": "One time visit planned according to standard care at 4 years+/- 6 months after inclusion in the NAFLD-CARE study",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Quelles autres possibilités puis-je envisager avec mon médecin ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quelles autres possibilités puis-je envisager avec mon médecin ?",
+          "original": []
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        },
+        {
+          "text": "Comment organiser les déplacements et les rendez-vous ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f18",
+          "quote": "Patients with T2D and MASLD without advanced fibrosis (AF) at baseline in the NAFLD-Care study.",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "Patients with T2D and MASLD with presence of advanced fibrosis (AF) and without cirrhosis at baseline in the NAFLD-Care study",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+        },
+        {
+          "fact_id": "f26",
+          "quote": "One time visit planned according to standard care at 4 years+/- 6 months after inclusion in the NAFLD-CARE study",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "Non-invasive blood biological tests = NAFLD Fibrosis Score, FIB-4 score, FNI score, Agile3+ score, FASTscore, ELF, Fibrotest, Fibrometer if performed in clinical care",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "Non-invasive imaging = Transient elastography (FibroScan), Questionnaire assessing alcohol consumption",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f7",
+          "quote": "a systematic screening for AF is currently recommended in T2DM patients using FIB-4 and liver stiffness measurement (LSM)",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f39",
+          "quote": "History of ingestion of medications known to produce steatosis in the previous 6 months.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f41",
+          "quote": "Presence of regular and/or excessive use of alcohol (defined as \\>30g/day for males and \\>15g/day for females) for a period longer than 2 years at any times in the last 10 years",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        }
+      ]
+    },
+    {
+      "heading": "Où ?",
+      "simple": [
+        {
+          "text": "L'étude recrute actuellement des participants en France.",
+          "fact_ids": [
+            "f2",
+            "f14",
+            "f49"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude recrute actuellement des participants en France.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            },
+            {
+              "fact_id": "f14",
+              "quote": "Prospective, multi-site, not randomized, national study",
+              "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+            },
+            {
+              "fact_id": "f49",
+              "quote": "Dijon",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+            }
+          ]
+        },
+        {
+          "text": "Les centres se trouvent à Dijon, Lyon, Nantes et Pierre-Bénite.",
+          "fact_ids": [
+            "f49",
+            "f50",
+            "f51",
+            "f52"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les centres se trouvent à Dijon, Lyon, Nantes et Pierre-Bénite.",
+          "original": [
+            {
+              "fact_id": "f49",
+              "quote": "Dijon",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+            },
+            {
+              "fact_id": "f50",
+              "quote": "Endocrinologie, Diabète et Nutrition in Louis PRADEL Hospital",
+              "source_path": "protocolSection.contactsLocationsModule.locations[1].facility"
+            },
+            {
+              "fact_id": "f51",
+              "quote": "Nantes",
+              "source_path": "protocolSection.contactsLocationsModule.locations[2].city"
+            },
+            {
+              "fact_id": "f52",
+              "quote": "Pierre-Bénite",
+              "source_path": "protocolSection.contactsLocationsModule.locations[3].city"
+            }
+          ]
+        },
+        {
+          "text": "Elle a commencé le 25 septembre 2024 et devrait se terminer vers le 25 mai 2027.",
+          "fact_ids": [
+            "f3",
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle a commencé le 25 septembre 2024 et devrait se terminer vers le 25 mai 2027.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "2024-09-25",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            },
+            {
+              "fact_id": "f5",
+              "quote": "2027-05-25",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Cette étude nationale, menée sur plusieurs sites en France, recrute actuellement des participants.",
+          "fact_ids": [
+            "f2",
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Cette étude nationale, menée sur plusieurs sites en France, recrute actuellement des participants.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            },
+            {
+              "fact_id": "f14",
+              "quote": "Prospective, multi-site, not randomized, national study",
+              "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+            }
+          ]
+        },
+        {
+          "text": "Un centre participant se trouve à Dijon.",
+          "fact_ids": [
+            "f49"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un centre participant se trouve à Dijon.",
+          "original": [
+            {
+              "fact_id": "f49",
+              "quote": "Dijon",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+            }
+          ]
+        },
+        {
+          "text": "À Lyon, le service d'endocrinologie, diabète et nutrition de l'hôpital Louis Pradel participe à l'étude.",
+          "fact_ids": [
+            "f50"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "À Lyon, le service d'endocrinologie, diabète et nutrition de l'hôpital Louis Pradel participe à l'étude.",
+          "original": [
+            {
+              "fact_id": "f50",
+              "quote": "Endocrinologie, Diabète et Nutrition in Louis PRADEL Hospital",
+              "source_path": "protocolSection.contactsLocationsModule.locations[1].facility"
+            }
+          ]
+        },
+        {
+          "text": "D'autres centres se trouvent à Nantes et à Pierre-Bénite.",
+          "fact_ids": [
+            "f51",
+            "f52"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres centres se trouvent à Nantes et à Pierre-Bénite.",
+          "original": [
+            {
+              "fact_id": "f51",
+              "quote": "Nantes",
+              "source_path": "protocolSection.contactsLocationsModule.locations[2].city"
+            },
+            {
+              "fact_id": "f52",
+              "quote": "Pierre-Bénite",
+              "source_path": "protocolSection.contactsLocationsModule.locations[3].city"
+            }
+          ]
+        },
+        {
+          "text": "L'étude a commencé le 25 septembre 2024.",
+          "fact_ids": [
+            "f3"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude a commencé le 25 septembre 2024.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "2024-09-25",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "La fin du recueil des résultats principaux et la fin de l'étude sont prévues vers le 25 mai 2027.",
+          "fact_ids": [
+            "f4",
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La fin du recueil des résultats principaux et la fin de l'étude sont prévues vers le 25 mai 2027.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "2027-05-25",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f5",
+              "quote": "2027-05-25",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f2",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.statusModule.overallStatus"
+        },
+        {
+          "fact_id": "f14",
+          "quote": "Prospective, multi-site, not randomized, national study",
+          "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+        },
+        {
+          "fact_id": "f49",
+          "quote": "Dijon",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+        },
+        {
+          "fact_id": "f50",
+          "quote": "Endocrinologie, Diabète et Nutrition in Louis PRADEL Hospital",
+          "source_path": "protocolSection.contactsLocationsModule.locations[1].facility"
+        },
+        {
+          "fact_id": "f51",
+          "quote": "Nantes",
+          "source_path": "protocolSection.contactsLocationsModule.locations[2].city"
+        },
+        {
+          "fact_id": "f52",
+          "quote": "Pierre-Bénite",
+          "source_path": "protocolSection.contactsLocationsModule.locations[3].city"
+        },
+        {
+          "fact_id": "f3",
+          "quote": "2024-09-25",
+          "source_path": "protocolSection.statusModule.startDateStruct.date"
+        },
+        {
+          "fact_id": "f5",
+          "quote": "2027-05-25",
+          "source_path": "protocolSection.statusModule.completionDateStruct.date"
+        },
+        {
+          "fact_id": "f4",
+          "quote": "2027-05-25",
+          "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+        }
+      ]
+    }
+  ],
+  "flagged_sentences": 0,
+  "scope": "Contrôle automatique des citations, références, nombres et conseils génériques. Il ne prouve pas l'exactitude du sens médical ni l'exhaustivité du résumé.",
+  "registry_id": "NCT06567990",
+  "registry_url": "https://clinicaltrials.gov/study/NCT06567990",
+  "official_title": "Type 2 DIAbeTes With NAFLD: innOvative Biomarkers of Disease progressioN and clInical outComes",
+  "content_hash": "sha256:84e6b845542c9313a0c5894b9a8aaa6894797394452d20266f4e08d4d42da6c6",
+  "version": "explanation-v3",
+  "label": "Résumé généré par IA — voir l'original",
+  "safety_notice": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude. Discutez de toute décision avec votre médecin.",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "identification",
+      "statement": "Study acronym is DIATONIC.",
+      "value": null,
+      "quote": "DIATONIC",
+      "source_path": "protocolSection.identificationModule.acronym"
+    },
+    {
+      "id": "f2",
+      "category": "recruitment_status",
+      "statement": "The study is currently recruiting.",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.statusModule.overallStatus"
+    },
+    {
+      "id": "f3",
+      "category": "dates",
+      "statement": "Actual study start date: 2024-09-25.",
+      "value": "2024-09-25",
+      "quote": "2024-09-25",
+      "source_path": "protocolSection.statusModule.startDateStruct.date"
+    },
+    {
+      "id": "f4",
+      "category": "dates",
+      "statement": "Estimated primary completion date: 2027-05-25.",
+      "value": "2027-05-25",
+      "quote": "2027-05-25",
+      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+    },
+    {
+      "id": "f5",
+      "category": "dates",
+      "statement": "Estimated study completion date: 2027-05-25.",
+      "value": "2027-05-25",
+      "quote": "2027-05-25",
+      "source_path": "protocolSection.statusModule.completionDateStruct.date"
+    },
+    {
+      "id": "f6",
+      "category": "background",
+      "statement": "Patients with T2DM are at high risk of advanced fibrosis due to NAFLD, now renamed MASLD.",
+      "value": null,
+      "quote": "Type 2 diabetes (T2DM) patients are at high-risk for advanced fibrosis (AF) due to non-alcoholic fatty liver disease (NAFLD), recently renamed Metabolic dysfunction-Associated Liver Disease (MASLD).",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f7",
+      "category": "background",
+      "statement": "Systematic screening for advanced fibrosis with FIB-4 and LSM is currently recommended in T2DM patients.",
+      "value": null,
+      "quote": "a systematic screening for AF is currently recommended in T2DM patients using FIB-4 and liver stiffness measurement (LSM)",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f8",
+      "category": "purpose",
+      "statement": "Main objective: assess whether baseline non-invasive biomarkers discriminate T2DM patients with vs without MASLD progression, and assess association of clinical outcomes with baseline biomarkers.",
+      "value": null,
+      "quote": "The main objective of the project is to investigate the ability of baseline non-invasive biomarkers to discriminate patients with a progression of MASLD from patients without progression of MASLD among patients with T2DM and to investigate the association between clinical outcomes related to the natural evolution of MASLD and T2DM and baseline biomarkers.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f9",
+      "category": "background_limitation",
+      "statement": "Data are very limited and no prospective longitudinal data exist on MASLD progression and clinical outcomes in T2DM patients screened with NITs.",
+      "value": null,
+      "quote": "However, there are very limited data and no prospective longitudinal data assessing the progression of MASLD and relevant clinical outcomes in T2DM patients included in liver screening using these NITs.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f10",
+      "category": "condition",
+      "statement": "Condition studied: Metabolic Dysfunction-Associated Liver Disease.",
+      "value": null,
+      "quote": "Metabolic Dysfunction-Associated Liver Disease",
+      "source_path": "protocolSection.conditionsModule.conditions[0]"
+    },
+    {
+      "id": "f11",
+      "category": "design",
+      "statement": "Study type is interventional.",
+      "value": null,
+      "quote": "INTERVENTIONAL",
+      "source_path": "protocolSection.designModule.studyType"
+    },
+    {
+      "id": "f12",
+      "category": "design",
+      "statement": "Allocation is non-randomized.",
+      "value": null,
+      "quote": "NON_RANDOMIZED",
+      "source_path": "protocolSection.designModule.designInfo.allocation"
+    },
+    {
+      "id": "f13",
+      "category": "design",
+      "statement": "Parallel intervention model.",
+      "value": null,
+      "quote": "PARALLEL",
+      "source_path": "protocolSection.designModule.designInfo.interventionModel"
+    },
+    {
+      "id": "f14",
+      "category": "design",
+      "statement": "Prospective, multi-site, non-randomized national study.",
+      "value": null,
+      "quote": "Prospective, multi-site, not randomized, national study",
+      "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+    },
+    {
+      "id": "f15",
+      "category": "design",
+      "statement": "Primary purpose is screening.",
+      "value": null,
+      "quote": "SCREENING",
+      "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+    },
+    {
+      "id": "f16",
+      "category": "design",
+      "statement": "No masking (open label).",
+      "value": null,
+      "quote": "NONE",
+      "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+    },
+    {
+      "id": "f17",
+      "category": "design",
+      "statement": "Phase not applicable.",
+      "value": null,
+      "quote": "NA",
+      "source_path": "protocolSection.designModule.phases[0]"
+    },
+    {
+      "id": "f18",
+      "category": "arm",
+      "statement": "Cohort A: patients with T2D and MASLD without advanced fibrosis at baseline in the NAFLD-Care study.",
+      "value": null,
+      "quote": "Patients with T2D and MASLD without advanced fibrosis (AF) at baseline in the NAFLD-Care study.",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+    },
+    {
+      "id": "f19",
+      "category": "arm",
+      "statement": "Cohort B: patients with T2D and MASLD with advanced fibrosis and without cirrhosis at baseline in the NAFLD-Care study.",
+      "value": null,
+      "quote": "Patients with T2D and MASLD with presence of advanced fibrosis (AF) and without cirrhosis at baseline in the NAFLD-Care study",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+    },
+    {
+      "id": "f20",
+      "category": "intervention",
+      "statement": "Intervention is a diagnostic test: non-invasive test for screening MASLD-related advanced fibrosis in T2D patients, applied to both cohorts.",
+      "value": null,
+      "quote": "Non-invasive test for the screening of MASLD-related advanced fibrosis in patients with T2D.",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[0].name"
+    },
+    {
+      "id": "f21",
+      "category": "intervention",
+      "statement": "Non-invasive blood tests include NAFLD Fibrosis Score, FIB-4, FNI, Agile3+, FASTscore, ELF, Fibrotest, Fibrometer if performed in clinical care.",
+      "value": null,
+      "quote": "Non-invasive blood biological tests = NAFLD Fibrosis Score, FIB-4 score, FNI score, Agile3+ score, FASTscore, ELF, Fibrotest, Fibrometer if performed in clinical care",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+    },
+    {
+      "id": "f22",
+      "category": "intervention",
+      "statement": "Non-invasive imaging: transient elastography (FibroScan), plus an alcohol consumption questionnaire.",
+      "value": null,
+      "quote": "Non-invasive imaging = Transient elastography (FibroScan), Questionnaire assessing alcohol consumption",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+    },
+    {
+      "id": "f23",
+      "category": "primary_outcome",
+      "statement": "Primary outcome: MASLD progression in cohort A, or progression to confirmed cirrhosis in cohort B.",
+      "value": null,
+      "quote": "Progression of MASLD for T2D and MASLD patients without AF at baseline (cohort A) or progression to confirmed diagnosis of cirrhosis for T2D and MASLD patients with presence of AF at baseline and without cirrhosis (cohort B).",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+    },
+    {
+      "id": "f24",
+      "category": "primary_outcome",
+      "statement": "Cohort A composite: histological fibrosis ≥F3 on biopsy if done in care, or concordant Fibrotest ≥F3 and LSM ≥8 kPa, or overt imaging evidence of cirrhosis.",
+      "value": "8 kPa",
+      "quote": "COHORT A = Composite outcome defined by either histological stage of fibrosis ≥ F3 if a liver biopsy is performed in clinical care or concordant patented Fibrotest≥ F3 and LSM≥ 8 kPa according to EASL guidelines or overt imaging evidence of cirrhosis via ultrasound, computed tomography (CT), or MRI",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+    },
+    {
+      "id": "f25",
+      "category": "primary_outcome",
+      "statement": "Cohort B outcome: histological fibrosis stage 4 or imaging evidence of cirrhosis.",
+      "value": null,
+      "quote": "COHORT B = Histological stage of fibrosis 4 or imaging evidence of cirrhosis via ultrasound, computed tomography (CT), or MRI",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+    },
+    {
+      "id": "f26",
+      "category": "visits_duration",
+      "statement": "Single visit per standard care at 4 years ± 6 months after inclusion in NAFLD-CARE (primary outcome time frame).",
+      "value": "4 years",
+      "quote": "One time visit planned according to standard care at 4 years+/- 6 months after inclusion in the NAFLD-CARE study",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+    },
+    {
+      "id": "f27",
+      "category": "secondary_outcome",
+      "statement": "Secondary outcome: clinical events linked to the natural history of MASLD and T2D in both cohorts.",
+      "value": null,
+      "quote": "Assessment of clinical events associated with the natural history of MASLD and T2D for both cohorts",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+    },
+    {
+      "id": "f28",
+      "category": "secondary_outcome",
+      "statement": "Events include T2D complications, cardiovascular events, liver-related events, kidney-related events and all-cause deaths.",
+      "value": null,
+      "quote": "Occurrence of T2D COMPLICATIONS (retinopathy, neuropathy, nephropathy, diabetes foot ulcer ), CARDIOVASCULAR EVENTS (coronary artery disease, myocardial infarction, coronary revascularization, stroke, arteriopathy of the lower limbs), LIVER RELATED EVENTS (ascites, esophageal variceal bleeding or needed prophylactic treatment, liver transplantation, hepatocellular carcinoma), KIDNEY RELATED EVENTS (occurence or progression of diabetic nephropathy), DEATHS (all causes).",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+    },
+    {
+      "id": "f29",
+      "category": "secondary_outcome",
+      "statement": "Secondary outcome time frame: one visit at 4 years ± 6 months after NAFLD-CARE inclusion.",
+      "value": "4 years",
+      "quote": "One time visit planned according to standard care at 4 years+/- 6 months after inclusion in the NAFLD-CARE study",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].timeFrame"
+    },
+    {
+      "id": "f30",
+      "category": "inclusion",
+      "statement": "Patients with T2D meeting the other NAFLD-Care inclusion criteria.",
+      "value": null,
+      "quote": "Patients with T2D and meeting the other inclusion criteria of the NAFLD-Care study:",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f31",
+      "category": "inclusion",
+      "statement": "Age 40 to 80 years.",
+      "value": null,
+      "quote": "Patient aged between 40 and 80 years old,",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f32",
+      "category": "inclusion",
+      "statement": "Hepatic steatosis on conventional abdominal ultrasound per EASL/EASO/EASD guidelines.",
+      "value": null,
+      "quote": "Patient with hepatic steatosis determined by conventional abdominal ultrasound as defined by the EASL/EASO/EASD European guidelines.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f33",
+      "category": "inclusion",
+      "statement": "Signed informed consent required.",
+      "value": null,
+      "quote": "Patient who agrees to be included in the study and who signs the informed consent form,",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f34",
+      "category": "inclusion",
+      "statement": "Affiliation to a health insurance plan required.",
+      "value": null,
+      "quote": "Patient affiliated to a healthcare insurance plan.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f35",
+      "category": "exclusion",
+      "statement": "Excluded: cirrhosis diagnosed by biopsy (F4) or proven by MRI.",
+      "value": null,
+      "quote": "Participants with a diagnosis of cirrhosis defined by a liver biopsy with histological stage of fibrosis F4 or a proven diagnosis of cirrhosis by magnetic resonance imaging.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f36",
+      "category": "exclusion",
+      "statement": "NAFLD-CARE non-inclusion: evidence of other causes of chronic liver disease (hepatitis B, C, autoimmune, Wilson, etc.).",
+      "value": null,
+      "quote": "Evidence of other causes of chronic liver disease :",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f37",
+      "category": "exclusion",
+      "statement": "Hepatitis B (HBsAg positive) excluded.",
+      "value": null,
+      "quote": "Hepatitis B as defined as presence of hepatitis B surface antigen (HBsAg).",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f38",
+      "category": "exclusion",
+      "statement": "Previous or current hepatitis C (anti-HCV Ab) excluded.",
+      "value": null,
+      "quote": "Previous or current infection with Hepatitis C as defined by presence of hepatitis C virus Ab in serum (anti-HCV Ab).",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f39",
+      "category": "exclusion",
+      "statement": "Steatogenic medication in previous 6 months excluded.",
+      "value": "6 months",
+      "quote": "History of ingestion of medications known to produce steatosis in the previous 6 months.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f40",
+      "category": "exclusion",
+      "statement": "Evidence of or known cirrhosis, or history of portal hypertension excluded.",
+      "value": null,
+      "quote": "Evidence of cirrhosis or previously known cirrhosis based on the results from previous liver biopsy or history of portal hypertension presented by ascites, hepatic encephalopathy or varices",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f41",
+      "category": "exclusion",
+      "statement": "Excessive alcohol use (>30 g/day men, >15 g/day women) for >2 years in last 10 years excluded.",
+      "value": null,
+      "quote": "Presence of regular and/or excessive use of alcohol (defined as \\>30g/day for males and \\>15g/day for females) for a period longer than 2 years at any times in the last 10 years",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f42",
+      "category": "exclusion",
+      "statement": "Pregnant or nursing women excluded.",
+      "value": null,
+      "quote": "The subject is a pregnant or nursing female",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f43",
+      "category": "exclusion",
+      "statement": "Life expectancy under 5 years excluded.",
+      "value": "5 years",
+      "quote": "Life expectancy less than 5 years",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f44",
+      "category": "exclusion",
+      "statement": "Known HIV infection excluded.",
+      "value": null,
+      "quote": "History of known HIV infection",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f45",
+      "category": "exclusion",
+      "statement": "History of type 1 diabetes excluded.",
+      "value": null,
+      "quote": "History of type 1 diabetes",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f46",
+      "category": "exclusion",
+      "statement": "BMI ≥45 kg/m2 excluded.",
+      "value": "45 kg/m2",
+      "quote": "BMI ≥ 45 kg/m2",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f47",
+      "category": "exclusion",
+      "statement": "Patients under guardianship, deprived of liberty, or unable to understand French/consent excluded.",
+      "value": null,
+      "quote": "Patient who does not understand French/ is unable to give consent,",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f48",
+      "category": "population",
+      "statement": "All sexes eligible.",
+      "value": null,
+      "quote": "ALL",
+      "source_path": "protocolSection.eligibilityModule.sex"
+    },
+    {
+      "id": "f49",
+      "category": "location",
+      "statement": "Recruiting site in Dijon, France.",
+      "value": null,
+      "quote": "Dijon",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+    },
+    {
+      "id": "f50",
+      "category": "location",
+      "statement": "Recruiting site at Louis Pradel Hospital, Lyon, France.",
+      "value": null,
+      "quote": "Endocrinologie, Diabète et Nutrition in Louis PRADEL Hospital",
+      "source_path": "protocolSection.contactsLocationsModule.locations[1].facility"
+    },
+    {
+      "id": "f51",
+      "category": "location",
+      "statement": "Recruiting site in Nantes, France.",
+      "value": null,
+      "quote": "Nantes",
+      "source_path": "protocolSection.contactsLocationsModule.locations[2].city"
+    },
+    {
+      "id": "f52",
+      "category": "location",
+      "statement": "Recruiting site in Pierre-Bénite, France.",
+      "value": null,
+      "quote": "Pierre-Bénite",
+      "source_path": "protocolSection.contactsLocationsModule.locations[3].city"
+    }
+  ],
+  "rejected_facts": [],
+  "readability": {
+    "original": {
+      "lang": "en",
+      "score": 7.96,
+      "raw_score": 7.96,
+      "level": "university_graduate",
+      "method": "flesch_reading_ease",
+      "approximate": true,
+      "words": 124
+    },
+    "simple": {
+      "lang": "fr",
+      "score": 60.01,
+      "raw_score": 60.01,
+      "level": "grade_8_9",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 485
+    },
+    "detailed": {
+      "lang": "fr",
+      "score": 50.32,
+      "raw_score": 50.32,
+      "level": "grade_10_12",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 1006
+    }
+  },
+  "verification": {
+    "simple": {
+      "fact_sentences_checked": 29,
+      "fact_sentences_validated": 29,
+      "fact_sentences_flagged": 0
+    },
+    "detailed": {
+      "fact_sentences_checked": 38,
+      "fact_sentences_validated": 38,
+      "fact_sentences_flagged": 0
+    },
+    "facts_extracted": 52,
+    "quotes_found_in_registry": 52
+  },
+  "sentence_lengths": {
+    "simple": {
+      "sentence_count": 31,
+      "mean_sentence_words": 15.65,
+      "max_sentence_words": 26,
+      "sentences_over_15_words": 16
+    },
+    "detailed": {
+      "sentence_count": 43,
+      "mean_sentence_words": 23.4,
+      "max_sentence_words": 57,
+      "sentences_over_15_words": 28
+    }
+  }
+}

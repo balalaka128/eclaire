@@ -1,0 +1,2780 @@
+{
+  "title": {
+    "text": "Diabète et cœur : que peuvent révéler certains globules blancs ?",
+    "fact_ids": [
+      "f1",
+      "f8"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Diabète et cœur : que peuvent révéler certains globules blancs ?",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "Use of Peripheral Blood Mononuclear Cells as biOmarkers of diaBetic cardIomyopathy",
+        "source_path": "protocolSection.identificationModule.officialTitle"
+      },
+      {
+        "fact_id": "f8",
+        "quote": "Peripheral blood mononuclear cells (PBMC) obtained from a peripheral blood sample can provide insights from calcic and inflammatory pathways, and may identify more specific molecular signatures shared between T2D+MS and HFpEF.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Une étude compare certains globules blancs selon le diabète et l'état du cœur.",
+    "fact_ids": [
+      "f8",
+      "f24",
+      "f30"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Une étude compare certains globules blancs selon le diabète et l'état du cœur.",
+    "original": [
+      {
+        "fact_id": "f8",
+        "quote": "Peripheral blood mononuclear cells (PBMC) obtained from a peripheral blood sample can provide insights from calcic and inflammatory pathways, and may identify more specific molecular signatures shared between T2D+MS and HFpEF.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      },
+      {
+        "fact_id": "f24",
+        "quote": "Comparison of Initial level of Ca2+ fluxes from T2D+MS patients vs non T2D+MS patients, according to the presence or not of HFpEF or HFmrEF",
+        "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+      },
+      {
+        "fact_id": "f30",
+        "quote": "Comparison of the inflammatory profile of PBMC from T2D+MS patients vs non T2D+MS patients, according to the presence or not of HFpEF or HFmrEF",
+        "source_path": "protocolSection.outcomesModule.primaryOutcomes[4].measure"
+      }
+    ]
+  },
+  "correction_attempted": true,
+  "corrected_sentences": 8,
+  "initially_flagged_sentences": 8,
+  "correction_error": null,
+  "status": "validated",
+  "sections": [
+    {
+      "heading": "Explique-moi ce projet",
+      "simple": [
+        {
+          "text": "Avec un diabète de type 2 et un syndrome métabolique, le risque d'insuffisance cardiaque est élevé.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Avec un diabète de type 2 et un syndrome métabolique, le risque d'insuffisance cardiaque est élevé.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "Type 2 diabetes (T2D), especially when associated with metabolic syndrome (MS) is at high risk to develop heart failure with preserved ejection fraction (HFpEF) or heart failure with mildly reduced ejection fraction (HFmrEF)",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Le syndrome métabolique regroupe plusieurs troubles, par exemple un excès de graisse au ventre ou une tension élevée.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le syndrome métabolique regroupe plusieurs troubles, par exemple un excès de graisse au ventre ou une tension élevée.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "Type 2 diabetes (T2D), especially when associated with metabolic syndrome (MS) is at high risk to develop heart failure with preserved ejection fraction (HFpEF) or heart failure with mildly reduced ejection fraction (HFmrEF)",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Dans l'insuffisance cardiaque étudiée, le cœur fonctionne mal mais pompe avec une force normale ou un peu diminuée.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Dans l'insuffisance cardiaque étudiée, le cœur fonctionne mal mais pompe avec une force normale ou un peu diminuée.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "Type 2 diabetes (T2D), especially when associated with metabolic syndrome (MS) is at high risk to develop heart failure with preserved ejection fraction (HFpEF) or heart failure with mildly reduced ejection fraction (HFmrEF)",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Les signes mesurés aujourd'hui repèrent cette insuffisance cardiaque, mais ne permettent pas de prévoir son apparition.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les signes mesurés aujourd'hui repèrent cette insuffisance cardiaque, mais ne permettent pas de prévoir son apparition.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "current biomarkers can identify but do not predict HFpEF or HFmrEF in T2D patients",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "L'étude compare certains globules blancs de personnes avec ou sans ces maladies pour trouver des signes communs.",
+          "fact_ids": [
+            "f8",
+            "f24",
+            "f30"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude compare certains globules blancs de personnes avec ou sans ces maladies pour trouver des signes communs.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "Peripheral blood mononuclear cells (PBMC) obtained from a peripheral blood sample can provide insights from calcic and inflammatory pathways, and may identify more specific molecular signatures shared between T2D+MS and HFpEF.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f24",
+              "quote": "Comparison of Initial level of Ca2+ fluxes from T2D+MS patients vs non T2D+MS patients, according to the presence or not of HFpEF or HFmrEF",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f30",
+              "quote": "Comparison of the inflammatory profile of PBMC from T2D+MS patients vs non T2D+MS patients, according to the presence or not of HFpEF or HFmrEF",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[4].measure"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Le diabète de type 2, surtout lorsqu'il est associé à un syndrome métabolique, expose à un risque élevé d'insuffisance cardiaque à fraction d'éjection préservée ou légèrement diminuée.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le diabète de type 2, surtout lorsqu'il est associé à un syndrome métabolique, expose à un risque élevé d'insuffisance cardiaque à fraction d'éjection préservée ou légèrement diminuée.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "Type 2 diabetes (T2D), especially when associated with metabolic syndrome (MS) is at high risk to develop heart failure with preserved ejection fraction (HFpEF) or heart failure with mildly reduced ejection fraction (HFmrEF)",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "La fraction d'éjection correspond à la part du sang que le cœur expulse à chaque battement ; dans ces formes, elle reste normale ou n'est que légèrement diminuée.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La fraction d'éjection correspond à la part du sang que le cœur expulse à chaque battement ; dans ces formes, elle reste normale ou n'est que légèrement diminuée.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "Type 2 diabetes (T2D), especially when associated with metabolic syndrome (MS) is at high risk to develop heart failure with preserved ejection fraction (HFpEF) or heart failure with mildly reduced ejection fraction (HFmrEF)",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Les biomarqueurs actuels, c'est-à-dire des signes mesurables dans le corps, permettent de reconnaître ces formes d'insuffisance cardiaque, mais pas de prévoir leur apparition chez les personnes diabétiques.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les biomarqueurs actuels, c'est-à-dire des signes mesurables dans le corps, permettent de reconnaître ces formes d'insuffisance cardiaque, mais pas de prévoir leur apparition chez les personnes diabétiques.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "current biomarkers can identify but do not predict HFpEF or HFmrEF in T2D patients",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "L'étude MOBI s'intéresse aux cellules mononucléées du sang périphérique (PBMC), une famille de globules blancs obtenue à partir d'une prise de sang.",
+          "fact_ids": [
+            "f1",
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude MOBI s'intéresse aux cellules mononucléées du sang périphérique (PBMC), une famille de globules blancs obtenue à partir d'une prise de sang.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Use of Peripheral Blood Mononuclear Cells as biOmarkers of diaBetic cardIomyopathy",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            },
+            {
+              "fact_id": "f8",
+              "quote": "Peripheral blood mononuclear cells (PBMC) obtained from a peripheral blood sample can provide insights from calcic and inflammatory pathways, and may identify more specific molecular signatures shared between T2D+MS and HFpEF.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Ces cellules du sang pourraient renseigner sur des mécanismes liés au calcium et à l'inflammation, et révéler des signatures moléculaires communes au diabète avec syndrome métabolique et à l'insuffisance cardiaque à fraction d'éjection préservée.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ces cellules du sang pourraient renseigner sur des mécanismes liés au calcium et à l'inflammation, et révéler des signatures moléculaires communes au diabète avec syndrome métabolique et à l'insuffisance cardiaque à fraction d'éjection préservée.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "Peripheral blood mononuclear cells (PBMC) obtained from a peripheral blood sample can provide insights from calcic and inflammatory pathways, and may identify more specific molecular signatures shared between T2D+MS and HFpEF.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Il s'agit d'une étude observationnelle de type cas-témoins, menée de façon prospective : aucun traitement n'est testé, et des groupes de personnes sont comparés à partir de données recueillies pendant l'étude.",
+          "fact_ids": [
+            "f9",
+            "f10",
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il s'agit d'une étude observationnelle de type cas-témoins, menée de façon prospective : aucun traitement n'est testé, et des groupes de personnes sont comparés à partir de données recueillies pendant l'étude.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "OBSERVATIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            },
+            {
+              "fact_id": "f10",
+              "quote": "CASE_CONTROL",
+              "source_path": "protocolSection.designModule.designInfo.observationalModel"
+            },
+            {
+              "fact_id": "f11",
+              "quote": "PROSPECTIVE",
+              "source_path": "protocolSection.designModule.designInfo.timePerspective"
+            }
+          ]
+        },
+        {
+          "text": "L'étude recrute actuellement des participants.",
+          "fact_ids": [
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude recrute actuellement des participants.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f6",
+          "quote": "Type 2 diabetes (T2D), especially when associated with metabolic syndrome (MS) is at high risk to develop heart failure with preserved ejection fraction (HFpEF) or heart failure with mildly reduced ejection fraction (HFmrEF)",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f7",
+          "quote": "current biomarkers can identify but do not predict HFpEF or HFmrEF in T2D patients",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f8",
+          "quote": "Peripheral blood mononuclear cells (PBMC) obtained from a peripheral blood sample can provide insights from calcic and inflammatory pathways, and may identify more specific molecular signatures shared between T2D+MS and HFpEF.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "Comparison of Initial level of Ca2+ fluxes from T2D+MS patients vs non T2D+MS patients, according to the presence or not of HFpEF or HFmrEF",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "Comparison of the inflammatory profile of PBMC from T2D+MS patients vs non T2D+MS patients, according to the presence or not of HFpEF or HFmrEF",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[4].measure"
+        },
+        {
+          "fact_id": "f1",
+          "quote": "Use of Peripheral Blood Mononuclear Cells as biOmarkers of diaBetic cardIomyopathy",
+          "source_path": "protocolSection.identificationModule.officialTitle"
+        },
+        {
+          "fact_id": "f9",
+          "quote": "OBSERVATIONAL",
+          "source_path": "protocolSection.designModule.studyType"
+        },
+        {
+          "fact_id": "f10",
+          "quote": "CASE_CONTROL",
+          "source_path": "protocolSection.designModule.designInfo.observationalModel"
+        },
+        {
+          "fact_id": "f11",
+          "quote": "PROSPECTIVE",
+          "source_path": "protocolSection.designModule.designInfo.timePerspective"
+        },
+        {
+          "fact_id": "f2",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.statusModule.overallStatus"
+        }
+      ]
+    },
+    {
+      "heading": "Pour qui est-ce fait ?",
+      "simple": [
+        {
+          "text": "L'étude concerne des adultes de 40 à 85 ans, suivis par un spécialiste du cœur ou des hormones.",
+          "fact_ids": [
+            "f34",
+            "f32",
+            "f49"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude concerne des adultes de 40 à 85 ans, suivis par un spécialiste du cœur ou des hormones.",
+          "original": [
+            {
+              "fact_id": "f34",
+              "quote": "Male or female aged 40 to 85 years inclusive",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f32",
+              "quote": "Patient attending a scheduled cardiology or endocrinology follow-up visit",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f49",
+              "quote": "Patients coming at hospital for a routine visit",
+              "source_path": "protocolSection.eligibilityModule.studyPopulation"
+            }
+          ]
+        },
+        {
+          "text": "Quatre groupes sont prévus, selon la présence ou non d'un diabète de type 2 avec syndrome métabolique, et d'insuffisance cardiaque.",
+          "fact_ids": [
+            "f15",
+            "f16",
+            "f17",
+            "f18"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quatre groupes sont prévus, selon la présence ou non d'un diabète de type 2 avec syndrome métabolique, et d'insuffisance cardiaque.",
+          "original": [
+            {
+              "fact_id": "f15",
+              "quote": "50 patients without T2D +MS and without Heart Failure will be included in group 1.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            },
+            {
+              "fact_id": "f16",
+              "quote": "25 patients without T2D+MS and presenting HFpEF or HFmrEF will be included in group 2",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "50 patients presenting T2D +MS and without any type of HF will be included in group 3.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[2].description"
+            },
+            {
+              "fact_id": "f18",
+              "quote": "50 patients presenting T2D +MS and HFpEF or HFmrEF will be included in group 4.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[3].description"
+            }
+          ]
+        },
+        {
+          "text": "Il faut venir à jeun, sans avoir mangé, et accepter la conservation des échantillons et des analyses génétiques.",
+          "fact_ids": [
+            "f33",
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il faut venir à jeun, sans avoir mangé, et accepter la conservation des échantillons et des analyses génétiques.",
+          "original": [
+            {
+              "fact_id": "f33",
+              "quote": "Patient fasting for blood sampling",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "Patient agreeing to the storage of biological samples and to genetic analyses",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ne peuvent pas participer les personnes avec : maladie des artères du cœur, autre maladie cardiaque, infection ou inflammation générale actuelle.",
+          "fact_ids": [
+            "f38",
+            "f39",
+            "f40"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ne peuvent pas participer les personnes avec : maladie des artères du cœur, autre maladie cardiaque, infection ou inflammation générale actuelle.",
+          "original": [
+            {
+              "fact_id": "f38",
+              "quote": "History of cardiovascular disease (valvular disease \\[greater than moderate severity\\], radiation-induced, post-cardiotoxic chemotherapy, amyloidosis, etc.) other than HFpEF or HFmrEF",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f39",
+              "quote": "Acute or ongoing systemic inflammatory or infectious disease",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f40",
+              "quote": "History of known coronary artery disease",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "La participation est impossible en cas de grossesse, d'allaitement ou de reins qui filtrent très mal le sang.",
+          "fact_ids": [
+            "f42",
+            "f46"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La participation est impossible en cas de grossesse, d'allaitement ou de reins qui filtrent très mal le sang.",
+          "original": [
+            {
+              "fact_id": "f42",
+              "quote": "Pregnant or breastfeeding women (based on interview)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f46",
+              "quote": "Chronic kidney disease (eGFR \\<30 mL/min/1.73 m²)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Une tension non contrôlée au-dessus de 160/100 mmHg, l'unité de mesure de la tension, l'empêche également.",
+          "fact_ids": [
+            "f41"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une tension non contrôlée au-dessus de 160/100 mmHg, l'unité de mesure de la tension, l'empêche également.",
+          "original": [
+            {
+              "fact_id": "f41",
+              "quote": "Uncontrolled hypertension (\\>160/100 mmHg)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Sont exclues les personnes en soins psychiatriques, sous tutelle ou curatelle, ou dans une autre étude de traitement l'interdisant.",
+          "fact_ids": [
+            "f43",
+            "f44",
+            "f45"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sont exclues les personnes en soins psychiatriques, sous tutelle ou curatelle, ou dans une autre étude de traitement l'interdisant.",
+          "original": [
+            {
+              "fact_id": "f43",
+              "quote": "Persons undergoing psychiatric care",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f44",
+              "quote": "Patient under legal protection (guardianship or curatorship)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f45",
+              "quote": "Subject participating in another interventional study with an ongoing exclusion period",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude s'adresse à des femmes et des hommes de 40 à 85 ans inclus, venus à l'hôpital pour une visite de suivi programmée en cardiologie ou en endocrinologie.",
+          "fact_ids": [
+            "f34",
+            "f32",
+            "f49"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude s'adresse à des femmes et des hommes de 40 à 85 ans inclus, venus à l'hôpital pour une visite de suivi programmée en cardiologie ou en endocrinologie.",
+          "original": [
+            {
+              "fact_id": "f34",
+              "quote": "Male or female aged 40 to 85 years inclusive",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f32",
+              "quote": "Patient attending a scheduled cardiology or endocrinology follow-up visit",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f49",
+              "quote": "Patients coming at hospital for a routine visit",
+              "source_path": "protocolSection.eligibilityModule.studyPopulation"
+            }
+          ]
+        },
+        {
+          "text": "Le groupe témoin doit compter environ 50 patients sans diabète ni syndrome métabolique et sans insuffisance cardiaque, venus consulter pour une autre raison.",
+          "fact_ids": [
+            "f15",
+            "f36",
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le groupe témoin doit compter environ 50 patients sans diabète ni syndrome métabolique et sans insuffisance cardiaque, venus consulter pour une autre raison.",
+          "original": [
+            {
+              "fact_id": "f15",
+              "quote": "50 patients without T2D +MS and without Heart Failure will be included in group 1.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            },
+            {
+              "fact_id": "f36",
+              "quote": "Patient without T2D or MS and without heart failure coming to a consultation or day hospital for another reason (e.g. screening for atypical symptom, etc.)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f14",
+              "quote": "ESTIMATED",
+              "source_path": "protocolSection.designModule.enrollmentInfo.type"
+            }
+          ]
+        },
+        {
+          "text": "Le groupe 2 doit compter 25 patients sans diabète de type 2 avec syndrome métabolique, mais avec une insuffisance cardiaque à fraction d'éjection préservée ou légèrement diminuée.",
+          "fact_ids": [
+            "f16",
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le groupe 2 doit compter 25 patients sans diabète de type 2 avec syndrome métabolique, mais avec une insuffisance cardiaque à fraction d'éjection préservée ou légèrement diminuée.",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "25 patients without T2D+MS and presenting HFpEF or HFmrEF will be included in group 2",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+            },
+            {
+              "fact_id": "f14",
+              "quote": "ESTIMATED",
+              "source_path": "protocolSection.designModule.enrollmentInfo.type"
+            }
+          ]
+        },
+        {
+          "text": "Un groupe doit réunir environ 50 patients ayant un diabète avec syndrome métabolique sans aucune insuffisance cardiaque, et un autre environ 50 patients ayant un diabète avec syndrome métabolique et une insuffisance cardiaque à fraction d'éjection préservée ou légèrement diminuée.",
+          "fact_ids": [
+            "f17",
+            "f18",
+            "f37",
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un groupe doit réunir environ 50 patients ayant un diabète avec syndrome métabolique sans aucune insuffisance cardiaque, et un autre environ 50 patients ayant un diabète avec syndrome métabolique et une insuffisance cardiaque à fraction d'éjection préservée ou légèrement diminuée.",
+          "original": [
+            {
+              "fact_id": "f17",
+              "quote": "50 patients presenting T2D +MS and without any type of HF will be included in group 3.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[2].description"
+            },
+            {
+              "fact_id": "f18",
+              "quote": "50 patients presenting T2D +MS and HFpEF or HFmrEF will be included in group 4.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[3].description"
+            },
+            {
+              "fact_id": "f37",
+              "quote": "Patient diagnosed with T2D and MS",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f14",
+              "quote": "ESTIMATED",
+              "source_path": "protocolSection.designModule.enrollmentInfo.type"
+            }
+          ]
+        },
+        {
+          "text": "Pour tous les groupes, il faut être à jeun pour la prise de sang, ne pas s'opposer à la participation et accepter la conservation des échantillons biologiques ainsi que des analyses génétiques.",
+          "fact_ids": [
+            "f33",
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pour tous les groupes, il faut être à jeun pour la prise de sang, ne pas s'opposer à la participation et accepter la conservation des échantillons biologiques ainsi que des analyses génétiques.",
+          "original": [
+            {
+              "fact_id": "f33",
+              "quote": "Patient fasting for blood sampling",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "Patient agreeing to the storage of biological samples and to genetic analyses",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ne peuvent pas participer les personnes ayant une maladie coronarienne connue, une autre maladie cardiovasculaire que l'insuffisance cardiaque étudiée, une maladie inflammatoire ou infectieuse générale aiguë ou en cours, une hypertension non contrôlée au-dessus de 160/100 mmHg ou une maladie rénale chronique avec un débit de filtration (DFGe) inférieur à 30 mL/min/1,73 m².",
+          "fact_ids": [
+            "f38",
+            "f39",
+            "f40",
+            "f41",
+            "f46"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ne peuvent pas participer les personnes ayant une maladie coronarienne connue, une autre maladie cardiovasculaire que l'insuffisance cardiaque étudiée, une maladie inflammatoire ou infectieuse générale aiguë ou en cours, une hypertension non contrôlée au-dessus de 160/100 mmHg ou une maladie rénale chronique avec un débit de filtration (DFGe) inférieur à 30 mL/min/1,73 m².",
+          "original": [
+            {
+              "fact_id": "f38",
+              "quote": "History of cardiovascular disease (valvular disease \\[greater than moderate severity\\], radiation-induced, post-cardiotoxic chemotherapy, amyloidosis, etc.) other than HFpEF or HFmrEF",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f39",
+              "quote": "Acute or ongoing systemic inflammatory or infectious disease",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f40",
+              "quote": "History of known coronary artery disease",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f41",
+              "quote": "Uncontrolled hypertension (\\>160/100 mmHg)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f46",
+              "quote": "Chronic kidney disease (eGFR \\<30 mL/min/1.73 m²)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Sont également exclues les femmes enceintes ou qui allaitent, les personnes suivies en psychiatrie, les personnes sous protection juridique et celles qui participent à une autre étude interventionnelle encore en période d'exclusion ; dans certains groupes, une fraction d'éjection du ventricule gauche inférieure ou égale à 40 % à l'échographie exclut la participation, et dans le groupe sans insuffisance cardiaque, toute insuffisance cardiaque l'exclut.",
+          "fact_ids": [
+            "f42",
+            "f43",
+            "f44",
+            "f45",
+            "f47",
+            "f48"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sont également exclues les femmes enceintes ou qui allaitent, les personnes suivies en psychiatrie, les personnes sous protection juridique et celles qui participent à une autre étude interventionnelle encore en période d'exclusion ; dans certains groupes, une fraction d'éjection du ventricule gauche inférieure ou égale à 40 % à l'échographie exclut la participation, et dans le groupe sans insuffisance cardiaque, toute insuffisance cardiaque l'exclut.",
+          "original": [
+            {
+              "fact_id": "f42",
+              "quote": "Pregnant or breastfeeding women (based on interview)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f43",
+              "quote": "Persons undergoing psychiatric care",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f44",
+              "quote": "Patient under legal protection (guardianship or curatorship)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f45",
+              "quote": "Subject participating in another interventional study with an ongoing exclusion period",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f47",
+              "quote": "LVEF on ultrasound ≤ 40%",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f48",
+              "quote": "Presence of Heart failure (all types)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "D'autres critères existent, le centre les vérifiera.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres critères existent, le centre les vérifiera.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f34",
+          "quote": "Male or female aged 40 to 85 years inclusive",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f32",
+          "quote": "Patient attending a scheduled cardiology or endocrinology follow-up visit",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f49",
+          "quote": "Patients coming at hospital for a routine visit",
+          "source_path": "protocolSection.eligibilityModule.studyPopulation"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "50 patients without T2D +MS and without Heart Failure will be included in group 1.",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "25 patients without T2D+MS and presenting HFpEF or HFmrEF will be included in group 2",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "50 patients presenting T2D +MS and without any type of HF will be included in group 3.",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[2].description"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "50 patients presenting T2D +MS and HFpEF or HFmrEF will be included in group 4.",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[3].description"
+        },
+        {
+          "fact_id": "f33",
+          "quote": "Patient fasting for blood sampling",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f35",
+          "quote": "Patient agreeing to the storage of biological samples and to genetic analyses",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f38",
+          "quote": "History of cardiovascular disease (valvular disease \\[greater than moderate severity\\], radiation-induced, post-cardiotoxic chemotherapy, amyloidosis, etc.) other than HFpEF or HFmrEF",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f39",
+          "quote": "Acute or ongoing systemic inflammatory or infectious disease",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f40",
+          "quote": "History of known coronary artery disease",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f42",
+          "quote": "Pregnant or breastfeeding women (based on interview)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f46",
+          "quote": "Chronic kidney disease (eGFR \\<30 mL/min/1.73 m²)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f41",
+          "quote": "Uncontrolled hypertension (\\>160/100 mmHg)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f43",
+          "quote": "Persons undergoing psychiatric care",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f44",
+          "quote": "Patient under legal protection (guardianship or curatorship)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f45",
+          "quote": "Subject participating in another interventional study with an ongoing exclusion period",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f36",
+          "quote": "Patient without T2D or MS and without heart failure coming to a consultation or day hospital for another reason (e.g. screening for atypical symptom, etc.)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f14",
+          "quote": "ESTIMATED",
+          "source_path": "protocolSection.designModule.enrollmentInfo.type"
+        },
+        {
+          "fact_id": "f37",
+          "quote": "Patient diagnosed with T2D and MS",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f47",
+          "quote": "LVEF on ultrasound ≤ 40%",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f48",
+          "quote": "Presence of Heart failure (all types)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        }
+      ]
+    },
+    {
+      "heading": "À quoi ressemblera ma participation ?",
+      "simple": [
+        {
+          "text": "La participation a lieu pendant une visite de suivi habituelle à l'hôpital.",
+          "fact_ids": [
+            "f49",
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La participation a lieu pendant une visite de suivi habituelle à l'hôpital.",
+          "original": [
+            {
+              "fact_id": "f49",
+              "quote": "Patients coming at hospital for a routine visit",
+              "source_path": "protocolSection.eligibilityModule.studyPopulation"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "During the routine medical visit, the patient will be asked to fill in a short questionnaire about quality of life.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Lors de la prise de sang prévue, 4 tubes de 4 mL (millilitres) sont prélevés en plus.",
+          "fact_ids": [
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Lors de la prise de sang prévue, 4 tubes de 4 mL (millilitres) sont prélevés en plus.",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "During the routine blood test of the patient, 4 more tubes of 4 milliliters (mL) will be collected to make a biological collection of PBMC and plasma for further analysis.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Ce sang sert à isoler les globules blancs étudiés et le plasma, c'est-à-dire la partie liquide du sang.",
+          "fact_ids": [
+            "f13"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ce sang sert à isoler les globules blancs étudiés et le plasma, c'est-à-dire la partie liquide du sang.",
+          "original": [
+            {
+              "fact_id": "f13",
+              "quote": "16 ml of blood per patient will be collected to isolate PBMC and plasma for storage at -80°C",
+              "source_path": "protocolSection.designModule.bioSpec.description"
+            }
+          ]
+        },
+        {
+          "text": "Les échantillons sont ensuite congelés à -80 °C pour être analysés plus tard.",
+          "fact_ids": [
+            "f13",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les échantillons sont ensuite congelés à -80 °C pour être analysés plus tard.",
+          "original": [
+            {
+              "fact_id": "f13",
+              "quote": "16 ml of blood per patient will be collected to isolate PBMC and plasma for storage at -80°C",
+              "source_path": "protocolSection.designModule.bioSpec.description"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "During the routine blood test of the patient, 4 more tubes of 4 milliliters (mL) will be collected to make a biological collection of PBMC and plasma for further analysis.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Pendant la visite, un court questionnaire porte sur la qualité de vie : déplacements, douleur ou anxiété, par exemple.",
+          "fact_ids": [
+            "f20",
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pendant la visite, un court questionnaire porte sur la qualité de vie : déplacements, douleur ou anxiété, par exemple.",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "During the routine medical visit, the patient will be asked to fill in a short questionnaire about quality of life.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            },
+            {
+              "fact_id": "f21",
+              "quote": "This is a descriptive system comprises the following five dimensions: mobility, self-care, usual activities, pain/discomfort and anxiety/depression. Each dimension has 3 levels: no problems, some problems, and extreme problems.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Un autre questionnaire recense les aliments qui favorisent ou réduisent l'inflammation, une réaction de défense du corps.",
+          "fact_ids": [
+            "f22",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un autre questionnaire recense les aliments qui favorisent ou réduisent l'inflammation, une réaction de défense du corps.",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "During the routine medical visit, the patient will be asked to fill in a short questionnaire about his diet habits.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[2].description"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "This is an exploratory questionnaire that describes and quantifies the foods (pro- or anti-inflammatory) ingested by patients.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[2].description"
+            }
+          ]
+        },
+        {
+          "text": "Au laboratoire, l'équipe mesure les mouvements du calcium dans ces globules blancs et leurs signes d'inflammation.",
+          "fact_ids": [
+            "f24",
+            "f25",
+            "f30",
+            "f31"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Au laboratoire, l'équipe mesure les mouvements du calcium dans ces globules blancs et leurs signes d'inflammation.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "Comparison of Initial level of Ca2+ fluxes from T2D+MS patients vs non T2D+MS patients, according to the presence or not of HFpEF or HFmrEF",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f25",
+              "quote": "The calcic profile of PBMC will be quantified by flow cytometry to determine the values of the kinetics parameters of Ca2+ fluxes (initial level).",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            },
+            {
+              "fact_id": "f30",
+              "quote": "Comparison of the inflammatory profile of PBMC from T2D+MS patients vs non T2D+MS patients, according to the presence or not of HFpEF or HFmrEF",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[4].measure"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "The inflammatory profile will evaluate by flow cytometry the proportion of the different populations of monocytes and lymphocytes using several labeling antibodies.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[4].description"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "La participation se déroule lors d'une visite médicale de routine à l'hôpital.",
+          "fact_ids": [
+            "f49",
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La participation se déroule lors d'une visite médicale de routine à l'hôpital.",
+          "original": [
+            {
+              "fact_id": "f49",
+              "quote": "Patients coming at hospital for a routine visit",
+              "source_path": "protocolSection.eligibilityModule.studyPopulation"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "During the routine medical visit, the patient will be asked to fill in a short questionnaire about quality of life.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Pendant la prise de sang habituelle, 4 tubes supplémentaires de 4 mL sont prélevés, soit 16 ml de sang par patient, pour constituer une collection de PBMC et de plasma.",
+          "fact_ids": [
+            "f19",
+            "f13"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pendant la prise de sang habituelle, 4 tubes supplémentaires de 4 mL sont prélevés, soit 16 ml de sang par patient, pour constituer une collection de PBMC et de plasma.",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "During the routine blood test of the patient, 4 more tubes of 4 milliliters (mL) will be collected to make a biological collection of PBMC and plasma for further analysis.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "16 ml of blood per patient will be collected to isolate PBMC and plasma for storage at -80°C",
+              "source_path": "protocolSection.designModule.bioSpec.description"
+            }
+          ]
+        },
+        {
+          "text": "Ces échantillons sont conservés à -80 °C pour des analyses ultérieures.",
+          "fact_ids": [
+            "f13",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ces échantillons sont conservés à -80 °C pour des analyses ultérieures.",
+          "original": [
+            {
+              "fact_id": "f13",
+              "quote": "16 ml of blood per patient will be collected to isolate PBMC and plasma for storage at -80°C",
+              "source_path": "protocolSection.designModule.bioSpec.description"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "During the routine blood test of the patient, 4 more tubes of 4 milliliters (mL) will be collected to make a biological collection of PBMC and plasma for further analysis.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Au cours de la visite, le participant remplit un court questionnaire de qualité de vie portant sur la mobilité, l'autonomie pour les soins personnels, les activités habituelles, la douleur ou gêne, et l'anxiété ou dépression, avec des réponses allant de « aucun problème » à « problèmes extrêmes ».",
+          "fact_ids": [
+            "f20",
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Au cours de la visite, le participant remplit un court questionnaire de qualité de vie portant sur la mobilité, l'autonomie pour les soins personnels, les activités habituelles, la douleur ou gêne, et l'anxiété ou dépression, avec des réponses allant de « aucun problème » à « problèmes extrêmes ».",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "During the routine medical visit, the patient will be asked to fill in a short questionnaire about quality of life.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            },
+            {
+              "fact_id": "f21",
+              "quote": "This is a descriptive system comprises the following five dimensions: mobility, self-care, usual activities, pain/discomfort and anxiety/depression. Each dimension has 3 levels: no problems, some problems, and extreme problems.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Un second court questionnaire, exploratoire, décrit les habitudes alimentaires et quantifie les aliments pro- ou anti-inflammatoires consommés.",
+          "fact_ids": [
+            "f22",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un second court questionnaire, exploratoire, décrit les habitudes alimentaires et quantifie les aliments pro- ou anti-inflammatoires consommés.",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "During the routine medical visit, the patient will be asked to fill in a short questionnaire about his diet habits.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[2].description"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "This is an exploratory questionnaire that describes and quantifies the foods (pro- or anti-inflammatory) ingested by patients.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[2].description"
+            }
+          ]
+        },
+        {
+          "text": "En laboratoire, le profil calcique des PBMC est mesuré par cytométrie en flux, une technique qui analyse les cellules une à une : niveau initial, amplitude, aire sous la courbe et pente de réponse à une stimulation pharmacologique des flux de calcium.",
+          "fact_ids": [
+            "f24",
+            "f25",
+            "f27",
+            "f28",
+            "f29"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "En laboratoire, le profil calcique des PBMC est mesuré par cytométrie en flux, une technique qui analyse les cellules une à une : niveau initial, amplitude, aire sous la courbe et pente de réponse à une stimulation pharmacologique des flux de calcium.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "Comparison of Initial level of Ca2+ fluxes from T2D+MS patients vs non T2D+MS patients, according to the presence or not of HFpEF or HFmrEF",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f25",
+              "quote": "The calcic profile of PBMC will be quantified by flow cytometry to determine the values of the kinetics parameters of Ca2+ fluxes (initial level).",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            },
+            {
+              "fact_id": "f27",
+              "quote": "Comparison of amplitude of Ca2+ fluxes from T2D+MS patients vs non T2D+MS patients, according to the presence or not of HFpEF or HFmrEF",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].measure"
+            },
+            {
+              "fact_id": "f28",
+              "quote": "Comparison of area under curve of Ca2+ fluxes from T2D+MS patients vs non T2D+MS patients, according to the presence or not of HFpEF or HFmrEF",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].measure"
+            },
+            {
+              "fact_id": "f29",
+              "quote": "Comparison of slope of the response to pharmacological stimulation of Ca2+ fluxes from T2D+MS patients vs non T2D+MS patients, according to the presence or not of HFpEF or HFmrEF",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[3].measure"
+            }
+          ]
+        },
+        {
+          "text": "Le profil inflammatoire est évalué par la proportion des différentes populations de monocytes et de lymphocytes, deux types de globules blancs.",
+          "fact_ids": [
+            "f30",
+            "f31"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le profil inflammatoire est évalué par la proportion des différentes populations de monocytes et de lymphocytes, deux types de globules blancs.",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "Comparison of the inflammatory profile of PBMC from T2D+MS patients vs non T2D+MS patients, according to the presence or not of HFpEF or HFmrEF",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[4].measure"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "The inflammatory profile will evaluate by flow cytometry the proportion of the different populations of monocytes and lymphocytes using several labeling antibodies.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[4].description"
+            }
+          ]
+        },
+        {
+          "text": "Ces mesures principales portent sur le jour de la prise de sang, lors de la visite d'inclusion, et sont comparées entre les groupes.",
+          "fact_ids": [
+            "f26",
+            "f24"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ces mesures principales portent sur le jour de la prise de sang, lors de la visite d'inclusion, et sont comparées entre les groupes.",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "Day of blood sample (inclusion visit)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            },
+            {
+              "fact_id": "f24",
+              "quote": "Comparison of Initial level of Ca2+ fluxes from T2D+MS patients vs non T2D+MS patients, according to the presence or not of HFpEF or HFmrEF",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f49",
+          "quote": "Patients coming at hospital for a routine visit",
+          "source_path": "protocolSection.eligibilityModule.studyPopulation"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "During the routine medical visit, the patient will be asked to fill in a short questionnaire about quality of life.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "During the routine blood test of the patient, 4 more tubes of 4 milliliters (mL) will be collected to make a biological collection of PBMC and plasma for further analysis.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "16 ml of blood per patient will be collected to isolate PBMC and plasma for storage at -80°C",
+          "source_path": "protocolSection.designModule.bioSpec.description"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "This is a descriptive system comprises the following five dimensions: mobility, self-care, usual activities, pain/discomfort and anxiety/depression. Each dimension has 3 levels: no problems, some problems, and extreme problems.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "During the routine medical visit, the patient will be asked to fill in a short questionnaire about his diet habits.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[2].description"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "This is an exploratory questionnaire that describes and quantifies the foods (pro- or anti-inflammatory) ingested by patients.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[2].description"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "Comparison of Initial level of Ca2+ fluxes from T2D+MS patients vs non T2D+MS patients, according to the presence or not of HFpEF or HFmrEF",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f25",
+          "quote": "The calcic profile of PBMC will be quantified by flow cytometry to determine the values of the kinetics parameters of Ca2+ fluxes (initial level).",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "Comparison of the inflammatory profile of PBMC from T2D+MS patients vs non T2D+MS patients, according to the presence or not of HFpEF or HFmrEF",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[4].measure"
+        },
+        {
+          "fact_id": "f31",
+          "quote": "The inflammatory profile will evaluate by flow cytometry the proportion of the different populations of monocytes and lymphocytes using several labeling antibodies.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[4].description"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "Comparison of amplitude of Ca2+ fluxes from T2D+MS patients vs non T2D+MS patients, according to the presence or not of HFpEF or HFmrEF",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].measure"
+        },
+        {
+          "fact_id": "f28",
+          "quote": "Comparison of area under curve of Ca2+ fluxes from T2D+MS patients vs non T2D+MS patients, according to the presence or not of HFpEF or HFmrEF",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].measure"
+        },
+        {
+          "fact_id": "f29",
+          "quote": "Comparison of slope of the response to pharmacological stimulation of Ca2+ fluxes from T2D+MS patients vs non T2D+MS patients, according to the presence or not of HFpEF or HFmrEF",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[3].measure"
+        },
+        {
+          "fact_id": "f26",
+          "quote": "Day of blood sample (inclusion visit)",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        }
+      ]
+    },
+    {
+      "heading": "Pourquoi participer ?",
+      "simple": [
+        {
+          "text": "L'étude veut mieux comprendre le lien entre le diabète de type 2, le syndrome métabolique et le cœur.",
+          "fact_ids": [
+            "f6",
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude veut mieux comprendre le lien entre le diabète de type 2, le syndrome métabolique et le cœur.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "Type 2 diabetes (T2D), especially when associated with metabolic syndrome (MS) is at high risk to develop heart failure with preserved ejection fraction (HFpEF) or heart failure with mildly reduced ejection fraction (HFmrEF)",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f8",
+              "quote": "Peripheral blood mononuclear cells (PBMC) obtained from a peripheral blood sample can provide insights from calcic and inflammatory pathways, and may identify more specific molecular signatures shared between T2D+MS and HFpEF.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Aujourd'hui, les signes mesurés dans le corps ne permettent pas de prévoir cette insuffisance cardiaque.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aujourd'hui, les signes mesurés dans le corps ne permettent pas de prévoir cette insuffisance cardiaque.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "current biomarkers can identify but do not predict HFpEF or HFmrEF in T2D patients",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Certains globules blancs pourraient montrer des signes communs, mais cela reste une piste de recherche.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Certains globules blancs pourraient montrer des signes communs, mais cela reste une piste de recherche.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "Peripheral blood mononuclear cells (PBMC) obtained from a peripheral blood sample can provide insights from calcic and inflammatory pathways, and may identify more specific molecular signatures shared between T2D+MS and HFpEF.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Aucun traitement n'est testé : l'étude observe seulement, avec une prise de sang et des questionnaires.",
+          "fact_ids": [
+            "f9",
+            "f19",
+            "f20",
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun traitement n'est testé : l'étude observe seulement, avec une prise de sang et des questionnaires.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "OBSERVATIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "During the routine blood test of the patient, 4 more tubes of 4 milliliters (mL) will be collected to make a biological collection of PBMC and plasma for further analysis.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "During the routine medical visit, the patient will be asked to fill in a short questionnaire about quality of life.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "During the routine medical visit, the patient will be asked to fill in a short questionnaire about his diet habits.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[2].description"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'objectif est de comparer certaines cellules du sang des personnes avec et sans diabète avec syndrome métabolique, selon qu'elles présentent ou non une insuffisance cardiaque à fraction d'éjection préservée ou légèrement diminuée.",
+          "fact_ids": [
+            "f24",
+            "f30"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'objectif est de comparer certaines cellules du sang des personnes avec et sans diabète avec syndrome métabolique, selon qu'elles présentent ou non une insuffisance cardiaque à fraction d'éjection préservée ou légèrement diminuée.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "Comparison of Initial level of Ca2+ fluxes from T2D+MS patients vs non T2D+MS patients, according to the presence or not of HFpEF or HFmrEF",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f30",
+              "quote": "Comparison of the inflammatory profile of PBMC from T2D+MS patients vs non T2D+MS patients, according to the presence or not of HFpEF or HFmrEF",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[4].measure"
+            }
+          ]
+        },
+        {
+          "text": "Les biomarqueurs actuels ne permettent pas de prévoir ces formes d'insuffisance cardiaque chez les personnes diabétiques.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les biomarqueurs actuels ne permettent pas de prévoir ces formes d'insuffisance cardiaque chez les personnes diabétiques.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "current biomarkers can identify but do not predict HFpEF or HFmrEF in T2D patients",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Les PBMC pourraient aider à identifier des signatures moléculaires communes, mais il s'agit d'une piste de recherche et non d'un résultat établi.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les PBMC pourraient aider à identifier des signatures moléculaires communes, mais il s'agit d'une piste de recherche et non d'un résultat établi.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "Peripheral blood mononuclear cells (PBMC) obtained from a peripheral blood sample can provide insights from calcic and inflammatory pathways, and may identify more specific molecular signatures shared between T2D+MS and HFpEF.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Comme l'étude est observationnelle, elle ne propose aucun traitement : la participation consiste en des prélèvements de sang et des questionnaires.",
+          "fact_ids": [
+            "f9",
+            "f19",
+            "f20",
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comme l'étude est observationnelle, elle ne propose aucun traitement : la participation consiste en des prélèvements de sang et des questionnaires.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "OBSERVATIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "During the routine blood test of the patient, 4 more tubes of 4 milliliters (mL) will be collected to make a biological collection of PBMC and plasma for further analysis.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "During the routine medical visit, the patient will be asked to fill in a short questionnaire about quality of life.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "During the routine medical visit, the patient will be asked to fill in a short questionnaire about his diet habits.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[2].description"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f6",
+          "quote": "Type 2 diabetes (T2D), especially when associated with metabolic syndrome (MS) is at high risk to develop heart failure with preserved ejection fraction (HFpEF) or heart failure with mildly reduced ejection fraction (HFmrEF)",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f8",
+          "quote": "Peripheral blood mononuclear cells (PBMC) obtained from a peripheral blood sample can provide insights from calcic and inflammatory pathways, and may identify more specific molecular signatures shared between T2D+MS and HFpEF.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f7",
+          "quote": "current biomarkers can identify but do not predict HFpEF or HFmrEF in T2D patients",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f9",
+          "quote": "OBSERVATIONAL",
+          "source_path": "protocolSection.designModule.studyType"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "During the routine blood test of the patient, 4 more tubes of 4 milliliters (mL) will be collected to make a biological collection of PBMC and plasma for further analysis.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "During the routine medical visit, the patient will be asked to fill in a short questionnaire about quality of life.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "During the routine medical visit, the patient will be asked to fill in a short questionnaire about his diet habits.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[2].description"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "Comparison of Initial level of Ca2+ fluxes from T2D+MS patients vs non T2D+MS patients, according to the presence or not of HFpEF or HFmrEF",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "Comparison of the inflammatory profile of PBMC from T2D+MS patients vs non T2D+MS patients, according to the presence or not of HFpEF or HFmrEF",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[4].measure"
+        }
+      ]
+    },
+    {
+      "heading": "Que demander à votre médecin ?",
+      "simple": [
+        {
+          "text": "Ma situation correspond-elle à l'un des 4 groupes de l'étude ?",
+          "fact_ids": [
+            "f15",
+            "f16",
+            "f17",
+            "f18"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ma situation correspond-elle à l'un des 4 groupes de l'étude ?",
+          "original": [
+            {
+              "fact_id": "f15",
+              "quote": "50 patients without T2D +MS and without Heart Failure will be included in group 1.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            },
+            {
+              "fact_id": "f16",
+              "quote": "25 patients without T2D+MS and presenting HFpEF or HFmrEF will be included in group 2",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "50 patients presenting T2D +MS and without any type of HF will be included in group 3.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[2].description"
+            },
+            {
+              "fact_id": "f18",
+              "quote": "50 patients presenting T2D +MS and HFpEF or HFmrEF will be included in group 4.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[3].description"
+            }
+          ]
+        },
+        {
+          "text": "Mes autres maladies, par exemple des reins ou de la tension, empêchent-elles de participer ?",
+          "fact_ids": [
+            "f41",
+            "f46"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mes autres maladies, par exemple des reins ou de la tension, empêchent-elles de participer ?",
+          "original": [
+            {
+              "fact_id": "f41",
+              "quote": "Uncontrolled hypertension (\\>160/100 mmHg)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f46",
+              "quote": "Chronic kidney disease (eGFR \\<30 mL/min/1.73 m²)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Faut-il venir à jeun, et les tubes en plus sont-ils prélevés pendant ma visite habituelle ?",
+          "fact_ids": [
+            "f33",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Faut-il venir à jeun, et les tubes en plus sont-ils prélevés pendant ma visite habituelle ?",
+          "original": [
+            {
+              "fact_id": "f33",
+              "quote": "Patient fasting for blood sampling",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "During the routine blood test of the patient, 4 more tubes of 4 milliliters (mL) will be collected to make a biological collection of PBMC and plasma for further analysis.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Dans lequel des 4 groupes ma situation pourrait-elle être classée, selon mon diabète, un éventuel syndrome métabolique et l'état de mon cœur ?",
+          "fact_ids": [
+            "f15",
+            "f16",
+            "f17",
+            "f18"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Dans lequel des 4 groupes ma situation pourrait-elle être classée, selon mon diabète, un éventuel syndrome métabolique et l'état de mon cœur ?",
+          "original": [
+            {
+              "fact_id": "f15",
+              "quote": "50 patients without T2D +MS and without Heart Failure will be included in group 1.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            },
+            {
+              "fact_id": "f16",
+              "quote": "25 patients without T2D+MS and presenting HFpEF or HFmrEF will be included in group 2",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "50 patients presenting T2D +MS and without any type of HF will be included in group 3.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[2].description"
+            },
+            {
+              "fact_id": "f18",
+              "quote": "50 patients presenting T2D +MS and HFpEF or HFmrEF will be included in group 4.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[3].description"
+            }
+          ]
+        },
+        {
+          "text": "Mes antécédents cardiaques, rénaux ou de tension sont-ils compatibles avec les critères de l'étude ?",
+          "fact_ids": [
+            "f38",
+            "f40",
+            "f41",
+            "f46"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mes antécédents cardiaques, rénaux ou de tension sont-ils compatibles avec les critères de l'étude ?",
+          "original": [
+            {
+              "fact_id": "f38",
+              "quote": "History of cardiovascular disease (valvular disease \\[greater than moderate severity\\], radiation-induced, post-cardiotoxic chemotherapy, amyloidosis, etc.) other than HFpEF or HFmrEF",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f40",
+              "quote": "History of known coronary artery disease",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f41",
+              "quote": "Uncontrolled hypertension (\\>160/100 mmHg)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f46",
+              "quote": "Chronic kidney disease (eGFR \\<30 mL/min/1.73 m²)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Quelle est ma fraction d'éjection mesurée à l'échographie, et compte-t-elle pour l'étude ?",
+          "fact_ids": [
+            "f47"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quelle est ma fraction d'éjection mesurée à l'échographie, et compte-t-elle pour l'étude ?",
+          "original": [
+            {
+              "fact_id": "f47",
+              "quote": "LVEF on ultrasound ≤ 40%",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "La prise de sang à jeun et les questionnaires peuvent-ils se faire pendant ma visite de suivi déjà prévue ?",
+          "fact_ids": [
+            "f33",
+            "f19",
+            "f20",
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La prise de sang à jeun et les questionnaires peuvent-ils se faire pendant ma visite de suivi déjà prévue ?",
+          "original": [
+            {
+              "fact_id": "f33",
+              "quote": "Patient fasting for blood sampling",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "During the routine blood test of the patient, 4 more tubes of 4 milliliters (mL) will be collected to make a biological collection of PBMC and plasma for further analysis.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "During the routine medical visit, the patient will be asked to fill in a short questionnaire about quality of life.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "During the routine medical visit, the patient will be asked to fill in a short questionnaire about his diet habits.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[2].description"
+            }
+          ]
+        },
+        {
+          "text": "Comment mes échantillons de sang seront-ils conservés, et quelles analyses génétiques sont envisagées ?",
+          "fact_ids": [
+            "f13",
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment mes échantillons de sang seront-ils conservés, et quelles analyses génétiques sont envisagées ?",
+          "original": [
+            {
+              "fact_id": "f13",
+              "quote": "16 ml of blood per patient will be collected to isolate PBMC and plasma for storage at -80°C",
+              "source_path": "protocolSection.designModule.bioSpec.description"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "Patient agreeing to the storage of biological samples and to genetic analyses",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        },
+        {
+          "text": "Qui contacter en cas de problème pendant l'étude ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Qui contacter en cas de problème pendant l'étude ?",
+          "original": []
+        },
+        {
+          "text": "Discutez de toute décision avec votre médecin.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Discutez de toute décision avec votre médecin.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f15",
+          "quote": "50 patients without T2D +MS and without Heart Failure will be included in group 1.",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "25 patients without T2D+MS and presenting HFpEF or HFmrEF will be included in group 2",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "50 patients presenting T2D +MS and without any type of HF will be included in group 3.",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[2].description"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "50 patients presenting T2D +MS and HFpEF or HFmrEF will be included in group 4.",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[3].description"
+        },
+        {
+          "fact_id": "f41",
+          "quote": "Uncontrolled hypertension (\\>160/100 mmHg)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f46",
+          "quote": "Chronic kidney disease (eGFR \\<30 mL/min/1.73 m²)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f33",
+          "quote": "Patient fasting for blood sampling",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "During the routine blood test of the patient, 4 more tubes of 4 milliliters (mL) will be collected to make a biological collection of PBMC and plasma for further analysis.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f38",
+          "quote": "History of cardiovascular disease (valvular disease \\[greater than moderate severity\\], radiation-induced, post-cardiotoxic chemotherapy, amyloidosis, etc.) other than HFpEF or HFmrEF",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f40",
+          "quote": "History of known coronary artery disease",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f47",
+          "quote": "LVEF on ultrasound ≤ 40%",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "During the routine medical visit, the patient will be asked to fill in a short questionnaire about quality of life.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "During the routine medical visit, the patient will be asked to fill in a short questionnaire about his diet habits.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[2].description"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "16 ml of blood per patient will be collected to isolate PBMC and plasma for storage at -80°C",
+          "source_path": "protocolSection.designModule.bioSpec.description"
+        },
+        {
+          "fact_id": "f35",
+          "quote": "Patient agreeing to the storage of biological samples and to genetic analyses",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        }
+      ]
+    },
+    {
+      "heading": "Où ?",
+      "simple": [
+        {
+          "text": "L'étude se déroule dans un hôpital de Bron, en France.",
+          "fact_ids": [
+            "f51",
+            "f52",
+            "f53"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude se déroule dans un hôpital de Bron, en France.",
+          "original": [
+            {
+              "fact_id": "f51",
+              "quote": "Hopital Louis Pradel",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            },
+            {
+              "fact_id": "f52",
+              "quote": "Bron",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+            },
+            {
+              "fact_id": "f53",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+            }
+          ]
+        },
+        {
+          "text": "Le recrutement des participants est en cours.",
+          "fact_ids": [
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le recrutement des participants est en cours.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            }
+          ]
+        },
+        {
+          "text": "Son démarrage date du 23 mai 2023.",
+          "fact_ids": [
+            "f3"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Son démarrage date du 23 mai 2023.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "2023-05-23",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "La fin est prévue pour le 23 mai 2028.",
+          "fact_ids": [
+            "f4",
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La fin est prévue pour le 23 mai 2028.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "2028-05-23",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f5",
+              "quote": "2028-05-23",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude se déroule à l'Hôpital Louis Pradel, à Bron, en France.",
+          "fact_ids": [
+            "f51",
+            "f52",
+            "f53"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude se déroule à l'Hôpital Louis Pradel, à Bron, en France.",
+          "original": [
+            {
+              "fact_id": "f51",
+              "quote": "Hopital Louis Pradel",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            },
+            {
+              "fact_id": "f52",
+              "quote": "Bron",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+            },
+            {
+              "fact_id": "f53",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+            }
+          ]
+        },
+        {
+          "text": "Elle a débuté le 23 mai 2023.",
+          "fact_ids": [
+            "f3"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle a débuté le 23 mai 2023.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "2023-05-23",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "La fin du recueil des données principales est estimée au 23 mai 2028, date qui correspond aussi à la fin prévue de l'étude.",
+          "fact_ids": [
+            "f4",
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La fin du recueil des données principales est estimée au 23 mai 2028, date qui correspond aussi à la fin prévue de l'étude.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "2028-05-23",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f5",
+              "quote": "2028-05-23",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "Les effectifs sont des estimations : 50 personnes dans chacun des groupes 1, 3 et 4, et 25 dans le groupe 2.",
+          "fact_ids": [
+            "f14",
+            "f15",
+            "f16",
+            "f17",
+            "f18"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les effectifs sont des estimations : 50 personnes dans chacun des groupes 1, 3 et 4, et 25 dans le groupe 2.",
+          "original": [
+            {
+              "fact_id": "f14",
+              "quote": "ESTIMATED",
+              "source_path": "protocolSection.designModule.enrollmentInfo.type"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "50 patients without T2D +MS and without Heart Failure will be included in group 1.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            },
+            {
+              "fact_id": "f16",
+              "quote": "25 patients without T2D+MS and presenting HFpEF or HFmrEF will be included in group 2",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "50 patients presenting T2D +MS and without any type of HF will be included in group 3.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[2].description"
+            },
+            {
+              "fact_id": "f18",
+              "quote": "50 patients presenting T2D +MS and HFpEF or HFmrEF will be included in group 4.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[3].description"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f51",
+          "quote": "Hopital Louis Pradel",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+        },
+        {
+          "fact_id": "f52",
+          "quote": "Bron",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+        },
+        {
+          "fact_id": "f53",
+          "quote": "France",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+        },
+        {
+          "fact_id": "f2",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.statusModule.overallStatus"
+        },
+        {
+          "fact_id": "f3",
+          "quote": "2023-05-23",
+          "source_path": "protocolSection.statusModule.startDateStruct.date"
+        },
+        {
+          "fact_id": "f4",
+          "quote": "2028-05-23",
+          "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+        },
+        {
+          "fact_id": "f5",
+          "quote": "2028-05-23",
+          "source_path": "protocolSection.statusModule.completionDateStruct.date"
+        },
+        {
+          "fact_id": "f14",
+          "quote": "ESTIMATED",
+          "source_path": "protocolSection.designModule.enrollmentInfo.type"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "50 patients without T2D +MS and without Heart Failure will be included in group 1.",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "25 patients without T2D+MS and presenting HFpEF or HFmrEF will be included in group 2",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "50 patients presenting T2D +MS and without any type of HF will be included in group 3.",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[2].description"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "50 patients presenting T2D +MS and HFpEF or HFmrEF will be included in group 4.",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[3].description"
+        }
+      ]
+    }
+  ],
+  "flagged_sentences": 0,
+  "scope": "Contrôle automatique des citations, références, nombres et conseils génériques. Il ne prouve pas l'exactitude du sens médical ni l'exhaustivité du résumé.",
+  "registry_id": "NCT05651919",
+  "registry_url": "https://clinicaltrials.gov/study/NCT05651919",
+  "official_title": "PBMC as Biomarkers of Diabetic Cardiomyopathy",
+  "content_hash": "sha256:736b76a881c0cd8fc7293cbdf5dbf87455501001e0edf380db73f59e336b2c48",
+  "version": "explanation-v3",
+  "label": "Résumé généré par IA — voir l'original",
+  "safety_notice": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude. Discutez de toute décision avec votre médecin.",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "identification",
+      "statement": "Official title: use of PBMC as biomarkers of diabetic cardiomyopathy (acronym MOBI).",
+      "value": null,
+      "quote": "Use of Peripheral Blood Mononuclear Cells as biOmarkers of diaBetic cardIomyopathy",
+      "source_path": "protocolSection.identificationModule.officialTitle"
+    },
+    {
+      "id": "f2",
+      "category": "recruitment status",
+      "statement": "The study is recruiting.",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.statusModule.overallStatus"
+    },
+    {
+      "id": "f3",
+      "category": "dates",
+      "statement": "Actual start date 2023-05-23.",
+      "value": "2023-05-23",
+      "quote": "2023-05-23",
+      "source_path": "protocolSection.statusModule.startDateStruct.date"
+    },
+    {
+      "id": "f4",
+      "category": "dates",
+      "statement": "Estimated primary completion date 2028-05-23.",
+      "value": "2028-05-23",
+      "quote": "2028-05-23",
+      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+    },
+    {
+      "id": "f5",
+      "category": "dates",
+      "statement": "Estimated study completion date 2028-05-23.",
+      "value": "2028-05-23",
+      "quote": "2028-05-23",
+      "source_path": "protocolSection.statusModule.completionDateStruct.date"
+    },
+    {
+      "id": "f6",
+      "category": "purpose",
+      "statement": "T2D with metabolic syndrome is at high risk of developing HFpEF or HFmrEF.",
+      "value": null,
+      "quote": "Type 2 diabetes (T2D), especially when associated with metabolic syndrome (MS) is at high risk to develop heart failure with preserved ejection fraction (HFpEF) or heart failure with mildly reduced ejection fraction (HFmrEF)",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f7",
+      "category": "purpose",
+      "statement": "Current biomarkers can identify but do not predict HFpEF or HFmrEF in T2D patients.",
+      "value": null,
+      "quote": "current biomarkers can identify but do not predict HFpEF or HFmrEF in T2D patients",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f8",
+      "category": "purpose",
+      "statement": "PBMC may provide insights into calcic and inflammatory pathways and may identify specific molecular signatures shared between T2D+MS and HFpEF.",
+      "value": null,
+      "quote": "Peripheral blood mononuclear cells (PBMC) obtained from a peripheral blood sample can provide insights from calcic and inflammatory pathways, and may identify more specific molecular signatures shared between T2D+MS and HFpEF.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f9",
+      "category": "design",
+      "statement": "Observational study.",
+      "value": null,
+      "quote": "OBSERVATIONAL",
+      "source_path": "protocolSection.designModule.studyType"
+    },
+    {
+      "id": "f10",
+      "category": "design",
+      "statement": "Case-control observational model.",
+      "value": null,
+      "quote": "CASE_CONTROL",
+      "source_path": "protocolSection.designModule.designInfo.observationalModel"
+    },
+    {
+      "id": "f11",
+      "category": "design",
+      "statement": "Prospective time perspective.",
+      "value": null,
+      "quote": "PROSPECTIVE",
+      "source_path": "protocolSection.designModule.designInfo.timePerspective"
+    },
+    {
+      "id": "f12",
+      "category": "biospecimen",
+      "statement": "Biospecimens retained without DNA.",
+      "value": null,
+      "quote": "SAMPLES_WITHOUT_DNA",
+      "source_path": "protocolSection.designModule.bioSpec.retention"
+    },
+    {
+      "id": "f13",
+      "category": "biospecimen",
+      "statement": "16 ml of blood per patient collected to isolate PBMC and plasma, stored at -80°C.",
+      "value": "16 ml",
+      "quote": "16 ml of blood per patient will be collected to isolate PBMC and plasma for storage at -80°C",
+      "source_path": "protocolSection.designModule.bioSpec.description"
+    },
+    {
+      "id": "f14",
+      "category": "enrollment",
+      "statement": "Enrollment is estimated.",
+      "value": null,
+      "quote": "ESTIMATED",
+      "source_path": "protocolSection.designModule.enrollmentInfo.type"
+    },
+    {
+      "id": "f15",
+      "category": "arms",
+      "statement": "Group 1 (control): 50 patients without T2D+MS and without heart failure.",
+      "value": 50,
+      "quote": "50 patients without T2D +MS and without Heart Failure will be included in group 1.",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+    },
+    {
+      "id": "f16",
+      "category": "arms",
+      "statement": "Group 2: 25 patients without T2D+MS with HFpEF or HFmrEF.",
+      "value": 25,
+      "quote": "25 patients without T2D+MS and presenting HFpEF or HFmrEF will be included in group 2",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+    },
+    {
+      "id": "f17",
+      "category": "arms",
+      "statement": "Group 3: 50 patients with T2D+MS without any type of HF.",
+      "value": 50,
+      "quote": "50 patients presenting T2D +MS and without any type of HF will be included in group 3.",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[2].description"
+    },
+    {
+      "id": "f18",
+      "category": "arms",
+      "statement": "Group 4: 50 patients with T2D+MS and HFpEF or HFmrEF.",
+      "value": 50,
+      "quote": "50 patients presenting T2D +MS and HFpEF or HFmrEF will be included in group 4.",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[3].description"
+    },
+    {
+      "id": "f19",
+      "category": "intervention",
+      "statement": "Blood test: during routine blood test, 4 extra tubes of 4 mL collected for a PBMC and plasma biocollection.",
+      "value": "4 tubes x 4 mL",
+      "quote": "During the routine blood test of the patient, 4 more tubes of 4 milliliters (mL) will be collected to make a biological collection of PBMC and plasma for further analysis.",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+    },
+    {
+      "id": "f20",
+      "category": "intervention",
+      "statement": "Quality of life questionnaire filled in during routine medical visit.",
+      "value": null,
+      "quote": "During the routine medical visit, the patient will be asked to fill in a short questionnaire about quality of life.",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+    },
+    {
+      "id": "f21",
+      "category": "intervention",
+      "statement": "QoL questionnaire has five dimensions, each with 3 levels.",
+      "value": null,
+      "quote": "This is a descriptive system comprises the following five dimensions: mobility, self-care, usual activities, pain/discomfort and anxiety/depression. Each dimension has 3 levels: no problems, some problems, and extreme problems.",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+    },
+    {
+      "id": "f22",
+      "category": "intervention",
+      "statement": "Diet habits questionnaire filled in during routine visit.",
+      "value": null,
+      "quote": "During the routine medical visit, the patient will be asked to fill in a short questionnaire about his diet habits.",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[2].description"
+    },
+    {
+      "id": "f23",
+      "category": "intervention",
+      "statement": "Exploratory diet questionnaire quantifying pro- or anti-inflammatory foods.",
+      "value": null,
+      "quote": "This is an exploratory questionnaire that describes and quantifies the foods (pro- or anti-inflammatory) ingested by patients.",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[2].description"
+    },
+    {
+      "id": "f24",
+      "category": "primary outcome",
+      "statement": "Primary outcome: comparison of initial level of Ca2+ fluxes between T2D+MS and non-T2D+MS patients by HFpEF/HFmrEF presence.",
+      "value": null,
+      "quote": "Comparison of Initial level of Ca2+ fluxes from T2D+MS patients vs non T2D+MS patients, according to the presence or not of HFpEF or HFmrEF",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+    },
+    {
+      "id": "f25",
+      "category": "primary outcome",
+      "statement": "PBMC calcic profile quantified by flow cytometry (initial level).",
+      "value": null,
+      "quote": "The calcic profile of PBMC will be quantified by flow cytometry to determine the values of the kinetics parameters of Ca2+ fluxes (initial level).",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+    },
+    {
+      "id": "f26",
+      "category": "primary outcome",
+      "statement": "Primary outcomes assessed on day of blood sample (inclusion visit).",
+      "value": null,
+      "quote": "Day of blood sample (inclusion visit)",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+    },
+    {
+      "id": "f27",
+      "category": "primary outcome",
+      "statement": "Primary outcome: comparison of amplitude of Ca2+ fluxes.",
+      "value": null,
+      "quote": "Comparison of amplitude of Ca2+ fluxes from T2D+MS patients vs non T2D+MS patients, according to the presence or not of HFpEF or HFmrEF",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].measure"
+    },
+    {
+      "id": "f28",
+      "category": "primary outcome",
+      "statement": "Primary outcome: comparison of area under curve of Ca2+ fluxes.",
+      "value": null,
+      "quote": "Comparison of area under curve of Ca2+ fluxes from T2D+MS patients vs non T2D+MS patients, according to the presence or not of HFpEF or HFmrEF",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].measure"
+    },
+    {
+      "id": "f29",
+      "category": "primary outcome",
+      "statement": "Primary outcome: comparison of slope of response to pharmacological stimulation of Ca2+ fluxes.",
+      "value": null,
+      "quote": "Comparison of slope of the response to pharmacological stimulation of Ca2+ fluxes from T2D+MS patients vs non T2D+MS patients, according to the presence or not of HFpEF or HFmrEF",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[3].measure"
+    },
+    {
+      "id": "f30",
+      "category": "primary outcome",
+      "statement": "Primary outcome: comparison of PBMC inflammatory profile.",
+      "value": null,
+      "quote": "Comparison of the inflammatory profile of PBMC from T2D+MS patients vs non T2D+MS patients, according to the presence or not of HFpEF or HFmrEF",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[4].measure"
+    },
+    {
+      "id": "f31",
+      "category": "primary outcome",
+      "statement": "Inflammatory profile: flow cytometry proportion of monocyte and lymphocyte populations.",
+      "value": null,
+      "quote": "The inflammatory profile will evaluate by flow cytometry the proportion of the different populations of monocytes and lymphocytes using several labeling antibodies.",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[4].description"
+    },
+    {
+      "id": "f32",
+      "category": "inclusion",
+      "statement": "Common inclusion: patient attending scheduled cardiology or endocrinology follow-up visit.",
+      "value": null,
+      "quote": "Patient attending a scheduled cardiology or endocrinology follow-up visit",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f33",
+      "category": "inclusion",
+      "statement": "Common inclusion: fasting for blood sampling.",
+      "value": null,
+      "quote": "Patient fasting for blood sampling",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f34",
+      "category": "inclusion",
+      "statement": "Male or female aged 40 to 85 years inclusive.",
+      "value": "40-85 years",
+      "quote": "Male or female aged 40 to 85 years inclusive",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f35",
+      "category": "inclusion",
+      "statement": "Patient not opposing participation and agreeing to sample storage and genetic analyses.",
+      "value": null,
+      "quote": "Patient agreeing to the storage of biological samples and to genetic analyses",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f36",
+      "category": "inclusion",
+      "statement": "Group 1: without T2D or MS and without heart failure, consulting for another reason.",
+      "value": null,
+      "quote": "Patient without T2D or MS and without heart failure coming to a consultation or day hospital for another reason (e.g. screening for atypical symptom, etc.)",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f37",
+      "category": "inclusion",
+      "statement": "Group 4: diagnosed with T2D and MS.",
+      "value": null,
+      "quote": "Patient diagnosed with T2D and MS",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f38",
+      "category": "exclusion",
+      "statement": "Exclusion: history of cardiovascular disease other than HFpEF or HFmrEF.",
+      "value": null,
+      "quote": "History of cardiovascular disease (valvular disease \\[greater than moderate severity\\], radiation-induced, post-cardiotoxic chemotherapy, amyloidosis, etc.) other than HFpEF or HFmrEF",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f39",
+      "category": "exclusion",
+      "statement": "Exclusion: acute or ongoing systemic inflammatory or infectious disease.",
+      "value": null,
+      "quote": "Acute or ongoing systemic inflammatory or infectious disease",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f40",
+      "category": "exclusion",
+      "statement": "Exclusion: known coronary artery disease.",
+      "value": null,
+      "quote": "History of known coronary artery disease",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f41",
+      "category": "exclusion",
+      "statement": "Exclusion: uncontrolled hypertension >160/100 mmHg.",
+      "value": ">160/100 mmHg",
+      "quote": "Uncontrolled hypertension (\\>160/100 mmHg)",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f42",
+      "category": "exclusion",
+      "statement": "Exclusion: pregnant or breastfeeding women.",
+      "value": null,
+      "quote": "Pregnant or breastfeeding women (based on interview)",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f43",
+      "category": "exclusion",
+      "statement": "Exclusion: persons undergoing psychiatric care.",
+      "value": null,
+      "quote": "Persons undergoing psychiatric care",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f44",
+      "category": "exclusion",
+      "statement": "Exclusion: patient under legal protection.",
+      "value": null,
+      "quote": "Patient under legal protection (guardianship or curatorship)",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f45",
+      "category": "exclusion",
+      "statement": "Exclusion: participation in another interventional study with ongoing exclusion period.",
+      "value": null,
+      "quote": "Subject participating in another interventional study with an ongoing exclusion period",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f46",
+      "category": "exclusion",
+      "statement": "Exclusion: chronic kidney disease eGFR <30 mL/min/1.73 m².",
+      "value": "<30 mL/min/1.73 m²",
+      "quote": "Chronic kidney disease (eGFR \\<30 mL/min/1.73 m²)",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f47",
+      "category": "exclusion",
+      "statement": "Groups 2 and 4 exclusion: LVEF on ultrasound ≤ 40%.",
+      "value": "≤40%",
+      "quote": "LVEF on ultrasound ≤ 40%",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f48",
+      "category": "exclusion",
+      "statement": "Group 3 exclusion: presence of heart failure (all types).",
+      "value": null,
+      "quote": "Presence of Heart failure (all types)",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f49",
+      "category": "population",
+      "statement": "Study population: patients coming to hospital for routine visit.",
+      "value": null,
+      "quote": "Patients coming at hospital for a routine visit",
+      "source_path": "protocolSection.eligibilityModule.studyPopulation"
+    },
+    {
+      "id": "f50",
+      "category": "population",
+      "statement": "Non-probability sampling.",
+      "value": null,
+      "quote": "NON_PROBABILITY_SAMPLE",
+      "source_path": "protocolSection.eligibilityModule.samplingMethod"
+    },
+    {
+      "id": "f51",
+      "category": "location",
+      "statement": "Site: Hopital Louis Pradel.",
+      "value": null,
+      "quote": "Hopital Louis Pradel",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+    },
+    {
+      "id": "f52",
+      "category": "location",
+      "statement": "Site city: Bron.",
+      "value": null,
+      "quote": "Bron",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+    },
+    {
+      "id": "f53",
+      "category": "location",
+      "statement": "Site country: France.",
+      "value": null,
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+    }
+  ],
+  "rejected_facts": [],
+  "readability": {
+    "original": {
+      "lang": "en",
+      "score": 17.31,
+      "raw_score": 17.31,
+      "level": "university_graduate",
+      "method": "flesch_reading_ease",
+      "approximate": true,
+      "words": 131
+    },
+    "simple": {
+      "lang": "fr",
+      "score": 50.61,
+      "raw_score": 50.61,
+      "level": "grade_10_12",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 493
+    },
+    "detailed": {
+      "lang": "fr",
+      "score": 32.76,
+      "raw_score": 32.76,
+      "level": "university",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 916
+    }
+  },
+  "verification": {
+    "simple": {
+      "fact_sentences_checked": 32,
+      "fact_sentences_validated": 32,
+      "fact_sentences_flagged": 0
+    },
+    "detailed": {
+      "fact_sentences_checked": 37,
+      "fact_sentences_validated": 37,
+      "fact_sentences_flagged": 0
+    },
+    "facts_extracted": 53,
+    "quotes_found_in_registry": 53
+  },
+  "sentence_lengths": {
+    "simple": {
+      "sentence_count": 34,
+      "mean_sentence_words": 14.5,
+      "max_sentence_words": 20,
+      "sentences_over_15_words": 17
+    },
+    "detailed": {
+      "sentence_count": 42,
+      "mean_sentence_words": 21.81,
+      "max_sentence_words": 61,
+      "sentences_over_15_words": 26
+    }
+  }
+}

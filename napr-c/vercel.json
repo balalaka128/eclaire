@@ -1,0 +1,20 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "",
+  "installCommand": "",
+  "outputDirectory": "dist",
+  "regions": [
+    "cdg1"
+  ],
+  "rewrites": [
+    {
+      "source": "/salle",
+      "destination": "/salle/index.html"
+    },
+    {
+      "source": "/vote",
+      "destination": "/vote/index.html"
+    }
+  ]
+}

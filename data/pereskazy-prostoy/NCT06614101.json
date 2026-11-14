@@ -1,0 +1,2009 @@
+{
+  "title": {
+    "text": "Mesurer le sucre dans le sang grâce au souffle ?",
+    "fact_ids": [
+      "f2"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Mesurer le sucre dans le sang grâce au souffle ?",
+    "original": [
+      {
+        "fact_id": "f2",
+        "quote": "Study Enabling the Collection of Clinical Data Necessary for the Second Phase of Development of the Glycemic Measurement Device by Analysis of Exhaled Air",
+        "source_path": "protocolSection.identificationModule.briefTitle"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Des mesures du souffle sont recueillies pour développer un appareil qui calcule le sucre sanguin.",
+    "fact_ids": [
+      "f2",
+      "f10"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Des mesures du souffle sont recueillies pour développer un appareil qui calcule le sucre sanguin.",
+    "original": [
+      {
+        "fact_id": "f2",
+        "quote": "Study Enabling the Collection of Clinical Data Necessary for the Second Phase of Development of the Glycemic Measurement Device by Analysis of Exhaled Air",
+        "source_path": "protocolSection.identificationModule.briefTitle"
+      },
+      {
+        "fact_id": "f10",
+        "quote": "The BOYDSense-DATA+ study consists of measuring the concentrations of volatile organic compounds at the same time as capillary blood glucose measurements carried out as part of routine care of patients with type 2 diabetes and non-diabetic individuals at risk of type 2 diabetes.",
+        "source_path": "protocolSection.descriptionModule.detailedDescription"
+      }
+    ]
+  },
+  "correction_attempted": false,
+  "corrected_sentences": 0,
+  "initially_flagged_sentences": 0,
+  "correction_error": null,
+  "status": "validated",
+  "sections": [
+    {
+      "heading": "Explique-moi ce projet",
+      "simple": [
+        {
+          "text": "Un appareil appelé Module In Box analyse l'air que les participants expirent, c'est-à-dire l'air qui sort quand on souffle.",
+          "fact_ids": [
+            "f2",
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un appareil appelé Module In Box analyse l'air que les participants expirent, c'est-à-dire l'air qui sort quand on souffle.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "Study Enabling the Collection of Clinical Data Necessary for the Second Phase of Development of the Glycemic Measurement Device by Analysis of Exhaled Air",
+              "source_path": "protocolSection.identificationModule.briefTitle"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "Measurements of volatile organic compounds in participants' breath, measured by the Module In Box device.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Il mesure dans le souffle des composés organiques volatils, des substances chimiques qui passent facilement dans l'air.",
+          "fact_ids": [
+            "f10",
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il mesure dans le souffle des composés organiques volatils, des substances chimiques qui passent facilement dans l'air.",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "The BOYDSense-DATA+ study consists of measuring the concentrations of volatile organic compounds at the same time as capillary blood glucose measurements carried out as part of routine care of patients with type 2 diabetes and non-diabetic individuals at risk of type 2 diabetes.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "Measurements of volatile organic compounds in participants' breath, measured by the Module In Box device.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "En même temps, l'équipe mesure le sucre dans une goutte de sang prise au bout du doigt, comme lors des soins habituels.",
+          "fact_ids": [
+            "f10",
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "En même temps, l'équipe mesure le sucre dans une goutte de sang prise au bout du doigt, comme lors des soins habituels.",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "The BOYDSense-DATA+ study consists of measuring the concentrations of volatile organic compounds at the same time as capillary blood glucose measurements carried out as part of routine care of patients with type 2 diabetes and non-diabetic individuals at risk of type 2 diabetes.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            },
+            {
+              "fact_id": "f11",
+              "quote": "The reference blood glucose levels will be capillary blood glucose values, measured with a properly calibrated blood glucose meter validated for hospital use.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "L'air expiré ne peut pas être imité en laboratoire, donc des mesures sur des personnes sont nécessaires.",
+          "fact_ids": [
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'air expiré ne peut pas être imité en laboratoire, donc des mesures sur des personnes sont nécessaires.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "The characteristics of the air exhaled by a human are impossible to simulate. Therefore, further development of the glucose calculation algorithm requires the production of additional clinical data, supporting the carrying out of the present study.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Le but est de recueillir ces données pour améliorer le calcul du sucre à partir du souffle.",
+          "fact_ids": [
+            "f2",
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le but est de recueillir ces données pour améliorer le calcul du sucre à partir du souffle.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "Study Enabling the Collection of Clinical Data Necessary for the Second Phase of Development of the Glycemic Measurement Device by Analysis of Exhaled Air",
+              "source_path": "protocolSection.identificationModule.briefTitle"
+            },
+            {
+              "fact_id": "f9",
+              "quote": "The characteristics of the air exhaled by a human are impossible to simulate. Therefore, further development of the glucose calculation algorithm requires the production of additional clinical data, supporting the carrying out of the present study.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude BOYDSENSE DATA recueille des données cliniques pour la deuxième phase de développement d'un appareil qui mesure le sucre dans le sang en analysant l'air expiré.",
+          "fact_ids": [
+            "f1",
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude BOYDSENSE DATA recueille des données cliniques pour la deuxième phase de développement d'un appareil qui mesure le sucre dans le sang en analysant l'air expiré.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "BOYDSENSE DATA",
+              "source_path": "protocolSection.identificationModule.acronym"
+            },
+            {
+              "fact_id": "f2",
+              "quote": "Study Enabling the Collection of Clinical Data Necessary for the Second Phase of Development of the Glycemic Measurement Device by Analysis of Exhaled Air",
+              "source_path": "protocolSection.identificationModule.briefTitle"
+            }
+          ]
+        },
+        {
+          "text": "Une étude pilote menée par l'entreprise ALPHA-MOS en 2017-19 a montré que l'analyse des composés organiques volatils contenus dans l'air expiré pouvait prédire de façon fiable le taux de sucre dans le sang.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une étude pilote menée par l'entreprise ALPHA-MOS en 2017-19 a montré que l'analyse des composés organiques volatils contenus dans l'air expiré pouvait prédire de façon fiable le taux de sucre dans le sang.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "A pilot study carried out by the company ALPHA-MOS in 2017-19 showed that the analysis of volatile organic compounds contained in exhaled air could reliably predict blood glucose levels.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Ensuite, l'étude BOYDSENSE-GM, menée en 2021-2023, a développé un premier calcul du taux de sucre à partir du souffle de 100 patients avec un diabète de type 2, puis a testé un premier prototype Module In Box chez 30 autres personnes avec un diabète de type 2.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ensuite, l'étude BOYDSENSE-GM, menée en 2021-2023, a développé un premier calcul du taux de sucre à partir du souffle de 100 patients avec un diabète de type 2, puis a testé un premier prototype Module In Box chez 30 autres personnes avec un diabète de type 2.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "The Toulouse University Hospital conducted the BOYDSENSE-GM study in 2021-2023, in partnership with BOYDSense, aiming to develop the first algorithm for calculating blood glucose levels based on the analysis of the breath of 100 patients living with type 2 diabetes and to carry out a first performance test of the Module In a Box prototype in 30 additional subjects with type 2 diabetes.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Les caractéristiques de l'air expiré par une personne ne peuvent pas être simulées, donc la suite du développement du calcul demande de nouvelles données cliniques.",
+          "fact_ids": [
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les caractéristiques de l'air expiré par une personne ne peuvent pas être simulées, donc la suite du développement du calcul demande de nouvelles données cliniques.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "The characteristics of the air exhaled by a human are impossible to simulate. Therefore, further development of the glucose calculation algorithm requires the production of additional clinical data, supporting the carrying out of the present study.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Dans cette étude, les composés organiques volatils du souffle sont mesurés en même temps que le sucre dans le sang au bout du doigt, mesuré dans le cadre des soins habituels.",
+          "fact_ids": [
+            "f10",
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Dans cette étude, les composés organiques volatils du souffle sont mesurés en même temps que le sucre dans le sang au bout du doigt, mesuré dans le cadre des soins habituels.",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "The BOYDSense-DATA+ study consists of measuring the concentrations of volatile organic compounds at the same time as capillary blood glucose measurements carried out as part of routine care of patients with type 2 diabetes and non-diabetic individuals at risk of type 2 diabetes.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "Measurements of volatile organic compounds in participants' breath, measured by the Module In Box device.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "La valeur de référence est le sucre mesuré au bout du doigt avec un lecteur de glycémie bien calibré et validé pour l'usage à l'hôpital.",
+          "fact_ids": [
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La valeur de référence est le sucre mesuré au bout du doigt avec un lecteur de glycémie bien calibré et validé pour l'usage à l'hôpital.",
+          "original": [
+            {
+              "fact_id": "f11",
+              "quote": "The reference blood glucose levels will be capillary blood glucose values, measured with a properly calibrated blood glucose meter validated for hospital use.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f2",
+          "quote": "Study Enabling the Collection of Clinical Data Necessary for the Second Phase of Development of the Glycemic Measurement Device by Analysis of Exhaled Air",
+          "source_path": "protocolSection.identificationModule.briefTitle"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "Measurements of volatile organic compounds in participants' breath, measured by the Module In Box device.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f10",
+          "quote": "The BOYDSense-DATA+ study consists of measuring the concentrations of volatile organic compounds at the same time as capillary blood glucose measurements carried out as part of routine care of patients with type 2 diabetes and non-diabetic individuals at risk of type 2 diabetes.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f11",
+          "quote": "The reference blood glucose levels will be capillary blood glucose values, measured with a properly calibrated blood glucose meter validated for hospital use.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f9",
+          "quote": "The characteristics of the air exhaled by a human are impossible to simulate. Therefore, further development of the glucose calculation algorithm requires the production of additional clinical data, supporting the carrying out of the present study.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f1",
+          "quote": "BOYDSENSE DATA",
+          "source_path": "protocolSection.identificationModule.acronym"
+        },
+        {
+          "fact_id": "f7",
+          "quote": "A pilot study carried out by the company ALPHA-MOS in 2017-19 showed that the analysis of volatile organic compounds contained in exhaled air could reliably predict blood glucose levels.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f8",
+          "quote": "The Toulouse University Hospital conducted the BOYDSENSE-GM study in 2021-2023, in partnership with BOYDSense, aiming to develop the first algorithm for calculating blood glucose levels based on the analysis of the breath of 100 patients living with type 2 diabetes and to carry out a first performance test of the Module In a Box prototype in 30 additional subjects with type 2 diabetes.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        }
+      ]
+    },
+    {
+      "heading": "Pour qui est-ce fait ?",
+      "simple": [
+        {
+          "text": "L'étude concerne des adultes de 18 ans ou plus, femmes et hommes.",
+          "fact_ids": [
+            "f23",
+            "f29"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude concerne des adultes de 18 ans ou plus, femmes et hommes.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "Aged 18 years or more.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f29",
+              "quote": "ALL",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            }
+          ]
+        },
+        {
+          "text": "Elle s'adresse aux personnes avec un diabète de type 2 accueillies dans 2 services du CHU de Toulouse.",
+          "fact_ids": [
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle s'adresse aux personnes avec un diabète de type 2 accueillies dans 2 services du CHU de Toulouse.",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "Patient living with type 2 diabete or non-diabetic individuals characterized by overweight/obesity (Body Mass Index \\>= 25Kg/m²) , admitted in the two departments of the Toulouse University Hospital (Diabetology, Metabolic Diseases and Nutrition as well as Endocrinology, Metabolic Diseases and Nutrition).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Des personnes sans diabète peuvent participer si elles sont en surpoids ou obèses, avec un IMC d'au moins 25 kg/m².",
+          "fact_ids": [
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Des personnes sans diabète peuvent participer si elles sont en surpoids ou obèses, avec un IMC d'au moins 25 kg/m².",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "Patient living with type 2 diabete or non-diabetic individuals characterized by overweight/obesity (Body Mass Index \\>= 25Kg/m²) , admitted in the two departments of the Toulouse University Hospital (Diabetology, Metabolic Diseases and Nutrition as well as Endocrinology, Metabolic Diseases and Nutrition).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "L'IMC est le rapport entre le poids et la taille, exprimé en kilos par mètre carré.",
+          "fact_ids": [
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'IMC est le rapport entre le poids et la taille, exprimé en kilos par mètre carré.",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "Patient living with type 2 diabete or non-diabetic individuals characterized by overweight/obesity (Body Mass Index \\>= 25Kg/m²) , admitted in the two departments of the Toulouse University Hospital (Diabetology, Metabolic Diseases and Nutrition as well as Endocrinology, Metabolic Diseases and Nutrition).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Il faut pouvoir signer un accord écrit de participation et être affilié à la sécurité sociale.",
+          "fact_ids": [
+            "f24",
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il faut pouvoir signer un accord écrit de participation et être affilié à la sécurité sociale.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "Ability to sign informed consent.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f25",
+              "quote": "Affiliation to a social security scheme.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ne peuvent pas participer les personnes avec : une infection respiratoire en cours, une grossesse, un allaitement, ou une mesure de protection juridique (tutelle, curatelle ou sauvegarde de justice).",
+          "fact_ids": [
+            "f26",
+            "f27",
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ne peuvent pas participer les personnes avec : une infection respiratoire en cours, une grossesse, un allaitement, ou une mesure de protection juridique (tutelle, curatelle ou sauvegarde de justice).",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "Ongoing respiratory infection.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f27",
+              "quote": "Pregnancy or breastfeeding.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f28",
+              "quote": "Patient under guardianship, curatorship or safeguard of justice.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude concerne des patients avec un diabète de type 2 ou des patients sans diabète, suivis dans des services de diabétologie.",
+          "fact_ids": [
+            "f12",
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude concerne des patients avec un diabète de type 2 ou des patients sans diabète, suivis dans des services de diabétologie.",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "Type 2 Diabetes",
+              "source_path": "protocolSection.conditionsModule.conditions[0]"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "Patient with type 2 diabetes or non-diabetic patient treated in the Diabetology departments",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+            }
+          ]
+        },
+        {
+          "text": "Les personnes sans diabète doivent être en surpoids ou obèses, avec un indice de masse corporelle (IMC, rapport entre le poids et la taille) d'au moins 25 kg/m², et sont considérées à risque de diabète de type 2.",
+          "fact_ids": [
+            "f10",
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les personnes sans diabète doivent être en surpoids ou obèses, avec un indice de masse corporelle (IMC, rapport entre le poids et la taille) d'au moins 25 kg/m², et sont considérées à risque de diabète de type 2.",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "The BOYDSense-DATA+ study consists of measuring the concentrations of volatile organic compounds at the same time as capillary blood glucose measurements carried out as part of routine care of patients with type 2 diabetes and non-diabetic individuals at risk of type 2 diabetes.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "Patient living with type 2 diabete or non-diabetic individuals characterized by overweight/obesity (Body Mass Index \\>= 25Kg/m²) , admitted in the two departments of the Toulouse University Hospital (Diabetology, Metabolic Diseases and Nutrition as well as Endocrinology, Metabolic Diseases and Nutrition).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les participants sont accueillis dans 2 services du CHU de Toulouse : Diabétologie, Maladies métaboliques et Nutrition, et Endocrinologie, Maladies métaboliques et Nutrition.",
+          "fact_ids": [
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participants sont accueillis dans 2 services du CHU de Toulouse : Diabétologie, Maladies métaboliques et Nutrition, et Endocrinologie, Maladies métaboliques et Nutrition.",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "Patient living with type 2 diabete or non-diabetic individuals characterized by overweight/obesity (Body Mass Index \\>= 25Kg/m²) , admitted in the two departments of the Toulouse University Hospital (Diabetology, Metabolic Diseases and Nutrition as well as Endocrinology, Metabolic Diseases and Nutrition).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les participants doivent avoir 18 ans ou plus, quel que soit leur sexe, pouvoir signer un consentement éclairé et être affiliés à la sécurité sociale.",
+          "fact_ids": [
+            "f23",
+            "f24",
+            "f25",
+            "f29"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participants doivent avoir 18 ans ou plus, quel que soit leur sexe, pouvoir signer un consentement éclairé et être affiliés à la sécurité sociale.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "Aged 18 years or more.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f24",
+              "quote": "Ability to sign informed consent.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f25",
+              "quote": "Affiliation to a social security scheme.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f29",
+              "quote": "ALL",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            }
+          ]
+        },
+        {
+          "text": "Une infection respiratoire en cours, une grossesse ou un allaitement empêchent de participer.",
+          "fact_ids": [
+            "f26",
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une infection respiratoire en cours, une grossesse ou un allaitement empêchent de participer.",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "Ongoing respiratory infection.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f27",
+              "quote": "Pregnancy or breastfeeding.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les personnes sous tutelle, sous curatelle ou sous sauvegarde de justice ne peuvent pas non plus participer.",
+          "fact_ids": [
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les personnes sous tutelle, sous curatelle ou sous sauvegarde de justice ne peuvent pas non plus participer.",
+          "original": [
+            {
+              "fact_id": "f28",
+              "quote": "Patient under guardianship, curatorship or safeguard of justice.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "D'autres critères existent, le centre les vérifiera.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres critères existent, le centre les vérifiera.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f23",
+          "quote": "Aged 18 years or more.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f29",
+          "quote": "ALL",
+          "source_path": "protocolSection.eligibilityModule.sex"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "Patient living with type 2 diabete or non-diabetic individuals characterized by overweight/obesity (Body Mass Index \\>= 25Kg/m²) , admitted in the two departments of the Toulouse University Hospital (Diabetology, Metabolic Diseases and Nutrition as well as Endocrinology, Metabolic Diseases and Nutrition).",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "Ability to sign informed consent.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f25",
+          "quote": "Affiliation to a social security scheme.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f26",
+          "quote": "Ongoing respiratory infection.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "Pregnancy or breastfeeding.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f28",
+          "quote": "Patient under guardianship, curatorship or safeguard of justice.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f12",
+          "quote": "Type 2 Diabetes",
+          "source_path": "protocolSection.conditionsModule.conditions[0]"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "Patient with type 2 diabetes or non-diabetic patient treated in the Diabetology departments",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+        },
+        {
+          "fact_id": "f10",
+          "quote": "The BOYDSense-DATA+ study consists of measuring the concentrations of volatile organic compounds at the same time as capillary blood glucose measurements carried out as part of routine care of patients with type 2 diabetes and non-diabetic individuals at risk of type 2 diabetes.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        }
+      ]
+    },
+    {
+      "heading": "À quoi ressemblera ma participation ?",
+      "simple": [
+        {
+          "text": "L'appareil Module In Box analyse le souffle des participants.",
+          "fact_ids": [
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'appareil Module In Box analyse le souffle des participants.",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "Measurements of volatile organic compounds in participants' breath, measured by the Module In Box device.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Cette analyse a lieu en même temps qu'une mesure du sucre au bout du doigt, faite pendant les soins habituels.",
+          "fact_ids": [
+            "f10"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Cette analyse a lieu en même temps qu'une mesure du sucre au bout du doigt, faite pendant les soins habituels.",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "The BOYDSense-DATA+ study consists of measuring the concentrations of volatile organic compounds at the same time as capillary blood glucose measurements carried out as part of routine care of patients with type 2 diabetes and non-diabetic individuals at risk of type 2 diabetes.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Pour le sucre au bout du doigt, l'équipe utilise un lecteur bien réglé et validé pour l'hôpital.",
+          "fact_ids": [
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pour le sucre au bout du doigt, l'équipe utilise un lecteur bien réglé et validé pour l'hôpital.",
+          "original": [
+            {
+              "fact_id": "f11",
+              "quote": "The reference blood glucose levels will be capillary blood glucose values, measured with a properly calibrated blood glucose meter validated for hospital use.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "L'appareil n'affiche pas de taux de sucre : il indique seulement si la mesure est valide ou non.",
+          "fact_ids": [
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'appareil n'affiche pas de taux de sucre : il indique seulement si la mesure est valide ou non.",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "No estimate of blood glucose by breath will be displayed: the Module In Boxes will be set to only display the indication valid measurement/invalid measurement.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Tous les participants suivent le même déroulement, dans un seul groupe.",
+          "fact_ids": [
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Tous les participants suivent le même déroulement, dans un seul groupe.",
+          "original": [
+            {
+              "fact_id": "f14",
+              "quote": "SINGLE_GROUP",
+              "source_path": "protocolSection.designModule.designInfo.interventionModel"
+            }
+          ]
+        },
+        {
+          "text": "Le recueil principal des mesures du souffle est prévu sur 19 mois.",
+          "fact_ids": [
+            "f20",
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le recueil principal des mesures du souffle est prévu sur 19 mois.",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "Measurements of volatile organic compounds in participants' breath, measured by the Module In Box device.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            },
+            {
+              "fact_id": "f21",
+              "quote": "19 months",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Il s'agit d'une étude interventionnelle avec un seul groupe : tous les participants suivent le même déroulement.",
+          "fact_ids": [
+            "f13",
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il s'agit d'une étude interventionnelle avec un seul groupe : tous les participants suivent le même déroulement.",
+          "original": [
+            {
+              "fact_id": "f13",
+              "quote": "INTERVENTIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            },
+            {
+              "fact_id": "f14",
+              "quote": "SINGLE_GROUP",
+              "source_path": "protocolSection.designModule.designInfo.interventionModel"
+            }
+          ]
+        },
+        {
+          "text": "Rien n'est caché : les participants et l'équipe savent quelles mesures sont réalisées.",
+          "fact_ids": [
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Rien n'est caché : les participants et l'équipe savent quelles mesures sont réalisées.",
+          "original": [
+            {
+              "fact_id": "f15",
+              "quote": "NONE",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+            }
+          ]
+        },
+        {
+          "text": "Le souffle des participants est analysé par l'appareil Module In Box, qui mesure les composés organiques volatils.",
+          "fact_ids": [
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le souffle des participants est analysé par l'appareil Module In Box, qui mesure les composés organiques volatils.",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "Measurements of volatile organic compounds in participants' breath, measured by the Module In Box device.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Ces mesures sont faites en même temps que les mesures du sucre au bout du doigt prévues dans les soins habituels.",
+          "fact_ids": [
+            "f10"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ces mesures sont faites en même temps que les mesures du sucre au bout du doigt prévues dans les soins habituels.",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "The BOYDSense-DATA+ study consists of measuring the concentrations of volatile organic compounds at the same time as capillary blood glucose measurements carried out as part of routine care of patients with type 2 diabetes and non-diabetic individuals at risk of type 2 diabetes.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Ces mesures au bout du doigt, faites avec un lecteur de glycémie calibré et validé pour l'hôpital, servent de référence.",
+          "fact_ids": [
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ces mesures au bout du doigt, faites avec un lecteur de glycémie calibré et validé pour l'hôpital, servent de référence.",
+          "original": [
+            {
+              "fact_id": "f11",
+              "quote": "The reference blood glucose levels will be capillary blood glucose values, measured with a properly calibrated blood glucose meter validated for hospital use.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Aucune estimation du sucre par le souffle n'est affichée : les appareils indiquent seulement « mesure valide » ou « mesure invalide ».",
+          "fact_ids": [
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucune estimation du sucre par le souffle n'est affichée : les appareils indiquent seulement « mesure valide » ou « mesure invalide ».",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "No estimate of blood glucose by breath will be displayed: the Module In Boxes will be set to only display the indication valid measurement/invalid measurement.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Le critère principal, les mesures du souffle par le Module In Box, est évalué sur une période de 19 mois.",
+          "fact_ids": [
+            "f20",
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le critère principal, les mesures du souffle par le Module In Box, est évalué sur une période de 19 mois.",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "Measurements of volatile organic compounds in participants' breath, measured by the Module In Box device.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            },
+            {
+              "fact_id": "f21",
+              "quote": "19 months",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f20",
+          "quote": "Measurements of volatile organic compounds in participants' breath, measured by the Module In Box device.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f10",
+          "quote": "The BOYDSense-DATA+ study consists of measuring the concentrations of volatile organic compounds at the same time as capillary blood glucose measurements carried out as part of routine care of patients with type 2 diabetes and non-diabetic individuals at risk of type 2 diabetes.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f11",
+          "quote": "The reference blood glucose levels will be capillary blood glucose values, measured with a properly calibrated blood glucose meter validated for hospital use.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "No estimate of blood glucose by breath will be displayed: the Module In Boxes will be set to only display the indication valid measurement/invalid measurement.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f14",
+          "quote": "SINGLE_GROUP",
+          "source_path": "protocolSection.designModule.designInfo.interventionModel"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "19 months",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "INTERVENTIONAL",
+          "source_path": "protocolSection.designModule.studyType"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "NONE",
+          "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+        }
+      ]
+    },
+    {
+      "heading": "Pourquoi participer ?",
+      "simple": [
+        {
+          "text": "Participer aiderait à recueillir des données réelles sur l'air expiré.",
+          "fact_ids": [
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Participer aiderait à recueillir des données réelles sur l'air expiré.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "The characteristics of the air exhaled by a human are impossible to simulate. Therefore, further development of the glucose calculation algorithm requires the production of additional clinical data, supporting the carrying out of the present study.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Ces données doivent servir à améliorer le calcul du sucre à partir du souffle.",
+          "fact_ids": [
+            "f2",
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ces données doivent servir à améliorer le calcul du sucre à partir du souffle.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "Study Enabling the Collection of Clinical Data Necessary for the Second Phase of Development of the Glycemic Measurement Device by Analysis of Exhaled Air",
+              "source_path": "protocolSection.identificationModule.briefTitle"
+            },
+            {
+              "fact_id": "f9",
+              "quote": "The characteristics of the air exhaled by a human are impossible to simulate. Therefore, further development of the glucose calculation algorithm requires the production of additional clinical data, supporting the carrying out of the present study.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Une première étude, de 2021 à 2023, a créé un premier calcul avec 100 personnes ayant un diabète de type 2.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une première étude, de 2021 à 2023, a créé un premier calcul avec 100 personnes ayant un diabète de type 2.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "The Toulouse University Hospital conducted the BOYDSENSE-GM study in 2021-2023, in partnership with BOYDSense, aiming to develop the first algorithm for calculating blood glucose levels based on the analysis of the breath of 100 patients living with type 2 diabetes and to carry out a first performance test of the Module In a Box prototype in 30 additional subjects with type 2 diabetes.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Pendant la présente étude, l'appareil ne donne pas de taux de sucre aux participants.",
+          "fact_ids": [
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pendant la présente étude, l'appareil ne donne pas de taux de sucre aux participants.",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "No estimate of blood glucose by breath will be displayed: the Module In Boxes will be set to only display the indication valid measurement/invalid measurement.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude vise à produire les données cliniques nécessaires à la deuxième phase de développement de l'appareil qui analyse l'air expiré.",
+          "fact_ids": [
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude vise à produire les données cliniques nécessaires à la deuxième phase de développement de l'appareil qui analyse l'air expiré.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "Study Enabling the Collection of Clinical Data Necessary for the Second Phase of Development of the Glycemic Measurement Device by Analysis of Exhaled Air",
+              "source_path": "protocolSection.identificationModule.briefTitle"
+            }
+          ]
+        },
+        {
+          "text": "L'air expiré par une personne ne peut pas être simulé, ce qui rend ces nouvelles données indispensables pour poursuivre le développement du calcul.",
+          "fact_ids": [
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'air expiré par une personne ne peut pas être simulé, ce qui rend ces nouvelles données indispensables pour poursuivre le développement du calcul.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "The characteristics of the air exhaled by a human are impossible to simulate. Therefore, further development of the glucose calculation algorithm requires the production of additional clinical data, supporting the carrying out of the present study.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Les travaux précédents comprennent une étude pilote d'ALPHA-MOS en 2017-19 et l'étude BOYDSENSE-GM en 2021-2023 auprès de 100 patients, puis de 30 autres personnes avec un diabète de type 2.",
+          "fact_ids": [
+            "f7",
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les travaux précédents comprennent une étude pilote d'ALPHA-MOS en 2017-19 et l'étude BOYDSENSE-GM en 2021-2023 auprès de 100 patients, puis de 30 autres personnes avec un diabète de type 2.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "A pilot study carried out by the company ALPHA-MOS in 2017-19 showed that the analysis of volatile organic compounds contained in exhaled air could reliably predict blood glucose levels.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f8",
+              "quote": "The Toulouse University Hospital conducted the BOYDSENSE-GM study in 2021-2023, in partnership with BOYDSense, aiming to develop the first algorithm for calculating blood glucose levels based on the analysis of the breath of 100 patients living with type 2 diabetes and to carry out a first performance test of the Module In a Box prototype in 30 additional subjects with type 2 diabetes.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Dans la présente étude, aucune estimation du sucre par le souffle n'est affichée, donc l'appareil ne sert pas au suivi personnel des participants.",
+          "fact_ids": [
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Dans la présente étude, aucune estimation du sucre par le souffle n'est affichée, donc l'appareil ne sert pas au suivi personnel des participants.",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "No estimate of blood glucose by breath will be displayed: the Module In Boxes will be set to only display the indication valid measurement/invalid measurement.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f9",
+          "quote": "The characteristics of the air exhaled by a human are impossible to simulate. Therefore, further development of the glucose calculation algorithm requires the production of additional clinical data, supporting the carrying out of the present study.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f2",
+          "quote": "Study Enabling the Collection of Clinical Data Necessary for the Second Phase of Development of the Glycemic Measurement Device by Analysis of Exhaled Air",
+          "source_path": "protocolSection.identificationModule.briefTitle"
+        },
+        {
+          "fact_id": "f8",
+          "quote": "The Toulouse University Hospital conducted the BOYDSENSE-GM study in 2021-2023, in partnership with BOYDSense, aiming to develop the first algorithm for calculating blood glucose levels based on the analysis of the breath of 100 patients living with type 2 diabetes and to carry out a first performance test of the Module In a Box prototype in 30 additional subjects with type 2 diabetes.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "No estimate of blood glucose by breath will be displayed: the Module In Boxes will be set to only display the indication valid measurement/invalid measurement.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f7",
+          "quote": "A pilot study carried out by the company ALPHA-MOS in 2017-19 showed that the analysis of volatile organic compounds contained in exhaled air could reliably predict blood glucose levels.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        }
+      ]
+    },
+    {
+      "heading": "Que demander à votre médecin ?",
+      "simple": [
+        {
+          "text": "Ma situation, diabète de type 2 ou surpoids avec un IMC d'au moins 25 kg/m², correspond-elle aux personnes recherchées ?",
+          "fact_ids": [
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ma situation, diabète de type 2 ou surpoids avec un IMC d'au moins 25 kg/m², correspond-elle aux personnes recherchées ?",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "Patient living with type 2 diabete or non-diabetic individuals characterized by overweight/obesity (Body Mass Index \\>= 25Kg/m²) , admitted in the two departments of the Toulouse University Hospital (Diabetology, Metabolic Diseases and Nutrition as well as Endocrinology, Metabolic Diseases and Nutrition).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Que faire si j'ai une infection respiratoire au moment des mesures du souffle ?",
+          "fact_ids": [
+            "f26"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Que faire si j'ai une infection respiratoire au moment des mesures du souffle ?",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "Ongoing respiratory infection.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Combien de fois faut-il souffler dans l'appareil Module In Box, et à quels moments ?",
+          "fact_ids": [
+            "f10",
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Combien de fois faut-il souffler dans l'appareil Module In Box, et à quels moments ?",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "The BOYDSense-DATA+ study consists of measuring the concentrations of volatile organic compounds at the same time as capillary blood glucose measurements carried out as part of routine care of patients with type 2 diabetes and non-diabetic individuals at risk of type 2 diabetes.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "Measurements of volatile organic compounds in participants' breath, measured by the Module In Box device.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Ma situation, diabète de type 2 ou surpoids avec un IMC d'au moins 25 kg/m², correspond-elle aux personnes que l'étude recherche ?",
+          "fact_ids": [
+            "f12",
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ma situation, diabète de type 2 ou surpoids avec un IMC d'au moins 25 kg/m², correspond-elle aux personnes que l'étude recherche ?",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "Type 2 Diabetes",
+              "source_path": "protocolSection.conditionsModule.conditions[0]"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "Patient living with type 2 diabete or non-diabetic individuals characterized by overweight/obesity (Body Mass Index \\>= 25Kg/m²) , admitted in the two departments of the Toulouse University Hospital (Diabetology, Metabolic Diseases and Nutrition as well as Endocrinology, Metabolic Diseases and Nutrition).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Que se passe-t-il si j'ai une infection respiratoire, ou si je suis enceinte ou allaite, pendant la période de l'étude ?",
+          "fact_ids": [
+            "f26",
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Que se passe-t-il si j'ai une infection respiratoire, ou si je suis enceinte ou allaite, pendant la période de l'étude ?",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "Ongoing respiratory infection.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f27",
+              "quote": "Pregnancy or breastfeeding.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les mesures du souffle se font-elles pendant mon séjour dans le service, au moment des contrôles de sucre au bout du doigt habituels ?",
+          "fact_ids": [
+            "f10",
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les mesures du souffle se font-elles pendant mon séjour dans le service, au moment des contrôles de sucre au bout du doigt habituels ?",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "The BOYDSense-DATA+ study consists of measuring the concentrations of volatile organic compounds at the same time as capillary blood glucose measurements carried out as part of routine care of patients with type 2 diabetes and non-diabetic individuals at risk of type 2 diabetes.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "Measurements of volatile organic compounds in participants' breath, measured by the Module In Box device.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Puisque l'appareil affiche seulement « mesure valide » ou « mesure invalide », qui consulte les résultats des mesures du souffle ?",
+          "fact_ids": [
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Puisque l'appareil affiche seulement « mesure valide » ou « mesure invalide », qui consulte les résultats des mesures du souffle ?",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "No estimate of blood glucose by breath will be displayed: the Module In Boxes will be set to only display the indication valid measurement/invalid measurement.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Qui contacter en cas de problème pendant l'étude ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Qui contacter en cas de problème pendant l'étude ?",
+          "original": []
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        },
+        {
+          "text": "Discutez de toute décision avec votre médecin.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Discutez de toute décision avec votre médecin.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f22",
+          "quote": "Patient living with type 2 diabete or non-diabetic individuals characterized by overweight/obesity (Body Mass Index \\>= 25Kg/m²) , admitted in the two departments of the Toulouse University Hospital (Diabetology, Metabolic Diseases and Nutrition as well as Endocrinology, Metabolic Diseases and Nutrition).",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f26",
+          "quote": "Ongoing respiratory infection.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f10",
+          "quote": "The BOYDSense-DATA+ study consists of measuring the concentrations of volatile organic compounds at the same time as capillary blood glucose measurements carried out as part of routine care of patients with type 2 diabetes and non-diabetic individuals at risk of type 2 diabetes.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "Measurements of volatile organic compounds in participants' breath, measured by the Module In Box device.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f12",
+          "quote": "Type 2 Diabetes",
+          "source_path": "protocolSection.conditionsModule.conditions[0]"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "Pregnancy or breastfeeding.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "No estimate of blood glucose by breath will be displayed: the Module In Boxes will be set to only display the indication valid measurement/invalid measurement.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        }
+      ]
+    },
+    {
+      "heading": "Où ?",
+      "simple": [
+        {
+          "text": "À Toulouse, un hôpital recrute actuellement des participants.",
+          "fact_ids": [
+            "f3",
+            "f32",
+            "f33"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "À Toulouse, un hôpital recrute actuellement des participants.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            },
+            {
+              "fact_id": "f32",
+              "quote": "Rangueil Hospital",
+              "source_path": "protocolSection.contactsLocationsModule.locations[1].facility"
+            },
+            {
+              "fact_id": "f33",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.contactsLocationsModule.locations[1].status"
+            }
+          ]
+        },
+        {
+          "text": "Un autre hôpital, situé à Salies-du-Salat, ne recrute pas encore.",
+          "fact_ids": [
+            "f30",
+            "f31"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un autre hôpital, situé à Salies-du-Salat, ne recrute pas encore.",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "Fontaine Salée Hospital",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "NOT_YET_RECRUITING",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
+            }
+          ]
+        },
+        {
+          "text": "L'étude a commencé le 11 octobre 2024.",
+          "fact_ids": [
+            "f4"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude a commencé le 11 octobre 2024.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "2024-10-11",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "Sa fin est prévue pour le 31 mai 2027.",
+          "fact_ids": [
+            "f5",
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sa fin est prévue pour le 31 mai 2027.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "2027-05-31",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f6",
+              "quote": "2027-05-31",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude recrute actuellement des participants.",
+          "fact_ids": [
+            "f3"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude recrute actuellement des participants.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            }
+          ]
+        },
+        {
+          "text": "L'hôpital Rangueil, à Toulouse, accueille des participants.",
+          "fact_ids": [
+            "f32",
+            "f33"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'hôpital Rangueil, à Toulouse, accueille des participants.",
+          "original": [
+            {
+              "fact_id": "f32",
+              "quote": "Rangueil Hospital",
+              "source_path": "protocolSection.contactsLocationsModule.locations[1].facility"
+            },
+            {
+              "fact_id": "f33",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.contactsLocationsModule.locations[1].status"
+            }
+          ]
+        },
+        {
+          "text": "L'hôpital de la Fontaine Salée, à Salies-du-Salat, ne recrute pas encore.",
+          "fact_ids": [
+            "f30",
+            "f31"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'hôpital de la Fontaine Salée, à Salies-du-Salat, ne recrute pas encore.",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "Fontaine Salée Hospital",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "NOT_YET_RECRUITING",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
+            }
+          ]
+        },
+        {
+          "text": "L'étude a commencé le 11 octobre 2024, et la fin du recueil principal comme celle de l'étude sont prévues pour le 31 mai 2027.",
+          "fact_ids": [
+            "f4",
+            "f5",
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude a commencé le 11 octobre 2024, et la fin du recueil principal comme celle de l'étude sont prévues pour le 31 mai 2027.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "2024-10-11",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            },
+            {
+              "fact_id": "f5",
+              "quote": "2027-05-31",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f6",
+              "quote": "2027-05-31",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f3",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.statusModule.overallStatus"
+        },
+        {
+          "fact_id": "f32",
+          "quote": "Rangueil Hospital",
+          "source_path": "protocolSection.contactsLocationsModule.locations[1].facility"
+        },
+        {
+          "fact_id": "f33",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.contactsLocationsModule.locations[1].status"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "Fontaine Salée Hospital",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+        },
+        {
+          "fact_id": "f31",
+          "quote": "NOT_YET_RECRUITING",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
+        },
+        {
+          "fact_id": "f4",
+          "quote": "2024-10-11",
+          "source_path": "protocolSection.statusModule.startDateStruct.date"
+        },
+        {
+          "fact_id": "f5",
+          "quote": "2027-05-31",
+          "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+        },
+        {
+          "fact_id": "f6",
+          "quote": "2027-05-31",
+          "source_path": "protocolSection.statusModule.completionDateStruct.date"
+        }
+      ]
+    }
+  ],
+  "flagged_sentences": 0,
+  "scope": "Contrôle automatique des citations, références, nombres et conseils génériques. Il ne prouve pas l'exactitude du sens médical ni l'exhaustivité du résumé.",
+  "registry_id": "NCT06614101",
+  "registry_url": "https://clinicaltrials.gov/study/NCT06614101",
+  "official_title": "Study Enabling the Collection of Clinical Data Necessary for the Second Phase of Development of the Glycemic Measurement Device by Analysis of Exhaled Air",
+  "content_hash": "sha256:4efa078af5bba39fcfc8d09757c30c40914ee9ae431c1ec01569ac1ef44f0d0f",
+  "version": "explanation-v3",
+  "label": "Résumé généré par IA — voir l'original",
+  "safety_notice": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude. Discutez de toute décision avec votre médecin.",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "identification",
+      "statement": "Study acronym is BOYDSENSE DATA.",
+      "value": null,
+      "quote": "BOYDSENSE DATA",
+      "source_path": "protocolSection.identificationModule.acronym"
+    },
+    {
+      "id": "f2",
+      "category": "purpose",
+      "statement": "Study collects clinical data for second phase of development of a glycemic measurement device analysing exhaled air.",
+      "value": null,
+      "quote": "Study Enabling the Collection of Clinical Data Necessary for the Second Phase of Development of the Glycemic Measurement Device by Analysis of Exhaled Air",
+      "source_path": "protocolSection.identificationModule.briefTitle"
+    },
+    {
+      "id": "f3",
+      "category": "recruitment_status",
+      "statement": "Overall status is recruiting.",
+      "value": "RECRUITING",
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.statusModule.overallStatus"
+    },
+    {
+      "id": "f4",
+      "category": "dates",
+      "statement": "Actual start date 2024-10-11.",
+      "value": "2024-10-11",
+      "quote": "2024-10-11",
+      "source_path": "protocolSection.statusModule.startDateStruct.date"
+    },
+    {
+      "id": "f5",
+      "category": "dates",
+      "statement": "Estimated primary completion date 2027-05-31.",
+      "value": "2027-05-31",
+      "quote": "2027-05-31",
+      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+    },
+    {
+      "id": "f6",
+      "category": "dates",
+      "statement": "Estimated study completion date 2027-05-31.",
+      "value": "2027-05-31",
+      "quote": "2027-05-31",
+      "source_path": "protocolSection.statusModule.completionDateStruct.date"
+    },
+    {
+      "id": "f7",
+      "category": "background",
+      "statement": "A 2017-19 ALPHA-MOS pilot study showed exhaled VOC analysis could reliably predict blood glucose.",
+      "value": null,
+      "quote": "A pilot study carried out by the company ALPHA-MOS in 2017-19 showed that the analysis of volatile organic compounds contained in exhaled air could reliably predict blood glucose levels.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f8",
+      "category": "background",
+      "statement": "Prior BOYDSENSE-GM study (2021-2023) developed first algorithm in 100 type 2 diabetes patients and tested prototype in 30 additional subjects.",
+      "value": null,
+      "quote": "The Toulouse University Hospital conducted the BOYDSENSE-GM study in 2021-2023, in partnership with BOYDSense, aiming to develop the first algorithm for calculating blood glucose levels based on the analysis of the breath of 100 patients living with type 2 diabetes and to carry out a first performance test of the Module In a Box prototype in 30 additional subjects with type 2 diabetes.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f9",
+      "category": "purpose",
+      "statement": "Exhaled air cannot be simulated, so further algorithm development requires additional clinical data.",
+      "value": null,
+      "quote": "The characteristics of the air exhaled by a human are impossible to simulate. Therefore, further development of the glucose calculation algorithm requires the production of additional clinical data, supporting the carrying out of the present study.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f10",
+      "category": "design",
+      "statement": "VOC concentrations measured simultaneously with routine-care capillary blood glucose in type 2 diabetes patients and non-diabetic at-risk individuals.",
+      "value": null,
+      "quote": "The BOYDSense-DATA+ study consists of measuring the concentrations of volatile organic compounds at the same time as capillary blood glucose measurements carried out as part of routine care of patients with type 2 diabetes and non-diabetic individuals at risk of type 2 diabetes.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f11",
+      "category": "comparator",
+      "statement": "Reference is capillary blood glucose measured with a calibrated hospital-validated glucose meter.",
+      "value": null,
+      "quote": "The reference blood glucose levels will be capillary blood glucose values, measured with a properly calibrated blood glucose meter validated for hospital use.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f12",
+      "category": "condition",
+      "statement": "Condition studied: type 2 diabetes.",
+      "value": null,
+      "quote": "Type 2 Diabetes",
+      "source_path": "protocolSection.conditionsModule.conditions[0]"
+    },
+    {
+      "id": "f13",
+      "category": "design",
+      "statement": "Interventional study.",
+      "value": null,
+      "quote": "INTERVENTIONAL",
+      "source_path": "protocolSection.designModule.studyType"
+    },
+    {
+      "id": "f14",
+      "category": "design",
+      "statement": "Single-group intervention model.",
+      "value": null,
+      "quote": "SINGLE_GROUP",
+      "source_path": "protocolSection.designModule.designInfo.interventionModel"
+    },
+    {
+      "id": "f15",
+      "category": "design",
+      "statement": "No masking.",
+      "value": null,
+      "quote": "NONE",
+      "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+    },
+    {
+      "id": "f16",
+      "category": "design",
+      "statement": "Primary purpose: other.",
+      "value": null,
+      "quote": "OTHER",
+      "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+    },
+    {
+      "id": "f17",
+      "category": "arm",
+      "statement": "Single experimental arm: type 2 diabetes or non-diabetic patients treated in Diabetology departments.",
+      "value": null,
+      "quote": "Patient with type 2 diabetes or non-diabetic patient treated in the Diabetology departments",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+    },
+    {
+      "id": "f19",
+      "category": "intervention",
+      "statement": "No breath glucose estimate displayed; devices show only valid/invalid measurement.",
+      "value": null,
+      "quote": "No estimate of blood glucose by breath will be displayed: the Module In Boxes will be set to only display the indication valid measurement/invalid measurement.",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+    },
+    {
+      "id": "f20",
+      "category": "outcome",
+      "statement": "Primary outcome: VOC measurements in breath by Module In Box device.",
+      "value": null,
+      "quote": "Measurements of volatile organic compounds in participants' breath, measured by the Module In Box device.",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+    },
+    {
+      "id": "f21",
+      "category": "outcome",
+      "statement": "Primary outcome time frame 19 months.",
+      "value": "19 months",
+      "quote": "19 months",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+    },
+    {
+      "id": "f22",
+      "category": "inclusion",
+      "statement": "Inclusion: type 2 diabetes or non-diabetic overweight/obese (BMI >= 25 kg/m²) individuals admitted to two Toulouse University Hospital departments.",
+      "value": ">= 25 kg/m²",
+      "quote": "Patient living with type 2 diabete or non-diabetic individuals characterized by overweight/obesity (Body Mass Index \\>= 25Kg/m²) , admitted in the two departments of the Toulouse University Hospital (Diabetology, Metabolic Diseases and Nutrition as well as Endocrinology, Metabolic Diseases and Nutrition).",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f23",
+      "category": "inclusion",
+      "statement": "Inclusion: aged 18 years or more.",
+      "value": ">= 18 years",
+      "quote": "Aged 18 years or more.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f24",
+      "category": "inclusion",
+      "statement": "Inclusion: able to sign informed consent.",
+      "value": null,
+      "quote": "Ability to sign informed consent.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f25",
+      "category": "inclusion",
+      "statement": "Inclusion: affiliation to social security.",
+      "value": null,
+      "quote": "Affiliation to a social security scheme.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f26",
+      "category": "exclusion",
+      "statement": "Exclusion: ongoing respiratory infection.",
+      "value": null,
+      "quote": "Ongoing respiratory infection.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f27",
+      "category": "exclusion",
+      "statement": "Exclusion: pregnancy or breastfeeding.",
+      "value": null,
+      "quote": "Pregnancy or breastfeeding.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f28",
+      "category": "exclusion",
+      "statement": "Exclusion: patient under guardianship, curatorship or safeguard of justice.",
+      "value": null,
+      "quote": "Patient under guardianship, curatorship or safeguard of justice.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f29",
+      "category": "population",
+      "statement": "All sexes eligible.",
+      "value": null,
+      "quote": "ALL",
+      "source_path": "protocolSection.eligibilityModule.sex"
+    },
+    {
+      "id": "f30",
+      "category": "location",
+      "statement": "Site Fontaine Salée Hospital (Salies-du-Salat) not yet recruiting.",
+      "value": null,
+      "quote": "Fontaine Salée Hospital",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+    },
+    {
+      "id": "f31",
+      "category": "location",
+      "statement": "Fontaine Salée Hospital site status: not yet recruiting.",
+      "value": null,
+      "quote": "NOT_YET_RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
+    },
+    {
+      "id": "f32",
+      "category": "location",
+      "statement": "Site Rangueil Hospital, Toulouse.",
+      "value": null,
+      "quote": "Rangueil Hospital",
+      "source_path": "protocolSection.contactsLocationsModule.locations[1].facility"
+    },
+    {
+      "id": "f33",
+      "category": "location",
+      "statement": "Rangueil Hospital site status: recruiting.",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[1].status"
+    }
+  ],
+  "rejected_facts": [
+    {
+      "fact": {
+        "id": "f18",
+        "category": "intervention",
+        "statement": "Patient breathes into two different Module In a Box devices, one measurement per device.",
+        "value": 2,
+        "quote": "The patient takes two breaths into two different Module In a Box devices (one measurement per device) which will give two measurements of the volatile organic compounds in the exhaled air.",
+        "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+      },
+      "reasons": [
+        "normalized_value_not_in_quote"
+      ]
+    }
+  ],
+  "readability": {
+    "original": {
+      "lang": "en",
+      "score": 13.03,
+      "raw_score": 13.03,
+      "level": "university_graduate",
+      "method": "flesch_reading_ease",
+      "approximate": true,
+      "words": 188
+    },
+    "simple": {
+      "lang": "fr",
+      "score": 58.37,
+      "raw_score": 58.37,
+      "level": "grade_10_12",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 462
+    },
+    "detailed": {
+      "lang": "fr",
+      "score": 45.44,
+      "raw_score": 45.44,
+      "level": "university",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 724
+    }
+  },
+  "verification": {
+    "simple": {
+      "fact_sentences_checked": 30,
+      "fact_sentences_validated": 30,
+      "fact_sentences_flagged": 0
+    },
+    "detailed": {
+      "fact_sentences_checked": 33,
+      "fact_sentences_validated": 33,
+      "fact_sentences_flagged": 0
+    },
+    "facts_extracted": 33,
+    "quotes_found_in_registry": 33
+  },
+  "sentence_lengths": {
+    "simple": {
+      "sentence_count": 32,
+      "mean_sentence_words": 14.44,
+      "max_sentence_words": 28,
+      "sentences_over_15_words": 15
+    },
+    "detailed": {
+      "sentence_count": 38,
+      "mean_sentence_words": 19.05,
+      "max_sentence_words": 43,
+      "sentences_over_15_words": 26
+    }
+  }
+}

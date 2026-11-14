@@ -1,0 +1,2282 @@
+{
+  "title": {
+    "text": "Diabète de type 1 chez l'enfant : un test sur papier buvard ?",
+    "fact_ids": [
+      "f2",
+      "f23",
+      "f16"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Diabète de type 1 chez l'enfant : un test sur papier buvard ?",
+    "original": [
+      {
+        "fact_id": "f2",
+        "quote": "Contribution of a Combined T1D Autoantibody Test and Immunoreactive Trypsin Assay on Blotting Paper in the Detection of Type 1 Diabetes (Stage 3) in the Pediatric Population With a View to Its Subsequent Use in Early Detection (Stages 1 and 2)",
+        "source_path": "protocolSection.identificationModule.officialTitle"
+      },
+      {
+        "fact_id": "f23",
+        "quote": "Diagnostic Test: combined assay on capillary blotting paper",
+        "source_path": "protocolSection.armsInterventionsModule.armGroups[0].interventionNames[0]"
+      },
+      {
+        "fact_id": "f16",
+        "quote": "Type 1 Diabetes",
+        "source_path": "protocolSection.conditionsModule.conditions[0]"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Un test sur papier buvard est comparé à une prise de sang classique chez l'enfant.",
+    "fact_ids": [
+      "f2",
+      "f7",
+      "f22"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Un test sur papier buvard est comparé à une prise de sang classique chez l'enfant.",
+    "original": [
+      {
+        "fact_id": "f2",
+        "quote": "Contribution of a Combined T1D Autoantibody Test and Immunoreactive Trypsin Assay on Blotting Paper in the Detection of Type 1 Diabetes (Stage 3) in the Pediatric Population With a View to Its Subsequent Use in Early Detection (Stages 1 and 2)",
+        "source_path": "protocolSection.identificationModule.officialTitle"
+      },
+      {
+        "fact_id": "f7",
+        "quote": "this is the aim of this study, where we will assess the concordance of 3 autoantibodies rates (anti-GAD65, anti-IA2 and anti-ZnT8) between a combined assay on capillary blotting paper and the individual measurement of these 3 autoantibodies in venous blood at the time of discovery of type 1 diabetes (stage 3).",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      },
+      {
+        "fact_id": "f22",
+        "quote": "Pediatric patients (1-18 years) with suspicion of type 1 diabetes at stage 3",
+        "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+      }
+    ]
+  },
+  "correction_attempted": true,
+  "corrected_sentences": 5,
+  "initially_flagged_sentences": 5,
+  "correction_error": null,
+  "status": "validated",
+  "sections": [
+    {
+      "heading": "Explique-moi ce projet",
+      "simple": [
+        {
+          "text": "Cette étude concerne des enfants chez qui l'on découvre un diabète de type 1 au stade 3.",
+          "fact_ids": [
+            "f2",
+            "f7",
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Cette étude concerne des enfants chez qui l'on découvre un diabète de type 1 au stade 3.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "Contribution of a Combined T1D Autoantibody Test and Immunoreactive Trypsin Assay on Blotting Paper in the Detection of Type 1 Diabetes (Stage 3) in the Pediatric Population With a View to Its Subsequent Use in Early Detection (Stages 1 and 2)",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            },
+            {
+              "fact_id": "f7",
+              "quote": "this is the aim of this study, where we will assess the concordance of 3 autoantibodies rates (anti-GAD65, anti-IA2 and anti-ZnT8) between a combined assay on capillary blotting paper and the individual measurement of these 3 autoantibodies in venous blood at the time of discovery of type 1 diabetes (stage 3).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "Pediatric patients (1-18 years) with suspicion of type 1 diabetes at stage 3",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            }
+          ]
+        },
+        {
+          "text": "On teste un examen fait avec des gouttes de sang déposées sur un papier buvard.",
+          "fact_ids": [
+            "f23",
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "On teste un examen fait avec des gouttes de sang déposées sur un papier buvard.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "Diagnostic Test: combined assay on capillary blotting paper",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].interventionNames[0]"
+            },
+            {
+              "fact_id": "f7",
+              "quote": "this is the aim of this study, where we will assess the concordance of 3 autoantibodies rates (anti-GAD65, anti-IA2 and anti-ZnT8) between a combined assay on capillary blotting paper and the individual measurement of these 3 autoantibodies in venous blood at the time of discovery of type 1 diabetes (stage 3).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Cet examen recherche en une fois 3 auto-anticorps, des défenses du corps qui attaquent ses propres cellules.",
+          "fact_ids": [
+            "f7",
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Cet examen recherche en une fois 3 auto-anticorps, des défenses du corps qui attaquent ses propres cellules.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "this is the aim of this study, where we will assess the concordance of 3 autoantibodies rates (anti-GAD65, anti-IA2 and anti-ZnT8) between a combined assay on capillary blotting paper and the individual measurement of these 3 autoantibodies in venous blood at the time of discovery of type 1 diabetes (stage 3).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f21",
+              "quote": "Anti-GAD, anti-IA2 and anti-ZNT8 antibodies",
+              "source_path": "protocolSection.designModule.bioSpec.description"
+            }
+          ]
+        },
+        {
+          "text": "Les résultats sont comparés à une prise de sang dans une veine, qui mesure chaque auto-anticorps séparément.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les résultats sont comparés à une prise de sang dans une veine, qui mesure chaque auto-anticorps séparément.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "this is the aim of this study, where we will assess the concordance of 3 autoantibodies rates (anti-GAD65, anti-IA2 and anti-ZnT8) between a combined assay on capillary blotting paper and the individual measurement of these 3 autoantibodies in venous blood at the time of discovery of type 1 diabetes (stage 3).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Le but est de savoir si les deux méthodes donnent les mêmes résultats, pour un futur dépistage plus précoce.",
+          "fact_ids": [
+            "f7",
+            "f24",
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le but est de savoir si les deux méthodes donnent les mêmes résultats, pour un futur dépistage plus précoce.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "this is the aim of this study, where we will assess the concordance of 3 autoantibodies rates (anti-GAD65, anti-IA2 and anti-ZnT8) between a combined assay on capillary blotting paper and the individual measurement of these 3 autoantibodies in venous blood at the time of discovery of type 1 diabetes (stage 3).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f24",
+              "quote": "Concordance rate between the autoantibodies combined assay and the individual assays",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f2",
+              "quote": "Contribution of a Combined T1D Autoantibody Test and Immunoreactive Trypsin Assay on Blotting Paper in the Detection of Type 1 Diabetes (Stage 3) in the Pediatric Population With a View to Its Subsequent Use in Early Detection (Stages 1 and 2)",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "PREDIDIA est une étude observationnelle : elle observe les enfants sans leur donner de nouveau traitement.",
+          "fact_ids": [
+            "f1",
+            "f17",
+            "f18",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "PREDIDIA est une étude observationnelle : elle observe les enfants sans leur donner de nouveau traitement.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "PREDIDIA",
+              "source_path": "protocolSection.identificationModule.acronym"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "OBSERVATIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            },
+            {
+              "fact_id": "f18",
+              "quote": "COHORT",
+              "source_path": "protocolSection.designModule.designInfo.observationalModel"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "PROSPECTIVE",
+              "source_path": "protocolSection.designModule.designInfo.timePerspective"
+            }
+          ]
+        },
+        {
+          "text": "Elle porte sur des enfants de 1 à 18 ans, au moment où un diabète de type 1 de stade 3 est découvert.",
+          "fact_ids": [
+            "f22",
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle porte sur des enfants de 1 à 18 ans, au moment où un diabète de type 1 de stade 3 est découvert.",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "Pediatric patients (1-18 years) with suspicion of type 1 diabetes at stage 3",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            },
+            {
+              "fact_id": "f7",
+              "quote": "this is the aim of this study, where we will assess the concordance of 3 autoantibodies rates (anti-GAD65, anti-IA2 and anti-ZnT8) between a combined assay on capillary blotting paper and the individual measurement of these 3 autoantibodies in venous blood at the time of discovery of type 1 diabetes (stage 3).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Elle évalue un test combiné qui recherche 3 auto-anticorps (anti-GAD65, anti-IA2 et anti-ZnT8) dans du sang capillaire déposé sur papier buvard.",
+          "fact_ids": [
+            "f7",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle évalue un test combiné qui recherche 3 auto-anticorps (anti-GAD65, anti-IA2 et anti-ZnT8) dans du sang capillaire déposé sur papier buvard.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "this is the aim of this study, where we will assess the concordance of 3 autoantibodies rates (anti-GAD65, anti-IA2 and anti-ZnT8) between a combined assay on capillary blotting paper and the individual measurement of these 3 autoantibodies in venous blood at the time of discovery of type 1 diabetes (stage 3).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "Diagnostic Test: combined assay on capillary blotting paper",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].interventionNames[0]"
+            }
+          ]
+        },
+        {
+          "text": "Ce test combiné est déjà validé et commercialisé, mais il n'a jamais été utilisé sur du sang capillaire recueilli sur papier buvard.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ce test combiné est déjà validé et commercialisé, mais il n'a jamais été utilisé sur du sang capillaire recueilli sur papier buvard.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "The combined immunological test used in this study has already been validated (test available on the market: (Biosynex - product code: RL 3ZGl/96D); However, it has never been used on capillary blood eluate from blotting paper.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Le papier buvard utilisé est commercialisé et sert déjà au dépistage habituel des nouveau-nés.",
+          "fact_ids": [
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le papier buvard utilisé est commercialisé et sert déjà au dépistage habituel des nouveau-nés.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "The blotting paper to be used is also marketed and used in current clinical practice for newborn screening (test WHATMAN® + SAVER CARDS 903x100 - ref: 034955).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Le critère principal est le taux de concordance entre ce test combiné et la mesure séparée des 3 auto-anticorps dans le sang veineux, évalué au jour 1.",
+          "fact_ids": [
+            "f24",
+            "f25",
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le critère principal est le taux de concordance entre ce test combiné et la mesure séparée des 3 auto-anticorps dans le sang veineux, évalué au jour 1.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "Concordance rate between the autoantibodies combined assay and the individual assays",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f25",
+              "quote": "Day 1",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            },
+            {
+              "fact_id": "f7",
+              "quote": "this is the aim of this study, where we will assess the concordance of 3 autoantibodies rates (anti-GAD65, anti-IA2 and anti-ZnT8) between a combined assay on capillary blotting paper and the individual measurement of these 3 autoantibodies in venous blood at the time of discovery of type 1 diabetes (stage 3).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Un objectif secondaire est de vérifier si la trypsine immunoréactive, une substance liée au pancréas, est plus basse que dans la population pédiatrique générale.",
+          "fact_ids": [
+            "f13",
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un objectif secondaire est de vérifier si la trypsine immunoréactive, une substance liée au pancréas, est plus basse que dans la population pédiatrique générale.",
+          "original": [
+            {
+              "fact_id": "f13",
+              "quote": "The secondary objective of the study is therefore to verify if levels of immunoreactive trypsin on blotting paper, at the time of discovery of type 1 diabetes (stage 3) in pediatric age, is decreased compared to general pediatric population levels.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f14",
+              "quote": "They will be compared to normal values from general population on venous blood and blotting paper (neonatal screening).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "À terme, les chercheurs souhaitent utiliser ce type de test pour un dépistage précoce, aux stades 1 et 2 du diabète.",
+          "fact_ids": [
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "À terme, les chercheurs souhaitent utiliser ce type de test pour un dépistage précoce, aux stades 1 et 2 du diabète.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "Contribution of a Combined T1D Autoantibody Test and Immunoreactive Trypsin Assay on Blotting Paper in the Detection of Type 1 Diabetes (Stage 3) in the Pediatric Population With a View to Its Subsequent Use in Early Detection (Stages 1 and 2)",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f2",
+          "quote": "Contribution of a Combined T1D Autoantibody Test and Immunoreactive Trypsin Assay on Blotting Paper in the Detection of Type 1 Diabetes (Stage 3) in the Pediatric Population With a View to Its Subsequent Use in Early Detection (Stages 1 and 2)",
+          "source_path": "protocolSection.identificationModule.officialTitle"
+        },
+        {
+          "fact_id": "f7",
+          "quote": "this is the aim of this study, where we will assess the concordance of 3 autoantibodies rates (anti-GAD65, anti-IA2 and anti-ZnT8) between a combined assay on capillary blotting paper and the individual measurement of these 3 autoantibodies in venous blood at the time of discovery of type 1 diabetes (stage 3).",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "Pediatric patients (1-18 years) with suspicion of type 1 diabetes at stage 3",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "Diagnostic Test: combined assay on capillary blotting paper",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].interventionNames[0]"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "Anti-GAD, anti-IA2 and anti-ZNT8 antibodies",
+          "source_path": "protocolSection.designModule.bioSpec.description"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "Concordance rate between the autoantibodies combined assay and the individual assays",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f1",
+          "quote": "PREDIDIA",
+          "source_path": "protocolSection.identificationModule.acronym"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "OBSERVATIONAL",
+          "source_path": "protocolSection.designModule.studyType"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "COHORT",
+          "source_path": "protocolSection.designModule.designInfo.observationalModel"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "PROSPECTIVE",
+          "source_path": "protocolSection.designModule.designInfo.timePerspective"
+        },
+        {
+          "fact_id": "f8",
+          "quote": "The combined immunological test used in this study has already been validated (test available on the market: (Biosynex - product code: RL 3ZGl/96D); However, it has never been used on capillary blood eluate from blotting paper.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f9",
+          "quote": "The blotting paper to be used is also marketed and used in current clinical practice for newborn screening (test WHATMAN® + SAVER CARDS 903x100 - ref: 034955).",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f25",
+          "quote": "Day 1",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "The secondary objective of the study is therefore to verify if levels of immunoreactive trypsin on blotting paper, at the time of discovery of type 1 diabetes (stage 3) in pediatric age, is decreased compared to general pediatric population levels.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f14",
+          "quote": "They will be compared to normal values from general population on venous blood and blotting paper (neonatal screening).",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        }
+      ]
+    },
+    {
+      "heading": "Pour qui est-ce fait ?",
+      "simple": [
+        {
+          "text": "L'étude s'adresse aux filles et aux garçons de plus de 1 an et de moins de 18 ans.",
+          "fact_ids": [
+            "f26",
+            "f34"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude s'adresse aux filles et aux garçons de plus de 1 an et de moins de 18 ans.",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "Children aged over 1 year and under 18 years",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "ALL",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            }
+          ]
+        },
+        {
+          "text": "Le diagnostic de diabète de type 1 au stade 3 doit être posé, d'après l'examen et des analyses.",
+          "fact_ids": [
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le diagnostic de diabète de type 1 au stade 3 doit être posé, d'après l'examen et des analyses.",
+          "original": [
+            {
+              "fact_id": "f28",
+              "quote": "With a diagnosis of stage 3 type 1 diabetes (clinical and laboratory criteria, metabolic acidosis, ketone levels)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "L'IMC, qui compare le poids à la taille, doit être inférieur à 30,0 kg/m2 (kilos par mètre carré).",
+          "fact_ids": [
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'IMC, qui compare le poids à la taille, doit être inférieur à 30,0 kg/m2 (kilos par mètre carré).",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "BMI \\<30.0 kg/m2",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "L'enfant doit être d'accord, et ses parents ne doivent pas s'y opposer.",
+          "fact_ids": [
+            "f29"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'enfant doit être d'accord, et ses parents ne doivent pas s'y opposer.",
+          "original": [
+            {
+              "fact_id": "f29",
+              "quote": "Child's consent and no parental opposition",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Exclus : diabète de type deux ou monogénique familial, ou mucoviscidose.",
+          "fact_ids": [
+            "f30",
+            "f31"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Exclus : diabète de type deux ou monogénique familial, ou mucoviscidose.",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "Patients with T2D or monogenic diabetes with a known familial history",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "Patients with cystic fibrosis",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Exclus aussi : antécédent de maladie du foie, des reins, ou pancréatite.",
+          "fact_ids": [
+            "f32"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Exclus aussi : antécédent de maladie du foie, des reins, ou pancréatite.",
+          "original": [
+            {
+              "fact_id": "f32",
+              "quote": "History of liver or kidney disease, or pancreatitis",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude concerne des patients pédiatriques de 1 à 18 ans, filles et garçons, chez qui un diabète de type 1 de stade 3 est suspecté.",
+          "fact_ids": [
+            "f22",
+            "f34",
+            "f35",
+            "f36"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude concerne des patients pédiatriques de 1 à 18 ans, filles et garçons, chez qui un diabète de type 1 de stade 3 est suspecté.",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "Pediatric patients (1-18 years) with suspicion of type 1 diabetes at stage 3",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "ALL",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "1 Year",
+              "source_path": "protocolSection.eligibilityModule.minimumAge"
+            },
+            {
+              "fact_id": "f36",
+              "quote": "18 Years",
+              "source_path": "protocolSection.eligibilityModule.maximumAge"
+            }
+          ]
+        },
+        {
+          "text": "Pour être inclus, l'enfant doit avoir plus de 1 an et moins de 18 ans, avec un diagnostic de diabète de type 1 de stade 3 établi sur des critères cliniques et biologiques, comme l'acidose métabolique et le taux de cétones.",
+          "fact_ids": [
+            "f26",
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pour être inclus, l'enfant doit avoir plus de 1 an et moins de 18 ans, avec un diagnostic de diabète de type 1 de stade 3 établi sur des critères cliniques et biologiques, comme l'acidose métabolique et le taux de cétones.",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "Children aged over 1 year and under 18 years",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f28",
+              "quote": "With a diagnosis of stage 3 type 1 diabetes (clinical and laboratory criteria, metabolic acidosis, ketone levels)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "L'indice de masse corporelle (IMC) doit être inférieur à 30,0 kg/m2, et l'enfant doit donner son accord sans opposition de ses parents.",
+          "fact_ids": [
+            "f27",
+            "f29"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'indice de masse corporelle (IMC) doit être inférieur à 30,0 kg/m2, et l'enfant doit donner son accord sans opposition de ses parents.",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "BMI \\<30.0 kg/m2",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f29",
+              "quote": "Child's consent and no parental opposition",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Sont exclues les personnes atteintes d'un diabète de type deux ou d'un diabète monogénique avec une histoire familiale connue, ainsi que celles atteintes de mucoviscidose.",
+          "fact_ids": [
+            "f30",
+            "f31"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sont exclues les personnes atteintes d'un diabète de type deux ou d'un diabète monogénique avec une histoire familiale connue, ainsi que celles atteintes de mucoviscidose.",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "Patients with T2D or monogenic diabetes with a known familial history",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "Patients with cystic fibrosis",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Sont également exclues les personnes ayant des antécédents de maladie du foie ou des reins, ou de pancréatite, ainsi que celles ayant une maladie évolutive autre que le diabète de type deux.",
+          "fact_ids": [
+            "f32",
+            "f33"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sont également exclues les personnes ayant des antécédents de maladie du foie ou des reins, ou de pancréatite, ainsi que celles ayant une maladie évolutive autre que le diabète de type deux.",
+          "original": [
+            {
+              "fact_id": "f32",
+              "quote": "History of liver or kidney disease, or pancreatitis",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f33",
+              "quote": "Any progressive disease (other than T2D)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "D'autres critères existent, le centre les vérifiera.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres critères existent, le centre les vérifiera.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f26",
+          "quote": "Children aged over 1 year and under 18 years",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f34",
+          "quote": "ALL",
+          "source_path": "protocolSection.eligibilityModule.sex"
+        },
+        {
+          "fact_id": "f28",
+          "quote": "With a diagnosis of stage 3 type 1 diabetes (clinical and laboratory criteria, metabolic acidosis, ketone levels)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "BMI \\<30.0 kg/m2",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f29",
+          "quote": "Child's consent and no parental opposition",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "Patients with T2D or monogenic diabetes with a known familial history",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f31",
+          "quote": "Patients with cystic fibrosis",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f32",
+          "quote": "History of liver or kidney disease, or pancreatitis",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "Pediatric patients (1-18 years) with suspicion of type 1 diabetes at stage 3",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+        },
+        {
+          "fact_id": "f35",
+          "quote": "1 Year",
+          "source_path": "protocolSection.eligibilityModule.minimumAge"
+        },
+        {
+          "fact_id": "f36",
+          "quote": "18 Years",
+          "source_path": "protocolSection.eligibilityModule.maximumAge"
+        },
+        {
+          "fact_id": "f33",
+          "quote": "Any progressive disease (other than T2D)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        }
+      ]
+    },
+    {
+      "heading": "À quoi ressemblera ma participation ?",
+      "simple": [
+        {
+          "text": "La participation a lieu au moment où le diabète de type 1 est découvert.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La participation a lieu au moment où le diabète de type 1 est découvert.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "this is the aim of this study, where we will assess the concordance of 3 autoantibodies rates (anti-GAD65, anti-IA2 and anti-ZnT8) between a combined assay on capillary blotting paper and the individual measurement of these 3 autoantibodies in venous blood at the time of discovery of type 1 diabetes (stage 3).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Quelques gouttes de sang sont déposées sur un papier buvard, une carte déjà utilisée pour dépister les nouveau-nés.",
+          "fact_ids": [
+            "f23",
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quelques gouttes de sang sont déposées sur un papier buvard, une carte déjà utilisée pour dépister les nouveau-nés.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "Diagnostic Test: combined assay on capillary blotting paper",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].interventionNames[0]"
+            },
+            {
+              "fact_id": "f9",
+              "quote": "The blotting paper to be used is also marketed and used in current clinical practice for newborn screening (test WHATMAN® + SAVER CARDS 903x100 - ref: 034955).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Ces gouttes viennent du sang capillaire, c'est-à-dire de petits vaisseaux situés juste sous la peau.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ces gouttes viennent du sang capillaire, c'est-à-dire de petits vaisseaux situés juste sous la peau.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "this is the aim of this study, where we will assess the concordance of 3 autoantibodies rates (anti-GAD65, anti-IA2 and anti-ZnT8) between a combined assay on capillary blotting paper and the individual measurement of these 3 autoantibodies in venous blood at the time of discovery of type 1 diabetes (stage 3).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Les résultats sont ensuite comparés à une prise de sang dans une veine, faite au même moment.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les résultats sont ensuite comparés à une prise de sang dans une veine, faite au même moment.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "this is the aim of this study, where we will assess the concordance of 3 autoantibodies rates (anti-GAD65, anti-IA2 and anti-ZnT8) between a combined assay on capillary blotting paper and the individual measurement of these 3 autoantibodies in venous blood at the time of discovery of type 1 diabetes (stage 3).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Le principal résultat est mesuré au jour 1 de l'étude.",
+          "fact_ids": [
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le principal résultat est mesuré au jour 1 de l'étude.",
+          "original": [
+            {
+              "fact_id": "f25",
+              "quote": "Day 1",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Les échantillons de sang sont conservés avec l'ADN, c'est-à-dire le matériel génétique.",
+          "fact_ids": [
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les échantillons de sang sont conservés avec l'ADN, c'est-à-dire le matériel génétique.",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "SAMPLES_WITH_DNA",
+              "source_path": "protocolSection.designModule.bioSpec.retention"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude est observationnelle et prospective : les données sont recueillies au fur et à mesure, à partir de la découverte du diabète.",
+          "fact_ids": [
+            "f17",
+            "f19",
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude est observationnelle et prospective : les données sont recueillies au fur et à mesure, à partir de la découverte du diabète.",
+          "original": [
+            {
+              "fact_id": "f17",
+              "quote": "OBSERVATIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "PROSPECTIVE",
+              "source_path": "protocolSection.designModule.designInfo.timePerspective"
+            },
+            {
+              "fact_id": "f7",
+              "quote": "this is the aim of this study, where we will assess the concordance of 3 autoantibodies rates (anti-GAD65, anti-IA2 and anti-ZnT8) between a combined assay on capillary blotting paper and the individual measurement of these 3 autoantibodies in venous blood at the time of discovery of type 1 diabetes (stage 3).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Un prélèvement de sang capillaire est déposé sur papier buvard pour le test combiné des 3 auto-anticorps.",
+          "fact_ids": [
+            "f23",
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un prélèvement de sang capillaire est déposé sur papier buvard pour le test combiné des 3 auto-anticorps.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "Diagnostic Test: combined assay on capillary blotting paper",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].interventionNames[0]"
+            },
+            {
+              "fact_id": "f7",
+              "quote": "this is the aim of this study, where we will assess the concordance of 3 autoantibodies rates (anti-GAD65, anti-IA2 and anti-ZnT8) between a combined assay on capillary blotting paper and the individual measurement of these 3 autoantibodies in venous blood at the time of discovery of type 1 diabetes (stage 3).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Le résultat du test sur papier buvard est comparé à la mesure séparée des mêmes auto-anticorps dans du sang veineux, au moment de la découverte du diabète de stade 3.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le résultat du test sur papier buvard est comparé à la mesure séparée des mêmes auto-anticorps dans du sang veineux, au moment de la découverte du diabète de stade 3.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "this is the aim of this study, where we will assess the concordance of 3 autoantibodies rates (anti-GAD65, anti-IA2 and anti-ZnT8) between a combined assay on capillary blotting paper and the individual measurement of these 3 autoantibodies in venous blood at the time of discovery of type 1 diabetes (stage 3).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Le taux de trypsine immunoréactive est mesuré sur papier buvard, puis comparé aux valeurs normales de la population générale, sur sang veineux et sur papier buvard du dépistage néonatal.",
+          "fact_ids": [
+            "f13",
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le taux de trypsine immunoréactive est mesuré sur papier buvard, puis comparé aux valeurs normales de la population générale, sur sang veineux et sur papier buvard du dépistage néonatal.",
+          "original": [
+            {
+              "fact_id": "f13",
+              "quote": "The secondary objective of the study is therefore to verify if levels of immunoreactive trypsin on blotting paper, at the time of discovery of type 1 diabetes (stage 3) in pediatric age, is decreased compared to general pediatric population levels.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f14",
+              "quote": "They will be compared to normal values from general population on venous blood and blotting paper (neonatal screening).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Le critère principal est évalué au jour 1.",
+          "fact_ids": [
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le critère principal est évalué au jour 1.",
+          "original": [
+            {
+              "fact_id": "f25",
+              "quote": "Day 1",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Les échantillons biologiques sont conservés avec de l'ADN.",
+          "fact_ids": [
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les échantillons biologiques sont conservés avec de l'ADN.",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "SAMPLES_WITH_DNA",
+              "source_path": "protocolSection.designModule.bioSpec.retention"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f7",
+          "quote": "this is the aim of this study, where we will assess the concordance of 3 autoantibodies rates (anti-GAD65, anti-IA2 and anti-ZnT8) between a combined assay on capillary blotting paper and the individual measurement of these 3 autoantibodies in venous blood at the time of discovery of type 1 diabetes (stage 3).",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "Diagnostic Test: combined assay on capillary blotting paper",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].interventionNames[0]"
+        },
+        {
+          "fact_id": "f9",
+          "quote": "The blotting paper to be used is also marketed and used in current clinical practice for newborn screening (test WHATMAN® + SAVER CARDS 903x100 - ref: 034955).",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f25",
+          "quote": "Day 1",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "SAMPLES_WITH_DNA",
+          "source_path": "protocolSection.designModule.bioSpec.retention"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "OBSERVATIONAL",
+          "source_path": "protocolSection.designModule.studyType"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "PROSPECTIVE",
+          "source_path": "protocolSection.designModule.designInfo.timePerspective"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "The secondary objective of the study is therefore to verify if levels of immunoreactive trypsin on blotting paper, at the time of discovery of type 1 diabetes (stage 3) in pediatric age, is decreased compared to general pediatric population levels.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f14",
+          "quote": "They will be compared to normal values from general population on venous blood and blotting paper (neonatal screening).",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        }
+      ]
+    },
+    {
+      "heading": "Pourquoi participer ?",
+      "simple": [
+        {
+          "text": "Participer peut aider à vérifier si un test sur papier buvard donne les mêmes résultats qu'une prise de sang.",
+          "fact_ids": [
+            "f7",
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Participer peut aider à vérifier si un test sur papier buvard donne les mêmes résultats qu'une prise de sang.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "this is the aim of this study, where we will assess the concordance of 3 autoantibodies rates (anti-GAD65, anti-IA2 and anti-ZnT8) between a combined assay on capillary blotting paper and the individual measurement of these 3 autoantibodies in venous blood at the time of discovery of type 1 diabetes (stage 3).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "The research hypothesis are that i) the combined assay of anti-GAD65, anti-IA2 and anti-ZnT8 autoantibodies by a combined capillary blotting paper test is equivalent to the individual measurement of these 3 autoantibodies on venous sampling at the time of discovery of stage 3 type 1 diabetes and ii) capillary levels of immunoreactive trypsin on blotting paper, at the time of discovery of type 1 diabetes (stage 3) in pediatric age, is decreased compared to normal values (in general pediatric population) and could be a prognostic marker.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Les chercheurs pensent que les deux méthodes sont équivalentes, mais cette idée n'est pas encore prouvée.",
+          "fact_ids": [
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les chercheurs pensent que les deux méthodes sont équivalentes, mais cette idée n'est pas encore prouvée.",
+          "original": [
+            {
+              "fact_id": "f15",
+              "quote": "The research hypothesis are that i) the combined assay of anti-GAD65, anti-IA2 and anti-ZnT8 autoantibodies by a combined capillary blotting paper test is equivalent to the individual measurement of these 3 autoantibodies on venous sampling at the time of discovery of stage 3 type 1 diabetes and ii) capillary levels of immunoreactive trypsin on blotting paper, at the time of discovery of type 1 diabetes (stage 3) in pediatric age, is decreased compared to normal values (in general pediatric population) and could be a prognostic marker.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Selon une autre hypothèse, la trypsine, une substance liée au pancréas, serait plus basse au moment du diagnostic.",
+          "fact_ids": [
+            "f15",
+            "f13"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Selon une autre hypothèse, la trypsine, une substance liée au pancréas, serait plus basse au moment du diagnostic.",
+          "original": [
+            {
+              "fact_id": "f15",
+              "quote": "The research hypothesis are that i) the combined assay of anti-GAD65, anti-IA2 and anti-ZnT8 autoantibodies by a combined capillary blotting paper test is equivalent to the individual measurement of these 3 autoantibodies on venous sampling at the time of discovery of stage 3 type 1 diabetes and ii) capillary levels of immunoreactive trypsin on blotting paper, at the time of discovery of type 1 diabetes (stage 3) in pediatric age, is decreased compared to normal values (in general pediatric population) and could be a prognostic marker.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "The secondary objective of the study is therefore to verify if levels of immunoreactive trypsin on blotting paper, at the time of discovery of type 1 diabetes (stage 3) in pediatric age, is decreased compared to general pediatric population levels.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Ce test de dépistage ne recherche pas l'auto-anticorps appelé IAA.",
+          "fact_ids": [
+            "f10"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ce test de dépistage ne recherche pas l'auto-anticorps appelé IAA.",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "Of note: this ELISA 3 screen test does not include IAA.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Le but à plus long terme est d'utiliser ce test pour un dépistage plus précoce, aux stades 1 et 2.",
+          "fact_ids": [
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le but à plus long terme est d'utiliser ce test pour un dépistage plus précoce, aux stades 1 et 2.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "Contribution of a Combined T1D Autoantibody Test and Immunoreactive Trypsin Assay on Blotting Paper in the Detection of Type 1 Diabetes (Stage 3) in the Pediatric Population With a View to Its Subsequent Use in Early Detection (Stages 1 and 2)",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Les chercheurs font l'hypothèse, non confirmée, que le test combiné sur papier buvard est équivalent à la mesure séparée des 3 auto-anticorps sur sang veineux.",
+          "fact_ids": [
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les chercheurs font l'hypothèse, non confirmée, que le test combiné sur papier buvard est équivalent à la mesure séparée des 3 auto-anticorps sur sang veineux.",
+          "original": [
+            {
+              "fact_id": "f15",
+              "quote": "The research hypothesis are that i) the combined assay of anti-GAD65, anti-IA2 and anti-ZnT8 autoantibodies by a combined capillary blotting paper test is equivalent to the individual measurement of these 3 autoantibodies on venous sampling at the time of discovery of stage 3 type 1 diabetes and ii) capillary levels of immunoreactive trypsin on blotting paper, at the time of discovery of type 1 diabetes (stage 3) in pediatric age, is decreased compared to normal values (in general pediatric population) and could be a prognostic marker.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Une seconde hypothèse est que la trypsine immunoréactive est diminuée au moment de la découverte du diabète de stade 3 et pourrait servir de marqueur pronostique, c'est-à-dire d'indice sur l'évolution de la maladie.",
+          "fact_ids": [
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une seconde hypothèse est que la trypsine immunoréactive est diminuée au moment de la découverte du diabète de stade 3 et pourrait servir de marqueur pronostique, c'est-à-dire d'indice sur l'évolution de la maladie.",
+          "original": [
+            {
+              "fact_id": "f15",
+              "quote": "The research hypothesis are that i) the combined assay of anti-GAD65, anti-IA2 and anti-ZnT8 autoantibodies by a combined capillary blotting paper test is equivalent to the individual measurement of these 3 autoantibodies on venous sampling at the time of discovery of stage 3 type 1 diabetes and ii) capillary levels of immunoreactive trypsin on blotting paper, at the time of discovery of type 1 diabetes (stage 3) in pediatric age, is decreased compared to normal values (in general pediatric population) and could be a prognostic marker.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Le test combiné ne recherche pas l'auto-anticorps IAA.",
+          "fact_ids": [
+            "f10"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le test combiné ne recherche pas l'auto-anticorps IAA.",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "Of note: this ELISA 3 screen test does not include IAA.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "En pratique, l'IAA est recherché systématiquement sur sang veineux chez les enfants de moins de 6 ans, et chez les plus grands seulement si les 3 autres auto-anticorps sont négatifs.",
+          "fact_ids": [
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "En pratique, l'IAA est recherché systématiquement sur sang veineux chez les enfants de moins de 6 ans, et chez les plus grands seulement si les 3 autres auto-anticorps sont négatifs.",
+          "original": [
+            {
+              "fact_id": "f11",
+              "quote": "IAA (from venous samples) is systematically tested for children \\< 6-year-old. For older children they are tested only if the other 3 autoantibodies are negative.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "En France, tout dépistage positif doit être confirmé par une mesure des 4 auto-anticorps sur une prise de sang veineuse dans les 3 mois.",
+          "fact_ids": [
+            "f12"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "En France, tout dépistage positif doit être confirmé par une mesure des 4 auto-anticorps sur une prise de sang veineuse dans les 3 mois.",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "any positivity must be confirmed by a second measurement of all 4 individual Aabs on a venous blood sample within 3 months of the positive screening according to the French recommendation.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "À terme, l'objectif est d'utiliser ce type de test pour un dépistage précoce, aux stades 1 et 2.",
+          "fact_ids": [
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "À terme, l'objectif est d'utiliser ce type de test pour un dépistage précoce, aux stades 1 et 2.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "Contribution of a Combined T1D Autoantibody Test and Immunoreactive Trypsin Assay on Blotting Paper in the Detection of Type 1 Diabetes (Stage 3) in the Pediatric Population With a View to Its Subsequent Use in Early Detection (Stages 1 and 2)",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f7",
+          "quote": "this is the aim of this study, where we will assess the concordance of 3 autoantibodies rates (anti-GAD65, anti-IA2 and anti-ZnT8) between a combined assay on capillary blotting paper and the individual measurement of these 3 autoantibodies in venous blood at the time of discovery of type 1 diabetes (stage 3).",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "The research hypothesis are that i) the combined assay of anti-GAD65, anti-IA2 and anti-ZnT8 autoantibodies by a combined capillary blotting paper test is equivalent to the individual measurement of these 3 autoantibodies on venous sampling at the time of discovery of stage 3 type 1 diabetes and ii) capillary levels of immunoreactive trypsin on blotting paper, at the time of discovery of type 1 diabetes (stage 3) in pediatric age, is decreased compared to normal values (in general pediatric population) and could be a prognostic marker.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "The secondary objective of the study is therefore to verify if levels of immunoreactive trypsin on blotting paper, at the time of discovery of type 1 diabetes (stage 3) in pediatric age, is decreased compared to general pediatric population levels.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f10",
+          "quote": "Of note: this ELISA 3 screen test does not include IAA.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f2",
+          "quote": "Contribution of a Combined T1D Autoantibody Test and Immunoreactive Trypsin Assay on Blotting Paper in the Detection of Type 1 Diabetes (Stage 3) in the Pediatric Population With a View to Its Subsequent Use in Early Detection (Stages 1 and 2)",
+          "source_path": "protocolSection.identificationModule.officialTitle"
+        },
+        {
+          "fact_id": "f11",
+          "quote": "IAA (from venous samples) is systematically tested for children \\< 6-year-old. For older children they are tested only if the other 3 autoantibodies are negative.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f12",
+          "quote": "any positivity must be confirmed by a second measurement of all 4 individual Aabs on a venous blood sample within 3 months of the positive screening according to the French recommendation.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        }
+      ]
+    },
+    {
+      "heading": "Que demander à votre médecin ?",
+      "simple": [
+        {
+          "text": "Le diagnostic de stade 3 de mon enfant correspond-il aux critères de l'étude ?",
+          "fact_ids": [
+            "f28",
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le diagnostic de stade 3 de mon enfant correspond-il aux critères de l'étude ?",
+          "original": [
+            {
+              "fact_id": "f28",
+              "quote": "With a diagnosis of stage 3 type 1 diabetes (clinical and laboratory criteria, metabolic acidosis, ketone levels)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "Pediatric patients (1-18 years) with suspicion of type 1 diabetes at stage 3",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Pourquoi le test sur papier buvard ne recherche-t-il pas l'auto-anticorps IAA ?",
+          "fact_ids": [
+            "f10"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pourquoi le test sur papier buvard ne recherche-t-il pas l'auto-anticorps IAA ?",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "Of note: this ELISA 3 screen test does not include IAA.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Comment se fait la prise des gouttes de sang sur le papier buvard ?",
+          "fact_ids": [
+            "f23",
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment se fait la prise des gouttes de sang sur le papier buvard ?",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "Diagnostic Test: combined assay on capillary blotting paper",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].interventionNames[0]"
+            },
+            {
+              "fact_id": "f9",
+              "quote": "The blotting paper to be used is also marketed and used in current clinical practice for newborn screening (test WHATMAN® + SAVER CARDS 903x100 - ref: 034955).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Le diagnostic de diabète de type 1 de stade 3 de mon enfant remplit-il les critères cliniques et biologiques de l'étude ?",
+          "fact_ids": [
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le diagnostic de diabète de type 1 de stade 3 de mon enfant remplit-il les critères cliniques et biologiques de l'étude ?",
+          "original": [
+            {
+              "fact_id": "f28",
+              "quote": "With a diagnosis of stage 3 type 1 diabetes (clinical and laboratory criteria, metabolic acidosis, ketone levels)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les antécédents de mon enfant, par exemple une maladie du foie, des reins ou une pancréatite, posent-ils problème pour participer ?",
+          "fact_ids": [
+            "f32"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les antécédents de mon enfant, par exemple une maladie du foie, des reins ou une pancréatite, posent-ils problème pour participer ?",
+          "original": [
+            {
+              "fact_id": "f32",
+              "quote": "History of liver or kidney disease, or pancreatitis",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Comment l'auto-anticorps IAA sera-t-il recherché, puisque le test combiné ne l'inclut pas ?",
+          "fact_ids": [
+            "f10",
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment l'auto-anticorps IAA sera-t-il recherché, puisque le test combiné ne l'inclut pas ?",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "Of note: this ELISA 3 screen test does not include IAA.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f11",
+              "quote": "IAA (from venous samples) is systematically tested for children \\< 6-year-old. For older children they are tested only if the other 3 autoantibodies are negative.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Comment le prélèvement sur papier buvard et la prise de sang veineuse se dérouleront-ils pour mon enfant ?",
+          "fact_ids": [
+            "f7",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment le prélèvement sur papier buvard et la prise de sang veineuse se dérouleront-ils pour mon enfant ?",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "this is the aim of this study, where we will assess the concordance of 3 autoantibodies rates (anti-GAD65, anti-IA2 and anti-ZnT8) between a combined assay on capillary blotting paper and the individual measurement of these 3 autoantibodies in venous blood at the time of discovery of type 1 diabetes (stage 3).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "Diagnostic Test: combined assay on capillary blotting paper",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].interventionNames[0]"
+            }
+          ]
+        },
+        {
+          "text": "Comment les échantillons conservés avec l'ADN de mon enfant seront-ils utilisés et protégés ?",
+          "fact_ids": [
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment les échantillons conservés avec l'ADN de mon enfant seront-ils utilisés et protégés ?",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "SAMPLES_WITH_DNA",
+              "source_path": "protocolSection.designModule.bioSpec.retention"
+            }
+          ]
+        },
+        {
+          "text": "Qui contacter en cas de problème pendant l'étude ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Qui contacter en cas de problème pendant l'étude ?",
+          "original": []
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        },
+        {
+          "text": "Discutez de toute décision avec votre médecin.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Discutez de toute décision avec votre médecin.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f28",
+          "quote": "With a diagnosis of stage 3 type 1 diabetes (clinical and laboratory criteria, metabolic acidosis, ketone levels)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "Pediatric patients (1-18 years) with suspicion of type 1 diabetes at stage 3",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+        },
+        {
+          "fact_id": "f10",
+          "quote": "Of note: this ELISA 3 screen test does not include IAA.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "Diagnostic Test: combined assay on capillary blotting paper",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].interventionNames[0]"
+        },
+        {
+          "fact_id": "f9",
+          "quote": "The blotting paper to be used is also marketed and used in current clinical practice for newborn screening (test WHATMAN® + SAVER CARDS 903x100 - ref: 034955).",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f32",
+          "quote": "History of liver or kidney disease, or pancreatitis",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f11",
+          "quote": "IAA (from venous samples) is systematically tested for children \\< 6-year-old. For older children they are tested only if the other 3 autoantibodies are negative.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f7",
+          "quote": "this is the aim of this study, where we will assess the concordance of 3 autoantibodies rates (anti-GAD65, anti-IA2 and anti-ZnT8) between a combined assay on capillary blotting paper and the individual measurement of these 3 autoantibodies in venous blood at the time of discovery of type 1 diabetes (stage 3).",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "SAMPLES_WITH_DNA",
+          "source_path": "protocolSection.designModule.bioSpec.retention"
+        }
+      ]
+    },
+    {
+      "heading": "Où ?",
+      "simple": [
+        {
+          "text": "L'étude recrute en ce moment des participants en France.",
+          "fact_ids": [
+            "f3",
+            "f40"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude recrute en ce moment des participants en France.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            },
+            {
+              "fact_id": "f40",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+            }
+          ]
+        },
+        {
+          "text": "Le lieu de l'étude est un hôpital de Bron, près de Lyon.",
+          "fact_ids": [
+            "f38",
+            "f39"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le lieu de l'étude est un hôpital de Bron, près de Lyon.",
+          "original": [
+            {
+              "fact_id": "f38",
+              "quote": "Femme Mère Enfant Hospital, Hospices Civils de Lyon",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            },
+            {
+              "fact_id": "f39",
+              "quote": "Bron",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+            }
+          ]
+        },
+        {
+          "text": "Elle a commencé le 5 novembre 2025.",
+          "fact_ids": [
+            "f4"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle a commencé le 5 novembre 2025.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "2025-11-05",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "Les principaux résultats sont attendus vers le 5 novembre 2027, et la fin de l'étude vers le 5 décembre 2027.",
+          "fact_ids": [
+            "f5",
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les principaux résultats sont attendus vers le 5 novembre 2027, et la fin de l'étude vers le 5 décembre 2027.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "2027-11-05",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f6",
+              "quote": "2027-12-05",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude se déroule à l'hôpital Femme Mère Enfant des Hospices Civils de Lyon, à Bron, en France.",
+          "fact_ids": [
+            "f38",
+            "f39",
+            "f40"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude se déroule à l'hôpital Femme Mère Enfant des Hospices Civils de Lyon, à Bron, en France.",
+          "original": [
+            {
+              "fact_id": "f38",
+              "quote": "Femme Mère Enfant Hospital, Hospices Civils de Lyon",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            },
+            {
+              "fact_id": "f39",
+              "quote": "Bron",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+            },
+            {
+              "fact_id": "f40",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+            }
+          ]
+        },
+        {
+          "text": "Ce centre recrute actuellement des participants.",
+          "fact_ids": [
+            "f41",
+            "f3"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ce centre recrute actuellement des participants.",
+          "original": [
+            {
+              "fact_id": "f41",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
+            },
+            {
+              "fact_id": "f3",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            }
+          ]
+        },
+        {
+          "text": "L'étude a débuté le 5 novembre 2025.",
+          "fact_ids": [
+            "f4"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude a débuté le 5 novembre 2025.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "2025-11-05",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "La fin de la collecte des données principales est prévue vers le 5 novembre 2027.",
+          "fact_ids": [
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La fin de la collecte des données principales est prévue vers le 5 novembre 2027.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "2027-11-05",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "La fin de l'ensemble de l'étude est prévue vers le 5 décembre 2027.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La fin de l'ensemble de l'étude est prévue vers le 5 décembre 2027.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "2027-12-05",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f3",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.statusModule.overallStatus"
+        },
+        {
+          "fact_id": "f40",
+          "quote": "France",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+        },
+        {
+          "fact_id": "f38",
+          "quote": "Femme Mère Enfant Hospital, Hospices Civils de Lyon",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+        },
+        {
+          "fact_id": "f39",
+          "quote": "Bron",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+        },
+        {
+          "fact_id": "f4",
+          "quote": "2025-11-05",
+          "source_path": "protocolSection.statusModule.startDateStruct.date"
+        },
+        {
+          "fact_id": "f5",
+          "quote": "2027-11-05",
+          "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+        },
+        {
+          "fact_id": "f6",
+          "quote": "2027-12-05",
+          "source_path": "protocolSection.statusModule.completionDateStruct.date"
+        },
+        {
+          "fact_id": "f41",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
+        }
+      ]
+    }
+  ],
+  "flagged_sentences": 0,
+  "scope": "Contrôle automatique des citations, références, nombres et conseils génériques. Il ne prouve pas l'exactitude du sens médical ni l'exhaustivité du résumé.",
+  "registry_id": "NCT06984185",
+  "registry_url": "https://clinicaltrials.gov/study/NCT06984185",
+  "official_title": "Early Detection of Type 1 Diabetes",
+  "content_hash": "sha256:243a3da0f64ebb6ffffcf3ef17a702c450aaf9e270f5820e50f15c83a0d6805f",
+  "version": "explanation-v3",
+  "label": "Résumé généré par IA — voir l'original",
+  "safety_notice": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude. Discutez de toute décision avec votre médecin.",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "identification",
+      "statement": "Acronyme de l'étude : PREDIDIA",
+      "value": null,
+      "quote": "PREDIDIA",
+      "source_path": "protocolSection.identificationModule.acronym"
+    },
+    {
+      "id": "f2",
+      "category": "purpose",
+      "statement": "Study evaluates a combined T1D autoantibody test and immunoreactive trypsin assay on blotting paper for detecting stage 3 T1D in children, with a view to early detection (stages 1 and 2)",
+      "value": null,
+      "quote": "Contribution of a Combined T1D Autoantibody Test and Immunoreactive Trypsin Assay on Blotting Paper in the Detection of Type 1 Diabetes (Stage 3) in the Pediatric Population With a View to Its Subsequent Use in Early Detection (Stages 1 and 2)",
+      "source_path": "protocolSection.identificationModule.officialTitle"
+    },
+    {
+      "id": "f3",
+      "category": "status",
+      "statement": "Overall status: recruiting",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.statusModule.overallStatus"
+    },
+    {
+      "id": "f4",
+      "category": "dates",
+      "statement": "Actual study start date 2025-11-05",
+      "value": "2025-11-05",
+      "quote": "2025-11-05",
+      "source_path": "protocolSection.statusModule.startDateStruct.date"
+    },
+    {
+      "id": "f5",
+      "category": "dates",
+      "statement": "Estimated primary completion date 2027-11-05",
+      "value": "2027-11-05",
+      "quote": "2027-11-05",
+      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+    },
+    {
+      "id": "f6",
+      "category": "dates",
+      "statement": "Estimated study completion date 2027-12-05",
+      "value": "2027-12-05",
+      "quote": "2027-12-05",
+      "source_path": "protocolSection.statusModule.completionDateStruct.date"
+    },
+    {
+      "id": "f7",
+      "category": "purpose",
+      "statement": "Primary aim: assess concordance of anti-GAD65, anti-IA2 and anti-ZnT8 between combined capillary blotting-paper assay and individual venous measurements at stage 3 diagnosis",
+      "value": null,
+      "quote": "this is the aim of this study, where we will assess the concordance of 3 autoantibodies rates (anti-GAD65, anti-IA2 and anti-ZnT8) between a combined assay on capillary blotting paper and the individual measurement of these 3 autoantibodies in venous blood at the time of discovery of type 1 diabetes (stage 3).",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f8",
+      "category": "intervention",
+      "statement": "The combined immunological test is already validated and marketed but has never been used on capillary blood eluate from blotting paper",
+      "value": null,
+      "quote": "The combined immunological test used in this study has already been validated (test available on the market: (Biosynex - product code: RL 3ZGl/96D); However, it has never been used on capillary blood eluate from blotting paper.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f9",
+      "category": "intervention",
+      "statement": "Blotting paper is marketed and used for newborn screening (WHATMAN 903)",
+      "value": null,
+      "quote": "The blotting paper to be used is also marketed and used in current clinical practice for newborn screening (test WHATMAN® + SAVER CARDS 903x100 - ref: 034955).",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f10",
+      "category": "limitation",
+      "statement": "The ELISA 3 screen test does not include IAA",
+      "value": null,
+      "quote": "Of note: this ELISA 3 screen test does not include IAA.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f11",
+      "category": "limitation",
+      "statement": "In practice, IAA tested systematically in children <6 years; older children only if other 3 autoantibodies negative",
+      "value": null,
+      "quote": "IAA (from venous samples) is systematically tested for children \\< 6-year-old. For older children they are tested only if the other 3 autoantibodies are negative.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f12",
+      "category": "purpose",
+      "statement": "Any positivity must be confirmed by a venous measurement of all 4 individual autoantibodies within 3 months per French recommendation",
+      "value": "3 months",
+      "quote": "any positivity must be confirmed by a second measurement of all 4 individual Aabs on a venous blood sample within 3 months of the positive screening according to the French recommendation.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f13",
+      "category": "purpose",
+      "statement": "Secondary objective: verify whether immunoreactive trypsin on blotting paper at stage 3 diagnosis is decreased versus general pediatric population levels",
+      "value": null,
+      "quote": "The secondary objective of the study is therefore to verify if levels of immunoreactive trypsin on blotting paper, at the time of discovery of type 1 diabetes (stage 3) in pediatric age, is decreased compared to general pediatric population levels.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f14",
+      "category": "comparator",
+      "statement": "Trypsin values will be compared to normal general-population values on venous blood and blotting paper (neonatal screening)",
+      "value": null,
+      "quote": "They will be compared to normal values from general population on venous blood and blotting paper (neonatal screening).",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f15",
+      "category": "hypothesis",
+      "statement": "Hypothesis (unconfirmed): combined capillary assay is equivalent to individual venous measurement; trypsin decreased and could be a prognostic marker",
+      "value": null,
+      "quote": "The research hypothesis are that i) the combined assay of anti-GAD65, anti-IA2 and anti-ZnT8 autoantibodies by a combined capillary blotting paper test is equivalent to the individual measurement of these 3 autoantibodies on venous sampling at the time of discovery of stage 3 type 1 diabetes and ii) capillary levels of immunoreactive trypsin on blotting paper, at the time of discovery of type 1 diabetes (stage 3) in pediatric age, is decreased compared to normal values (in general pediatric population) and could be a prognostic marker.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f16",
+      "category": "condition",
+      "statement": "Condition: type 1 diabetes",
+      "value": null,
+      "quote": "Type 1 Diabetes",
+      "source_path": "protocolSection.conditionsModule.conditions[0]"
+    },
+    {
+      "id": "f17",
+      "category": "design",
+      "statement": "Observational study",
+      "value": null,
+      "quote": "OBSERVATIONAL",
+      "source_path": "protocolSection.designModule.studyType"
+    },
+    {
+      "id": "f18",
+      "category": "design",
+      "statement": "Cohort observational model",
+      "value": null,
+      "quote": "COHORT",
+      "source_path": "protocolSection.designModule.designInfo.observationalModel"
+    },
+    {
+      "id": "f19",
+      "category": "design",
+      "statement": "Prospective time perspective",
+      "value": null,
+      "quote": "PROSPECTIVE",
+      "source_path": "protocolSection.designModule.designInfo.timePerspective"
+    },
+    {
+      "id": "f20",
+      "category": "biospecimen",
+      "statement": "Biospecimens retained with DNA",
+      "value": null,
+      "quote": "SAMPLES_WITH_DNA",
+      "source_path": "protocolSection.designModule.bioSpec.retention"
+    },
+    {
+      "id": "f21",
+      "category": "biospecimen",
+      "statement": "Biospecimen description: anti-GAD, anti-IA2 and anti-ZNT8 antibodies",
+      "value": null,
+      "quote": "Anti-GAD, anti-IA2 and anti-ZNT8 antibodies",
+      "source_path": "protocolSection.designModule.bioSpec.description"
+    },
+    {
+      "id": "f22",
+      "category": "population",
+      "statement": "Single cohort arm: pediatric patients 1-18 years with suspected stage 3 T1D",
+      "value": null,
+      "quote": "Pediatric patients (1-18 years) with suspicion of type 1 diabetes at stage 3",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+    },
+    {
+      "id": "f23",
+      "category": "intervention",
+      "statement": "Diagnostic test: combined assay on capillary blotting paper",
+      "value": null,
+      "quote": "Diagnostic Test: combined assay on capillary blotting paper",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].interventionNames[0]"
+    },
+    {
+      "id": "f24",
+      "category": "outcome",
+      "statement": "Primary outcome: concordance rate between combined autoantibody assay and individual assays",
+      "value": null,
+      "quote": "Concordance rate between the autoantibodies combined assay and the individual assays",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+    },
+    {
+      "id": "f25",
+      "category": "outcome",
+      "statement": "Primary outcome time frame: Day 1",
+      "value": "Day 1",
+      "quote": "Day 1",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+    },
+    {
+      "id": "f26",
+      "category": "inclusion",
+      "statement": "Inclusion: children aged over 1 and under 18 years",
+      "value": null,
+      "quote": "Children aged over 1 year and under 18 years",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f27",
+      "category": "inclusion",
+      "statement": "Inclusion: BMI <30.0 kg/m2",
+      "value": "<30.0 kg/m2",
+      "quote": "BMI \\<30.0 kg/m2",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f28",
+      "category": "inclusion",
+      "statement": "Inclusion: diagnosis of stage 3 T1D",
+      "value": null,
+      "quote": "With a diagnosis of stage 3 type 1 diabetes (clinical and laboratory criteria, metabolic acidosis, ketone levels)",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f29",
+      "category": "inclusion",
+      "statement": "Inclusion: child's consent and no parental opposition",
+      "value": null,
+      "quote": "Child's consent and no parental opposition",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f30",
+      "category": "exclusion",
+      "statement": "Exclusion: T2D or monogenic diabetes with known familial history",
+      "value": null,
+      "quote": "Patients with T2D or monogenic diabetes with a known familial history",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f31",
+      "category": "exclusion",
+      "statement": "Exclusion: cystic fibrosis",
+      "value": null,
+      "quote": "Patients with cystic fibrosis",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f32",
+      "category": "exclusion",
+      "statement": "Exclusion: history of liver or kidney disease, or pancreatitis",
+      "value": null,
+      "quote": "History of liver or kidney disease, or pancreatitis",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f33",
+      "category": "exclusion",
+      "statement": "Exclusion: any progressive disease (other than T2D)",
+      "value": null,
+      "quote": "Any progressive disease (other than T2D)",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f34",
+      "category": "population",
+      "statement": "Sex: all",
+      "value": null,
+      "quote": "ALL",
+      "source_path": "protocolSection.eligibilityModule.sex"
+    },
+    {
+      "id": "f35",
+      "category": "population",
+      "statement": "Minimum age 1 year",
+      "value": "1 year",
+      "quote": "1 Year",
+      "source_path": "protocolSection.eligibilityModule.minimumAge"
+    },
+    {
+      "id": "f36",
+      "category": "population",
+      "statement": "Maximum age 18 years",
+      "value": "18 years",
+      "quote": "18 Years",
+      "source_path": "protocolSection.eligibilityModule.maximumAge"
+    },
+    {
+      "id": "f37",
+      "category": "design",
+      "statement": "Non-probability sampling",
+      "value": null,
+      "quote": "NON_PROBABILITY_SAMPLE",
+      "source_path": "protocolSection.eligibilityModule.samplingMethod"
+    },
+    {
+      "id": "f38",
+      "category": "location",
+      "statement": "Site: Femme Mère Enfant Hospital, Hospices Civils de Lyon",
+      "value": null,
+      "quote": "Femme Mère Enfant Hospital, Hospices Civils de Lyon",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+    },
+    {
+      "id": "f39",
+      "category": "location",
+      "statement": "Site city: Bron",
+      "value": null,
+      "quote": "Bron",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+    },
+    {
+      "id": "f40",
+      "category": "location",
+      "statement": "Site country: France",
+      "value": null,
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+    },
+    {
+      "id": "f41",
+      "category": "location",
+      "statement": "Site status: recruiting",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
+    }
+  ],
+  "rejected_facts": [],
+  "readability": {
+    "original": {
+      "lang": "en",
+      "score": 28.76,
+      "raw_score": 28.76,
+      "level": "university_graduate",
+      "method": "flesch_reading_ease",
+      "approximate": true,
+      "words": 648
+    },
+    "simple": {
+      "lang": "fr",
+      "score": 64.48,
+      "raw_score": 64.48,
+      "level": "grade_8_9",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 463
+    },
+    "detailed": {
+      "lang": "fr",
+      "score": 50.66,
+      "raw_score": 50.66,
+      "level": "grade_10_12",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 754
+    }
+  },
+  "verification": {
+    "simple": {
+      "fact_sentences_checked": 31,
+      "fact_sentences_validated": 31,
+      "fact_sentences_flagged": 0
+    },
+    "detailed": {
+      "fact_sentences_checked": 37,
+      "fact_sentences_validated": 37,
+      "fact_sentences_flagged": 0
+    },
+    "facts_extracted": 41,
+    "quotes_found_in_registry": 41
+  },
+  "sentence_lengths": {
+    "simple": {
+      "sentence_count": 33,
+      "mean_sentence_words": 14.03,
+      "max_sentence_words": 19,
+      "sentences_over_15_words": 14
+    },
+    "detailed": {
+      "sentence_count": 42,
+      "mean_sentence_words": 17.95,
+      "max_sentence_words": 37,
+      "sentences_over_15_words": 24
+    }
+  }
+}

@@ -1,0 +1,105 @@
+body.room-mode .hall .journey{min-height:900px}body.room-mode .hall .lantern-scene{min-height:900px}body.room-mode .hall-intro{position:absolute;top:137px;left:7%;right:7%;text-align:center}body.room-mode .hall-intro .eyebrow{color:#e4dcc0;font-size:24px}body.room-mode .hall-intro h1{font-size:60px;margin:17px 0 0}body.room-mode .heroes{position:absolute;top:287px;left:8%;right:8%;display:grid;grid-template-columns:repeat(3,1fr);gap:45px}body.room-mode .hero{position:relative;min-width:0;padding:0 12px 20px;text-align:center;isolation:isolate}body.room-mode .hero-portrait{display:block;width:170px;height:170px;margin:0 auto 24px;position:relative}body.room-mode .hero-portrait:before{content:'';position:absolute;inset:-38px;background:radial-gradient(circle,#f1c66d8a,transparent 68%);opacity:.08;transform:scale(.75);transition:transform 1000ms var(--curve),opacity 1000ms var(--curve);z-index:-1}body.room-mode .hero.selected .hero-portrait:before{opacity:1;transform:scale(1.3)}body.room-mode .hero.selected .hero-portrait svg{opacity:1}body.room-mode .hero-portrait svg{width:100%;height:100%;opacity:.7;transition:opacity 900ms var(--curve)}body.room-mode .hero-number{position:absolute;top:12px;left:21%;font-size:20px;color:#e8d7ad}body.room-mode .hero h2{font-size:36px}body.room-mode .hero p{font-size:24px;line-height:1.3;max-width:360px;margin:14px auto 0;color:#f0eddf}body.room-mode .hero-votes{display:block;font-size:20px;margin-top:14px;color:#e4d6b1}body.room-mode .hero-votes b{font-weight:600}body.room-mode .qr-panel{position:absolute;left:48px;bottom:30px;display:flex;gap:20px;align-items:center;max-width:555px}body.room-mode .qr-code{width:160px;height:160px;padding:10px;background:var(--paper);border-radius:4px;flex-shrink:0}body.room-mode .qr-code svg{width:100%;height:100%}body.room-mode .qr-panel h3{font-size:26px}body.room-mode .qr-panel p{font-size:21px;margin:6px 0}body.room-mode .qr-panel a{font-size:20px;overflow-wrap:anywhere;color:#f6eacb;display:block;max-width:340px}body.room-mode .vote-total{display:block;margin-top:12px;font-size:22px;color:var(--ochre)}body.room-mode .host-controls{position:absolute;bottom:65px;left:62%;transform:translateX(-50%);display:flex;align-items:center;gap:14px;flex-direction:column}body.room-mode .host-next{background:var(--ochre);color:var(--ink);font-size:23px;min-width:290px;min-height:64px}body.room-mode .host-controls>span{font-size:17px;color:#d9dfca}body.room-mode .host-reset{position:absolute;bottom:28px;right:38px;width:48px;font-size:29px}body.room-mode .hall .pocket-host{bottom:140px;right:40px;width:310px}body.room-mode .hall .counter-wrap{top:130px}body.room-mode .hall .digits{font-size:126px;height:124px}body.room-mode .hall .count-label{font-size:27px}body.room-mode .hall .chapter b{font-size:22px}body.room-mode .hall-question{position:absolute;left:27%;right:18%;bottom:240px;text-align:center}body.room-mode .hall-question .eyebrow{color:#dce2ce;font-size:24px}body.room-mode .hall-question h1{font-size:45px;margin:15px 0 28px}body.room-mode .hall-answers{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}body.room-mode .hall-answers .answer{min-width:190px;font-size:25px;gap:22px;min-height:64px}body.room-mode .hall-answers .answer[data-answer='unknown']{background:var(--ink);border-color:#d8debd88;color:var(--paper)}body.room-mode .hall .results{max-width:1320px;padding-top:20px}body.room-mode .hall .results-heading h2{font-size:52px}body.room-mode .hall .results-heading p{font-size:26px}body.room-mode .hall.complete .journey{height:100px;min-height:100px}body.room-mode .connection{position:absolute;bottom:8px;left:48px;font-size:17px;color:var(--coral)}
+@media(min-width:1750px){body.room-mode .hall .journey,body.room-mode .hall .lantern-scene{min-height:100svh}body.room-mode .hall-intro{top:170px}body.room-mode .hall-intro h1{font-size:78px}body.room-mode .heroes{top:340px;left:14%;right:14%}body.room-mode .hero-portrait{width:220px;height:220px}body.room-mode .hero p{font-size:28px}body.room-mode .hall-question{bottom:280px}body.room-mode .hall .results{max-width:1550px}}
+
+body.room-mode .hall.complete .host-reset{display:none}
+
+body.room-mode .product-cards{color:var(--ink)}
+body.room-mode .product-cards .study-list{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+body.room-mode .product-cards .study-card{min-height:220px;padding:20px;gap:10px;transform-origin:center}
+body.room-mode .product-cards .study-card h3{font-size:25px}
+body.room-mode .product-cards .study-type,body.room-mode .product-cards .type-label,body.room-mode .product-cards .study-bottom{font-size:17px}
+body.room-mode .product-cards>.shared-pocket{margin-top:22px;padding:14px 20px;background:var(--ochre);border-radius:8px;color:var(--ink)}
+body.room-mode .product-cards .pocket-count{position:static;border:0;width:30px;height:30px;background:var(--ink);color:var(--paper)}
+@media(max-width:1000px){body.room-mode .product-cards .study-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){body.room-mode .product-cards .study-list{grid-template-columns:1fr}}
+body.room-mode .hall.complete .journey{height:88px;min-height:88px}
+body.room-mode .hall .results{padding-top:8px}
+body.room-mode .hall .results-heading{margin-bottom:18px}
+
+/* The projector keeps its reading scale when the shared product opens. */
+@media screen and (min-width:1100px){
+  body.presentation-mode{
+    --presentation-small:1.375rem;
+    --presentation-body:1.75rem;
+    --presentation-card:1.75rem;
+    --presentation-question:1.875rem;
+  }
+  body.room-mode .product-cards .study-list{gap:16px}
+  body.room-mode .product-cards .study-card{min-height:240px;padding:18px;gap:8px}
+  body.room-mode .product-cards .study-card h3{font-size:var(--presentation-card,1.75rem);line-height:1.15;max-width:100%}
+  body.room-mode .product-cards .study-type,
+  body.room-mode .product-cards .type-label,
+  body.room-mode .product-cards .study-bottom,
+  body.room-mode .product-cards .study-bottom>span,
+  body.room-mode .product-cards .study-index{font-size:var(--presentation-small,1.375rem);line-height:1.25}
+  body.room-mode .product-cards .study-meta{align-items:flex-start}
+  body.room-mode .product-cards .type-label{gap:10px}
+  body.room-mode .product-cards .card-open{width:48px;min-height:48px}
+  body.room-mode .product-cards .study-bottom{gap:14px;padding-top:6px}
+  body.room-mode .hall .results{max-width:1440px;padding-right:40px;padding-left:40px}
+  body.room-mode .hall.complete .journey,body.room-mode .hall.complete header{height:76px;min-height:76px}
+  body.room-mode .hall .results-heading h2{margin:6px 0}
+  body.room-mode .hall .results-heading{margin-bottom:14px}
+  body.room-mode .product-cards>.shared-pocket{font-size:var(--presentation-body,1.75rem);min-height:72px;margin-top:16px;padding:14px 24px}
+  body.room-mode .product-cards .pocket-count{width:40px;height:40px;font-size:var(--presentation-small,1.375rem)}
+  body.room-mode .hall .results-heading .eyebrow,
+  body.room-mode .hall .results footer,
+  body.room-mode .hall .results footer button{font-size:var(--presentation-small,1.375rem)}
+  body.room-mode .paper-dialog{max-width:1080px;padding:40px 48px}
+  body.room-mode .paper-dialog h2{font-size:2.75rem;max-width:none}
+  body.room-mode .paper-dialog h3{font-size:2rem}
+  body.room-mode .paper-dialog p,
+  body.room-mode .paper-dialog blockquote{font-size:var(--presentation-body,1.75rem);line-height:1.4}
+  body.room-mode .paper-dialog .eyebrow,
+  body.room-mode .paper-dialog .primary,
+  body.room-mode .sheet-studies small{font-size:var(--presentation-small,1.375rem)}
+  body.room-mode .sheet-questions li{font-size:var(--presentation-question,1.875rem);line-height:1.4;margin-bottom:24px}
+
+  body.presentation-mode:not(.room-mode) #app{max-width:1440px;padding:0 56px}
+  body.presentation-mode:not(.room-mode) .header{height:104px}
+  body.presentation-mode:not(.room-mode) .header-note{font-size:var(--presentation-small);max-width:none}
+  body.presentation-mode:not(.room-mode) .route{max-width:900px;margin-bottom:40px}
+  body.presentation-mode:not(.room-mode) .route button{font-size:var(--presentation-small);min-height:76px;gap:12px}
+  body.presentation-mode:not(.room-mode) .route-dot{height:40px;width:40px}
+  body.presentation-mode:not(.room-mode) .route::before{top:20px}
+  body.presentation-mode:not(.room-mode) :is(.prepare,.study,.results){max-width:1200px}
+  body.presentation-mode:not(.room-mode) .prepare-heading h1{font-size:3.5rem;line-height:1.08}
+  body.presentation-mode:not(.room-mode) .prepare-heading p{font-size:var(--presentation-body);max-width:55ch;line-height:1.4}
+  body.presentation-mode:not(.room-mode) .prepare-block h2{font-size:2.5rem;line-height:1.15}
+  body.presentation-mode:not(.room-mode) .doctor-question{gap:20px;padding:16px 0}
+  body.presentation-mode:not(.room-mode) .doctor-question label{font-size:var(--presentation-question);gap:20px;line-height:1.4}
+  body.presentation-mode:not(.room-mode) .doctor-question input{width:30px;height:30px;margin-top:6px}
+  body.presentation-mode:not(.room-mode) .doctor-question .icon-button{width:52px;height:56px}
+  body.presentation-mode:not(.room-mode) .doctor-question .icon-button .icon{width:24px;height:24px}
+  body.presentation-mode:not(.room-mode) .composer{min-height:76px}
+  body.presentation-mode:not(.room-mode) .composer input{font-size:var(--presentation-small)}
+  body.presentation-mode:not(.room-mode) :is(.eyebrow,.section-label,.link-button,.back-button,.primary,.secondary,.small-note,.saved-study>span,.stamp,.letter>summary,.letter-actions>p,.letter-actions .primary,.letter-actions .secondary,.passport>.section-label,.passport>.section-label>span){font-size:var(--presentation-small)}
+  body.presentation-mode:not(.room-mode) :is(.primary,.secondary,.link-button,.back-button){min-height:60px}
+  body.presentation-mode:not(.room-mode) :is(.saved-study h3,.letter-text,.print-card p,.closing-note p,.completion p){font-size:var(--presentation-body);line-height:1.4}
+  body.presentation-mode:not(.room-mode) :is(.print-card h2,.completion h2){font-size:2.5rem}
+  body.presentation-mode:not(.room-mode) .study-heading h1{font-size:3rem;max-width:1100px}
+  body.presentation-mode:not(.room-mode) :is(.study-toolbar,.study-facts,.study-actions .link-button,.trust-head,.trust p,.trust>span,.trust a,.title-source p,.more>summary,.location-status){font-size:var(--presentation-small)}
+  body.presentation-mode:not(.room-mode) :is(.nature p,.nature p+p,.verified-phrase p,.more p,.location p,.next-stop p){font-size:var(--presentation-body);line-height:1.4}
+  body.presentation-mode:not(.room-mode) .title-source{max-width:none}
+  body.presentation-mode:not(.room-mode) .title-source p{font-size:var(--presentation-small)}
+  body.presentation-mode:not(.room-mode) :is(.tile>summary h2,.location h3,.section-accordion>summary){font-size:2rem}
+  body.presentation-mode:not(.room-mode) .tile>summary h2{max-width:440px}
+  body.presentation-mode:not(.room-mode) .tile-content{max-width:1100px}
+  body.presentation-mode:not(.room-mode) .shared-pocket{font-size:var(--presentation-body);min-height:80px}
+  body.presentation-mode:not(.room-mode) .study-card h3{font-size:var(--presentation-card)}
+  body.presentation-mode:not(.room-mode) :is(.study-card .study-type,.study-card .type-label,.study-card .study-bottom,.study-card .study-bottom>span,.study-card .study-index){font-size:var(--presentation-small)}
+  body.presentation-mode:not(.room-mode) .dialog{max-width:1000px;padding:36px 44px}
+  body.presentation-mode:not(.room-mode) .dialog h2{font-size:2.75rem}
+  body.presentation-mode:not(.room-mode) .dialog h3{font-size:2rem}
+  body.presentation-mode:not(.room-mode) :is(.dialog-content>p,.citation-fr,blockquote,.dialog textarea){font-size:var(--presentation-body);line-height:1.4}
+  body.presentation-mode:not(.room-mode) :is(.dialog-head>.eyebrow,.source-label,.dialog-content label,.glossary-item){font-size:var(--presentation-small)}
+  body.presentation-mode:not(.room-mode) :is(footer,footer button,footer small){font-size:var(--presentation-small)}
+}
+@media screen and (min-width:1750px){
+  body.presentation-mode{--presentation-small:1.5rem;--presentation-card:2rem;--presentation-question:2rem}
+  body.room-mode .product-cards .study-card{min-height:270px;padding:26px;gap:12px}
+  body.room-mode .product-cards .study-list{gap:20px}
+  body.room-mode .hall .results{max-width:1760px;padding-right:48px;padding-left:48px}
+  body.presentation-mode:not(.room-mode) #app{max-width:1600px;padding:0 64px}
+  body.presentation-mode:not(.room-mode) :is(.prepare,.study,.results){max-width:1360px}
+}

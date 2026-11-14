@@ -1,0 +1,562 @@
+{
+  "outcomes": {
+    "NCT02861781": "validated",
+    "NCT03821636": "validated",
+    "NCT04442334": "validated",
+    "NCT04583800": "validated",
+    "NCT04786262": "validated",
+    "NCT05153070": "validated",
+    "NCT05325710": "validated",
+    "NCT05516576": "validated",
+    "NCT05651724": "validated",
+    "NCT05633810": "validated",
+    "NCT06047262": "validated",
+    "NCT05663515": "validated",
+    "NCT05651919": "validated",
+    "NCT06451757": "validated",
+    "NCT06192693": "validated",
+    "NCT06567990": "validated",
+    "NCT06579404": "validated",
+    "NCT06600555": "partially_validated",
+    "NCT06614101": "validated",
+    "NCT06630182": "partially_validated",
+    "NCT06875167": "validated",
+    "NCT06738849": "validated",
+    "NCT06969391": "validated",
+    "NCT06959797": "validated",
+    "NCT06984185": "validated",
+    "NCT07005986": "validated",
+    "NCT07064473": "validated",
+    "NCT07118098": "validated",
+    "NCT07300293": "partially_validated",
+    "NCT07351045": "validated",
+    "NCT07392437": "validated",
+    "NCT07351058": "validated",
+    "NCT07457580": "validated",
+    "NCT07564414": "validated",
+    "NCT07595549": "validated",
+    "NCT07604922": "validated",
+    "NCT07784725": "validated"
+  },
+  "errors": {},
+  "sentence_lengths": {
+    "NCT02861781": {
+      "simple": {
+        "sentence_count": 33,
+        "mean_sentence_words": 14.39,
+        "max_sentence_words": 22,
+        "sentences_over_15_words": 16
+      },
+      "detailed": {
+        "sentence_count": 41,
+        "mean_sentence_words": 20.54,
+        "max_sentence_words": 52,
+        "sentences_over_15_words": 31
+      }
+    },
+    "NCT03821636": {
+      "simple": {
+        "sentence_count": 36,
+        "mean_sentence_words": 14.53,
+        "max_sentence_words": 27,
+        "sentences_over_15_words": 12
+      },
+      "detailed": {
+        "sentence_count": 42,
+        "mean_sentence_words": 20.4,
+        "max_sentence_words": 38,
+        "sentences_over_15_words": 27
+      }
+    },
+    "NCT04442334": {
+      "simple": {
+        "sentence_count": 33,
+        "mean_sentence_words": 14.58,
+        "max_sentence_words": 26,
+        "sentences_over_15_words": 12
+      },
+      "detailed": {
+        "sentence_count": 47,
+        "mean_sentence_words": 22.13,
+        "max_sentence_words": 65,
+        "sentences_over_15_words": 30
+      }
+    },
+    "NCT04583800": {
+      "simple": {
+        "sentence_count": 31,
+        "mean_sentence_words": 12.81,
+        "max_sentence_words": 23,
+        "sentences_over_15_words": 8
+      },
+      "detailed": {
+        "sentence_count": 38,
+        "mean_sentence_words": 15.68,
+        "max_sentence_words": 31,
+        "sentences_over_15_words": 17
+      }
+    },
+    "NCT04786262": {
+      "simple": {
+        "sentence_count": 31,
+        "mean_sentence_words": 12.19,
+        "max_sentence_words": 24,
+        "sentences_over_15_words": 5
+      },
+      "detailed": {
+        "sentence_count": 40,
+        "mean_sentence_words": 16.7,
+        "max_sentence_words": 39,
+        "sentences_over_15_words": 20
+      }
+    },
+    "NCT05153070": {
+      "simple": {
+        "sentence_count": 35,
+        "mean_sentence_words": 15.23,
+        "max_sentence_words": 25,
+        "sentences_over_15_words": 17
+      },
+      "detailed": {
+        "sentence_count": 43,
+        "mean_sentence_words": 21.63,
+        "max_sentence_words": 50,
+        "sentences_over_15_words": 26
+      }
+    },
+    "NCT05325710": {
+      "simple": {
+        "sentence_count": 33,
+        "mean_sentence_words": 12.39,
+        "max_sentence_words": 21,
+        "sentences_over_15_words": 11
+      },
+      "detailed": {
+        "sentence_count": 40,
+        "mean_sentence_words": 15.57,
+        "max_sentence_words": 29,
+        "sentences_over_15_words": 17
+      }
+    },
+    "NCT05516576": {
+      "simple": {
+        "sentence_count": 33,
+        "mean_sentence_words": 13.12,
+        "max_sentence_words": 22,
+        "sentences_over_15_words": 10
+      },
+      "detailed": {
+        "sentence_count": 38,
+        "mean_sentence_words": 17.84,
+        "max_sentence_words": 42,
+        "sentences_over_15_words": 21
+      }
+    },
+    "NCT05651724": {
+      "simple": {
+        "sentence_count": 35,
+        "mean_sentence_words": 13.71,
+        "max_sentence_words": 21,
+        "sentences_over_15_words": 14
+      },
+      "detailed": {
+        "sentence_count": 47,
+        "mean_sentence_words": 21.81,
+        "max_sentence_words": 49,
+        "sentences_over_15_words": 32
+      }
+    },
+    "NCT05633810": {
+      "simple": {
+        "sentence_count": 35,
+        "mean_sentence_words": 15.77,
+        "max_sentence_words": 28,
+        "sentences_over_15_words": 19
+      },
+      "detailed": {
+        "sentence_count": 39,
+        "mean_sentence_words": 18.85,
+        "max_sentence_words": 38,
+        "sentences_over_15_words": 24
+      }
+    },
+    "NCT06047262": {
+      "simple": {
+        "sentence_count": 35,
+        "mean_sentence_words": 14.2,
+        "max_sentence_words": 25,
+        "sentences_over_15_words": 14
+      },
+      "detailed": {
+        "sentence_count": 43,
+        "mean_sentence_words": 18.77,
+        "max_sentence_words": 34,
+        "sentences_over_15_words": 28
+      }
+    },
+    "NCT05663515": {
+      "simple": {
+        "sentence_count": 30,
+        "mean_sentence_words": 14.0,
+        "max_sentence_words": 24,
+        "sentences_over_15_words": 11
+      },
+      "detailed": {
+        "sentence_count": 37,
+        "mean_sentence_words": 21.78,
+        "max_sentence_words": 44,
+        "sentences_over_15_words": 28
+      }
+    },
+    "NCT05651919": {
+      "simple": {
+        "sentence_count": 34,
+        "mean_sentence_words": 14.5,
+        "max_sentence_words": 20,
+        "sentences_over_15_words": 17
+      },
+      "detailed": {
+        "sentence_count": 42,
+        "mean_sentence_words": 21.81,
+        "max_sentence_words": 61,
+        "sentences_over_15_words": 26
+      }
+    },
+    "NCT06451757": {
+      "simple": {
+        "sentence_count": 38,
+        "mean_sentence_words": 13.76,
+        "max_sentence_words": 25,
+        "sentences_over_15_words": 16
+      },
+      "detailed": {
+        "sentence_count": 47,
+        "mean_sentence_words": 18.6,
+        "max_sentence_words": 47,
+        "sentences_over_15_words": 27
+      }
+    },
+    "NCT06192693": {
+      "simple": {
+        "sentence_count": 34,
+        "mean_sentence_words": 15.94,
+        "max_sentence_words": 25,
+        "sentences_over_15_words": 17
+      },
+      "detailed": {
+        "sentence_count": 44,
+        "mean_sentence_words": 21.27,
+        "max_sentence_words": 42,
+        "sentences_over_15_words": 31
+      }
+    },
+    "NCT06567990": {
+      "simple": {
+        "sentence_count": 31,
+        "mean_sentence_words": 15.65,
+        "max_sentence_words": 26,
+        "sentences_over_15_words": 16
+      },
+      "detailed": {
+        "sentence_count": 43,
+        "mean_sentence_words": 23.4,
+        "max_sentence_words": 57,
+        "sentences_over_15_words": 28
+      }
+    },
+    "NCT06579404": {
+      "simple": {
+        "sentence_count": 34,
+        "mean_sentence_words": 14.03,
+        "max_sentence_words": 29,
+        "sentences_over_15_words": 11
+      },
+      "detailed": {
+        "sentence_count": 42,
+        "mean_sentence_words": 19.81,
+        "max_sentence_words": 35,
+        "sentences_over_15_words": 28
+      }
+    },
+    "NCT06600555": {
+      "simple": {
+        "sentence_count": 32,
+        "mean_sentence_words": 14.12,
+        "max_sentence_words": 28,
+        "sentences_over_15_words": 11
+      },
+      "detailed": {
+        "sentence_count": 38,
+        "mean_sentence_words": 17.13,
+        "max_sentence_words": 46,
+        "sentences_over_15_words": 17
+      }
+    },
+    "NCT06614101": {
+      "simple": {
+        "sentence_count": 32,
+        "mean_sentence_words": 14.44,
+        "max_sentence_words": 28,
+        "sentences_over_15_words": 15
+      },
+      "detailed": {
+        "sentence_count": 38,
+        "mean_sentence_words": 19.05,
+        "max_sentence_words": 43,
+        "sentences_over_15_words": 26
+      }
+    },
+    "NCT06630182": {
+      "simple": {
+        "sentence_count": 35,
+        "mean_sentence_words": 13.63,
+        "max_sentence_words": 31,
+        "sentences_over_15_words": 14
+      },
+      "detailed": {
+        "sentence_count": 42,
+        "mean_sentence_words": 16.62,
+        "max_sentence_words": 48,
+        "sentences_over_15_words": 23
+      }
+    },
+    "NCT06875167": {
+      "simple": {
+        "sentence_count": 32,
+        "mean_sentence_words": 14.75,
+        "max_sentence_words": 25,
+        "sentences_over_15_words": 16
+      },
+      "detailed": {
+        "sentence_count": 39,
+        "mean_sentence_words": 20.13,
+        "max_sentence_words": 32,
+        "sentences_over_15_words": 30
+      }
+    },
+    "NCT06738849": {
+      "simple": {
+        "sentence_count": 34,
+        "mean_sentence_words": 13.94,
+        "max_sentence_words": 21,
+        "sentences_over_15_words": 13
+      },
+      "detailed": {
+        "sentence_count": 44,
+        "mean_sentence_words": 20.93,
+        "max_sentence_words": 50,
+        "sentences_over_15_words": 27
+      }
+    },
+    "NCT06969391": {
+      "simple": {
+        "sentence_count": 31,
+        "mean_sentence_words": 11.39,
+        "max_sentence_words": 20,
+        "sentences_over_15_words": 4
+      },
+      "detailed": {
+        "sentence_count": 39,
+        "mean_sentence_words": 15.49,
+        "max_sentence_words": 31,
+        "sentences_over_15_words": 20
+      }
+    },
+    "NCT06959797": {
+      "simple": {
+        "sentence_count": 35,
+        "mean_sentence_words": 14.37,
+        "max_sentence_words": 23,
+        "sentences_over_15_words": 16
+      },
+      "detailed": {
+        "sentence_count": 42,
+        "mean_sentence_words": 22.02,
+        "max_sentence_words": 51,
+        "sentences_over_15_words": 27
+      }
+    },
+    "NCT06984185": {
+      "simple": {
+        "sentence_count": 33,
+        "mean_sentence_words": 14.03,
+        "max_sentence_words": 19,
+        "sentences_over_15_words": 14
+      },
+      "detailed": {
+        "sentence_count": 42,
+        "mean_sentence_words": 17.95,
+        "max_sentence_words": 37,
+        "sentences_over_15_words": 24
+      }
+    },
+    "NCT07005986": {
+      "simple": {
+        "sentence_count": 33,
+        "mean_sentence_words": 13.85,
+        "max_sentence_words": 22,
+        "sentences_over_15_words": 15
+      },
+      "detailed": {
+        "sentence_count": 41,
+        "mean_sentence_words": 17.73,
+        "max_sentence_words": 37,
+        "sentences_over_15_words": 25
+      }
+    },
+    "NCT07064473": {
+      "simple": {
+        "sentence_count": 36,
+        "mean_sentence_words": 12.14,
+        "max_sentence_words": 22,
+        "sentences_over_15_words": 9
+      },
+      "detailed": {
+        "sentence_count": 44,
+        "mean_sentence_words": 16.75,
+        "max_sentence_words": 43,
+        "sentences_over_15_words": 21
+      }
+    },
+    "NCT07118098": {
+      "simple": {
+        "sentence_count": 33,
+        "mean_sentence_words": 13.7,
+        "max_sentence_words": 22,
+        "sentences_over_15_words": 12
+      },
+      "detailed": {
+        "sentence_count": 39,
+        "mean_sentence_words": 19.92,
+        "max_sentence_words": 50,
+        "sentences_over_15_words": 25
+      }
+    },
+    "NCT07300293": {
+      "simple": {
+        "sentence_count": 32,
+        "mean_sentence_words": 12.88,
+        "max_sentence_words": 20,
+        "sentences_over_15_words": 8
+      },
+      "detailed": {
+        "sentence_count": 37,
+        "mean_sentence_words": 15.73,
+        "max_sentence_words": 38,
+        "sentences_over_15_words": 19
+      }
+    },
+    "NCT07351045": {
+      "simple": {
+        "sentence_count": 34,
+        "mean_sentence_words": 13.91,
+        "max_sentence_words": 23,
+        "sentences_over_15_words": 11
+      },
+      "detailed": {
+        "sentence_count": 39,
+        "mean_sentence_words": 19.56,
+        "max_sentence_words": 52,
+        "sentences_over_15_words": 24
+      }
+    },
+    "NCT07392437": {
+      "simple": {
+        "sentence_count": 33,
+        "mean_sentence_words": 13.06,
+        "max_sentence_words": 20,
+        "sentences_over_15_words": 11
+      },
+      "detailed": {
+        "sentence_count": 42,
+        "mean_sentence_words": 20.76,
+        "max_sentence_words": 55,
+        "sentences_over_15_words": 25
+      }
+    },
+    "NCT07351058": {
+      "simple": {
+        "sentence_count": 33,
+        "mean_sentence_words": 14.52,
+        "max_sentence_words": 41,
+        "sentences_over_15_words": 14
+      },
+      "detailed": {
+        "sentence_count": 45,
+        "mean_sentence_words": 17.93,
+        "max_sentence_words": 43,
+        "sentences_over_15_words": 29
+      }
+    },
+    "NCT07457580": {
+      "simple": {
+        "sentence_count": 33,
+        "mean_sentence_words": 13.48,
+        "max_sentence_words": 22,
+        "sentences_over_15_words": 8
+      },
+      "detailed": {
+        "sentence_count": 40,
+        "mean_sentence_words": 18.7,
+        "max_sentence_words": 34,
+        "sentences_over_15_words": 25
+      }
+    },
+    "NCT07564414": {
+      "simple": {
+        "sentence_count": 34,
+        "mean_sentence_words": 12.38,
+        "max_sentence_words": 33,
+        "sentences_over_15_words": 8
+      },
+      "detailed": {
+        "sentence_count": 45,
+        "mean_sentence_words": 17.62,
+        "max_sentence_words": 36,
+        "sentences_over_15_words": 29
+      }
+    },
+    "NCT07595549": {
+      "simple": {
+        "sentence_count": 36,
+        "mean_sentence_words": 13.72,
+        "max_sentence_words": 38,
+        "sentences_over_15_words": 12
+      },
+      "detailed": {
+        "sentence_count": 39,
+        "mean_sentence_words": 19.49,
+        "max_sentence_words": 44,
+        "sentences_over_15_words": 29
+      }
+    },
+    "NCT07604922": {
+      "simple": {
+        "sentence_count": 34,
+        "mean_sentence_words": 13.21,
+        "max_sentence_words": 21,
+        "sentences_over_15_words": 12
+      },
+      "detailed": {
+        "sentence_count": 42,
+        "mean_sentence_words": 19.1,
+        "max_sentence_words": 52,
+        "sentences_over_15_words": 21
+      }
+    },
+    "NCT07784725": {
+      "simple": {
+        "sentence_count": 35,
+        "mean_sentence_words": 15.0,
+        "max_sentence_words": 26,
+        "sentences_over_15_words": 14
+      },
+      "detailed": {
+        "sentence_count": 43,
+        "mean_sentence_words": 18.65,
+        "max_sentence_words": 47,
+        "sentences_over_15_words": 29
+      }
+    }
+  }
+}

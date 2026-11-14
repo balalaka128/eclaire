@@ -9,7 +9,7 @@ for(const name of ['webkit','chromium']){
  const browser=await engine.launch({headless:true,executablePath:name==='webkit'?'/home/claude/.cache/ms-playwright/webkit-2370/pw_run.sh':'/home/claude/.cache/ms-playwright/chromium-1247/chrome-linux-arm64/chrome',env:{...process.env,__EGL_VENDOR_LIBRARY_FILENAMES:new URL('./egl-mesa.json',import.meta.url).pathname,EGL_PLATFORM:'surfaceless',LIBGL_ALWAYS_SOFTWARE:'1'}});
  const context=await browser.newContext({viewport:{width:390,height:844},deviceScaleFactor:3,isMobile:true,hasTouch:true});
  const page=await context.newPage(), errors=[];page.on('pageerror',e=>errors.push(e.message));
- await page.goto('http://127.0.0.1:4331',{waitUntil:'networkidle'});
+ await page.goto('http://127.0.0.1:4347',{waitUntil:'networkidle'});
  await page.locator('.card-open[data-value="NCT05651919"]').tap();await page.waitForTimeout(700);
  await page.locator('#tile-test>summary').tap();await page.waitForTimeout(400);
  await page.locator('#tile-test .verified-phrase[data-cite]').first().tap();await page.waitForTimeout(150);

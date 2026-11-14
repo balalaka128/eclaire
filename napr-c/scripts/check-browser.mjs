@@ -11,14 +11,14 @@ for(const kind of process.argv.slice(2).length?process.argv.slice(2):['chromium'
   const page=await context.newPage();
   const errors=[], external=[];
   page.on('pageerror',e=>errors.push(e.message));
-  page.on('request',r=>{if(!r.url().startsWith('http://127.0.0.1:4331'))external.push(r.url());});
+  page.on('request',r=>{if(!r.url().startsWith('http://127.0.0.1:4347'))external.push(r.url());});
   await page.addInitScript(()=>{
     window.__metrics={cls:0,tasks:[],scrollTasks:[],scrolling:false,frames:[]};
     if(PerformanceObserver.supportedEntryTypes.includes('layout-shift'))new PerformanceObserver(list=>{for(const e of list.getEntries())if(!e.hadRecentInput)window.__metrics.cls+=e.value;}).observe({type:'layout-shift',buffered:true});
     if(PerformanceObserver.supportedEntryTypes.includes('longtask'))new PerformanceObserver(list=>{for(const e of list.getEntries()){window.__metrics.tasks.push(e.duration);if(window.__metrics.scrolling)window.__metrics.scrollTasks.push(e.duration);}}).observe({type:'longtask',buffered:true});
     window.__printCalls=0;window.print=()=>{window.__printCalls++;};
   });
-  await page.goto('http://127.0.0.1:4331',{waitUntil:'networkidle'});
+  await page.goto('http://127.0.0.1:4347',{waitUntil:'networkidle'});
   await page.waitForTimeout(700);
   const loadMetrics=await page.evaluate(()=>({fcp:performance.getEntriesByName('first-contentful-paint')[0]?.startTime||null,cls:window.__metrics.cls,bytes:performance.getEntriesByType('resource').filter(x=>!x.name.endsWith('studies.json')).reduce((n,x)=>n+x.decodedBodySize,0)}));
   assert.equal(await page.locator('main h1').count(),1);
@@ -114,7 +114,7 @@ for(const kind of process.argv.slice(2).length?process.argv.slice(2):['chromium'
   checks.push({browser:kind,viewport:'390×844 @3x',scenario:'Pour moi → type 2 → 55–64 → Lyon → près de chez moi',results:count,load:loadMetrics,scrollLongTasks:metrics.scrollTasks,errors,externalRequests:external,passed:true});
   if(kind==='chromium'){
     const desktop=await browser.newPage({viewport:{width:1440,height:1000}});
-    await desktop.goto('http://127.0.0.1:4331',{waitUntil:'networkidle'});await desktop.screenshot({path:'.tmp/desktop.png'});
+    await desktop.goto('http://127.0.0.1:4347',{waitUntil:'networkidle'});await desktop.screenshot({path:'.tmp/desktop.png'});
     assert.equal(await desktop.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
   }
   await browser.close();
