@@ -1,0 +1,3308 @@
+{
+  "title": {
+    "text": "CagriSema et sémaglutide : une étude sur la perte de poids",
+    "fact_ids": [
+      "f1",
+      "f17"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "CagriSema et sémaglutide : une étude sur la perte de poids",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "A Clinical Study to Compare Efficacy and Safety of Two Different Doses of CagriSema and Semaglutide in Participants With Obesity With or Without Type 2 Diabetes",
+        "source_path": "protocolSection.identificationModule.officialTitle"
+      },
+      {
+        "fact_id": "f17",
+        "quote": "The purpose of the study is to find out how safe and effective CagriSema is for body weight loss in these participants.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Cette étude compare l’efficacité et la sécurité de 2 doses de CagriSema et du sémaglutide chez des adultes ayant une obésité, avec ou sans diabète de type 2.",
+    "fact_ids": [
+      "f1",
+      "f113"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Cette étude compare l’efficacité et la sécurité de 2 doses de CagriSema et du sémaglutide chez des adultes ayant une obésité, avec ou sans diabète de type 2.",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "A Clinical Study to Compare Efficacy and Safety of Two Different Doses of CagriSema and Semaglutide in Participants With Obesity With or Without Type 2 Diabetes",
+        "source_path": "protocolSection.identificationModule.officialTitle"
+      },
+      {
+        "fact_id": "f113",
+        "quote": "* Age 18 years or above at the time of signing the informed consent.",
+        "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+      }
+    ]
+  },
+  "correction_attempted": false,
+  "corrected_sentences": 0,
+  "initially_flagged_sentences": 0,
+  "correction_error": null,
+  "status": "validated",
+  "sections": [
+    {
+      "heading": "Explique-moi ce projet",
+      "simple": [
+        {
+          "text": "Cette étude cherche à évaluer CagriSema pour la perte de poids et à vérifier sa sécurité.",
+          "fact_ids": [
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Cette étude cherche à évaluer CagriSema pour la perte de poids et à vérifier sa sécurité.",
+          "original": [
+            {
+              "fact_id": "f17",
+              "quote": "The purpose of the study is to find out how safe and effective CagriSema is for body weight loss in these participants.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Elle compare 2 doses de CagriSema au sémaglutide.",
+          "fact_ids": [
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle compare 2 doses de CagriSema au sémaglutide.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "A Clinical Study to Compare Efficacy and Safety of Two Different Doses of CagriSema and Semaglutide in Participants With Obesity With or Without Type 2 Diabetes",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            }
+          ]
+        },
+        {
+          "text": "Elle concerne des personnes ayant une obésité, avec ou sans diabète de type 2.",
+          "fact_ids": [
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle concerne des personnes ayant une obésité, avec ou sans diabète de type 2.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "A Clinical Study to Compare Efficacy and Safety of Two Different Doses of CagriSema and Semaglutide in Participants With Obesity With or Without Type 2 Diabetes",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L’étude vise à comparer l’efficacité et la sécurité de 2 doses de CagriSema et du sémaglutide pour la perte de poids.",
+          "fact_ids": [
+            "f1",
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’étude vise à comparer l’efficacité et la sécurité de 2 doses de CagriSema et du sémaglutide pour la perte de poids.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "A Clinical Study to Compare Efficacy and Safety of Two Different Doses of CagriSema and Semaglutide in Participants With Obesity With or Without Type 2 Diabetes",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "The purpose of the study is to find out how safe and effective CagriSema is for body weight loss in these participants.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Elle concerne des adultes ayant une obésité, avec ou sans diabète de type 2.",
+          "fact_ids": [
+            "f1",
+            "f113"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle concerne des adultes ayant une obésité, avec ou sans diabète de type 2.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "A Clinical Study to Compare Efficacy and Safety of Two Different Doses of CagriSema and Semaglutide in Participants With Obesity With or Without Type 2 Diabetes",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            },
+            {
+              "fact_id": "f113",
+              "quote": "* Age 18 years or above at the time of signing the informed consent.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "CagriSema associe le cagrilintide et le sémaglutide.",
+          "fact_ids": [
+            "f43"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "CagriSema associe le cagrilintide et le sémaglutide.",
+          "original": [
+            {
+              "fact_id": "f43",
+              "quote": "Cagrisema (Cagrilintide and Semaglutide) will be administered subcutaneously.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "CagriSema est un médicament à l’étude, tandis que le sémaglutide peut déjà être prescrit.",
+          "fact_ids": [
+            "f18"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "CagriSema est un médicament à l’étude, tandis que le sémaglutide peut déjà être prescrit.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "CagriSema is a new study medicine being tested, while semaglutide is a medicine that doctors can already prescribe.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "La fin de l’étude est prévue le 19 avril 2028.",
+          "fact_ids": [
+            "f8",
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La fin de l’étude est prévue le 19 avril 2028.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "2028-04-19",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            },
+            {
+              "fact_id": "f9",
+              "quote": "ESTIMATED",
+              "source_path": "protocolSection.statusModule.completionDateStruct.type"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f17",
+          "quote": "The purpose of the study is to find out how safe and effective CagriSema is for body weight loss in these participants.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f1",
+          "quote": "A Clinical Study to Compare Efficacy and Safety of Two Different Doses of CagriSema and Semaglutide in Participants With Obesity With or Without Type 2 Diabetes",
+          "source_path": "protocolSection.identificationModule.officialTitle"
+        },
+        {
+          "fact_id": "f113",
+          "quote": "* Age 18 years or above at the time of signing the informed consent.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f43",
+          "quote": "Cagrisema (Cagrilintide and Semaglutide) will be administered subcutaneously.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "CagriSema is a new study medicine being tested, while semaglutide is a medicine that doctors can already prescribe.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f8",
+          "quote": "2028-04-19",
+          "source_path": "protocolSection.statusModule.completionDateStruct.date"
+        },
+        {
+          "fact_id": "f9",
+          "quote": "ESTIMATED",
+          "source_path": "protocolSection.statusModule.completionDateStruct.type"
+        }
+      ]
+    },
+    {
+      "heading": "Pour qui est-ce fait ?",
+      "simple": [
+        {
+          "text": "L’étude concerne les personnes de 18 ans ou plus ayant un indice de masse corporelle (IMC) d’au moins 35,0 kg/m².",
+          "fact_ids": [
+            "f113",
+            "f114",
+            "f51"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’étude concerne les personnes de 18 ans ou plus ayant un indice de masse corporelle (IMC) d’au moins 35,0 kg/m².",
+          "original": [
+            {
+              "fact_id": "f113",
+              "quote": "* Age 18 years or above at the time of signing the informed consent.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f114",
+              "quote": "* BMI≥ 35.0 kg/m\\^2.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f51",
+              "quote": "Change in Body Mass Index (BMI)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+            }
+          ]
+        },
+        {
+          "text": "Un changement de poids déclaré de plus de 5 % dans les 90 jours avant la sélection empêche la participation.",
+          "fact_ids": [
+            "f118"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un changement de poids déclaré de plus de 5 % dans les 90 jours avant la sélection empêche la participation.",
+          "original": [
+            {
+              "fact_id": "f118",
+              "quote": "* A self-reported change in body weight \\> 5% within 90 days before screening, irrespective of medical records.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "L’utilisation de médicaments agissant sur le GLP-1 ou d’analogues de l’amyline dans les 6 mois avant la sélection empêche aussi la participation.",
+          "fact_ids": [
+            "f119"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’utilisation de médicaments agissant sur le GLP-1 ou d’analogues de l’amyline dans les 6 mois avant la sélection empêche aussi la participation.",
+          "original": [
+            {
+              "fact_id": "f119",
+              "quote": "* Use of any glucagon-like-peptide-1 receptor agonist (GLP-1 RA), including medication with GLP-1 RA activity, or amylin analogues, including medication with amylin activity, within 6 months before screening.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "D'autres critères existent, le centre les vérifiera.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres critères existent, le centre les vérifiera.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Les participants doivent avoir au moins 18 ans lors de la signature du consentement et un indice de masse corporelle (IMC) d’au moins 35,0 kg/m².",
+          "fact_ids": [
+            "f113",
+            "f114",
+            "f51"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participants doivent avoir au moins 18 ans lors de la signature du consentement et un indice de masse corporelle (IMC) d’au moins 35,0 kg/m².",
+          "original": [
+            {
+              "fact_id": "f113",
+              "quote": "* Age 18 years or above at the time of signing the informed consent.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f114",
+              "quote": "* BMI≥ 35.0 kg/m\\^2.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f51",
+              "quote": "Change in Body Mass Index (BMI)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+            }
+          ]
+        },
+        {
+          "text": "L’étude accepte les personnes de tous sexes et de toutes identités de genre.",
+          "fact_ids": [
+            "f112",
+            "f120"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’étude accepte les personnes de tous sexes et de toutes identités de genre.",
+          "original": [
+            {
+              "fact_id": "f112",
+              "quote": "* Male or female (sex assigned at birth, inclusive of all gender identities).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f120",
+              "quote": "ALL",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            }
+          ]
+        },
+        {
+          "text": "Pour les personnes sans diabète de type 2, les critères demandent l’absence d’antécédent de ce diabète et une HbA1c inférieure à 6,5 % (48 mmol/mol).",
+          "fact_ids": [
+            "f115"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pour les personnes sans diabète de type 2, les critères demandent l’absence d’antécédent de ce diabète et une HbA1c inférieure à 6,5 % (48 mmol/mol).",
+          "original": [
+            {
+              "fact_id": "f115",
+              "quote": "Participants without T2D: No history of T2D and HbA1c \\< 6.5% (48 millimoles per mole (mmol/mol))",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Pour les personnes ayant un diabète de type 2, les critères demandent un antécédent de ce diabète et une HbA1c inférieure à 10 % (inférieure à 86 mmol/mol).",
+          "fact_ids": [
+            "f116"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pour les personnes ayant un diabète de type 2, les critères demandent un antécédent de ce diabète et une HbA1c inférieure à 10 % (inférieure à 86 mmol/mol).",
+          "original": [
+            {
+              "fact_id": "f116",
+              "quote": "Participants with T2D: A history of T2D and HbA1c \\< 10% (\\< 86 mmol/mol).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Si une personne sans antécédent de diabète présente une HbA1c d’au moins 6,5 % (48 mmol/mol) lors de la sélection, le médecin investigateur ou son soignant doit confirmer le diagnostic de diabète de type 2 avant l’attribution du groupe.",
+          "fact_ids": [
+            "f117"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Si une personne sans antécédent de diabète présente une HbA1c d’au moins 6,5 % (48 mmol/mol) lors de la sélection, le médecin investigateur ou son soignant doit confirmer le diagnostic de diabète de type 2 avant l’attribution du groupe.",
+          "original": [
+            {
+              "fact_id": "f117",
+              "quote": "If a participant without a history of diabetes during the screening period receives an HbA1c result of 6.5% (48 mmol/mol) or higher, the investigator or the participant's healthcare provider must confirm the diagnosis of type 2 diabetes before the participant is randomised.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Une variation de poids déclarée de plus de 5 % dans les 90 jours avant la sélection exclut la participation, indépendamment du dossier médical.",
+          "fact_ids": [
+            "f118"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une variation de poids déclarée de plus de 5 % dans les 90 jours avant la sélection exclut la participation, indépendamment du dossier médical.",
+          "original": [
+            {
+              "fact_id": "f118",
+              "quote": "* A self-reported change in body weight \\> 5% within 90 days before screening, irrespective of medical records.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "L’utilisation, dans les 6 mois avant la sélection, d’un agoniste des récepteurs du GLP-1 ou d’un analogue de l’amyline, y compris d’un médicament ayant l’une de ces activités, exclut aussi la participation.",
+          "fact_ids": [
+            "f119"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’utilisation, dans les 6 mois avant la sélection, d’un agoniste des récepteurs du GLP-1 ou d’un analogue de l’amyline, y compris d’un médicament ayant l’une de ces activités, exclut aussi la participation.",
+          "original": [
+            {
+              "fact_id": "f119",
+              "quote": "* Use of any glucagon-like-peptide-1 receptor agonist (GLP-1 RA), including medication with GLP-1 RA activity, or amylin analogues, including medication with amylin activity, within 6 months before screening.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "D'autres critères existent, le centre les vérifiera.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres critères existent, le centre les vérifiera.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f113",
+          "quote": "* Age 18 years or above at the time of signing the informed consent.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f114",
+          "quote": "* BMI≥ 35.0 kg/m\\^2.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f51",
+          "quote": "Change in Body Mass Index (BMI)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+        },
+        {
+          "fact_id": "f118",
+          "quote": "* A self-reported change in body weight \\> 5% within 90 days before screening, irrespective of medical records.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f119",
+          "quote": "* Use of any glucagon-like-peptide-1 receptor agonist (GLP-1 RA), including medication with GLP-1 RA activity, or amylin analogues, including medication with amylin activity, within 6 months before screening.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f112",
+          "quote": "* Male or female (sex assigned at birth, inclusive of all gender identities).",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f120",
+          "quote": "ALL",
+          "source_path": "protocolSection.eligibilityModule.sex"
+        },
+        {
+          "fact_id": "f115",
+          "quote": "Participants without T2D: No history of T2D and HbA1c \\< 6.5% (48 millimoles per mole (mmol/mol))",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f116",
+          "quote": "Participants with T2D: A history of T2D and HbA1c \\< 10% (\\< 86 mmol/mol).",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f117",
+          "quote": "If a participant without a history of diabetes during the screening period receives an HbA1c result of 6.5% (48 mmol/mol) or higher, the investigator or the participant's healthcare provider must confirm the diagnosis of type 2 diabetes before the participant is randomised.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        }
+      ]
+    },
+    {
+      "heading": "À quoi ressemblera ma participation ?",
+      "simple": [
+        {
+          "text": "La participation devrait durer environ 83 semaines.",
+          "fact_ids": [
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La participation devrait durer environ 83 semaines.",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "The study will last for about 83 weeks",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Le hasard détermine le groupe : CagriSema à la dose de niveau 1, CagriSema à la dose de niveau 2 ou sémaglutide.",
+          "fact_ids": [
+            "f24",
+            "f34",
+            "f37",
+            "f40"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le hasard détermine le groupe : CagriSema à la dose de niveau 1, CagriSema à la dose de niveau 2 ou sémaglutide.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "RANDOMIZED",
+              "source_path": "protocolSection.designModule.designInfo.allocation"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "Cagrisema - dose level 1",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+            },
+            {
+              "fact_id": "f37",
+              "quote": "Cagrisema - dose level 2",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
+            },
+            {
+              "fact_id": "f40",
+              "quote": "Semaglutide",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[2].label"
+            }
+          ]
+        },
+        {
+          "text": "Chaque groupe reçoit une injection sous la peau 1 fois par semaine pendant 72 semaines.",
+          "fact_ids": [
+            "f36",
+            "f39",
+            "f42"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Chaque groupe reçoit une injection sous la peau 1 fois par semaine pendant 72 semaines.",
+          "original": [
+            {
+              "fact_id": "f36",
+              "quote": "Participants will receive CagriSema at dose level 1 once weekly subcutaneously during the treatment period for 72 weeks.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            },
+            {
+              "fact_id": "f39",
+              "quote": "Participants will receive CagriSema at dose level 2 once weekly subcutaneously during the treatment period for 72 weeks.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+            },
+            {
+              "fact_id": "f42",
+              "quote": "Participants will receive Semaglutide once weekly subcutaneously during the treatment period for 72 weeks.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[2].description"
+            }
+          ]
+        },
+        {
+          "text": "Quels examens sont prévus ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels examens sont prévus ?",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "La participation devrait durer environ 83 semaines.",
+          "fact_ids": [
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La participation devrait durer environ 83 semaines.",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "The study will last for about 83 weeks",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Les participants sont répartis au hasard entre CagriSema à la dose de niveau 1, CagriSema à la dose de niveau 2 et le sémaglutide.",
+          "fact_ids": [
+            "f24",
+            "f34",
+            "f37",
+            "f40"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participants sont répartis au hasard entre CagriSema à la dose de niveau 1, CagriSema à la dose de niveau 2 et le sémaglutide.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "RANDOMIZED",
+              "source_path": "protocolSection.designModule.designInfo.allocation"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "Cagrisema - dose level 1",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+            },
+            {
+              "fact_id": "f37",
+              "quote": "Cagrisema - dose level 2",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
+            },
+            {
+              "fact_id": "f40",
+              "quote": "Semaglutide",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[2].label"
+            }
+          ]
+        },
+        {
+          "text": "Dans chaque groupe, le traitement est administré par injection sous la peau 1 fois par semaine pendant 72 semaines.",
+          "fact_ids": [
+            "f36",
+            "f39",
+            "f42"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Dans chaque groupe, le traitement est administré par injection sous la peau 1 fois par semaine pendant 72 semaines.",
+          "original": [
+            {
+              "fact_id": "f36",
+              "quote": "Participants will receive CagriSema at dose level 1 once weekly subcutaneously during the treatment period for 72 weeks.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            },
+            {
+              "fact_id": "f39",
+              "quote": "Participants will receive CagriSema at dose level 2 once weekly subcutaneously during the treatment period for 72 weeks.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+            },
+            {
+              "fact_id": "f42",
+              "quote": "Participants will receive Semaglutide once weekly subcutaneously during the treatment period for 72 weeks.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[2].description"
+            }
+          ]
+        },
+        {
+          "text": "Les participants, les soignants, les investigateurs et les personnes évaluant les résultats ne connaissent pas le traitement attribué.",
+          "fact_ids": [
+            "f29",
+            "f30",
+            "f31",
+            "f32"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participants, les soignants, les investigateurs et les personnes évaluant les résultats ne connaissent pas le traitement attribué.",
+          "original": [
+            {
+              "fact_id": "f29",
+              "quote": "PARTICIPANT",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[0]"
+            },
+            {
+              "fact_id": "f30",
+              "quote": "CARE_PROVIDER",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[1]"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "INVESTIGATOR",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[2]"
+            },
+            {
+              "fact_id": "f32",
+              "quote": "OUTCOMES_ASSESSOR",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[3]"
+            }
+          ]
+        },
+        {
+          "text": "L’évolution du poids sera évaluée en pourcentage entre l’attribution du groupe à la semaine 0 et la fin du traitement à la semaine 72.",
+          "fact_ids": [
+            "f45",
+            "f46",
+            "f47"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’évolution du poids sera évaluée en pourcentage entre l’attribution du groupe à la semaine 0 et la fin du traitement à la semaine 72.",
+          "original": [
+            {
+              "fact_id": "f45",
+              "quote": "Relative change in body weight",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f46",
+              "quote": "Measured as percentage (%).",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            },
+            {
+              "fact_id": "f47",
+              "quote": "From randomisation (week 0) to end of treatment (week 72)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Les évaluations prévues comprennent aussi la qualité de vie liée à la santé et le fonctionnement physique lié au poids.",
+          "fact_ids": [
+            "f88",
+            "f89",
+            "f94",
+            "f95"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les évaluations prévues comprennent aussi la qualité de vie liée à la santé et le fonctionnement physique lié au poids.",
+          "original": [
+            {
+              "fact_id": "f88",
+              "quote": "Change in Short-Form-36 Health Survey Version 2.0 (SF-36v2) physical Function",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[18].measure"
+            },
+            {
+              "fact_id": "f89",
+              "quote": "The SF-36v2 acute measures health-related quality of life (HRQOL).",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[18].description"
+            },
+            {
+              "fact_id": "f94",
+              "quote": "Change in Impact of Weight on Quality of Life-Lite Clinical Trials (IWQOL-Lite-CT) physical function",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[19].measure"
+            },
+            {
+              "fact_id": "f95",
+              "quote": "IWQOL-Lite-CT measures weight-related physical and psychosocial functioning.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[19].description"
+            }
+          ]
+        },
+        {
+          "text": "Les événements indésirables survenant pendant l’étude, y compris les événements graves, seront comptés de la semaine 0 à la semaine 80.",
+          "fact_ids": [
+            "f106",
+            "f107",
+            "f108",
+            "f109",
+            "f110",
+            "f111"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les événements indésirables survenant pendant l’étude, y compris les événements graves, seront comptés de la semaine 0 à la semaine 80.",
+          "original": [
+            {
+              "fact_id": "f106",
+              "quote": "Number of treatment-emergent adverse events (TEAEs)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[23].measure"
+            },
+            {
+              "fact_id": "f107",
+              "quote": "Measured in number of events.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[23].description"
+            },
+            {
+              "fact_id": "f108",
+              "quote": "From randomisation (week 0) to end of study (week 80)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[23].timeFrame"
+            },
+            {
+              "fact_id": "f109",
+              "quote": "Number of treatment-emergent serious adverse events (TESAEs)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[24].measure"
+            },
+            {
+              "fact_id": "f110",
+              "quote": "Measured in number of events.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[24].description"
+            },
+            {
+              "fact_id": "f111",
+              "quote": "From randomisation (week 0) to end of study (week 80)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[24].timeFrame"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f19",
+          "quote": "The study will last for about 83 weeks",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "RANDOMIZED",
+          "source_path": "protocolSection.designModule.designInfo.allocation"
+        },
+        {
+          "fact_id": "f34",
+          "quote": "Cagrisema - dose level 1",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+        },
+        {
+          "fact_id": "f37",
+          "quote": "Cagrisema - dose level 2",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
+        },
+        {
+          "fact_id": "f40",
+          "quote": "Semaglutide",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[2].label"
+        },
+        {
+          "fact_id": "f36",
+          "quote": "Participants will receive CagriSema at dose level 1 once weekly subcutaneously during the treatment period for 72 weeks.",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+        },
+        {
+          "fact_id": "f39",
+          "quote": "Participants will receive CagriSema at dose level 2 once weekly subcutaneously during the treatment period for 72 weeks.",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+        },
+        {
+          "fact_id": "f42",
+          "quote": "Participants will receive Semaglutide once weekly subcutaneously during the treatment period for 72 weeks.",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[2].description"
+        },
+        {
+          "fact_id": "f29",
+          "quote": "PARTICIPANT",
+          "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[0]"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "CARE_PROVIDER",
+          "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[1]"
+        },
+        {
+          "fact_id": "f31",
+          "quote": "INVESTIGATOR",
+          "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[2]"
+        },
+        {
+          "fact_id": "f32",
+          "quote": "OUTCOMES_ASSESSOR",
+          "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[3]"
+        },
+        {
+          "fact_id": "f45",
+          "quote": "Relative change in body weight",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f46",
+          "quote": "Measured as percentage (%).",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f47",
+          "quote": "From randomisation (week 0) to end of treatment (week 72)",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f88",
+          "quote": "Change in Short-Form-36 Health Survey Version 2.0 (SF-36v2) physical Function",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[18].measure"
+        },
+        {
+          "fact_id": "f89",
+          "quote": "The SF-36v2 acute measures health-related quality of life (HRQOL).",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[18].description"
+        },
+        {
+          "fact_id": "f94",
+          "quote": "Change in Impact of Weight on Quality of Life-Lite Clinical Trials (IWQOL-Lite-CT) physical function",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[19].measure"
+        },
+        {
+          "fact_id": "f95",
+          "quote": "IWQOL-Lite-CT measures weight-related physical and psychosocial functioning.",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[19].description"
+        },
+        {
+          "fact_id": "f106",
+          "quote": "Number of treatment-emergent adverse events (TEAEs)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[23].measure"
+        },
+        {
+          "fact_id": "f107",
+          "quote": "Measured in number of events.",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[23].description"
+        },
+        {
+          "fact_id": "f108",
+          "quote": "From randomisation (week 0) to end of study (week 80)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[23].timeFrame"
+        },
+        {
+          "fact_id": "f109",
+          "quote": "Number of treatment-emergent serious adverse events (TESAEs)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[24].measure"
+        },
+        {
+          "fact_id": "f110",
+          "quote": "Measured in number of events.",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[24].description"
+        },
+        {
+          "fact_id": "f111",
+          "quote": "From randomisation (week 0) to end of study (week 80)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[24].timeFrame"
+        }
+      ]
+    },
+    {
+      "heading": "Pourquoi participer ?",
+      "simple": [
+        {
+          "text": "L’étude cherche à mieux connaître les effets de CagriSema sur le poids.",
+          "fact_ids": [
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’étude cherche à mieux connaître les effets de CagriSema sur le poids.",
+          "original": [
+            {
+              "fact_id": "f17",
+              "quote": "The purpose of the study is to find out how safe and effective CagriSema is for body weight loss in these participants.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Elle vise aussi à évaluer sa sécurité.",
+          "fact_ids": [
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle vise aussi à évaluer sa sécurité.",
+          "original": [
+            {
+              "fact_id": "f17",
+              "quote": "The purpose of the study is to find out how safe and effective CagriSema is for body weight loss in these participants.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L’objectif est de déterminer l’efficacité et la sécurité de CagriSema pour la perte de poids chez les personnes concernées.",
+          "fact_ids": [
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’objectif est de déterminer l’efficacité et la sécurité de CagriSema pour la perte de poids chez les personnes concernées.",
+          "original": [
+            {
+              "fact_id": "f17",
+              "quote": "The purpose of the study is to find out how safe and effective CagriSema is for body weight loss in these participants.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "La comparaison des traitements portera principalement sur l’évolution du poids en pourcentage entre les semaines 0 et 72.",
+          "fact_ids": [
+            "f1",
+            "f45",
+            "f46",
+            "f47"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La comparaison des traitements portera principalement sur l’évolution du poids en pourcentage entre les semaines 0 et 72.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "A Clinical Study to Compare Efficacy and Safety of Two Different Doses of CagriSema and Semaglutide in Participants With Obesity With or Without Type 2 Diabetes",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            },
+            {
+              "fact_id": "f45",
+              "quote": "Relative change in body weight",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f46",
+              "quote": "Measured as percentage (%).",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            },
+            {
+              "fact_id": "f47",
+              "quote": "From randomisation (week 0) to end of treatment (week 72)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "L’étude prévoit aussi d’évaluer l’évolution du tour de taille en centimètres entre les semaines 0 et 72.",
+          "fact_ids": [
+            "f60",
+            "f61",
+            "f62"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’étude prévoit aussi d’évaluer l’évolution du tour de taille en centimètres entre les semaines 0 et 72.",
+          "original": [
+            {
+              "fact_id": "f60",
+              "quote": "Change in waist circumference",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].measure"
+            },
+            {
+              "fact_id": "f61",
+              "quote": "Measured in centimetre (cm).",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].description"
+            },
+            {
+              "fact_id": "f62",
+              "quote": "From randomisation (week 0) to end of treatment (week 72)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "La sécurité sera notamment évaluée en comptant les événements indésirables et les événements indésirables graves jusqu’à la semaine 80.",
+          "fact_ids": [
+            "f106",
+            "f107",
+            "f108",
+            "f109",
+            "f110",
+            "f111"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La sécurité sera notamment évaluée en comptant les événements indésirables et les événements indésirables graves jusqu’à la semaine 80.",
+          "original": [
+            {
+              "fact_id": "f106",
+              "quote": "Number of treatment-emergent adverse events (TEAEs)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[23].measure"
+            },
+            {
+              "fact_id": "f107",
+              "quote": "Measured in number of events.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[23].description"
+            },
+            {
+              "fact_id": "f108",
+              "quote": "From randomisation (week 0) to end of study (week 80)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[23].timeFrame"
+            },
+            {
+              "fact_id": "f109",
+              "quote": "Number of treatment-emergent serious adverse events (TESAEs)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[24].measure"
+            },
+            {
+              "fact_id": "f110",
+              "quote": "Measured in number of events.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[24].description"
+            },
+            {
+              "fact_id": "f111",
+              "quote": "From randomisation (week 0) to end of study (week 80)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[24].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f17",
+          "quote": "The purpose of the study is to find out how safe and effective CagriSema is for body weight loss in these participants.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f1",
+          "quote": "A Clinical Study to Compare Efficacy and Safety of Two Different Doses of CagriSema and Semaglutide in Participants With Obesity With or Without Type 2 Diabetes",
+          "source_path": "protocolSection.identificationModule.officialTitle"
+        },
+        {
+          "fact_id": "f45",
+          "quote": "Relative change in body weight",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f46",
+          "quote": "Measured as percentage (%).",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f47",
+          "quote": "From randomisation (week 0) to end of treatment (week 72)",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f60",
+          "quote": "Change in waist circumference",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].measure"
+        },
+        {
+          "fact_id": "f61",
+          "quote": "Measured in centimetre (cm).",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].description"
+        },
+        {
+          "fact_id": "f62",
+          "quote": "From randomisation (week 0) to end of treatment (week 72)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].timeFrame"
+        },
+        {
+          "fact_id": "f106",
+          "quote": "Number of treatment-emergent adverse events (TEAEs)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[23].measure"
+        },
+        {
+          "fact_id": "f107",
+          "quote": "Measured in number of events.",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[23].description"
+        },
+        {
+          "fact_id": "f108",
+          "quote": "From randomisation (week 0) to end of study (week 80)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[23].timeFrame"
+        },
+        {
+          "fact_id": "f109",
+          "quote": "Number of treatment-emergent serious adverse events (TESAEs)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[24].measure"
+        },
+        {
+          "fact_id": "f110",
+          "quote": "Measured in number of events.",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[24].description"
+        },
+        {
+          "fact_id": "f111",
+          "quote": "From randomisation (week 0) to end of study (week 80)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[24].timeFrame"
+        }
+      ]
+    },
+    {
+      "heading": "Que demander à votre médecin ?",
+      "simple": [
+        {
+          "text": "Comment mon IMC et mes antécédents de diabète se situent-ils par rapport aux critères de l’étude ?",
+          "fact_ids": [
+            "f114",
+            "f115",
+            "f116"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment mon IMC et mes antécédents de diabète se situent-ils par rapport aux critères de l’étude ?",
+          "original": [
+            {
+              "fact_id": "f114",
+              "quote": "* BMI≥ 35.0 kg/m\\^2.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f115",
+              "quote": "Participants without T2D: No history of T2D and HbA1c \\< 6.5% (48 millimoles per mole (mmol/mol))",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f116",
+              "quote": "Participants with T2D: A history of T2D and HbA1c \\< 10% (\\< 86 mmol/mol).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Comment s’organisent les injections hebdomadaires pendant les 72 semaines de traitement ?",
+          "fact_ids": [
+            "f36",
+            "f39",
+            "f42"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment s’organisent les injections hebdomadaires pendant les 72 semaines de traitement ?",
+          "original": [
+            {
+              "fact_id": "f36",
+              "quote": "Participants will receive CagriSema at dose level 1 once weekly subcutaneously during the treatment period for 72 weeks.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            },
+            {
+              "fact_id": "f39",
+              "quote": "Participants will receive CagriSema at dose level 2 once weekly subcutaneously during the treatment period for 72 weeks.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+            },
+            {
+              "fact_id": "f42",
+              "quote": "Participants will receive Semaglutide once weekly subcutaneously during the treatment period for 72 weeks.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[2].description"
+            }
+          ]
+        },
+        {
+          "text": "Comment organiser les déplacements et les rendez-vous ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Comment mon IMC, mes antécédents de diabète et mon HbA1c se situent-ils par rapport aux critères de l’étude ?",
+          "fact_ids": [
+            "f114",
+            "f115",
+            "f116",
+            "f117"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment mon IMC, mes antécédents de diabète et mon HbA1c se situent-ils par rapport aux critères de l’étude ?",
+          "original": [
+            {
+              "fact_id": "f114",
+              "quote": "* BMI≥ 35.0 kg/m\\^2.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f115",
+              "quote": "Participants without T2D: No history of T2D and HbA1c \\< 6.5% (48 millimoles per mole (mmol/mol))",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f116",
+              "quote": "Participants with T2D: A history of T2D and HbA1c \\< 10% (\\< 86 mmol/mol).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f117",
+              "quote": "If a participant without a history of diabetes during the screening period receives an HbA1c result of 6.5% (48 mmol/mol) or higher, the investigator or the participant's healthcare provider must confirm the diagnosis of type 2 diabetes before the participant is randomised.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ai-je utilisé, dans les 6 mois avant la sélection, un médicament agissant sur le GLP-1 ou l’amyline qui exclurait la participation ?",
+          "fact_ids": [
+            "f119"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ai-je utilisé, dans les 6 mois avant la sélection, un médicament agissant sur le GLP-1 ou l’amyline qui exclurait la participation ?",
+          "original": [
+            {
+              "fact_id": "f119",
+              "quote": "* Use of any glucagon-like-peptide-1 receptor agonist (GLP-1 RA), including medication with GLP-1 RA activity, or amylin analogues, including medication with amylin activity, within 6 months before screening.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Mes variations de poids dans les 90 jours avant la sélection sont-elles concernées par le seuil d’exclusion de plus de 5 % ?",
+          "fact_ids": [
+            "f118"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mes variations de poids dans les 90 jours avant la sélection sont-elles concernées par le seuil d’exclusion de plus de 5 % ?",
+          "original": [
+            {
+              "fact_id": "f118",
+              "quote": "* A self-reported change in body weight \\> 5% within 90 days before screening, irrespective of medical records.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Comment s’organisent les injections hebdomadaires pendant les 72 semaines de traitement ?",
+          "fact_ids": [
+            "f36",
+            "f39",
+            "f42"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment s’organisent les injections hebdomadaires pendant les 72 semaines de traitement ?",
+          "original": [
+            {
+              "fact_id": "f36",
+              "quote": "Participants will receive CagriSema at dose level 1 once weekly subcutaneously during the treatment period for 72 weeks.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            },
+            {
+              "fact_id": "f39",
+              "quote": "Participants will receive CagriSema at dose level 2 once weekly subcutaneously during the treatment period for 72 weeks.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+            },
+            {
+              "fact_id": "f42",
+              "quote": "Participants will receive Semaglutide once weekly subcutaneously during the treatment period for 72 weeks.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[2].description"
+            }
+          ]
+        },
+        {
+          "text": "Comment organiser les déplacements et les rendez-vous ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
+          "original": []
+        },
+        {
+          "text": "Qui contacter en cas de problème pendant l'étude ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Qui contacter en cas de problème pendant l'étude ?",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f114",
+          "quote": "* BMI≥ 35.0 kg/m\\^2.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f115",
+          "quote": "Participants without T2D: No history of T2D and HbA1c \\< 6.5% (48 millimoles per mole (mmol/mol))",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f116",
+          "quote": "Participants with T2D: A history of T2D and HbA1c \\< 10% (\\< 86 mmol/mol).",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f36",
+          "quote": "Participants will receive CagriSema at dose level 1 once weekly subcutaneously during the treatment period for 72 weeks.",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+        },
+        {
+          "fact_id": "f39",
+          "quote": "Participants will receive CagriSema at dose level 2 once weekly subcutaneously during the treatment period for 72 weeks.",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+        },
+        {
+          "fact_id": "f42",
+          "quote": "Participants will receive Semaglutide once weekly subcutaneously during the treatment period for 72 weeks.",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[2].description"
+        },
+        {
+          "fact_id": "f117",
+          "quote": "If a participant without a history of diabetes during the screening period receives an HbA1c result of 6.5% (48 mmol/mol) or higher, the investigator or the participant's healthcare provider must confirm the diagnosis of type 2 diabetes before the participant is randomised.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f119",
+          "quote": "* Use of any glucagon-like-peptide-1 receptor agonist (GLP-1 RA), including medication with GLP-1 RA activity, or amylin analogues, including medication with amylin activity, within 6 months before screening.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f118",
+          "quote": "* A self-reported change in body weight \\> 5% within 90 days before screening, irrespective of medical records.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        }
+      ]
+    },
+    {
+      "heading": "Où ?",
+      "simple": [
+        {
+          "text": "Des centres de l’étude se trouvent en France et dans d’autres pays.",
+          "fact_ids": [
+            "f137",
+            "f124",
+            "f183"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Des centres de l’étude se trouvent en France et dans d’autres pays.",
+          "original": [
+            {
+              "fact_id": "f137",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[180].country"
+            },
+            {
+              "fact_id": "f124",
+              "quote": "United States",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+            },
+            {
+              "fact_id": "f183",
+              "quote": "Spain",
+              "source_path": "protocolSection.contactsLocationsModule.locations[290].country"
+            }
+          ]
+        },
+        {
+          "text": "En France, les centres de Bois-Guillaume et de Colmar n’ont pas encore commencé à recruter.",
+          "fact_ids": [
+            "f135",
+            "f136",
+            "f137",
+            "f139",
+            "f140",
+            "f141"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "En France, les centres de Bois-Guillaume et de Colmar n’ont pas encore commencé à recruter.",
+          "original": [
+            {
+              "fact_id": "f135",
+              "quote": "NOT_YET_RECRUITING",
+              "source_path": "protocolSection.contactsLocationsModule.locations[180].status"
+            },
+            {
+              "fact_id": "f136",
+              "quote": "Bois-Guillaume",
+              "source_path": "protocolSection.contactsLocationsModule.locations[180].city"
+            },
+            {
+              "fact_id": "f137",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[180].country"
+            },
+            {
+              "fact_id": "f139",
+              "quote": "NOT_YET_RECRUITING",
+              "source_path": "protocolSection.contactsLocationsModule.locations[181].status"
+            },
+            {
+              "fact_id": "f140",
+              "quote": "Colmar",
+              "source_path": "protocolSection.contactsLocationsModule.locations[181].city"
+            },
+            {
+              "fact_id": "f141",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[181].country"
+            }
+          ]
+        },
+        {
+          "text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Des centres de l’étude se trouvent notamment en France, en Belgique, en Espagne, au Canada et aux États-Unis.",
+          "fact_ids": [
+            "f137",
+            "f130",
+            "f183",
+            "f132",
+            "f124"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Des centres de l’étude se trouvent notamment en France, en Belgique, en Espagne, au Canada et aux États-Unis.",
+          "original": [
+            {
+              "fact_id": "f137",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[180].country"
+            },
+            {
+              "fact_id": "f130",
+              "quote": "Belgium",
+              "source_path": "protocolSection.contactsLocationsModule.locations[129].country"
+            },
+            {
+              "fact_id": "f183",
+              "quote": "Spain",
+              "source_path": "protocolSection.contactsLocationsModule.locations[290].country"
+            },
+            {
+              "fact_id": "f132",
+              "quote": "Canada",
+              "source_path": "protocolSection.contactsLocationsModule.locations[150].country"
+            },
+            {
+              "fact_id": "f124",
+              "quote": "United States",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+            }
+          ]
+        },
+        {
+          "text": "En France, le service de nutrition du CHU de Rouen à l’hôpital de Bois-Guillaume fait partie des centres de l’étude.",
+          "fact_ids": [
+            "f134",
+            "f136",
+            "f137"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "En France, le service de nutrition du CHU de Rouen à l’hôpital de Bois-Guillaume fait partie des centres de l’étude.",
+          "original": [
+            {
+              "fact_id": "f134",
+              "quote": "CHU ROUEN_HOPITAL DE BOIS GUILLAUME_Service de Nutrition",
+              "source_path": "protocolSection.contactsLocationsModule.locations[180].facility"
+            },
+            {
+              "fact_id": "f136",
+              "quote": "Bois-Guillaume",
+              "source_path": "protocolSection.contactsLocationsModule.locations[180].city"
+            },
+            {
+              "fact_id": "f137",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[180].country"
+            }
+          ]
+        },
+        {
+          "text": "Le Centre hospitalier de Colmar participe par son service d’endocrinologie, de diabétologie et son centre nutritionnel.",
+          "fact_ids": [
+            "f138",
+            "f140",
+            "f141"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le Centre hospitalier de Colmar participe par son service d’endocrinologie, de diabétologie et son centre nutritionnel.",
+          "original": [
+            {
+              "fact_id": "f138",
+              "quote": "CENTRE HOSPITALIER DE COLMAR_Endocrinologie/Diabetologie/Centre Nutritionnel",
+              "source_path": "protocolSection.contactsLocationsModule.locations[181].facility"
+            },
+            {
+              "fact_id": "f140",
+              "quote": "Colmar",
+              "source_path": "protocolSection.contactsLocationsModule.locations[181].city"
+            },
+            {
+              "fact_id": "f141",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[181].country"
+            }
+          ]
+        },
+        {
+          "text": "Les centres de Bois-Guillaume et de Colmar n’ont pas encore commencé à recruter.",
+          "fact_ids": [
+            "f135",
+            "f136",
+            "f139",
+            "f140"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les centres de Bois-Guillaume et de Colmar n’ont pas encore commencé à recruter.",
+          "original": [
+            {
+              "fact_id": "f135",
+              "quote": "NOT_YET_RECRUITING",
+              "source_path": "protocolSection.contactsLocationsModule.locations[180].status"
+            },
+            {
+              "fact_id": "f136",
+              "quote": "Bois-Guillaume",
+              "source_path": "protocolSection.contactsLocationsModule.locations[180].city"
+            },
+            {
+              "fact_id": "f139",
+              "quote": "NOT_YET_RECRUITING",
+              "source_path": "protocolSection.contactsLocationsModule.locations[181].status"
+            },
+            {
+              "fact_id": "f140",
+              "quote": "Colmar",
+              "source_path": "protocolSection.contactsLocationsModule.locations[181].city"
+            }
+          ]
+        },
+        {
+          "text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f137",
+          "quote": "France",
+          "source_path": "protocolSection.contactsLocationsModule.locations[180].country"
+        },
+        {
+          "fact_id": "f124",
+          "quote": "United States",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+        },
+        {
+          "fact_id": "f183",
+          "quote": "Spain",
+          "source_path": "protocolSection.contactsLocationsModule.locations[290].country"
+        },
+        {
+          "fact_id": "f135",
+          "quote": "NOT_YET_RECRUITING",
+          "source_path": "protocolSection.contactsLocationsModule.locations[180].status"
+        },
+        {
+          "fact_id": "f136",
+          "quote": "Bois-Guillaume",
+          "source_path": "protocolSection.contactsLocationsModule.locations[180].city"
+        },
+        {
+          "fact_id": "f139",
+          "quote": "NOT_YET_RECRUITING",
+          "source_path": "protocolSection.contactsLocationsModule.locations[181].status"
+        },
+        {
+          "fact_id": "f140",
+          "quote": "Colmar",
+          "source_path": "protocolSection.contactsLocationsModule.locations[181].city"
+        },
+        {
+          "fact_id": "f141",
+          "quote": "France",
+          "source_path": "protocolSection.contactsLocationsModule.locations[181].country"
+        },
+        {
+          "fact_id": "f130",
+          "quote": "Belgium",
+          "source_path": "protocolSection.contactsLocationsModule.locations[129].country"
+        },
+        {
+          "fact_id": "f132",
+          "quote": "Canada",
+          "source_path": "protocolSection.contactsLocationsModule.locations[150].country"
+        },
+        {
+          "fact_id": "f134",
+          "quote": "CHU ROUEN_HOPITAL DE BOIS GUILLAUME_Service de Nutrition",
+          "source_path": "protocolSection.contactsLocationsModule.locations[180].facility"
+        },
+        {
+          "fact_id": "f138",
+          "quote": "CENTRE HOSPITALIER DE COLMAR_Endocrinologie/Diabetologie/Centre Nutritionnel",
+          "source_path": "protocolSection.contactsLocationsModule.locations[181].facility"
+        }
+      ]
+    }
+  ],
+  "flagged_sentences": 0,
+  "scope": "Contrôle automatique des citations, références, nombres et conseils génériques. Il ne prouve pas l'exactitude du sens médical ni l'exhaustivité du résumé.",
+  "registry_id": "NCT07564414",
+  "registry_url": "https://clinicaltrials.gov/study/NCT07564414",
+  "official_title": "A Research Study to Look at How Two Different Doses of CagriSema and One Dose of Semaglutide Help People Living With Obesity With or Without Type 2 Diabetes Lose Weight",
+  "content_hash": "sha256:df7dbd0f0d480087b5b39eaeae48b46a26447ace16f6f2eae3bad8214d8040d2",
+  "version": "explanation-v2",
+  "label": "Résumé généré par IA — voir l'original",
+  "safety_notice": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude. Discutez de toute décision avec votre médecin.",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "purpose",
+      "statement": "Compare the efficacy and safety of two doses of CagriSema and semaglutide in participants with obesity, with or without type 2 diabetes.",
+      "value": null,
+      "quote": "A Clinical Study to Compare Efficacy and Safety of Two Different Doses of CagriSema and Semaglutide in Participants With Obesity With or Without Type 2 Diabetes",
+      "source_path": "protocolSection.identificationModule.officialTitle"
+    },
+    {
+      "id": "f2",
+      "category": "registry_date",
+      "statement": "Status verification month: September 2026.",
+      "value": "2026-09",
+      "quote": "2026-09",
+      "source_path": "protocolSection.statusModule.statusVerifiedDate"
+    },
+    {
+      "id": "f3",
+      "category": "recruitment_status",
+      "statement": "The overall study status is recruiting.",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.statusModule.overallStatus"
+    },
+    {
+      "id": "f4",
+      "category": "study_date",
+      "statement": "Study start date: May 21, 2026.",
+      "value": "2026-05-21",
+      "quote": "2026-05-21",
+      "source_path": "protocolSection.statusModule.startDateStruct.date"
+    },
+    {
+      "id": "f5",
+      "category": "study_date",
+      "statement": "The study start date is actual.",
+      "value": null,
+      "quote": "ACTUAL",
+      "source_path": "protocolSection.statusModule.startDateStruct.type"
+    },
+    {
+      "id": "f6",
+      "category": "study_date",
+      "statement": "Primary completion date: February 23, 2028.",
+      "value": "2028-02-23",
+      "quote": "2028-02-23",
+      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+    },
+    {
+      "id": "f7",
+      "category": "study_date",
+      "statement": "The primary completion date is estimated.",
+      "value": null,
+      "quote": "ESTIMATED",
+      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.type"
+    },
+    {
+      "id": "f8",
+      "category": "study_date",
+      "statement": "Study completion date: April 19, 2028.",
+      "value": "2028-04-19",
+      "quote": "2028-04-19",
+      "source_path": "protocolSection.statusModule.completionDateStruct.date"
+    },
+    {
+      "id": "f9",
+      "category": "study_date",
+      "statement": "The study completion date is estimated.",
+      "value": null,
+      "quote": "ESTIMATED",
+      "source_path": "protocolSection.statusModule.completionDateStruct.type"
+    },
+    {
+      "id": "f10",
+      "category": "registry_date",
+      "statement": "The study was first submitted on April 27, 2026.",
+      "value": "2026-04-27",
+      "quote": "2026-04-27",
+      "source_path": "protocolSection.statusModule.studyFirstSubmitDate"
+    },
+    {
+      "id": "f11",
+      "category": "registry_date",
+      "statement": "The first submission meeting quality-control criteria was dated April 27, 2026.",
+      "value": "2026-04-27",
+      "quote": "2026-04-27",
+      "source_path": "protocolSection.statusModule.studyFirstSubmitQcDate"
+    },
+    {
+      "id": "f12",
+      "category": "registry_date",
+      "statement": "First posting date: May 4, 2026.",
+      "value": "2026-05-04",
+      "quote": "2026-05-04",
+      "source_path": "protocolSection.statusModule.studyFirstPostDateStruct.date"
+    },
+    {
+      "id": "f13",
+      "category": "registry_date",
+      "statement": "The first posting date is actual.",
+      "value": null,
+      "quote": "ACTUAL",
+      "source_path": "protocolSection.statusModule.studyFirstPostDateStruct.type"
+    },
+    {
+      "id": "f14",
+      "category": "registry_date",
+      "statement": "The last update was submitted on September 28, 2026.",
+      "value": "2026-09-28",
+      "quote": "2026-09-28",
+      "source_path": "protocolSection.statusModule.lastUpdateSubmitDate"
+    },
+    {
+      "id": "f15",
+      "category": "registry_date",
+      "statement": "Last update posting date: September 30, 2026.",
+      "value": "2026-09-30",
+      "quote": "2026-09-30",
+      "source_path": "protocolSection.statusModule.lastUpdatePostDateStruct.date"
+    },
+    {
+      "id": "f16",
+      "category": "registry_date",
+      "statement": "The last update posting date is actual.",
+      "value": null,
+      "quote": "ACTUAL",
+      "source_path": "protocolSection.statusModule.lastUpdatePostDateStruct.type"
+    },
+    {
+      "id": "f17",
+      "category": "purpose",
+      "statement": "The study evaluates the safety and effectiveness of CagriSema for body weight loss.",
+      "value": null,
+      "quote": "The purpose of the study is to find out how safe and effective CagriSema is for body weight loss in these participants.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f18",
+      "category": "intervention",
+      "statement": "CagriSema is described as an investigational medicine, while semaglutide can already be prescribed.",
+      "value": null,
+      "quote": "CagriSema is a new study medicine being tested, while semaglutide is a medicine that doctors can already prescribe.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f19",
+      "category": "duration",
+      "statement": "The study is expected to last about 83 weeks.",
+      "value": "83 weeks",
+      "quote": "The study will last for about 83 weeks",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f20",
+      "category": "condition",
+      "statement": "Obesity is a study condition.",
+      "value": null,
+      "quote": "Obesity",
+      "source_path": "protocolSection.conditionsModule.conditions[0]"
+    },
+    {
+      "id": "f21",
+      "category": "condition",
+      "statement": "Type 2 diabetes is a study condition.",
+      "value": null,
+      "quote": "Type 2 Diabetes",
+      "source_path": "protocolSection.conditionsModule.conditions[1]"
+    },
+    {
+      "id": "f22",
+      "category": "design",
+      "statement": "The study is interventional.",
+      "value": null,
+      "quote": "INTERVENTIONAL",
+      "source_path": "protocolSection.designModule.studyType"
+    },
+    {
+      "id": "f23",
+      "category": "design",
+      "statement": "The study is phase 3.",
+      "value": 3,
+      "quote": "PHASE3",
+      "source_path": "protocolSection.designModule.phases[0]"
+    },
+    {
+      "id": "f24",
+      "category": "design",
+      "statement": "Treatment allocation is randomized.",
+      "value": null,
+      "quote": "RANDOMIZED",
+      "source_path": "protocolSection.designModule.designInfo.allocation"
+    },
+    {
+      "id": "f25",
+      "category": "design",
+      "statement": "The intervention model is parallel assignment.",
+      "value": null,
+      "quote": "PARALLEL",
+      "source_path": "protocolSection.designModule.designInfo.interventionModel"
+    },
+    {
+      "id": "f26",
+      "category": "design",
+      "statement": "The primary purpose is treatment.",
+      "value": null,
+      "quote": "TREATMENT",
+      "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+    },
+    {
+      "id": "f27",
+      "category": "masking",
+      "statement": "Masking is quadruple.",
+      "value": null,
+      "quote": "QUADRUPLE",
+      "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+    },
+    {
+      "id": "f28",
+      "category": "masking",
+      "statement": "Sponsor staff involved in the trial are masked according to company standard procedures.",
+      "value": null,
+      "quote": "Sponsor staff involved in the clinical trial is masked according to company standard procedures.",
+      "source_path": "protocolSection.designModule.designInfo.maskingInfo.maskingDescription"
+    },
+    {
+      "id": "f29",
+      "category": "masking",
+      "statement": "Participants are masked.",
+      "value": null,
+      "quote": "PARTICIPANT",
+      "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[0]"
+    },
+    {
+      "id": "f30",
+      "category": "masking",
+      "statement": "Care providers are masked.",
+      "value": null,
+      "quote": "CARE_PROVIDER",
+      "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[1]"
+    },
+    {
+      "id": "f31",
+      "category": "masking",
+      "statement": "Investigators are masked.",
+      "value": null,
+      "quote": "INVESTIGATOR",
+      "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[2]"
+    },
+    {
+      "id": "f32",
+      "category": "masking",
+      "statement": "Outcome assessors are masked.",
+      "value": null,
+      "quote": "OUTCOMES_ASSESSOR",
+      "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[3]"
+    },
+    {
+      "id": "f33",
+      "category": "enrollment",
+      "statement": "Enrollment is designated estimated.",
+      "value": null,
+      "quote": "ESTIMATED",
+      "source_path": "protocolSection.designModule.enrollmentInfo.type"
+    },
+    {
+      "id": "f34",
+      "category": "treatment_arm",
+      "statement": "Arm 0 is CagriSema dose level 1.",
+      "value": null,
+      "quote": "Cagrisema - dose level 1",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+    },
+    {
+      "id": "f35",
+      "category": "treatment_arm",
+      "statement": "Arm 0 is experimental.",
+      "value": null,
+      "quote": "EXPERIMENTAL",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].type"
+    },
+    {
+      "id": "f36",
+      "category": "intervention",
+      "statement": "CagriSema dose level 1 will be administered subcutaneously once weekly for 72 weeks.",
+      "value": "72 weeks",
+      "quote": "Participants will receive CagriSema at dose level 1 once weekly subcutaneously during the treatment period for 72 weeks.",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+    },
+    {
+      "id": "f37",
+      "category": "treatment_arm",
+      "statement": "Arm 1 is CagriSema dose level 2.",
+      "value": null,
+      "quote": "Cagrisema - dose level 2",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
+    },
+    {
+      "id": "f38",
+      "category": "comparator",
+      "statement": "Arm 1 is an active comparator.",
+      "value": null,
+      "quote": "ACTIVE_COMPARATOR",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[1].type"
+    },
+    {
+      "id": "f39",
+      "category": "intervention",
+      "statement": "CagriSema dose level 2 will be administered subcutaneously once weekly for 72 weeks.",
+      "value": "72 weeks",
+      "quote": "Participants will receive CagriSema at dose level 2 once weekly subcutaneously during the treatment period for 72 weeks.",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+    },
+    {
+      "id": "f40",
+      "category": "treatment_arm",
+      "statement": "Arm 2 is semaglutide.",
+      "value": null,
+      "quote": "Semaglutide",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[2].label"
+    },
+    {
+      "id": "f41",
+      "category": "comparator",
+      "statement": "Arm 2 is an active comparator.",
+      "value": null,
+      "quote": "ACTIVE_COMPARATOR",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[2].type"
+    },
+    {
+      "id": "f42",
+      "category": "intervention",
+      "statement": "Semaglutide will be administered subcutaneously once weekly for 72 weeks.",
+      "value": "72 weeks",
+      "quote": "Participants will receive Semaglutide once weekly subcutaneously during the treatment period for 72 weeks.",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[2].description"
+    },
+    {
+      "id": "f43",
+      "category": "intervention",
+      "statement": "CagriSema contains cagrilintide and semaglutide and will be administered subcutaneously.",
+      "value": null,
+      "quote": "Cagrisema (Cagrilintide and Semaglutide) will be administered subcutaneously.",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+    },
+    {
+      "id": "f44",
+      "category": "intervention",
+      "statement": "Semaglutide will be administered subcutaneously.",
+      "value": null,
+      "quote": "Semaglutide will be administered subcutaneously.",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+    },
+    {
+      "id": "f45",
+      "category": "planned_primary_outcome",
+      "statement": "The primary outcome is relative change in body weight.",
+      "value": null,
+      "quote": "Relative change in body weight",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+    },
+    {
+      "id": "f46",
+      "category": "outcome_unit",
+      "statement": "The primary body-weight outcome is measured as a percentage.",
+      "value": "%",
+      "quote": "Measured as percentage (%).",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+    },
+    {
+      "id": "f47",
+      "category": "outcome_timeframe",
+      "statement": "The primary outcome spans randomisation at week 0 to the end of treatment at week 72.",
+      "value": "72 weeks",
+      "quote": "From randomisation (week 0) to end of treatment (week 72)",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+    },
+    {
+      "id": "f48",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 0 is relative change in body weight.",
+      "value": null,
+      "quote": "Relative change in body weight",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+    },
+    {
+      "id": "f49",
+      "category": "outcome_unit",
+      "statement": "Secondary outcome 0 is measured as a percentage.",
+      "value": "%",
+      "quote": "Measured as %.",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+    },
+    {
+      "id": "f50",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 0 spans randomisation at week 0 to the end of treatment at week 72.",
+      "value": "72 weeks",
+      "quote": "From randomisation (week 0) to end of treatment (week 72)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].timeFrame"
+    },
+    {
+      "id": "f51",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 1 is change in BMI.",
+      "value": null,
+      "quote": "Change in Body Mass Index (BMI)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+    },
+    {
+      "id": "f52",
+      "category": "outcome_unit",
+      "statement": "BMI change is measured in kilograms per square metre.",
+      "value": "kg/m^2",
+      "quote": "Measured as kilograms per square metre (kg/m\\^2).",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].description"
+    },
+    {
+      "id": "f53",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 1 spans randomisation at week 0 to the end of treatment at week 72.",
+      "value": "72 weeks",
+      "quote": "From randomisation (week 0) to end of treatment (week 72)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
+    },
+    {
+      "id": "f54",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 2 counts participants achieving at least 30% weight reduction.",
+      "value": "30%",
+      "quote": "Number of participants who achieve greater than or equal to (≥) 30% weight reduction",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+    },
+    {
+      "id": "f55",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 2 spans randomisation at week 0 to the end of treatment at week 72.",
+      "value": "72 weeks",
+      "quote": "From randomisation (week 0) to end of treatment (week 72)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].timeFrame"
+    },
+    {
+      "id": "f56",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 3 counts participants achieving at least 25% weight reduction.",
+      "value": "25%",
+      "quote": "Number of participants who achieve ≥25% weight reduction",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].measure"
+    },
+    {
+      "id": "f57",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 3 spans randomisation at week 0 to the end of treatment at week 72.",
+      "value": "72 weeks",
+      "quote": "From randomisation (week 0) to end of treatment (week 72)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].timeFrame"
+    },
+    {
+      "id": "f58",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 4 counts participants achieving weight reduction with a threshold written as 'greater ≥ 20%'.",
+      "value": "20%",
+      "quote": "Number of participants who achieve greater ≥ 20% weight reduction",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].measure"
+    },
+    {
+      "id": "f59",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 4 spans randomisation at week 0 to the end of treatment at week 72.",
+      "value": "72 weeks",
+      "quote": "From randomisation (week 0) to end of treatment (week 72)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].timeFrame"
+    },
+    {
+      "id": "f60",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 5 is change in waist circumference.",
+      "value": null,
+      "quote": "Change in waist circumference",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].measure"
+    },
+    {
+      "id": "f61",
+      "category": "outcome_unit",
+      "statement": "Waist circumference change is measured in centimetres.",
+      "value": "cm",
+      "quote": "Measured in centimetre (cm).",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].description"
+    },
+    {
+      "id": "f62",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 5 spans randomisation at week 0 to the end of treatment at week 72.",
+      "value": "72 weeks",
+      "quote": "From randomisation (week 0) to end of treatment (week 72)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].timeFrame"
+    },
+    {
+      "id": "f63",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 6 is mean change in body weight.",
+      "value": null,
+      "quote": "Mean change in body weight",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].measure"
+    },
+    {
+      "id": "f64",
+      "category": "outcome_unit",
+      "statement": "Mean change in body weight is measured in kilograms.",
+      "value": "kg",
+      "quote": "Measured in kilograms (kg).",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].description"
+    },
+    {
+      "id": "f65",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 6 spans randomisation at week 0 to the end of treatment at week 72.",
+      "value": "72 weeks",
+      "quote": "From randomisation (week 0) to end of treatment (week 72)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].timeFrame"
+    },
+    {
+      "id": "f66",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 7 counts participants achieving BMI below 30 kg/m².",
+      "value": "30 kg/m^2",
+      "quote": "Number of participants who achieve a BMI less than (<) 30 kg/m^2",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[7].measure"
+    },
+    {
+      "id": "f67",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 7 spans randomisation at week 0 to the end of treatment at week 72.",
+      "value": "72 weeks",
+      "quote": "From randomisation (week 0) to end of treatment (week 72)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[7].timeFrame"
+    },
+    {
+      "id": "f68",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 8 counts participants achieving BMI below 27 kg/m².",
+      "value": "27 kg/m^2",
+      "quote": "Number of participants who achieve BMI <27 kg/m^2",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[8].measure"
+    },
+    {
+      "id": "f69",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 8 is assessed at the end of treatment, week 72.",
+      "value": "72 weeks",
+      "quote": "end of treatment (week 72)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[8].timeFrame"
+    },
+    {
+      "id": "f70",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 9 counts participants achieving normal BMI, defined as 18.5 ≤ BMI <25 kg/m².",
+      "value": null,
+      "quote": "Number of participants who achieve normal BMI, defined as 18.5 lesser than or equal to (≤) BMI < 25 kg/m^2",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[9].measure"
+    },
+    {
+      "id": "f71",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 9 is assessed at the end of treatment, week 72.",
+      "value": "72 weeks",
+      "quote": "At end of treatment (week 72)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[9].timeFrame"
+    },
+    {
+      "id": "f72",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 10 counts participants achieving a waist-to-height ratio below 0.53.",
+      "value": 0.53,
+      "quote": "Number of participants who achieve a waist-to-height ratio < 0.53",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[10].measure"
+    },
+    {
+      "id": "f73",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 10 is assessed at the end of treatment, week 72.",
+      "value": "72 weeks",
+      "quote": "At end of treatment (week 72)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[10].timeFrame"
+    },
+    {
+      "id": "f74",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 11 is total cholesterol expressed as a ratio to baseline.",
+      "value": null,
+      "quote": "Ratio to baseline : Total cholesterol",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[11].measure"
+    },
+    {
+      "id": "f75",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 11 spans baseline at week 0 to the end of treatment at week 72.",
+      "value": "72 weeks",
+      "quote": "From baseline (week 0) to end of treatment (week 72)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[11].timeFrame"
+    },
+    {
+      "id": "f76",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 12 is HDL cholesterol expressed as a ratio to baseline.",
+      "value": null,
+      "quote": "Ratio to baseline : High density lipoprotein (HDL) cholesterol",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[12].measure"
+    },
+    {
+      "id": "f77",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 12 spans baseline at week 0 to the end of treatment at week 72.",
+      "value": "72 weeks",
+      "quote": "From baseline (week 0) to end of treatment (week 72)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[12].timeFrame"
+    },
+    {
+      "id": "f78",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 13 is LDL cholesterol expressed as a ratio to baseline.",
+      "value": null,
+      "quote": "Ratio to baseline : Low density lipoprotein (LDL) cholesterol",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[13].measure"
+    },
+    {
+      "id": "f79",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 13 spans baseline at week 0 to the end of treatment at week 72.",
+      "value": "72 weeks",
+      "quote": "From baseline (week 0) to end of treatment (week 72)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[13].timeFrame"
+    },
+    {
+      "id": "f80",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 14 is VLDL cholesterol expressed as a ratio to baseline.",
+      "value": null,
+      "quote": "Ratio to baseline : Very low density lipoprotein ( VLDL) cholesterol",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[14].measure"
+    },
+    {
+      "id": "f81",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 14 spans baseline at week 0 to the end of treatment at week 72.",
+      "value": "72 weeks",
+      "quote": "From baseline (week 0) to end of treatment (week 72)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[14].timeFrame"
+    },
+    {
+      "id": "f82",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 15 is triglycerides expressed as a ratio to baseline.",
+      "value": null,
+      "quote": "Ratio to baseline : Triglycerides",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[15].measure"
+    },
+    {
+      "id": "f83",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 15 spans baseline at week 0 to the end of treatment at week 72.",
+      "value": "72 weeks",
+      "quote": "From baseline (week 0) to end of treatment (week 72)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[15].timeFrame"
+    },
+    {
+      "id": "f84",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 16 is free fatty acids expressed as a ratio to baseline.",
+      "value": null,
+      "quote": "Ratio to baseline: Free fatty acids",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[16].measure"
+    },
+    {
+      "id": "f85",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 16 spans baseline at week 0 to the end of treatment at week 72.",
+      "value": "72 weeks",
+      "quote": "From baseline (week 0) to end of treatment (week 72)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[16].timeFrame"
+    },
+    {
+      "id": "f86",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 17 is non-HDL cholesterol expressed as a ratio to baseline.",
+      "value": null,
+      "quote": "Ratio to baseline : Non-HDL cholesterol",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[17].measure"
+    },
+    {
+      "id": "f87",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 17 spans baseline at week 0 to the end of treatment at week 72.",
+      "value": "72 weeks",
+      "quote": "From baseline (week 0) to end of treatment (week 72)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[17].timeFrame"
+    },
+    {
+      "id": "f88",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 18 is change in SF-36v2 physical function.",
+      "value": null,
+      "quote": "Change in Short-Form-36 Health Survey Version 2.0 (SF-36v2) physical Function",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[18].measure"
+    },
+    {
+      "id": "f89",
+      "category": "outcome_instrument",
+      "statement": "SF-36v2 acute measures health-related quality of life.",
+      "value": null,
+      "quote": "The SF-36v2 acute measures health-related quality of life (HRQOL).",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[18].description"
+    },
+    {
+      "id": "f90",
+      "category": "outcome_instrument",
+      "statement": "SF-36v2 contains 36 items yielding eight health domain scores and two component summary scores.",
+      "value": null,
+      "quote": "The measure consists of 36 items yielding 8 health domain scores and 2 component summary scores.",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[18].description"
+    },
+    {
+      "id": "f91",
+      "category": "outcome_instrument",
+      "statement": "SF-36v2 acute scores are normalized to a mean of 50 and standard deviation of 10 in the 2009 United States general population.",
+      "value": null,
+      "quote": "SF-36v2 acute scores are norm-based scores, i.e. transformed to a scale where the 2009 United States general population has a mean of 50 and a standard deviation of 10.",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[18].description"
+    },
+    {
+      "id": "f92",
+      "category": "outcome_instrument",
+      "statement": "SF-36v2 physical functioning scores range from 19.0 to 57.6; higher scores indicate better functional health and well-being.",
+      "value": null,
+      "quote": "Physical functioning score ranges from 19.0-57.6, with higher scores indicating better functional health and well-being.",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[18].description"
+    },
+    {
+      "id": "f93",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 18 spans randomisation at week 0 to the end of treatment at week 72.",
+      "value": "72 weeks",
+      "quote": "From randomisation (week 0) to end of treatment (week 72)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[18].timeFrame"
+    },
+    {
+      "id": "f94",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 19 is change in IWQOL-Lite-CT physical function.",
+      "value": null,
+      "quote": "Change in Impact of Weight on Quality of Life-Lite Clinical Trials (IWQOL-Lite-CT) physical function",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[19].measure"
+    },
+    {
+      "id": "f95",
+      "category": "outcome_instrument",
+      "statement": "IWQOL-Lite-CT measures weight-related physical and psychosocial functioning.",
+      "value": null,
+      "quote": "IWQOL-Lite-CT measures weight-related physical and psychosocial functioning.",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[19].description"
+    },
+    {
+      "id": "f96",
+      "category": "outcome_instrument",
+      "statement": "IWQOL-Lite-CT contains 20 items yielding three composite scores and one total score.",
+      "value": null,
+      "quote": "The measure consists of 20 items yielding 3 composite scores, and 1 total score.",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[19].description"
+    },
+    {
+      "id": "f97",
+      "category": "outcome_instrument",
+      "statement": "IWQOL-Lite-CT physical function scores range from 0 to 100; higher scores indicate better functioning.",
+      "value": null,
+      "quote": "Physical function score ranges from 0 to 100, with higher scores indicating better levels of functioning.",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[19].description"
+    },
+    {
+      "id": "f98",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 19 spans randomisation at week 0 to the end of treatment at week 72.",
+      "value": "72 weeks",
+      "quote": "From randomisation (week 0) to end of treatment (week 72)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[19].timeFrame"
+    },
+    {
+      "id": "f99",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 20 is change in HbA1c.",
+      "value": null,
+      "quote": "Change in glycated haemoglobin (HbA1c)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[20].measure"
+    },
+    {
+      "id": "f100",
+      "category": "outcome_unit",
+      "statement": "HbA1c change is measured in percentage points.",
+      "value": "percentage points",
+      "quote": "Measured in %-points.",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[20].description"
+    },
+    {
+      "id": "f101",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 20 spans randomisation at week 0 to the end of treatment at week 72.",
+      "value": "72 weeks",
+      "quote": "From randomisation (week 0) to end of treatment (week 72)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[20].timeFrame"
+    },
+    {
+      "id": "f102",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 21 counts participants achieving HbA1c below 6.5%.",
+      "value": "6.5%",
+      "quote": "Number of participants who achieve HbA1c <6.5%",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[21].measure"
+    },
+    {
+      "id": "f103",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 21 is assessed at the end of treatment, week 72.",
+      "value": "72 weeks",
+      "quote": "At end of treatment (week 72)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[21].timeFrame"
+    },
+    {
+      "id": "f104",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 22 counts participants achieving normal HbA1c below 5.7%.",
+      "value": "5.7%",
+      "quote": "Number of participants who achieve normal HbA1c <5.7%",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[22].measure"
+    },
+    {
+      "id": "f105",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 22 is assessed at the end of treatment, week 72.",
+      "value": "72 weeks",
+      "quote": "At end of treatment (week 72)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[22].timeFrame"
+    },
+    {
+      "id": "f106",
+      "category": "planned_safety_outcome",
+      "statement": "Secondary outcome 23 counts treatment-emergent adverse events.",
+      "value": null,
+      "quote": "Number of treatment-emergent adverse events (TEAEs)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[23].measure"
+    },
+    {
+      "id": "f107",
+      "category": "outcome_unit",
+      "statement": "Treatment-emergent adverse events are measured as numbers of events.",
+      "value": null,
+      "quote": "Measured in number of events.",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[23].description"
+    },
+    {
+      "id": "f108",
+      "category": "outcome_timeframe",
+      "statement": "Treatment-emergent adverse events are assessed from randomisation at week 0 to the end of study at week 80.",
+      "value": "80 weeks",
+      "quote": "From randomisation (week 0) to end of study (week 80)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[23].timeFrame"
+    },
+    {
+      "id": "f109",
+      "category": "planned_safety_outcome",
+      "statement": "Secondary outcome 24 counts treatment-emergent serious adverse events.",
+      "value": null,
+      "quote": "Number of treatment-emergent serious adverse events (TESAEs)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[24].measure"
+    },
+    {
+      "id": "f110",
+      "category": "outcome_unit",
+      "statement": "Treatment-emergent serious adverse events are measured as numbers of events.",
+      "value": null,
+      "quote": "Measured in number of events.",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[24].description"
+    },
+    {
+      "id": "f111",
+      "category": "outcome_timeframe",
+      "statement": "Treatment-emergent serious adverse events are assessed from randomisation at week 0 to the end of study at week 80.",
+      "value": "80 weeks",
+      "quote": "From randomisation (week 0) to end of study (week 80)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[24].timeFrame"
+    },
+    {
+      "id": "f112",
+      "category": "inclusion",
+      "statement": "Male and female participants, based on sex assigned at birth and inclusive of all gender identities, are eligible.",
+      "value": null,
+      "quote": "* Male or female (sex assigned at birth, inclusive of all gender identities).",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f113",
+      "category": "inclusion",
+      "statement": "Participants must be at least 18 years old when signing informed consent.",
+      "value": "18 years",
+      "quote": "* Age 18 years or above at the time of signing the informed consent.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f114",
+      "category": "inclusion",
+      "statement": "Participants must have BMI ≥35.0 kg/m².",
+      "value": "35.0 kg/m^2",
+      "quote": "* BMI≥ 35.0 kg/m\\^2.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f115",
+      "category": "inclusion",
+      "statement": "Participants without type 2 diabetes must have no history of type 2 diabetes and HbA1c below 6.5% (48 mmol/mol).",
+      "value": "6.5%",
+      "quote": "Participants without T2D: No history of T2D and HbA1c \\< 6.5% (48 millimoles per mole (mmol/mol))",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f116",
+      "category": "inclusion",
+      "statement": "Participants with type 2 diabetes must have a history of type 2 diabetes and HbA1c below 10% (below 86 mmol/mol).",
+      "value": "10%",
+      "quote": "Participants with T2D: A history of T2D and HbA1c \\< 10% (\\< 86 mmol/mol).",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f117",
+      "category": "inclusion",
+      "statement": "For participants without a history of diabetes whose screening HbA1c is at least 6.5% (48 mmol/mol), the investigator or healthcare provider must confirm type 2 diabetes before randomisation.",
+      "value": "6.5%",
+      "quote": "If a participant without a history of diabetes during the screening period receives an HbA1c result of 6.5% (48 mmol/mol) or higher, the investigator or the participant's healthcare provider must confirm the diagnosis of type 2 diabetes before the participant is randomised.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f118",
+      "category": "exclusion",
+      "statement": "A self-reported body-weight change greater than 5% within 90 days before screening excludes participation, irrespective of medical records.",
+      "value": "5%",
+      "quote": "* A self-reported change in body weight \\> 5% within 90 days before screening, irrespective of medical records.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f119",
+      "category": "exclusion",
+      "statement": "Use of GLP-1 receptor agonists or amylin analogues, including medicines with either activity, within six months before screening excludes participation.",
+      "value": "6 months",
+      "quote": "* Use of any glucagon-like-peptide-1 receptor agonist (GLP-1 RA), including medication with GLP-1 RA activity, or amylin analogues, including medication with amylin activity, within 6 months before screening.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f120",
+      "category": "population",
+      "statement": "All sexes are eligible.",
+      "value": null,
+      "quote": "ALL",
+      "source_path": "protocolSection.eligibilityModule.sex"
+    },
+    {
+      "id": "f121",
+      "category": "population",
+      "statement": "The minimum eligible age is 18 years.",
+      "value": "18 years",
+      "quote": "18 Years",
+      "source_path": "protocolSection.eligibilityModule.minimumAge"
+    },
+    {
+      "id": "f122",
+      "category": "population",
+      "statement": "Adults are an eligible age group.",
+      "value": null,
+      "quote": "ADULT",
+      "source_path": "protocolSection.eligibilityModule.stdAges[0]"
+    },
+    {
+      "id": "f123",
+      "category": "population",
+      "statement": "Older adults are an eligible age group.",
+      "value": null,
+      "quote": "OLDER_ADULT",
+      "source_path": "protocolSection.eligibilityModule.stdAges[1]"
+    },
+    {
+      "id": "f124",
+      "category": "location",
+      "statement": "The study has a listed location in the United States.",
+      "value": null,
+      "quote": "United States",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+    },
+    {
+      "id": "f125",
+      "category": "location",
+      "statement": "Site 17 is University of Colorado Hospital.",
+      "value": null,
+      "quote": "University of Colorado Hospital",
+      "source_path": "protocolSection.contactsLocationsModule.locations[17].facility"
+    },
+    {
+      "id": "f126",
+      "category": "site_status",
+      "statement": "Site 17 has status completed.",
+      "value": null,
+      "quote": "COMPLETED",
+      "source_path": "protocolSection.contactsLocationsModule.locations[17].status"
+    },
+    {
+      "id": "f127",
+      "category": "location",
+      "statement": "The study has a listed location in Argentina.",
+      "value": null,
+      "quote": "Argentina",
+      "source_path": "protocolSection.contactsLocationsModule.locations[99].country"
+    },
+    {
+      "id": "f128",
+      "category": "location",
+      "statement": "The study has a listed location in Australia.",
+      "value": null,
+      "quote": "Australia",
+      "source_path": "protocolSection.contactsLocationsModule.locations[114].country"
+    },
+    {
+      "id": "f129",
+      "category": "location",
+      "statement": "The study has a listed location in Austria.",
+      "value": null,
+      "quote": "Austria",
+      "source_path": "protocolSection.contactsLocationsModule.locations[121].country"
+    },
+    {
+      "id": "f130",
+      "category": "location",
+      "statement": "The study has a listed location in Belgium.",
+      "value": null,
+      "quote": "Belgium",
+      "source_path": "protocolSection.contactsLocationsModule.locations[129].country"
+    },
+    {
+      "id": "f131",
+      "category": "location",
+      "statement": "The study has a listed location in Bulgaria.",
+      "value": null,
+      "quote": "Bulgaria",
+      "source_path": "protocolSection.contactsLocationsModule.locations[136].country"
+    },
+    {
+      "id": "f132",
+      "category": "location",
+      "statement": "The study has a listed location in Canada.",
+      "value": null,
+      "quote": "Canada",
+      "source_path": "protocolSection.contactsLocationsModule.locations[150].country"
+    },
+    {
+      "id": "f133",
+      "category": "location",
+      "statement": "The study has a listed location in Czechia.",
+      "value": null,
+      "quote": "Czechia",
+      "source_path": "protocolSection.contactsLocationsModule.locations[171].country"
+    },
+    {
+      "id": "f134",
+      "category": "location",
+      "statement": "Site 180 is the nutrition service at CHU Rouen, Hôpital de Bois Guillaume.",
+      "value": null,
+      "quote": "CHU ROUEN_HOPITAL DE BOIS GUILLAUME_Service de Nutrition",
+      "source_path": "protocolSection.contactsLocationsModule.locations[180].facility"
+    },
+    {
+      "id": "f135",
+      "category": "site_status",
+      "statement": "Site 180 is not yet recruiting.",
+      "value": null,
+      "quote": "NOT_YET_RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[180].status"
+    },
+    {
+      "id": "f136",
+      "category": "location",
+      "statement": "Site 180 is in Bois-Guillaume.",
+      "value": null,
+      "quote": "Bois-Guillaume",
+      "source_path": "protocolSection.contactsLocationsModule.locations[180].city"
+    },
+    {
+      "id": "f137",
+      "category": "location",
+      "statement": "Site 180 is in France.",
+      "value": null,
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[180].country"
+    },
+    {
+      "id": "f138",
+      "category": "location",
+      "statement": "Site 181 is the endocrinology, diabetology and nutritional centre at Centre Hospitalier de Colmar.",
+      "value": null,
+      "quote": "CENTRE HOSPITALIER DE COLMAR_Endocrinologie/Diabetologie/Centre Nutritionnel",
+      "source_path": "protocolSection.contactsLocationsModule.locations[181].facility"
+    },
+    {
+      "id": "f139",
+      "category": "site_status",
+      "statement": "Site 181 is not yet recruiting.",
+      "value": null,
+      "quote": "NOT_YET_RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[181].status"
+    },
+    {
+      "id": "f140",
+      "category": "location",
+      "statement": "Site 181 is in Colmar.",
+      "value": null,
+      "quote": "Colmar",
+      "source_path": "protocolSection.contactsLocationsModule.locations[181].city"
+    },
+    {
+      "id": "f141",
+      "category": "location",
+      "statement": "Site 181 is in France.",
+      "value": null,
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[181].country"
+    },
+    {
+      "id": "f142",
+      "category": "location",
+      "statement": "Site 182 is the endocrinology service at Les Hôpitaux de Chartres, Hôpital Louis Pasteur.",
+      "value": null,
+      "quote": "LES HOPITAUX DE CHARTRES_HOPITAL LOUIS PASTEUR_Service d'endocrinologie",
+      "source_path": "protocolSection.contactsLocationsModule.locations[182].facility"
+    },
+    {
+      "id": "f143",
+      "category": "site_status",
+      "statement": "Site 182 is active but not recruiting.",
+      "value": null,
+      "quote": "ACTIVE_NOT_RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[182].status"
+    },
+    {
+      "id": "f144",
+      "category": "location",
+      "statement": "Site 182 is in Le Coudray.",
+      "value": null,
+      "quote": "Le Coudray",
+      "source_path": "protocolSection.contactsLocationsModule.locations[182].city"
+    },
+    {
+      "id": "f145",
+      "category": "location",
+      "statement": "Site 182 is in France.",
+      "value": null,
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[182].country"
+    },
+    {
+      "id": "f146",
+      "category": "location",
+      "statement": "Site 183 is the nutrition service at APHP La Pitié-Salpêtrière.",
+      "value": null,
+      "quote": "APHP - LA PITIE SALPETRIERE _ Service de Nutrition",
+      "source_path": "protocolSection.contactsLocationsModule.locations[183].facility"
+    },
+    {
+      "id": "f147",
+      "category": "site_status",
+      "statement": "Site 183 is active but not recruiting.",
+      "value": null,
+      "quote": "ACTIVE_NOT_RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[183].status"
+    },
+    {
+      "id": "f148",
+      "category": "location",
+      "statement": "Site 183 is in Paris.",
+      "value": null,
+      "quote": "Paris",
+      "source_path": "protocolSection.contactsLocationsModule.locations[183].city"
+    },
+    {
+      "id": "f149",
+      "category": "location",
+      "statement": "Site 183 is in France.",
+      "value": null,
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[183].country"
+    },
+    {
+      "id": "f150",
+      "category": "location",
+      "statement": "Site 184 is the nutrition and diabetology service at Hôpital Européen Georges Pompidou.",
+      "value": null,
+      "quote": "HOPITAL EUROPEEN GEORGES POMPIDOU_Service de nutrition et diabétologie",
+      "source_path": "protocolSection.contactsLocationsModule.locations[184].facility"
+    },
+    {
+      "id": "f151",
+      "category": "site_status",
+      "statement": "Site 184 is not yet recruiting.",
+      "value": null,
+      "quote": "NOT_YET_RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[184].status"
+    },
+    {
+      "id": "f152",
+      "category": "location",
+      "statement": "Site 184 is in Paris.",
+      "value": null,
+      "quote": "Paris",
+      "source_path": "protocolSection.contactsLocationsModule.locations[184].city"
+    },
+    {
+      "id": "f153",
+      "category": "location",
+      "statement": "Site 184 is in France.",
+      "value": null,
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[184].country"
+    },
+    {
+      "id": "f154",
+      "category": "location",
+      "statement": "Site 185 is the endocrinology, diabetology and metabolic diseases service at CHU de Bordeaux, Hôpital Haut Lévêque.",
+      "value": null,
+      "quote": "CHU DE BORDEAUX-HOPITAL HAUT LEVEQUE_Service d'Endocrinologie, Diabétologie et Maladies Métaboliques",
+      "source_path": "protocolSection.contactsLocationsModule.locations[185].facility"
+    },
+    {
+      "id": "f155",
+      "category": "site_status",
+      "statement": "Site 185 is not yet recruiting.",
+      "value": null,
+      "quote": "NOT_YET_RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[185].status"
+    },
+    {
+      "id": "f156",
+      "category": "location",
+      "statement": "Site 185 is in Pessac.",
+      "value": null,
+      "quote": "Pessac",
+      "source_path": "protocolSection.contactsLocationsModule.locations[185].city"
+    },
+    {
+      "id": "f157",
+      "category": "location",
+      "statement": "Site 185 is in France.",
+      "value": null,
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[185].country"
+    },
+    {
+      "id": "f158",
+      "category": "location",
+      "statement": "Site 186 is the endocrinology, diabetes and nutrition service at HCL Hôpital Lyon Sud.",
+      "value": null,
+      "quote": "HCL-HOPITAL LYON SUD_Service d'Endocrinologie-Diabète-Nutrition",
+      "source_path": "protocolSection.contactsLocationsModule.locations[186].facility"
+    },
+    {
+      "id": "f159",
+      "category": "site_status",
+      "statement": "Site 186 is not yet recruiting.",
+      "value": null,
+      "quote": "NOT_YET_RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[186].status"
+    },
+    {
+      "id": "f160",
+      "category": "location",
+      "statement": "Site 186 is in Pierre-Bénite.",
+      "value": null,
+      "quote": "Pierre-Bénite",
+      "source_path": "protocolSection.contactsLocationsModule.locations[186].city"
+    },
+    {
+      "id": "f161",
+      "category": "location",
+      "statement": "Site 186 is in France.",
+      "value": null,
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[186].country"
+    },
+    {
+      "id": "f162",
+      "category": "location",
+      "statement": "Site 187 is the endocrinology, diabetology and nutrition service at CHU Nantes, Hôpital Nord Laennec.",
+      "value": null,
+      "quote": "CHU NANTES - HOPITAL NORD LAENNEC_Service d'Endocrinologie-Diabétologie-Nutrition",
+      "source_path": "protocolSection.contactsLocationsModule.locations[187].facility"
+    },
+    {
+      "id": "f163",
+      "category": "site_status",
+      "statement": "Site 187 has status completed.",
+      "value": null,
+      "quote": "COMPLETED",
+      "source_path": "protocolSection.contactsLocationsModule.locations[187].status"
+    },
+    {
+      "id": "f164",
+      "category": "location",
+      "statement": "Site 187 is in Saint-Herblain.",
+      "value": null,
+      "quote": "Saint-Herblain",
+      "source_path": "protocolSection.contactsLocationsModule.locations[187].city"
+    },
+    {
+      "id": "f165",
+      "category": "location",
+      "statement": "Site 187 is in France.",
+      "value": null,
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[187].country"
+    },
+    {
+      "id": "f166",
+      "category": "location",
+      "statement": "Site 188 is the endocrinology, diabetology and metabolic diseases service at Centre de Recherche Clinique Portes du Sud.",
+      "value": null,
+      "quote": "CENTRE DE RECHERCHE CLINIQUE PORTES DU SUD_Service d'Endocrinologie-Diabétologie-Maladies Métaboliques",
+      "source_path": "protocolSection.contactsLocationsModule.locations[188].facility"
+    },
+    {
+      "id": "f167",
+      "category": "site_status",
+      "statement": "Site 188 is active but not recruiting.",
+      "value": null,
+      "quote": "ACTIVE_NOT_RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[188].status"
+    },
+    {
+      "id": "f168",
+      "category": "location",
+      "statement": "Site 188 is in Vénissieux.",
+      "value": null,
+      "quote": "Vénissieux",
+      "source_path": "protocolSection.contactsLocationsModule.locations[188].city"
+    },
+    {
+      "id": "f169",
+      "category": "location",
+      "statement": "Site 188 is in France.",
+      "value": null,
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[188].country"
+    },
+    {
+      "id": "f170",
+      "category": "location",
+      "statement": "The study has a listed location in Greece.",
+      "value": null,
+      "quote": "Greece",
+      "source_path": "protocolSection.contactsLocationsModule.locations[189].country"
+    },
+    {
+      "id": "f171",
+      "category": "location",
+      "statement": "The study has a listed location in Hungary.",
+      "value": null,
+      "quote": "Hungary",
+      "source_path": "protocolSection.contactsLocationsModule.locations[202].country"
+    },
+    {
+      "id": "f172",
+      "category": "location",
+      "statement": "The study has a listed location in Italy.",
+      "value": null,
+      "quote": "Italy",
+      "source_path": "protocolSection.contactsLocationsModule.locations[216].country"
+    },
+    {
+      "id": "f173",
+      "category": "location",
+      "statement": "The study has a listed location in the Netherlands.",
+      "value": null,
+      "quote": "Netherlands",
+      "source_path": "protocolSection.contactsLocationsModule.locations[225].country"
+    },
+    {
+      "id": "f174",
+      "category": "location",
+      "statement": "The study has a listed location in Poland.",
+      "value": null,
+      "quote": "Poland",
+      "source_path": "protocolSection.contactsLocationsModule.locations[233].country"
+    },
+    {
+      "id": "f175",
+      "category": "location",
+      "statement": "Site 236 is Renew Clinic Sp. z o.o.",
+      "value": null,
+      "quote": "Renew Clinic Sp. z o.o.",
+      "source_path": "protocolSection.contactsLocationsModule.locations[236].facility"
+    },
+    {
+      "id": "f176",
+      "category": "site_status",
+      "statement": "Site 236 is recruiting.",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[236].status"
+    },
+    {
+      "id": "f177",
+      "category": "location",
+      "statement": "Site 236 is in Bialystok.",
+      "value": null,
+      "quote": "Bialystok",
+      "source_path": "protocolSection.contactsLocationsModule.locations[236].city"
+    },
+    {
+      "id": "f178",
+      "category": "location",
+      "statement": "Site 236 is in Poland.",
+      "value": null,
+      "quote": "Poland",
+      "source_path": "protocolSection.contactsLocationsModule.locations[236].country"
+    },
+    {
+      "id": "f179",
+      "category": "location",
+      "statement": "The study has a listed location in Portugal.",
+      "value": null,
+      "quote": "Portugal",
+      "source_path": "protocolSection.contactsLocationsModule.locations[248].country"
+    },
+    {
+      "id": "f180",
+      "category": "location",
+      "statement": "The study has a listed location in Romania.",
+      "value": null,
+      "quote": "Romania",
+      "source_path": "protocolSection.contactsLocationsModule.locations[256].country"
+    },
+    {
+      "id": "f181",
+      "category": "location",
+      "statement": "The study has a listed location in Slovakia.",
+      "value": null,
+      "quote": "Slovakia",
+      "source_path": "protocolSection.contactsLocationsModule.locations[267].country"
+    },
+    {
+      "id": "f182",
+      "category": "location",
+      "statement": "The study has a listed location in South Africa.",
+      "value": null,
+      "quote": "South Africa",
+      "source_path": "protocolSection.contactsLocationsModule.locations[275].country"
+    },
+    {
+      "id": "f183",
+      "category": "location",
+      "statement": "The study has a listed location in Spain.",
+      "value": null,
+      "quote": "Spain",
+      "source_path": "protocolSection.contactsLocationsModule.locations[290].country"
+    }
+  ],
+  "rejected_facts": []
+}

@@ -1,0 +1,3682 @@
+{
+  "title": {
+    "text": "EkiYou : étudier une application pour calculer les doses d’insuline",
+    "fact_ids": [
+      "f1",
+      "f56"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "EkiYou : étudier une application pour calculer les doses d’insuline",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "EkiYou-Study-2 : Multicenter Randomised Controlled Trial of the EkiYou Application for Insulin Bolus Calculation",
+        "source_path": "protocolSection.identificationModule.officialTitle"
+      },
+      {
+        "fact_id": "f56",
+        "quote": "Use of a Digital Therapy in the form of a mobile application that helps users to evaluate their daily bolus and basal insulin needs, and that adjusts at weekly basis their insulin to carb ratios, correction factor and basal dose.",
+        "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Cette étude compare EkiYou V2 aux méthodes habituelles chez des adultes diabétiques utilisant plusieurs injections d’insuline par jour, avec un suivi de 6 mois.",
+    "fact_ids": [
+      "f18",
+      "f19",
+      "f23"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Cette étude compare EkiYou V2 aux méthodes habituelles chez des adultes diabétiques utilisant plusieurs injections d’insuline par jour, avec un suivi de 6 mois.",
+    "original": [
+      {
+        "fact_id": "f18",
+        "quote": "It is conducted in 154 adults with diabetes and treated by multiple daily insulin injections that will be followed for 6 months.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      },
+      {
+        "fact_id": "f19",
+        "quote": "It is conducted in 154 adults with diabetes and treated by multiple daily insulin injections that will be followed for 6 months.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      },
+      {
+        "fact_id": "f23",
+        "quote": "The aim of this study is to examine the performance of the EkiYou V2 Digital Therapy compared with conventional methods for people with diabetes treated with multi-injections as part of a basal-bolus regimen.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      }
+    ]
+  },
+  "correction_attempted": true,
+  "corrected_sentences": 2,
+  "initially_flagged_sentences": 2,
+  "correction_error": null,
+  "status": "validated",
+  "sections": [
+    {
+      "heading": "Explique-moi ce projet",
+      "simple": [
+        {
+          "text": "L’étude cherche à comparer EkiYou V2 aux méthodes habituelles de calcul des doses d’insuline.",
+          "fact_ids": [
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’étude cherche à comparer EkiYou V2 aux méthodes habituelles de calcul des doses d’insuline.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "The aim of this study is to examine the performance of the EkiYou V2 Digital Therapy compared with conventional methods for people with diabetes treated with multi-injections as part of a basal-bolus regimen.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "EkiYou est une application mobile qui aide à estimer les besoins quotidiens en insuline.",
+          "fact_ids": [
+            "f56"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "EkiYou est une application mobile qui aide à estimer les besoins quotidiens en insuline.",
+          "original": [
+            {
+              "fact_id": "f56",
+              "quote": "Use of a Digital Therapy in the form of a mobile application that helps users to evaluate their daily bolus and basal insulin needs, and that adjusts at weekly basis their insulin to carb ratios, correction factor and basal dose.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "L’étude prévoit de suivre 154 adultes pendant 6 mois.",
+          "fact_ids": [
+            "f18",
+            "f19",
+            "f46"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’étude prévoit de suivre 154 adultes pendant 6 mois.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "It is conducted in 154 adults with diabetes and treated by multiple daily insulin injections that will be followed for 6 months.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "It is conducted in 154 adults with diabetes and treated by multiple daily insulin injections that will be followed for 6 months.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f46",
+              "quote": "ESTIMATED",
+              "source_path": "protocolSection.designModule.enrollmentInfo.type"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Cette étude cherche à comparer EkiYou V2 aux méthodes habituelles chez des personnes diabétiques traitées par plusieurs injections quotidiennes d’insuline selon un schéma basal-bolus.",
+          "fact_ids": [
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Cette étude cherche à comparer EkiYou V2 aux méthodes habituelles chez des personnes diabétiques traitées par plusieurs injections quotidiennes d’insuline selon un schéma basal-bolus.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "The aim of this study is to examine the performance of the EkiYou V2 Digital Therapy compared with conventional methods for people with diabetes treated with multi-injections as part of a basal-bolus regimen.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "L’application mobile aide à estimer les doses quotidiennes d’insuline et ajuste les paramètres d’insuline chaque semaine.",
+          "fact_ids": [
+            "f56"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’application mobile aide à estimer les doses quotidiennes d’insuline et ajuste les paramètres d’insuline chaque semaine.",
+          "original": [
+            {
+              "fact_id": "f56",
+              "quote": "Use of a Digital Therapy in the form of a mobile application that helps users to evaluate their daily bolus and basal insulin needs, and that adjusts at weekly basis their insulin to carb ratios, correction factor and basal dose.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "L’étude prévoit la participation de 154 adultes, chacun suivi pendant 6 mois.",
+          "fact_ids": [
+            "f18",
+            "f19",
+            "f46"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’étude prévoit la participation de 154 adultes, chacun suivi pendant 6 mois.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "It is conducted in 154 adults with diabetes and treated by multiple daily insulin injections that will be followed for 6 months.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "It is conducted in 154 adults with diabetes and treated by multiple daily insulin injections that will be followed for 6 months.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f46",
+              "quote": "ESTIMATED",
+              "source_path": "protocolSection.designModule.enrollmentInfo.type"
+            }
+          ]
+        },
+        {
+          "text": "Les participants sont répartis au hasard entre 2 groupes qui commencent EkiYou V2 à des moments différents.",
+          "fact_ids": [
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participants sont répartis au hasard entre 2 groupes qui commencent EkiYou V2 à des moments différents.",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "The study participants will be randomized in two groups and will receive EkiYou V2 either at inclusion or at the second visit after three-months control period.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "L’étude prévoit aussi d’évaluer la satisfaction, l’expérience d’utilisation et la qualité de vie des participants.",
+          "fact_ids": [
+            "f24"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’étude prévoit aussi d’évaluer la satisfaction, l’expérience d’utilisation et la qualité de vie des participants.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "We also aim to assess the level of satisfaction and user experience with the EkiYou application, as well as the quality of life of study participants.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f23",
+          "quote": "The aim of this study is to examine the performance of the EkiYou V2 Digital Therapy compared with conventional methods for people with diabetes treated with multi-injections as part of a basal-bolus regimen.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f56",
+          "quote": "Use of a Digital Therapy in the form of a mobile application that helps users to evaluate their daily bolus and basal insulin needs, and that adjusts at weekly basis their insulin to carb ratios, correction factor and basal dose.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "It is conducted in 154 adults with diabetes and treated by multiple daily insulin injections that will be followed for 6 months.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "It is conducted in 154 adults with diabetes and treated by multiple daily insulin injections that will be followed for 6 months.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f46",
+          "quote": "ESTIMATED",
+          "source_path": "protocolSection.designModule.enrollmentInfo.type"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "The study participants will be randomized in two groups and will receive EkiYou V2 either at inclusion or at the second visit after three-months control period.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "We also aim to assess the level of satisfaction and user experience with the EkiYou application, as well as the quality of life of study participants.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        }
+      ]
+    },
+    {
+      "heading": "Pour qui est-ce fait ?",
+      "simple": [
+        {
+          "text": "L’étude concerne les adultes diabétiques utilisant plusieurs injections d’insuline par jour et un capteur de glucose.",
+          "fact_ids": [
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’étude concerne les adultes diabétiques utilisant plusieurs injections d’insuline par jour et un capteur de glucose.",
+          "original": [
+            {
+              "fact_id": "f25",
+              "quote": "Participants of the study must be adults treated with multiple daily insulin injections in a basal/bolus insulin regimen and users of a continuous glucose monitor (CGM).",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Les femmes enceintes ou qui allaitent ne peuvent pas participer.",
+          "fact_ids": [
+            "f115"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les femmes enceintes ou qui allaitent ne peuvent pas participer.",
+          "original": [
+            {
+              "fact_id": "f115",
+              "quote": "* pregnant or breast-feeding women,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Une acidocétose diabétique ou une hypoglycémie sévère de niveau 3 nécessitant l’aide d’une autre personne dans les 6 derniers mois empêche aussi de participer.",
+          "fact_ids": [
+            "f120"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une acidocétose diabétique ou une hypoglycémie sévère de niveau 3 nécessitant l’aide d’une autre personne dans les 6 derniers mois empêche aussi de participer.",
+          "original": [
+            {
+              "fact_id": "f120",
+              "quote": "* diabetic ketoacidosis or severe level 3 hypoglycemia requiring third-party intervention within the 6 months prior to inclusion,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "D'autres critères existent, le centre les vérifiera.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres critères existent, le centre les vérifiera.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L’étude concerne les personnes de 18 ans ou plus ayant un diabète de type 1, de type 2 ou secondaire à une maladie du pancréas.",
+          "fact_ids": [
+            "f102",
+            "f103"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’étude concerne les personnes de 18 ans ou plus ayant un diabète de type 1, de type 2 ou secondaire à une maladie du pancréas.",
+          "original": [
+            {
+              "fact_id": "f102",
+              "quote": "* be aged 18 or over,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f103",
+              "quote": "* have type 1 or type 2 diabetes or diabetes secondary to pancreatic disease,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Le traitement par plusieurs injections quotidiennes d’insuline selon un schéma basal-bolus doit être en place depuis au moins 6 mois, avec des insulines rapide et longue durée compatibles.",
+          "fact_ids": [
+            "f104",
+            "f105",
+            "f106"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le traitement par plusieurs injections quotidiennes d’insuline selon un schéma basal-bolus doit être en place depuis au moins 6 mois, avec des insulines rapide et longue durée compatibles.",
+          "original": [
+            {
+              "fact_id": "f104",
+              "quote": "* have been treated with multi-injection basal/bolus insulin therapy for at least 6 months,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f105",
+              "quote": "* using a compatible rapid insulin with the device Ekiyou such as : Novorapid, Humalog, Apidra, Asparte Sanofi, Fiasp or Lyumjev,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f106",
+              "quote": "* using a compatible long-acting insulin with the device EkiYou such as : Lantus, Abasaglar, Toujeo, Levemir or Tresiba,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Un capteur de glucose doit être utilisé depuis au moins 3 mois, avec au moins 70% des données enregistrées sur une période de 14 jours proche de l’inclusion.",
+          "fact_ids": [
+            "f107",
+            "f110"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un capteur de glucose doit être utilisé depuis au moins 3 mois, avec au moins 70% des données enregistrées sur une période de 14 jours proche de l’inclusion.",
+          "original": [
+            {
+              "fact_id": "f107",
+              "quote": "* have been using a continuous glucose monitoring device such as Dexcom G6, Dexcom One, Dexcom One+ or FreeStyle Libre for at least 3 months,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f110",
+              "quote": "* have recorded at least 70% of CGM data over a 14-day window close to the inclusion date,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les participants doivent disposer d’un smartphone connecté à internet, sous Android 5.0 ou supérieur ou iOS 12.0 ou supérieur, capable de recevoir les données du capteur.",
+          "fact_ids": [
+            "f111"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participants doivent disposer d’un smartphone connecté à internet, sous Android 5.0 ou supérieur ou iOS 12.0 ou supérieur, capable de recevoir les données du capteur.",
+          "original": [
+            {
+              "fact_id": "f111",
+              "quote": "* have at least one smartphone running Android 5.0 or higher or iOS 12.0 or higher connected to the internet and able to receive CGM data available to them on the day of the inclusion,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ils doivent avoir donné à leur médecin accès aux données de glucose et être affiliés à un régime français de sécurité sociale.",
+          "fact_ids": [
+            "f108",
+            "f114"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ils doivent avoir donné à leur médecin accès aux données de glucose et être affiliés à un régime français de sécurité sociale.",
+          "original": [
+            {
+              "fact_id": "f108",
+              "quote": "* have given their physician access to their glucose data via a glucose data management platform,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f114",
+              "quote": "* be affiliated to a French social security scheme.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "La grossesse, l’allaitement, une gastrop arésie ou une maladie du pancréas liée à un alcoolisme chronique empêchent la participation.",
+          "fact_ids": [
+            "f115",
+            "f119",
+            "f121"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La grossesse, l’allaitement, une gastrop arésie ou une maladie du pancréas liée à un alcoolisme chronique empêchent la participation.",
+          "original": [
+            {
+              "fact_id": "f115",
+              "quote": "* pregnant or breast-feeding women,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f119",
+              "quote": "* patient with gastroparesis,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f121",
+              "quote": "* pancreatic disease secondary to chronic ethanolism,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Sont également exclus les besoins en insuline inférieurs à 15 U/jour, les doses prescrites supérieures à 1 U/kg/jour ou à 200 U/jour, ainsi qu’une acidocétose diabétique ou une hypoglycémie sévère de niveau 3 nécessitant l’aide d’une autre personne dans les 6 mois précédant l’inclusion.",
+          "fact_ids": [
+            "f117",
+            "f118",
+            "f120"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sont également exclus les besoins en insuline inférieurs à 15 U/jour, les doses prescrites supérieures à 1 U/kg/jour ou à 200 U/jour, ainsi qu’une acidocétose diabétique ou une hypoglycémie sévère de niveau 3 nécessitant l’aide d’une autre personne dans les 6 mois précédant l’inclusion.",
+          "original": [
+            {
+              "fact_id": "f117",
+              "quote": "* insulin-resistant patient: prescribed daily insulin dose \\> 1 U/kg/day or \\> 200 U/day,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f118",
+              "quote": "* patient with very low insulin requirements: daily insulin dose \\< 15 U/day,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f120",
+              "quote": "* diabetic ketoacidosis or severe level 3 hypoglycemia requiring third-party intervention within the 6 months prior to inclusion,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "D'autres critères existent, le centre les vérifiera.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres critères existent, le centre les vérifiera.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f25",
+          "quote": "Participants of the study must be adults treated with multiple daily insulin injections in a basal/bolus insulin regimen and users of a continuous glucose monitor (CGM).",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f115",
+          "quote": "* pregnant or breast-feeding women,",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f120",
+          "quote": "* diabetic ketoacidosis or severe level 3 hypoglycemia requiring third-party intervention within the 6 months prior to inclusion,",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f102",
+          "quote": "* be aged 18 or over,",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f103",
+          "quote": "* have type 1 or type 2 diabetes or diabetes secondary to pancreatic disease,",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f104",
+          "quote": "* have been treated with multi-injection basal/bolus insulin therapy for at least 6 months,",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f105",
+          "quote": "* using a compatible rapid insulin with the device Ekiyou such as : Novorapid, Humalog, Apidra, Asparte Sanofi, Fiasp or Lyumjev,",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f106",
+          "quote": "* using a compatible long-acting insulin with the device EkiYou such as : Lantus, Abasaglar, Toujeo, Levemir or Tresiba,",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f107",
+          "quote": "* have been using a continuous glucose monitoring device such as Dexcom G6, Dexcom One, Dexcom One+ or FreeStyle Libre for at least 3 months,",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f110",
+          "quote": "* have recorded at least 70% of CGM data over a 14-day window close to the inclusion date,",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f111",
+          "quote": "* have at least one smartphone running Android 5.0 or higher or iOS 12.0 or higher connected to the internet and able to receive CGM data available to them on the day of the inclusion,",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f108",
+          "quote": "* have given their physician access to their glucose data via a glucose data management platform,",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f114",
+          "quote": "* be affiliated to a French social security scheme.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f119",
+          "quote": "* patient with gastroparesis,",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f121",
+          "quote": "* pancreatic disease secondary to chronic ethanolism,",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f117",
+          "quote": "* insulin-resistant patient: prescribed daily insulin dose \\> 1 U/kg/day or \\> 200 U/day,",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f118",
+          "quote": "* patient with very low insulin requirements: daily insulin dose \\< 15 U/day,",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        }
+      ]
+    },
+    {
+      "heading": "À quoi ressemblera ma participation ?",
+      "simple": [
+        {
+          "text": "La participation prévoit 3 visites sur 6 mois, dont la visite d’entrée dans l’étude.",
+          "fact_ids": [
+            "f26"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La participation prévoit 3 visites sur 6 mois, dont la visite d’entrée dans l’étude.",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "The study involves 3 visits (including the inclusion visit), for a total duration of 6 months for each participant.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Selon le groupe attribué au hasard, EkiYou V2 est proposé dès l’entrée dans l’étude ou lors de la deuxième visite, après une période de comparaison de trois mois.",
+          "fact_ids": [
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Selon le groupe attribué au hasard, EkiYou V2 est proposé dès l’entrée dans l’étude ou lors de la deuxième visite, après une période de comparaison de trois mois.",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "The study participants will be randomized in two groups and will receive EkiYou V2 either at inclusion or at the second visit after three-months control period.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "L’application tient compte des repas, de l’activité physique et du glucose pour calculer les doses de bolus.",
+          "fact_ids": [
+            "f30"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’application tient compte des repas, de l’activité physique et du glucose pour calculer les doses de bolus.",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "Bolus calculation based on their meal, physical activity and blood glucose.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Des questionnaires portent sur la qualité de vie et la satisfaction.",
+          "fact_ids": [
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Des questionnaires portent sur la qualité de vie et la satisfaction.",
+          "original": [
+            {
+              "fact_id": "f35",
+              "quote": "Participants will also respond to ePRO questionnaires during the clinical investigation to collect data on their quality of life and their satisfaction.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Le suivi prévoit 3 visites, dont celle d’inclusion, sur une durée totale de 6 mois.",
+          "fact_ids": [
+            "f26"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le suivi prévoit 3 visites, dont celle d’inclusion, sur une durée totale de 6 mois.",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "The study involves 3 visits (including the inclusion visit), for a total duration of 6 months for each participant.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Le groupe qui commence immédiatement utilise EkiYou V2 pendant 6 mois pour estimer les doses quotidiennes d’insuline basale et de bolus.",
+          "fact_ids": [
+            "f20",
+            "f49"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le groupe qui commence immédiatement utilise EkiYou V2 pendant 6 mois pour estimer les doses quotidiennes d’insuline basale et de bolus.",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "After a randomization, participants will receive for 6 months EkiYou V2 Digital Therapy that will help them to estimate their daily bolus and basal insulin doses.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f49",
+              "quote": "The interventional device EkiYou V2 will be used at inclusion following randomization.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            }
+          ]
+        },
+        {
+          "text": "L’autre groupe reçoit l’application lors de la deuxième visite, après une période de comparaison de trois mois.",
+          "fact_ids": [
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’autre groupe reçoit l’application lors de la deuxième visite, après une période de comparaison de trois mois.",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "The study participants will be randomized in two groups and will receive EkiYou V2 either at inclusion or at the second visit after three-months control period.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Le calcul des bolus tient compte des repas, de l’activité physique et du glucose, et l’application se connecte aux capteurs de glucose.",
+          "fact_ids": [
+            "f30",
+            "f34"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le calcul des bolus tient compte des repas, de l’activité physique et du glucose, et l’application se connecte aux capteurs de glucose.",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "Bolus calculation based on their meal, physical activity and blood glucose.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "Connection to CGM devices",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Chaque semaine, le dispositif ajuste la dose d’insuline basale, les rapports insuline-glucides et le facteur de correction.",
+          "fact_ids": [
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Chaque semaine, le dispositif ajuste la dose d’insuline basale, les rapports insuline-glucides et le facteur de correction.",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "This device weekly adjusts insulin parameters including : basal insulin dose, insulin to carb ratios and correction factor.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Les participants remplissent aussi des questionnaires électroniques sur leur qualité de vie et leur satisfaction.",
+          "fact_ids": [
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participants remplissent aussi des questionnaires électroniques sur leur qualité de vie et leur satisfaction.",
+          "original": [
+            {
+              "fact_id": "f35",
+              "quote": "Participants will also respond to ePRO questionnaires during the clinical investigation to collect data on their quality of life and their satisfaction.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f26",
+          "quote": "The study involves 3 visits (including the inclusion visit), for a total duration of 6 months for each participant.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "The study participants will be randomized in two groups and will receive EkiYou V2 either at inclusion or at the second visit after three-months control period.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "Bolus calculation based on their meal, physical activity and blood glucose.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f35",
+          "quote": "Participants will also respond to ePRO questionnaires during the clinical investigation to collect data on their quality of life and their satisfaction.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "After a randomization, participants will receive for 6 months EkiYou V2 Digital Therapy that will help them to estimate their daily bolus and basal insulin doses.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f49",
+          "quote": "The interventional device EkiYou V2 will be used at inclusion following randomization.",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+        },
+        {
+          "fact_id": "f34",
+          "quote": "Connection to CGM devices",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "This device weekly adjusts insulin parameters including : basal insulin dose, insulin to carb ratios and correction factor.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        }
+      ]
+    },
+    {
+      "heading": "Pourquoi participer ?",
+      "simple": [
+        {
+          "text": "L’étude cherche à mesurer le temps passé avec un glucose entre 70 et 180 mg/dL.",
+          "fact_ids": [
+            "f57",
+            "f58"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’étude cherche à mesurer le temps passé avec un glucose entre 70 et 180 mg/dL.",
+          "original": [
+            {
+              "fact_id": "f57",
+              "quote": "Change in the percentage of time in range 70-180 mg/dL",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f58",
+              "quote": "Time in range is the amount of time spent in the target glucose range-between 70 and 180 mg/dL-as measured by CGM",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Elle prévoit aussi d’évaluer la satisfaction et la qualité de vie.",
+          "fact_ids": [
+            "f24"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle prévoit aussi d’évaluer la satisfaction et la qualité de vie.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "We also aim to assess the level of satisfaction and user experience with the EkiYou application, as well as the quality of life of study participants.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Les hypoglycémies sévères et les acidocétoses nécessitant une hospitalisation seront également comptées.",
+          "fact_ids": [
+            "f67",
+            "f70"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les hypoglycémies sévères et les acidocétoses nécessitant une hospitalisation seront également comptées.",
+          "original": [
+            {
+              "fact_id": "f67",
+              "quote": "Number of severe level 3 hypoglycemic events requiring hospitalization",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].description"
+            },
+            {
+              "fact_id": "f70",
+              "quote": "Number of episodes of diabetic ketoacidosis requiring hospitalization",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].description"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L’objectif principal est de comparer l’évolution du pourcentage de temps passé avec un glucose entre 70 et 180 mg/dL.",
+          "fact_ids": [
+            "f23",
+            "f57"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’objectif principal est de comparer l’évolution du pourcentage de temps passé avec un glucose entre 70 et 180 mg/dL.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "The aim of this study is to examine the performance of the EkiYou V2 Digital Therapy compared with conventional methods for people with diabetes treated with multi-injections as part of a basal-bolus regimen.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f57",
+              "quote": "Change in the percentage of time in range 70-180 mg/dL",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            }
+          ]
+        },
+        {
+          "text": "Ce temps dans la plage cible sera mesuré par le capteur de glucose.",
+          "fact_ids": [
+            "f58"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ce temps dans la plage cible sera mesuré par le capteur de glucose.",
+          "original": [
+            {
+              "fact_id": "f58",
+              "quote": "Time in range is the amount of time spent in the target glucose range-between 70 and 180 mg/dL-as measured by CGM",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Aux mois 3 et 6, l’étude prévoit aussi de mesurer le temps passé sous 54 mg/dL, sous 70 mg/dL, au-dessus de 180 mg/dL et au-dessus de 250 mg/dL.",
+          "fact_ids": [
+            "f72",
+            "f74",
+            "f75",
+            "f77",
+            "f78",
+            "f80",
+            "f81",
+            "f83"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aux mois 3 et 6, l’étude prévoit aussi de mesurer le temps passé sous 54 mg/dL, sous 70 mg/dL, au-dessus de 180 mg/dL et au-dessus de 250 mg/dL.",
+          "original": [
+            {
+              "fact_id": "f72",
+              "quote": "Change in the percentage of time below 54 mg/dL",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].measure"
+            },
+            {
+              "fact_id": "f74",
+              "quote": "At Month 3 and Month 6",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].timeFrame"
+            },
+            {
+              "fact_id": "f75",
+              "quote": "Change in the percentage of time below 70 mg/dL",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].measure"
+            },
+            {
+              "fact_id": "f77",
+              "quote": "At Month 3 and Month 6",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].timeFrame"
+            },
+            {
+              "fact_id": "f78",
+              "quote": "Change in the percentage of time above 180 mg/dL",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].measure"
+            },
+            {
+              "fact_id": "f80",
+              "quote": "At Month 3 and Month 6",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].timeFrame"
+            },
+            {
+              "fact_id": "f81",
+              "quote": "Change in the percentage of time above 250 mg/dL",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[7].measure"
+            },
+            {
+              "fact_id": "f83",
+              "quote": "At month 3 and Month 6",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[7].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "L’évaluation porte également sur l’expérience avec l’application, la satisfaction et la qualité de vie.",
+          "fact_ids": [
+            "f24"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’évaluation porte également sur l’expérience avec l’application, la satisfaction et la qualité de vie.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "We also aim to assess the level of satisfaction and user experience with the EkiYou application, as well as the quality of life of study participants.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Les événements indésirables graves suivis comprennent les hypoglycémies sévères de niveau 3 et les acidocétoses diabétiques nécessitant une hospitalisation, sur une durée moyenne de 6 mois.",
+          "fact_ids": [
+            "f66",
+            "f67",
+            "f68",
+            "f69",
+            "f70",
+            "f71"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les événements indésirables graves suivis comprennent les hypoglycémies sévères de niveau 3 et les acidocétoses diabétiques nécessitant une hospitalisation, sur une durée moyenne de 6 mois.",
+          "original": [
+            {
+              "fact_id": "f66",
+              "quote": "Number of serious clinical adverse events (SAEs)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+            },
+            {
+              "fact_id": "f67",
+              "quote": "Number of severe level 3 hypoglycemic events requiring hospitalization",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].description"
+            },
+            {
+              "fact_id": "f68",
+              "quote": "Through study completion, an average of 6 months",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].timeFrame"
+            },
+            {
+              "fact_id": "f69",
+              "quote": "Number of serious clinical adverse events (SAEs)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].measure"
+            },
+            {
+              "fact_id": "f70",
+              "quote": "Number of episodes of diabetic ketoacidosis requiring hospitalization",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].description"
+            },
+            {
+              "fact_id": "f71",
+              "quote": "Through study completion, an average of 6 months",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f57",
+          "quote": "Change in the percentage of time in range 70-180 mg/dL",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f58",
+          "quote": "Time in range is the amount of time spent in the target glucose range-between 70 and 180 mg/dL-as measured by CGM",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "We also aim to assess the level of satisfaction and user experience with the EkiYou application, as well as the quality of life of study participants.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f67",
+          "quote": "Number of severe level 3 hypoglycemic events requiring hospitalization",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].description"
+        },
+        {
+          "fact_id": "f70",
+          "quote": "Number of episodes of diabetic ketoacidosis requiring hospitalization",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].description"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "The aim of this study is to examine the performance of the EkiYou V2 Digital Therapy compared with conventional methods for people with diabetes treated with multi-injections as part of a basal-bolus regimen.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f72",
+          "quote": "Change in the percentage of time below 54 mg/dL",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].measure"
+        },
+        {
+          "fact_id": "f74",
+          "quote": "At Month 3 and Month 6",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].timeFrame"
+        },
+        {
+          "fact_id": "f75",
+          "quote": "Change in the percentage of time below 70 mg/dL",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].measure"
+        },
+        {
+          "fact_id": "f77",
+          "quote": "At Month 3 and Month 6",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].timeFrame"
+        },
+        {
+          "fact_id": "f78",
+          "quote": "Change in the percentage of time above 180 mg/dL",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].measure"
+        },
+        {
+          "fact_id": "f80",
+          "quote": "At Month 3 and Month 6",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].timeFrame"
+        },
+        {
+          "fact_id": "f81",
+          "quote": "Change in the percentage of time above 250 mg/dL",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[7].measure"
+        },
+        {
+          "fact_id": "f83",
+          "quote": "At month 3 and Month 6",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[7].timeFrame"
+        },
+        {
+          "fact_id": "f66",
+          "quote": "Number of serious clinical adverse events (SAEs)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+        },
+        {
+          "fact_id": "f68",
+          "quote": "Through study completion, an average of 6 months",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].timeFrame"
+        },
+        {
+          "fact_id": "f69",
+          "quote": "Number of serious clinical adverse events (SAEs)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].measure"
+        },
+        {
+          "fact_id": "f71",
+          "quote": "Through study completion, an average of 6 months",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].timeFrame"
+        }
+      ]
+    },
+    {
+      "heading": "Que demander à votre médecin ?",
+      "simple": [
+        {
+          "text": "Mon type de diabète et mon traitement par injections depuis au moins 6 mois correspondent-ils aux critères à examiner ?",
+          "fact_ids": [
+            "f103",
+            "f104"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mon type de diabète et mon traitement par injections depuis au moins 6 mois correspondent-ils aux critères à examiner ?",
+          "original": [
+            {
+              "fact_id": "f103",
+              "quote": "* have type 1 or type 2 diabetes or diabetes secondary to pancreatic disease,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f104",
+              "quote": "* have been treated with multi-injection basal/bolus insulin therapy for at least 6 months,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Mon capteur de glucose et mon smartphone répondent-ils aux conditions de l’étude ?",
+          "fact_ids": [
+            "f107",
+            "f111"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mon capteur de glucose et mon smartphone répondent-ils aux conditions de l’étude ?",
+          "original": [
+            {
+              "fact_id": "f107",
+              "quote": "* have been using a continuous glucose monitoring device such as Dexcom G6, Dexcom One, Dexcom One+ or FreeStyle Libre for at least 3 months,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f111",
+              "quote": "* have at least one smartphone running Android 5.0 or higher or iOS 12.0 or higher connected to the internet and able to receive CGM data available to them on the day of the inclusion,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Comment organiser les déplacements et les rendez-vous ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
+          "original": []
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Mon type de diabète et la durée de mon traitement par injections basal-bolus correspondent-ils aux critères à examiner ?",
+          "fact_ids": [
+            "f103",
+            "f104"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mon type de diabète et la durée de mon traitement par injections basal-bolus correspondent-ils aux critères à examiner ?",
+          "original": [
+            {
+              "fact_id": "f103",
+              "quote": "* have type 1 or type 2 diabetes or diabetes secondary to pancreatic disease,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f104",
+              "quote": "* have been treated with multi-injection basal/bolus insulin therapy for at least 6 months,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Mes doses d’insuline et mes éventuels épisodes d’acidocétose ou d’hypoglycémie sévère au cours des 6 derniers mois sont-ils compatibles avec les critères de participation ?",
+          "fact_ids": [
+            "f117",
+            "f118",
+            "f120"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mes doses d’insuline et mes éventuels épisodes d’acidocétose ou d’hypoglycémie sévère au cours des 6 derniers mois sont-ils compatibles avec les critères de participation ?",
+          "original": [
+            {
+              "fact_id": "f117",
+              "quote": "* insulin-resistant patient: prescribed daily insulin dose \\> 1 U/kg/day or \\> 200 U/day,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f118",
+              "quote": "* patient with very low insulin requirements: daily insulin dose \\< 15 U/day,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f120",
+              "quote": "* diabetic ketoacidosis or severe level 3 hypoglycemia requiring third-party intervention within the 6 months prior to inclusion,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Quels risques faut-il prendre en compte ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels risques faut-il prendre en compte ?",
+          "original": []
+        },
+        {
+          "text": "Mon capteur et mon smartphone sont-ils compatibles, et mes données couvrent-elles au moins 70% des 14 jours proches de l’inclusion ?",
+          "fact_ids": [
+            "f107",
+            "f110",
+            "f111"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mon capteur et mon smartphone sont-ils compatibles, et mes données couvrent-elles au moins 70% des 14 jours proches de l’inclusion ?",
+          "original": [
+            {
+              "fact_id": "f107",
+              "quote": "* have been using a continuous glucose monitoring device such as Dexcom G6, Dexcom One, Dexcom One+ or FreeStyle Libre for at least 3 months,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f110",
+              "quote": "* have recorded at least 70% of CGM data over a 14-day window close to the inclusion date,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f111",
+              "quote": "* have at least one smartphone running Android 5.0 or higher or iOS 12.0 or higher connected to the internet and able to receive CGM data available to them on the day of the inclusion,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Comment se déroulent les 3 visites sur 6 mois et le démarrage d’EkiYou V2 selon le groupe attribué ?",
+          "fact_ids": [
+            "f26",
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment se déroulent les 3 visites sur 6 mois et le démarrage d’EkiYou V2 selon le groupe attribué ?",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "The study involves 3 visits (including the inclusion visit), for a total duration of 6 months for each participant.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            },
+            {
+              "fact_id": "f27",
+              "quote": "The study participants will be randomized in two groups and will receive EkiYou V2 either at inclusion or at the second visit after three-months control period.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f103",
+          "quote": "* have type 1 or type 2 diabetes or diabetes secondary to pancreatic disease,",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f104",
+          "quote": "* have been treated with multi-injection basal/bolus insulin therapy for at least 6 months,",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f107",
+          "quote": "* have been using a continuous glucose monitoring device such as Dexcom G6, Dexcom One, Dexcom One+ or FreeStyle Libre for at least 3 months,",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f111",
+          "quote": "* have at least one smartphone running Android 5.0 or higher or iOS 12.0 or higher connected to the internet and able to receive CGM data available to them on the day of the inclusion,",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f117",
+          "quote": "* insulin-resistant patient: prescribed daily insulin dose \\> 1 U/kg/day or \\> 200 U/day,",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f118",
+          "quote": "* patient with very low insulin requirements: daily insulin dose \\< 15 U/day,",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f120",
+          "quote": "* diabetic ketoacidosis or severe level 3 hypoglycemia requiring third-party intervention within the 6 months prior to inclusion,",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f110",
+          "quote": "* have recorded at least 70% of CGM data over a 14-day window close to the inclusion date,",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f26",
+          "quote": "The study involves 3 visits (including the inclusion visit), for a total duration of 6 months for each participant.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "The study participants will be randomized in two groups and will receive EkiYou V2 either at inclusion or at the second visit after three-months control period.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        }
+      ]
+    },
+    {
+      "heading": "Où ?",
+      "simple": [
+        {
+          "text": "L’étude recrute en France, notamment à Bobigny, Caen, Paris et Toulouse.",
+          "fact_ids": [
+            "f3",
+            "f135",
+            "f136",
+            "f139",
+            "f175",
+            "f191"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’étude recrute en France, notamment à Bobigny, Caen, Paris et Toulouse.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            },
+            {
+              "fact_id": "f135",
+              "quote": "Bobigny",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+            },
+            {
+              "fact_id": "f136",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+            },
+            {
+              "fact_id": "f139",
+              "quote": "Caen",
+              "source_path": "protocolSection.contactsLocationsModule.locations[1].city"
+            },
+            {
+              "fact_id": "f175",
+              "quote": "Paris",
+              "source_path": "protocolSection.contactsLocationsModule.locations[10].city"
+            },
+            {
+              "fact_id": "f191",
+              "quote": "Toulouse",
+              "source_path": "protocolSection.contactsLocationsModule.locations[14].city"
+            }
+          ]
+        },
+        {
+          "text": "Des centres participent aussi à Chartres, Dijon, Limoges, Marseille et Montpellier.",
+          "fact_ids": [
+            "f143",
+            "f151",
+            "f159",
+            "f163",
+            "f171"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Des centres participent aussi à Chartres, Dijon, Limoges, Marseille et Montpellier.",
+          "original": [
+            {
+              "fact_id": "f143",
+              "quote": "Chartres",
+              "source_path": "protocolSection.contactsLocationsModule.locations[2].city"
+            },
+            {
+              "fact_id": "f151",
+              "quote": "Dijon",
+              "source_path": "protocolSection.contactsLocationsModule.locations[4].city"
+            },
+            {
+              "fact_id": "f159",
+              "quote": "Limoges",
+              "source_path": "protocolSection.contactsLocationsModule.locations[6].city"
+            },
+            {
+              "fact_id": "f163",
+              "quote": "Marseille",
+              "source_path": "protocolSection.contactsLocationsModule.locations[7].city"
+            },
+            {
+              "fact_id": "f171",
+              "quote": "Montpellier",
+              "source_path": "protocolSection.contactsLocationsModule.locations[9].city"
+            }
+          ]
+        },
+        {
+          "text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L’étude recrute dans plusieurs centres en France.",
+          "fact_ids": [
+            "f3",
+            "f17",
+            "f136",
+            "f140"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’étude recrute dans plusieurs centres en France.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "EkiYou-Study-2 is an interventional multicenter randomised controlled clinical investigation according to EU 2017/745.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f136",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+            },
+            {
+              "fact_id": "f140",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[1].country"
+            }
+          ]
+        },
+        {
+          "text": "Les centres comprennent l’APHP Avicennes à Bobigny, le CHU de Caen et l’IDNC à Chartres.",
+          "fact_ids": [
+            "f133",
+            "f135",
+            "f137",
+            "f139",
+            "f141",
+            "f143"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les centres comprennent l’APHP Avicennes à Bobigny, le CHU de Caen et l’IDNC à Chartres.",
+          "original": [
+            {
+              "fact_id": "f133",
+              "quote": "APHP Avicennes",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            },
+            {
+              "fact_id": "f135",
+              "quote": "Bobigny",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+            },
+            {
+              "fact_id": "f137",
+              "quote": "CHU CAEN",
+              "source_path": "protocolSection.contactsLocationsModule.locations[1].facility"
+            },
+            {
+              "fact_id": "f139",
+              "quote": "Caen",
+              "source_path": "protocolSection.contactsLocationsModule.locations[1].city"
+            },
+            {
+              "fact_id": "f141",
+              "quote": "IDNC",
+              "source_path": "protocolSection.contactsLocationsModule.locations[2].facility"
+            },
+            {
+              "fact_id": "f143",
+              "quote": "Chartres",
+              "source_path": "protocolSection.contactsLocationsModule.locations[2].city"
+            }
+          ]
+        },
+        {
+          "text": "Le CHSF à Corbeil-Essonnes, le cabinet du Dr Picard à Dijon et le GH Le Havre, hôpital Jacques Monod, participent aussi.",
+          "fact_ids": [
+            "f145",
+            "f147",
+            "f149",
+            "f151",
+            "f153",
+            "f155"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le CHSF à Corbeil-Essonnes, le cabinet du Dr Picard à Dijon et le GH Le Havre, hôpital Jacques Monod, participent aussi.",
+          "original": [
+            {
+              "fact_id": "f145",
+              "quote": "CHSF Corbeil-Essonnes",
+              "source_path": "protocolSection.contactsLocationsModule.locations[3].facility"
+            },
+            {
+              "fact_id": "f147",
+              "quote": "Corbeil-Essonnes",
+              "source_path": "protocolSection.contactsLocationsModule.locations[3].city"
+            },
+            {
+              "fact_id": "f149",
+              "quote": "Cabinet Dr Picard",
+              "source_path": "protocolSection.contactsLocationsModule.locations[4].facility"
+            },
+            {
+              "fact_id": "f151",
+              "quote": "Dijon",
+              "source_path": "protocolSection.contactsLocationsModule.locations[4].city"
+            },
+            {
+              "fact_id": "f153",
+              "quote": "GH Le Havre - Hôpital Jacques Monod",
+              "source_path": "protocolSection.contactsLocationsModule.locations[5].facility"
+            },
+            {
+              "fact_id": "f155",
+              "quote": "Le Havre",
+              "source_path": "protocolSection.contactsLocationsModule.locations[5].city"
+            }
+          ]
+        },
+        {
+          "text": "D’autres centres sont le CHU de Limoges, site Dupuytren, la Fondation Ambroise Paré / HEM à Marseille et le cabinet du Dr Navaranne à Mérignac.",
+          "fact_ids": [
+            "f157",
+            "f159",
+            "f161",
+            "f163",
+            "f165",
+            "f167"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D’autres centres sont le CHU de Limoges, site Dupuytren, la Fondation Ambroise Paré / HEM à Marseille et le cabinet du Dr Navaranne à Mérignac.",
+          "original": [
+            {
+              "fact_id": "f157",
+              "quote": "CHU Limoges - Dupuytren",
+              "source_path": "protocolSection.contactsLocationsModule.locations[6].facility"
+            },
+            {
+              "fact_id": "f159",
+              "quote": "Limoges",
+              "source_path": "protocolSection.contactsLocationsModule.locations[6].city"
+            },
+            {
+              "fact_id": "f161",
+              "quote": "Fondation Ambroise Paré / HEM",
+              "source_path": "protocolSection.contactsLocationsModule.locations[7].facility"
+            },
+            {
+              "fact_id": "f163",
+              "quote": "Marseille",
+              "source_path": "protocolSection.contactsLocationsModule.locations[7].city"
+            },
+            {
+              "fact_id": "f165",
+              "quote": "Cabinet Dr Navaranne",
+              "source_path": "protocolSection.contactsLocationsModule.locations[8].facility"
+            },
+            {
+              "fact_id": "f167",
+              "quote": "Mérignac",
+              "source_path": "protocolSection.contactsLocationsModule.locations[8].city"
+            }
+          ]
+        },
+        {
+          "text": "L’hôpital universitaire de Montpellier, l’hôpital de la Pitié-Salpêtrière à Paris et le centre hospitalier de Périgueux participent également.",
+          "fact_ids": [
+            "f169",
+            "f171",
+            "f173",
+            "f175",
+            "f177",
+            "f179"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’hôpital universitaire de Montpellier, l’hôpital de la Pitié-Salpêtrière à Paris et le centre hospitalier de Périgueux participent également.",
+          "original": [
+            {
+              "fact_id": "f169",
+              "quote": "University Hospital, Montpellier",
+              "source_path": "protocolSection.contactsLocationsModule.locations[9].facility"
+            },
+            {
+              "fact_id": "f171",
+              "quote": "Montpellier",
+              "source_path": "protocolSection.contactsLocationsModule.locations[9].city"
+            },
+            {
+              "fact_id": "f173",
+              "quote": "APHP - Hôpital La Pitié Salpêtrière",
+              "source_path": "protocolSection.contactsLocationsModule.locations[10].facility"
+            },
+            {
+              "fact_id": "f175",
+              "quote": "Paris",
+              "source_path": "protocolSection.contactsLocationsModule.locations[10].city"
+            },
+            {
+              "fact_id": "f177",
+              "quote": "CH Périgueux",
+              "source_path": "protocolSection.contactsLocationsModule.locations[11].facility"
+            },
+            {
+              "fact_id": "f179",
+              "quote": "Périgueux",
+              "source_path": "protocolSection.contactsLocationsModule.locations[11].city"
+            }
+          ]
+        },
+        {
+          "text": "À Saint-Cyr-sur-Loire, les cabinets du Dr Diedisheim et du Dr Gervaise participent à l’étude.",
+          "fact_ids": [
+            "f181",
+            "f183",
+            "f185",
+            "f187"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "À Saint-Cyr-sur-Loire, les cabinets du Dr Diedisheim et du Dr Gervaise participent à l’étude.",
+          "original": [
+            {
+              "fact_id": "f181",
+              "quote": "Cabinet Dr Diedisheim",
+              "source_path": "protocolSection.contactsLocationsModule.locations[12].facility"
+            },
+            {
+              "fact_id": "f183",
+              "quote": "Saint-Cyr-sur-Loire",
+              "source_path": "protocolSection.contactsLocationsModule.locations[12].city"
+            },
+            {
+              "fact_id": "f185",
+              "quote": "Cabinet Dr Gervaise",
+              "source_path": "protocolSection.contactsLocationsModule.locations[13].facility"
+            },
+            {
+              "fact_id": "f187",
+              "quote": "Saint-Cyr-sur-Loire",
+              "source_path": "protocolSection.contactsLocationsModule.locations[13].city"
+            }
+          ]
+        },
+        {
+          "text": "À Toulouse, les centres sont le CHU, hôpital Rangueil, et la clinique Pasteur.",
+          "fact_ids": [
+            "f189",
+            "f191",
+            "f193",
+            "f195"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "À Toulouse, les centres sont le CHU, hôpital Rangueil, et la clinique Pasteur.",
+          "original": [
+            {
+              "fact_id": "f189",
+              "quote": "CHU Toulouse - Hôpital Rangueil",
+              "source_path": "protocolSection.contactsLocationsModule.locations[14].facility"
+            },
+            {
+              "fact_id": "f191",
+              "quote": "Toulouse",
+              "source_path": "protocolSection.contactsLocationsModule.locations[14].city"
+            },
+            {
+              "fact_id": "f193",
+              "quote": "Clinique Pasteur",
+              "source_path": "protocolSection.contactsLocationsModule.locations[15].facility"
+            },
+            {
+              "fact_id": "f195",
+              "quote": "Toulouse",
+              "source_path": "protocolSection.contactsLocationsModule.locations[15].city"
+            }
+          ]
+        },
+        {
+          "text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f3",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.statusModule.overallStatus"
+        },
+        {
+          "fact_id": "f135",
+          "quote": "Bobigny",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+        },
+        {
+          "fact_id": "f136",
+          "quote": "France",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+        },
+        {
+          "fact_id": "f139",
+          "quote": "Caen",
+          "source_path": "protocolSection.contactsLocationsModule.locations[1].city"
+        },
+        {
+          "fact_id": "f175",
+          "quote": "Paris",
+          "source_path": "protocolSection.contactsLocationsModule.locations[10].city"
+        },
+        {
+          "fact_id": "f191",
+          "quote": "Toulouse",
+          "source_path": "protocolSection.contactsLocationsModule.locations[14].city"
+        },
+        {
+          "fact_id": "f143",
+          "quote": "Chartres",
+          "source_path": "protocolSection.contactsLocationsModule.locations[2].city"
+        },
+        {
+          "fact_id": "f151",
+          "quote": "Dijon",
+          "source_path": "protocolSection.contactsLocationsModule.locations[4].city"
+        },
+        {
+          "fact_id": "f159",
+          "quote": "Limoges",
+          "source_path": "protocolSection.contactsLocationsModule.locations[6].city"
+        },
+        {
+          "fact_id": "f163",
+          "quote": "Marseille",
+          "source_path": "protocolSection.contactsLocationsModule.locations[7].city"
+        },
+        {
+          "fact_id": "f171",
+          "quote": "Montpellier",
+          "source_path": "protocolSection.contactsLocationsModule.locations[9].city"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "EkiYou-Study-2 is an interventional multicenter randomised controlled clinical investigation according to EU 2017/745.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f140",
+          "quote": "France",
+          "source_path": "protocolSection.contactsLocationsModule.locations[1].country"
+        },
+        {
+          "fact_id": "f133",
+          "quote": "APHP Avicennes",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+        },
+        {
+          "fact_id": "f137",
+          "quote": "CHU CAEN",
+          "source_path": "protocolSection.contactsLocationsModule.locations[1].facility"
+        },
+        {
+          "fact_id": "f141",
+          "quote": "IDNC",
+          "source_path": "protocolSection.contactsLocationsModule.locations[2].facility"
+        },
+        {
+          "fact_id": "f145",
+          "quote": "CHSF Corbeil-Essonnes",
+          "source_path": "protocolSection.contactsLocationsModule.locations[3].facility"
+        },
+        {
+          "fact_id": "f147",
+          "quote": "Corbeil-Essonnes",
+          "source_path": "protocolSection.contactsLocationsModule.locations[3].city"
+        },
+        {
+          "fact_id": "f149",
+          "quote": "Cabinet Dr Picard",
+          "source_path": "protocolSection.contactsLocationsModule.locations[4].facility"
+        },
+        {
+          "fact_id": "f153",
+          "quote": "GH Le Havre - Hôpital Jacques Monod",
+          "source_path": "protocolSection.contactsLocationsModule.locations[5].facility"
+        },
+        {
+          "fact_id": "f155",
+          "quote": "Le Havre",
+          "source_path": "protocolSection.contactsLocationsModule.locations[5].city"
+        },
+        {
+          "fact_id": "f157",
+          "quote": "CHU Limoges - Dupuytren",
+          "source_path": "protocolSection.contactsLocationsModule.locations[6].facility"
+        },
+        {
+          "fact_id": "f161",
+          "quote": "Fondation Ambroise Paré / HEM",
+          "source_path": "protocolSection.contactsLocationsModule.locations[7].facility"
+        },
+        {
+          "fact_id": "f165",
+          "quote": "Cabinet Dr Navaranne",
+          "source_path": "protocolSection.contactsLocationsModule.locations[8].facility"
+        },
+        {
+          "fact_id": "f167",
+          "quote": "Mérignac",
+          "source_path": "protocolSection.contactsLocationsModule.locations[8].city"
+        },
+        {
+          "fact_id": "f169",
+          "quote": "University Hospital, Montpellier",
+          "source_path": "protocolSection.contactsLocationsModule.locations[9].facility"
+        },
+        {
+          "fact_id": "f173",
+          "quote": "APHP - Hôpital La Pitié Salpêtrière",
+          "source_path": "protocolSection.contactsLocationsModule.locations[10].facility"
+        },
+        {
+          "fact_id": "f177",
+          "quote": "CH Périgueux",
+          "source_path": "protocolSection.contactsLocationsModule.locations[11].facility"
+        },
+        {
+          "fact_id": "f179",
+          "quote": "Périgueux",
+          "source_path": "protocolSection.contactsLocationsModule.locations[11].city"
+        },
+        {
+          "fact_id": "f181",
+          "quote": "Cabinet Dr Diedisheim",
+          "source_path": "protocolSection.contactsLocationsModule.locations[12].facility"
+        },
+        {
+          "fact_id": "f183",
+          "quote": "Saint-Cyr-sur-Loire",
+          "source_path": "protocolSection.contactsLocationsModule.locations[12].city"
+        },
+        {
+          "fact_id": "f185",
+          "quote": "Cabinet Dr Gervaise",
+          "source_path": "protocolSection.contactsLocationsModule.locations[13].facility"
+        },
+        {
+          "fact_id": "f187",
+          "quote": "Saint-Cyr-sur-Loire",
+          "source_path": "protocolSection.contactsLocationsModule.locations[13].city"
+        },
+        {
+          "fact_id": "f189",
+          "quote": "CHU Toulouse - Hôpital Rangueil",
+          "source_path": "protocolSection.contactsLocationsModule.locations[14].facility"
+        },
+        {
+          "fact_id": "f193",
+          "quote": "Clinique Pasteur",
+          "source_path": "protocolSection.contactsLocationsModule.locations[15].facility"
+        },
+        {
+          "fact_id": "f195",
+          "quote": "Toulouse",
+          "source_path": "protocolSection.contactsLocationsModule.locations[15].city"
+        }
+      ]
+    }
+  ],
+  "flagged_sentences": 0,
+  "scope": "Contrôle automatique des citations, références, nombres et conseils génériques. Il ne prouve pas l'exactitude du sens médical ni l'exhaustivité du résumé.",
+  "registry_id": "NCT06738849",
+  "registry_url": "https://clinicaltrials.gov/study/NCT06738849",
+  "official_title": "EkiYou-Study-2 : A National Multicentric Trial of the EkiYou Application for Insulin Bolus Calculation",
+  "content_hash": "sha256:2ff62b0ab52b9af5fdd828f6340ee6b74a5c8e5a2a6886178f765b1f6ca1918c",
+  "version": "explanation-v2",
+  "label": "Résumé généré par IA — voir l'original",
+  "safety_notice": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude. Discutez de toute décision avec votre médecin.",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "identification",
+      "statement": "The study is a multicenter randomized controlled trial of EkiYou for insulin bolus calculation.",
+      "value": null,
+      "quote": "EkiYou-Study-2 : Multicenter Randomised Controlled Trial of the EkiYou Application for Insulin Bolus Calculation",
+      "source_path": "protocolSection.identificationModule.officialTitle"
+    },
+    {
+      "id": "f2",
+      "category": "recruitment_status",
+      "statement": "Recruitment status was verified in June 2025.",
+      "value": "2025-06",
+      "quote": "2025-06",
+      "source_path": "protocolSection.statusModule.statusVerifiedDate"
+    },
+    {
+      "id": "f3",
+      "category": "recruitment_status",
+      "statement": "The registry reports recruiting.",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.statusModule.overallStatus"
+    },
+    {
+      "id": "f4",
+      "category": "study_dates",
+      "statement": "The listed study start date is November 5, 2024.",
+      "value": "2024-11-05",
+      "quote": "2024-11-05",
+      "source_path": "protocolSection.statusModule.startDateStruct.date"
+    },
+    {
+      "id": "f5",
+      "category": "study_dates",
+      "statement": "The study start date is actual.",
+      "value": null,
+      "quote": "ACTUAL",
+      "source_path": "protocolSection.statusModule.startDateStruct.type"
+    },
+    {
+      "id": "f6",
+      "category": "study_dates",
+      "statement": "The listed primary completion date is May 30, 2026.",
+      "value": "2026-05-30",
+      "quote": "2026-05-30",
+      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+    },
+    {
+      "id": "f7",
+      "category": "study_dates",
+      "statement": "The primary completion date is estimated.",
+      "value": null,
+      "quote": "ESTIMATED",
+      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.type"
+    },
+    {
+      "id": "f8",
+      "category": "study_dates",
+      "statement": "The listed study completion date is November 30, 2026.",
+      "value": "2026-11-30",
+      "quote": "2026-11-30",
+      "source_path": "protocolSection.statusModule.completionDateStruct.date"
+    },
+    {
+      "id": "f9",
+      "category": "study_dates",
+      "statement": "The study completion date is estimated.",
+      "value": null,
+      "quote": "ESTIMATED",
+      "source_path": "protocolSection.statusModule.completionDateStruct.type"
+    },
+    {
+      "id": "f10",
+      "category": "registry_dates",
+      "statement": "The study was first submitted on December 4, 2024.",
+      "value": "2024-12-04",
+      "quote": "2024-12-04",
+      "source_path": "protocolSection.statusModule.studyFirstSubmitDate"
+    },
+    {
+      "id": "f11",
+      "category": "registry_dates",
+      "statement": "The first submission meeting quality-control criteria was dated December 13, 2024.",
+      "value": "2024-12-13",
+      "quote": "2024-12-13",
+      "source_path": "protocolSection.statusModule.studyFirstSubmitQcDate"
+    },
+    {
+      "id": "f12",
+      "category": "registry_dates",
+      "statement": "The listed first posting date is December 18, 2024.",
+      "value": "2024-12-18",
+      "quote": "2024-12-18",
+      "source_path": "protocolSection.statusModule.studyFirstPostDateStruct.date"
+    },
+    {
+      "id": "f13",
+      "category": "registry_dates",
+      "statement": "The first posting date is actual.",
+      "value": null,
+      "quote": "ACTUAL",
+      "source_path": "protocolSection.statusModule.studyFirstPostDateStruct.type"
+    },
+    {
+      "id": "f14",
+      "category": "registry_dates",
+      "statement": "The last update was submitted on June 17, 2025.",
+      "value": "2025-06-17",
+      "quote": "2025-06-17",
+      "source_path": "protocolSection.statusModule.lastUpdateSubmitDate"
+    },
+    {
+      "id": "f15",
+      "category": "registry_dates",
+      "statement": "The listed last update posting date is June 18, 2025.",
+      "value": "2025-06-18",
+      "quote": "2025-06-18",
+      "source_path": "protocolSection.statusModule.lastUpdatePostDateStruct.date"
+    },
+    {
+      "id": "f16",
+      "category": "registry_dates",
+      "statement": "The last update posting date is actual.",
+      "value": null,
+      "quote": "ACTUAL",
+      "source_path": "protocolSection.statusModule.lastUpdatePostDateStruct.type"
+    },
+    {
+      "id": "f17",
+      "category": "design",
+      "statement": "The investigation is interventional, multicenter, randomized and controlled, according to EU 2017/745.",
+      "value": null,
+      "quote": "EkiYou-Study-2 is an interventional multicenter randomised controlled clinical investigation according to EU 2017/745.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f18",
+      "category": "population",
+      "statement": "The described study population is 154 adults with diabetes treated with multiple daily insulin injections.",
+      "value": 154,
+      "quote": "It is conducted in 154 adults with diabetes and treated by multiple daily insulin injections that will be followed for 6 months.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f19",
+      "category": "duration",
+      "statement": "Participants are to be followed for 6 months.",
+      "value": "6 months",
+      "quote": "It is conducted in 154 adults with diabetes and treated by multiple daily insulin injections that will be followed for 6 months.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f20",
+      "category": "intervention",
+      "statement": "Participants assigned to immediate EkiYou V2 are to receive it for 6 months to estimate daily bolus and basal insulin doses.",
+      "value": "6 months",
+      "quote": "After a randomization, participants will receive for 6 months EkiYou V2 Digital Therapy that will help them to estimate their daily bolus and basal insulin doses.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f21",
+      "category": "intervention",
+      "statement": "The device adjusts basal insulin dose, insulin-to-carbohydrate ratios and correction factor weekly.",
+      "value": null,
+      "quote": "This device weekly adjusts insulin parameters including : basal insulin dose, insulin to carb ratios and correction factor.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f23",
+      "category": "purpose",
+      "statement": "The study aims to compare EkiYou V2 performance with conventional methods in people with diabetes using basal-bolus multiple injections.",
+      "value": null,
+      "quote": "The aim of this study is to examine the performance of the EkiYou V2 Digital Therapy compared with conventional methods for people with diabetes treated with multi-injections as part of a basal-bolus regimen.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f24",
+      "category": "purpose",
+      "statement": "The study also aims to assess application satisfaction, user experience and participants' quality of life.",
+      "value": null,
+      "quote": "We also aim to assess the level of satisfaction and user experience with the EkiYou application, as well as the quality of life of study participants.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f25",
+      "category": "inclusion",
+      "statement": "Participants must be adults using multiple daily basal-bolus insulin injections and continuous glucose monitoring.",
+      "value": null,
+      "quote": "Participants of the study must be adults treated with multiple daily insulin injections in a basal/bolus insulin regimen and users of a continuous glucose monitor (CGM).",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f26",
+      "category": "visits",
+      "statement": "The study involves 3 visits, including inclusion, over 6 months per participant.",
+      "value": 3,
+      "quote": "The study involves 3 visits (including the inclusion visit), for a total duration of 6 months for each participant.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f27",
+      "category": "design",
+      "statement": "Participants are randomized to two groups, receiving EkiYou V2 at inclusion or at the second visit after a 3-month control period.",
+      "value": 2,
+      "quote": "The study participants will be randomized in two groups and will receive EkiYou V2 either at inclusion or at the second visit after three-months control period.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f28",
+      "category": "intervention",
+      "statement": "EkiYou V2 is a new version of the previously CE-marked EkiYou V1.",
+      "value": null,
+      "quote": "EkiYou V2 device is a new version of the previously CE-Marked device EkiYou V1.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f30",
+      "category": "intervention",
+      "statement": "Bolus calculation considers meals, physical activity and blood glucose.",
+      "value": null,
+      "quote": "Bolus calculation based on their meal, physical activity and blood glucose.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f31",
+      "category": "intervention",
+      "statement": "The device provides bolus correction advice.",
+      "value": null,
+      "quote": "Bolus correction advice.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f32",
+      "category": "intervention",
+      "statement": "The device provides long-acting insulin reminders and automatic periodic titration.",
+      "value": null,
+      "quote": "Long-acting insulin reminders and automatic periodic titration.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f33",
+      "category": "intervention",
+      "statement": "The device automatically adjusts insulin-to-carbohydrate ratios and correction factor.",
+      "value": null,
+      "quote": "Insulin-to-carb ratios and correction factor automatic adjustment.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f34",
+      "category": "intervention",
+      "statement": "The device connects to CGM devices.",
+      "value": null,
+      "quote": "Connection to CGM devices",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f35",
+      "category": "planned_assessment",
+      "statement": "Participants are to complete ePRO questionnaires on quality of life and satisfaction during the investigation.",
+      "value": null,
+      "quote": "Participants will also respond to ePRO questionnaires during the clinical investigation to collect data on their quality of life and their satisfaction.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f36",
+      "category": "condition",
+      "statement": "Type 1 diabetes is a listed condition.",
+      "value": null,
+      "quote": "Diabetes Type 1",
+      "source_path": "protocolSection.conditionsModule.conditions[0]"
+    },
+    {
+      "id": "f37",
+      "category": "condition",
+      "statement": "Insulin-treated type 2 diabetes is a listed condition.",
+      "value": null,
+      "quote": "Diabetes Type 2 on Insulin",
+      "source_path": "protocolSection.conditionsModule.conditions[1]"
+    },
+    {
+      "id": "f38",
+      "category": "condition",
+      "statement": "Pancreatogenous diabetes is a listed condition.",
+      "value": null,
+      "quote": "Pancreatogenous Diabetes",
+      "source_path": "protocolSection.conditionsModule.conditions[2]"
+    },
+    {
+      "id": "f39",
+      "category": "design",
+      "statement": "The study type is interventional.",
+      "value": null,
+      "quote": "INTERVENTIONAL",
+      "source_path": "protocolSection.designModule.studyType"
+    },
+    {
+      "id": "f40",
+      "category": "design",
+      "statement": "Study phase is listed as not applicable.",
+      "value": null,
+      "quote": "NA",
+      "source_path": "protocolSection.designModule.phases[0]"
+    },
+    {
+      "id": "f41",
+      "category": "design",
+      "statement": "Allocation is randomized.",
+      "value": null,
+      "quote": "RANDOMIZED",
+      "source_path": "protocolSection.designModule.designInfo.allocation"
+    },
+    {
+      "id": "f42",
+      "category": "design",
+      "statement": "The intervention model is parallel.",
+      "value": null,
+      "quote": "PARALLEL",
+      "source_path": "protocolSection.designModule.designInfo.interventionModel"
+    },
+    {
+      "id": "f44",
+      "category": "purpose",
+      "statement": "The primary purpose is treatment.",
+      "value": null,
+      "quote": "TREATMENT",
+      "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+    },
+    {
+      "id": "f45",
+      "category": "design",
+      "statement": "There is no masking.",
+      "value": null,
+      "quote": "NONE",
+      "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+    },
+    {
+      "id": "f46",
+      "category": "enrollment",
+      "statement": "Enrollment is designated estimated.",
+      "value": null,
+      "quote": "ESTIMATED",
+      "source_path": "protocolSection.designModule.enrollmentInfo.type"
+    },
+    {
+      "id": "f47",
+      "category": "treatment_arm",
+      "statement": "Arm 0 is labeled Intervention Arm.",
+      "value": null,
+      "quote": "Intervention Arm",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+    },
+    {
+      "id": "f48",
+      "category": "treatment_arm",
+      "statement": "Arm 0 is experimental.",
+      "value": null,
+      "quote": "EXPERIMENTAL",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].type"
+    },
+    {
+      "id": "f49",
+      "category": "intervention",
+      "statement": "In arm 0, EkiYou V2 is used at inclusion following randomization.",
+      "value": null,
+      "quote": "The interventional device EkiYou V2 will be used at inclusion following randomization.",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+    },
+    {
+      "id": "f50",
+      "category": "treatment_arm",
+      "statement": "Arm 1 is labeled Control Arm.",
+      "value": null,
+      "quote": "Control Arm",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
+    },
+    {
+      "id": "f51",
+      "category": "treatment_arm",
+      "statement": "Arm 1 is classified as no intervention.",
+      "value": null,
+      "quote": "NO_INTERVENTION",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[1].type"
+    },
+    {
+      "id": "f54",
+      "category": "intervention",
+      "statement": "The intervention is classified as a device.",
+      "value": null,
+      "quote": "DEVICE",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[0].type"
+    },
+    {
+      "id": "f55",
+      "category": "intervention",
+      "statement": "The intervention is named EkiYou V2.",
+      "value": null,
+      "quote": "EkiYou V2",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[0].name"
+    },
+    {
+      "id": "f56",
+      "category": "intervention",
+      "statement": "EkiYou is a mobile digital therapy for evaluating daily bolus and basal insulin needs and adjusting insulin parameters weekly.",
+      "value": null,
+      "quote": "Use of a Digital Therapy in the form of a mobile application that helps users to evaluate their daily bolus and basal insulin needs, and that adjusts at weekly basis their insulin to carb ratios, correction factor and basal dose.",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+    },
+    {
+      "id": "f57",
+      "category": "planned_primary_outcome",
+      "statement": "The primary outcome is change in percentage of time in glucose range 70–180 mg/dL.",
+      "value": "70–180 mg/dL",
+      "quote": "Change in the percentage of time in range 70-180 mg/dL",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+    },
+    {
+      "id": "f58",
+      "category": "planned_primary_outcome",
+      "statement": "Time in range is time spent between 70 and 180 mg/dL, measured by CGM.",
+      "value": "70–180 mg/dL",
+      "quote": "Time in range is the amount of time spent in the target glucose range-between 70 and 180 mg/dL-as measured by CGM",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+    },
+    {
+      "id": "f60",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 0 counts non-serious adverse events, whether related or unrelated to the device.",
+      "value": null,
+      "quote": "Number of non-serious adverse events related or unrelated to the device",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+    },
+    {
+      "id": "f61",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 0 describes severe level 3 hypoglycemia below 54 mg/dL requiring another person's assistance for carbohydrate intake or glucagon use.",
+      "value": "<54 mg/dL",
+      "quote": "Severe hypoglycemia (Level 3) with blood glucose below 54 mg/dL and requiring assistance from an external person for carbohydrates intake or glucagon use.",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+    },
+    {
+      "id": "f62",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 0 is assessed through study completion, averaging 6 months.",
+      "value": "6 months",
+      "quote": "Through study completion, an average of 6 months",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].timeFrame"
+    },
+    {
+      "id": "f63",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 1 counts non-serious adverse events, whether related or unrelated to the device.",
+      "value": null,
+      "quote": "Number of non-serious adverse events related or unrelated to the device",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+    },
+    {
+      "id": "f64",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 1 describes severe level 3 hyperglycemia with ketonemia >3 mmol/L or ketonemia >1 mmol/L and requiring consultation with a healthcare professional.",
+      "value": null,
+      "quote": "Severe hyperglycemia (Level 3) defined by the presence of ketonemia \\> 3 mmol/L or ketonemia \\> 1 mmol/L and requiring consultation with a healthcare professional.",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].description"
+    },
+    {
+      "id": "f65",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 1 is assessed through study completion, averaging 6 months.",
+      "value": "6 months",
+      "quote": "Through study completion, an average of 6 months",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
+    },
+    {
+      "id": "f66",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 2 counts serious clinical adverse events.",
+      "value": null,
+      "quote": "Number of serious clinical adverse events (SAEs)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+    },
+    {
+      "id": "f67",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 2 counts severe level 3 hypoglycemic events requiring hospitalization.",
+      "value": null,
+      "quote": "Number of severe level 3 hypoglycemic events requiring hospitalization",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].description"
+    },
+    {
+      "id": "f68",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 2 is assessed through study completion, averaging 6 months.",
+      "value": "6 months",
+      "quote": "Through study completion, an average of 6 months",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].timeFrame"
+    },
+    {
+      "id": "f69",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 3 counts serious clinical adverse events.",
+      "value": null,
+      "quote": "Number of serious clinical adverse events (SAEs)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].measure"
+    },
+    {
+      "id": "f70",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 3 counts episodes of diabetic ketoacidosis requiring hospitalization.",
+      "value": null,
+      "quote": "Number of episodes of diabetic ketoacidosis requiring hospitalization",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].description"
+    },
+    {
+      "id": "f71",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 3 is assessed through study completion, averaging 6 months.",
+      "value": "6 months",
+      "quote": "Through study completion, an average of 6 months",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].timeFrame"
+    },
+    {
+      "id": "f72",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 4 is change in percentage of time below 54 mg/dL.",
+      "value": "<54 mg/dL",
+      "quote": "Change in the percentage of time below 54 mg/dL",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].measure"
+    },
+    {
+      "id": "f73",
+      "category": "planned_secondary_outcome",
+      "statement": "For secondary outcome 4, percentage of time below 54 mg/dL is measured by CGM.",
+      "value": "<54 mg/dL",
+      "quote": "Percentage of time with glucose below 54 mg/dL as measured by CGM",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].description"
+    },
+    {
+      "id": "f74",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 4 is assessed at months 3 and 6.",
+      "value": null,
+      "quote": "At Month 3 and Month 6",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].timeFrame"
+    },
+    {
+      "id": "f75",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 5 is change in percentage of time below 70 mg/dL.",
+      "value": "<70 mg/dL",
+      "quote": "Change in the percentage of time below 70 mg/dL",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].measure"
+    },
+    {
+      "id": "f76",
+      "category": "planned_secondary_outcome",
+      "statement": "For secondary outcome 5, percentage of time below 70 mg/dL is measured by CGM.",
+      "value": "<70 mg/dL",
+      "quote": "Percentage of time with glucose below 70 mg/dL as measured by CGM",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].description"
+    },
+    {
+      "id": "f77",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 5 is assessed at months 3 and 6.",
+      "value": null,
+      "quote": "At Month 3 and Month 6",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].timeFrame"
+    },
+    {
+      "id": "f78",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 6 is change in percentage of time above 180 mg/dL.",
+      "value": ">180 mg/dL",
+      "quote": "Change in the percentage of time above 180 mg/dL",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].measure"
+    },
+    {
+      "id": "f79",
+      "category": "planned_secondary_outcome",
+      "statement": "For secondary outcome 6, percentage of time above 180 mg/dL is measured by CGM.",
+      "value": ">180 mg/dL",
+      "quote": "Percentage of time with glucose above 180 mg/dL as measured by CGM",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].description"
+    },
+    {
+      "id": "f80",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 6 is assessed at months 3 and 6.",
+      "value": null,
+      "quote": "At Month 3 and Month 6",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].timeFrame"
+    },
+    {
+      "id": "f81",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 7 is change in percentage of time above 250 mg/dL.",
+      "value": ">250 mg/dL",
+      "quote": "Change in the percentage of time above 250 mg/dL",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[7].measure"
+    },
+    {
+      "id": "f82",
+      "category": "planned_secondary_outcome",
+      "statement": "For secondary outcome 7, percentage of time above 250 mg/dL is measured by CGM.",
+      "value": ">250 mg/dL",
+      "quote": "Percentage of time with glucose above 250 mg/dL as measured by CGM",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[7].description"
+    },
+    {
+      "id": "f83",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 7 is assessed at months 3 and 6.",
+      "value": null,
+      "quote": "At month 3 and Month 6",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[7].timeFrame"
+    },
+    {
+      "id": "f84",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 8 is change in Glucose Management Indicator (GMI).",
+      "value": null,
+      "quote": "Change in the Glucose Management Indicator (GMI)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[8].measure"
+    },
+    {
+      "id": "f85",
+      "category": "planned_secondary_outcome",
+      "statement": "For secondary outcome 8, GMI is measured by CGM.",
+      "value": null,
+      "quote": "GMI as measured by CGM",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[8].description"
+    },
+    {
+      "id": "f86",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 8 is assessed at months 3 and 6.",
+      "value": null,
+      "quote": "At month 3 and Month 6",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[8].timeFrame"
+    },
+    {
+      "id": "f87",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 9 is change in mean blood glucose.",
+      "value": null,
+      "quote": "Change in Mean blood glucose level",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[9].measure"
+    },
+    {
+      "id": "f88",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 9 uses mean sensor glucose measured by CGM.",
+      "value": null,
+      "quote": "Mean sensor glucose as measured by CGM",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[9].description"
+    },
+    {
+      "id": "f89",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 9 is assessed at months 3 and 6.",
+      "value": null,
+      "quote": "At month 3 and Month 6",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[9].timeFrame"
+    },
+    {
+      "id": "f90",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 10 is change in coefficient of variation of blood glucose.",
+      "value": null,
+      "quote": "Change in Coefficient of variation of blood glucose",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[10].measure"
+    },
+    {
+      "id": "f91",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 10 uses the coefficient of variation of blood glucose measured by CGM.",
+      "value": null,
+      "quote": "Coefficient of variation of blood glucose as measured by CGM",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[10].description"
+    },
+    {
+      "id": "f92",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 10 is assessed at months 3 and 6.",
+      "value": null,
+      "quote": "At month 3 and Month 6",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[10].timeFrame"
+    },
+    {
+      "id": "f93",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 11 uses the Diabetes Treatment Satisfaction Questionnaire (DTSQ).",
+      "value": null,
+      "quote": "Diabetes Treatment Satisfaction Questionnaire (DTSQ)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[11].measure"
+    },
+    {
+      "id": "f94",
+      "category": "planned_secondary_outcome",
+      "statement": "The registry describes secondary outcome 11 as a diabetes-associated quality-of-life questionnaire.",
+      "value": null,
+      "quote": "Quality of life associated with diabetes questionnaire",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[11].description"
+    },
+    {
+      "id": "f95",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 11 is assessed at months 3 and 6.",
+      "value": null,
+      "quote": "At month 3 and Month 6",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[11].timeFrame"
+    },
+    {
+      "id": "f96",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 12 uses the EQ-5D-5L questionnaire.",
+      "value": null,
+      "quote": "EQ-5D-5L questionnaire",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[12].measure"
+    },
+    {
+      "id": "f97",
+      "category": "planned_secondary_outcome",
+      "statement": "The registry describes secondary outcome 12 as a diabetes-associated quality-of-life questionnaire.",
+      "value": null,
+      "quote": "Quality of life associated with diabetes questionnaire",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[12].description"
+    },
+    {
+      "id": "f98",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 12 is assessed at months 3 and 6.",
+      "value": null,
+      "quote": "At month 3 and Month 6",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[12].timeFrame"
+    },
+    {
+      "id": "f99",
+      "category": "planned_secondary_outcome",
+      "statement": "Secondary outcome 13 uses the ADDQoL-19 questionnaire.",
+      "value": null,
+      "quote": "ADDQoL-19 questionnaire",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[13].measure"
+    },
+    {
+      "id": "f100",
+      "category": "planned_secondary_outcome",
+      "statement": "The registry describes secondary outcome 13 as a diabetes-associated quality-of-life questionnaire.",
+      "value": null,
+      "quote": "Quality of life associated with diabetes questionnaire",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[13].description"
+    },
+    {
+      "id": "f101",
+      "category": "outcome_timeframe",
+      "statement": "Secondary outcome 13 is assessed at months 3 and 6.",
+      "value": null,
+      "quote": "At month 3 and Month 6",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[13].timeFrame"
+    },
+    {
+      "id": "f102",
+      "category": "inclusion",
+      "statement": "Participants must be aged 18 or over.",
+      "value": ">=18 years",
+      "quote": "* be aged 18 or over,",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f103",
+      "category": "inclusion",
+      "statement": "Participants must have type 1 diabetes, type 2 diabetes or diabetes secondary to pancreatic disease.",
+      "value": null,
+      "quote": "* have type 1 or type 2 diabetes or diabetes secondary to pancreatic disease,",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f104",
+      "category": "inclusion",
+      "statement": "Participants must have received multi-injection basal-bolus insulin therapy for at least 6 months.",
+      "value": ">=6 months",
+      "quote": "* have been treated with multi-injection basal/bolus insulin therapy for at least 6 months,",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f105",
+      "category": "inclusion",
+      "statement": "Participants must use a compatible rapid insulin, such as Novorapid, Humalog, Apidra, Asparte Sanofi, Fiasp or Lyumjev.",
+      "value": null,
+      "quote": "* using a compatible rapid insulin with the device Ekiyou such as : Novorapid, Humalog, Apidra, Asparte Sanofi, Fiasp or Lyumjev,",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f106",
+      "category": "inclusion",
+      "statement": "Participants must use a compatible long-acting insulin, such as Lantus, Abasaglar, Toujeo, Levemir or Tresiba.",
+      "value": null,
+      "quote": "* using a compatible long-acting insulin with the device EkiYou such as : Lantus, Abasaglar, Toujeo, Levemir or Tresiba,",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f107",
+      "category": "inclusion",
+      "statement": "Participants must have used CGM, such as Dexcom G6, Dexcom One, Dexcom One+ or FreeStyle Libre, for at least 3 months.",
+      "value": ">=3 months",
+      "quote": "* have been using a continuous glucose monitoring device such as Dexcom G6, Dexcom One, Dexcom One+ or FreeStyle Libre for at least 3 months,",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f108",
+      "category": "inclusion",
+      "statement": "Participants must have given their physician access to glucose data through a glucose data management platform.",
+      "value": null,
+      "quote": "* have given their physician access to their glucose data via a glucose data management platform,",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f109",
+      "category": "inclusion",
+      "statement": "Type 2 diabetes patients using a non-insulin agent described as hypoglycemia-inducing, including hypoglycemic sulfonamides and SGLT-2 inhibitors, must have an unchanged dosage regimen for at least 3 months.",
+      "value": ">=3 months",
+      "quote": "* for type 2 diabetic patients using an hypoglycemia-inducing agent other than insulin (including hypoglycemic sulfonamides and SGLT-2 inhibitors), have no change in dosage regimen for at least 3 months",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f110",
+      "category": "inclusion",
+      "statement": "Participants must have recorded at least 70% of CGM data over a 14-day window near inclusion.",
+      "value": ">=70%",
+      "quote": "* have recorded at least 70% of CGM data over a 14-day window close to the inclusion date,",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f111",
+      "category": "inclusion",
+      "statement": "At inclusion, participants must have an internet-connected smartphone running Android 5.0 or higher or iOS 12.0 or higher that can receive CGM data.",
+      "value": null,
+      "quote": "* have at least one smartphone running Android 5.0 or higher or iOS 12.0 or higher connected to the internet and able to receive CGM data available to them on the day of the inclusion,",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f112",
+      "category": "inclusion",
+      "statement": "Participants must be able to read or use a smartphone without visual impairment requiring specific typography.",
+      "value": null,
+      "quote": "* able to read or use a smartphone with no visual impairment needing specific typography,",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f113",
+      "category": "inclusion",
+      "statement": "Patients of childbearing potential must have had a pregnancy test before inclusion or use effective and adequate contraception.",
+      "value": null,
+      "quote": "* for patients of childbearing potential, a pregnancy test must have been carried out prior to inclusion, or an effective and adequate method of contraception must be used,",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f114",
+      "category": "inclusion",
+      "statement": "Participants must be affiliated with a French social security scheme.",
+      "value": null,
+      "quote": "* be affiliated to a French social security scheme.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f115",
+      "category": "exclusion",
+      "statement": "Pregnant or breastfeeding women are excluded.",
+      "value": null,
+      "quote": "* pregnant or breast-feeding women,",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f116",
+      "category": "exclusion",
+      "statement": "Type 1 diabetes patients taking any non-insulin agent described as hypoglycemia-inducing, including hypoglycemic sulfonamides and SGLT-2 inhibitors, are excluded.",
+      "value": null,
+      "quote": "* type 1 diabetic patients treated with any hypoglycemia-inducing agent other than insulin (including hypoglycemic sulfonamides and SGLT-2 inhibitors),",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f117",
+      "category": "exclusion",
+      "statement": "Insulin-resistant patients prescribed daily insulin >1 U/kg/day or >200 U/day are excluded.",
+      "value": null,
+      "quote": "* insulin-resistant patient: prescribed daily insulin dose \\> 1 U/kg/day or \\> 200 U/day,",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f118",
+      "category": "exclusion",
+      "statement": "Patients with daily insulin requirements <15 U/day are excluded.",
+      "value": "<15 U/day",
+      "quote": "* patient with very low insulin requirements: daily insulin dose \\< 15 U/day,",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f119",
+      "category": "exclusion",
+      "statement": "Patients with gastroparesis are excluded.",
+      "value": null,
+      "quote": "* patient with gastroparesis,",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f120",
+      "category": "exclusion",
+      "statement": "Diabetic ketoacidosis or severe level 3 hypoglycemia requiring third-party intervention within the preceding 6 months is exclusionary.",
+      "value": "6 months",
+      "quote": "* diabetic ketoacidosis or severe level 3 hypoglycemia requiring third-party intervention within the 6 months prior to inclusion,",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f121",
+      "category": "exclusion",
+      "statement": "Pancreatic disease secondary to chronic ethanolism is exclusionary.",
+      "value": null,
+      "quote": "* pancreatic disease secondary to chronic ethanolism,",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f122",
+      "category": "exclusion",
+      "statement": "A known medical condition that may interfere with the protocol in the investigator's opinion is exclusionary.",
+      "value": null,
+      "quote": "* known medical condition that, in the investigator's opinion, may interfere with the protocol,",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f123",
+      "category": "exclusion",
+      "statement": "Patients who cannot be monitored for 3 months are excluded.",
+      "value": "3 months",
+      "quote": "* patient who cannot be monitored for 3 months,",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f124",
+      "category": "exclusion",
+      "statement": "Intellectual ability compromising application use or questionnaire comprehension or completion is exclusionary.",
+      "value": null,
+      "quote": "* intellectual ability compromising use of the application, comprehension or completion of questionnaires,",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f125",
+      "category": "exclusion",
+      "statement": "Participation in another clinical trial or administration of a non-authorised drug during the 4 weeks before screening is exclusionary.",
+      "value": "4 weeks",
+      "quote": "* participation in another clinical trial or administration of a non-authorised drug in the 4 weeks preceding the screening,",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f126",
+      "category": "exclusion",
+      "statement": "Participation in another research study with an ongoing exclusion period is exclusionary.",
+      "value": null,
+      "quote": "* person taking part in another research study with an exclusion period still in progress,",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f127",
+      "category": "exclusion",
+      "statement": "People under guardianship or curatorship are excluded.",
+      "value": null,
+      "quote": "* under guardianship or curatorship,",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f128",
+      "category": "exclusion",
+      "statement": "People who are imprisoned or otherwise deprived of liberty are excluded.",
+      "value": null,
+      "quote": "* imprisoned or otherwise deprived of liberty.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f129",
+      "category": "population",
+      "statement": "All sexes are eligible.",
+      "value": null,
+      "quote": "ALL",
+      "source_path": "protocolSection.eligibilityModule.sex"
+    },
+    {
+      "id": "f130",
+      "category": "inclusion",
+      "statement": "The minimum eligible age is 18 years.",
+      "value": "18 years",
+      "quote": "18 Years",
+      "source_path": "protocolSection.eligibilityModule.minimumAge"
+    },
+    {
+      "id": "f131",
+      "category": "population",
+      "statement": "Adults are an eligible age group.",
+      "value": null,
+      "quote": "ADULT",
+      "source_path": "protocolSection.eligibilityModule.stdAges[0]"
+    },
+    {
+      "id": "f132",
+      "category": "population",
+      "statement": "Older adults are an eligible age group.",
+      "value": null,
+      "quote": "OLDER_ADULT",
+      "source_path": "protocolSection.eligibilityModule.stdAges[1]"
+    },
+    {
+      "id": "f133",
+      "category": "location",
+      "statement": "Site 0 is APHP Avicennes.",
+      "value": null,
+      "quote": "APHP Avicennes",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+    },
+    {
+      "id": "f134",
+      "category": "site_recruitment_status",
+      "statement": "Site 0 is recruiting.",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
+    },
+    {
+      "id": "f135",
+      "category": "location",
+      "statement": "Site 0 is in Bobigny.",
+      "value": null,
+      "quote": "Bobigny",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+    },
+    {
+      "id": "f136",
+      "category": "location",
+      "statement": "Site 0 is in France.",
+      "value": null,
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+    },
+    {
+      "id": "f137",
+      "category": "location",
+      "statement": "Site 1 is CHU CAEN.",
+      "value": null,
+      "quote": "CHU CAEN",
+      "source_path": "protocolSection.contactsLocationsModule.locations[1].facility"
+    },
+    {
+      "id": "f138",
+      "category": "site_recruitment_status",
+      "statement": "Site 1 is recruiting.",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[1].status"
+    },
+    {
+      "id": "f139",
+      "category": "location",
+      "statement": "Site 1 is in Caen.",
+      "value": null,
+      "quote": "Caen",
+      "source_path": "protocolSection.contactsLocationsModule.locations[1].city"
+    },
+    {
+      "id": "f140",
+      "category": "location",
+      "statement": "Site 1 is in France.",
+      "value": null,
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[1].country"
+    },
+    {
+      "id": "f141",
+      "category": "location",
+      "statement": "Site 2 is IDNC.",
+      "value": null,
+      "quote": "IDNC",
+      "source_path": "protocolSection.contactsLocationsModule.locations[2].facility"
+    },
+    {
+      "id": "f142",
+      "category": "site_recruitment_status",
+      "statement": "Site 2 is recruiting.",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[2].status"
+    },
+    {
+      "id": "f143",
+      "category": "location",
+      "statement": "Site 2 is in Chartres.",
+      "value": null,
+      "quote": "Chartres",
+      "source_path": "protocolSection.contactsLocationsModule.locations[2].city"
+    },
+    {
+      "id": "f144",
+      "category": "location",
+      "statement": "Site 2 is in France.",
+      "value": null,
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[2].country"
+    },
+    {
+      "id": "f145",
+      "category": "location",
+      "statement": "Site 3 is CHSF Corbeil-Essonnes.",
+      "value": null,
+      "quote": "CHSF Corbeil-Essonnes",
+      "source_path": "protocolSection.contactsLocationsModule.locations[3].facility"
+    },
+    {
+      "id": "f146",
+      "category": "site_recruitment_status",
+      "statement": "Site 3 is recruiting.",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[3].status"
+    },
+    {
+      "id": "f147",
+      "category": "location",
+      "statement": "Site 3 is in Corbeil-Essonnes.",
+      "value": null,
+      "quote": "Corbeil-Essonnes",
+      "source_path": "protocolSection.contactsLocationsModule.locations[3].city"
+    },
+    {
+      "id": "f148",
+      "category": "location",
+      "statement": "Site 3 is in France.",
+      "value": null,
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[3].country"
+    },
+    {
+      "id": "f149",
+      "category": "location",
+      "statement": "Site 4 is Cabinet Dr Picard.",
+      "value": null,
+      "quote": "Cabinet Dr Picard",
+      "source_path": "protocolSection.contactsLocationsModule.locations[4].facility"
+    },
+    {
+      "id": "f150",
+      "category": "site_recruitment_status",
+      "statement": "Site 4 is recruiting.",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[4].status"
+    },
+    {
+      "id": "f151",
+      "category": "location",
+      "statement": "Site 4 is in Dijon.",
+      "value": null,
+      "quote": "Dijon",
+      "source_path": "protocolSection.contactsLocationsModule.locations[4].city"
+    },
+    {
+      "id": "f152",
+      "category": "location",
+      "statement": "Site 4 is in France.",
+      "value": null,
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[4].country"
+    },
+    {
+      "id": "f153",
+      "category": "location",
+      "statement": "Site 5 is GH Le Havre - Hôpital Jacques Monod.",
+      "value": null,
+      "quote": "GH Le Havre - Hôpital Jacques Monod",
+      "source_path": "protocolSection.contactsLocationsModule.locations[5].facility"
+    },
+    {
+      "id": "f154",
+      "category": "site_recruitment_status",
+      "statement": "Site 5 is recruiting.",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[5].status"
+    },
+    {
+      "id": "f155",
+      "category": "location",
+      "statement": "Site 5 is in Le Havre.",
+      "value": null,
+      "quote": "Le Havre",
+      "source_path": "protocolSection.contactsLocationsModule.locations[5].city"
+    },
+    {
+      "id": "f156",
+      "category": "location",
+      "statement": "Site 5 is in France.",
+      "value": null,
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[5].country"
+    },
+    {
+      "id": "f157",
+      "category": "location",
+      "statement": "Site 6 is CHU Limoges - Dupuytren.",
+      "value": null,
+      "quote": "CHU Limoges - Dupuytren",
+      "source_path": "protocolSection.contactsLocationsModule.locations[6].facility"
+    },
+    {
+      "id": "f158",
+      "category": "site_recruitment_status",
+      "statement": "Site 6 is recruiting.",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[6].status"
+    },
+    {
+      "id": "f159",
+      "category": "location",
+      "statement": "Site 6 is in Limoges.",
+      "value": null,
+      "quote": "Limoges",
+      "source_path": "protocolSection.contactsLocationsModule.locations[6].city"
+    },
+    {
+      "id": "f160",
+      "category": "location",
+      "statement": "Site 6 is in France.",
+      "value": null,
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[6].country"
+    },
+    {
+      "id": "f161",
+      "category": "location",
+      "statement": "Site 7 is Fondation Ambroise Paré / HEM.",
+      "value": null,
+      "quote": "Fondation Ambroise Paré / HEM",
+      "source_path": "protocolSection.contactsLocationsModule.locations[7].facility"
+    },
+    {
+      "id": "f162",
+      "category": "site_recruitment_status",
+      "statement": "Site 7 is recruiting.",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[7].status"
+    },
+    {
+      "id": "f163",
+      "category": "location",
+      "statement": "Site 7 is in Marseille.",
+      "value": null,
+      "quote": "Marseille",
+      "source_path": "protocolSection.contactsLocationsModule.locations[7].city"
+    },
+    {
+      "id": "f164",
+      "category": "location",
+      "statement": "Site 7 is in France.",
+      "value": null,
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[7].country"
+    },
+    {
+      "id": "f165",
+      "category": "location",
+      "statement": "Site 8 is Cabinet Dr Navaranne.",
+      "value": null,
+      "quote": "Cabinet Dr Navaranne",
+      "source_path": "protocolSection.contactsLocationsModule.locations[8].facility"
+    },
+    {
+      "id": "f166",
+      "category": "site_recruitment_status",
+      "statement": "Site 8 is recruiting.",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[8].status"
+    },
+    {
+      "id": "f167",
+      "category": "location",
+      "statement": "Site 8 is in Mérignac.",
+      "value": null,
+      "quote": "Mérignac",
+      "source_path": "protocolSection.contactsLocationsModule.locations[8].city"
+    },
+    {
+      "id": "f168",
+      "category": "location",
+      "statement": "Site 8 is in France.",
+      "value": null,
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[8].country"
+    },
+    {
+      "id": "f169",
+      "category": "location",
+      "statement": "Site 9 is University Hospital, Montpellier.",
+      "value": null,
+      "quote": "University Hospital, Montpellier",
+      "source_path": "protocolSection.contactsLocationsModule.locations[9].facility"
+    },
+    {
+      "id": "f170",
+      "category": "site_recruitment_status",
+      "statement": "Site 9 is recruiting.",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[9].status"
+    },
+    {
+      "id": "f171",
+      "category": "location",
+      "statement": "Site 9 is in Montpellier.",
+      "value": null,
+      "quote": "Montpellier",
+      "source_path": "protocolSection.contactsLocationsModule.locations[9].city"
+    },
+    {
+      "id": "f172",
+      "category": "location",
+      "statement": "Site 9 is in France.",
+      "value": null,
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[9].country"
+    },
+    {
+      "id": "f173",
+      "category": "location",
+      "statement": "Site 10 is APHP - Hôpital La Pitié Salpêtrière.",
+      "value": null,
+      "quote": "APHP - Hôpital La Pitié Salpêtrière",
+      "source_path": "protocolSection.contactsLocationsModule.locations[10].facility"
+    },
+    {
+      "id": "f174",
+      "category": "site_recruitment_status",
+      "statement": "Site 10 is recruiting.",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[10].status"
+    },
+    {
+      "id": "f175",
+      "category": "location",
+      "statement": "Site 10 is in Paris.",
+      "value": null,
+      "quote": "Paris",
+      "source_path": "protocolSection.contactsLocationsModule.locations[10].city"
+    },
+    {
+      "id": "f176",
+      "category": "location",
+      "statement": "Site 10 is in France.",
+      "value": null,
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[10].country"
+    },
+    {
+      "id": "f177",
+      "category": "location",
+      "statement": "Site 11 is CH Périgueux.",
+      "value": null,
+      "quote": "CH Périgueux",
+      "source_path": "protocolSection.contactsLocationsModule.locations[11].facility"
+    },
+    {
+      "id": "f178",
+      "category": "site_recruitment_status",
+      "statement": "Site 11 is recruiting.",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[11].status"
+    },
+    {
+      "id": "f179",
+      "category": "location",
+      "statement": "Site 11 is in Périgueux.",
+      "value": null,
+      "quote": "Périgueux",
+      "source_path": "protocolSection.contactsLocationsModule.locations[11].city"
+    },
+    {
+      "id": "f180",
+      "category": "location",
+      "statement": "Site 11 is in France.",
+      "value": null,
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[11].country"
+    },
+    {
+      "id": "f181",
+      "category": "location",
+      "statement": "Site 12 is Cabinet Dr Diedisheim.",
+      "value": null,
+      "quote": "Cabinet Dr Diedisheim",
+      "source_path": "protocolSection.contactsLocationsModule.locations[12].facility"
+    },
+    {
+      "id": "f182",
+      "category": "site_recruitment_status",
+      "statement": "Site 12 is recruiting.",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[12].status"
+    },
+    {
+      "id": "f183",
+      "category": "location",
+      "statement": "Site 12 is in Saint-Cyr-sur-Loire.",
+      "value": null,
+      "quote": "Saint-Cyr-sur-Loire",
+      "source_path": "protocolSection.contactsLocationsModule.locations[12].city"
+    },
+    {
+      "id": "f184",
+      "category": "location",
+      "statement": "Site 12 is in France.",
+      "value": null,
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[12].country"
+    },
+    {
+      "id": "f185",
+      "category": "location",
+      "statement": "Site 13 is Cabinet Dr Gervaise.",
+      "value": null,
+      "quote": "Cabinet Dr Gervaise",
+      "source_path": "protocolSection.contactsLocationsModule.locations[13].facility"
+    },
+    {
+      "id": "f186",
+      "category": "site_recruitment_status",
+      "statement": "Site 13 is recruiting.",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[13].status"
+    },
+    {
+      "id": "f187",
+      "category": "location",
+      "statement": "Site 13 is in Saint-Cyr-sur-Loire.",
+      "value": null,
+      "quote": "Saint-Cyr-sur-Loire",
+      "source_path": "protocolSection.contactsLocationsModule.locations[13].city"
+    },
+    {
+      "id": "f188",
+      "category": "location",
+      "statement": "Site 13 is in France.",
+      "value": null,
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[13].country"
+    },
+    {
+      "id": "f189",
+      "category": "location",
+      "statement": "Site 14 is CHU Toulouse - Hôpital Rangueil.",
+      "value": null,
+      "quote": "CHU Toulouse - Hôpital Rangueil",
+      "source_path": "protocolSection.contactsLocationsModule.locations[14].facility"
+    },
+    {
+      "id": "f190",
+      "category": "site_recruitment_status",
+      "statement": "Site 14 is recruiting.",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[14].status"
+    },
+    {
+      "id": "f191",
+      "category": "location",
+      "statement": "Site 14 is in Toulouse.",
+      "value": null,
+      "quote": "Toulouse",
+      "source_path": "protocolSection.contactsLocationsModule.locations[14].city"
+    },
+    {
+      "id": "f192",
+      "category": "location",
+      "statement": "Site 14 is in France.",
+      "value": null,
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[14].country"
+    },
+    {
+      "id": "f193",
+      "category": "location",
+      "statement": "Site 15 is Clinique Pasteur.",
+      "value": null,
+      "quote": "Clinique Pasteur",
+      "source_path": "protocolSection.contactsLocationsModule.locations[15].facility"
+    },
+    {
+      "id": "f194",
+      "category": "site_recruitment_status",
+      "statement": "Site 15 is recruiting.",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[15].status"
+    },
+    {
+      "id": "f195",
+      "category": "location",
+      "statement": "Site 15 is in Toulouse.",
+      "value": null,
+      "quote": "Toulouse",
+      "source_path": "protocolSection.contactsLocationsModule.locations[15].city"
+    },
+    {
+      "id": "f196",
+      "category": "location",
+      "statement": "Site 15 is in France.",
+      "value": null,
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[15].country"
+    }
+  ],
+  "rejected_facts": [
+    {
+      "fact": {
+        "id": "f22",
+        "category": "comparator",
+        "statement": "The control group receives standard care for the first 3 months, followed by EkiYou V2 for the last 3 months.",
+        "value": "3 months",
+        "quote": "The control group will stay with their standard care, and after the first three months of control period, they will receive EkiYou V2 for the last three months.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      },
+      "reasons": [
+        "normalized_value_not_in_quote"
+      ]
+    },
+    {
+      "fact": {
+        "id": "f29",
+        "category": "intervention",
+        "statement": "The device supports carbohydrate counting with a food database containing more than 200,000 items.",
+        "value": ">200000 items",
+        "quote": "Carbohydrate counting through an extensive food database with more than 200k items.",
+        "source_path": "protocolSection.descriptionModule.detailedDescription"
+      },
+      "reasons": [
+        "normalized_value_not_in_quote"
+      ]
+    },
+    {
+      "fact": {
+        "id": "f43",
+        "category": "design",
+        "statement": "The control group switches to the investigational device after the first 3 months.",
+        "value": "3 months",
+        "quote": "the control group will switch to the interventional device after the first three months of the study",
+        "source_path": "protocolSection.designModule.designInfo.interventionModelDescription"
+      },
+      "reasons": [
+        "normalized_value_not_in_quote"
+      ]
+    },
+    {
+      "fact": {
+        "id": "f52",
+        "category": "comparator",
+        "statement": "The control arm uses standard care for the first 3 months, with fixed doses or flexible insulin therapy for basal-bolus management.",
+        "value": "3 months",
+        "quote": "Control arm with standard care for the first three months. Participants use their standard basal bolus management method by fixed doses or flexible insulin therapy.",
+        "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+      },
+      "reasons": [
+        "normalized_value_not_in_quote"
+      ]
+    },
+    {
+      "fact": {
+        "id": "f53",
+        "category": "comparator",
+        "statement": "Control participants subsequently receive EkiYou V2 after the initial 3-month control period.",
+        "value": "3 months",
+        "quote": "After the initial three-months control period, participants will benefit from the investigational device EkiYou V2.",
+        "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+      },
+      "reasons": [
+        "normalized_value_not_in_quote"
+      ]
+    },
+    {
+      "fact": {
+        "id": "f59",
+        "category": "outcome_timeframe",
+        "statement": "The primary outcome compares month 3 with inclusion.",
+        "value": "3 months",
+        "quote": "At three Month Versus Inclusion",
+        "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+      },
+      "reasons": [
+        "normalized_value_not_in_quote"
+      ]
+    }
+  ]
+}

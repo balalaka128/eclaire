@@ -1,0 +1,284 @@
+```json
+{
+  "étude clinique": [
+    {
+      "definition": "Une recherche menée avec des volontaires pour mieux comprendre une maladie ou tester un soin.",
+      "pour_vous": "Vous participez seulement si vous le souhaitez, et l’équipe vous explique tout avant de commencer."
+    },
+    {
+      "definition": "Un travail de recherche encadré par des médecins, avec des personnes qui acceptent d’y participer.",
+      "pour_vous": "Les visites, examens et contraintes dépendent de l’étude : c’est à demander à l’équipe."
+    },
+    {
+      "definition": "Une recherche organisée selon des règles strictes pour faire avancer les connaissances sur la santé.",
+      "pour_vous": "Votre participation est volontaire, et vous pouvez poser toutes vos questions avant de vous décider."
+    }
+  ],
+  "étude observationnelle": [
+    {
+      "definition": "Une étude où les médecins observent et notent ce qui se passe, sans changer vos soins.",
+      "pour_vous": "Votre traitement habituel reste le même, l’équipe recueille simplement des informations sur votre santé."
+    },
+    {
+      "definition": "Une recherche qui suit des personnes dans leur vie et leurs soins habituels, sans rien leur imposer.",
+      "pour_vous": "Aucun nouveau traitement ne vous est donné, mais on peut vous demander des questionnaires ou examens."
+    },
+    {
+      "definition": "Une étude qui regarde comment la maladie évolue, sans tester de nouveau médicament.",
+      "pour_vous": "Vos soins ne changent pas, et le nombre de rendez-vous est à demander à l’équipe."
+    }
+  ],
+  "étude interventionnelle": [
+    {
+      "definition": "Une étude où l’on teste un médicament, un soin ou un conseil pour voir son effet.",
+      "pour_vous": "Votre prise en charge peut changer pendant l’étude, les détails sont à demander à l’équipe."
+    },
+    {
+      "definition": "Une recherche qui donne aux participants un traitement ou une prise en charge à évaluer.",
+      "pour_vous": "Vous pourriez recevoir un nouveau soin ou un placebo, selon ce que prévoit l’étude."
+    },
+    {
+      "definition": "Une étude qui modifie quelque chose dans les soins pour mesurer ce que cela apporte.",
+      "pour_vous": "Les examens et visites sont souvent plus nombreux, l’équipe vous dira lesquels exactement."
+    }
+  ],
+  "phase 2": [
+    {
+      "definition": "Une étape où un traitement est testé chez un nombre limité de malades, souvent quelques centaines.",
+      "pour_vous": "Le traitement est encore en cours d’évaluation, ses effets sont donc encore étudiés de près."
+    },
+    {
+      "definition": "Une étape qui cherche la bonne dose d’un traitement et vérifie s’il agit et s’il est bien toléré.",
+      "pour_vous": "Le suivi est souvent rapproché pour surveiller votre santé, demandez le rythme à l’équipe."
+    },
+    {
+      "definition": "Une étape intermédiaire de la recherche, après les premiers essais et avant les grandes études.",
+      "pour_vous": "Les connaissances sur ce traitement sont encore limitées, l’équipe peut vous dire ce qui est déjà connu."
+    }
+  ],
+  "phase 3": [
+    {
+      "definition": "Une étape où un traitement est testé chez beaucoup de malades, souvent comparé à un traitement existant.",
+      "pour_vous": "Le traitement a déjà été étudié avant, mais son intérêt réel est encore à confirmer."
+    },
+    {
+      "definition": "Une grande étude qui vérifie l’efficacité et la sécurité d’un traitement avant sa possible mise sur le marché.",
+      "pour_vous": "Vous pourriez recevoir le nouveau traitement ou celui de comparaison, selon le tirage au sort."
+    },
+    {
+      "definition": "La dernière grande étape de test d’un traitement, menée souvent dans plusieurs hôpitaux ou pays.",
+      "pour_vous": "La durée et le nombre de visites varient, c’est à demander à l’équipe."
+    }
+  ],
+  "placebo": [
+    {
+      "definition": "Un produit qui ressemble au traitement mais ne contient pas de substance active.",
+      "pour_vous": "Vous pourriez recevoir le placebo, et vous ne le saurez peut-être pas pendant l’étude."
+    },
+    {
+      "definition": "Un faux médicament, de même aspect que le vrai, qui sert à comparer les résultats.",
+      "pour_vous": "Demandez à l’équipe si vous gardez votre traitement habituel en plus du placebo."
+    },
+    {
+      "definition": "Une comprimé ou injection sans effet propre, utilisé pour savoir si le vrai traitement agit vraiment.",
+      "pour_vous": "Si l’étude en utilise un, l’équipe doit vous l’expliquer clairement avant votre accord."
+    }
+  ],
+  "randomisé (tirage au sort)": [
+    {
+      "definition": "Le groupe de chaque participant est choisi au hasard, comme à pile ou face.",
+      "pour_vous": "Ni vous ni votre médecin ne choisissez le groupe dans lequel vous serez."
+    },
+    {
+      "definition": "Un tirage au sort, fait par ordinateur, répartit les participants entre les groupes de l’étude.",
+      "pour_vous": "Vous acceptez de ne pas choisir votre traitement, le hasard décide pour vous."
+    },
+    {
+      "definition": "Une méthode qui répartit les participants au hasard pour que les groupes soient comparables.",
+      "pour_vous": "Vos chances d’être dans chaque groupe sont à demander à l’équipe."
+    }
+  ],
+  "double aveugle": [
+    {
+      "definition": "Ni le participant ni le médecin ne savent quel traitement est donné pendant l’étude.",
+      "pour_vous": "Vous ne saurez pas ce que vous recevez, mais l’équipe peut le savoir en cas d’urgence."
+    },
+    {
+      "definition": "Une méthode où le traitement reçu reste secret pour vous et pour l’équipe soignante.",
+      "pour_vous": "Demandez à l’équipe si vous apprendrez votre traitement à la fin de l’étude."
+    },
+    {
+      "definition": "Une façon de mener l’étude pour que personne ne soit influencé en connaissant le traitement donné.",
+      "pour_vous": "Vos médicaments auront tous le même aspect, quel que soit votre groupe."
+    }
+  ],
+  "groupe (bras)": [
+    {
+      "definition": "L’ensemble des participants qui reçoivent le même traitement ou la même prise en charge.",
+      "pour_vous": "Votre groupe détermine ce que vous recevez, le nombre de groupes est indiqué sur la fiche."
+    },
+    {
+      "definition": "Une partie des participants, traitée de la même façon, que l’on compare aux autres groupes.",
+      "pour_vous": "Selon l’étude, votre groupe est choisi par tirage au sort ou selon votre situation."
+    },
+    {
+      "definition": "Dans une étude, chaque bras correspond à une manière différente de soigner les participants.",
+      "pour_vous": "Ce que chaque groupe reçoit est à demander à l’équipe avant de vous engager."
+    }
+  ],
+  "critères d’inclusion": [
+    {
+      "definition": "Les conditions à remplir pour pouvoir participer, comme l’âge ou le type de maladie.",
+      "pour_vous": "L’équipe vérifie ces conditions avec vous, souvent avec un entretien et des examens."
+    },
+    {
+      "definition": "La liste des situations de santé qui permettent d’entrer dans une étude.",
+      "pour_vous": "Remplir certains critères ne suffit pas toujours, seule l’équipe peut confirmer votre participation."
+    },
+    {
+      "definition": "Les règles fixées à l’avance pour choisir les personnes qui peuvent participer.",
+      "pour_vous": "Ces critères servent aussi à protéger votre santé, ils ne jugent pas votre personne."
+    }
+  ],
+  "consentement éclairé": [
+    {
+      "definition": "Votre accord écrit pour participer, donné après avoir reçu toutes les explications nécessaires.",
+      "pour_vous": "Vous pouvez prendre le temps de réfléchir et d’en parler à vos proches avant de signer."
+    },
+    {
+      "definition": "Le document que vous signez pour dire que vous avez compris l’étude et acceptez d’y participer.",
+      "pour_vous": "Signer ne vous oblige pas à rester, vous pouvez changer d’avis à tout moment."
+    },
+    {
+      "definition": "Un accord libre, donné en connaissance de cause, après un échange avec le médecin de l’étude.",
+      "pour_vous": "Toutes vos questions méritent une réponse claire avant votre signature, n’hésitez pas à les poser."
+    }
+  ],
+  "investigateur": [
+    {
+      "definition": "Le médecin qui dirige l’étude dans l’hôpital ou le cabinet où vous serez suivi.",
+      "pour_vous": "C’est votre interlocuteur principal pour vos questions sur l’étude et sur votre santé."
+    },
+    {
+      "definition": "Le médecin responsable de mener l’étude sur place et de veiller sur les participants.",
+      "pour_vous": "Il vous explique l’étude, recueille votre accord et suit votre santé pendant votre participation."
+    },
+    {
+      "definition": "Le professionnel de santé chargé de réaliser l’étude auprès des participants.",
+      "pour_vous": "Vous pouvez le contacter si vous avez un souci ou un doute pendant l’étude."
+    }
+  ],
+  "promoteur": [
+    {
+      "definition": "L’organisme qui organise l’étude et en est responsable, par exemple un hôpital ou un laboratoire.",
+      "pour_vous": "Son nom figure sur la fiche, il ne remplace pas le médecin qui vous suit."
+    },
+    {
+      "definition": "L’hôpital, l’entreprise ou l’association qui lance l’étude, la finance et en garantit le bon déroulement.",
+      "pour_vous": "Les questions de frais ou de transport sont à demander à l’équipe de l’étude."
+    },
+    {
+      "definition": "Le responsable officiel de l’étude, qui doit respecter les règles fixées par la loi.",
+      "pour_vous": "Vous n’aurez généralement pas affaire à lui directement, l’équipe médicale fait le lien."
+    }
+  ],
+  "HbA1c": [
+    {
+      "definition": "Une prise de sang qui reflète votre taux de sucre moyen sur environ trois mois.",
+      "pour_vous": "Cette valeur sert souvent à suivre le diabète pendant l’étude, la fréquence est à demander."
+    },
+    {
+      "definition": "Un chiffre, en pourcentage, qui montre si le sucre dans le sang est bien équilibré dans la durée.",
+      "pour_vous": "Votre résultat peut compter pour savoir si vous pouvez entrer dans l’étude."
+    },
+    {
+      "definition": "Un examen de sang qui donne une moyenne du sucre sur les derniers mois, sans être à jeun.",
+      "pour_vous": "Vous pouvez demander vos résultats à l’équipe et ce qu’ils signifient pour vous."
+    }
+  ],
+  "IMC": [
+    {
+      "definition": "Un calcul qui relie votre poids à votre taille pour estimer votre corpulence.",
+      "pour_vous": "Certaines études fixent un IMC minimum ou maximum, l’équipe le calcule avec vous."
+    },
+    {
+      "definition": "L’indice de masse corporelle, un chiffre obtenu à partir de votre poids et de votre taille.",
+      "pour_vous": "Votre poids sera probablement mesuré pendant les visites, demandez à l’équipe à quel rythme."
+    },
+    {
+      "definition": "Un repère simple pour savoir si le poids est adapté à la taille, sans être un jugement.",
+      "pour_vous": "Votre IMC peut entrer dans les conditions de participation, sans rien dire de votre valeur."
+    }
+  ],
+  "chirurgie bariatrique": [
+    {
+      "definition": "Une opération de l’estomac ou de l’intestin pour aider à perdre beaucoup de poids.",
+      "pour_vous": "Si vous en avez eu une, dites-le à l’équipe, cela peut compter pour l’étude."
+    },
+    {
+      "definition": "Une chirurgie qui réduit la taille de l’estomac ou modifie la digestion pour traiter l’obésité.",
+      "pour_vous": "Certaines études portent sur cette opération, leur déroulement exact est à demander à l’équipe."
+    },
+    {
+      "definition": "Une intervention chirurgicale proposée à certaines personnes en fort surpoids, parfois avec un diabète.",
+      "pour_vous": "Ce terme concerne vos antécédents ou le soin étudié, l’équipe vous précisera lequel."
+    }
+  ],
+  "insuline": [
+    {
+      "definition": "Une hormone fabriquée par le corps qui aide le sucre à entrer dans les cellules.",
+      "pour_vous": "Si vous prenez de l’insuline, signalez-le, cela peut influencer votre participation."
+    },
+    {
+      "definition": "Une substance naturelle qui fait baisser le sucre dans le sang, aussi donnée en injection comme médicament.",
+      "pour_vous": "Demandez à l’équipe si l’étude modifie votre traitement par insuline ou ses doses."
+    },
+    {
+      "definition": "L’hormone qui règle le sucre dans le sang, et qui fonctionne moins bien en cas de diabète.",
+      "pour_vous": "L’étude peut mesurer votre insuline ou utiliser ce médicament, la fiche ou l’équipe le précisera."
+    }
+  ],
+  "glycémie": [
+    {
+      "definition": "Le taux de sucre dans votre sang à un moment donné.",
+      "pour_vous": "On pourra vous demander de la mesurer vous-même ou par prise de sang."
+    },
+    {
+      "definition": "La quantité de sucre présente dans le sang, qui varie selon les repas et l’activité.",
+      "pour_vous": "La fréquence des mesures pendant l’étude est à demander à l’équipe."
+    },
+    {
+      "definition": "Une mesure du sucre dans le sang, faite au doigt avec un lecteur ou par prise de sang.",
+      "pour_vous": "Si vous la mesurez déjà chez vous, l’équipe peut vous demander de noter vos résultats."
+    }
+  ],
+  "suivi": [
+    {
+      "definition": "L’ensemble des rendez-vous, examens et appels prévus pendant et parfois après l’étude.",
+      "pour_vous": "Prévoyez du temps pour ces rendez-vous, leur nombre est à demander à l’équipe."
+    },
+    {
+      "definition": "La surveillance régulière de votre santé par l’équipe tout au long de l’étude.",
+      "pour_vous": "Vous rencontrez l’équipe à des dates fixées, et pouvez la joindre en cas de problème."
+    },
+    {
+      "definition": "La période pendant laquelle l’équipe garde le contact avec vous pour vérifier votre état.",
+      "pour_vous": "Le suivi peut durer des mois, demandez sa durée exacte avant de vous engager."
+    }
+  ],
+  "retrait de l’étude": [
+    {
+      "definition": "Le fait d’arrêter votre participation, à tout moment, sans avoir à vous justifier.",
+      "pour_vous": "Arrêter l’étude ne change rien à la qualité de vos soins habituels."
+    },
+    {
+      "definition": "Votre droit de quitter l’étude quand vous le souhaitez, simplement en le disant à l’équipe.",
+      "pour_vous": "Ce qui se passe ensuite pour votre traitement est à demander à l’équipe."
+    },
+    {
+      "definition": "La décision de ne plus participer, prise par vous ou parfois par le médecin pour votre sécurité.",
+      "pour_vous": "Vous restez libre à chaque étape, et votre médecin continue de vous soigner normalement."
+    }
+  ]
+}
+```

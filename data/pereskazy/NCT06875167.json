@@ -1,0 +1,2015 @@
+{
+  "title": {
+    "text": "Diablife : étudier la qualité de vie avec une pompe à insuline chez les enfants de 2 à 6 ans",
+    "fact_ids": [
+      "f1",
+      "f2"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Diablife : étudier la qualité de vie avec une pompe à insuline chez les enfants de 2 à 6 ans",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "Semi-closed Loop Automated Insulin Therapy in the Pediatric Population Aged 2-6 Years With Type 1 Diabetes: Impact on Quality of Life and Glycemic Control",
+        "source_path": "protocolSection.identificationModule.briefTitle"
+      },
+      {
+        "fact_id": "f2",
+        "quote": "Diablife",
+        "source_path": "protocolSection.identificationModule.acronym"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Diablife vise à évaluer la qualité de vie et l’équilibre du diabète chez les enfants de 2 à 6 ans ayant un diabète de type 1, avant puis après le passage à une pompe en boucle semi-fermée.",
+    "fact_ids": [
+      "f1",
+      "f2",
+      "f40",
+      "f43",
+      "f46"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Diablife vise à évaluer la qualité de vie et l’équilibre du diabète chez les enfants de 2 à 6 ans ayant un diabète de type 1, avant puis après le passage à une pompe en boucle semi-fermée.",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "Semi-closed Loop Automated Insulin Therapy in the Pediatric Population Aged 2-6 Years With Type 1 Diabetes: Impact on Quality of Life and Glycemic Control",
+        "source_path": "protocolSection.identificationModule.briefTitle"
+      },
+      {
+        "fact_id": "f2",
+        "quote": "Diablife",
+        "source_path": "protocolSection.identificationModule.acronym"
+      },
+      {
+        "fact_id": "f40",
+        "quote": "the assessment of quality of life via the PedsQL 4.0 questionnaire will be evaluated before the implementation of the semi-closed loop, at 1 month and 6 months after the implementation of the semi-closed loop.",
+        "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+      },
+      {
+        "fact_id": "f43",
+        "quote": "The evaluation of the secondary criteria is carried out before the implementation of the semi-closed loop, then at 1 month and 6 months after implementation.",
+        "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].timeFrame"
+      },
+      {
+        "fact_id": "f46",
+        "quote": "The evaluation of the secondary criteria is carried out before the implementation of the semi-closed loop, then at 1 month and 6 months after implementation.",
+        "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
+      }
+    ]
+  },
+  "correction_attempted": true,
+  "corrected_sentences": 3,
+  "initially_flagged_sentences": 3,
+  "correction_error": null,
+  "status": "validated",
+  "sections": [
+    {
+      "heading": "Explique-moi ce projet",
+      "simple": [
+        {
+          "text": "Cette étude cherche à savoir si une pompe en boucle semi-fermée améliore la qualité de vie des enfants.",
+          "fact_ids": [
+            "f1",
+            "f24"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Cette étude cherche à savoir si une pompe en boucle semi-fermée améliore la qualité de vie des enfants.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Semi-closed Loop Automated Insulin Therapy in the Pediatric Population Aged 2-6 Years With Type 1 Diabetes: Impact on Quality of Life and Glycemic Control",
+              "source_path": "protocolSection.identificationModule.briefTitle"
+            },
+            {
+              "fact_id": "f24",
+              "quote": "Our study therefore aims to demonstrate an improvement in quality of life but also in diabetes balance in type 1 diabetic patients on a closed loop insulin pump versus open loop or injections in the pediatric population aged 2-6 years.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Elle concerne les enfants de 2 à 6 ans ayant un diabète de type 1.",
+          "fact_ids": [
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle concerne les enfants de 2 à 6 ans ayant un diabète de type 1.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Semi-closed Loop Automated Insulin Therapy in the Pediatric Population Aged 2-6 Years With Type 1 Diabetes: Impact on Quality of Life and Glycemic Control",
+              "source_path": "protocolSection.identificationModule.briefTitle"
+            }
+          ]
+        },
+        {
+          "text": "Elle étudie aussi l’équilibre du diabète.",
+          "fact_ids": [
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle étudie aussi l’équilibre du diabète.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Semi-closed Loop Automated Insulin Therapy in the Pediatric Population Aged 2-6 Years With Type 1 Diabetes: Impact on Quality of Life and Glycemic Control",
+              "source_path": "protocolSection.identificationModule.briefTitle"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Diablife vise à évaluer l’effet d’une insulinothérapie automatisée en boucle semi-fermée sur la qualité de vie et l’équilibre du diabète.",
+          "fact_ids": [
+            "f1",
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Diablife vise à évaluer l’effet d’une insulinothérapie automatisée en boucle semi-fermée sur la qualité de vie et l’équilibre du diabète.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Semi-closed Loop Automated Insulin Therapy in the Pediatric Population Aged 2-6 Years With Type 1 Diabetes: Impact on Quality of Life and Glycemic Control",
+              "source_path": "protocolSection.identificationModule.briefTitle"
+            },
+            {
+              "fact_id": "f2",
+              "quote": "Diablife",
+              "source_path": "protocolSection.identificationModule.acronym"
+            }
+          ]
+        },
+        {
+          "text": "L’étude concerne les enfants de 2 à 6 ans atteints de diabète de type 1.",
+          "fact_ids": [
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’étude concerne les enfants de 2 à 6 ans atteints de diabète de type 1.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Semi-closed Loop Automated Insulin Therapy in the Pediatric Population Aged 2-6 Years With Type 1 Diabetes: Impact on Quality of Life and Glycemic Control",
+              "source_path": "protocolSection.identificationModule.briefTitle"
+            }
+          ]
+        },
+        {
+          "text": "Elle prévoit une comparaison avec le traitement par pompe en boucle ouverte ou par injections.",
+          "fact_ids": [
+            "f24"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle prévoit une comparaison avec le traitement par pompe en boucle ouverte ou par injections.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "Our study therefore aims to demonstrate an improvement in quality of life but also in diabetes balance in type 1 diabetic patients on a closed loop insulin pump versus open loop or injections in the pediatric population aged 2-6 years.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Il s’agit d’une étude observationnelle qui suit les enfants dans le temps.",
+          "fact_ids": [
+            "f26",
+            "f28",
+            "f29"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il s’agit d’une étude observationnelle qui suit les enfants dans le temps.",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "OBSERVATIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            },
+            {
+              "fact_id": "f28",
+              "quote": "COHORT",
+              "source_path": "protocolSection.designModule.designInfo.observationalModel"
+            },
+            {
+              "fact_id": "f29",
+              "quote": "PROSPECTIVE",
+              "source_path": "protocolSection.designModule.designInfo.timePerspective"
+            }
+          ]
+        },
+        {
+          "text": "Chaque enfant doit être comparé à lui-même, avant puis après le passage à la boucle semi-fermée.",
+          "fact_ids": [
+            "f32",
+            "f40"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Chaque enfant doit être comparé à lui-même, avant puis après le passage à la boucle semi-fermée.",
+          "original": [
+            {
+              "fact_id": "f32",
+              "quote": "Each patient will be it's one controle.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            },
+            {
+              "fact_id": "f40",
+              "quote": "the assessment of quality of life via the PedsQL 4.0 questionnaire will be evaluated before the implementation of the semi-closed loop, at 1 month and 6 months after the implementation of the semi-closed loop.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f1",
+          "quote": "Semi-closed Loop Automated Insulin Therapy in the Pediatric Population Aged 2-6 Years With Type 1 Diabetes: Impact on Quality of Life and Glycemic Control",
+          "source_path": "protocolSection.identificationModule.briefTitle"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "Our study therefore aims to demonstrate an improvement in quality of life but also in diabetes balance in type 1 diabetic patients on a closed loop insulin pump versus open loop or injections in the pediatric population aged 2-6 years.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f2",
+          "quote": "Diablife",
+          "source_path": "protocolSection.identificationModule.acronym"
+        },
+        {
+          "fact_id": "f26",
+          "quote": "OBSERVATIONAL",
+          "source_path": "protocolSection.designModule.studyType"
+        },
+        {
+          "fact_id": "f28",
+          "quote": "COHORT",
+          "source_path": "protocolSection.designModule.designInfo.observationalModel"
+        },
+        {
+          "fact_id": "f29",
+          "quote": "PROSPECTIVE",
+          "source_path": "protocolSection.designModule.designInfo.timePerspective"
+        },
+        {
+          "fact_id": "f32",
+          "quote": "Each patient will be it's one controle.",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+        },
+        {
+          "fact_id": "f40",
+          "quote": "the assessment of quality of life via the PedsQL 4.0 questionnaire will be evaluated before the implementation of the semi-closed loop, at 1 month and 6 months after the implementation of the semi-closed loop.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        }
+      ]
+    },
+    {
+      "heading": "Pour qui est-ce fait ?",
+      "simple": [
+        {
+          "text": "L’étude concerne les enfants de 2 à 6 ans inclus, ayant un diabète de type 1 traité par insuline.",
+          "fact_ids": [
+            "f53",
+            "f54"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’étude concerne les enfants de 2 à 6 ans inclus, ayant un diabète de type 1 traité par insuline.",
+          "original": [
+            {
+              "fact_id": "f53",
+              "quote": "* -Patients aged 2 to 6 years inclusive",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f54",
+              "quote": "* Presenting type 1 diabetes on insulin therapy",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "L’enfant doit commencer un traitement en boucle semi-fermée.",
+          "fact_ids": [
+            "f56"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’enfant doit commencer un traitement en boucle semi-fermée.",
+          "original": [
+            {
+              "fact_id": "f56",
+              "quote": "* Patient initiating semi-closed loop treatment",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Au moins un parent ou représentant de l’autorité parentale doit accepter de suivre la formation à la mesure continue du glucose en temps réel.",
+          "fact_ids": [
+            "f57"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Au moins un parent ou représentant de l’autorité parentale doit accepter de suivre la formation à la mesure continue du glucose en temps réel.",
+          "original": [
+            {
+              "fact_id": "f57",
+              "quote": "* Family (at least one parent or representative of parental authority) agreeing to follow the training necessary for continuous measurement of glucose in real time.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "D'autres critères existent, le centre les vérifiera.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres critères existent, le centre les vérifiera.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Les enfants concernés ont de 2 à 6 ans inclus, quel que soit leur sexe, et un diabète de type 1 traité par insuline.",
+          "fact_ids": [
+            "f53",
+            "f54",
+            "f60"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les enfants concernés ont de 2 à 6 ans inclus, quel que soit leur sexe, et un diabète de type 1 traité par insuline.",
+          "original": [
+            {
+              "fact_id": "f53",
+              "quote": "* -Patients aged 2 to 6 years inclusive",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f54",
+              "quote": "* Presenting type 1 diabetes on insulin therapy",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f60",
+              "quote": "ALL",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            }
+          ]
+        },
+        {
+          "text": "Ils doivent commencer un traitement en boucle semi-fermée et être affiliés à la sécurité sociale.",
+          "fact_ids": [
+            "f55",
+            "f56"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ils doivent commencer un traitement en boucle semi-fermée et être affiliés à la sécurité sociale.",
+          "original": [
+            {
+              "fact_id": "f55",
+              "quote": "* Social security affiliates",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f56",
+              "quote": "* Patient initiating semi-closed loop treatment",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Au moins un parent ou représentant de l’autorité parentale doit accepter de suivre la formation nécessaire à la mesure continue du glucose en temps réel.",
+          "fact_ids": [
+            "f57"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Au moins un parent ou représentant de l’autorité parentale doit accepter de suivre la formation nécessaire à la mesure continue du glucose en temps réel.",
+          "original": [
+            {
+              "fact_id": "f57",
+              "quote": "* Family (at least one parent or representative of parental authority) agreeing to follow the training necessary for continuous measurement of glucose in real time.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "La non-opposition de l’un des deux parents ou du représentant de l’autorité parentale doit être recueillie.",
+          "fact_ids": [
+            "f58"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La non-opposition de l’un des deux parents ou du représentant de l’autorité parentale doit être recueillie.",
+          "original": [
+            {
+              "fact_id": "f58",
+              "quote": "* collection of non-opposition from one of the two parents or the representative of parental authority agreement",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Une opposition à la participation à la recherche exclut la participation.",
+          "fact_ids": [
+            "f59"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une opposition à la participation à la recherche exclut la participation.",
+          "original": [
+            {
+              "fact_id": "f59",
+              "quote": "Exclusion Criteria:\n\n* Opposition to participation in research involving humans or opposition to the use of data or samples and associated data (withdrawal of non-opposition).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Une opposition à l’utilisation des données ou des échantillons et données associées, y compris le retrait de la non-opposition, constitue aussi un motif d’exclusion.",
+          "fact_ids": [
+            "f59"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une opposition à l’utilisation des données ou des échantillons et données associées, y compris le retrait de la non-opposition, constitue aussi un motif d’exclusion.",
+          "original": [
+            {
+              "fact_id": "f59",
+              "quote": "Exclusion Criteria:\n\n* Opposition to participation in research involving humans or opposition to the use of data or samples and associated data (withdrawal of non-opposition).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "D'autres critères existent, le centre les vérifiera.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres critères existent, le centre les vérifiera.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f53",
+          "quote": "* -Patients aged 2 to 6 years inclusive",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f54",
+          "quote": "* Presenting type 1 diabetes on insulin therapy",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f56",
+          "quote": "* Patient initiating semi-closed loop treatment",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f57",
+          "quote": "* Family (at least one parent or representative of parental authority) agreeing to follow the training necessary for continuous measurement of glucose in real time.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f60",
+          "quote": "ALL",
+          "source_path": "protocolSection.eligibilityModule.sex"
+        },
+        {
+          "fact_id": "f55",
+          "quote": "* Social security affiliates",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f58",
+          "quote": "* collection of non-opposition from one of the two parents or the representative of parental authority agreement",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f59",
+          "quote": "Exclusion Criteria:\n\n* Opposition to participation in research involving humans or opposition to the use of data or samples and associated data (withdrawal of non-opposition).",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        }
+      ]
+    },
+    {
+      "heading": "À quoi ressemblera ma participation ?",
+      "simple": [
+        {
+          "text": "Le suivi prévu dure 6 mois.",
+          "fact_ids": [
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le suivi prévu dure 6 mois.",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "6 Months",
+              "source_path": "protocolSection.designModule.targetDuration"
+            }
+          ]
+        },
+        {
+          "text": "Un questionnaire évalue la qualité de vie avant la boucle semi-fermée, puis à 1 et 6 mois.",
+          "fact_ids": [
+            "f40"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un questionnaire évalue la qualité de vie avant la boucle semi-fermée, puis à 1 et 6 mois.",
+          "original": [
+            {
+              "fact_id": "f40",
+              "quote": "the assessment of quality of life via the PedsQL 4.0 questionnaire will be evaluated before the implementation of the semi-closed loop, at 1 month and 6 months after the implementation of the semi-closed loop.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "L’équilibre du diabète est aussi évalué à ces moments.",
+          "fact_ids": [
+            "f43",
+            "f46"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’équilibre du diabète est aussi évalué à ces moments.",
+          "original": [
+            {
+              "fact_id": "f43",
+              "quote": "The evaluation of the secondary criteria is carried out before the implementation of the semi-closed loop, then at 1 month and 6 months after implementation.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].timeFrame"
+            },
+            {
+              "fact_id": "f46",
+              "quote": "The evaluation of the secondary criteria is carried out before the implementation of the semi-closed loop, then at 1 month and 6 months after implementation.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Comment organiser les déplacements et les rendez-vous ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "La durée cible du suivi est de 6 mois.",
+          "fact_ids": [
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La durée cible du suivi est de 6 mois.",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "6 Months",
+              "source_path": "protocolSection.designModule.targetDuration"
+            }
+          ]
+        },
+        {
+          "text": "Le questionnaire de qualité de vie PedsQL 4.0 est prévu avant la mise en place de la boucle semi-fermée, puis à 1 et 6 mois.",
+          "fact_ids": [
+            "f40"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le questionnaire de qualité de vie PedsQL 4.0 est prévu avant la mise en place de la boucle semi-fermée, puis à 1 et 6 mois.",
+          "original": [
+            {
+              "fact_id": "f40",
+              "quote": "the assessment of quality of life via the PedsQL 4.0 questionnaire will be evaluated before the implementation of the semi-closed loop, at 1 month and 6 months after the implementation of the semi-closed loop.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Ses 4 catégories portent sur les capacités physiques, l’état émotionnel, les relations avec les autres et les difficultés dans la communauté.",
+          "fact_ids": [
+            "f34"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ses 4 catégories portent sur les capacités physiques, l’état émotionnel, les relations avec les autres et les difficultés dans la communauté.",
+          "original": [
+            {
+              "fact_id": "f34",
+              "quote": "The quality of life questionnaire includes 4 categories of questions regarding the last month: 1 category on physical capacity problems, 1 category on emotional state problems, 1 category on problems relating to others, and 1 category on problems with the community.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Pour les enfants de 5 à 6 ans, le questionnaire porte sur les 7 derniers jours.",
+          "fact_ids": [
+            "f36"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pour les enfants de 5 à 6 ans, le questionnaire porte sur les 7 derniers jours.",
+          "original": [
+            {
+              "fact_id": "f36",
+              "quote": "The quality of life questionnaire intended for children aged 5 to 6 years concerns the last 7 days.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Les réponses utilisent 3 visages correspondant à 0 pour « jamais », 2 pour « parfois » et 4 pour « presque toujours ».",
+          "fact_ids": [
+            "f37"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les réponses utilisent 3 visages correspondant à 0 pour « jamais », 2 pour « parfois » et 4 pour « presque toujours ».",
+          "original": [
+            {
+              "fact_id": "f37",
+              "quote": "The response is rated using a face scale (3 different faces) corresponding to the rating 0 (never), 2 (sometimes) and 4 (almost always).",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Le temps dans la cible, appelé TIR, et l’HbA1c servent à comparer l’équilibre du diabète avant la boucle semi-fermée, puis à 1 et 6 mois.",
+          "fact_ids": [
+            "f41",
+            "f43",
+            "f44",
+            "f46"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le temps dans la cible, appelé TIR, et l’HbA1c servent à comparer l’équilibre du diabète avant la boucle semi-fermée, puis à 1 et 6 mois.",
+          "original": [
+            {
+              "fact_id": "f41",
+              "quote": "Compare the glycemic balance of patients on automated insulin therapy versus other treatments (open loop or injections) via TIR (time in range or time within the target).",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f43",
+              "quote": "The evaluation of the secondary criteria is carried out before the implementation of the semi-closed loop, then at 1 month and 6 months after implementation.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].timeFrame"
+            },
+            {
+              "fact_id": "f44",
+              "quote": "Compare the glycemic balance of patients on automated insulin therapy versus other treatments (open loop or injections) via HbA1c.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+            },
+            {
+              "fact_id": "f46",
+              "quote": "The evaluation of the secondary criteria is carried out before the implementation of the semi-closed loop, then at 1 month and 6 months after implementation.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Les évaluations de l’hypoglycémie et du temps en hyperglycémie sont également prévues avant la boucle semi-fermée, puis à 1 et 6 mois.",
+          "fact_ids": [
+            "f49",
+            "f50",
+            "f52"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les évaluations de l’hypoglycémie et du temps en hyperglycémie sont également prévues avant la boucle semi-fermée, puis à 1 et 6 mois.",
+          "original": [
+            {
+              "fact_id": "f49",
+              "quote": "The evaluation of the secondary criteria is carried out before the implementation of the semi-closed loop, then at 1 month and 6 months after implementation.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].timeFrame"
+            },
+            {
+              "fact_id": "f50",
+              "quote": "Compare time in hyperglycemia",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].measure"
+            },
+            {
+              "fact_id": "f52",
+              "quote": "The evaluation of the secondary criteria is carried out before the implementation of the semi-closed loop, then at 1 month and 6 months after implementation.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].timeFrame"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f27",
+          "quote": "6 Months",
+          "source_path": "protocolSection.designModule.targetDuration"
+        },
+        {
+          "fact_id": "f40",
+          "quote": "the assessment of quality of life via the PedsQL 4.0 questionnaire will be evaluated before the implementation of the semi-closed loop, at 1 month and 6 months after the implementation of the semi-closed loop.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f43",
+          "quote": "The evaluation of the secondary criteria is carried out before the implementation of the semi-closed loop, then at 1 month and 6 months after implementation.",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f46",
+          "quote": "The evaluation of the secondary criteria is carried out before the implementation of the semi-closed loop, then at 1 month and 6 months after implementation.",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
+        },
+        {
+          "fact_id": "f34",
+          "quote": "The quality of life questionnaire includes 4 categories of questions regarding the last month: 1 category on physical capacity problems, 1 category on emotional state problems, 1 category on problems relating to others, and 1 category on problems with the community.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f36",
+          "quote": "The quality of life questionnaire intended for children aged 5 to 6 years concerns the last 7 days.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f37",
+          "quote": "The response is rated using a face scale (3 different faces) corresponding to the rating 0 (never), 2 (sometimes) and 4 (almost always).",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f41",
+          "quote": "Compare the glycemic balance of patients on automated insulin therapy versus other treatments (open loop or injections) via TIR (time in range or time within the target).",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f44",
+          "quote": "Compare the glycemic balance of patients on automated insulin therapy versus other treatments (open loop or injections) via HbA1c.",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+        },
+        {
+          "fact_id": "f49",
+          "quote": "The evaluation of the secondary criteria is carried out before the implementation of the semi-closed loop, then at 1 month and 6 months after implementation.",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].timeFrame"
+        },
+        {
+          "fact_id": "f50",
+          "quote": "Compare time in hyperglycemia",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].measure"
+        },
+        {
+          "fact_id": "f52",
+          "quote": "The evaluation of the secondary criteria is carried out before the implementation of the semi-closed loop, then at 1 month and 6 months after implementation.",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].timeFrame"
+        }
+      ]
+    },
+    {
+      "heading": "Pourquoi participer ?",
+      "simple": [
+        {
+          "text": "L’étude cherche à mieux comprendre la qualité de vie des jeunes enfants avec ce traitement.",
+          "fact_ids": [
+            "f1",
+            "f24"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’étude cherche à mieux comprendre la qualité de vie des jeunes enfants avec ce traitement.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Semi-closed Loop Automated Insulin Therapy in the Pediatric Population Aged 2-6 Years With Type 1 Diabetes: Impact on Quality of Life and Glycemic Control",
+              "source_path": "protocolSection.identificationModule.briefTitle"
+            },
+            {
+              "fact_id": "f24",
+              "quote": "Our study therefore aims to demonstrate an improvement in quality of life but also in diabetes balance in type 1 diabetic patients on a closed loop insulin pump versus open loop or injections in the pediatric population aged 2-6 years.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "L’amélioration recherchée est un objectif de l’étude.",
+          "fact_ids": [
+            "f24"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’amélioration recherchée est un objectif de l’étude.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "Our study therefore aims to demonstrate an improvement in quality of life but also in diabetes balance in type 1 diabetic patients on a closed loop insulin pump versus open loop or injections in the pediatric population aged 2-6 years.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L’étude vise à mieux comprendre la qualité de vie et l’équilibre du diabète sous pompe en boucle semi-fermée chez les enfants de 2 à 6 ans.",
+          "fact_ids": [
+            "f1",
+            "f24"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’étude vise à mieux comprendre la qualité de vie et l’équilibre du diabète sous pompe en boucle semi-fermée chez les enfants de 2 à 6 ans.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Semi-closed Loop Automated Insulin Therapy in the Pediatric Population Aged 2-6 Years With Type 1 Diabetes: Impact on Quality of Life and Glycemic Control",
+              "source_path": "protocolSection.identificationModule.briefTitle"
+            },
+            {
+              "fact_id": "f24",
+              "quote": "Our study therefore aims to demonstrate an improvement in quality of life but also in diabetes balance in type 1 diabetic patients on a closed loop insulin pump versus open loop or injections in the pediatric population aged 2-6 years.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Peu d’études comparent la qualité de vie des enfants sous boucle semi-fermée à celle des enfants sous boucle ouverte ou injections.",
+          "fact_ids": [
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Peu d’études comparent la qualité de vie des enfants sous boucle semi-fermée à celle des enfants sous boucle ouverte ou injections.",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "There are currently few studies comparing the quality of life of children in semi-closed loop versus other treatments (open loop or injections).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Les études de qualité de vie identifiées concernent surtout les parents et l’amélioration du sommeil des adolescents.",
+          "fact_ids": [
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les études de qualité de vie identifiées concernent surtout les parents et l’amélioration du sommeil des adolescents.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "Regarding quality of life, the studies found mainly concern the contribution for parents and the improvement of adolescents' sleep as in the study by Erin C Cobry et al from 2020 (6).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "L’amélioration du score de qualité de vie PedsQL 4.0 est le principal résultat recherché.",
+          "fact_ids": [
+            "f33"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’amélioration du score de qualité de vie PedsQL 4.0 est le principal résultat recherché.",
+          "original": [
+            {
+              "fact_id": "f33",
+              "quote": "An improvement in the score on the general quality of life questionnaire in pediatrics PedsQL 4.0 which will be evaluated before the implementation of the semi-closed loop, at 1 month and 6 months after the implementation of the semi-closed loop.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f1",
+          "quote": "Semi-closed Loop Automated Insulin Therapy in the Pediatric Population Aged 2-6 Years With Type 1 Diabetes: Impact on Quality of Life and Glycemic Control",
+          "source_path": "protocolSection.identificationModule.briefTitle"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "Our study therefore aims to demonstrate an improvement in quality of life but also in diabetes balance in type 1 diabetic patients on a closed loop insulin pump versus open loop or injections in the pediatric population aged 2-6 years.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "There are currently few studies comparing the quality of life of children in semi-closed loop versus other treatments (open loop or injections).",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "Regarding quality of life, the studies found mainly concern the contribution for parents and the improvement of adolescents' sleep as in the study by Erin C Cobry et al from 2020 (6).",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f33",
+          "quote": "An improvement in the score on the general quality of life questionnaire in pediatrics PedsQL 4.0 which will be evaluated before the implementation of the semi-closed loop, at 1 month and 6 months after the implementation of the semi-closed loop.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        }
+      ]
+    },
+    {
+      "heading": "Que demander à votre médecin ?",
+      "simple": [
+        {
+          "text": "Quels critères liés à l’âge et au diabète de type 1 faut-il vérifier pour mon enfant ?",
+          "fact_ids": [
+            "f53",
+            "f54"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels critères liés à l’âge et au diabète de type 1 faut-il vérifier pour mon enfant ?",
+          "original": [
+            {
+              "fact_id": "f53",
+              "quote": "* -Patients aged 2 to 6 years inclusive",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f54",
+              "quote": "* Presenting type 1 diabetes on insulin therapy",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Comment se déroule la formation à la mesure continue du glucose pour le parent ?",
+          "fact_ids": [
+            "f57"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment se déroule la formation à la mesure continue du glucose pour le parent ?",
+          "original": [
+            {
+              "fact_id": "f57",
+              "quote": "* Family (at least one parent or representative of parental authority) agreeing to follow the training necessary for continuous measurement of glucose in real time.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Quels critères liés à l’âge, au diabète de type 1 et au traitement par insuline faut-il vérifier pour mon enfant ?",
+          "fact_ids": [
+            "f53",
+            "f54"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels critères liés à l’âge, au diabète de type 1 et au traitement par insuline faut-il vérifier pour mon enfant ?",
+          "original": [
+            {
+              "fact_id": "f53",
+              "quote": "* -Patients aged 2 to 6 years inclusive",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f54",
+              "quote": "* Presenting type 1 diabetes on insulin therapy",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Que signifie pour mon enfant la condition de commencer un traitement en boucle semi-fermée ?",
+          "fact_ids": [
+            "f56"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Que signifie pour mon enfant la condition de commencer un traitement en boucle semi-fermée ?",
+          "original": [
+            {
+              "fact_id": "f56",
+              "quote": "* Patient initiating semi-closed loop treatment",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Comment le temps dans la cible et l’HbA1c seront-ils utilisés pour évaluer l’équilibre du diabète ?",
+          "fact_ids": [
+            "f41",
+            "f44"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment le temps dans la cible et l’HbA1c seront-ils utilisés pour évaluer l’équilibre du diabète ?",
+          "original": [
+            {
+              "fact_id": "f41",
+              "quote": "Compare the glycemic balance of patients on automated insulin therapy versus other treatments (open loop or injections) via TIR (time in range or time within the target).",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f44",
+              "quote": "Compare the glycemic balance of patients on automated insulin therapy versus other treatments (open loop or injections) via HbA1c.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+            }
+          ]
+        },
+        {
+          "text": "Comment se déroule la formation du parent à la mesure continue du glucose en temps réel ?",
+          "fact_ids": [
+            "f57"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment se déroule la formation du parent à la mesure continue du glucose en temps réel ?",
+          "original": [
+            {
+              "fact_id": "f57",
+              "quote": "* Family (at least one parent or representative of parental authority) agreeing to follow the training necessary for continuous measurement of glucose in real time.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Comment seront organisées les évaluations avant la boucle semi-fermée, puis à 1 et 6 mois ?",
+          "fact_ids": [
+            "f40",
+            "f43",
+            "f46"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment seront organisées les évaluations avant la boucle semi-fermée, puis à 1 et 6 mois ?",
+          "original": [
+            {
+              "fact_id": "f40",
+              "quote": "the assessment of quality of life via the PedsQL 4.0 questionnaire will be evaluated before the implementation of the semi-closed loop, at 1 month and 6 months after the implementation of the semi-closed loop.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            },
+            {
+              "fact_id": "f43",
+              "quote": "The evaluation of the secondary criteria is carried out before the implementation of the semi-closed loop, then at 1 month and 6 months after implementation.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].timeFrame"
+            },
+            {
+              "fact_id": "f46",
+              "quote": "The evaluation of the secondary criteria is carried out before the implementation of the semi-closed loop, then at 1 month and 6 months after implementation.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        },
+        {
+          "text": "Qui contacter en cas de problème pendant l'étude ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Qui contacter en cas de problème pendant l'étude ?",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f53",
+          "quote": "* -Patients aged 2 to 6 years inclusive",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f54",
+          "quote": "* Presenting type 1 diabetes on insulin therapy",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f57",
+          "quote": "* Family (at least one parent or representative of parental authority) agreeing to follow the training necessary for continuous measurement of glucose in real time.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f56",
+          "quote": "* Patient initiating semi-closed loop treatment",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f41",
+          "quote": "Compare the glycemic balance of patients on automated insulin therapy versus other treatments (open loop or injections) via TIR (time in range or time within the target).",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f44",
+          "quote": "Compare the glycemic balance of patients on automated insulin therapy versus other treatments (open loop or injections) via HbA1c.",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+        },
+        {
+          "fact_id": "f40",
+          "quote": "the assessment of quality of life via the PedsQL 4.0 questionnaire will be evaluated before the implementation of the semi-closed loop, at 1 month and 6 months after the implementation of the semi-closed loop.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f43",
+          "quote": "The evaluation of the secondary criteria is carried out before the implementation of the semi-closed loop, then at 1 month and 6 months after implementation.",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f46",
+          "quote": "The evaluation of the secondary criteria is carried out before the implementation of the semi-closed loop, then at 1 month and 6 months after implementation.",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
+        }
+      ]
+    },
+    {
+      "heading": "Où ?",
+      "simple": [
+        {
+          "text": "L’étude se déroule à la Fondation Lenval, hôpital pédiatrique à Nice, en France.",
+          "fact_ids": [
+            "f66",
+            "f68",
+            "f71"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L’étude se déroule à la Fondation Lenval, hôpital pédiatrique à Nice, en France.",
+          "original": [
+            {
+              "fact_id": "f66",
+              "quote": "Fondation Lenval Hôpitaux pédiatrique Nice CHU Lenval",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            },
+            {
+              "fact_id": "f68",
+              "quote": "Nice",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+            },
+            {
+              "fact_id": "f71",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+            }
+          ]
+        },
+        {
+          "text": "Le centre recrute des participants.",
+          "fact_ids": [
+            "f67"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le centre recrute des participants.",
+          "original": [
+            {
+              "fact_id": "f67",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
+            }
+          ]
+        },
+        {
+          "text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Le centre participant est la Fondation Lenval, hôpital pédiatrique de Nice CHU Lenval.",
+          "fact_ids": [
+            "f66"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le centre participant est la Fondation Lenval, hôpital pédiatrique de Nice CHU Lenval.",
+          "original": [
+            {
+              "fact_id": "f66",
+              "quote": "Fondation Lenval Hôpitaux pédiatrique Nice CHU Lenval",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            }
+          ]
+        },
+        {
+          "text": "Il se situe à Nice, en France.",
+          "fact_ids": [
+            "f68",
+            "f71"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il se situe à Nice, en France.",
+          "original": [
+            {
+              "fact_id": "f68",
+              "quote": "Nice",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+            },
+            {
+              "fact_id": "f71",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+            }
+          ]
+        },
+        {
+          "text": "Le centre recrute des participants.",
+          "fact_ids": [
+            "f67"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le centre recrute des participants.",
+          "original": [
+            {
+              "fact_id": "f67",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
+            }
+          ]
+        },
+        {
+          "text": "Comment organiser les déplacements et les rendez-vous ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
+          "original": []
+        },
+        {
+          "text": "Demandez à l'équipe de recherche les informations qui manquent.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Demandez à l'équipe de recherche les informations qui manquent.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f66",
+          "quote": "Fondation Lenval Hôpitaux pédiatrique Nice CHU Lenval",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+        },
+        {
+          "fact_id": "f68",
+          "quote": "Nice",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+        },
+        {
+          "fact_id": "f71",
+          "quote": "France",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+        },
+        {
+          "fact_id": "f67",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
+        }
+      ]
+    }
+  ],
+  "flagged_sentences": 0,
+  "scope": "Contrôle automatique des citations, références, nombres et conseils génériques. Il ne prouve pas l'exactitude du sens médical ni l'exhaustivité du résumé.",
+  "registry_id": "NCT06875167",
+  "registry_url": "https://clinicaltrials.gov/study/NCT06875167",
+  "official_title": "Semi-closed Loop Automated Insulin Therapy in the Pediatric Population Aged 2-6 Years With Type 1 Diabetes: Impact on Quality of Life and Glycemic Control",
+  "content_hash": "sha256:a0a4ab6be1778e37d2e488be63faf59098a5b57da4bc2c9bdac8e51523a53c3d",
+  "version": "explanation-v2",
+  "label": "Résumé généré par IA — voir l'original",
+  "safety_notice": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude. Discutez de toute décision avec votre médecin.",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "purpose",
+      "statement": "Évaluer l’impact de l’insulinothérapie automatisée en boucle semi-fermée sur la qualité de vie et le contrôle glycémique chez les enfants de 2 à 6 ans ayant un diabète de type 1.",
+      "value": null,
+      "quote": "Semi-closed Loop Automated Insulin Therapy in the Pediatric Population Aged 2-6 Years With Type 1 Diabetes: Impact on Quality of Life and Glycemic Control",
+      "source_path": "protocolSection.identificationModule.briefTitle"
+    },
+    {
+      "id": "f2",
+      "category": "identification",
+      "statement": "Acronyme de l’étude : Diablife.",
+      "value": "Diablife",
+      "quote": "Diablife",
+      "source_path": "protocolSection.identificationModule.acronym"
+    },
+    {
+      "id": "f3",
+      "category": "recruitment_status",
+      "statement": "Statut vérifié en avril 2025.",
+      "value": "2025-04",
+      "quote": "2025-04",
+      "source_path": "protocolSection.statusModule.statusVerifiedDate"
+    },
+    {
+      "id": "f4",
+      "category": "recruitment_status",
+      "statement": "Étude en cours de recrutement.",
+      "value": "RECRUITING",
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.statusModule.overallStatus"
+    },
+    {
+      "id": "f5",
+      "category": "duration",
+      "statement": "Date de début : 17 mars 2025.",
+      "value": "2025-03-17",
+      "quote": "2025-03-17",
+      "source_path": "protocolSection.statusModule.startDateStruct.date"
+    },
+    {
+      "id": "f6",
+      "category": "duration",
+      "statement": "Le début est déclaré effectif.",
+      "value": "ACTUAL",
+      "quote": "ACTUAL",
+      "source_path": "protocolSection.statusModule.startDateStruct.type"
+    },
+    {
+      "id": "f7",
+      "category": "duration",
+      "statement": "Date d’achèvement principal : juin 2026.",
+      "value": "2026-06",
+      "quote": "2026-06",
+      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+    },
+    {
+      "id": "f8",
+      "category": "duration",
+      "statement": "L’achèvement principal est estimé.",
+      "value": "ESTIMATED",
+      "quote": "ESTIMATED",
+      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.type"
+    },
+    {
+      "id": "f9",
+      "category": "duration",
+      "statement": "Date de fin d’étude : décembre 2026.",
+      "value": "2026-12",
+      "quote": "2026-12",
+      "source_path": "protocolSection.statusModule.completionDateStruct.date"
+    },
+    {
+      "id": "f10",
+      "category": "duration",
+      "statement": "La fin d’étude est estimée.",
+      "value": "ESTIMATED",
+      "quote": "ESTIMATED",
+      "source_path": "protocolSection.statusModule.completionDateStruct.type"
+    },
+    {
+      "id": "f11",
+      "category": "registry",
+      "statement": "Première soumission le 4 mars 2025.",
+      "value": "2025-03-04",
+      "quote": "2025-03-04",
+      "source_path": "protocolSection.statusModule.studyFirstSubmitDate"
+    },
+    {
+      "id": "f12",
+      "category": "registry",
+      "statement": "Première soumission satisfaisant au contrôle qualité le 10 mars 2025.",
+      "value": "2025-03-10",
+      "quote": "2025-03-10",
+      "source_path": "protocolSection.statusModule.studyFirstSubmitQcDate"
+    },
+    {
+      "id": "f13",
+      "category": "registry",
+      "statement": "Première publication le 13 mars 2025.",
+      "value": "2025-03-13",
+      "quote": "2025-03-13",
+      "source_path": "protocolSection.statusModule.studyFirstPostDateStruct.date"
+    },
+    {
+      "id": "f14",
+      "category": "registry",
+      "statement": "La première publication est déclarée effective.",
+      "value": "ACTUAL",
+      "quote": "ACTUAL",
+      "source_path": "protocolSection.statusModule.studyFirstPostDateStruct.type"
+    },
+    {
+      "id": "f15",
+      "category": "registry",
+      "statement": "Dernière mise à jour soumise le 16 avril 2025.",
+      "value": "2025-04-16",
+      "quote": "2025-04-16",
+      "source_path": "protocolSection.statusModule.lastUpdateSubmitDate"
+    },
+    {
+      "id": "f16",
+      "category": "registry",
+      "statement": "Dernière mise à jour publiée le 20 avril 2025.",
+      "value": "2025-04-20",
+      "quote": "2025-04-20",
+      "source_path": "protocolSection.statusModule.lastUpdatePostDateStruct.date"
+    },
+    {
+      "id": "f17",
+      "category": "registry",
+      "statement": "La dernière publication de mise à jour est déclarée effective.",
+      "value": "ACTUAL",
+      "quote": "ACTUAL",
+      "source_path": "protocolSection.statusModule.lastUpdatePostDateStruct.type"
+    },
+    {
+      "id": "f18",
+      "category": "background",
+      "statement": "Le résumé rapporte une augmentation annuelle de 4 % de l’incidence du diabète de type 1 en France.",
+      "value": "4% per year",
+      "quote": "The incidence of type 1 diabetes is increasing, with an incidence of +4% per year in France today.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f19",
+      "category": "background",
+      "statement": "Le résumé décrit une supériorité antérieure des systèmes semi-fermés sur la qualité de vie et l’équilibre glycémique chez les adultes et enfants de plus de 6 ans ; il ne s’agit pas de résultats de cette étude.",
+      "value": null,
+      "quote": "In recent years, new systems have emerged, so-called \"semi-closed loop\" systems, also called automated insulin therapy, which have proven their superiority in terms of quality of life and glycemic balance in adults and children over 6 years old.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f21",
+      "category": "background",
+      "statement": "Le résumé présente cette prise en charge comme le premier remboursement en France d’un système en boucle fermée pour les 2 à 6 ans.",
+      "value": null,
+      "quote": "This is the first reimbursement in France of a closed loop system for the 2-6 year old age group.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f22",
+      "category": "limitations",
+      "statement": "Le résumé signale peu d’études comparant la qualité de vie des enfants sous boucle semi-fermée à celle sous boucle ouverte ou injections.",
+      "value": null,
+      "quote": "There are currently few studies comparing the quality of life of children in semi-closed loop versus other treatments (open loop or injections).",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f23",
+      "category": "limitations",
+      "statement": "Les études de qualité de vie identifiées concernent surtout les parents et l’amélioration du sommeil des adolescents.",
+      "value": null,
+      "quote": "Regarding quality of life, the studies found mainly concern the contribution for parents and the improvement of adolescents' sleep as in the study by Erin C Cobry et al from 2020 (6).",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f24",
+      "category": "purpose",
+      "statement": "L’étude vise à démontrer une amélioration de la qualité de vie et de l’équilibre du diabète sous pompe en boucle fermée comparativement à une boucle ouverte ou aux injections chez les 2 à 6 ans ; cette amélioration est un objectif.",
+      "value": null,
+      "quote": "Our study therefore aims to demonstrate an improvement in quality of life but also in diabetes balance in type 1 diabetic patients on a closed loop insulin pump versus open loop or injections in the pediatric population aged 2-6 years.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f25",
+      "category": "condition",
+      "statement": "Pathologie étudiée : diabète de type 1.",
+      "value": "Type 1 Diabetes",
+      "quote": "Type 1 Diabetes",
+      "source_path": "protocolSection.conditionsModule.conditions[0]"
+    },
+    {
+      "id": "f26",
+      "category": "design",
+      "statement": "Étude observationnelle.",
+      "value": "OBSERVATIONAL",
+      "quote": "OBSERVATIONAL",
+      "source_path": "protocolSection.designModule.studyType"
+    },
+    {
+      "id": "f27",
+      "category": "duration",
+      "statement": "Durée cible : 6 mois.",
+      "value": "6 months",
+      "quote": "6 Months",
+      "source_path": "protocolSection.designModule.targetDuration"
+    },
+    {
+      "id": "f28",
+      "category": "design",
+      "statement": "Modèle observationnel de cohorte.",
+      "value": "COHORT",
+      "quote": "COHORT",
+      "source_path": "protocolSection.designModule.designInfo.observationalModel"
+    },
+    {
+      "id": "f29",
+      "category": "design",
+      "statement": "Étude prospective.",
+      "value": "PROSPECTIVE",
+      "quote": "PROSPECTIVE",
+      "source_path": "protocolSection.designModule.designInfo.timePerspective"
+    },
+    {
+      "id": "f30",
+      "category": "enrollment",
+      "statement": "Le type d’effectif est déclaré estimé.",
+      "value": "ESTIMATED",
+      "quote": "ESTIMATED",
+      "source_path": "protocolSection.designModule.enrollmentInfo.type"
+    },
+    {
+      "id": "f31",
+      "category": "intervention_comparator",
+      "statement": "Le groupe décrit compare la qualité de vie d’enfants de 2 à 6 ans inclus atteints de diabète de type 1 sous pompe semi-fermée à celle sous d’autres insulinothérapies.",
+      "value": null,
+      "quote": "Study of the quality of life of T1D children aged 2 to 6 years inclusive treated with a semi-closed loop insulin pump versus other types of insulin therapy.",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+    },
+    {
+      "id": "f32",
+      "category": "design",
+      "statement": "Chaque patient doit être son propre témoin.",
+      "value": null,
+      "quote": "Each patient will be it's one controle.",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+    },
+    {
+      "id": "f33",
+      "category": "primary_outcome",
+      "statement": "Critère principal prévu : amélioration du score de qualité de vie pédiatrique générale PedsQL 4.0.",
+      "value": null,
+      "quote": "An improvement in the score on the general quality of life questionnaire in pediatrics PedsQL 4.0 which will be evaluated before the implementation of the semi-closed loop, at 1 month and 6 months after the implementation of the semi-closed loop.",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+    },
+    {
+      "id": "f34",
+      "category": "outcome_definition",
+      "statement": "Le questionnaire comporte quatre catégories portant sur le dernier mois : capacités physiques, état émotionnel, relations avec autrui et problèmes avec la communauté.",
+      "value": 4,
+      "quote": "The quality of life questionnaire includes 4 categories of questions regarding the last month: 1 category on physical capacity problems, 1 category on emotional state problems, 1 category on problems relating to others, and 1 category on problems with the community.",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+    },
+    {
+      "id": "f35",
+      "category": "outcome_definition",
+      "statement": "Chaque catégorie est cotée de 0 (jamais) à 4 (presque toujours).",
+      "value": null,
+      "quote": "Each category is rated from 0 (never) to 4 (almost always).",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+    },
+    {
+      "id": "f36",
+      "category": "outcome_definition",
+      "statement": "Le questionnaire destiné aux enfants de 5 à 6 ans porte sur les 7 derniers jours.",
+      "value": "7 days",
+      "quote": "The quality of life questionnaire intended for children aged 5 to 6 years concerns the last 7 days.",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+    },
+    {
+      "id": "f37",
+      "category": "outcome_definition",
+      "statement": "L’échelle de réponse par trois visages correspond aux scores 0 (jamais), 2 (parfois) et 4 (presque toujours).",
+      "value": 3,
+      "quote": "The response is rated using a face scale (3 different faces) corresponding to the rating 0 (never), 2 (sometimes) and 4 (almost always).",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+    },
+    {
+      "id": "f38",
+      "category": "outcome_definition",
+      "statement": "La qualité de vie globale est représentée par le score combiné de toutes les questions.",
+      "value": null,
+      "quote": "The overall quality of life of the diabetic child corresponds to the combined score of all the questions.",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+    },
+    {
+      "id": "f39",
+      "category": "outcome_definition",
+      "statement": "Selon le registre, le score va de 0 à 92 et les scores plus faibles indiquent une meilleure qualité de vie.",
+      "value": null,
+      "quote": "The score range is 0 to 92, with lower scores indicating better quality of life.",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+    },
+    {
+      "id": "f40",
+      "category": "visits",
+      "statement": "Évaluation du PedsQL 4.0 prévue avant la mise en place de la boucle semi-fermée, puis à 1 et 6 mois.",
+      "value": null,
+      "quote": "the assessment of quality of life via the PedsQL 4.0 questionnaire will be evaluated before the implementation of the semi-closed loop, at 1 month and 6 months after the implementation of the semi-closed loop.",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+    },
+    {
+      "id": "f41",
+      "category": "secondary_outcome",
+      "statement": "Comparaison prévue de l’équilibre glycémique par le temps dans la cible (TIR) sous insulinothérapie automatisée versus boucle ouverte ou injections.",
+      "value": null,
+      "quote": "Compare the glycemic balance of patients on automated insulin therapy versus other treatments (open loop or injections) via TIR (time in range or time within the target).",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+    },
+    {
+      "id": "f42",
+      "category": "outcome_definition",
+      "statement": "La description du critère TIR prévoit son évolution lors du passage à une boucle semi-fermée comparativement à une boucle ouverte.",
+      "value": null,
+      "quote": "Evolution of TIR (time in range or time in the target) when switching to semi-closed loop versus open loop.",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+    },
+    {
+      "id": "f43",
+      "category": "visits",
+      "statement": "Évaluation du critère TIR prévue avant la boucle semi-fermée, puis à 1 et 6 mois.",
+      "value": null,
+      "quote": "The evaluation of the secondary criteria is carried out before the implementation of the semi-closed loop, then at 1 month and 6 months after implementation.",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].timeFrame"
+    },
+    {
+      "id": "f44",
+      "category": "secondary_outcome",
+      "statement": "Comparaison prévue de l’équilibre glycémique par l’HbA1c sous insulinothérapie automatisée versus boucle ouverte ou injections.",
+      "value": null,
+      "quote": "Compare the glycemic balance of patients on automated insulin therapy versus other treatments (open loop or injections) via HbA1c.",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+    },
+    {
+      "id": "f45",
+      "category": "outcome_definition",
+      "statement": "La description du critère HbA1c prévoit son évolution lors du passage à une boucle semi-fermée comparativement à une boucle ouverte.",
+      "value": null,
+      "quote": "Evolution of HbA1c during the transition to semi-closed loop versus open loop.",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].description"
+    },
+    {
+      "id": "f46",
+      "category": "visits",
+      "statement": "Évaluation de l’HbA1c prévue avant la boucle semi-fermée, puis à 1 et 6 mois.",
+      "value": null,
+      "quote": "The evaluation of the secondary criteria is carried out before the implementation of the semi-closed loop, then at 1 month and 6 months after implementation.",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
+    },
+    {
+      "id": "f47",
+      "category": "secondary_outcome",
+      "statement": "Critère secondaire prévu : comparaison du nombre d’épisodes hypoglycémiques.",
+      "value": null,
+      "quote": "Compare the number of hypoglycemic episodes",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+    },
+    {
+      "id": "f48",
+      "category": "outcome_definition",
+      "statement": "La description du critère d’hypoglycémie porte sur l’évolution du TUR, temps passé en hypoglycémie, lors du passage à une boucle semi-fermée versus boucle ouverte.",
+      "value": null,
+      "quote": "Evolution of TUR (time spent in hypoglycemia) when switching to semi-closed loop versus open loop.",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].description"
+    },
+    {
+      "id": "f49",
+      "category": "visits",
+      "statement": "Évaluation du critère d’hypoglycémie prévue avant la boucle semi-fermée, puis à 1 et 6 mois.",
+      "value": null,
+      "quote": "The evaluation of the secondary criteria is carried out before the implementation of the semi-closed loop, then at 1 month and 6 months after implementation.",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].timeFrame"
+    },
+    {
+      "id": "f50",
+      "category": "secondary_outcome",
+      "statement": "Critère secondaire prévu : comparaison du temps en hyperglycémie.",
+      "value": null,
+      "quote": "Compare time in hyperglycemia",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].measure"
+    },
+    {
+      "id": "f51",
+      "category": "outcome_definition",
+      "statement": "La description prévoit l’évolution du TAR, temps passé en hyperglycémie, lors du passage à une boucle semi-fermée versus boucle ouverte.",
+      "value": null,
+      "quote": "Evolution of TAR (time spent in hyperglycemia) when switching to semi-closed loop versus open loop",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].description"
+    },
+    {
+      "id": "f52",
+      "category": "visits",
+      "statement": "Évaluation du critère d’hyperglycémie prévue avant la boucle semi-fermée, puis à 1 et 6 mois.",
+      "value": null,
+      "quote": "The evaluation of the secondary criteria is carried out before the implementation of the semi-closed loop, then at 1 month and 6 months after implementation.",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].timeFrame"
+    },
+    {
+      "id": "f53",
+      "category": "inclusion",
+      "statement": "Âge requis : de 2 à 6 ans inclus.",
+      "value": null,
+      "quote": "* -Patients aged 2 to 6 years inclusive",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f54",
+      "category": "inclusion",
+      "statement": "Diabète de type 1 sous insulinothérapie requis.",
+      "value": null,
+      "quote": "* Presenting type 1 diabetes on insulin therapy",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f55",
+      "category": "inclusion",
+      "statement": "Affiliation à la sécurité sociale requise.",
+      "value": null,
+      "quote": "* Social security affiliates",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f56",
+      "category": "inclusion",
+      "statement": "Le patient doit commencer un traitement en boucle semi-fermée.",
+      "value": null,
+      "quote": "* Patient initiating semi-closed loop treatment",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f57",
+      "category": "inclusion",
+      "statement": "Au moins un parent ou représentant de l’autorité parentale doit accepter la formation nécessaire à la mesure continue du glucose en temps réel.",
+      "value": null,
+      "quote": "* Family (at least one parent or representative of parental authority) agreeing to follow the training necessary for continuous measurement of glucose in real time.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f58",
+      "category": "inclusion",
+      "statement": "Recueil de la non-opposition de l’un des deux parents ou du représentant de l’autorité parentale requis.",
+      "value": null,
+      "quote": "* collection of non-opposition from one of the two parents or the representative of parental authority agreement",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f59",
+      "category": "exclusion",
+      "statement": "Exclusion en cas d’opposition à la recherche ou à l’utilisation des données ou échantillons et données associées, y compris retrait de la non-opposition.",
+      "value": null,
+      "quote": "Exclusion Criteria:\n\n* Opposition to participation in research involving humans or opposition to the use of data or samples and associated data (withdrawal of non-opposition).",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f60",
+      "category": "population",
+      "statement": "Tous les sexes sont admissibles.",
+      "value": "ALL",
+      "quote": "ALL",
+      "source_path": "protocolSection.eligibilityModule.sex"
+    },
+    {
+      "id": "f61",
+      "category": "inclusion",
+      "statement": "Âge minimum : 2 ans.",
+      "value": "2 years",
+      "quote": "2 Years",
+      "source_path": "protocolSection.eligibilityModule.minimumAge"
+    },
+    {
+      "id": "f62",
+      "category": "inclusion",
+      "statement": "Âge maximum : 6 ans.",
+      "value": "6 years",
+      "quote": "6 Years",
+      "source_path": "protocolSection.eligibilityModule.maximumAge"
+    },
+    {
+      "id": "f63",
+      "category": "population",
+      "statement": "Population pédiatrique.",
+      "value": "CHILD",
+      "quote": "CHILD",
+      "source_path": "protocolSection.eligibilityModule.stdAges[0]"
+    },
+    {
+      "id": "f64",
+      "category": "population",
+      "statement": "Population : enfants de 2 à 6 ans atteints de diabète de type 1, traités par pompe semi-fermée à l’hôpital pédiatrique de Nice.",
+      "value": null,
+      "quote": "Type 1 Diabetic children aged 2 to 6 years treated with a semi-closed loop insulin pump at the Nice pediatric hospital",
+      "source_path": "protocolSection.eligibilityModule.studyPopulation"
+    },
+    {
+      "id": "f65",
+      "category": "design",
+      "statement": "Échantillonnage non probabiliste.",
+      "value": "NON_PROBABILITY_SAMPLE",
+      "quote": "NON_PROBABILITY_SAMPLE",
+      "source_path": "protocolSection.eligibilityModule.samplingMethod"
+    },
+    {
+      "id": "f66",
+      "category": "location",
+      "statement": "Centre : Fondation Lenval Hôpitaux pédiatrique Nice CHU Lenval.",
+      "value": "Fondation Lenval Hôpitaux pédiatrique Nice CHU Lenval",
+      "quote": "Fondation Lenval Hôpitaux pédiatrique Nice CHU Lenval",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+    },
+    {
+      "id": "f67",
+      "category": "recruitment_status",
+      "statement": "Le centre est en cours de recrutement.",
+      "value": "RECRUITING",
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
+    },
+    {
+      "id": "f68",
+      "category": "location",
+      "statement": "Ville du centre : Nice.",
+      "value": "Nice",
+      "quote": "Nice",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+    },
+    {
+      "id": "f69",
+      "category": "location",
+      "statement": "Le champ régional du centre indique France.",
+      "value": "France",
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].state"
+    },
+    {
+      "id": "f70",
+      "category": "location",
+      "statement": "Code postal du centre : 06000.",
+      "value": "06000",
+      "quote": "06000",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].zip"
+    },
+    {
+      "id": "f71",
+      "category": "location",
+      "statement": "Pays du centre : France.",
+      "value": "France",
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+    }
+  ],
+  "rejected_facts": [
+    {
+      "fact": {
+        "id": "f20",
+        "category": "background",
+        "statement": "Le résumé indique une reconnaissance par la HAS de l’indication du système YPSOPUMP semi-fermé chez les enfants de 2 à 6 ans depuis le 24 janvier 2024.",
+        "value": "2024-01-24",
+        "quote": "Since January 24, 2024, the HAS now recognizes the indication of the semi-closed loop for the YPSOPUMP model in children aged 2 to 6 years.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      },
+      "reasons": [
+        "normalized_value_not_in_quote"
+      ]
+    }
+  ]
+}

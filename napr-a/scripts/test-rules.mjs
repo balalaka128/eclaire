@@ -1,0 +1,35 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+import {ageMatch,selectStudies,classifyMessage,distanceKm} from '../src/rules.ts';
+const data=JSON.parse(await fs.readFile('public/data/catalog.json','utf8'));
+const base={person:'me',diagnosis:'',age:'',city:'',preference:'all'};
+const ai=data.filter(s=>s.source==='ai');
+assert.equal(ai.length,29,'Expected initial dataset: update assertion when adding more studies');
+assert.equal(ai.filter(s=>s.openFrance).length,25);
+const blocked=['NCT05651724','NCT06579404','NCT07564414','NCT07784725'];
+assert.deepEqual(ai.filter(s=>s.pendingFrance).map(s=>s.id).sort(),blocked.sort());
+for(const id of blocked)assert(!selectStudies(data,base).some(r=>r.study.id===id));
+for(const age of ['',...['18–39','40–54','55–64','65–74','75 et plus']]){
+ assert(!selectStudies(data,{...base,age}).some(r=>r.study.pediatric),'No pediatric studies for adults, including undisclosed age');
+}
+assert(ageMatch(data.find(s=>s.id==='NCT06630182'),'55–64').allowed,'18–18 registry anomaly is flagged, not excluded');
+assert(!ageMatch(data.find(s=>s.id==='NCT05153070'),'55–64').allowed);
+assert(!ageMatch(data.find(s=>s.id==='NCT05633810'),'18–39').allowed);
+assert(ageMatch(data.find(s=>s.id==='NCT03821636'),'55–64').partial,'Partly overlapping age bands must be flagged');
+const adult=selectStudies(data,{...base,diagnosis:'type2',age:'55–64',city:'Lyon'});
+assert(adult.length>0);
+assert(adult.every(r=>r.study.locations.some(l=>l.status==='RECRUITING')));
+assert(adult.every((r,i)=>i===0||(r.distance??Infinity)>=(adult[i-1].distance??Infinity)));
+assert(!adult.some(r=>r.study.id==='NCT05325710'),'Prevention excludes diagnosed type 2 diabetes');
+assert(!adult.some(r=>r.study.id==='NCT07351045'),'Obesity trial excludes diabetes');
+assert(adult.some(r=>r.study.id==='NCT05663515'),'T2DM inclusion is recognized even if the primary registry condition is pancreatic cancer');
+assert(!selectStudies(data,{...base,diagnosis:'type2'},'pending').some(r=>r.study.id==='NCT07784725'),'A diagnosis mentioned only in exclusion criteria is not a match');
+assert(!adult.some(r=>r.study.id==='NCT04786262'),'Pure type 1 is excluded for type 2');
+assert(!selectStudies(data,{...base,diagnosis:'type1'}).some(r=>r.study.id==='NCT06600555'));
+const fake={...data[0],openFrance:false,locations:[{country:'United States',status:'RECRUITING'}]};
+assert.equal(selectStudies([fake],base).length,0,'Recruitment abroad cannot substitute for France');
+for(const s of ['douleur forte','douleur insupportable','je ne respire plus','je peux plus respirer','malaise','suicide','mourir','je veux en finir','changer mon traitement car je veux mourir','je m’étouffe'])assert.equal(classifyMessage(s),'urgent',s);
+for(const s of ['arrêter mon traitement','changer de dose','médicament','insuline'])assert.equal(classifyMessage(s),'treatment',s);
+assert.equal(classifyMessage('études à Lyon'),'other');
+assert(distanceKm([45.764,4.8357],[48.8566,2.3522])>390);
+console.log(`Règles OK : 29 résumés, 25 recrutements en France, 4 fermées, exclusions âge/pédiatrie, anomalie 18–18, diagnostics, distances, urgences prioritaires. Parcours Lyon : ${adult.length} études.`);

@@ -1,0 +1,21 @@
+{
+  "name": "eclaire-carnet-de-route",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/build-data.mjs && vite --host 127.0.0.1",
+    "build": "node scripts/build-data.mjs && tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "check:rules": "node scripts/check-rules.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^5.2.8",
+    "@fontsource-variable/figtree": "^5.2.8"
+  },
+  "devDependencies": {
+    "vite": "^7.3.5",
+    "typescript": "~5.9.3",
+    "playwright": "^1.56.1"
+  }
+}
