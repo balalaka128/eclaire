@@ -8,7 +8,7 @@ export default async function handler(req,res){
   if(req.method==='GET'&&action==='summary'){
    const voter=url.searchParams.get('voterId')||undefined;
    if(voter&&voter.length>120)return send(400,{error:'invalid_vote'});
-   return send(200,store.summary(session,voter));
+   return send(200,await store.summary(session,voter));
   }
   if(req.method!=='POST')return send(405,{error:'method'});
   const host=req.headers.host;
@@ -24,11 +24,11 @@ export default async function handler(req,res){
   if(!data||typeof data!=='object')return send(400,{error:'invalid_body'});
   if(action==='send'){
    if(![data.question,data.choice,data.voterId].every(v=>typeof v==='string'&&v.length>0&&v.length<=120))return send(400,{error:'invalid_vote'});
-   return send(200,store.vote(session,data.question,data.choice,data.voterId));
+   return send(200,await store.vote(session,data.question,data.choice,data.voterId));
   }
-  if(action==='advance')return send(200,store.advance(session,data.question,data.choice));
-  if(action==='question')return send(200,store.question(session,data.question));
-  if(action==='reset')return send(200,store.reset(session));
+  if(action==='advance')return send(200,await store.advance(session,data.question,data.choice));
+  if(action==='question')return send(200,await store.question(session,data.question));
+  if(action==='reset')return send(200,await store.reset(session));
   return send(400,{error:'invalid_action'});
  }catch(e){const message=e.message;send(/duplicate|stale/.test(message)?409:400,{error:message==='invalid_question'?message:/duplicate|stale|invalid_choice/.test(message)?message:'invalid_request'});}
 }

@@ -1,0 +1,78 @@
+// Run with REDIS_SERVER_BIN / REDIS_CLI_BIN if Redis is not on PATH.
+// Uses a private temporary Redis, with persistence and TCP disabled.
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {spawn,execFile} from 'node:child_process';
+import {promisify} from 'node:util';
+import {mkdtemp,rm} from 'node:fs/promises';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import * as stores from '../server/vote-store.js';
+
+test('real Redis Lua: seven independent instances, atomic votes/transitions, reset and 12h TTL',async t=>{
+ assert.equal(typeof stores.RedisVoteStore,'function');
+ const directory=await mkdtemp(join(tmpdir(),'eclaire-redis-'));
+ const socket=join(directory,'redis.sock');
+ const server=spawn(process.env.REDIS_SERVER_BIN||'redis-server',['--port','0','--unixsocket',socket,'--save','','--appendonly','no'],{stdio:['ignore','pipe','pipe']});
+ const closed=new Promise(resolve=>server.once('close',resolve));
+ t.after(async()=>{server.kill();await closed;await rm(directory,{recursive:true,force:true});});
+ await new Promise((resolve,reject)=>{
+  const timer=setTimeout(()=>reject(Error('Redis startup timeout')),5000);
+  const finish=fn=>value=>{clearTimeout(timer);fn(value);};
+  server.once('error',finish(reject));
+  server.once('exit',finish(()=>reject(Error('Redis exited before startup'))));
+  server.stdout.on('data',chunk=>{if(String(chunk).includes('ready to accept connections'))finish(resolve)();});
+ });
+ const exec=promisify(execFile);
+ const command=async args=>{
+  const {stdout}=await exec(process.env.REDIS_CLI_BIN||'redis-cli',['-s',socket,'--json',...args.map(String)]);
+  if(stdout.startsWith('error:'))throw Error(JSON.parse(stdout.slice(6)).replace(/^ERR /,''));
+  const result=JSON.parse(stdout);
+  if(result?.error)throw Error(result.error.replace(/^ERR /,''));
+  return result;
+ };
+ const redisFetch=async(_url,options)=>{
+  let payload;
+  try{payload={result:await command(JSON.parse(options.body))};}
+  catch(error){payload={error:error.message};}
+  return {ok:!payload.error,status:payload.error?400:200,json:async()=>payload};
+ };
+ const clients=Array.from({length:7},()=>new stores.RedisVoteStore('http://redis.test','test',redisFetch));
+ const race=fn=>Promise.all(Array.from({length:40},(_,i)=>fn(clients[i%7],i)));
+ const initial=await race(client=>client.summary('race'));
+ assert.equal(new Set(initial.map(JSON.stringify)).size,1,'concurrent first reads initialize exactly once');
+ const q=initial[0].question;
+ const votes=await race((client,i)=>client.vote('race',q,'claire',`phone-${i}`));
+ assert.deepEqual(votes.map(s=>s.total).sort((a,b)=>a-b),Array.from({length:40},(_,i)=>i+1));
+ const summaries=await race(client=>client.summary('race'));
+ assert.equal(new Set(summaries.map(JSON.stringify)).size,1);
+ assert.equal(summaries[0].total,40);
+ assert.deepEqual(summaries[0].counts,{claire:40});
+ const duplicates=await Promise.allSettled(Array.from({length:40},(_,i)=>clients[i%7].vote('race',q,'daughter','same-phone')));
+ assert.equal(duplicates.filter(r=>r.status==='fulfilled').length,1);
+ for(const result of duplicates.filter(r=>r.status==='rejected'))assert.equal(result.reason.message,'duplicate_vote');
+ assert.equal((await clients[1].summary('race','same-phone')).voted,true);
+ assert.equal((await clients[2].summary('race','absent')).voted,false);
+ const advanced=await Promise.allSettled(Array.from({length:40},(_,i)=>clients[i%7].advance('race',q,'claire')));
+ assert.equal(advanced.filter(r=>r.status==='fulfilled').length,1);
+ for(const result of advanced.filter(r=>r.status==='rejected'))assert.equal(result.reason.message,'stale_question');
+ await assert.rejects(clients[0].vote('race',q,'claire','late'),/stale_question/);
+ let state=await clients[0].summary('race','same-phone');
+ assert.deepEqual(state.room,{stage:'diagnosis',hero:'claire',answers:{}});
+ assert.equal(state.total,0);assert.equal(state.voted,false);
+ await assert.rejects(clients[0].advance('race',state.question,'bad'),/invalid_choice/);
+ for(const choice of ['type2','55','lyon'])state=await clients[0].advance('race',state.question,choice);
+ assert.deepEqual(state.room,{stage:'done',hero:'claire',answers:{diagnosis:'type2',age:'55',city:'lyon'}});
+ await clients[0].question('race',q);
+ assert.equal((await clients[1].summary('race')).total,41,'revisiting a round preserves its votes');
+ state=await clients[2].reset('race');
+ assert.deepEqual(state.room,{stage:'hero',hero:null,answers:{}});
+ await clients[0].question('race',q);
+ assert.equal((await clients[1].summary('race')).total,0,'reset invalidates old rounds even if their ID is reused');
+ assert.equal((await clients[0].summary('other')).total,0);
+ await assert.rejects(clients[0].question('race','bad:1'),/invalid_question/);
+ for(const key of await command(['KEYS','*'])){
+  const ttl=await command(['TTL',key]);assert.ok(ttl>43180&&ttl<=43200,`${key}: TTL ${ttl}`);
+ }
+ console.log('Redis: 7 instances; 40 concurrent votes counted; 40 summaries = 1 state; 1/40 duplicate votes accepted; 1/40 transitions committed.');
+});

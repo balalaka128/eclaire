@@ -1,4 +1,20 @@
 import {test} from 'node:test';import assert from 'node:assert/strict';import {createServer} from 'node:http';import handler from '../api/votes.js';
+import {store} from '../server/vote-store.js';
+test('HTTP awaits asynchronous storage and preserves conflict/error responses',async()=>{
+ const original=store.summary;
+ let status,data;
+ const response={writeHead(value){status=value;},end(body){data=JSON.parse(body);}};
+ const request={url:'/api/votes?session=async',method:'GET',headers:{}};
+ try{
+  const expected={question:'hero:async',counts:{},total:0,room:{stage:'hero',hero:null,answers:{}}};
+  store.summary=async()=>expected;
+  await handler(request,response);assert.equal(status,200);assert.deepEqual(data,expected);
+  store.summary=async()=>{throw Error('stale_question');};
+  await handler(request,response);assert.equal(status,409);assert.deepEqual(data,{error:'stale_question'});
+  store.summary=async()=>{throw Error('redis_unavailable');};
+  await handler(request,response);assert.equal(status,400);assert.deepEqual(data,{error:'invalid_request'});
+ }finally{store.summary=original;}
+});
 test('plain Node function: shared session, stale vote, dedup, hall-only reset and parsed Vercel body',async()=>{
  const server=createServer(handler);await new Promise(r=>server.listen(4341,'127.0.0.1',r));const origin=`http://127.0.0.1:${server.address().port}`;
  const request=async(action,body,host=false)=>{const r=await fetch(`${origin}/api/votes?session=test&action=${action}`,{method:body?'POST':'GET',headers:body?{'Content-Type':'application/json',...(host?{'X-Eclaire-Host':'salle',Referer:origin+'/salle?session=test',Origin:origin}:{})}:undefined,body:body?JSON.stringify(body):undefined});return {status:r.status,data:await r.json()};};
