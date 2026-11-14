@@ -629,9 +629,11 @@
 | close.{n} études pour votre âge | {n} études pour son âge | Сайт: режим для близкого | copy сайта |
 | close.Questions pour votre médecin | Questions pour son médecin | Сайт: режим для близкого | copy сайта |
 | close.Vous pouvez imprimer ces questions et en parler avec votre médecin. | Vous pouvez imprimer ces questions et en parler avec son médecin. | Сайт: режим для близкого | copy сайта |
-| search.searchTitle | Cherchez avec vos mots | Сайт | copy сайта |
+| search.searchBadge | Recherche IA | Сайт | copy сайта |
+| search.searchDisclaimer | * L'IA peut se tromper. Ni avis médical ni garantie : seul le centre de l'étude confirme votre éligibilité. | Сайт | copy сайта |
+| search.searchTitle | Cherchez une étude clinique | Сайт | copy сайта |
 | search.searchPlaceholder | Ex. : diabète de type 2, à Lyon | Сайт | copy сайта |
-| search.searchNote | Vos mots restent sur cet appareil. On cherche parmi {n} études sur le diabète de type 2 et l'endométriose. | Сайт | copy сайта |
+| search.searchNote | Décrivez votre situation avec vos mots. L'IA cherche dans des registres publics internationaux. | Сайт | copy сайта |
 | search.searchButton | Chercher | Сайт | copy сайта |
 | search.searchButtonAria | Lancer la recherche | Сайт | copy сайта |
 | search.searchExamples.0 | Diabète de type 2, j'habite à Lyon | Сайт | copy сайта |

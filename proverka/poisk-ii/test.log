@@ -1,0 +1,42 @@
+
+> eclaire-carnet-de-route@1.0.0 test
+> node --test tests/*.test.mjs
+
+✔ type 2 inclusion criteria keep a diabetes cohort when the topic is another disease (2.715504ms)
+✔ all French world studies have cards and every displayed AI phrase is validated (253.919139ms)
+✔ world and cards return the same identities, including nearest fallback and preferences (132.889462ms)
+✔ a city with no study inside 100 km returns nearest studies and reports fallback (0.781086ms)
+✔ 37 endometriosis retellings join the cards, never the diabetes world or Nadia (42.143095ms)
+✔ tested phrases are validated, distinct from summary and preserve all originals (188.285276ms)
+✔ search: Diabète de type 2, j'habite à Lyon (8.727197ms)
+✔ search: Endométriose, près de Bordeaux (2.068339ms)
+✔ search: Un nouveau médicament pour le diabète (2.447142ms)
+✔ search: j'ai du diabète, je vis à Lyon (2.986587ms)
+✔ accent, patient vocabulary, cities, empty and unsupported searches (31.630201ms)
+✔ tested text describes the study activity rather than generic disease background (0.641126ms)
+✔ search excludes missing titles, NCT-only titles and missing summaries (2.395182ms)
+✔ breathing distress takes priority over treatment language (2.375701ms)
+✔ HTTP awaits asynchronous storage and preserves conflict/error responses (3.902075ms)
+✔ plain Node function: shared session, stale vote, dedup, hall-only reset and parsed Vercel body (118.626736ms)
+✔ HTTP restores the room and current-phone vote, with atomic concurrent host transitions (39.32959ms)
+✔ animateur can advance and reset; vote and foreign origins cannot control the room (13.005196ms)
+✔ preview packaging omits the production target and returns the deployment URL (495.138525ms)
+✔ hall and phone share Michel filters and the 886 → 886 → 32 → 23 → 6 committed path (56.830865ms)
+✔ a phone can recover its exact choice without saving answers in browser storage (0.687006ms)
+✔ Redis is selected only with a complete credential pair; KV takes precedence (1.378132ms)
+✔ REST uses one EVAL per operation, decodes empty maps and hides upstream failures (6.71986ms)
+✔ distinct phones share totals and duplicate votes cannot inflate them (3.594352ms)
+✔ late votes, invalid choices and sessions are isolated (2.26778ms)
+✔ room state restores every step and final while each transition commits only once (0.991409ms)
+✔ an unknown diagnosis ends at the question sheet and does not invent later answers (0.473284ms)
+✔ voted status belongs to the current phone and question, not a browser memory flag (0.831968ms)
+✔ intro explains Michel without accepting votes or a hero selection (1.230891ms)
+✔ room result identifies a voted round for every phone, but not an empty round (0.463845ms)
+ℹ tests 30
+ℹ suites 0
+ℹ pass 30
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 655.33603

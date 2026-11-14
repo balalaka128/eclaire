@@ -6,15 +6,17 @@ export { searchStudies, searchableStudy, searchPlace } from './search-index.mjs'
 const copy = approvedCopy.search;
 const esc = (value: unknown) => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]!));
 
-export function searchHome(count: number, query = '') {
+export function searchHome(_count: number, query = '') {
   return `<div class="cover ochre search-cover"><span class="eyebrow">${esc(approvedCopy.copy.homeEyebrow)}</span><h1>${esc(copy.searchTitle)}</h1>
+    <span class="search-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5Z"/></svg>${esc(copy.searchBadge)}<sup aria-hidden="true">*</sup></span>
     <form id="global-search" class="global-search" role="search">
       <label class="sr-only" for="search-query">${esc(copy.searchTitle)}</label>
-      <input id="search-query" name="q" type="search" value="${esc(query)}" placeholder="${esc(copy.searchPlaceholder)}" aria-describedby="search-note" maxlength="500" autocomplete="off" required>
+      <input id="search-query" name="q" type="search" value="${esc(query)}" placeholder="${esc(copy.searchPlaceholder)}" aria-describedby="search-note search-disclaimer" maxlength="500" autocomplete="off" required>
       <button type="submit" class="primary" aria-label="${esc(copy.searchButtonAria)}">${esc(copy.searchButton)}</button>
     </form>
     <div class="search-examples">${copy.searchExamples.map(q => `<button type="button" data-action="search-example" data-value="${esc(q)}">${esc(q)}</button>`).join('')}</div>
-    <p id="search-note" class="search-note">${esc(copy.searchNote.replace('{n}', String(count)))}</p></div>`;
+    <div class="search-notes"><p id="search-note" class="search-note">${esc(copy.searchNote)}</p>
+    <p id="search-disclaimer" class="search-disclaimer">${esc(copy.searchDisclaimer)}</p></div></div>`;
 }
 
 function cardPhrase(phrase: Phrase | null | undefined, id: string, kind: string) {

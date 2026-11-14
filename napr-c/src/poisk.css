@@ -47,3 +47,29 @@
   .search-examples button { font-size: 14px; }
   .study-card.search-study-card { padding: 22px; }
 }
+
+/* Home search: a quiet AI marker and keyboard/pointer focus feedback. */
+.search-cover .search-badge {
+  align-self: flex-start; display: inline-flex; align-items: center; gap: 6px;
+  padding: 5px 10px; border: 1px solid #99712e66; border-radius: 999px;
+  background: #fff6df; color: #654715; font-size: 12px; line-height: 1.4;
+  font-weight: 600; white-space: nowrap;
+}
+.search-cover .search-badge svg { width: 16px; height: 16px; flex: none; }
+.search-cover .global-search input { transition: border-color 180ms ease, box-shadow 180ms ease; }
+.search-cover .global-search:focus-within input,
+.search-cover .global-search input:focus-visible {
+  border-color: #99712e;
+  box-shadow: 0 0 0 3px #99712e26, 0 0 18px #d8aa4933;
+}
+@media (prefers-reduced-motion: reduce) {
+  .search-cover .global-search input { transition: none; }
+}
+
+.search-cover .search-badge sup { margin-left: -4px; font-size: 9px; line-height: 1; align-self: flex-start; }
+.home-intro .search-cover .search-disclaimer {
+  margin: 6px 0 0; max-width: none; font-size: 12px; line-height: 1.5; color: #59451f;
+}
+.search-cover .global-search input:focus-visible {
+  outline: 2px solid #805c20; outline-offset: 3px;
+}

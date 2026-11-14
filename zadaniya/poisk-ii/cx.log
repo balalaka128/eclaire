@@ -1,0 +1,13 @@
+SESSION: 01a1db19-08a8-79e1-bac7-b0edcf54b82d
+TURN:    turn-01
+EXIT:    0
+----- отчёт Codex -----
+**Статус:** частично.
+
+**Сделано:** тексты, метка Recherche IA и свечение поля опубликованы на проде. Логика поиска сохранена. Снимки — `proverka/poisk-ii/`. Зал сброшен, пустое состояние подтверждено.
+
+**Проверка:** build, 30 тестов, check:rules, check:copy прошли. WebKit подтвердил главную и три экрана зала.
+
+**Блокеры:** коммит запрещён песочницей. `skleyka-browser.mjs` падает на старом ожидании кнопки в `/salle`, перенесённой в `/animateur`.
+
+**Отчёт:** [OTCHET-poisk-ii.md](/home/claude/work/eclaire/nasha-poisk/napr-c/OTCHET-poisk-ii.md).
