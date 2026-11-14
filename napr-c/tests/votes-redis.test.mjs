@@ -18,10 +18,10 @@ test('REST uses one EVAL per operation, decodes empty maps and hides upstream fa
  const calls=[];
  const fetch=async(url,options)=>{
   calls.push({url,options,command:JSON.parse(options.body)});
-  return {ok:true,json:async()=>({result:['hero:1',[],0,'hero','','{}',0]})};
+  return {ok:true,json:async()=>({result:['intro:1',[],0,'intro','michel','{}',0,'','']})};
  };
  const store=stores.createVoteStore({KV_REST_API_URL:'https://kv.invalid/',KV_REST_API_TOKEN:'test',UPSTASH_REDIS_REST_URL:'https://other.invalid',UPSTASH_REDIS_REST_TOKEN:'other'},fetch);
- assert.deepEqual(await store.summary('test','phone'),{question:'hero:1',counts:{},total:0,room:{stage:'hero',hero:null,answers:{}},voted:false});
+ assert.deepEqual(await store.summary('test','phone'),{question:'intro:1',counts:{},total:0,room:{stage:'intro',hero:'michel',answers:{}},voted:false});
  assert.equal(calls.length,1);
  assert.equal(calls[0].url,'https://kv.invalid');
  assert.equal(calls[0].options.headers.Authorization,'Bearer test');
@@ -34,7 +34,7 @@ test('REST uses one EVAL per operation, decodes empty maps and hides upstream fa
  for(const error of ['duplicate_vote','stale_question','invalid_choice']){
   for(const ok of [true,false]){
    const rejected=new stores.RedisVoteStore('https://kv.invalid','test',async()=>({ok,status:ok?200:400,json:async()=>({error:`ERR ${error}`})}));
-   await assert.rejects(rejected.vote('test','hero:1','claire','phone'),{message:error});
+   await assert.rejects(rejected.vote('test','intro:1','michel','phone'),{message:error});
   }
  }
 });

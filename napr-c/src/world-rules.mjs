@@ -80,3 +80,19 @@ export function selectStudies(studies, filters = {}) {
     near: filters.near,
   }).studies;
 }
+
+/** The host's committed answers drive both the hall and the voting phone. */
+export function roomFilters(room) {
+  /** @type {import('./game-types').Filters} */
+  const filters = {};
+  const answers = room.answers;
+  // The room has three reveals: France after diagnosis, diagnosis + age after
+  // age, then nearby studies after city. Opening a question reveals nothing.
+  if (answers.diagnosis) filters.france = true;
+  if (answers.age && answers.diagnosis === 'type2') filters.type2 = true;
+  if (answers.age && answers.age !== 'unknown') {
+    filters.age = answers.age === '55' ? [55, 64] : answers.age === '18' ? [18, 39] : [75, 140];
+  }
+  if (answers.city === 'lyon') { filters.near = true; filters.adult = true; }
+  return filters;
+}

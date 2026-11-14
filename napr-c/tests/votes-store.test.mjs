@@ -1,32 +1,57 @@
 import {test} from 'node:test';import assert from 'node:assert/strict';import {VoteStore} from '../server/vote-store.js';
-test('distinct phones share totals and duplicate votes cannot inflate them',()=>{const v=new VoteStore();const q=v.summary('demo').question;v.vote('demo',q,'claire','a');v.vote('demo',q,'daughter','b');v.vote('demo',q,'claire','c');assert.deepEqual(v.summary('demo').counts,{claire:2,daughter:1});assert.throws(()=>v.vote('demo',q,'doctor','a'),/duplicate/);assert.equal(v.summary('demo').total,3);});
-test('late votes, invalid choices and sessions are isolated',()=>{const v=new VoteStore();const q=v.summary('a').question;v.question('a','age:1');assert.throws(()=>v.vote('a',q,'claire','x'),/stale/);assert.throws(()=>v.vote('a','age:1','bad','x'),/invalid/);assert.equal(v.summary('b').total,0);v.vote('a','age:1','55','x');v.reset('a');assert.equal(v.summary('a').total,0);assert.notEqual(v.summary('a').question,q);});
+test('distinct phones share totals and duplicate votes cannot inflate them',()=>{const v=new VoteStore();const q=v.advance('demo',v.summary('demo').question,'michel').question;v.vote('demo',q,'type2','a');v.vote('demo',q,'unknown','b');v.vote('demo',q,'type2','c');assert.deepEqual(v.summary('demo').counts,{type2:2,unknown:1});assert.throws(()=>v.vote('demo',q,'unknown','a'),/duplicate/);assert.equal(v.summary('demo').total,3);});
+test('late votes, invalid choices and sessions are isolated',()=>{const v=new VoteStore();const q=v.summary('a').question;v.question('a','age:1');assert.throws(()=>v.vote('a',q,'michel','x'),/stale/);assert.throws(()=>v.vote('a','age:1','bad','x'),/invalid/);assert.equal(v.summary('b').total,0);v.vote('a','age:1','55','x');v.reset('a');assert.equal(v.summary('a').total,0);assert.notEqual(v.summary('a').question,q);});
 test('room state restores every step and final while each transition commits only once',()=>{
  const v=new VoteStore();let state=v.summary('restore');
- assert.deepEqual(state.room,{stage:'hero',hero:null,answers:{}});
- for(const [choice,stage] of [['daughter','diagnosis'],['type2','age'],['55','city'],['lyon','done']]){
+ assert.deepEqual(state.room,{stage:'intro',hero:'michel',answers:{}});
+ for(const [choice,stage] of [['michel','diagnosis'],['type2','age'],['55','city'],['lyon','done']]){
   const before=state.question;
   state=v.advance('restore',before,choice);
   assert.equal(state.room.stage,stage);
   assert.throws(()=>v.advance('restore',before,choice),/stale_question/);
   assert.deepEqual(v.summary('restore').room,state.room);
  }
- assert.deepEqual(state.room,{stage:'done',hero:'daughter',answers:{diagnosis:'type2',age:'55',city:'lyon'}});
+ assert.deepEqual(state.room,{stage:'done',hero:'michel',answers:{diagnosis:'type2',age:'55',city:'lyon'}});
  assert.throws(()=>v.advance('restore',state.question,'lyon'),/invalid_choice/);
- assert.deepEqual(v.reset('restore').room,{stage:'hero',hero:null,answers:{}});
+ assert.deepEqual(v.reset('restore').room,{stage:'intro',hero:'michel',answers:{}});
 });
 test('an unknown diagnosis ends at the question sheet and does not invent later answers',()=>{
  const v=new VoteStore();let state=v.summary('unknown');
- state=v.advance('unknown',state.question,'doctor');
+ state=v.advance('unknown',state.question,'michel');
  state=v.advance('unknown',state.question,'unknown');
- assert.deepEqual(state.room,{stage:'done',hero:'doctor',answers:{diagnosis:'unknown'}});
+ assert.deepEqual(state.room,{stage:'done',hero:'michel',answers:{diagnosis:'unknown'}});
 });
 test('voted status belongs to the current phone and question, not a browser memory flag',()=>{
- const v=new VoteStore();const state=v.summary('phone');
+ const v=new VoteStore();const state=v.advance('phone',v.summary('phone').question,'michel');
  assert.equal(v.summary('phone','a').voted,false);
- v.vote('phone',state.question,'claire','a');
+ v.vote('phone',state.question,'type2','a');
  assert.equal(v.summary('phone','a').voted,true);
  assert.equal(v.summary('phone','b').voted,false);
- v.advance('phone',state.question,'claire');
+ v.advance('phone',state.question,'type2');
  assert.equal(v.summary('phone','a').voted,false);
+});
+test('intro explains Michel without accepting votes or a hero selection',()=>{
+ const v=new VoteStore(),s=v.summary('intro');
+ assert.deepEqual(s.room,{stage:'intro',hero:'michel',answers:{}});
+ assert.throws(()=>v.vote('intro',s.question,'michel','phone'),/invalid_choice/);
+ assert.throws(()=>v.advance('intro',s.question,'daughter'),/invalid_choice/);
+ assert.equal(v.advance('intro',s.question,'michel').room.stage,'diagnosis');
+});
+
+test('room result identifies a voted round for every phone, but not an empty round',()=>{
+ const store=new VoteStore();
+ let s=store.reset('result');
+ s=store.advance('result',s.question,'michel');
+ store.vote('result',s.question,'type2','one');
+ store.vote('result',s.question,'type2','two');
+ store.vote('result',s.question,'unknown','three');
+ s=store.advance('result',s.question,'type2');
+ for(const id of ['one','two','three','absent']){
+  const result=store.summary('result',id);
+  assert.equal(result.answeredStage,'diagnosis');
+  assert.equal(result.room.answers[result.answeredStage],'type2');
+ }
+ s=store.advance('result',s.question,'55');
+ assert.equal(s.answeredStage,undefined);
+ assert.equal(store.reset('result').answeredStage,undefined);
 });

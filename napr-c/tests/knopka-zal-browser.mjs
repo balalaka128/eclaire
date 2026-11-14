@@ -50,7 +50,7 @@ try {
     await page.screenshot({ path: new URL('prepare-' + width + '.png', out).pathname });
     const box = await button.boundingBox();
     assert.ok(box.y >= 0 && box.y + box.height <= 844);
-    const target = 'https://eclaire-carnet-de-route.vercel.app/salle?restart=1';
+    const target = new URL('/salle?restart=1', origin).href;
     // Observe the actual navigation without contacting the production room.
     await page.route(target, route => route.fulfill({ status: 200, contentType: 'text/html', body: '<html></html>' }));
     await Promise.all([page.waitForURL(target), button.click()]);

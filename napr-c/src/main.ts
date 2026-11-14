@@ -91,10 +91,10 @@ const statusLabel = (s: Study) => ended(s) ? (s.status === 'COMPLETED' ? viewCop
 const observation = (s: Study) => s.type === 'OBSERVATIONAL';
 const typeText = (s: Study, full = false) => observation(s) ? (full ? viewCopy.observationFull : c.phrase_observation) : s.purpose === 'DIAGNOSTIC' || s.purpose === 'BASIC_SCIENCE' ? (full ? c.methodFull : c.methodShort) : (full ? viewCopy.interventionFull : c.phrase_traitement);
 const date = (value: string) => value ? new Intl.DateTimeFormat('fr-FR',{ day:'numeric',month:'long',year:'numeric' }).format(new Date(value+'T12:00:00')) : viewCopy.dateUnknown;
-const placeText = (s: Study) => {
-  const place = s.human ? nearest(s, state.answers.city) : searchPlace(s, state.answers.city);
+const placeText = (s: Study, compact = false) => {
+  const place = compact || s.human ? nearest(s, state.answers.city) : searchPlace(s, state.answers.city);
   if (!place) return statusLabel(s);
-  return `${place.facility ? place.facility+' · ' : ''}${place.city}${Number.isFinite(place.km) ? ` · ${format(viewCopy.distanceKm,{n:Math.round(place.km)})}` : ''}`;
+  return `${!compact && place.facility ? place.facility+' · ' : ''}${place.city}${Number.isFinite(place.km) ? ` · ${format(viewCopy.distanceKm,{n:Math.round(place.km)})}` : ''}`;
 };
 function terms(text: string) {
   const keys = [...Object.keys(glossary),...Object.keys(glossaryAliases)].sort((a,b) => b.length-a.length);
@@ -145,7 +145,7 @@ function route() {
   return `<nav class="route" aria-label="${esc(viewCopy.routeAria)}">${labels.map((label,i) => action('route',`<span class="route-dot">${i < stage() && (i===0?!!state.answers.diagnosis:i===1?!!state.current:!!state.selected.size) ? icon('check') : '<span></span>'}</span><span>${label}</span>`,String(i),`${i === stage() ? 'active' : i < stage() && (i===0?!!state.answers.diagnosis:i===1?!!state.current:!!state.selected.size) ? 'done' : ''}`,`${i === stage() ? 'aria-current="step"' : ''} ${(i===1&&!state.answers.diagnosis&&!state.searchQuery || i===2&&!state.current) ? 'disabled' : ''}`)).join('')}</nav>`;
 }
 function shell(content: string) {
-  return `<a class="skip-link" href="#main">${esc(viewCopy.skipContent)}</a><header class="header"><button class="brand" data-action="home" aria-label="${esc(viewCopy.homeAria)}">${mark}<span>${esc(viewCopy.brand)}<span class="brand-period">.</span></span></button><span class="header-note">${esc(c.brandNote)}</span>${action('about', icon('book'), '', 'header-about', `aria-label="${esc(viewCopy.aboutAria)}"`)}</header>${route()}<main id="main" tabindex="-1" class="screen ${state.screen}">${content}</main><footer><span>${mark} ${esc(viewCopy.footerStep)}</span><button data-action="about">${esc(ui.aboutPrivacy)}</button>${['results','study','prepare'].includes(state.screen)?'':`<small>${esc(viewCopy.medicalNotice)}</small>`}</footer>`;
+  return `<a class="skip-link" href="#main">${esc(viewCopy.skipContent)}</a><header class="header"><button class="brand" data-action="home" aria-label="${esc(viewCopy.homeAria)}">${mark}<span>${esc(viewCopy.brand)}<span class="brand-period">.</span></span></button><span class="header-note">${esc(c.brandNote)}</span><a class="header-salle" href="/salle?restart=1" aria-label="${esc(c.salleStart)}"><span>${esc(c.salleStart)}</span>${icon('arrow')}</a>${action('about', icon('book'), '', 'header-about', `aria-label="${esc(viewCopy.aboutAria)}"`)}</header>${route()}<main id="main" tabindex="-1" class="screen ${state.screen}">${content}</main><footer><span>${mark} ${esc(viewCopy.footerStep)}</span><button data-action="about">${esc(ui.aboutPrivacy)}</button>${['results','study','prepare'].includes(state.screen)?'':`<small>${esc(viewCopy.medicalNotice)}</small>`}</footer>`;
 }
 function home() {
   const previews = [studies.find(s=>s.id==='NCT05651919'), studies.find(s=>s.id==='NCT06600555')].filter(Boolean) as Study[];
@@ -217,9 +217,9 @@ function unknown() {
   return `<section class="unknown-card sage"><span class="eyebrow">${esc(c.unknownEyebrow)}</span>${icon('chat','large-icon')}<h1>${esc(close()?c.unknownTitleClose:c.unknownTitleMe)}</h1><p>${esc(close()?c.unknownIntroClose:c.unknownIntroMe)}</p></section><div class="unknown-questions">${unknownQuestions().map((q,i)=>`<p><span>0${i+1}</span>${q}</p>`).join('')}</div>${state.questions.length?`<div class="added-questions">${state.questions.map(q=>`<p>${esc(q)}</p>`).join('')}</div>`:''}${action('print-unknown',icon('print')+' '+esc(viewCopy.printQuestions),'','primary')}${action('questions',esc(c.viewQuestions),'unknown','link-button')}${action('restart',esc(viewCopy.restart)+' '+icon('back'),'','link-button')}`;
 }
 function unknownQuestions() {return close()?[c.unknownCloseQ1,c.unknownCloseQ2,c.unknownCloseQ3]:[c.unknownQ1,c.unknownQ2,c.unknownQ3];}
-function studyCard(s: Study, i = 0, archive = false) {
-  if (!s.human) return `<article data-study="${s.id}" class="study-card search-study-card ${observation(s)?'sage':'lavender'}"><div class="study-meta"><span class="type-label">${icon(observation(s)?'leaf':'study')}${esc(observation(s)?c.etiquette_observation:c.etiquette_traitement)}</span>${s.placebo?`<span class="study-type">${esc(c.mention_placebo.replace(/^\s*·\s*/,''))}</span>`:''}</div><h3>${esc(patientText(s.title.text))}</h3>${cardDetails(s,i)}<div class="study-bottom"><span>${icon('pin')}${esc(placeText(s))}</span>${action('study',icon('arrow'),s.id,'card-open',`aria-label="${esc(format(viewCopy.studyOpenAria,{title:patientText(s.title.text)}))}"`)}</div><button class="card-hit-area" data-action="study" data-value="${s.id}" tabindex="-1" aria-hidden="true"></button></article>`;
-  return `<article data-study="${s.id}" class="study-card ${observation(s)?'sage':'lavender'}"><div class="study-meta"><span class="type-label">${icon(observation(s)?'leaf':'study')}${observation(s)?c.etiquette_observation:c.etiquette_traitement}</span><span class="study-index">${String(i+1).padStart(2,'0')}</span></div><p class="study-type">${esc(s.placebo?typeText(s).replace(/\.$/,''):typeText(s))}${s.placebo?' '+esc(c.mention_placebo):''}</p><h3>${esc(patientText(s.title.text))}</h3><div class="study-bottom"><span>${icon('pin')}${esc(archive?statusLabel(s):placeText(s))}</span>${action('study',icon('arrow'),s.id,'card-open',`aria-label="${esc(format(viewCopy.studyOpenAria,{title:patientText(s.title.text)}))}"`)}</div><button class="card-hit-area" data-action="study" data-value="${s.id}" tabindex="-1" aria-hidden="true"></button></article>`;
+function studyCard(s: Study, i = 0, archive = false, compact = false) {
+  if (!s.human && !compact) return `<article data-study="${s.id}" class="study-card search-study-card ${observation(s)?'sage':'lavender'}"><div class="study-meta"><span class="type-label">${icon(observation(s)?'leaf':'study')}${esc(observation(s)?c.etiquette_observation:c.etiquette_traitement)}</span>${s.placebo?`<span class="study-type">${esc(c.mention_placebo.replace(/^\s*·\s*/,''))}</span>`:''}</div><h3>${esc(patientText(s.title.text))}</h3>${cardDetails(s,i)}<div class="study-bottom"><span>${icon('pin')}${esc(placeText(s))}</span>${action('study',icon('arrow'),s.id,'card-open',`aria-label="${esc(format(viewCopy.studyOpenAria,{title:patientText(s.title.text)}))}"`)}</div><button class="card-hit-area" data-action="study" data-value="${s.id}" tabindex="-1" aria-hidden="true"></button></article>`;
+  return `<article data-study="${s.id}" class="study-card ${observation(s)?'sage':'lavender'}"><div class="study-meta"><span class="type-label">${icon(observation(s)?'leaf':'study')}${observation(s)?c.etiquette_observation:c.etiquette_traitement}</span><span class="study-index">${String(i+1).padStart(2,'0')}</span></div><p class="study-type">${esc(s.placebo?typeText(s).replace(/\.$/,''):typeText(s))}${s.placebo?' '+esc(c.mention_placebo):''}</p><h3>${esc(patientText(s.title.text))}</h3><div class="study-bottom"><span>${icon('pin')}${esc(archive?statusLabel(s):placeText(s,compact))}</span>${action('study',icon('arrow'),s.id,'card-open',`aria-label="${esc(format(viewCopy.studyOpenAria,{title:patientText(s.title.text)}))}"`)}</div><button class="card-hit-area" data-action="study" data-value="${s.id}" tabindex="-1" aria-hidden="true"></button></article>`;
 }
 const selectedAgeLabel = () => state.answers.age ? (state.answers.age==='75 et plus'?ageLabel(state.answers.age):format(viewCopy.ageYears,{age:ageLabel(state.answers.age)})) : '';
 function selectionText() {
@@ -482,9 +482,9 @@ document.addEventListener('click', async e=>{
   if(a==='study') {state.current=v;go('study');return;}
   if(a==='save') {state.selected.has(v)?state.selected.delete(v):state.selected.add(v);button.innerHTML=icon(state.selected.has(v)?'check':'plus')+(state.selected.has(v)?' '+esc(ui.savedStudy):' '+esc(ui.saveStudy));announce(state.selected.has(v)?c.studySaved:c.studyRemoved);return;}
   if(a==='prepare-study') {questionContext('general');state.selected.add(v);state.stamps[0]=true;go('prepare');return;}
+  if(a==='open-salle') {location.assign('/salle?restart=1');return;}
   if(a==='prepare') {questionContext('general');go('prepare');return;}
   if(a==='remove-study') {state.selected.delete(v);render(false);return;}
-  if(a==='open-salle') {location.assign('https://eclaire-carnet-de-route.vercel.app/salle?restart=1');return;}
   if(a==='stamp') {const i=Number(v);state.stamps[i]=!state.stamps[i];button.classList.toggle('stamped',state.stamps[i]);button.setAttribute('aria-pressed',String(state.stamps[i]));button.querySelector('.stamp-symbol')!.innerHTML=icon(state.stamps[i]?'check':['book','chat','print','mail'][i]);const done=state.stamps.filter(Boolean).length;document.querySelector('#stamp-count')!.textContent=done+'/4';document.querySelector('#completion')!.classList.toggle('complete',done===4);if(done===4) announce(c.completeTitle);return;}
   if(a==='remove-question') {state.removedQuestions.add(doctorQuestions()[Number(v)]);render(false);return;}
   if(a==='copy') {const message=contactFor(studies.find(s=>s.id===v)!)?c.messageCopied:c.messageCopied.split(':')[0].trim()+'.';try {await navigator.clipboard.writeText(emailText(studies.find(s=>s.id===v)!));button.innerHTML=icon('check')+' '+esc(message);typeset(button);announce(message);}catch {dialog(viewCopy.copy,`<label for="copy-message">${esc(c.copyHelp)}</label><textarea id="copy-message" readonly>${esc(emailText(studies.find(s=>s.id===v)!))}</textarea>`);overlay.querySelector('textarea')?.select();}return;}
@@ -535,10 +535,17 @@ export async function renderProductCards(host:HTMLElement,ids:string[],options:{
   await loadData();
   state.answers={who:options.who||'me',diagnosis:options.diagnosis||'',age:options.age||'',city:options.city||'',preference:''};
   state.questions=[...new Set(options.questions||[])];
-  host.innerHTML=`<div class="study-list">${ids.map(id=>studies.find(s=>s.id===id)).filter((s):s is Study=>!!s).map((s,i)=>studyCard(s,i)).join('')}</div>${pocketButton()}`;
+  host.innerHTML=`<div class="study-list">${ids.map(id=>studies.find(s=>s.id===id)).filter((s):s is Study=>!!s).map((s,i)=>studyCard(s,i,false,true)).join('')}</div>${pocketButton()}`;
   typeset(host);
 }
 if(!/^\/(salle|vote)(?:\/|$)/.test(location.pathname)) {
   app.innerHTML='<div class="loading">'+mark+'<p>'+esc(c.loading)+'</p></div>';
-  loadData().then(()=>render()).catch(()=>{app.innerHTML='<main class="load-error"><h1>'+esc(c.loadError)+'</h1><button onclick="location.reload()">'+esc(ui.retry)+'</button></main>';});
+  loadData().then(()=>{
+    const params=new URLSearchParams(location.search),id=params.get('study');
+    if(id&&studies.some(study=>study.id===id)) {
+      state.current=id;state.screen='study';
+      state.answers={who:'me',diagnosis:'type2',age:params.get('age')||'',city:params.get('city')||'',preference:''};
+    }
+    render();
+  }).catch(()=>{app.innerHTML='<main class="load-error"><h1>'+esc(c.loadError)+'</h1><button onclick="location.reload()">'+esc(ui.retry)+'</button></main>';});
 }

@@ -163,4 +163,11 @@ while :; do
 done
 
 address=$(node "$work/helper.cjs" url "$work/deployment.json" "$deploy_target")
+if [[ -n ${ECLAIRE_DEPLOY_RECEIPT:-} ]]; then
+  node - "$ECLAIRE_DEPLOY_RECEIPT" "$deployment_id" "$address" "$deploy_target" <<'NODE'
+const fs = require('node:fs');
+const [file, id, url, target] = process.argv.slice(2);
+fs.writeFileSync(file, JSON.stringify({id, url, target}, null, 2) + '\n', {mode:0o600});
+NODE
+fi
 printf '%s\n' "$address"

@@ -104,13 +104,13 @@ try{
  const href=await hall.locator('.qr-panel a').getAttribute('href');assert.equal(href,`${base}/vote?session=${session}`);assert.equal(await hall.locator('.qr-panel a').textContent(),`${base}/vote?session=${session}`);
  const phones=[];for(let i=0;i<3;i++){const ctx=await desktopBrowser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true});const phone=await ctx.newPage();await init(phone);await phone.goto(href,{waitUntil:'networkidle'});phones.push({ctx,page:phone});}
  const phone=phones[0].page;
- for(const {page} of phones){await page.locator('[data-choice="claire"]').click();}
- await hall.waitForFunction(()=>document.querySelector('[data-hero="claire"] .hero-votes b')?.textContent==='3');await snap('salle-02-votes');
+ for(const {page} of phones){await page.locator('[data-choice="michel"]').click();}
+ await hall.waitForFunction(()=>document.querySelector('[data-hero="michel"] .hero-votes b')?.textContent==='3');await snap('salle-02-votes');
  const summary=await (await hall.request.get(`${base}/api/votes?session=${session}`)).json();assert.equal(summary.total,3);
  const duplicate=await phone.evaluate(async session=>{
   const summary=await (await fetch(`/api/votes?session=${session}`)).json();
   const voterId=localStorage.getItem('eclaire-voter');
-  const res=await fetch(`/api/votes?session=${session}&action=send`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:summary.question,choice:'claire',voterId})});return {status:res.status};
+  const res=await fetch(`/api/votes?session=${session}&action=send`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:summary.question,choice:'michel',voterId})});return {status:res.status};
  },session);
  assert.equal(duplicate.status,409,'same phone cannot vote twice');
  await hall.locator('.host-next').click();await snap('salle-03');

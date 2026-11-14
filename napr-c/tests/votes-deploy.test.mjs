@@ -5,6 +5,7 @@ import {tmpdir} from 'node:os';
 import {join,resolve} from 'node:path';
 import {execFileSync} from 'node:child_process';
 test('preview packaging omits the production target and returns the deployment URL',async()=>{
+ execFileSync('bash',['-n','deploy.sh']);
  const directory=await mkdtemp(join(tmpdir(),'eclaire-deploy-test-'));
  try{
   const script=await readFile('deploy.sh','utf8');

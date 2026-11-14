@@ -1,0 +1,16 @@
+import {execFileSync} from 'node:child_process';
+import {readFileSync,writeFileSync} from 'node:fs';
+const skill=process.env.FFMPEG_SKILL_DIR||'/home/claude/.codex/skills/ffmpeg-skill';
+const run=(name,args)=>JSON.parse(execFileSync('python3',[`${skill}/scripts/${name}.py`,...args,'--json'],{encoding:'utf8',maxBuffer:16*1024*1024,stdio:['ignore','pipe','inherit']}).replace(/"mtime_ns":\s*(\d+)/g,'"mtime_ns":"$1"'));
+const input='.tmp/pokaz-celikom/capture.webm',output='video/pokaz-celikom.mp4';
+const source=run('probe',[input]);
+const args=[input,'--preset','youtube','--no-scale','--crf','19','--fast','-o',output,'--overwrite'];
+run('export',[...args,'--dry-run']);
+const result=run('export',args),identity=result.output_identity;
+const check=run('check',[output,'--platform','custom','--aspect','16:9','--no-loudness','--expect-identity',`${identity.size}:${identity.mtime_ns}`]);
+const probe=run('probe',[output]);
+const look=run('look',[output,'--tiles','4x3','--width','2560','-o','video/pokaz-celikom-kadry.jpg','--overwrite']);
+const capture=JSON.parse(readFileSync('.tmp/pokaz-celikom/checks.json','utf8'));
+writeFileSync('video/pokaz-celikom-checks.json',JSON.stringify({capture,source,probe,check,look},null,2));
+console.log(JSON.stringify({output,check:check.ok,probe}));
+if(!check.ok)process.exitCode=1;

@@ -6,7 +6,7 @@ test('HTTP awaits asynchronous storage and preserves conflict/error responses',a
  const response={writeHead(value){status=value;},end(body){data=JSON.parse(body);}};
  const request={url:'/api/votes?session=async',method:'GET',headers:{}};
  try{
-  const expected={question:'hero:async',counts:{},total:0,room:{stage:'hero',hero:null,answers:{}}};
+  const expected={question:'intro:async',counts:{},total:0,room:{stage:'intro',hero:'michel',answers:{}}};
   store.summary=async()=>expected;
   await handler(request,response);assert.equal(status,200);assert.deepEqual(data,expected);
   store.summary=async()=>{throw Error('stale_question');};
@@ -19,17 +19,18 @@ test('plain Node function: shared session, stale vote, dedup, hall-only reset an
  const server=createServer(handler);await new Promise(r=>server.listen(4341,'127.0.0.1',r));const origin=`http://127.0.0.1:${server.address().port}`;
  const request=async(action,body,host=false)=>{const r=await fetch(`${origin}/api/votes?session=test&action=${action}`,{method:body?'POST':'GET',headers:body?{'Content-Type':'application/json',...(host?{'X-Eclaire-Host':'salle',Referer:origin+'/salle?session=test',Origin:origin}:{})}:undefined,body:body?JSON.stringify(body):undefined});return {status:r.status,data:await r.json()};};
  try{
-  const q=(await request('summary')).data.question;
+  const initial=(await request('summary')).data;
+  const q=(await request('advance',{question:initial.question,choice:'michel'},true)).data.question;
   assert.equal((await request('reset',{})).status,403);
   assert.equal((await request('question',{question:'age:1'})).status,403);
-  assert.equal((await request('send',{question:q,choice:'claire',voterId:'a'})).status,200);
-  assert.equal((await request('send',{question:q,choice:'daughter',voterId:'a'})).status,409);
+  assert.equal((await request('send',{question:q,choice:'type2',voterId:'a'})).status,200);
+  assert.equal((await request('send',{question:q,choice:'unknown',voterId:'a'})).status,409);
   assert.equal((await request('summary')).data.total,1);
   await request('question',{question:'age:1'},true);
-  assert.equal((await request('send',{question:q,choice:'claire',voterId:'b'})).status,409);
+  assert.equal((await request('send',{question:q,choice:'type2',voterId:'b'})).status,409);
   assert.equal((await request('send',{question:'age:1',choice:'55',voterId:'a'})).status,200);
   const reset=await request('reset',{},true);assert.equal(reset.status,200);assert.equal(reset.data.total,0);
-  let result;await handler({url:'/api/votes?session=vercel&action=send',method:'POST',headers:{host:'test'},body:{question:'old',choice:'claire',voterId:'x'}},{writeHead(status){result=status;},end(){}});assert.equal(result,409);
+  let result;await handler({url:'/api/votes?session=vercel&action=send',method:'POST',headers:{host:'test'},body:{question:'old',choice:'type2',voterId:'x'}},{writeHead(status){result=status;},end(){}});assert.equal(result,409);
  }finally{await new Promise(r=>server.close(r));}
 });
 test('HTTP restores the room and current-phone vote, with atomic concurrent host transitions',async()=>{
@@ -40,17 +41,18 @@ test('HTTP restores the room and current-phone vote, with atomic concurrent host
   return {status:response.status,data:await response.json()};
  };
  try{
-  const first=(await request()).data;
+  const intro=(await request()).data;
+  const first=(await request('advance',{question:intro.question,choice:'michel'})).data;
   assert.equal((await request('summary',undefined,'phone-a')).data.voted,false);
-  await request('send',{question:first.question,choice:'daughter',voterId:'phone-a'});
+  await request('send',{question:first.question,choice:'unknown',voterId:'phone-a'});
   assert.equal((await request('summary',undefined,'phone-a')).data.voted,true);
   assert.equal((await request('summary',undefined,'phone-b')).data.voted,false);
-  const raced=await Promise.all([request('advance',{question:first.question,choice:'daughter'}),request('advance',{question:first.question,choice:'doctor'})]);
+  const raced=await Promise.all([request('advance',{question:first.question,choice:'type2'}),request('advance',{question:first.question,choice:'unknown'})]);
   assert.deepEqual(raced.map(result=>result.status).sort(),[200,409]);
   let state=(await request()).data;
-  assert.equal(state.room.stage,'diagnosis');assert.equal(state.room.hero,'daughter');
-  for(const choice of ['type2','55','lyon'])state=(await request('advance',{question:state.question,choice})).data;
-  assert.deepEqual((await request()).data.room,{stage:'done',hero:'daughter',answers:{diagnosis:'type2',age:'55',city:'lyon'}});
+  assert.equal(state.room.stage,'age');assert.equal(state.room.hero,'michel');
+  for(const choice of ['55','lyon'])state=(await request('advance',{question:state.question,choice})).data;
+  assert.deepEqual((await request()).data.room,{stage:'done',hero:'michel',answers:{diagnosis:'type2',age:'55',city:'lyon'}});
   assert.equal((await request('summary',undefined,'phone-a')).data.voted,false);
  }finally{await new Promise(resolve=>server.close(resolve));}
 });

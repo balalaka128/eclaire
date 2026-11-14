@@ -1,17 +1,17 @@
-const allowed={hero:['claire','daughter','doctor'],diagnosis:['type2','unknown'],age:['55','18','75','unknown'],city:['lyon','unknown'],done:[]};
+const allowed={intro:[],diagnosis:['type2','unknown'],age:['55','18','75','unknown'],city:['lyon','unknown'],done:[]};
 const questionId=stage=>`${stage}:${Date.now()}:${Math.random().toString(36).slice(2,9)}`;
 export class VoteStore {
  sessions=new Map();
  get(session){if(!this.sessions.has(session))this.reset(session);return this.sessions.get(session);}
  reset(session){
-  const question=questionId('hero');
-  this.sessions.set(session,{question,room:{stage:'hero',hero:null,answers:{}},rounds:new Map([[question,{voters:new Map(),counts:{}}]])});
+  const question=questionId('intro');
+  this.sessions.set(session,{question,room:{stage:'intro',hero:'michel',answers:{}},rounds:new Map([[question,{voters:new Map(),counts:{}}]])});
   return this.summary(session);
  }
  question(session,q){
   const stage=typeof q==='string'?q.split(':')[0]:'';
   if(typeof q!=='string'||!q.length||q.length>120||!Object.hasOwn(allowed,stage))throw Error('invalid_question');
-  const s=this.get(session);s.question=q;s.room.stage=stage;
+  const s=this.get(session);s.question=q;s.room.stage=stage;delete s.answeredStage;
   if(!s.rounds.has(q))s.rounds.set(q,{voters:new Map(),counts:{}});
   return this.summary(session);
  }
@@ -19,11 +19,13 @@ export class VoteStore {
   const s=this.get(session);
   if(expectedQuestion!==s.question)throw Error('stale_question');
   const stage=s.room.stage;
-  if(!allowed[stage]?.includes(choice))throw Error('invalid_choice');
-  if(stage==='hero')s.room.hero=choice;
-  else s.room.answers[stage]=choice;
-  const next=stage==='hero'?'diagnosis':stage==='diagnosis'?(choice==='unknown'?'done':'age'):stage==='age'?'city':'done';
-  return this.question(session,questionId(next));
+  if(!(stage==='intro'?choice==='michel':allowed[stage]?.includes(choice)))throw Error('invalid_choice');
+  if(stage!=='intro')s.room.answers[stage]=choice;
+  const next=stage==='intro'?'diagnosis':stage==='diagnosis'?(choice==='unknown'?'done':'age'):stage==='age'?'city':'done';
+  const voted=s.rounds.get(s.question).voters.size>0;
+  this.question(session,questionId(next));
+  if(voted&&stage!=='intro')s.answeredStage=stage;
+  return this.summary(session);
  }
  vote(session,q,choice,voter){
   const s=this.get(session);
@@ -36,7 +38,7 @@ export class VoteStore {
  }
  summary(session,voter){
   const s=this.get(session),round=s.rounds.get(s.question);
-  return {question:s.question,counts:{...round.counts},total:round.voters.size,room:{...s.room,answers:{...s.room.answers}},...(voter?{voted:round.voters.has(voter)}:{})};
+  return {...(s.answeredStage?{answeredStage:s.answeredStage}:{}),question:s.question,counts:{...round.counts},total:round.voters.size,room:{...s.room,answers:{...s.room.answers}},...(voter?{voted:round.voters.has(voter),...(round.voters.has(voter)?{choice:round.voters.get(voter)}:{})}:{})};
  }
 }
 // Every operation (including first read and its returned snapshot) runs in one
@@ -47,29 +49,33 @@ local action, requested, choice, voter, seed = ARGV[1], ARGV[2], ARGV[3], ARGV[4
 local ttl = tonumber(ARGV[6])
 local allowed = cjson.decode(ARGV[7])
 if action == 'reset' or redis.call('EXISTS', key) == 0 then
- redis.call('HSET', key, 'question', 'hero:' .. seed, 'stage', 'hero',
-  'hero', '', 'answers', '{}', 'generation', seed)
+ redis.call('HSET', key, 'question', 'intro:' .. seed, 'stage', 'intro',
+  'hero', 'michel', 'answers', '{}', 'generation', seed)
+ redis.call('HDEL', key, 'answeredStage')
  redis.call('EXPIRE', key, ttl)
 end
 local q = redis.call('HGET', key, 'question')
 local stage = redis.call('HGET', key, 'stage')
 if action == 'vote' or action == 'advance' then
  if requested ~= q then return redis.error_reply('stale_question') end
- local valid = false
+ local valid = action == 'advance' and stage == 'intro' and choice == 'michel'
  for _, candidate in ipairs(allowed[stage] or {}) do
   if candidate == choice then valid = true end
  end
  if not valid then return redis.error_reply('invalid_choice') end
 end
 if action == 'advance' then
- if stage == 'hero' then
-  redis.call('HSET', key, 'hero', choice)
- else
+ local previousRound = key .. ':' .. redis.call('HGET', key, 'generation') .. ':' .. q
+ redis.call('HDEL', key, 'answeredStage')
+ if stage ~= 'intro' and redis.call('SCARD', previousRound .. ':voters') > 0 then
+  redis.call('HSET', key, 'answeredStage', stage)
+ end
+ if stage ~= 'intro' then
   local answers = cjson.decode(redis.call('HGET', key, 'answers'))
   answers[stage] = choice
   redis.call('HSET', key, 'answers', cjson.encode(answers))
  end
- if stage == 'hero' then stage = 'diagnosis'
+ if stage == 'intro' then stage = 'diagnosis'
  elseif stage == 'diagnosis' then
   if choice == 'unknown' then stage = 'done' else stage = 'age' end
  elseif stage == 'age' then stage = 'city'
@@ -77,6 +83,7 @@ if action == 'advance' then
  q = stage .. ':' .. seed
  redis.call('HSET', key, 'question', q, 'stage', stage)
 elseif action == 'question' then
+ redis.call('HDEL', key, 'answeredStage')
  q = requested
  stage = string.match(q, '^([^:]+)')
  redis.call('HSET', key, 'question', q, 'stage', stage)
@@ -85,16 +92,19 @@ end
 -- Old rounds expire on their own. The hash tag keeps session keys together.
 local round = key .. ':' .. redis.call('HGET', key, 'generation') .. ':' .. q
 local voters, counts = round .. ':voters', round .. ':counts'
+local choices = round .. ':choices'
 if action == 'vote' then
  if redis.call('SADD', voters, voter) == 0 then return redis.error_reply('duplicate_vote') end
+ redis.call('HSET', choices, voter, choice)
  redis.call('HINCRBY', counts, choice, 1)
 end
 redis.call('EXPIRE', key, ttl)
 redis.call('EXPIRE', voters, ttl)
 redis.call('EXPIRE', counts, ttl)
+redis.call('EXPIRE', choices, ttl)
 return {q, redis.call('HGETALL', counts), redis.call('SCARD', voters), stage,
  redis.call('HGET', key, 'hero'), redis.call('HGET', key, 'answers'),
- redis.call('SISMEMBER', voters, voter)}
+ redis.call('SISMEMBER', voters, voter), redis.call('HGET', choices, voter) or '', redis.call('HGET', key, 'answeredStage') or ''}
 `;
 
 export class RedisVoteStore {
@@ -120,10 +130,10 @@ export class RedisVoteStore {
    const domainError=String(payload.error).replace(/^ERR /,'');
    throw Error(['stale_question','duplicate_vote','invalid_choice'].includes(domainError)?domainError:'redis_unavailable');
   }
-  if(!ok||!Array.isArray(payload?.result)||payload.result.length!==7)throw Error('redis_unavailable');
-  const [question,entries,total,stage,hero,answers,voted]=payload.result;
+  if(!ok||!Array.isArray(payload?.result)||payload.result.length!==9)throw Error('redis_unavailable');
+  const [question,entries,total,stage,hero,answers,voted,voterChoice,answeredStage]=payload.result;
   const counts={};for(let i=0;i<entries.length;i+=2)counts[entries[i]]=Number(entries[i+1]);
-  return {question,counts,total:Number(total),room:{stage,hero:hero||null,answers:JSON.parse(answers)},...(voter?{voted:!!Number(voted)}:{})};
+  return {...(answeredStage?{answeredStage}:{}),question,counts,total:Number(total),room:{stage,hero:hero?'michel':null,answers:JSON.parse(answers)},...(voter?{voted:!!Number(voted),...(voterChoice?{choice:voterChoice}:{})}:{})};
  }
  summary(session,voter){return this.run('summary',session,'','',voter);}
  reset(session){return this.run('reset',session);}

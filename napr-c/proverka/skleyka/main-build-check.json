@@ -1,0 +1,17 @@
+{
+  "origin": "https://eclaire-carnet-de-route.vercel.app",
+  "checks": [
+    {
+      "url": "/",
+      "status": 200,
+      "sha256": "781bae5db97b95c2178ccb243834e7c08f7f0a4e085493f6dad3bd591f239a9c",
+      "matchesBuild": true
+    },
+    {
+      "url": "/salle",
+      "status": 200,
+      "sha256": "8049811c5e88629961cb51cf3c067db157345522f3ea844b3faf43fe37fcf930",
+      "matchesBuild": true
+    }
+  ]
+}

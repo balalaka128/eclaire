@@ -28,9 +28,9 @@
 | copy.nextBody | Un message pour le centre, des questions pour le médecin, un document imprimable. | Печать; Полная карточка исследования | copy сайта |
 | copy.prepareTitleMe | Préparez la prochaine étape, sans vous presser | Подготовка | copy сайта |
 | copy.prepareTitleClose | Préparer la prochaine étape pour votre proche | Подготовка | copy сайта |
-| copy.prepareIntro | Tout pour préparer votre rendez-vous avec le médecin. | Подготовка | copy сайта |
-| copy.salleStart | À vous de jouer | Подготовка | copy сайта |
+| copy.salleStart | À vous de jouer | Оболочка сайта; Подготовка | copy сайта |
 | copy.salleStartHint | Scannez le code et aidez Michel à trouver son étude. | Подготовка | copy сайта |
+| copy.prepareIntro | Tout pour préparer votre rendez-vous avec le médecin. | Подготовка | copy сайта |
 | copy.completeTitle | Tout est coché | Подготовка | copy сайта |
 | copy.questionsEyebrow | À emporter chez le médecin | Подготовка: вопросы | copy сайта |
 | copy.questionsTitleMe | Vos questions pour votre médecin | Подготовка: вопросы | copy сайта |
@@ -328,14 +328,14 @@
 | game.of | sur | Игра: вопросы и сцена | copy игры |
 | game.finalNote | Prochaine étape : en parler à votre médecin. | Игра: результаты и карточки | copy игры |
 | game.download | Télécharger ma feuille | Кармашек вопросов | copy игры |
-| game.salleTitle | Qui allons-nous accompagner ? | Зал | copy игры |
-| game.salleIntro | Répondez à sa place, depuis votre téléphone. | Зал | copy игры |
-| game.heroClaire | Claire | Зал | copy игры |
-| game.heroClaireMeta | Claire, 58 ans, Lyon. Diabète de type 2, et beaucoup de questions. | Зал | copy игры |
+| game.salleTitle | Aidons Michel à trouver une étude. | Зал | copy игры |
+| game.salleIntro | Michel, 58 ans, vit à Lyon. Il a un diabète de type 2 et beaucoup de questions. Répondez à sa place, depuis votre téléphone. | Зал | copy игры |
+| game.heroMichel | Michel | Зал | copy игры |
+| game.heroMichelMeta | Michel, 58 ans, Lyon. Diabète de type 2, et beaucoup de questions. | Зал | copy игры |
 | game.heroDaughter | Sa fille | Зал | copy игры |
 | game.heroDaughterMeta | Sa fille. Elle veut aider, sans savoir par où commencer. | Зал | copy игры |
 | game.heroDoctor | Son médecin | Зал | copy игры |
-| game.heroDoctorMeta | Son médecin, qui décidera avec elle. | Зал | copy игры |
+| game.heroDoctorMeta | Son médecin, qui décidera avec lui. | Зал | copy игры |
 | game.join | À vous de choisir | Зал | copy игры |
 | game.qrHint | Scannez, puis votez depuis votre téléphone. | Зал | copy игры |
 | game.votes | votes | Голосование | copy игры |
@@ -344,28 +344,20 @@
 | game.hostSkip | Continuer sans attendre | Зал | copy игры |
 | game.hostReset | Recommencer la séance | Зал | copy игры |
 | game.hostHint | 1 · 2 · 3 pour choisir · Entrée pour continuer | Зал | copy игры |
-| game.salleDiagnosis | Claire vit avec… | Зал | copy игры |
-| game.salleAge | Claire a… | Зал | copy игры |
-| game.salleCity | Claire habite… | Зал | copy игры |
+| game.salleDiagnosis | Michel vit avec… | Зал | copy игры |
+| game.salleAge | Michel a… | Зал | copy игры |
+| game.salleCity | Michel habite… | Зал | copy игры |
 | game.ageUnder | 18–39 ans | Игра: вопросы и сцена | copy игры |
 | game.ageHero | 55–64 ans | Игра: вопросы и сцена | copy игры |
 | game.ageOlder | 75 ans ou plus | Игра: вопросы и сцена | copy игры |
 | game.salleFinal | La brume s'est levée : {n} études près de Lyon. | Зал | copy игры |
 | game.salleFinalGeneric | Un peu plus de clarté. | Зал | copy игры |
-| game.voteTitle | Qui accompagnons-nous ? | Голосование | copy игры |
-| game.voteThanks | Merci. Votre lumière s'envole vers l'écran. | Голосование | copy игры |
-| game.voteWait | La prochaine question arrive. Gardez votre téléphone en main. | Голосование | copy игры |
-| game.voteClosed | Le chemin s’est éclairé. | Голосование | copy игры |
 | game.connecting | Connexion à la séance… | Голосование | copy игры |
 | game.connectionError | Connexion interrompue. Nouvelle tentative… | Голосование | copy игры |
 | game.sendError | Votre vote n'a pas été envoyé. Réessayez. | Голосование | copy игры |
-| game.voteDone | Le groupe a terminé. Merci à vous. | Голосование | copy игры |
-| game.voteSending | Envoi… | Голосование | copy игры |
-| game.voteQuestionHero | Qui accompagnons-nous ? | Голосование | copy игры |
-| game.voteQuestionDiagnostic | Quel est le diagnostic de Claire ? | Голосование | copy игры |
-| game.voteQuestionAge | Quel âge a Claire ? | Голосование | copy игры |
-| game.voteQuestionCity | Où habite Claire ? | Голосование | copy игры |
-| game.selection | Votre choix | Голосование | copy игры |
+| game.voteQuestionDiagnostic | Quel est le diagnostic de Michel ? | Голосование | copy игры |
+| game.voteQuestionAge | Quel âge a Michel ? | Голосование | copy игры |
+| game.voteQuestionCity | Où habite Michel ? | Голосование | copy игры |
 | game.privacy | Sans nom, sans inscription. | Голосование | copy игры |
 | game.noPersonal | Vos réponses restent dans cet onglet. | Игра: вопросы и сцена | copy игры |
 | game.savedCount | question(s) | Кармашек вопросов | copy игры |
@@ -397,16 +389,14 @@
 | game.prepare_title | Arriver au rendez-vous avec vos questions | Игра: вопросы и сцена | copy игры |
 | game.room_title | Qui allons-nous accompagner ? | Зал | copy игры |
 | game.room_qr | Scannez, puis votez depuis votre téléphone. | Зал | copy игры |
-| game.hero_claire | Claire, 58 ans, Lyon. Diabète de type 2, et beaucoup de questions. | Зал | copy игры |
+| game.hero_michel | Michel, 58 ans, Lyon. Diabète de type 2, et beaucoup de questions. | Зал | copy игры |
 | game.hero_daughter | Sa fille. Elle veut aider, sans savoir par où commencer. | Зал | copy игры |
-| game.hero_doctor | Son médecin, qui décidera avec elle. | Зал | copy игры |
+| game.hero_doctor | Son médecin, qui décidera avec lui. | Зал | copy игры |
 | game.room_votes | {votes} personnes ont voté | Зал | copy игры |
-| game.room_question_intro | Répondez à sa place, depuis votre téléphone. | Зал | copy игры |
+| game.voteWaitingTitle | Aidons Michel à trouver une étude. | Голосование | copy игры |
+| game.voteWaitingText | Trois questions sur Michel, une par une. Votez ici, suivez le résultat sur le grand écran. | Голосование | copy игры |
+| game.voteConnectionError | Connexion impossible pour l'instant. Nouvel essai… | Голосование | copy игры |
 | game.room_final | La brume s'est levée : {n} études près de Lyon. | Зал | copy игры |
-| game.vote_title | Qui accompagnons-nous ? | Голосование | copy игры |
-| game.vote_choose | Touchez une personne pour voter. | Голосование | copy игры |
-| game.vote_thanks | Merci. Votre lumière s'envole vers l'écran. | Голосование | copy игры |
-| game.vote_wait | La prochaine question arrive. Gardez votre téléphone en main. | Голосование | copy игры |
 | game._note | Singulier quand la valeur vaut 1 : « 1 étude », « 1 personne a voté ». | Редакторская пометка | copy игры |
 | game.diagnosisCount | avec un diabète de type 2, en France | Игра: счётчик | copy игры |
 | game.studySingular | étude | Игра: результаты и карточки | copy игры |
@@ -419,6 +409,24 @@
 | game.randomised | randomisée | Игра: вопросы и сцена | copy игры |
 | game.randomisedExplanation | Le hasard répartit les participants entre les groupes de l’étude. | Игра: вопросы и сцена | copy игры |
 | game.doctorRandomised | Comment les groupes sont-ils choisis ? | Кармашек вопросов | copy игры |
+| game.voteStepDiagnostic | Diagnostic | Голосование | copy игры |
+| game.voteStepAge | Âge | Голосование | copy игры |
+| game.voteStepCity | Ville | Голосование | copy игры |
+| game.voteStepStudies | Études | Голосование | copy игры |
+| game.voteLive | En direct | Голосование | copy игры |
+| game.voteBeforeStart | Ça commence bientôt. Ne fermez pas cette page. | Голосование | copy игры |
+| game.voteOpen | Le vote est ouvert | Голосование | copy игры |
+| game.voteChoice | Votre choix : {choix} | Голосование | copy игры |
+| game.voteReceived | Vote reçu ! La salle vote encore, restez là. | Голосование | copy игры |
+| game.voteRoomTotal | {n} votes dans la salle | Голосование | copy игры |
+| game.voteRoomOne | 1 vote dans la salle | Голосование | copy игры |
+| game.voteRoomZero | 0 vote dans la salle | Голосование | copy игры |
+| game.voteStudiesLabel | études encore possibles pour Michel | Голосование | copy игры |
+| game.voteStepResult | Plus que {n} études pour Michel ! | Голосование | copy игры |
+| game.voteRoomAnswer | La salle a répondu : {choix} | Голосование | copy игры |
+| game.voteNext | Question suivante dans un instant | Голосование | copy игры |
+| game.voteFinalTitle | La salle a trouvé {n} études pour Michel ! | Голосование | copy игры |
+| game.voteFinalText | Merci, c'est grâce à vous. Vous pouvez fermer. | Голосование | copy игры |
 | meta.title | Eclaire · Y voir clair parmi les études cliniques | Метаданные HTML | была в коде |
 | meta.description | Trouvez les études cliniques qui recrutent en France. Comprenez-les simplement et préparez votre prochain rendez-vous. | Метаданные HTML | была в коде |
 | glossaryAliases.randomisé (tirage au sort) | randomisé | Лексикон | была в коде |
