@@ -1,62 +1,61 @@
 | ключ | строка | экран | источник |
 | --- | --- | --- | --- |
-| copy.homeTitle | Y voir clair parmi les études cliniques | Главная | copy сайта |
-| copy.homeSub | Les études qui recrutent en France, expliquées simplement. | Главная | copy сайта |
-| copy.startLabel | Choisissez une question | Главная | copy сайта |
-| copy.homeEyebrow | En mots simples | Главная | copy сайта |
-| copy.previewEyebrow | Exemples réels, non personnalisés | Главная | copy сайта |
-| copy.previewTitle | Deux exemples d'études | Главная | copy сайта |
+| copy.homeTitle | Les études cliniques en mots simples | Главная | copy сайта |
+| copy.homeSub | Des études qui recrutent des participants en France | Главная | copy сайта |
+| copy.startLabel | Par où commencer ? | Главная | copy сайта |
+| copy.homeEyebrow | Pour y voir plus clair | Главная | copy сайта |
+| copy.previewEyebrow | Deux vraies études | Главная | copy сайта |
+| copy.previewTitle | À quoi ressemble une fiche | Главная | copy сайта |
 | copy.conversationEyebrow | Quelques questions simples | Диалог | copy сайта |
-| copy.conversationTitle | Quelques questions pour faire le tri | Диалог | copy сайта |
+| copy.conversationTitle | Quelques réponses pour resserrer la liste des études | Диалог | copy сайта |
 | copy.atYourPace | À votre rythme | Диалог | copy сайта |
 | copy.questionPlaceholder | Une question sur une étude ? | Главная, диалог | copy сайта |
-| copy.localPrivacy | Vos réponses restent uniquement dans cet onglet | Диалог; Игра: вопросы | copy сайта |
+| copy.localPrivacy | Pas besoin de nom ni de coordonnées. Vos réponses restent sur cet appareil et s'effacent quand vous fermez la page. | Главная; Диалог; Игра: вопросы | copy сайта |
 | copy.unknownEyebrow | D’abord, parler au médecin | Неизвестный диагноз | copy сайта |
-| copy.unknownTitleMe | D'abord, préciser votre diagnostic | Неизвестный диагноз | copy сайта |
-| copy.unknownTitleClose | D'abord, préciser son diagnostic | Неизвестный диагноз | copy сайта |
+| copy.unknownTitleMe | Première étape : préciser votre diagnostic | Неизвестный диагноз | copy сайта |
+| copy.unknownTitleClose | Le diagnostic d’abord, avec son médecin | Неизвестный диагноз | copy сайта |
 | copy.unknownQ1 | Quel est exactement mon diagnostic ? | Неизвестный диагноз, подготовка | copy сайта |
 | copy.unknownQ2 | Quels examens pourraient aider à préciser le diagnostic ? | Неизвестный диагноз, подготовка | copy сайта |
 | copy.unknownQ3 | Quelles sont les prochaines étapes possibles ? | Неизвестный диагноз, подготовка | copy сайта |
-| copy.resultsTitle | Des études à regarder de près | Результаты | copy сайта |
-| copy.emptyTitle | Aucune étude dans cette sélection | Результаты | copy сайта |
-| copy.emptyBody | Aucune étude de la sélection actuelle ne correspond à vos réponses. | Результаты | copy сайта |
-| copy.noNear | Aucune étude de cette sélection à moins de 150 km. | Результаты | copy сайта |
-| copy.noNearNext | Voici les études les plus proches. Vous pouvez aussi emporter trois questions pour le médecin. | Результаты | copy сайта |
-| copy.exactAgeNote | La tranche d’âge choisie peut chevaucher la limite d’une étude. L’équipe de l’étude vérifie l’âge exact. | Результаты | copy сайта |
-| copy.distancesNote | À vol d’oiseau, pas par la route | Результаты | copy сайта |
-| copy.nextTitleMe | Préparer votre rendez-vous | Полная карточка исследования | copy сайта |
-| copy.nextTitleClose | Préparer le rendez-vous de votre proche | Полная карточка исследования | copy сайта |
+| copy.resultsTitle | Des études à découvrir | Результаты | copy сайта |
+| copy.emptyTitle | Aucune étude pour vos réponses | Результаты | copy сайта |
+| copy.emptyBody | Aucune étude du site ne correspond à vos réponses. Vous pouvez les modifier, ou emporter 3 questions à poser à votre médecin. | Результаты | copy сайта |
+| copy.noNear | Aucune étude n'a de centre à moins de 150 km de votre ville. Voici les plus proches. Vous pouvez aussi emporter 3 questions pour votre médecin. | Результаты | copy сайта |
+| copy.exactAgeNote | Vous avez choisi une tranche d'âge, par exemple 55 à 64 ans. Une étude peut s'arrêter à 60 ans. L'équipe vérifie votre âge exact. | Сайт | copy сайта |
+| copy.distancesNote | Les distances sont mesurées à vol d'oiseau depuis votre ville, pas par la route. | Диалог и вопросы врачу | copy сайта |
+| copy.nextTitleMe | Pour aller plus loin | Полная карточка исследования | copy сайта |
+| copy.nextTitleClose | Pour aller plus loin | Полная карточка исследования | copy сайта |
 | copy.nextBody | Un message pour le centre, des questions pour le médecin, un document imprimable. | Печать; Полная карточка исследования | copy сайта |
-| copy.prepareTitleMe | Arriver au rendez-vous avec vos questions | Подготовка | copy сайта |
-| copy.prepareTitleClose | Arriver au rendez-vous avec ses questions | Подготовка | copy сайта |
-| copy.prepareIntro | Votre carnet de route pour préparer la consultation. | Подготовка | copy сайта |
-| copy.completeTitle | Votre carnet est complet | Подготовка | copy сайта |
-| copy.completeBody | Vous pouvez continuer à votre rythme. | Подготовка | copy сайта |
+| copy.prepareTitleMe | Préparez la prochaine étape, sans vous presser | Подготовка | copy сайта |
+| copy.prepareTitleClose | Préparer la prochaine étape pour votre proche | Подготовка | copy сайта |
+| copy.prepareIntro | Tout pour préparer votre rendez-vous avec le médecin. | Подготовка | copy сайта |
+| copy.completeTitle | Tout est coché | Подготовка | copy сайта |
+| copy.completeBody | La suite se décide avec votre médecin et l'équipe de l'étude. | Подготовка | copy сайта |
 | copy.questionsEyebrow | À emporter chez le médecin | Подготовка: вопросы | copy сайта |
 | copy.questionsTitleMe | Vos questions pour votre médecin | Подготовка: вопросы | copy сайта |
 | copy.questionsTitleClose | Vos questions pour son médecin | Подготовка; Подготовка: вопросы | copy сайта |
 | copy.letterEyebrow | Pour écrire au centre | Подготовка | copy сайта |
-| copy.letterTitle | Votre message pour le centre | Подготовка | copy сайта |
+| copy.letterTitle | Votre premier message | Подготовка | copy сайта |
 | copy.printTitle | Une version papier à emporter | Подготовка | copy сайта |
 | copy.printBody | Études, critères, contacts et questions. Aucune donnée personnelle n’a été demandée. | Подготовка | copy сайта |
 | copy.closing | Un pas après l’autre.<br>À votre rythme. | Подготовка | copy сайта |
-| copy.libraryTitle | Études sur d'autres maladies | Другие болезни | copy сайта |
+| copy.libraryTitle | D’autres maladies, d’autres exemples d’études | Другие болезни | copy сайта |
 | copy.libraryBody | Les textes de cette section ont été rédigés par Nadia, spécialiste des études cliniques. | Другие болезни | copy сайта |
-| copy.citationTitle | Le texte exact du registre | Цитата источника | copy сайта |
+| copy.citationTitle | Citation originale du registre | Цитата источника | copy сайта |
 | copy.trustTitle | D’où vient chaque phrase | Сайт | copy сайта |
 | copy.trustBody | Ces phrases ont été vérifiées automatiquement à partir des données fournies. Touchez l’icône pour lire la citation originale en anglais. | Сайт | copy сайта |
 | copy.trustLimit | Cette vérification automatique ne remplace pas une expertise médicale indépendante. | Сайт | copy сайта |
-| copy.aboutTitle | Eclaire, pour comprendre les études | Сайт | copy сайта |
+| copy.aboutTitle | À propos d'Eclaire | Сайт | copy сайта |
 | copy.aboutBody | Eclaire vous aide à trouver des études cliniques, à les comprendre et à préparer l’échange avec votre médecin. | Сайт | copy сайта |
-| copy.memoryBody | Pas de compte, pas de cookies, pas de mesure d’audience. Vos réponses disparaissent si vous rechargez ou fermez l’onglet. | Сайт | copy сайта |
-| copy.preparedBody | Les textes ont été préparés à l’avance. Aucun modèle de langage ne répond en direct pendant l’échange. | Подготовка и печать | copy сайта |
-| copy.dataBody | Les données proviennent d’un instantané du registre daté du 14 novembre 2026. Le centre confirme l’état actuel du recrutement. | Сайт | copy сайта |
-| copy.otherReply | Eclaire répond uniquement sur les études cliniques. Pour continuer, vous pouvez choisir l’un des boutons. | Ответ на сообщение | copy сайта |
+| copy.memoryBody | Pas de compte, pas de cookies, pas de statistiques de visite. Vos réponses s'effacent quand vous rechargez ou fermez la page. | Сайт | copy сайта |
+| copy.preparedBody | Les explications des études sur le diabète ont été écrites à l'avance par une intelligence artificielle (IA), à partir du registre officiel ClinicalTrials.gov. Chaque phrase est reliée à sa source. Les exemples d'autres maladies ont été écrits par Nadia, spécialiste des études cliniques. Aucune IA ne vous répond en direct. | Подготовка и печать | copy сайта |
+| copy.dataBody | Les informations ont été copiées du registre officiel le 14 novembre 2026. Pour savoir si une étude recrute vraiment aujourd'hui, il faut le demander au centre. | Сайт | copy сайта |
+| copy.otherReply | Eclaire répond seulement sur les études cliniques. Choisissez une réponse juste au-dessus. | Ответ на сообщение | copy сайта |
 | copy.loading | Votre carnet s’ouvre | Сайт | copy сайта |
 | copy.loadError | Les données n’ont pas pu être chargées. Vous pouvez recharger la page. | Сайт | copy сайта |
 | copy.glossaryTitle | Les mots des études cliniques | Диалоги и лексикон | copy сайта |
 | copy.readingHelp | Les données source ne donnent pas d’adresse e-mail. Les contacts sont consultables dans le registre. | Подготовка | copy сайта |
-| copy.homeTitleShort | Y voir clair parmi les études cliniques | Сайт | copy сайта |
+| copy.homeTitleShort | Les études cliniques en mots simples | Сайт | copy сайта |
 | copy.introBody | Une étude clinique aide à mieux connaître une maladie ou à évaluer une façon de la soigner. | Диалоги и лексикон | copy сайта |
 | copy.introChoice | Participer est un choix libre. Avant toute décision, l'équipe vous explique ce qui est prévu. | Диалоги и лексикон | copy сайта |
 | copy.methodShort | Évalue une méthode d'examen ou de recherche | Тип исследования | copy сайта |
@@ -64,7 +63,7 @@
 | copy.unknownCloseQ1 | Quel diagnostic a été posé pour mon proche ? | Неизвестный диагноз, подготовка | copy сайта |
 | copy.unknownCloseQ2 | Quels examens pourraient préciser le diagnostic de mon proche ? | Неизвестный диагноз, подготовка | copy сайта |
 | copy.unknownCloseQ3 | Quelles pourraient être les prochaines étapes pour mon proche ? | Неизвестный диагноз, подготовка | copy сайта |
-| copy.emptyHelp | Votre médecin peut vous aider à avancer | Результаты | copy сайта |
+| copy.emptyHelp | Votre médecin peut vous aider à avancer | Сайт | copy сайта |
 | copy.askTeam | À vérifier auprès de l'équipe de l'étude | Печать; Полная карточка исследования | copy сайта |
 | copy.noFrenchCenter | Le registre n'indique aucun centre en France pour cette étude. | Полная карточка: центры | copy сайта |
 | copy.humanAuthor | Texte rédigé par Nadia, spécialiste | Полная карточка исследования | copy сайта |
@@ -73,22 +72,22 @@
 | copy.questionAdded | Question ajoutée | Кармашек вопросов; Ответ на сообщение | copy сайта |
 | copy.studySaved | Étude ajoutée à votre carnet | Сайт | copy сайта |
 | copy.studyRemoved | Étude retirée de votre carnet | Сайт | copy сайта |
-| copy.messageCopied | Message copié | Сайт | copy сайта |
+| copy.messageCopied | Message copié : les contacts du registre sont juste en dessous. | Сайт | copy сайта |
 | copy.copyHelp | Copie automatique impossible. Sélectionnez le texte, puis copiez-le. | Подготовка и печать | copy сайта |
 | copy.dictationUnavailable | La dictée n'est pas disponible. Vous pouvez écrire votre question. | Диктовка и чтение | copy сайта |
 | copy.dictationNotice | Votre voix peut être envoyée au service de reconnaissance du navigateur. Évitez de dicter des informations personnelles. | Диктовка и чтение | copy сайта |
 | copy.printPrivacy | Ce document ne demande ni le nom ni les coordonnées du patient. | Печать | copy сайта |
 | copy.printEligibility | Seule l'équipe de l'étude peut dire si la participation est possible. | Печать | copy сайта |
-| copy.printOriginal | Critères du registre, en langue originale | Печать | copy сайта |
+| copy.printOriginal | Pour votre médecin : critères du registre, en anglais | Печать | copy сайта |
 | copy.printSimple | En termes simples | Печать | copy сайта |
 | copy.printContact | Contacts indiqués au registre | Печать | copy сайта |
 | copy.printQuestions | Questions pour le médecin | Печать | copy сайта |
 | copy.placeboClose | Votre proche pourrait recevoir un {placebo}, un produit sans effet. | Полная карточка исследования | copy сайта |
 | copy.glossaryImpactClose | Ce que cela change pour votre proche | Диалоги и лексикон | copy сайта |
 | copy.emailSubject | Demande d'information sur l'étude {id} | Подготовка | copy сайта |
-| copy.questionsTitle | Vos questions pour votre médecin | Подготовка | copy сайта |
+| copy.questionsTitle | Questions pour votre médecin | Подготовка | copy сайта |
 | copy.questionsOnlyIntro | Vous pouvez imprimer ces questions et en parler avec votre médecin. | Подготовка | copy сайта |
-| copy.viewQuestions | Voir les questions | Неизвестный диагноз; Ответ на сообщение; Результаты | copy сайта |
+| copy.viewQuestions | Voir les questions | Неизвестный диагноз; Ответ на сообщение | copy сайта |
 | copy.distanceIntroMe | Aucun centre proche ne correspond à vos préférences. Votre médecin peut vous aider à discuter des prochaines étapes. | Подготовка | copy сайта |
 | copy.distanceIntroClose | Aucun centre près de votre proche ne correspond à vos choix. Parlez des prochaines étapes avec son médecin. | Подготовка | copy сайта |
 | copy.distanceQ1Me | Quelles options de participation adaptées sont possibles pour moi, sans centre proche ? | Подготовка | copy сайта |
@@ -98,44 +97,83 @@
 | copy.distanceQ3Me | Quelle est la prochaine étape à discuter maintenant ? | Подготовка | copy сайта |
 | copy.distanceQ3Close | Quelle est la prochaine étape à discuter maintenant pour mon proche ? | Подготовка | copy сайта |
 | copy.backResults | Retour aux résultats | Подготовка | copy сайта |
-| copy.evidenceCount | {n} phrases avec une citation du registre | Полная карточка исследования | copy сайта |
-| copy.editorialCount | {n} éléments rédactionnels, sans citation du registre | Полная карточка исследования | copy сайта |
-| copy.aiLabel | Texte rédigé par IA, avec sources quand elles existent | Полная карточка исследования | copy сайта |
-| copy.evidenceBody | Le symbole de source ouvre la citation. Les questions et explications rédactionnelles sans citation ne sont pas comptées. | Сайт | copy сайта |
+| copy.evidenceCount | {n} phrases reliées au registre | Полная карточка исследования | copy сайта |
+| copy.editorialCount | {n} questions ou explications générales, sans citation | Полная карточка исследования | copy сайта |
+| copy.aiLabel | Écrit à l'avance par une IA, à partir du registre | Полная карточка исследования | copy сайта |
+| copy.evidenceBody | Touchez le symbole de source pour lire la phrase du registre, en anglais. Les questions et explications générales ne viennent pas du registre. | Сайт | copy сайта |
 | copy.phaseEarlyLabel | Phase 1 précoce | Полная карточка исследования | copy сайта |
-| copy.counterExplore | {n} études à explorer | Диалог | copy сайта |
-| copy.counterFrance | {n} études qui recrutent en France | Диалог | copy сайта |
-| copy.counterDiagnosis | {n} études pour votre diagnostic | Диалог | copy сайта |
-| copy.counterAge | {n} études pour votre âge | Диалог | copy сайта |
-| copy.counterNear | {n} études à 150 km maximum | Диалог | copy сайта |
+| copy.counterExplore | {n} études sur le diabète au départ | Диалог | copy сайта |
+| copy.counterFrance | {n} études restent : elles recrutent en France | Диалог | copy сайта |
+| copy.counterDiagnosis | {n} études restent pour votre diagnostic | Диалог | copy сайта |
+| copy.counterAge | {n} études restent pour votre âge | Диалог | copy сайта |
+| copy.counterNear | {n} études restent, à moins de 150 km de votre ville | Диалог | copy сайта |
 | copy.counterOther | {n} études disponibles à explorer | Диалог | copy сайта |
 | copy.nearClose | Près de chez mon proche | Диалог | copy сайта |
+| copy.brandNote | Études cliniques, en clair | Оболочка сайта | copy сайта |
+| copy.dialogEyebrow | Eclaire | Диалоги | copy сайта |
+| copy.verifiedSelection | Eclaire a trié les études selon vos réponses. Une étude peut avoir sa propre limite d'âge dans la tranche {tranche}. Seule l'équipe de l'étude peut dire si vous pouvez participer. Les distances sont à vol d'oiseau. | Сайт | copy сайта |
+| copy.emptyButton | 3 questions pour le médecin | Результаты | copy сайта |
+| copy.unknownIntroMe | La recherche d'études dépend du diagnostic. Voici 3 questions à poser à votre médecin. | Неизвестный диагноз | copy сайта |
+| copy.unknownIntroClose | La recherche d'études dépend du diagnostic. Voici 3 questions que votre proche peut poser à son médecin. | Неизвестный диагноз | copy сайта |
+| copy.prepareButton | Préparer le message et le rendez-vous | Полная карточка исследования | copy сайта |
+| copy.citationIntro | Phrase exacte du registre officiel, en anglais. C'est la source de l'explication. | Цитата источника | copy сайта |
+| copy.glossaryIntro | Touchez un mot pour lire son explication. | Диалоги и лексикон | copy сайта |
+| copy.updatedLabel | Dernière modification par l'équipe de l'étude : {date} | Полная карточка исследования | copy сайта |
+| copy.omittedOne | 1 phrase retirée : elle n'a pas passé la vérification. | Полная карточка исследования | copy сайта |
+| copy.omittedMany | {n} phrases retirées : elles n'ont pas passé la vérification. | Полная карточка исследования | copy сайта |
+| copy.waitingLabel | Pour information : pas ouvertes en France ({n}) | Результаты | copy сайта |
+| copy.waitingStatus | A des centres en France, qui ne recrutent pas encore | Статусы исследований | copy сайта |
+| copy.noCenterStatus | N'a aucun centre en France | Статусы исследований | copy сайта |
+| copy.etiquette_observation | Observation | Карточки исследований | copy сайта |
+| copy.phrase_observation | Pas de nouveau traitement. | Тип исследования | copy сайта |
+| copy.etiquette_traitement | Traitement | Карточки исследований | copy сайта |
+| copy.phrase_traitement | Teste un traitement. | Тип исследования | copy сайта |
+| copy.mention_placebo | · placebo possible (produit sans substance active) | Карточки исследований | copy сайта |
+| copy.preference_observe | Pas de nouveau traitement | Диалог | copy сайта |
+| copy.preference_peu_importe | Tout m'intéresse | Диалог | copy сайта |
+| copy.preference_ne_sait_pas | Je ne sais pas encore | Диалог | copy сайта |
+| copy.ville_autre_liste | Ma ville n'est pas dans la liste | Диалог; Игра: вопросы | copy сайта |
+| copy.ville_ne_pas_dire | Je préfère ne pas dire | Диалог; Игра: вопросы | copy сайта |
+| copy.routeLabels.0 | Répondre | Маршрут | copy сайта |
+| copy.routeLabels.1 | Résultats | Маршрут | copy сайта |
+| copy.routeLabels.2 | Comprendre | Маршрут | copy сайта |
+| copy.routeLabels.3 | Préparer | Маршрут | copy сайта |
+| copy.emptyQuestionsMe.0 | Connaissez-vous des études à l'hôpital qui pourraient me convenir ? | Подготовка | copy сайта |
+| copy.emptyQuestionsMe.1 | Où puis-je chercher d'autres études ? | Подготовка | copy сайта |
+| copy.emptyQuestionsMe.2 | Une étude plus loin, avec des trajets, serait-elle possible pour moi ? | Подготовка | copy сайта |
+| copy.emptyQuestionsClose.0 | Connaissez-vous des études à l'hôpital qui pourraient convenir à mon proche ? | Подготовка | copy сайта |
+| copy.emptyQuestionsClose.1 | Où pouvons-nous chercher d'autres études ? | Подготовка | copy сайта |
+| copy.emptyQuestionsClose.2 | Une étude plus loin, avec des trajets, serait-elle possible pour mon proche ? | Подготовка | copy сайта |
+| copy.prepareIntroClose | Tout pour préparer le rendez-vous de votre proche avec son médecin. | Подготовка | copy сайта |
+| copy.selectionTitle | Comment ces études ont été triées | Результаты | copy сайта |
+| copy.verifiedSelectionClose | Eclaire a trié les études selon les réponses que vous avez données pour votre proche. Une étude peut avoir sa propre limite d'âge dans la tranche {tranche}. Seule l'équipe de l'étude peut dire si votre proche peut participer. Les distances sont à vol d'oiseau. | Сайт | copy сайта |
+| copy.recruitingLabel | Recrute selon le registre | Сайт | copy сайта |
 | glossary.placebo.0 | Un produit qui ne contient pas la substance active étudiée. | Лексикон | copy сайта |
-| glossary.placebo.1 | Vous pourriez le recevoir à la place du traitement étudié. Demandez à l’équipe si vos soins habituels sont maintenus. | Лексикон | copy сайта |
+| glossary.placebo.1 | Vous pourriez le recevoir à la place du traitement étudié. Dans beaucoup d'études, vos soins habituels continuent. Demandez à l'équipe ce qui est prévu. | Лексикон | copy сайта |
 | glossary.étude observationnelle.0 | Une étude qui suit la santé ou les soins courants, sans donner de nouveau traitement. | Лексикон | copy сайта |
 | glossary.étude observationnelle.1 | Il peut tout de même y avoir des rendez-vous et des prélèvements. | Лексикон | copy сайта |
-| glossary.phase 2.0 | Une étape où l’on étudie l’effet du traitement et ses effets indésirables. | Лексикон | copy сайта |
-| glossary.phase 2.1 | Son efficacité n’est pas encore établie. | Лексикон | copy сайта |
-| glossary.phase 3.0 | Une étude comparative menée sur un groupe de participants plus large. | Лексикон | copy сайта |
-| glossary.phase 3.1 | Demandez à quoi le traitement est comparé. | Лексикон | copy сайта |
-| glossary.randomisé.0 | Le groupe de chaque participant est fixé par tirage au sort. | Лексикон | copy сайта |
-| glossary.randomisé.1 | Vous ne choisissez pas votre groupe. | Лексикон | copy сайта |
-| glossary.double aveugle.0 | Ni le participant ni l’équipe qui le suit ne savent à quel groupe il appartient pendant l’étude. | Лексикон | copy сайта |
-| glossary.double aveugle.1 | Demandez comment cette information peut être révélée en cas de besoin. | Лексикон | copy сайта |
-| glossary.critères d'inclusion.0 | Les conditions à remplir pour participer. | Лексикон | copy сайта |
-| glossary.critères d'inclusion.1 | Même si une étude apparaît dans votre sélection, l’équipe les vérifie au cas par cas. | Лексикон | copy сайта |
+| glossary.phase 2.0 | Une étape où l'on regarde si le traitement agit, et ses effets secondaires. | Лексикон | copy сайта |
+| glossary.phase 2.1 | On ne sait pas encore si ce traitement est efficace. | Лексикон | copy сайта |
+| glossary.phase 3.0 | Une étape où l'on compare le traitement à un autre traitement ou à un placebo, chez beaucoup plus de personnes qu'aux étapes d'avant. | Лексикон | copy сайта |
+| glossary.phase 3.1 | Demandez à l'équipe à quoi le traitement est comparé. | Лексикон | copy сайта |
+| glossary.randomisé.0 | Le groupe de chaque participant est choisi au hasard, comme à pile ou face. | Лексикон | copy сайта |
+| glossary.randomisé.1 | Ni vous ni votre médecin ne choisissez le groupe dans lequel vous serez. | Лексикон | copy сайта |
+| glossary.double aveugle.0 | Pendant l'étude, ni vous ni l'équipe qui vous suit ne savez dans quel groupe vous êtes. | Лексикон | copy сайта |
+| glossary.double aveugle.1 | En cas d'urgence médicale, l'équipe peut savoir ce que vous recevez. Demandez comment cela se passe. | Лексикон | copy сайта |
+| glossary.critères d'inclusion.0 | Les conditions à remplir pour participer à une étude. | Лексикон | copy сайта |
+| glossary.critères d'inclusion.1 | Même si une étude apparaît dans vos résultats, c'est l'équipe qui vérifie ces conditions avec vous. | Лексикон | copy сайта |
 | glossary.consentement éclairé.0 | On vous explique l’étude, puis vous donnez ou non votre accord. | Лексикон | copy сайта |
 | glossary.consentement éclairé.1 | Vous pouvez poser des questions et réfléchir avant de répondre. | Лексикон | copy сайта |
-| glossary.investigateur.0 | Le spécialiste responsable de la conduite de l’étude dans le centre. | Лексикон | copy сайта |
-| glossary.investigateur.1 | C’est à lui que vous pouvez vous adresser au sujet de la participation. | Лексикон | copy сайта |
-| glossary.promoteur.0 | L’organisme chargé d’organiser et de financer l’étude. | Лексикон | copy сайта |
-| glossary.promoteur.1 | Son nom figure dans les documents de l’étude. | Лексикон | copy сайта |
-| glossary.HbA1c.0 | Une analyse qui reflète le niveau moyen de sucre sur les derniers mois. | Лексикон | copy сайта |
-| glossary.HbA1c.1 | Vous pouvez en discuter le résultat avec votre médecin. | Лексикон | copy сайта |
-| glossary.IMC.0 | Indice de masse corporelle, obtenu avec le poids et la taille. | Лексикон | copy сайта |
-| glossary.IMC.1 | Une étude peut l’utiliser comme critère d’inclusion. | Лексикон | copy сайта |
-| glossary.chirurgie bariatrique.0 | Une opération pratiquée dans certaines situations d’obésité. | Лексикон | copy сайта |
-| glossary.chirurgie bariatrique.1 | Les risques et le suivi après l’opération sont à discuter. | Лексикон | copy сайта |
+| glossary.investigateur.0 | Le spécialiste responsable de l'étude dans le centre. | Лексикон | copy сайта |
+| glossary.investigateur.1 | C'est à lui que vous pouvez poser vos questions sur la participation. | Лексикон | copy сайта |
+| glossary.promoteur.0 | L'organisme qui organise et finance l'étude, souvent un laboratoire pharmaceutique ou un hôpital. | Лексикон | copy сайта |
+| glossary.promoteur.1 | Son nom est indiqué dans le registre. | Лексикон | copy сайта |
+| glossary.HbA1c.0 | Une prise de sang courante quand on a un diabète. Elle reflète le niveau moyen de sucre dans le sang sur les 2 à 3 derniers mois. | Лексикон | copy сайта |
+| glossary.HbA1c.1 | Vous pouvez parler de votre résultat avec votre médecin. | Лексикон | copy сайта |
+| glossary.IMC.0 | L'indice de masse corporelle : le poids en kilos divisé par la taille en mètres au carré (la taille multipliée par elle-même). | Лексикон | copy сайта |
+| glossary.IMC.1 | Par exemple, 90 kg et 1,70 m donnent un IMC d'environ 31. Une étude peut s'en servir pour décider qui peut participer. | Лексикон | copy сайта |
+| glossary.chirurgie bariatrique.0 | Une opération de l'estomac ou de l'intestin pour perdre du poids, en cas d'obésité importante. | Лексикон | copy сайта |
+| glossary.chirurgie bariatrique.1 | Quand elle vise aussi le diabète de type 2, on parle souvent de chirurgie métabolique : c'est la même famille d'opérations. Les risques et le suivi sont à discuter avec l'équipe. | Лексикон | copy сайта |
 | glossary.insuline.0 | Une hormone qui régule le sucre dans le sang, aussi utilisée comme médicament. | Лексикон | copy сайта |
 | glossary.insuline.1 | Ne modifiez pas votre traitement de vous-même. | Лексикон | copy сайта |
 | glossary.glycémie.0 | Le taux de sucre dans le sang à un moment donné. | Лексикон | copy сайта |
@@ -144,32 +182,28 @@
 | glossary.effets secondaires.1 | L’équipe explique ce qu’il faut surveiller et qui contacter. | Лексикон | copy сайта |
 | glossary.étude clinique.0 | Une recherche menée avec des volontaires pour mieux comprendre une maladie ou tester un soin. | Лексикон | copy сайта |
 | glossary.étude clinique.1 | Vous participez seulement si vous le souhaitez, et l’équipe vous explique tout avant de commencer. | Лексикон | copy сайта |
-| glossary.étude interventionnelle.0 | Une étude où l’on teste un médicament, un soin ou un conseil pour voir son effet. | Лексикон | copy сайта |
-| glossary.étude interventionnelle.1 | Votre prise en charge peut changer pendant l’étude, les détails sont à demander à l’équipe. | Лексикон | copy сайта |
-| glossary.randomisé (tirage au sort).0 | Le groupe de chaque participant est choisi au hasard, comme à pile ou face. | Лексикон | copy сайта |
-| glossary.randomisé (tirage au sort).1 | Ni vous ni votre médecin ne choisissez le groupe dans lequel vous serez. | Лексикон | copy сайта |
-| glossary.groupe (bras).0 | Une partie des participants, traitée de la même façon, que l’on compare aux autres groupes. | Лексикон | copy сайта |
-| glossary.groupe (bras).1 | Selon l’étude, votre groupe est choisi par tirage au sort ou selon votre situation. | Лексикон | copy сайта |
-| glossary.critères d’inclusion.0 | La liste des situations de santé qui permettent d’entrer dans une étude. | Лексикон | copy сайта |
-| glossary.critères d’inclusion.1 | Remplir certains critères ne suffit pas toujours, seule l’équipe peut confirmer votre participation. | Лексикон | copy сайта |
-| glossary.suivi.0 | L’ensemble des rendez-vous, examens et appels prévus pendant et parfois après l’étude. | Лексикон | copy сайта |
-| glossary.suivi.1 | Prévoyez du temps pour ces rendez-vous, leur nombre est à demander à l’équipe. | Лексикон | copy сайта |
-| glossary.retrait de l’étude.0 | Le fait d’arrêter votre participation, à tout moment, sans avoir à vous justifier. | Лексикон | copy сайта |
-| glossary.retrait de l’étude.1 | Arrêter l’étude ne change rien à la qualité de vos soins habituels. | Лексикон | copy сайта |
-| glossary.sleeve.0 | Opération qui retire une grande partie de l'estomac. Il reste un estomac étroit. | Лексикон | copy сайта |
-| glossary.sleeve.1 | Cela implique une opération, puis un suivi médical. | Лексикон | copy сайта |
-| glossary.bypass.0 | Opération qui crée une petite poche dans l'estomac, reliée à l'intestin grêle en contournant une partie. | Лексикон | copy сайта |
-| glossary.bypass.1 | Le trajet des aliments change. Cela implique une opération, puis un suivi. | Лексикон | copy сайта |
-| glossary.chirurgie métabolique.0 | Opération du système digestif qui vise à améliorer le métabolisme, y compris en cas de diabète de type 2. | Лексикон | copy сайта |
-| glossary.chirurgie métabolique.1 | Le résultat varie selon chaque personne. La guérison n'est pas garantie. | Лексикон | copy сайта |
-| glossary.rémission.0 | Les mesures de la maladie passent sous un seuil défini. | Лексикон | copy сайта |
-| glossary.rémission.1 | Cela ne garantit pas une guérison définitive. Le suivi reste nécessaire. | Лексикон | copy сайта |
-| glossary.phase précoce 1.0 | Étape de recherche très précoce, avant la phase 1 habituelle. Elle étudie l'effet d'une substance avec une exposition limitée. | Лексикон | copy сайта |
-| glossary.phase précoce 1.1 | Cette étude n'a pas pour but de traiter la personne qui y participe. | Лексикон | copy сайта |
+| glossary.étude interventionnelle.0 | Une étude qui teste un médicament, une opération, un appareil ou un changement de mode de vie, comme un programme d'alimentation. | Лексикон | copy сайта |
+| glossary.étude interventionnelle.1 | Vos soins peuvent changer pendant l'étude. Demandez les détails à l'équipe. | Лексикон | copy сайта |
+| glossary.groupe (bras).0 | Une partie des participants, qui reçoivent tous la même chose, et que l'on compare aux autres groupes. Les chercheurs disent aussi « bras ». | Лексикон | copy сайта |
+| glossary.groupe (bras).1 | Selon l'étude, votre groupe est choisi par tirage au sort ou selon votre situation. | Лексикон | copy сайта |
+| glossary.suivi.0 | Tous les rendez-vous, examens et appels prévus pendant l'étude, et parfois après. | Лексикон | copy сайта |
+| glossary.suivi.1 | Ces rendez-vous prennent du temps. Demandez à l'équipe combien il y en a. | Лексикон | copy сайта |
+| glossary.retrait de l’étude.0 | Vous pouvez quitter l'étude à tout moment, sans avoir à vous justifier. | Лексикон | copy сайта |
+| glossary.retrait de l’étude.1 | Vos soins habituels restent les mêmes. Ce qui a déjà été fait, comme une opération, ne s'annule pas. | Лексикон | copy сайта |
+| glossary.sleeve.0 | Opération qui retire une grande partie de l'estomac et laisse un estomac étroit. En français : gastrectomie longitudinale. | Лексикон | copy сайта |
+| glossary.sleeve.1 | Elle est définitive. Elle demande une opération, puis un suivi médical. | Лексикон | copy сайта |
+| glossary.bypass.0 | Opération qui crée une petite poche dans l'estomac, reliée à l'intestin grêle. En français : court-circuit gastrique. | Лексикон | copy сайта |
+| glossary.bypass.1 | Les aliments ne passent plus par la plus grande partie de l'estomac ni par le début de l'intestin. Il faut une opération, puis un suivi. | Лексикон | copy сайта |
+| glossary.chirurgie métabolique.0 | Une opération de l'estomac ou de l'intestin (sleeve, bypass), faite pour mieux contrôler le diabète de type 2 et le poids. | Лексикон | copy сайта |
+| glossary.chirurgie métabolique.1 | Le résultat varie d'une personne à l'autre. La guérison n'est pas garantie. | Лексикон | copy сайта |
+| glossary.rémission.0 | Pour le diabète de type 2 : l'HbA1c (prise de sang qui reflète le sucre des derniers mois) reste sous 6,5 % pendant au moins 3 mois, sans médicament contre le diabète. | Лексикон | copy сайта |
+| glossary.rémission.1 | Ce n'est pas une guérison définitive. Le suivi reste nécessaire. | Лексикон | copy сайта |
+| glossary.phase précoce 1.0 | Une étape très précoce, avant la phase 1 : on donne de très petites doses à quelques personnes pour voir comment le corps réagit. | Лексикон | copy сайта |
+| glossary.phase précoce 1.1 | Ce type d'étude ne cherche pas à soigner les participants. | Лексикон | copy сайта |
 | glossary.phase 1.0 | Première étape des essais chez l'humain. Elle étudie la sécurité et les doses. | Лексикон | copy сайта |
 | glossary.phase 1.1 | Un bénéfice pour la santé n'est pas démontré à ce stade. | Лексикон | copy сайта |
-| glossary.phase 4.0 | Étude menée après la mise sur le marché d'un médicament, sur son utilisation et sa sécurité. | Лексикон | copy сайта |
-| glossary.phase 4.1 | Demandez les détails du protocole à l'équipe de recherche. | Лексикон | copy сайта |
+| glossary.phase 4.0 | Une étude sur un médicament déjà autorisé et vendu, pour suivre son utilisation et sa sécurité. | Лексикон | copy сайта |
+| glossary.phase 4.1 | Demandez à l'équipe comment se déroule l'étude : rendez-vous, examens, durée. | Лексикон | copy сайта |
 | email.me | Bonjour,<br><br>Je m'intéresse à l'étude {id}. Le recrutement est-il ouvert dans votre centre en France ? Quelle est la prochaine étape, et que dois-je aborder avec mon médecin ?<br><br>Cordialement | Подготовка: письмо | copy сайта |
 | email.close | Bonjour,<br><br>Je me renseigne pour un proche sur l'étude {id}. Le recrutement est-il ouvert dans votre centre en France ? Quelle est la prochaine étape, et que faut-il aborder avec son médecin ?<br><br>Cordialement | Подготовка: письмо | copy сайта |
 | controls.back | Retour | Диалог; Игра: вопросы; Подготовка | copy сайта |
@@ -180,13 +214,13 @@
 | controls.savedStudy | Dans mon carnet | Полная карточка исследования | copy сайта |
 | controls.readStudy | Relire la fiche | Подготовка | copy сайта |
 | controls.remove | Retirer | Подготовка | copy сайта |
-| controls.sourceTitle | Voir la source du titre | Полная карточка исследования | copy сайта |
+| controls.sourceTitle | Voir le titre original | Полная карточка исследования | copy сайта |
 | controls.sourceOriginal | Citation en anglais | Цитата источника | copy сайта |
 | controls.glossary | Lexique | Полная карточка исследования | copy сайта |
 | controls.otherDiseases | Autres maladies | Главная; Результаты | copy сайта |
 | controls.seeStudy | Voir l'étude | Результаты | copy сайта |
 | controls.seeRegistry | Voir le registre | Цитата источника | copy сайта |
-| controls.seeContacts | Contacts du registre | Печать; Подготовка | copy сайта |
+| controls.seeContacts | Contacts indiqués au registre | Печать; Подготовка | copy сайта |
 | controls.addQuestion | Ajouter une question | Подготовка: вопросы | copy сайта |
 | controls.newQuestionPlaceholder | Votre question… | Подготовка: вопросы | copy сайта |
 | controls.dictation | Dicter ma question | Главная, диалог | copy сайта |
@@ -399,20 +433,20 @@
 | interface.statusCompleted | Terminée | Статусы исследований | была в коде |
 | interface.statusStopped | Arrêtée | Статусы исследований | была в коде |
 | interface.statusRecruitingFrance | Recrute en France | Статусы исследований | была в коде |
-| interface.statusWaitingFrance | Pas encore ouverte en France | Статусы исследований | была в коде |
-| interface.statusNoFrance | Pas de centre en France | Статусы исследований | была в коде |
+| interface.statusWaitingFrance | Pas encore ouverte en France | Сайт | была в коде |
+| interface.statusNoFrance | Pas de centre en France | Сайт | была в коде |
 | interface.observationFull | Cette étude ne teste pas de nouveau traitement : elle observe. | Тип исследования | была в коде |
-| interface.observationShort | Elle observe, sans nouveau traitement | Тип исследования | была в коде |
+| interface.observationShort | Elle observe, sans nouveau traitement | Сайт | была в коде |
 | interface.interventionFull | Cette étude teste un traitement. | Тип исследования | была в коде |
-| interface.interventionShort | Elle teste un traitement | Тип исследования | была в коде |
-| interface.dateUnknown | Date non précisée | Дата исследования; Полная карточка исследования | была в коде |
+| interface.interventionShort | Elle teste un traitement | Сайт | была в коде |
+| interface.dateUnknown | Date non précisée | Дата исследования | была в коде |
 | interface.whoQuestion | Pour qui cherchez-vous ? | Диалог | была в коде |
-| interface.diagnosisClose | Quel est le diagnostic de votre proche ? | Диалог; Игра: вопросы | была в коде |
-| interface.diagnosisMe | Quel est votre diagnostic ? | Диалог; Игра: вопросы | была в коде |
+| interface.diagnosisClose | Quel diagnostic a reçu votre proche ? | Диалог; Игра: вопросы | была в коде |
+| interface.diagnosisMe | Quel diagnostic vous a-t-on donné ? | Диалог; Игра: вопросы | была в коде |
 | interface.ageClose | Quel âge a votre proche ? | Диалог; Игра: вопросы | была в коде |
 | interface.ageMe | Quel âge avez-vous ? | Диалог | была в коде |
-| interface.cityClose | Près de quelle ville habite votre proche ? | Диалог; Игра: вопросы | была в коде |
-| interface.cityMe | Près de quelle ville habitez-vous ? | Диалог; Игра: вопросы | была в коде |
+| interface.cityClose | Où habite votre proche ? | Диалог; Игра: вопросы | была в коде |
+| interface.cityMe | Près de quelle ville ? | Диалог; Игра: вопросы | была в коде |
 | interface.preferenceClose | Qu'est-ce qui compte pour votre proche ? | Диалог | была в коде |
 | interface.preferenceMe | Qu'est-ce qui compte pour vous ? | Диалог | была в коде |
 | interface.whoMe | Pour moi | Диалог | была в коде |
@@ -422,12 +456,12 @@
 | interface.type1 | Diabète de type 1 | Диалог; Игра: вопросы; Контекст из ответов: подготовка и печать | была в коде |
 | interface.otherDisease | Une autre maladie | Диалог; Игра: вопросы | была в коде |
 | interface.ageUnknown | Je préfère ne pas dire | Диалог; Игра: вопросы | была в коде |
-| interface.cityUnknown | Autre / je préfère ne pas dire | Диалог; Игра: вопросы | была в коде |
+| interface.cityUnknown | Autre / je préfère ne pas dire | Сайт | была в коде |
 | interface.nearMe | Près de chez moi | Диалог | была в коде |
-| interface.observeChoice | Sans nouveau traitement | Диалог | была в коде |
-| interface.anyChoice | Peu importe | Диалог | была в коде |
-| interface.studyObserve | Observer | Карточки исследований | была в коде |
-| interface.studyEvaluate | Évaluer | Карточки исследований | была в коде |
+| interface.observeChoice | Sans nouveau traitement | Сайт | была в коде |
+| interface.anyChoice | Peu importe | Сайт | была в коде |
+| interface.studyObserve | Observer | Сайт | была в коде |
+| interface.studyEvaluate | Évaluer | Сайт | была в коде |
 | interface.forClose | Pour votre proche | Результаты | была в коде |
 | interface.forMe | Pour vous | Результаты | была в коде |
 | interface.france | France | Результаты | была в коде |
@@ -442,7 +476,7 @@
 | interface.tileParticipationClose | Que fera votre proche ? | Полная карточка исследования | была в коде |
 | interface.tileParticipationMe | Qu'attend-&lt;wbr&gt;on de moi ? | Полная карточка исследования | была в коде |
 | interface.tileCost | Combien ça coûte ? | Полная карточка исследования | была в коде |
-| interface.tileCostBody | En France, les examens liés à l'étude sont payés par l'organisme qui la mène. | Полная карточка исследования | была в коде |
+| interface.tileCostBody | En France, les examens liés à l'étude sont pris en charge par le promoteur. | Полная карточка исследования | была в коде |
 | interface.tileWhere | Où aller ? | Полная карточка исследования | была в коде |
 | interface.placeboMe | Vous pourriez recevoir un {placebo}, un produit sans effet. | Полная карточка исследования | была в коде |
 | interface.humanReviewed | Texte relu par un humain | Полная карточка исследования | была в коде |
@@ -453,17 +487,17 @@
 | interface.introTitle | Une étude clinique, c'est quoi ? | Диалоги и лексикон | была в коде |
 | interface.printQuestions | Imprimer mes questions | Неизвестный диагноз; Подготовка | была в коде |
 | interface.restart | Revenir au début | Неизвестный диагноз | была в коде |
-| interface.threeQuestions | Les 3 questions | Результаты | была в коде |
+| interface.threeQuestions | Les 3 questions | Сайт | была в коде |
 | interface.studies | Mes études | Полная карточка исследования | была в коде |
 | interface.listen | Écouter | Полная карточка исследования | была в коде |
-| interface.prepareNext | Préparer la suite | Полная карточка исследования | была в коде |
+| interface.prepareNext | Préparer la suite | Подготовка и печать | была в коде |
 | interface.backStudies | Revenir à mes études | Подготовка | была в коде |
 | interface.searchOpen | Chercher une étude ouverte | Другие болезни | была в коде |
 | interface.search | Chercher une étude | Сайт | была в коде |
 | interface.skipContent | Aller au contenu | Оболочка сайта | была в коде |
 | interface.homeAria | Eclaire, accueil | Оболочка сайта | была в коде |
 | interface.brand | eclaire | Оболочка сайта | была в коде |
-| interface.headerNote | Votre carnet de route | Оболочка сайта | была в коде |
+| interface.headerNote | Votre carnet de route | Сайт | была в коде |
 | interface.footerStep | Un pas à la fois. | Оболочка сайта | была в коде |
 | interface.medicalNotice | Ce n'est pas un avis médical. | Оболочка сайта | была в коде |
 | interface.coverEdition | Votre carnet · Édition 2026 | Главная | была в коде |
@@ -473,53 +507,53 @@
 | interface.startUnknown | Je ne connais pas mon diagnostic | Главная | была в коде |
 | interface.composerLabel | Votre question sur les études | Главная, диалог | была в коде |
 | interface.sendQuestion | Envoyer la question | Главная, диалог | была в коде |
-| interface.unknownQuestions | Voici 3 questions à lui poser. | Неизвестный диагноз | была в коде |
-| interface.resultsStep | Étape 02 · Mes études | Результаты | была в коде |
+| interface.unknownQuestions | Voici 3 questions à lui poser. | Диалог и вопросы врачу | была в коде |
+| interface.resultsStep | ÉTAPE 02 · RÉSULTATS | Результаты | была в коде |
 | interface.toExplore | à explorer | Результаты | была в коде |
-| interface.waitingStudies | Pas encore ouvertes en France | Результаты | была в коде |
-| interface.verifiedHeading | Ce qui a été vérifié | Результаты | была в коде |
+| interface.waitingStudies | Pas encore ouvertes en France | Сайт | была в коде |
+| interface.verifiedHeading | Ce qui a été vérifié | Сайт | была в коде |
 | interface.more | En savoir plus | Полная карточка исследования | была в коде |
 | interface.travelReimbursement | Le remboursement des trajets : à demander à l'équipe. | Полная карточка исследования | была в коде |
-| interface.studyStep | Étape 03 · Comprendre | Полная карточка исследования | была в коде |
+| interface.studyStep | ÉTAPE 03 · COMPRENDRE | Полная карточка исследования | была в коде |
 | interface.registry | ClinicalTrials.gov | Печать; Полная карточка исследования | была в коде |
 | interface.nextStep | La prochaine étape | Печать; Полная карточка исследования | была в коде |
 | interface.prepareHeading | Préparer | Подготовка | была в коде |
-| interface.prepareStep | Étape 04 · Préparer | Подготовка | была в коде |
+| interface.prepareStep | ÉTAPE 04 · PRÉPARER | Подготовка | была в коде |
 | interface.inNotebook | Dans votre carnet | Подготовка | была в коде |
-| interface.openEmail | Ouvrir dans ma messagerie | Подготовка | была в коде |
+| interface.openEmail | Ouvrir dans mon e-mail | Подготовка | была в коде |
 | interface.nadiaTexts | Les textes de Nadia | Другие болезни | была в коде |
-| interface.dialogNotebook | Votre carnet Eclaire | Диалоги | была в коде |
+| interface.dialogNotebook | Votre carnet Eclaire | Сайт | была в коде |
 | interface.citationAria | Voir la citation du registre | Цитаты | была в коде |
 | interface.aboutAria | À propos d’Eclaire | Оболочка сайта | была в коде |
 | interface.removeQuestionAria | Retirer cette question | Подготовка: вопросы | была в коде |
 | interface.routeAria | Votre parcours | Маршрут | была в коде |
-| interface.routeLabels.0 | Parler | Маршрут | была в коде |
-| interface.routeLabels.1 | Mes études | Маршрут | была в коде |
-| interface.routeLabels.2 | Comprendre | Маршрут | была в коде |
-| interface.routeLabels.3 | Préparer | Маршрут | была в коде |
-| interface.homePrivacy | Ne donnez ni votre nom ni vos coordonnées.<br>Nous ne gardons pas vos réponses. | Главная | была в коде |
-| interface.ageYears | {age} ans | Диалог; Контекст из ответов: подготовка и печать; Результаты | была в коде |
+| interface.routeLabels.0 | Parler | Сайт | была в коде |
+| interface.routeLabels.1 | Mes études | Сайт | была в коде |
+| interface.routeLabels.2 | Comprendre | Сайт | была в коде |
+| interface.routeLabels.3 | Préparer | Сайт | была в коде |
+| interface.homePrivacy | Ne donnez ni votre nom ni vos coordonnées.<br>Nous ne gardons pas vos réponses. | Сайт | была в коде |
+| interface.ageYears | {age} ans | Диалог; Контекст из ответов: подготовка и печать | была в коде |
 | interface.questionProgress | Question {current} sur 5 | Диалог | была в коде |
-| interface.unknownBodyClose | Sans diagnostic, je ne peux pas chercher pour votre proche. | Неизвестный диагноз | была в коде |
-| interface.unknownBodyMe | Sans diagnostic, je ne peux pas chercher pour vous. | Неизвестный диагноз | была в коде |
-| interface.placeboPossible |  · placebo possible | Карточки исследований | была в коде |
+| interface.unknownBodyClose | Sans diagnostic, je ne peux pas chercher pour votre proche. | Диалог и вопросы врачу | была в коде |
+| interface.unknownBodyMe | Sans diagnostic, je ne peux pas chercher pour vous. | Диалог и вопросы врачу | была в коде |
+| interface.placeboPossible |  · placebo possible | Сайт | была в коде |
 | interface.studyOpenAria | Comprendre : {title} | Карточки исследований | была в коде |
-| interface.verifiedBodyClose | Seule l'équipe de l'étude peut dire si votre proche peut participer. Nous avons vérifié : âge, ville, recrutement en France. | Результаты | была в коде |
-| interface.verifiedBodyMe | Seule l'équipe de l'étude peut dire si vous pouvez participer. Nous avons vérifié : âge, ville, recrutement en France. | Результаты | была в коде |
+| interface.verifiedBodyClose | Seule l'équipe de l'étude peut dire si votre proche peut participer. Nous avons vérifié : âge, ville, recrutement en France. | Сайт | была в коде |
+| interface.verifiedBodyMe | Seule l'équipe de l'étude peut dire si vous pouvez participer. Nous avons vérifié : âge, ville, recrutement en France. | Сайт | была в коде |
 | interface.openNotebook | Ouvrir mon carnet ({n}) | Результаты | была в коде |
 | interface.distanceKm | {n} km | Место исследования | была в коде |
 | interface.distanceFrom | Depuis {city} · distances à vol d’oiseau | Полная карточка: центры | была в коде |
 | interface.otherCentres | Voir les {n} autres centres | Полная карточка: центры | была в коде |
 | interface.ageCheck | Âge à vérifier avec l’équipe | Полная карточка исследования | была в коде |
-| interface.registryUpdated | Registre mis à jour le {date} | Полная карточка исследования | была в коде |
-| interface.hiddenSentences | {n} phrases non vérifiées ne sont pas affichées. | Полная карточка исследования | была в коде |
+| interface.registryUpdated | Registre mis à jour le {date} | Сайт | была в коде |
+| interface.hiddenSentences | {n} phrases non vérifiées ne sont pas affichées. | Сайт | была в коде |
 | interface.stampsMe.0 | J'ai lu la fiche | Подготовка | была в коде |
 | interface.stampsMe.1 | J'ai mes questions | Подготовка | была в коде |
-| interface.stampsMe.2 | J'ai imprimé la feuille pour mon médecin | Подготовка | была в коде |
+| interface.stampsMe.2 | J'ai imprimé la fiche pour mon médecin | Подготовка | была в коде |
 | interface.stampsMe.3 | J'ai écrit au centre | Подготовка | была в коде |
 | interface.stampsClose.0 | J'ai lu la fiche | Подготовка | была в коде |
 | interface.stampsClose.1 | J'ai mes questions | Подготовка | была в коде |
-| interface.stampsClose.2 | J'ai imprimé la feuille pour son médecin | Подготовка | была в коде |
+| interface.stampsClose.2 | J'ai imprimé la fiche pour son médecin | Подготовка | была в коде |
 | interface.stampsClose.3 | J'ai écrit au centre | Подготовка | была в коде |
 | interface.prepareVisitClose | Préparer sa visite | Подготовка | была в коде |
 | interface.prepareVisitMe | Préparer ma visite | Подготовка | была в коде |

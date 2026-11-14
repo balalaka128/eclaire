@@ -1,12 +1,14 @@
+import './browser-test-env.mjs';
 import {webkit} from 'playwright';
 import assert from 'node:assert/strict';
-import {writeFile} from 'node:fs/promises';
+import {writeFile,readFile} from 'node:fs/promises';
 const browser=await webkit.launch({executablePath:'/home/claude/.cache/ms-playwright/webkit-2370/pw_run.sh',headless:true,env:{...process.env,__EGL_VENDOR_LIBRARY_FILENAMES:new URL('./egl-mesa.json',import.meta.url).pathname,EGL_PLATFORM:'surfaceless',LIBGL_ALWAYS_SOFTWARE:'1'}});
 const data={};
+const copy=JSON.parse(await readFile(new URL('../src/copy.json',import.meta.url),'utf8'));
 try{
  const ctx=await browser.newContext({viewport:{width:390,height:844},deviceScaleFactor:3,isMobile:true,hasTouch:true});
  const p=await ctx.newPage();await p.addInitScript(()=>window.print=()=>{});
- await p.goto('http://127.0.0.1:4347',{waitUntil:'networkidle'});
+ await p.goto('http://127.0.0.1:4361',{waitUntil:'networkidle'});
  await p.locator('[data-action="start"][data-value="type2"]').click();
  await p.waitForTimeout(600);
  const me=await p.locator('[data-action="answer"][data-value="me"]').boundingBox();
@@ -29,7 +31,7 @@ try{
  await p.waitForTimeout(350);await p.screenshot({path:'video/round2-reveal-500.png',scale:'css'});
  await p.waitForTimeout(1000);assert.equal(await p.locator('.reveal-scene').count(),0);assert.equal(await p.locator('.study-list .study-card').count(),6);
  await p.locator('.card-open[data-value="NCT06567990"]').click();
- assert.equal(await p.locator('.trust>span').first().textContent(),'Date non précisée');data.emptyDate=true;
+ assert.equal((await p.locator('.trust>span').first().textContent()).replace(/[\u00a0\u202f]/g,' '),copy.copy.updatedLabel.replace('{date}',copy.interface.dateUnknown));data.emptyDate=true;
  await p.locator('[data-action="results"]').first().click();
  await p.locator('.card-open[data-value="NCT05651919"]').click();
  await p.locator('[data-action="prepare-study"]').click();

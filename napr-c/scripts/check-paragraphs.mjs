@@ -1,3 +1,4 @@
+import './browser-test-env.mjs';
 import { webkit } from 'playwright';
 import assert from 'node:assert/strict';
 import { mkdir, readFile } from 'node:fs/promises';
@@ -22,7 +23,7 @@ try {
     window.SpeechSynthesisUtterance = class { constructor(text) { this.text = text; } };
     Object.defineProperty(window, 'speechSynthesis', { value: { speak: value => window.__spoken.push(value.text), cancel() {} } });
   });
-  await page.goto('http://127.0.0.1:4347', { waitUntil: 'networkidle' });
+  await page.goto('http://127.0.0.1:4361', { waitUntil: 'networkidle' });
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.locator('[data-action="start"][data-value="type2"]').click();
   for (const value of ['me', 'type2', '55–64', 'Lyon']) {
