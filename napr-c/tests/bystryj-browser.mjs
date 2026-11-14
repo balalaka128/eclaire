@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import {mkdir,writeFile} from 'node:fs/promises';
 import {webkit} from 'playwright';
+import {browserContextFor} from './browser-context.mjs';
 const origin=process.env.TEST_ORIGIN||'http://127.0.0.1:5471';
 const dir='proverka/zal-polnyj';await mkdir(dir,{recursive:true});
 const browser=await webkit.launch({headless:true,executablePath:process.env.WEBKIT_BIN||'/home/claude/.cache/ms-playwright/webkit-2370/pw_run.sh',env:{...process.env,__EGL_VENDOR_LIBRARY_FILENAMES:new URL('../scripts/egl-mesa.json',import.meta.url).pathname,EGL_PLATFORM:'surfaceless',LIBGL_ALWAYS_SOFTWARE:'1'}});
@@ -10,7 +11,7 @@ const watch=page=>{page.setDefaultTimeout(20000);page.on('pageerror',e=>errors.p
 try{
  const pages=[];
  for(const path of ['salle','vote','vote','animateur']){
-  const mobile=path!=='salle';const context=await browser.newContext({viewport:mobile?{width:390,height:844}:{width:1440,height:900},isMobile:mobile,hasTouch:mobile});
+  const mobile=path!=='salle';const context=await browserContextFor(browser,origin,{viewport:mobile?{width:390,height:844}:{width:1440,height:900},isMobile:mobile,hasTouch:mobile});
   const page=await context.newPage();watch(page);await page.goto(`${origin}/${path}?session=${session}`);pages.push(page);
  }
  const [hall,phone1,phone2,host]=pages;
@@ -93,7 +94,8 @@ try{
  await checkCounts(2,0);assert.deepEqual(rejoinRequests,[1,1]);
  await hall.waitForTimeout(2500);await checkCounts(2,0);
  assert.deepEqual(rejoinRequests,[1,1],'each open phone joins once after reset, not on every poll');
- const home=await browser.newPage({viewport:{width:390,height:844},isMobile:true,hasTouch:true});watch(home);
+ const homeContext=await browserContextFor(browser,origin,{viewport:{width:390,height:844},isMobile:true,hasTouch:true});
+ const home=await homeContext.newPage();watch(home);
  console.log('home');await home.goto(origin,{waitUntil:'networkidle'});await home.locator('#global-search').waitFor();
  assert.equal(await home.locator('.search-badge path').getAttribute('d'),spark);
  // Compare the unchanged search badge with its original SVG rendering.
@@ -119,4 +121,7 @@ try{
  assert.deepEqual(errors,[]);
  await writeFile(`${dir}/checks.json`,JSON.stringify({origin,session,passed:true,counts,geometry,errors,sparkSteps:5,reset:'0/0 response, then open phones rejoin automatically to 2/0',rejoinRequests},null,2)+'\n');
  console.log('PASS: WebKit, two phones, counters, three rounds, reset, five sparks, scrolling, portraits and animated QR geometry');
-}catch(error){console.error(error);throw error;}finally{await browser.close();}
+}catch(error){console.error(error);throw error;}finally{
+ for(const context of browser.contexts())await context.unrouteAll({behavior:'wait'});
+ await browser.close();
+}
