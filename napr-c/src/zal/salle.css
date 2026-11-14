@@ -15,9 +15,7 @@ body.room-mode .qr-code svg {width:100%;height:100%}
 body.room-mode .qr-copy h3 {font-size:30px}
 body.room-mode .qr-copy p {font-size:22px;line-height:1.35;margin:10px 0 12px}
 body.room-mode .qr-copy a {display:block;overflow-wrap:anywhere;font-size:16px;line-height:1.4;color:#d3dccc}
-body.room-mode .live-status {display:flex;flex-direction:column;gap:6px;border-top:1px solid #cbd7bd42;margin-top:24px;padding-top:20px;min-height:92px}
-body.room-mode .vote-total {font:500 32px/1.15 'Bricolage Grotesque Variable',sans-serif;color:var(--ochre)}
-body.room-mode .vote-progress {font-size:20px;color:#d3dccc;min-height:28px}
+body.room-mode .live-status {display:flex;flex-direction:column;gap:6px;margin-top:24px;min-height:92px}
 body.room-mode .hall-question h1 {font-size:clamp(33px,3.2vw,54px);margin:10px 0 20px;line-height:1.06}
 body.room-mode .hall-question .eyebrow {font-size:18px;color:#cfdbc9}
 body.room-mode .study-count {display:flex;align-items:center;gap:15px;margin-bottom:20px;color:#e7d8aa}
@@ -69,7 +67,6 @@ body.room-mode .michel-bubble[data-side="above"]::after {left:var(--tail-x);top:
  body.room-mode .qr-copy h3 {font-size:36px}
  body.room-mode .qr-copy p {font-size:27px}
  body.room-mode .qr-copy a {font-size:19px}
- body.room-mode .vote-total {font-size:40px}
  body.room-mode .hall-question .eyebrow {font-size:24px}
  body.room-mode .study-count strong {font-size:64px}
  body.room-mode .study-count span {font-size:24px}
@@ -88,7 +85,6 @@ body.room-mode .michel-bubble[data-side="above"]::after {left:var(--tail-x);top:
  body.room-mode .qr-code {width:190px;height:190px}
  body.room-mode .qr-copy h3 {font-size:28px}
  body.room-mode .qr-copy p {font-size:20px}
- body.room-mode .vote-total {font-size:29px}
  body.room-mode .hall-intro h1 {font-size:clamp(44px,4.2vw,62px)}
  body.room-mode .hall-intro p {font-size:24px;margin-top:22px}
  body.room-mode .hall-question h1 {font-size:36px;margin-bottom:16px}
@@ -125,8 +121,6 @@ body.room-mode .michel-bubble[data-side="above"]::after {left:var(--tail-x);top:
  body.room-mode .qr-copy p {font-size:18px}
  body.room-mode .qr-copy a {font-size:15px}
  body.room-mode .live-status {text-align:center;margin-top:20px;padding-top:18px}
- body.room-mode .vote-total {font-size:28px}
- body.room-mode .vote-progress {font-size:18px}
  body.room-mode .michel-lane {height:260px;flex-shrink:0;order:2;width:100%}
  body.room-mode .michel-walker {width:138px;height:152px}
  body.room-mode .michel-hop {width:138px;height:152px}
@@ -150,3 +144,7 @@ body.room-mode .study-page-dots i.active {background:var(--ochre)}
  body.room-mode .study-pages {display:grid;gap:14px}
  body.room-mode .study-page-dots {display:none}
 }
+
+body.room-mode .hall .session-counts{margin-top:0;gap:32px}
+body.room-mode .hall .session-counts strong{font:500 60px/1 'Bricolage Grotesque Variable',sans-serif}
+@media(max-width:760px){body.room-mode .hall .session-counts{justify-content:center}}

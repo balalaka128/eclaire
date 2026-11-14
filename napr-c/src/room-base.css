@@ -18,3 +18,10 @@ body.room-mode .lantern-scene{z-index:0}body.room-mode header{position:relative;
 body.room-mode .digit-strip{display:block}
 
 body.room-mode #app{max-width:none;margin:0;padding:0}
+
+/* Shared session participation, kept separate from the study count. */
+body.room-mode .session-counts{display:flex;gap:32px;margin-top:14px;color:var(--paper)}
+body.room-mode .session-counts>div{display:flex;flex-direction:column;align-items:center;gap:4px;min-width:88px}
+body.room-mode .session-counts strong{font-size:48px;line-height:1;font-weight:500;font-variant-numeric:tabular-nums}
+body.room-mode .session-counts small{font-size:15px;line-height:1.2;font-weight:400}
+body.room-mode .session-counts [data-chosen]{text-shadow:0 0 14px #a6d88b66,0 0 28px #a6d88b33}

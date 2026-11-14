@@ -12,14 +12,10 @@ document.title=t('title');
 $('#app').innerHTML=`<main class="console">
  <header>${brand()}<span class="step">00 / 04</span></header>
  <h1>${t('salleTitle')}</h1>
- <section class="stats" aria-live="polite" aria-atomic="true">
-  <div class="present"><span>Connectés</span><strong>–</strong></div>
-  <div class="chosen"><span>Ont choisi</span><strong><b>–</b><small> / <span>–</span></small></strong></div>
- </section>
  <div class="progress" role="progressbar" aria-label="Ont choisi" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div>
  <p class="decision" role="status"></p>
  <section class="options"></section>
- <footer><p class="connection" role="status"></p><button class="next" disabled>Suivant <span aria-hidden="true">→</span></button><button class="reset" disabled>↺ Recommencer</button></footer>
+ <footer><section class="stats" aria-live="polite" aria-atomic="true"><div class="present"><strong data-connected>0</strong><span>${t('roomConnected')}</span></div><div class="chosen"><strong data-chosen>0</strong><span>${t('roomChosen')}</span></div></section><p class="connection" role="status"></p><button class="next" disabled>Suivant <span aria-hidden="true">→</span></button><button class="reset" disabled>↺ Recommencer</button></footer>
 </main>`;
 const nextButton=$<HTMLButtonElement>('.next'),resetButton=$<HTMLButtonElement>('.reset');
 const options=$('.options');
@@ -71,8 +67,8 @@ function accept(next:VoteSummary){
   text('h1',question?.title||(next.room.stage==='done'?'Terminé':t('salleTitle')));
   options.innerHTML=question?question.choices.map(([id,label])=>`<button data-choice="${esc(id)}"><span>${esc(label)}</span><strong>0</strong><i aria-hidden="true">✓</i></button>`).join(''):'<div class="stage-symbol" aria-hidden="true">'+(next.room.stage==='done'?'✓':'✳')+'</div>';
  }
- const present=next.present??next.total;
- text('.present strong',String(present));text('.chosen b',String(next.total));text('.chosen small span',String(present));
+ const present=next.connected;
+ text('[data-connected]',String(present));text('[data-chosen]',String(next.chosen));
  const progress=present?Math.min(next.total/present,1):0;
  $('.progress span').style.transform=`scaleX(${progress})`;
  $('.progress').setAttribute('aria-valuenow',String(Math.round(progress*100)));

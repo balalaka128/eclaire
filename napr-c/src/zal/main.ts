@@ -5,7 +5,7 @@ import {t,$,brand,esc,countText,reduced} from '../ui';
 import {selectStudies,roomFilters} from '../world-rules.mjs';
 import {getSummary,advanceQuestion,reset,sessionName,type VoteSummary} from '../votes';
 import {voteQuestion} from '../questions';
-import {leadingChoice,participantCount} from './status.mjs';
+import {leadingChoice} from './status.mjs';
 import {Michel} from './michel';
 import type {Study} from '../game-types';
 
@@ -17,7 +17,7 @@ export async function mountSalle(app:HTMLElement=$('#app')) {
  let studies:Study[]=[],summary:VoteSummary|undefined,disposed=false,busy=false;
  let pollTimer:ReturnType<typeof setTimeout>|undefined,finalTimer:ReturnType<typeof setTimeout>|undefined;
  let resultTimer:ReturnType<typeof setInterval>|undefined;
- app.innerHTML=`<main class="hall"><section class="journey"><header>${brand()}<span>${t('subtitle')}</span></header><div class="hall-layout"><section class="hall-content"><div class="hall-intro" hidden><h1>${t('salleTitle')}</h1><p>${t('salleIntro')}</p></div><div class="hall-question" hidden></div><section class="results" hidden></section></section><aside class="audience-panel"><div class="qr-panel"><div class="qr-code"></div><div class="qr-copy"><h3>${t('join')}</h3><p>${t('qrHint')}</p><a href="${esc(url.href)}" target="_blank" rel="noopener" aria-label="${t('qrLink')}">${esc(url.href)}</a></div></div><div class="live-status" role="status" aria-live="polite" aria-atomic="true"><span class="vote-total">0 participants</span><span class="vote-progress"></span></div></aside><div class="michel-lane" aria-hidden="true"></div></div><div class="connection" role="status">${t('connecting')}</div></section></main>`;
+ app.innerHTML=`<main class="hall"><section class="journey"><header>${brand()}<span>${t('subtitle')}</span></header><div class="hall-layout"><section class="hall-content"><div class="hall-intro" hidden><h1>${t('salleTitle')}</h1><p>${t('salleIntro')}</p></div><div class="hall-question" hidden></div><section class="results" hidden></section></section><aside class="audience-panel"><div class="qr-panel"><div class="qr-code"></div><div class="qr-copy"><h3>${t('join')}</h3><p>${t('qrHint')}</p><a href="${esc(url.href)}" target="_blank" rel="noopener" aria-label="${t('qrLink')}">${esc(url.href)}</a></div></div><div class="live-status" role="status" aria-live="polite" aria-atomic="true"><div class="session-counts"><div><strong data-connected>0</strong><small>${t('roomConnected')}</small></div><div><strong data-chosen>0</strong><small>${t('roomChosen')}</small></div></div></div></aside><div class="michel-lane" aria-hidden="true"></div></div><div class="connection" role="status">${t('connecting')}</div></section></main>`;
  const michel=new Michel($('.michel-lane',app));
  const code=qr(0,'M');code.addData(url.href);code.make();
  $('.qr-code',app).innerHTML=code.createSvgTag({cellSize:4,margin:3,scalable:true});
@@ -34,8 +34,8 @@ export async function mountSalle(app:HTMLElement=$('#app')) {
    $('.answer-fill',row).style.transform=`scaleX(${next.total?count/next.total:0})`;
    $('.answer-crown',row).hidden=!(count>0&&value===winner);
   }
-  el('.vote-total').textContent=`${participantCount(next)} participants`;
-  el('.vote-progress').textContent=choices.length?countText(next.total,'room_votes','voteSingular'):'';
+  el('[data-connected]').textContent=String(next.connected);
+  el('[data-chosen]').textContent=String(next.chosen);
   if(next.room.stage!=='done')michel.setState(next.room.stage==='intro'?'attente':unique&&max>next.total/2?'majorite':'vote');
  }
  function render(next:VoteSummary,transition=false) {

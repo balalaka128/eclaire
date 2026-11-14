@@ -1,5 +1,6 @@
 export function icon(name: string, cls = ''): string {
   const paths: Record<string, string> = {
+    spark: '<path d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5Z"/>',
     arrow: '<path d="M5 12h14m-6-6 6 6-6 6"/>',
     back: '<path d="M19 12H5m6-6-6 6 6 6"/>',
     check: '<path d="m5 12 4 4L19 6"/>',
@@ -21,7 +22,7 @@ export function icon(name: string, cls = ''): string {
     external: '<path d="M14 3h7v7m0-7L10 14M9 3H3v18h18v-6"/>',
     chat: '<path d="M4 4h16v12H9l-5 4V4Z"/><path d="M8 9h8m-8 3h5"/>',
   };
-  return `<svg class="icon ${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths[name] || paths.sun}</svg>`;
+  return `<svg class="icon ${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${name==='spark'?'1.5':'1.7'}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths[name] || paths.sun}</svg>`;
 }
 export const mark = `<svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3.5"><path d="M24 3v42M3 24h42M9 9l30 30M9 39 39 9"/><circle cx="24" cy="24" r="9"/></g></svg>`;
 export const journeyArt = `<svg class="journey-art" viewBox="0 0 300 210" aria-hidden="true"><path d="M20 175h64c76 0 28-127 109-127h88" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 7"/><circle cx="28" cy="175" r="10" fill="#32473b"/><circle cx="150" cy="112" r="15" fill="#e8967c"/><circle cx="265" cy="48" r="29" fill="#f6f4e9"/><g stroke="#32473b" stroke-width="2"><path d="M265 11v74M228 48h74m-63-26 52 52m-52 0 52-52"/></g><circle cx="265" cy="48" r="11" fill="#f1c66d"/><path d="m23 175 4 4 7-8" fill="none" stroke="#f7f5ed" stroke-width="2"/></svg>`;

@@ -55,3 +55,54 @@ test('room result identifies a voted round for every phone, but not an empty rou
  assert.equal(s.answeredStage,undefined);
  assert.equal(store.reset('result').answeredStage,undefined);
 });
+
+test('connected phones are deduplicated, survive advance, and clear on reset',()=>{
+ const v=new VoteStore();
+ assert.equal(v.join('joined','one').connected,1);
+ assert.equal(v.join('joined','one').connected,1);
+ assert.equal(v.join('joined','two').chosen,0);
+ const q=v.advance('joined',v.summary('joined').question,'michel').question;
+ assert.equal(v.vote('joined',q,'type2','one').chosen,1);
+ const raced=v.vote('joined',q,'type2','without-join');
+ assert.equal(raced.connected,3);assert.equal(raced.chosen,2);
+ const advanced=v.advance('joined',q,'type2');
+ assert.equal(advanced.connected,3);assert.equal(advanced.chosen,0);
+ const reset=v.reset('joined');assert.equal(reset.connected,0);assert.equal(reset.chosen,0);
+ assert.equal(v.summary('other').connected,0);
+});
+test('connection IDs and capacity are bounded without rejecting existing phones',()=>{
+ const v=new VoteStore();
+ for(const id of ['', 'x'.repeat(121), undefined])assert.throws(()=>v.join('limit',id),/invalid_vote/);
+ for(let i=0;i<500;i++)v.join('limit',`phone-${i}`);
+ assert.equal(v.join('limit','phone-0').connected,500);
+ assert.throws(()=>v.join('limit','overflow'),/session_full/);
+ const q=v.advance('limit',v.summary('limit').question,'michel').question;
+ assert.throws(()=>v.vote('limit',q,'type2','overflow'),/session_full/);
+ assert.equal(v.vote('limit',q,'type2','phone-0').chosen,1);
+});
+
+test('phone summary reports membership before join, after vote and after reset',()=>{
+ const v=new VoteStore();assert.equal(v.summary('membership','one').joined,false);
+ assert.equal(v.join('membership','one').joined,true);
+ assert.equal(v.summary('membership','two').joined,false);
+ const q=v.advance('membership',v.summary('membership').question,'michel').question;
+ assert.equal(v.vote('membership',q,'type2','two').joined,true);
+ v.reset('membership');assert.equal(v.summary('membership','one').joined,false);
+ assert.equal(v.join('membership','one').joined,true);
+});
+
+test('reset invalidates both memberships; one rejoin per phone restores connected without votes',()=>{
+ const v=new VoteStore(),session='rejoin';
+ for(const id of ['one','two'])v.join(session,id);
+ const q=v.advance(session,v.summary(session).question,'michel').question;
+ v.vote(session,q,'type2','one');
+ for(let cycle=0;cycle<2;cycle++){
+  const reset=v.reset(session);assert.equal(reset.connected,0);assert.equal(reset.chosen,0);
+  for(const id of ['one','two'])assert.equal(v.summary(session,id).joined,false);
+  for(const id of ['one','two'])assert.equal(v.join(session,id).joined,true);
+  for(let poll=0;poll<3;poll++)for(const id of ['one','two']){
+   const state=v.summary(session,id);assert.equal(state.joined,true);
+   assert.equal(state.connected,2);assert.equal(state.chosen,0);
+  }
+ }
+});

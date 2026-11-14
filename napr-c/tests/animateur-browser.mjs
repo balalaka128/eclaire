@@ -18,7 +18,7 @@ const screenshot=async(page,name)=>{
  const alignment=await page.evaluate(()=>{
   const top=selector=>document.querySelector(selector).getBoundingClientRect().top;
   const numberTop=selector=>{const range=document.createRange();range.selectNodeContents(document.querySelector(selector));return range.getBoundingClientRect().top;};
-  return {labels:[top('.present>span'),top('.chosen>span')],numbers:[numberTop('.present strong'),numberTop('.chosen b')]};
+  return {labels:[top('.present>span'),top('.chosen>span')],numbers:[numberTop('.present strong'),numberTop('[data-chosen]')]};
  });
  assert.ok(Math.abs(alignment.labels[0]-alignment.labels[1])<1,`${name}: labels align: ${JSON.stringify(alignment)}`);
  assert.ok(Math.abs(alignment.numbers[0]-alignment.numbers[1])<1,`${name}: numbers align: ${JSON.stringify(alignment)}`);
@@ -62,8 +62,7 @@ try{
   await advance(host,'diagnosis');
   await phones[0].page.locator('[data-choice="type2"]').click();
   await phones[1].page.locator('[data-choice="type2"]').click();
-  await wait(async()=>await host.locator('.chosen b').textContent()==='2','two votes');
-  assert.equal(await host.locator('.chosen small span').textContent(),'3');
+  await wait(async()=>await host.locator('[data-chosen]').textContent()==='2','two votes');
   assert.equal(await host.locator('.options .leader').getAttribute('data-choice'),'type2');
   // Live polling updates text without replacing focused choice elements.
   await host.locator('.options').evaluate(el=>{window.__pultOptions=el.firstElementChild;});
@@ -83,7 +82,7 @@ try{
   await host.waitForTimeout(1500); // Also exercise a failed poll after the offline event.
   assert.deepEqual(await snapshot(),lastKnown,'offline preserves numbers, choices and progress');
   assert.equal(await host.locator('.present strong').textContent(),'3');
-  assert.equal(await host.locator('.chosen b').textContent(),'2');
+  assert.equal(await host.locator('[data-chosen]').textContent(),'2');
   assert.ok(await host.locator('.stats').evaluate(el=>Number(getComputedStyle(el).opacity)<1),'offline stats are muted');
   assert.ok(await host.locator('.options').evaluate(el=>Number(getComputedStyle(el).opacity)<1),'offline choices are muted');
   assert.ok(await host.locator('.next').isDisabled());
@@ -125,20 +124,8 @@ try{
   host.once('dialog',dialog=>dialog.accept());
   await host.locator('.reset:not(:disabled)').click();
   await stage(host,'intro');
-  if(height===844){
-   // Hidden phones stop pinging; visibility resume sends immediately.
-   const phone=phones[2].page;
-   let pings=0;phone.on('request',r=>{if(new URL(r.url()).searchParams.get('action')==='ping')pings++;});
-   await phone.evaluate(()=>{Object.defineProperty(document,'hidden',{configurable:true,get:()=>true});document.dispatchEvent(new Event('visibilitychange'));});
-   const before=pings;
-   await host.waitForTimeout(16000);
-   assert.equal(pings,before);
-   assert.equal((await request()).present,2);
-   await phone.evaluate(()=>{Object.defineProperty(document,'hidden',{configurable:true,get:()=>false});document.dispatchEvent(new Event('visibilitychange'));});
-   await wait(async()=>pings>before,'immediate ping after visibility resumes');
-   await wait(async()=>(await request()).present===3,'presence resumes');
-   await host.waitForTimeout(5400);assert.ok(pings>=before+2,'5-second heartbeat');
-  }
+  await wait(async()=>(await request()).connected===3,'open phones rejoin after reset');
+  await host.waitForTimeout(2200);assert.equal((await request()).connected,3);assert.equal((await request()).chosen,0);
   for(const {context} of phones)await context.close();
   await hallContext.close();
   const video=host.video();
@@ -147,7 +134,7 @@ try{
   results.push({engine:'webkit',width:390,height,threePhones:true,twoVotes:true,tie:true,zeroVotes:true,done:true,hallFollowed:true,resetConfirmation:true,reconnection:true,statisticsAligned:true,offlinePreservesData:true});
  }
  const desktop=await browser.newPage({viewport:{width:1440,height:900}});watch(desktop);
- await desktop.goto(`${origin}/animateur/?session=pult-desktop`);await stage(desktop,'intro');
+ await desktop.goto(`${origin}/animateur/?session=pult-desktop-${Date.now()}`);await stage(desktop,'intro');
  await screenshot(desktop,'desktop-intro');
  assert.deepEqual(errors,[]);
  await writeFile(`${output}results.json`,JSON.stringify({results,errors},null,2)+'\n');

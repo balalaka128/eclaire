@@ -1,11 +1,12 @@
 const allowed={intro:[],diagnosis:['type2','unknown'],age:['55','18','75','unknown'],city:['lyon','unknown'],done:[]};
 const questionId=stage=>`${stage}:${Date.now()}:${Math.random().toString(36).slice(2,9)}`;
+const validVoter=voter=>{if(typeof voter!=='string'||!voter.length||voter.length>120)throw Error('invalid_vote');};
 export class VoteStore {
  sessions=new Map();
  get(session){if(!this.sessions.has(session))this.reset(session);return this.sessions.get(session);}
  reset(session){
   const question=questionId('intro');
-  this.sessions.set(session,{question,presence:new Map(),room:{stage:'intro',hero:'michel',answers:{}},rounds:new Map([[question,{voters:new Map(),counts:{}}]])});
+  this.sessions.set(session,{question,connected:new Set(),room:{stage:'intro',hero:'michel',answers:{}},rounds:new Map([[question,{voters:new Map(),counts:{}}]])});
   return this.summary(session);
  }
  question(session,q){
@@ -27,23 +28,24 @@ export class VoteStore {
   if(voted&&stage!=='intro')s.answeredStage=stage;
   return this.summary(session);
  }
+ join(session,voter){
+  validVoter(voter);const s=this.get(session);
+  if(!s.connected.has(voter)&&s.connected.size>=500)throw Error('session_full');
+  s.connected.add(voter);return this.summary(session,voter);
+ }
  vote(session,q,choice,voter){
   const s=this.get(session);
   if(q!==s.question)throw Error('stale_question');
   if(!allowed[q.split(':')[0]]?.includes(choice))throw Error('invalid_choice');
   const round=s.rounds.get(q);
   if(round.voters.has(voter))throw Error('duplicate_vote');
+  this.join(session,voter);
   round.voters.set(voter,choice);round.counts[choice]=(round.counts[choice]||0)+1;
-  return this.summary(session,voter);
- }
- ping(session,voter){
-  this.get(session).presence.set(voter,Date.now());
   return this.summary(session,voter);
  }
  summary(session,voter){
   const s=this.get(session),round=s.rounds.get(s.question);
-  for(const [id,lastSeen] of s.presence)if(lastSeen<=Date.now()-15000)s.presence.delete(id);
-  return {present:s.presence.size,...(s.answeredStage?{answeredStage:s.answeredStage}:{}),question:s.question,counts:{...round.counts},total:round.voters.size,room:{...s.room,answers:{...s.room.answers}},...(voter?{voted:round.voters.has(voter),...(round.voters.has(voter)?{choice:round.voters.get(voter)}:{})}:{})};
+  return {...(s.answeredStage?{answeredStage:s.answeredStage}:{}),question:s.question,counts:{...round.counts},total:round.voters.size,chosen:round.voters.size,connected:s.connected.size,room:{...s.room,answers:{...s.room.answers}},...(voter?{joined:s.connected.has(voter),voted:round.voters.has(voter),...(round.voters.has(voter)?{choice:round.voters.get(voter)}:{})}:{})};
  }
 }
 // Every operation (including first read and its returned snapshot) runs in one
@@ -53,19 +55,12 @@ local key = KEYS[1]
 local action, requested, choice, voter, seed = ARGV[1], ARGV[2], ARGV[3], ARGV[4], ARGV[5]
 local ttl = tonumber(ARGV[6])
 local allowed = cjson.decode(ARGV[7])
-local presence = key .. ':presence'
-local time = redis.call('TIME')
-local now = tonumber(time[1]) * 1000 + math.floor(tonumber(time[2]) / 1000)
 if action == 'reset' or redis.call('EXISTS', key) == 0 then
  redis.call('HSET', key, 'question', 'intro:' .. seed, 'stage', 'intro',
   'hero', 'michel', 'answers', '{}', 'generation', seed)
  redis.call('HDEL', key, 'answeredStage')
- redis.call('DEL', presence)
  redis.call('EXPIRE', key, ttl)
 end
-redis.call('ZREMRANGEBYSCORE', presence, '-inf', now - 15000)
-if action == 'ping' then redis.call('ZADD', presence, now, voter) end
-redis.call('EXPIRE', presence, ttl)
 local q = redis.call('HGET', key, 'question')
 local stage = redis.call('HGET', key, 'stage')
 if action == 'vote' or action == 'advance' then
@@ -105,6 +100,14 @@ end
 local round = key .. ':' .. redis.call('HGET', key, 'generation') .. ':' .. q
 local voters, counts = round .. ':voters', round .. ':counts'
 local choices = round .. ':choices'
+local connected = key .. ':' .. redis.call('HGET', key, 'generation') .. ':connected'
+if action == 'join' or action == 'vote' then
+ if redis.call('SISMEMBER', connected, voter) == 0 and redis.call('SCARD', connected) >= 500 then
+  return redis.error_reply('session_full')
+ end
+ redis.call('SADD', connected, voter)
+end
+redis.call('EXPIRE', connected, ttl)
 if action == 'vote' then
  if redis.call('SADD', voters, voter) == 0 then return redis.error_reply('duplicate_vote') end
  redis.call('HSET', choices, voter, choice)
@@ -116,7 +119,7 @@ redis.call('EXPIRE', counts, ttl)
 redis.call('EXPIRE', choices, ttl)
 return {q, redis.call('HGETALL', counts), redis.call('SCARD', voters), stage,
  redis.call('HGET', key, 'hero'), redis.call('HGET', key, 'answers'),
- redis.call('SISMEMBER', voters, voter), redis.call('HGET', choices, voter) or '', redis.call('HGET', key, 'answeredStage') or '', redis.call('ZCARD', presence)}
+ redis.call('SISMEMBER', voters, voter), redis.call('HGET', choices, voter) or '', redis.call('HGET', key, 'answeredStage') or '', redis.call('SCARD', connected), redis.call('SISMEMBER', connected, voter)}
 `;
 
 export class RedisVoteStore {
@@ -124,6 +127,7 @@ export class RedisVoteStore {
   this.url=url.replace(/\/+$/,'');this.token=token;this.fetch=fetchImpl;
  }
  async run(action,session,q='',choice='',voter=''){
+  if(action==='join'||action==='vote')validVoter(voter);
   // Preserve production/preview isolation even if both use the same database.
   const environment=process.env.VERCEL_ENV||'development';
   const key=`eclaire:votes:v3:{${environment}:${session}}`;
@@ -140,14 +144,14 @@ export class RedisVoteStore {
   // Upstash also returns HTTP 400 for redis.error_reply from our Lua script.
   if(payload?.error){
    const domainError=String(payload.error).replace(/^ERR /,'');
-   throw Error(['stale_question','duplicate_vote','invalid_choice'].includes(domainError)?domainError:'redis_unavailable');
+   throw Error(['stale_question','duplicate_vote','invalid_choice','session_full'].includes(domainError)?domainError:'redis_unavailable');
   }
-  if(!ok||!Array.isArray(payload?.result)||payload.result.length!==10)throw Error('redis_unavailable');
-  const [question,entries,total,stage,hero,answers,voted,voterChoice,answeredStage,present]=payload.result;
+  if(!ok||!Array.isArray(payload?.result)||payload.result.length!==11)throw Error('redis_unavailable');
+  const [question,entries,total,stage,hero,answers,voted,voterChoice,answeredStage,connected,joined]=payload.result;
   const counts={};for(let i=0;i<entries.length;i+=2)counts[entries[i]]=Number(entries[i+1]);
-  return {present:Number(present),...(answeredStage?{answeredStage}:{}),question,counts,total:Number(total),room:{stage,hero:hero?'michel':null,answers:JSON.parse(answers)},...(voter?{voted:!!Number(voted),...(voterChoice?{choice:voterChoice}:{})}:{})};
+  return {...(answeredStage?{answeredStage}:{}),question,counts,total:Number(total),chosen:Number(total),connected:Number(connected),room:{stage,hero:hero?'michel':null,answers:JSON.parse(answers)},...(voter?{joined:!!Number(joined),voted:!!Number(voted),...(voterChoice?{choice:voterChoice}:{})}:{})};
  }
- ping(session,voter){return this.run('ping',session,'','',voter);}
+ join(session,voter){return this.run('join',session,'','',voter);}
  summary(session,voter){return this.run('summary',session,'','',voter);}
  reset(session){return this.run('reset',session);}
  async question(session,q){

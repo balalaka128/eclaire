@@ -40,7 +40,7 @@ try {
   await page.locator('.hall[data-ready="true"]').waitFor();
   const read=async()=>await(await context.request.get(`${origin}/api/votes?session=${session}`)).json();
   const host=async(action,data)=>{const r=await context.request.post(`${origin}/api/votes?session=${session}&action=${action}`,{headers:{'X-Eclaire-Host':'salle','referer':`${origin}/salle?session=${session}`},data});assert.equal(r.status(),200,await r.text());return r.json();};
-  const vote=async(choice,id)=>{await host('ping',{voterId:id});const s=await read();const r=await context.request.post(`${origin}/api/votes?session=${session}&action=send`,{data:{question:s.question,choice,voterId:id}});assert.equal(r.status(),200);};
+  const vote=async(choice,id)=>{const s=await read();const r=await context.request.post(`${origin}/api/votes?session=${session}&action=send`,{data:{question:s.question,choice,voterId:id}});assert.equal(r.status(),200);};
   const capture=async stage=>{
    await page.evaluate(()=>document.fonts.ready);await page.waitForTimeout(900);
    assert.equal(await page.locator('.hall button,.hall [role="button"]').count(),0,'display has no controls');
@@ -65,11 +65,11 @@ try {
   await host('advance',{question:(await read()).question,choice:'michel'});
   await page.locator('.hall[data-stage="diagnosis"]').waitFor();
   await vote('unknown','u1');await vote('type2','t1');await vote('type2','t2');
-  await page.waitForFunction(()=>document.querySelector('.vote-total').textContent==='3 participants');
+  await page.waitForFunction(()=>document.querySelector('[data-connected]').textContent==='3');
   assert.equal(await page.locator('[data-answer="type2"].leading .answer-count').textContent(),'2');
   await capture('question-1');
   // Tie after a different insertion order still highlights the first displayed choice.
-  await vote('unknown','u2');await page.waitForFunction(()=>document.querySelector('.vote-total').textContent==='4 participants');
+  await vote('unknown','u2');await page.waitForFunction(()=>document.querySelector('[data-connected]').textContent==='4');
   assert.equal(await page.locator('[data-answer="type2"].leading').count(),1);
   // Enter is the invisible fallback. Repeated keydowns must advance only once.
   await page.keyboard.press('Enter');await page.keyboard.press('Enter');
@@ -82,10 +82,6 @@ try {
   await page.locator('.hall[data-stage="done"]').waitFor();
   await page.locator('.michel-lane[data-mood="trouve"]').waitFor();await capture('found');
   await page.locator('.michel-lane[data-mood="fin"]').waitFor();await capture('final');
-  // New present field is tolerated without changing the other lane's type file.
-  await context.route('**/api/votes?**',async route=>{const response=await route.fetch();const data=await response.json();await route.fulfill({response,json:{...data,present:17}});});
-  await page.waitForFunction(()=>document.querySelector('.vote-total').textContent==='17 participants');
-  await context.unrouteAll({behavior:'wait'});
   await page.emulateMedia({reducedMotion:'reduce'});await page.waitForTimeout(viewport.width===1440&&viewport.height===900?3800:600);
   assert.equal(await page.locator('.michel-walker').evaluate(el=>el.getAnimations().length),0);
   await host('reset',{});await page.locator('.hall[data-stage="intro"]').waitFor();

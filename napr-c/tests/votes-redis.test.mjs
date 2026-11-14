@@ -18,10 +18,10 @@ test('REST uses one EVAL per operation, decodes empty maps and hides upstream fa
  const calls=[];
  const fetch=async(url,options)=>{
   calls.push({url,options,command:JSON.parse(options.body)});
-  return {ok:true,json:async()=>({result:['intro:1',[],0,'intro','michel','{}',0,'','',0]})};
+  return {ok:true,json:async()=>({result:['intro:1',[],0,'intro','michel','{}',0,'','',0,0]})};
  };
  const store=stores.createVoteStore({KV_REST_API_URL:'https://kv.invalid/',KV_REST_API_TOKEN:'test',UPSTASH_REDIS_REST_URL:'https://other.invalid',UPSTASH_REDIS_REST_TOKEN:'other'},fetch);
- assert.deepEqual(await store.summary('test','phone'),{present:0,question:'intro:1',counts:{},total:0,room:{stage:'intro',hero:'michel',answers:{}},voted:false});
+ assert.deepEqual(await store.summary('test','phone'),{question:'intro:1',counts:{},total:0,connected:0,chosen:0,room:{stage:'intro',hero:'michel',answers:{}},joined:false,voted:false});
  assert.equal(calls.length,1);
  assert.equal(calls[0].url,'https://kv.invalid');
  assert.equal(calls[0].options.headers.Authorization,'Bearer test');

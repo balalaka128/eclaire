@@ -1,8 +1,7 @@
 import './vote.css';
-import {portrait} from '../zal/portraits';
 import {t,$,esc,brand,reduced} from '../ui';
 import {voteQuestion} from '../questions';
-import {getSummary,sendVote,ping,sessionName,type VoteSummary} from '../votes';
+import {getSummary,sendVote,joinSession,sessionName,type VoteSummary} from '../votes';
 import {roomFilters,selectStudies,nearestWorld} from '../world-rules.mjs';
 import type {Study} from '../game-types';
 
@@ -13,22 +12,7 @@ let sending=false,stopped=false,transitioning=false;
 let displayedCount=0,frame=0,revision=0,lifecycle=0;
 let pollTimer:ReturnType<typeof setTimeout>,resultTimer:ReturnType<typeof setTimeout>;
 let id='';
-try{id=localStorage.getItem('eclaire-voter')||crypto.randomUUID();localStorage.setItem('eclaire-voter',id);}catch{id=crypto.randomUUID();}
-// Heartbeats never feed the voting UI or its request revision.
-let heartbeatTimer:ReturnType<typeof setInterval>|undefined,heartbeatPending=false;
-async function heartbeat(){
- if(stopped||document.hidden||heartbeatPending)return;
- heartbeatPending=true;
- try{await ping(session,id);}catch{}finally{heartbeatPending=false;}
-}
-function startPresence(){
- clearInterval(heartbeatTimer);
- if(stopped||document.hidden)return;
- void heartbeat();heartbeatTimer=setInterval(heartbeat,5000);
-}
-document.addEventListener('visibilitychange',startPresence);
-window.addEventListener('pagehide',()=>clearInterval(heartbeatTimer));
-window.addEventListener('pageshow',()=>{if(!stopped)startPresence();});
+try{id=localStorage.getItem('eclaire-voter')||crypto.randomUUID();localStorage.setItem('eclaire-voter',id);}catch{try{id=sessionStorage.getItem('eclaire-voter')||id||crypto.randomUUID();sessionStorage.setItem('eclaire-voter',id);}catch{id=id||crypto.randomUUID();}}
 document.title=t('title');
 $('#app').innerHTML=`<main class="vote-page"><header>${brand()}<span class="vote-live" role="status">${t('connecting')}</span></header><ol class="vote-path">${steps.map(([stage,key],i)=>`<li data-step="${stage}"><span class="step-mark" aria-hidden="true">${i+1}</span><span>${t(key)}</span></li>`).join('')}</ol><section class="vote-studies"><div class="vote-studies-number" aria-hidden="true">–</div><p>${t('voteStudiesLabel')}</p></section><section class="vote-content" aria-live="polite" aria-atomic="true"></section><p class="vote-error" role="status"></p><footer>${t('privacy')}</footer></main>`;
 const content=$('.vote-content'),counter=$('.vote-studies-number');
@@ -76,7 +60,7 @@ function render(){
  }
  if(!q){content.innerHTML=intro();return;}
  const label=q.choices.find(([choice])=>choice===summary?.choice)?.[1];
- const michel=`<aside class="vote-michel">${portrait('michel')}<p>${t('heroMichelMeta')}</p></aside>`;
+ const michel=`<aside class="vote-michel"><img src="/michel/smile.png" alt="${t('heroMichel')}" width="64" height="64"><p>${t('heroMichelMeta')}</p></aside>`;
  content.innerHTML=michel+(summary.voted
   ?`${label?`<h1>${t('voteChoice').replace('{choix}',esc(label))}</h1>`:''}<p class="vote-status">${t('voteReceived')}</p><p class="vote-total">${votesText()}</p>`
   :`<span class="vote-eyebrow">${t('voteOpen')}</span><h1>${q.title}</h1><div class="vote-options">${q.choices.map(([choice,label],i)=>`<button data-choice="${choice}"><span>${esc(label)}</span><i aria-hidden="true">${String(i+1).padStart(2,'0')}</i></button>`).join('')}</div><p class="vote-total">${votesText()}</p>`);
@@ -136,7 +120,7 @@ async function poll(){
  try{
   if(sending)return;
   const [next]=await Promise.all([
-   getSummary(session,id),
+   getSummary(session,id).then(state=>state.joined===false?joinSession(session,id):state),
    studies?Promise.resolve():fetch('/world.json',{signal:AbortSignal.timeout(5000)}).then(async response=>{
     if(!response.ok)throw Error('world');
     studies=(await response.json()).studies;
@@ -153,10 +137,8 @@ const onOffline=()=>connection(false);
 window.addEventListener('offline',onOffline);
 window.addEventListener('pagehide',()=>{stopped=true;revision++;lifecycle++;clearTimeout(pollTimer);cancelResult();});
 window.addEventListener('pageshow',event=>{
- if(event.persisted){stopped=false;summary=undefined;startPresence();void poll();}
+ if(event.persisted){stopped=false;summary=undefined;void poll();}
 });
 // Keep the introduction and progress visible even while the first request connects.
 content.innerHTML=intro();
 void poll();
-
-startPresence();
