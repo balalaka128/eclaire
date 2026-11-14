@@ -1,0 +1,14 @@
+
+> eclaire-carnet-de-route@1.0.0 test:redis
+> node --test tests/votes-redis-integration.mjs
+
+Redis: 7 instances; 40 concurrent votes counted; 40 summaries = 1 state; 1/40 duplicate votes accepted; 1/40 transitions committed.
+✔ real Redis Lua: seven independent instances, atomic votes/transitions, reset and 12h TTL (1033.099417ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1163.52075
