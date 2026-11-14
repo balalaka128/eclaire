@@ -43,6 +43,20 @@ test('real Redis Lua: seven independent instances, atomic votes/transitions, res
  assert.equal(new Set(initial.map(JSON.stringify)).size,1,'concurrent first reads initialize exactly once');
  assert.equal(initial[0].room.stage,'intro');
  await assert.rejects(clients[0].vote('race',initial[0].question,'michel','early'),/invalid_choice/);
+ // Presence shares the session, deduplicates IDs and survives question changes.
+ await race((client,i)=>client.ping('race',`phone-${i}`));
+ await clients[0].ping('race','phone-0');
+ assert.equal((await clients[1].summary('race')).present,40);
+ assert.equal((await clients[1].summary('race')).total,0);
+ assert.equal((await clients[1].summary('other')).present,0);
+ const presenceKey=(await command(['KEYS','*:presence']))[0];
+ // Redis TIME is authoritative. Put one phone just inside the 15-second window.
+ await command(['EVAL',"local t=redis.call('TIME'); return redis.call('ZADD',KEYS[1],tonumber(t[1])*1000+math.floor(tonumber(t[2])/1000)-14000,'phone-0')",1,presenceKey]);
+ assert.equal((await clients[2].summary('race')).present,40);
+ // At the boundary, it expires without removing any other phone.
+ await command(['EVAL',"local t=redis.call('TIME'); return redis.call('ZADD',KEYS[1],tonumber(t[1])*1000+math.floor(tonumber(t[2])/1000)-15000,'phone-0')",1,presenceKey]);
+ assert.equal((await clients[2].summary('race')).present,39);
+ assert.equal((await clients[0].ping('race','phone-0')).present,40);
  const q=(await clients[0].advance('race',initial[0].question,'michel')).question;
  const votes=await race((client,i)=>client.vote('race',q,'type2',`phone-${i}`));
  assert.deepEqual(votes.map(s=>s.total).sort((a,b)=>a-b),Array.from({length:40},(_,i)=>i+1));
@@ -64,6 +78,7 @@ test('real Redis Lua: seven independent instances, atomic votes/transitions, res
  let state=await clients[0].summary('race','same-phone');
  assert.deepEqual(state.room,{stage:'age',hero:'michel',answers:{diagnosis:'type2'}});
  assert.equal(state.answeredStage,'diagnosis');
+ assert.equal(state.present,40);
  assert.equal(state.total,0);assert.equal(state.voted,false);
  await assert.rejects(clients[0].advance('race',state.question,'bad'),/invalid_choice/);
  for(const choice of ['55','lyon'])state=await clients[0].advance('race',state.question,choice);
@@ -72,6 +87,9 @@ test('real Redis Lua: seven independent instances, atomic votes/transitions, res
  await clients[0].question('race',q);
  assert.equal((await clients[1].summary('race')).total,41,'revisiting a round preserves its votes');
  state=await clients[2].reset('race');
+ assert.equal(state.present,0);
+ assert.equal((await clients[0].summary('race')).present,0);
+ assert.equal((await clients[0].ping('race','new-phone')).present,1);
  assert.deepEqual(state.room,{stage:'intro',hero:'michel',answers:{}});
  await clients[0].question('race',q);
  assert.equal((await clients[1].summary('race')).total,0,'reset invalidates old rounds even if their ID is reused');

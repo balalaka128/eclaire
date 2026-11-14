@@ -16,7 +16,7 @@ test('HTTP awaits asynchronous storage and preserves conflict/error responses',a
  }finally{store.summary=original;}
 });
 test('plain Node function: shared session, stale vote, dedup, hall-only reset and parsed Vercel body',async()=>{
- const server=createServer(handler);await new Promise(r=>server.listen(4341,'127.0.0.1',r));const origin=`http://127.0.0.1:${server.address().port}`;
+ const server=createServer(handler);await new Promise(r=>server.listen(5341,'127.0.0.1',r));const origin=`http://127.0.0.1:${server.address().port}`;
  const request=async(action,body,host=false)=>{const r=await fetch(`${origin}/api/votes?session=test&action=${action}`,{method:body?'POST':'GET',headers:body?{'Content-Type':'application/json',...(host?{'X-Eclaire-Host':'salle',Referer:origin+'/salle?session=test',Origin:origin}:{})}:undefined,body:body?JSON.stringify(body):undefined});return {status:r.status,data:await r.json()};};
  try{
   const initial=(await request('summary')).data;
@@ -34,7 +34,7 @@ test('plain Node function: shared session, stale vote, dedup, hall-only reset an
  }finally{await new Promise(r=>server.close(r));}
 });
 test('HTTP restores the room and current-phone vote, with atomic concurrent host transitions',async()=>{
- const server=createServer(handler);await new Promise(resolve=>server.listen(4342,'127.0.0.1',resolve));
+ const server=createServer(handler);await new Promise(resolve=>server.listen(5342,'127.0.0.1',resolve));
  const origin=`http://127.0.0.1:${server.address().port}`,session=`restore-${Date.now()}`;
  const request=async(action='summary',body,voterId)=>{
   const response=await fetch(`${origin}/api/votes?session=${session}&action=${action}${voterId?'&voterId='+voterId:''}`,{method:body?'POST':'GET',headers:body?{'Content-Type':'application/json','X-Eclaire-Host':'salle',Referer:origin+'/salle',Origin:origin}:undefined,body:body?JSON.stringify(body):undefined});
@@ -60,7 +60,7 @@ test('animateur can advance and reset; vote and foreign origins cannot control t
  const server=createServer(handler);await new Promise(r=>server.listen(0,'127.0.0.1',r));
  const origin=`http://127.0.0.1:${server.address().port}`;
  const request=async(path,action,body,refOrigin=origin)=>{
-  const r=await fetch(`${origin}/api/votes?session=animateur-test&action=${action}`,{method:'POST',headers:{'Content-Type':'application/json','X-Eclaire-Host':'salle',Referer:refOrigin+path,Origin:origin},body:JSON.stringify(body)});
+  const r=await fetch(`${origin}/api/votes?session=animateur-test&action=${action}`,{method:'POST',headers:{'Content-Type':'application/json','X-Eclaire-Host':'animateur',Referer:refOrigin+path,Origin:origin},body:JSON.stringify(body)});
   return {status:r.status,data:await r.json()};
  };
  try{

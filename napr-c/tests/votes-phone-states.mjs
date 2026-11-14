@@ -10,6 +10,7 @@ try{
  const phone=await context.newPage();phone.on('pageerror',error=>errors.push(error.message));
  let state={question:'',counts:{},total:0,room:{stage:'intro',hero:'michel',answers:{}}},unavailable=false,calls=0,failSend=false,loseResponse=false;
  await phone.route('**/api/votes?**',async route=>{
+  if(new URL(route.request().url()).searchParams.get('action')==='ping'){await route.fulfill({json:{...state,present:1}});return;}
   calls++;
   if(unavailable){await new Promise(r=>setTimeout(r,6500));try{await route.abort();}catch{}return;}
   if(route.request().method()==='POST'){
