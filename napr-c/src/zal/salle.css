@@ -1,14 +1,14 @@
-/* Presentation: the content, audience panel and character each own a grid area. */
+/* Presentation: content and audience panel share the available screen. */
 body.room-mode {background:#122e27}
 body.room-mode .hall {background:linear-gradient(135deg,#193b31,#102b25 70%,#16362d);min-height:100svh}
 body.room-mode .hall .journey {height:100svh;min-height:680px;display:flex;flex-direction:column;padding:0 3.3vw 22px}
 body.room-mode .hall header {padding:24px 0;height:94px;flex-shrink:0}
 body.room-mode .hall header>span {max-width:none}
-body.room-mode .hall-layout {display:grid;grid-template-columns:minmax(0,1fr) 310px;grid-template-rows:minmax(0,1fr) 290px;column-gap:5vw;row-gap:16px;flex:1;min-height:0}
+body.room-mode .hall-layout {display:grid;grid-template-columns:minmax(0,1fr) 310px;grid-template-rows:minmax(0,1fr);column-gap:5vw;row-gap:16px;flex:1;min-height:0}
 body.room-mode .hall-content {grid-column:1;grid-row:1;min-width:0;align-self:center}
 body.room-mode .hall-intro h1 {font-size:clamp(44px,4.7vw,76px);line-height:1.04;max-width:17ch;text-wrap:balance}
 body.room-mode .hall-intro p {font-size:clamp(23px,1.8vw,30px);line-height:1.4;max-width:56ch;margin-top:26px;color:#e1e8d9}
-body.room-mode .audience-panel {grid-column:2;grid-row:1 / 3;align-self:start;padding-top:34px;min-width:0}
+body.room-mode .audience-panel {grid-column:2;grid-row:1;align-self:center;padding-top:0;min-width:0}
 body.room-mode .qr-panel {display:flex;flex-direction:column;gap:20px}
 body.room-mode .qr-code {width:224px;height:224px;padding:12px;background:var(--paper);border-radius:12px;box-shadow:0 12px 32px #0003}
 body.room-mode .qr-code svg {width:100%;height:100%}
@@ -41,28 +41,11 @@ body.room-mode .hall-study h2 {font-size:21px;line-height:1.18;letter-spacing:-.
 body.room-mode .hall-study p {font-size:16px;color:#d5ddcd}
 body.room-mode .hall .results footer {padding:0;border:0;margin-top:14px;font-size:14px;color:#bbcbbb}
 body.room-mode .connection {min-height:20px;font-size:15px;color:var(--coral);position:absolute;bottom:7px;left:3.3vw}
-body.room-mode .michel-lane {grid-column:1 / -1;grid-row:2;min-width:0;position:relative;pointer-events:none}
-body.room-mode .michel-walker {position:absolute;left:0;bottom:0;width:236px;height:260px;display:flex;align-items:flex-end}
-body.room-mode .michel-hop {width:236px;height:260px;animation:michel-hop 850ms ease-in-out infinite alternate}
-body.room-mode .michel-figure {width:100%;height:100%;position:relative}
-body.room-mode .michel-figure img {position:absolute;display:block;object-fit:contain}
-body.room-mode .michel-costume,body.room-mode .michel-cap {inset:0;width:100%;height:100%}
-body.room-mode .michel-costume {clip-path:polygon(0 77%,12% 70%,19% 58%,29% 61%,37% 62%,50% 62%,63% 62%,75% 58%,84% 65%,88% 58%,100% 58%,100% 100%,0 100%)}
-body.room-mode .michel-cap {clip-path:polygon(0 0,100% 0,100% 40%,88% 38.5%,49% 29.3%,23% 33.8%,10% 25.5%,0 25.5%)}
-body.room-mode .michel-figure .michel-face {left:50%;top:29%;height:36%;width:77%;max-width:none;object-fit:fill;transform:translateX(-50%);opacity:0;transition:opacity 500ms ease;mask-image:radial-gradient(ellipse 50% 50% at 50% 45%,#000 84%,transparent 100%);-webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 45%,#000 84%,transparent 100%)}
-body.room-mode .michel-face.active {opacity:1}
-body.room-mode .michel-bubble {position:absolute;left:254px;bottom:65px;width:480px;padding:14px 16px;background:var(--paper);border-radius:18px 18px 18px 3px;color:#233d30;font-size:22px;line-height:1.25;opacity:0;transform:translateY(5px);transition:opacity 250ms ease,transform 250ms ease;z-index:1}
-body.room-mode .michel-bubble.visible {opacity:1;transform:translateY(0)}
-body.room-mode .speaking :is(.michel-hop,.michel-figure) {animation-play-state:paused}
-@keyframes michel-hop {from{transform:translateY(0) rotate(-2deg)}to{transform:translateY(-9px) rotate(2deg)}}
-body.room-mode .michel-bubble::after {content:'';position:absolute;left:-8px;top:50%;width:16px;height:16px;background:var(--paper);transform:translateY(-50%) rotate(45deg)}
-body.room-mode .michel-bubble[data-side="left"]::after {left:auto;right:-8px}
-body.room-mode .michel-bubble[data-side="above"]::after {left:var(--tail-x);top:auto;bottom:-8px;transform:rotate(45deg)}
 @media(min-width:1750px) {
- body.room-mode .hall-layout {grid-template-columns:minmax(0,1fr) 380px;grid-template-rows:minmax(0,1fr) 360px;column-gap:6vw}
+ body.room-mode .hall-layout {grid-template-columns:minmax(0,1fr) 380px;grid-template-rows:minmax(0,1fr);column-gap:6vw}
  body.room-mode .hall .journey {padding:0 4vw 28px}
  body.room-mode .hall header {height:112px}
- body.room-mode .audience-panel {padding-top:65px}
+ body.room-mode .audience-panel {padding-top:0}
  body.room-mode .qr-code {width:280px;height:280px}
  body.room-mode .qr-copy h3 {font-size:36px}
  body.room-mode .qr-copy p {font-size:27px}
@@ -73,15 +56,12 @@ body.room-mode .michel-bubble[data-side="above"]::after {left:var(--tail-x);top:
  body.room-mode .hall-answers .answer {padding:20px 24px}
  body.room-mode .answer-top .answer-label {font-size:30px}
  body.room-mode .hall-study h2 {font-size:28px}
- body.room-mode .michel-walker {height:330px;width:300px}
- body.room-mode .michel-hop {width:300px;height:330px}
- body.room-mode .michel-bubble {left:318px;width:560px;bottom:85px;font-size:26px}
 }
 @media(min-width:761px) and (max-height:800px) {
  body.room-mode .hall .journey {min-height:640px;padding-bottom:18px}
  body.room-mode .hall header {height:80px;padding:18px 0}
- body.room-mode .hall-layout {grid-template-rows:minmax(0,1fr) 225px;row-gap:12px;column-gap:4vw;grid-template-columns:minmax(0,1fr) 270px}
- body.room-mode .audience-panel {padding-top:20px}
+ body.room-mode .hall-layout {grid-template-rows:minmax(0,1fr);row-gap:12px;column-gap:4vw;grid-template-columns:minmax(0,1fr) 270px}
+ body.room-mode .audience-panel {padding-top:0}
  body.room-mode .qr-code {width:190px;height:190px}
  body.room-mode .qr-copy h3 {font-size:28px}
  body.room-mode .qr-copy p {font-size:20px}
@@ -96,9 +76,6 @@ body.room-mode .michel-bubble[data-side="above"]::after {left:var(--tail-x);top:
  body.room-mode .hall .results-heading p {font-size:20px}
  body.room-mode .hall-study {padding:12px}
  body.room-mode .hall-study h2 {font-size:19px}
- body.room-mode .michel-walker {width:182px;height:200px}
- body.room-mode .michel-hop {width:182px;height:200px}
- body.room-mode .michel-bubble {left:200px;bottom:24px;width:480px;font-size:22px}
 }
 @media(max-width:760px) {
  body.room-mode .hall .journey {height:auto;min-height:100svh;padding:0 20px 28px}
@@ -114,17 +91,13 @@ body.room-mode .michel-bubble[data-side="above"]::after {left:var(--tail-x);top:
  body.room-mode .answer-top .answer-label {font-size:20px}
  body.room-mode .study-count strong {font-size:38px}
  body.room-mode .study-count span {font-size:17px}
- body.room-mode .audience-panel {padding:0;width:100%;order:3}
+ body.room-mode .audience-panel {padding:0;width:100%}
  body.room-mode .qr-panel {align-items:center;text-align:center;border-top:1px solid #cbd7bd42;padding-top:24px}
  body.room-mode .qr-code {width:180px;height:180px}
  body.room-mode .qr-copy h3 {font-size:26px}
  body.room-mode .qr-copy p {font-size:18px}
  body.room-mode .qr-copy a {font-size:15px}
  body.room-mode .live-status {text-align:center;margin-top:20px;padding-top:18px}
- body.room-mode .michel-lane {height:260px;flex-shrink:0;order:2;width:100%}
- body.room-mode .michel-walker {width:138px;height:152px}
- body.room-mode .michel-hop {width:138px;height:152px}
- body.room-mode .michel-bubble {left:0;bottom:170px;width:320px;font-size:18px;padding:12px}
  body.room-mode .hall .results-heading h1 {font-size:34px}
  body.room-mode .hall .results-heading p {font-size:19px}
  body.room-mode .hall-studies {grid-template-columns:minmax(0,1fr)}
@@ -132,8 +105,7 @@ body.room-mode .michel-bubble[data-side="above"]::after {left:var(--tail-x);top:
  body.room-mode .connection {position:static;font-size:16px;min-height:0;margin-top:14px}
 }
 @media(prefers-reduced-motion:reduce) {
- body.room-mode .hall :is(.michel-hop,.michel-figure) {animation:none}
- body.room-mode .hall :is(.michel-face,.michel-bubble,.answer-fill) {transition:none}
+ body.room-mode .answer-fill {transition:none}
 }
 
 body.room-mode .study-page-dots {display:flex;gap:6px;margin-top:12px}
@@ -148,3 +120,20 @@ body.room-mode .study-page-dots i.active {background:var(--ochre)}
 body.room-mode .hall .session-counts{margin-top:0;gap:32px}
 body.room-mode .hall .session-counts strong{font:500 60px/1 'Bricolage Grotesque Variable',sans-serif}
 @media(max-width:760px){body.room-mode .hall .session-counts{justify-content:center}}
+
+/* Intro is one centered composition; questions retain a dedicated QR column. */
+body.room-mode .hall[data-stage="intro"] .hall-layout {display:flex;flex-direction:column;justify-content:center;align-items:center;gap:36px}
+body.room-mode .hall[data-stage="intro"] .hall-content {flex:none;text-align:center;align-self:auto}
+body.room-mode .hall[data-stage="intro"] .hall-intro h1 {margin:0 auto}
+body.room-mode .hall[data-stage="intro"] .hall-intro p {margin:24px auto 0}
+body.room-mode .hall[data-stage="intro"] .audience-panel {display:grid;grid-template-columns:minmax(0,560px) auto;align-items:center;gap:48px;align-self:auto}
+body.room-mode .hall[data-stage="intro"] .qr-panel {flex-direction:row;align-items:center}
+body.room-mode .hall[data-stage="intro"] .qr-code {flex-shrink:0}
+body.room-mode .hall[data-stage="intro"] .qr-copy {min-width:0}
+body.room-mode .hall[data-stage="intro"] .live-status {margin:0;min-height:0}
+@media(max-width:760px) {
+ body.room-mode .hall[data-stage="intro"] .hall-layout {gap:28px;padding-top:20px}
+ body.room-mode .hall[data-stage="intro"] .audience-panel {display:flex;flex-direction:column;gap:24px}
+ body.room-mode .hall[data-stage="intro"] .qr-panel {flex-direction:column;width:100%}
+ body.room-mode .hall[data-stage="intro"] .live-status {padding:0}
+}

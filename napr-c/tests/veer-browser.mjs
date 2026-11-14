@@ -1,3 +1,4 @@
+import {hallGeometry} from './hall-geometry.mjs';
 import assert from 'node:assert/strict';
 import {mkdir,writeFile} from 'node:fs/promises';
 import {execFileSync} from 'node:child_process';
@@ -16,24 +17,11 @@ try{
  await hall.locator('.hall[data-ready="true"]').waitFor();
  const phones=[];for(let i=0;i<3;i++)phones.push(await open('vote',390,844));
  await host.waitForFunction(()=>document.querySelector('.present strong')?.textContent==='3');
- await hall.waitForFunction(()=>document.querySelector('.vote-total')?.textContent==='3 participants');
- await hall.evaluate(()=>{
-  window.veerSamples=[];
-  window.veerTimer=setInterval(()=>{
-   const actor=document.querySelector('.michel-hop'),bubble=document.querySelector('.michel-bubble');
-   const overlaps=[];
-   for(const el of [actor,...(bubble.classList.contains('visible')?[bubble]:[])]){
-    const a=el.getBoundingClientRect();
-    for(const other of document.querySelectorAll('.qr-panel,.live-status,.hall-content')){
-     const b=other.getBoundingClientRect();
-     if(Math.min(a.right,b.right)-Math.max(a.left,b.left)>2&&Math.min(a.bottom,b.bottom)-Math.max(a.top,b.top)>2)overlaps.push(other.className);
-    }
-   }
-   window.veerSamples.push({x:actor.getBoundingClientRect().x,speaking:bubble.classList.contains('visible'),text:bubble.textContent,stage:document.querySelector('.hall').dataset.stage,overlaps});
-  },200);
- });
+ await hall.waitForFunction(()=>document.querySelector('[data-connected]')?.textContent==='3');
  const capture=async name=>{
   assert.equal(await hall.locator('button,[role="button"]').count(),0);
+  checks.push(await hall.evaluate(hallGeometry));
+  assert.deepEqual(checks.at(-1).issues,[]);
   await hall.screenshot({path:`${dir}/salle-${name}.png`});await host.screenshot({path:`${dir}/pult-${name}.png`});
  };
  const next=async stage=>{
@@ -46,7 +34,7 @@ try{
  for(const [stage,choice] of [['diagnosis','type2'],['age','55'],['city','lyon']]){
   await next(stage);
   for(const phone of phones)await phone.locator(`[data-choice="${choice}"]`).click();
-  await host.waitForFunction(()=>document.querySelector('.chosen b')?.textContent==='3');
+  await host.waitForFunction(()=>document.querySelector('[data-chosen]')?.textContent==='3');
   await hall.waitForFunction(choice=>document.querySelector(`[data-answer="${choice}"] .answer-count`)?.textContent==='3',choice);
   assert.equal(await host.locator('.present strong').textContent(),'3');
   assert.equal(await host.locator('.leader').getAttribute('data-choice'),choice);
@@ -66,10 +54,7 @@ try{
  }
  await next('done');assert.equal(await hall.locator('.hall-study').count(),6);
  await capture('found');await hall.waitForTimeout(11000);await capture('final');
- const samples=await hall.evaluate(()=>{clearInterval(window.veerTimer);return window.veerSamples;});
- assert.ok(Math.max(...samples.map(s=>s.x))-Math.min(...samples.map(s=>s.x))>100);
- assert.ok(samples.some(s=>s.speaking)&&samples.some(s=>!s.speaking));
- assert.deepEqual(samples.flatMap(s=>s.overlaps),[]);assert.deepEqual(errors,[]);
+ assert.deepEqual(errors,[]);
  const recordings=[['salle',hall.video()],['pult',host.video()]];
  for(const context of contexts)await context.close();
  for(const [name,video] of recordings){
@@ -77,6 +62,6 @@ try{
   const metadata=JSON.parse(execFileSync('ffprobe',['-v','error','-show_entries','format=duration:stream=width,height,codec_name','-of','json',`${dir}/${name}.mp4`],{encoding:'utf8'}));
   assert.ok(+metadata.format.duration>=40&&+metadata.format.duration<=65,JSON.stringify(metadata));checks.push({video:name,...metadata});
  }
- await writeFile(`${dir}/results.json`,JSON.stringify({origin,session,storage:'local memory',checks,errors,samples},null,2));
+ await writeFile(`${dir}/results.json`,JSON.stringify({origin,session,storage:'local memory',checks,errors},null,2));
  console.log(JSON.stringify({checks,errors}));
 }finally{await browser.close();}

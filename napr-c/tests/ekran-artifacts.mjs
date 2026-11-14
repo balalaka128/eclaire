@@ -1,3 +1,4 @@
+import {hallGeometry} from './hall-geometry.mjs';
 import assert from 'node:assert/strict';
 import {readFile,mkdir,writeFile} from 'node:fs/promises';
 import {webkit} from 'playwright';
@@ -20,31 +21,15 @@ try {
     const state=await(await context.request.get(`${origin}/api/votes?session=${session}`)).json();
     for(let n=0;n<7;n++)await context.request.post(`${origin}/api/votes?session=${session}&action=send`,{data:{question:state.question,choice:n<5?'type2':'unknown',voterId:`film-${n}`}});
    }
-   samples.push(await page.evaluate(()=>{
-    const walker=document.querySelector('.michel-walker'),actor=document.querySelector('.michel-hop'),bubble=document.querySelector('.michel-bubble');
-    const blockers=[...document.querySelectorAll('.qr-panel,.live-status,.hall-content')];
-    const overlaps=[];
-    for(const el of [actor,...(bubble.classList.contains('visible')?[bubble]:[])]) {
-     const a=el.getBoundingClientRect();
-     if(a.left<0||a.right>innerWidth||a.top<0||a.bottom>innerHeight)overlaps.push('viewport');
-     for(const other of blockers){const b=other.getBoundingClientRect();if(Math.min(a.right,b.right)>Math.max(a.left,b.left)&&Math.min(a.bottom,b.bottom)>Math.max(a.top,b.top))overlaps.push(other.className);}
-    }
-    const scale=new DOMMatrixReadOnly(getComputedStyle(document.querySelector('.michel-figure')).transform).a;
-    return {x:walker.getBoundingClientRect().x,scale,height:actor.offsetHeight,speaking:bubble.classList.contains('visible'),stage:document.querySelector('.hall').dataset.stage,overlaps};
-   }));
+   samples.push(await page.evaluate(hallGeometry));
    await page.waitForTimeout(250);
   }
-  assert.ok(Math.max(...samples.map(s=>s.x))-Math.min(...samples.map(s=>s.x))>100,'Michel walks');
-  assert.ok(samples.some(s=>s.speaking)&&samples.some(s=>!s.speaking),'speech and pauses');
   assert.ok(samples.some(s=>s.stage==='intro')&&samples.some(s=>s.stage==='diagnosis'),'remote transition recorded');
-  assert.deepEqual(samples.flatMap(s=>s.overlaps),[]);
-  assert.ok(samples.every(s=>Math.abs(s.scale)===1),'turn never squeezes the silhouette');
-  assert.ok(samples.some(s=>s.scale===1)&&samples.some(s=>s.scale===-1),'both directions recorded');
-  assert.ok(samples.every(s=>s.height>=250&&s.height<=270),'projector character height');
+  assert.deepEqual(samples.flatMap(s=>s.issues),[]);
   const video=page.video();await context.close();
   execFileSync('ffmpeg',['-y','-v','error','-i',await video.path(),'-t','30','-an','-c:v','libx264','-preset','fast','-crf','23','-pix_fmt','yuv420p','-movflags','+faststart',`${dir}/ekran.mp4`]);
   await writeFile(`${dir}/motion.json`,JSON.stringify(samples,null,2));
-  console.log('Recorded 30 seconds, motion + speech + external advance verified');
+  console.log('Recorded 30 seconds, QR + counters + external advance verified');
  } else {
   const page=await browser.newPage({viewport:{width:1800,height:1240},deviceScaleFactor:1});
   const sizes=['1440x900','1920x1080','1440x780','1280x720','390x844'];

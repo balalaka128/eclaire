@@ -1,0 +1,526 @@
+{
+  "origin": "http://127.0.0.1:5472",
+  "session": "eclaire-test-bm",
+  "passed": true,
+  "checks": [
+    {
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "screenshot": "intro-1920x1080.png",
+      "stage": "intro",
+      "boxes": [
+        {
+          "selector": ".qr-code",
+          "x": 552,
+          "y": 593.03125,
+          "width": 280,
+          "height": 280,
+          "top": 593.03125,
+          "right": 832,
+          "bottom": 873.03125,
+          "left": 552
+        },
+        {
+          "selector": "[data-connected]",
+          "x": 1184.3125,
+          "y": 692.03125,
+          "width": 39.375,
+          "height": 60,
+          "top": 692.03125,
+          "right": 1223.6875,
+          "bottom": 752.03125,
+          "left": 1184.3125
+        },
+        {
+          "selector": "[data-chosen]",
+          "x": 1304.3125,
+          "y": 692.03125,
+          "width": 39.375,
+          "height": 60,
+          "top": 692.03125,
+          "right": 1343.6875,
+          "bottom": 752.03125,
+          "left": 1304.3125
+        }
+      ],
+      "issues": []
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "screenshot": "intro-1440x900.png",
+      "stage": "intro",
+      "boxes": [
+        {
+          "selector": ".qr-code",
+          "x": 312,
+          "y": 510.640625,
+          "width": 224,
+          "height": 224,
+          "top": 510.640625,
+          "right": 536,
+          "bottom": 734.640625,
+          "left": 312
+        },
+        {
+          "selector": "[data-connected]",
+          "x": 944.3125,
+          "y": 581.640625,
+          "width": 39.375,
+          "height": 60,
+          "top": 581.640625,
+          "right": 983.6875,
+          "bottom": 641.640625,
+          "left": 944.3125
+        },
+        {
+          "selector": "[data-chosen]",
+          "x": 1064.3125,
+          "y": 581.640625,
+          "width": 39.375,
+          "height": 60,
+          "top": 581.640625,
+          "right": 1103.6875,
+          "bottom": 641.640625,
+          "left": 1064.3125
+        }
+      ],
+      "issues": []
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "screenshot": "intro-390x844.png",
+      "stage": "intro",
+      "boxes": [
+        {
+          "selector": ".qr-code",
+          "x": 105,
+          "y": 374.09375,
+          "width": 180,
+          "height": 180,
+          "top": 374.09375,
+          "right": 285,
+          "bottom": 554.09375,
+          "left": 105
+        },
+        {
+          "selector": "[data-connected]",
+          "x": 115.3125,
+          "y": 717.765625,
+          "width": 39.375,
+          "height": 60,
+          "top": 717.765625,
+          "right": 154.6875,
+          "bottom": 777.765625,
+          "left": 115.3125
+        },
+        {
+          "selector": "[data-chosen]",
+          "x": 235.3125,
+          "y": 717.765625,
+          "width": 39.375,
+          "height": 60,
+          "top": 717.765625,
+          "right": 274.6875,
+          "bottom": 777.765625,
+          "left": 235.3125
+        }
+      ],
+      "issues": []
+    },
+    {
+      "screenshot": "question-1920x1080.png",
+      "stage": "diagnosis",
+      "boxes": [
+        {
+          "selector": ".qr-code",
+          "x": 1463.203125,
+          "y": 280.53125,
+          "width": 280,
+          "height": 280,
+          "top": 280.53125,
+          "right": 1743.203125,
+          "bottom": 560.53125,
+          "left": 1463.203125
+        },
+        {
+          "selector": "[data-connected]",
+          "x": 1487.515625,
+          "y": 791.46875,
+          "width": 39.375,
+          "height": 60,
+          "top": 791.46875,
+          "right": 1526.890625,
+          "bottom": 851.46875,
+          "left": 1487.515625
+        },
+        {
+          "selector": "[data-chosen]",
+          "x": 1607.515625,
+          "y": 791.46875,
+          "width": 39.375,
+          "height": 60,
+          "top": 791.46875,
+          "right": 1646.890625,
+          "bottom": 851.46875,
+          "left": 1607.515625
+        }
+      ],
+      "issues": []
+    }
+  ],
+  "stages": [
+    {
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "stage": "diagnosis",
+      "boxes": [
+        {
+          "selector": ".qr-code",
+          "x": 1463.203125,
+          "y": 280.53125,
+          "width": 280,
+          "height": 280,
+          "top": 280.53125,
+          "right": 1743.203125,
+          "bottom": 560.53125,
+          "left": 1463.203125
+        },
+        {
+          "selector": "[data-connected]",
+          "x": 1487.515625,
+          "y": 791.46875,
+          "width": 39.375,
+          "height": 60,
+          "top": 791.46875,
+          "right": 1526.890625,
+          "bottom": 851.46875,
+          "left": 1487.515625
+        },
+        {
+          "selector": "[data-chosen]",
+          "x": 1607.515625,
+          "y": 791.46875,
+          "width": 39.375,
+          "height": 60,
+          "top": 791.46875,
+          "right": 1646.890625,
+          "bottom": 851.46875,
+          "left": 1607.515625
+        }
+      ],
+      "issues": []
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "stage": "diagnosis",
+      "boxes": [
+        {
+          "selector": ".qr-code",
+          "x": 105,
+          "y": 513.59375,
+          "width": 180,
+          "height": 180,
+          "top": 513.59375,
+          "right": 285,
+          "bottom": 693.59375,
+          "left": 105
+        },
+        {
+          "selector": "[data-connected]",
+          "x": 115.3125,
+          "y": 871.265625,
+          "width": 39.375,
+          "height": 60,
+          "top": 871.265625,
+          "right": 154.6875,
+          "bottom": 931.265625,
+          "left": 115.3125
+        },
+        {
+          "selector": "[data-chosen]",
+          "x": 235.3125,
+          "y": 871.265625,
+          "width": 39.375,
+          "height": 60,
+          "top": 871.265625,
+          "right": 274.6875,
+          "bottom": 931.265625,
+          "left": 235.3125
+        }
+      ],
+      "issues": []
+    },
+    {
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "stage": "age",
+      "boxes": [
+        {
+          "selector": ".qr-code",
+          "x": 1463.203125,
+          "y": 280.53125,
+          "width": 280,
+          "height": 280,
+          "top": 280.53125,
+          "right": 1743.203125,
+          "bottom": 560.53125,
+          "left": 1463.203125
+        },
+        {
+          "selector": "[data-connected]",
+          "x": 1487.515625,
+          "y": 791.46875,
+          "width": 39.375,
+          "height": 60,
+          "top": 791.46875,
+          "right": 1526.890625,
+          "bottom": 851.46875,
+          "left": 1487.515625
+        },
+        {
+          "selector": "[data-chosen]",
+          "x": 1607.515625,
+          "y": 791.46875,
+          "width": 39.375,
+          "height": 60,
+          "top": 791.46875,
+          "right": 1646.890625,
+          "bottom": 851.46875,
+          "left": 1607.515625
+        }
+      ],
+      "issues": []
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "stage": "age",
+      "boxes": [
+        {
+          "selector": ".qr-code",
+          "x": 105,
+          "y": 662.90625,
+          "width": 180,
+          "height": 180,
+          "top": 662.90625,
+          "right": 285,
+          "bottom": 842.90625,
+          "left": 105
+        },
+        {
+          "selector": "[data-connected]",
+          "x": 115.3125,
+          "y": 1020.578125,
+          "width": 39.375,
+          "height": 60,
+          "top": 1020.578125,
+          "right": 154.6875,
+          "bottom": 1080.578125,
+          "left": 115.3125
+        },
+        {
+          "selector": "[data-chosen]",
+          "x": 235.3125,
+          "y": 1020.578125,
+          "width": 39.375,
+          "height": 60,
+          "top": 1020.578125,
+          "right": 274.6875,
+          "bottom": 1080.578125,
+          "left": 235.3125
+        }
+      ],
+      "issues": []
+    },
+    {
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "stage": "city",
+      "boxes": [
+        {
+          "selector": ".qr-code",
+          "x": 1463.203125,
+          "y": 280.53125,
+          "width": 280,
+          "height": 280,
+          "top": 280.53125,
+          "right": 1743.203125,
+          "bottom": 560.53125,
+          "left": 1463.203125
+        },
+        {
+          "selector": "[data-connected]",
+          "x": 1487.515625,
+          "y": 791.46875,
+          "width": 39.375,
+          "height": 60,
+          "top": 791.46875,
+          "right": 1526.890625,
+          "bottom": 851.46875,
+          "left": 1487.515625
+        },
+        {
+          "selector": "[data-chosen]",
+          "x": 1607.515625,
+          "y": 791.46875,
+          "width": 39.375,
+          "height": 60,
+          "top": 791.46875,
+          "right": 1646.890625,
+          "bottom": 851.46875,
+          "left": 1607.515625
+        }
+      ],
+      "issues": []
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "stage": "city",
+      "boxes": [
+        {
+          "selector": ".qr-code",
+          "x": 105,
+          "y": 476.90625,
+          "width": 180,
+          "height": 180,
+          "top": 476.90625,
+          "right": 285,
+          "bottom": 656.90625,
+          "left": 105
+        },
+        {
+          "selector": "[data-connected]",
+          "x": 115.3125,
+          "y": 834.578125,
+          "width": 39.375,
+          "height": 60,
+          "top": 834.578125,
+          "right": 154.6875,
+          "bottom": 894.578125,
+          "left": 115.3125
+        },
+        {
+          "selector": "[data-chosen]",
+          "x": 235.3125,
+          "y": 834.578125,
+          "width": 39.375,
+          "height": 60,
+          "top": 834.578125,
+          "right": 274.6875,
+          "bottom": 894.578125,
+          "left": 235.3125
+        }
+      ],
+      "issues": []
+    },
+    {
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "stage": "done",
+      "boxes": [
+        {
+          "selector": ".qr-code",
+          "x": 1463.203125,
+          "y": 280.53125,
+          "width": 280,
+          "height": 280,
+          "top": 280.53125,
+          "right": 1743.203125,
+          "bottom": 560.53125,
+          "left": 1463.203125
+        },
+        {
+          "selector": "[data-connected]",
+          "x": 1487.515625,
+          "y": 791.46875,
+          "width": 39.375,
+          "height": 60,
+          "top": 791.46875,
+          "right": 1526.890625,
+          "bottom": 851.46875,
+          "left": 1487.515625
+        },
+        {
+          "selector": "[data-chosen]",
+          "x": 1607.515625,
+          "y": 791.46875,
+          "width": 39.375,
+          "height": 60,
+          "top": 791.46875,
+          "right": 1646.890625,
+          "bottom": 851.46875,
+          "left": 1607.515625
+        }
+      ],
+      "issues": []
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "stage": "done",
+      "boxes": [
+        {
+          "selector": ".qr-code",
+          "x": 105,
+          "y": 1460.46875,
+          "width": 180,
+          "height": 180,
+          "top": 1460.46875,
+          "right": 285,
+          "bottom": 1640.46875,
+          "left": 105
+        },
+        {
+          "selector": "[data-connected]",
+          "x": 115.3125,
+          "y": 1818.140625,
+          "width": 39.375,
+          "height": 60,
+          "top": 1818.140625,
+          "right": 154.6875,
+          "bottom": 1878.140625,
+          "left": 115.3125
+        },
+        {
+          "selector": "[data-chosen]",
+          "x": 235.3125,
+          "y": 1818.140625,
+          "width": 39.375,
+          "height": 60,
+          "top": 1818.140625,
+          "right": 274.6875,
+          "bottom": 1878.140625,
+          "left": 235.3125
+        }
+      ],
+      "issues": []
+    }
+  ],
+  "errors": []
+}

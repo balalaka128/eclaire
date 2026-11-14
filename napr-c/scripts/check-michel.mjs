@@ -1,3 +1,4 @@
+import {hallGeometry} from '../tests/hall-geometry.mjs';
 import assert from 'node:assert/strict';
 import {writeFile} from 'node:fs/promises';
 import {webkit} from 'playwright';
@@ -9,22 +10,20 @@ try {
  if(production)await c.route('**/*',async route=>route.fulfill({response:await route.fetch()}));
  const errors=[];const hall=await c.newPage();hall.on('pageerror',e=>errors.push(e.message));
  const statuses={};for(const path of ['/salle','/vote']){const r=await c.request.get(origin+path);statuses[path]=r.status();assert.equal(r.status(),200);}
- await hall.goto(origin+'/salle');
- await hall.waitForFunction(()=>!document.querySelector('.host-next')?.disabled);
- await hall.locator('.host-reset').evaluate(button=>button.click());
+ await hall.goto(origin+'/salle?restart=1');
+ await hall.locator('.hall[data-ready="true"]').waitFor();
  await hall.locator('.hall-intro').waitFor();
- await hall.waitForFunction(()=>!document.querySelector('.host-next')?.disabled);
  assert.match(await hall.locator('.hall-intro').innerText(),/Michel, 58 ans, vit à Lyon\. Il a un diabète de type 2/);
- assert.equal(await hall.locator('.hero-portrait svg').count(),1);
+ assert.deepEqual((await hall.evaluate(hallGeometry)).issues,[]);
  if(!production)await hall.screenshot({path:'video/michel-salle.png'});
  const phone=await c.newPage();phone.on('pageerror',e=>errors.push(e.message));
  await phone.goto(origin+'/vote');await phone.getByText('Aidons Michel à trouver une étude.',{exact:true}).waitFor();
  if(!production){
-  await hall.locator('.host-next').click();
+  await hall.keyboard.press('Enter');
   await phone.locator('.vote-michel').waitFor();
   assert.match(await phone.locator('.vote-michel').innerText(),/Michel, 58 ans, Lyon/);
   await phone.screenshot({path:'video/michel-vote.png'});
-  await hall.locator('.host-reset').evaluate(button=>button.click());await hall.locator('.hall-intro').waitFor();
+  await hall.goto(origin+'/salle?restart=1');await hall.locator('.hall-intro').waitFor();
  }
  for(const page of [hall,phone])assert.doesNotMatch(await page.locator('body').innerText(),/\bClaire\b/);
  const state=await (await c.request.get(origin+'/api/votes')).json();

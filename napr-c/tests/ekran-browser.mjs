@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
-import {mkdir,writeFile,readFile} from 'node:fs/promises';
-const speech=Object.values(JSON.parse(await readFile('src/zal/repliques.json','utf8'))).flat();
+import {mkdir,writeFile} from 'node:fs/promises';
+import {hallGeometry} from './hall-geometry.mjs';
 import {webkit} from 'playwright';
 const origin=process.env.TEST_ORIGIN||'http://127.0.0.1:5401';
 const dir='proverka/ekran';await mkdir(dir,{recursive:true});
@@ -10,7 +10,7 @@ const viewports=process.env.EKRAN_QUICK?[{width:1440,height:900}]:[{width:1440,h
 function geometry(){
  const visible=el=>{for(let p=el;p;p=p.parentElement){const s=getComputedStyle(p);if(s.display==='none'||s.visibility==='hidden'||+s.opacity===0)return false;}const r=el.getBoundingClientRect();return r.width>0&&r.height>0;};
  const label=el=>el.tagName.toLowerCase()+'.'+String(el.className||'').replaceAll(' ','.');
- const nodes=[...document.querySelectorAll('.hall header,.hall-intro,.hall-question,.results,.qr-panel,.live-status,.michel-lane,.connection')].filter(visible);
+ const nodes=[...document.querySelectorAll('.hall header,.hall-intro,.hall-question,.results,.qr-panel,.live-status,.connection')].filter(visible);
  const bounds=nodes.map(el=>({name:label(el),r:el.getBoundingClientRect().toJSON()}));
  const overlaps=[];
  const compare=items=>{for(let i=0;i<items.length;i++)for(let j=i+1;j<items.length;j++){
@@ -18,12 +18,12 @@ function geometry(){
   const width=Math.min(a.r.right,b.r.right)-Math.max(a.r.left,b.r.left),height=Math.min(a.r.bottom,b.r.bottom)-Math.max(a.r.top,b.r.top);
   if(width>2&&height>2)overlaps.push({a:a.name,b:b.name,width,height});
  }};
- compare(nodes.filter(el=>!el.classList.contains("michel-lane")).map(el=>({el,name:label(el),r:el.getBoundingClientRect()})));
- const atoms=[...document.querySelectorAll('.qr-code,.michel-hop,.michel-bubble,a')].filter(visible).map(el=>({el,name:label(el),r:el.getBoundingClientRect()}));
+ compare(nodes.map(el=>({el,name:label(el),r:el.getBoundingClientRect()})));
+ const atoms=[...document.querySelectorAll('.qr-code,a')].filter(visible).map(el=>({el,name:label(el),r:el.getBoundingClientRect()}));
  const walker=document.createTreeWalker(document.querySelector('.hall'),NodeFilter.SHOW_TEXT);
  while(walker.nextNode()){
   const node=walker.currentNode,el=node.parentElement;
-  if(!node.textContent.trim()||!visible(el)||el.closest('svg,a,.michel-bubble'))continue;
+  if(!node.textContent.trim()||!visible(el)||el.closest('svg,a'))continue;
   const range=document.createRange();range.selectNodeContents(node);
   for(const r of range.getClientRects())if(r.width&&r.height)atoms.push({el,name:label(el)+': '+node.textContent.trim().slice(0,35),r});
  }
@@ -45,15 +45,7 @@ try {
    await page.evaluate(()=>document.fonts.ready);await page.waitForTimeout(900);
    assert.equal(await page.locator('.hall button,.hall [role="button"]').count(),0,'display has no controls');
    const layout=await page.evaluate(geometry);
-   if(viewport.width>760) {
-    const speechCheck=await page.locator('.michel-bubble').evaluate((el,phrases)=>{
-     const saved=el.textContent;const issues=[];
-     for(const phrase of phrases){el.textContent=phrase;const range=document.createRange();range.selectNodeContents(el);const rows=[...range.getClientRects()];if(rows.length>2)issues.push({phrase,lines:rows.length});}
-     el.textContent=saved;return {issues,font:parseFloat(getComputedStyle(el).fontSize)};
-    },speech);
-    assert.deepEqual(speechCheck.issues,[],stage+' speech wraps');
-    assert.ok(speechCheck.font>=22);
-   }
+   assert.deepEqual((await page.evaluate(hallGeometry)).issues,[]);
    const key=`${viewport.width}x${viewport.height}-${stage}`;
    await page.screenshot({path:`${dir}/${key}.png`,fullPage:viewport.width<760});
    results.push({key,layout});console.log(key,JSON.stringify({overlaps:layout.overlaps,outside:layout.outside,overflow:layout.overflow}));
@@ -80,10 +72,9 @@ try {
   await page.locator('.hall[data-stage="city"]').waitFor();await capture('question-3');
   await host('advance',{question:(await read()).question,choice:'lyon'});
   await page.locator('.hall[data-stage="done"]').waitFor();
-  await page.locator('.michel-lane[data-mood="trouve"]').waitFor();await capture('found');
-  await page.locator('.michel-lane[data-mood="fin"]').waitFor();await capture('final');
-  await page.emulateMedia({reducedMotion:'reduce'});await page.waitForTimeout(viewport.width===1440&&viewport.height===900?3800:600);
-  assert.equal(await page.locator('.michel-walker').evaluate(el=>el.getAnimations().length),0);
+  await capture('final');
+  await page.emulateMedia({reducedMotion:'reduce'});
+  assert.equal(await page.locator('.answer-fill').first().evaluate(el=>getComputedStyle(el).transitionDuration),'0s');
   await host('reset',{});await page.locator('.hall[data-stage="intro"]').waitFor();
   await context.close();
  }

@@ -3,7 +3,7 @@ import {mkdir,writeFile} from 'node:fs/promises';
 import {webkit} from 'playwright';
 import {browserContextFor} from './browser-context.mjs';
 const origin=process.env.TEST_ORIGIN||'http://127.0.0.1:5471';
-const dir='proverka/zal-polnyj';await mkdir(dir,{recursive:true});
+const dir=process.env.TEST_OUTPUT||'proverka/zal-polnyj';await mkdir(dir,{recursive:true});
 const browser=await webkit.launch({headless:true,executablePath:process.env.WEBKIT_BIN||'/home/claude/.cache/ms-playwright/webkit-2370/pw_run.sh',env:{...process.env,__EGL_VENDOR_LIBRARY_FILENAMES:new URL('../scripts/egl-mesa.json',import.meta.url).pathname,EGL_PLATFORM:'surfaceless',LIBGL_ALWAYS_SOFTWARE:'1'}});
 const errors=[],geometry=[],counts=[];const session=`zal-polnyj-${Date.now()}`;
 const spark='m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5Z';
@@ -28,16 +28,21 @@ try{
   assert.ok(await page.locator(`${selector} img`).evaluateAll(images=>images.every(i=>i.complete&&i.naturalWidth>0&&i.getAttribute('src').endsWith('.png'))));
   assert.equal(await page.locator(`${selector} svg,.hero-portrait svg`).count(),0);
  };
- // Sample actual animation frames, including bubble appearances and direction changes.
+ // Check the presentation and participation panel throughout each stage.
  const layout=async()=>hall.evaluate(()=>{
   const box=s=>document.querySelector(s).getBoundingClientRect().toJSON();
   const qr=box('.qr-code'),panel=box('.qr-panel'),stats=box('.live-status');
   const intersects=(a,b)=>Math.min(a.right,b.right)-Math.max(a.left,b.left)>1&&Math.min(a.bottom,b.bottom)-Math.max(a.top,b.top)>1;
   const issues=[];
-  for(const s of ['.michel-hop','.michel-bubble','.hall-content','.live-status']){
+  if(document.querySelector('.michel-lane,img[src*="/michel/"],image[href*="/michel/"]'))issues.push('Michel present');
+  for(const selector of ['[data-connected]','[data-chosen]']){
+   const el=document.querySelector(selector),r=el.getBoundingClientRect();
+   if(!r.width||!r.height||!el.contains(document.elementFromPoint(r.x+r.width/2,r.y+r.height/2)))issues.push(selector+' covered');
+  }
+  for(const s of ['.hall-content','.live-status']){
    const el=document.querySelector(s);if(+getComputedStyle(el).opacity===0)continue;
    const r=el.getBoundingClientRect();if(intersects(qr,r))issues.push(s+' overlaps QR');
-   if(s.startsWith('.michel')&&intersects(stats,r))issues.push(s+' overlaps counters');
+   if(s==='.hall-content'&&intersects(stats,r))issues.push(s+' overlaps counters');
    if(r.left<-.5||r.right>innerWidth+.5||r.top<-.5||r.bottom>innerHeight+.5)issues.push(s+' outside');
   }
   for(const r of [qr,panel,stats])if(r.left<0||r.top<0||r.right>innerWidth+.5||r.bottom>innerHeight+.5)issues.push('audience outside');
@@ -58,7 +63,7 @@ try{
   }
  };
  await hall.locator('.hall[data-ready="true"]').waitFor();await host.locator('.next:enabled').waitFor();
- await checkCounts(2,0);await portrait(hall,'.michel-figure');await checkHall('intro');
+ await checkCounts(2,0);await checkHall('intro');
  await host.locator('.next').click();
  await phone1.locator('[data-choice="type2"]').waitFor();await portrait(phone1,'.vote-michel');
  await phone1.screenshot({path:`${dir}/vote-390x844.png`});
@@ -120,7 +125,7 @@ try{
  await home.locator('main.results').waitFor();
  assert.deepEqual(errors,[]);
  await writeFile(`${dir}/checks.json`,JSON.stringify({origin,session,passed:true,counts,geometry,errors,sparkSteps:5,reset:'0/0 response, then open phones rejoin automatically to 2/0',rejoinRequests},null,2)+'\n');
- console.log('PASS: WebKit, two phones, counters, three rounds, reset, five sparks, scrolling, portraits and animated QR geometry');
+ console.log('PASS: WebKit, two phones, counters, three rounds, reset, five sparks, scrolling, phone portrait and unobstructed hall QR/counters');
 }catch(error){console.error(error);throw error;}finally{
  for(const context of browser.contexts())await context.unrouteAll({behavior:'wait'});
  await browser.close();

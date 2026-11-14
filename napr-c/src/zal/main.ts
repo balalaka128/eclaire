@@ -6,7 +6,6 @@ import {selectStudies,roomFilters} from '../world-rules.mjs';
 import {getSummary,advanceQuestion,reset,sessionName,type VoteSummary} from '../votes';
 import {voteQuestion} from '../questions';
 import {leadingChoice} from './status.mjs';
-import {Michel} from './michel';
 import type {Study} from '../game-types';
 
 export async function mountSalle(app:HTMLElement=$('#app')) {
@@ -15,18 +14,15 @@ export async function mountSalle(app:HTMLElement=$('#app')) {
  const session=sessionName();
  const url=new URL('/vote',location.origin);url.searchParams.set('session',session);
  let studies:Study[]=[],summary:VoteSummary|undefined,disposed=false,busy=false;
- let pollTimer:ReturnType<typeof setTimeout>|undefined,finalTimer:ReturnType<typeof setTimeout>|undefined;
+ let pollTimer:ReturnType<typeof setTimeout>|undefined;
  let resultTimer:ReturnType<typeof setInterval>|undefined;
- app.innerHTML=`<main class="hall"><section class="journey"><header>${brand()}<span>${t('subtitle')}</span></header><div class="hall-layout"><section class="hall-content"><div class="hall-intro" hidden><h1>${t('salleTitle')}</h1><p>${t('salleIntro')}</p></div><div class="hall-question" hidden></div><section class="results" hidden></section></section><aside class="audience-panel"><div class="qr-panel"><div class="qr-code"></div><div class="qr-copy"><h3>${t('join')}</h3><p>${t('qrHint')}</p><a href="${esc(url.href)}" target="_blank" rel="noopener" aria-label="${t('qrLink')}">${esc(url.href)}</a></div></div><div class="live-status" role="status" aria-live="polite" aria-atomic="true"><div class="session-counts"><div><strong data-connected>0</strong><small>${t('roomConnected')}</small></div><div><strong data-chosen>0</strong><small>${t('roomChosen')}</small></div></div></div></aside><div class="michel-lane" aria-hidden="true"></div></div><div class="connection" role="status">${t('connecting')}</div></section></main>`;
- const michel=new Michel($('.michel-lane',app));
+ app.innerHTML=`<main class="hall"><section class="journey"><header>${brand()}<span>${t('subtitle')}</span></header><div class="hall-layout"><section class="hall-content"><div class="hall-intro" hidden><h1>${t('salleTitle')}</h1><p>${t('salleIntro')}</p></div><div class="hall-question" hidden></div><section class="results" hidden></section></section><aside class="audience-panel"><div class="qr-panel"><div class="qr-code"></div><div class="qr-copy"><h3>${t('join')}</h3><p>${t('qrHint')}</p><a href="${esc(url.href)}" target="_blank" rel="noopener" aria-label="${t('qrLink')}">${esc(url.href)}</a></div></div><div class="live-status" role="status" aria-live="polite" aria-atomic="true"><div class="session-counts"><div><strong data-connected>0</strong><small>${t('roomConnected')}</small></div><div><strong data-chosen>0</strong><small>${t('roomChosen')}</small></div></div></div></aside></div><div class="connection" role="status">${t('connecting')}</div></section></main>`;
  const code=qr(0,'M');code.addData(url.href);code.make();
  $('.qr-code',app).innerHTML=code.createSvgTag({cellSize:4,margin:3,scalable:true});
  const el=(selector:string)=>$(selector,app);
  function showVotes(next:VoteSummary) {
   const choices=voteQuestion(next.question)?.choices||[];
   const winner=leadingChoice(choices,next.counts);
-  const max=Math.max(0,...choices.map(([value])=>next.counts[value]||0));
-  const unique=choices.filter(([value])=>(next.counts[value]||0)===max).length===1;
   for(const row of app.querySelectorAll<HTMLElement>('[data-answer]')) {
    const value=row.dataset.answer!,count=next.counts[value]||0;
    row.classList.toggle('leading',count>0&&value===winner);
@@ -36,12 +32,11 @@ export async function mountSalle(app:HTMLElement=$('#app')) {
   }
   el('[data-connected]').textContent=String(next.connected);
   el('[data-chosen]').textContent=String(next.chosen);
-  if(next.room.stage!=='done')michel.setState(next.room.stage==='intro'?'attente':unique&&max>next.total/2?'majorite':'vote');
  }
  function render(next:VoteSummary,transition=false) {
   const stage=next.room.stage;
   const initial=stage==='intro',done=stage==='done';
-  clearTimeout(finalTimer);clearInterval(resultTimer);
+  clearInterval(resultTimer);
   el('.hall').dataset.stage=stage;
   el('.hall-intro').hidden=!initial;el('.hall-question').hidden=initial||done;el('.results').hidden=!done;
   const filters=roomFilters(next.room),selected:Study[]=selectStudies(studies,filters);
@@ -70,12 +65,9 @@ export async function mountSalle(app:HTMLElement=$('#app')) {
      for(const [i,dot] of [...app.querySelectorAll('.study-page-dots i')].entries())dot.classList.toggle('active',i===index);
     },8000);
    }
-   michel.setState(filters.type2&&selected.length?'trouve':'fin',true);
-   finalTimer=setTimeout(()=>{if(!disposed)michel.setState('fin',true);},10000);
   }
   summary=next;showVotes(next);
   if(transition) {
-   if(!done)michel.transition();
    if(!reduced())el('.hall-content').animate([{opacity:0,transform:'translateY(14px)'},{opacity:1,transform:'translateY(0)'}],{duration:650,easing:'cubic-bezier(.2,.7,.2,1)'});
   }
  }
@@ -117,7 +109,7 @@ export async function mountSalle(app:HTMLElement=$('#app')) {
  };
  document.addEventListener('keydown',onKey);
  function dispose() {
-  if(disposed)return;disposed=true;clearTimeout(pollTimer);clearTimeout(finalTimer);clearInterval(resultTimer);michel.destroy();
+  if(disposed)return;disposed=true;clearTimeout(pollTimer);clearInterval(resultTimer);
   document.removeEventListener('keydown',onKey);window.removeEventListener('pagehide',onPageHide);
   window.removeEventListener('eclaire:open-product',dispose);document.body.classList.remove('room-mode');
  }
