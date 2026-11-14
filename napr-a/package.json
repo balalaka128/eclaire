@@ -1,6 +1,0 @@
-{
-  "name": "eclaire-aube", "version": "1.0.0", "private": true, "type": "module",
-  "scripts": {"dev": "node scripts/build-data.mjs && vite --host 127.0.0.1", "build": "node scripts/build-data.mjs && tsc --noEmit && vite build", "preview": "vite preview --host 127.0.0.1", "test:rules": "node --experimental-strip-types scripts/test-rules.mjs", "test:browser": "node scripts/test-browser.mjs"},
-  "devDependencies": {"typescript": "~5.9.3", "vite": "^7.2.2", "playwright": "^1.58.0"},
-  "dependencies": {"@fontsource/baskervville": "^5.2.5", "@fontsource/hanken-grotesk": "^5.2.8"}
-}
