@@ -1,0 +1,307 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07134023",
+      "orgStudyIdInfo": {
+        "id": "RIPH2_DEFOUS_PETALE"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "ID RCB",
+          "type": "OTHER",
+          "domain": "2025-A00662-47"
+        }
+      ],
+      "organization": {
+        "fullName": "Centre Hospitalier Emile Roux",
+        "class": "OTHER"
+      },
+      "briefTitle": "Educational Program for the Multidisciplinary Support of Patients With Endometriosis",
+      "officialTitle": "Programme EducaTif d'Accompagnement pLuridisciplinaire Des Patientes Atteintes d'Endométriose",
+      "acronym": "PETALE"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-12",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-12-17",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2029-01-01",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2029-01-01",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-08-07",
+      "studyFirstSubmitQcDate": "2025-08-13",
+      "studyFirstPostDateStruct": {
+        "date": "2025-08-21",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-12-19",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-12-22",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Centre Hospitalier Emile Roux",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Background:\n\nEndometriosis is a chronic gynecological condition characterized by the ectopic presence of endometrial tissue outside the uterine cavity. It affects approximately 2 to 10% of women of reproductive age and up to 50% of women with chronic pelvic pain. In France, between 1.5 and 2.5 million women are estimated to be affected. Endometriosis significantly impairs quality of life, with consequences on cognitive, behavioral, sexual, and emotional well-being, and has substantial socio-economic impact.\n\nRationale:\n\nCurrent medical and surgical treatments primarily aim to reduce pain and preserve fertility but show limited effectiveness and are often discontinued due to adverse effects. Many women resort to self-management strategies, which may pose risks if not properly supervised. A multidisciplinary and integrative approach is essential to address the complex and multifactorial symptoms of endometriosis. Therapeutic patient education (TPE) is a recommended strategy that can empower patients in the management of chronic conditions, yet remains underdeveloped in endometriosis care pathways.\n\nObjective:\n\nThis study aims to evaluate the effectiveness of a multidisciplinary educational program combined with nurse-led telephone follow-up on the quality of life of patients with endometriosis.\n\nMethods:\n\nThe intervention will consist of a series of workshops led by various healthcare professionals (medical and paramedical), alongside regular nurse-led telephone follow-up. This approach intends to provide continuous support, assess patients' evolving needs, and facilitate access to supportive care services, particularly within regional endometriosis networks (ENDAURA and ENDOSUD).\n\nExpected Outcomes:\n\nThe study will assess whether this intervention improves quality of life among women with endometriosis. It also aims to provide evidence for the scalability and transferability of such a program at a national level, in alignment with current public health priorities."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Endometriosis"
+      ],
+      "keywords": [
+        "Endometriosis",
+        "Quality of life",
+        "Multidisciplinary",
+        "Nurse follow-up"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "SUPPORTIVE_CARE",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 260,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "The experimental group will participate in a therapeutic education and nursing support",
+          "type": "EXPERIMENTAL",
+          "description": "Therapeutic Education and Nursing Support Program for Supportive Care. In addition to conventional gynecological follow-up care, patients will participate in an initial educational assessment day. During this day, the patient will have a discussion with the pivot nurse to define personalized objectives, which will guide the choice of workshops and supportive care in the outpatient educational program.",
+          "interventionNames": [
+            "Other: Supportive Care"
+          ]
+        },
+        {
+          "label": "Control group",
+          "type": "NO_INTERVENTION",
+          "description": "Patients follow conventional care."
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Supportive Care",
+          "description": "Initial Educational Assessment In addition to standard care, patients will meet the coordinating nurse for an initial educational assessment to evaluate their needs and present the multidisciplinary workshop program and individual support options. The nurse will register the patient for the first session, provide program materials, schedule the first follow-up call (1 month post-inclusion), and collect study questionnaires and demographics. If needed, the assessment may be scheduled within 15 days of inclusion.\n\nEducational Workshops Patients may attend workshops on topics like endometriosis, diet, sexuality, pain, fatigue, emotions, Pilates, non-drug symptom management, hypnoanalgesia, and fertility. At least three workshops are required, offered over two days.\n\nTelephone Follow-up Monthly calls for 6 months, then at 9 and 12 months, will monitor symptoms and refer patients to support services as needed.",
+          "armGroupLabels": [
+            "The experimental group will participate in a therapeutic education and nursing support"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Endometriosis Health Profile-30 (EHP-30)",
+          "description": "Change in quality of life, measured by the Endometriosis Health Profile-30 (EHP-30) score, from baseline (T0) to 12 months (M12), in the experimental group receiving a multidisciplinary educational program with nurse-led telephone follow-up compared with the control group receiving standard care.",
+          "timeFrame": "baseline (T0) to 6 months and 12 months (M12)"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Anxiety",
+          "description": "Change in anxiety and depression scores, measured using the validated self-administered Hospital Anxiety and Depression Scale (HADS), between the experimental group and the control group at baseline (T0), 6 months (M6), and 12 months (M12).\n\nThis 14-item questionnaire, rated from 0 to 3, is used to detect anxiety or depression. The score obtained for each component (seven items for the anxiety component and seven items for the depression component) is analyzed. The maximum possible score for each component is 21. A score of seven or less indicates an absence of symptoms; a score between eight and 10 indicates possible symptoms; and a score of 11 or more indicates definite symptoms.",
+          "timeFrame": "baseline (T0), 6 months (M6), and 12 months (M12)."
+        },
+        {
+          "measure": "Score of the the brief pain inventory",
+          "description": "Change in pain scores, assessed using the Brief Pain Inventory (BPI), a validated self-administered questionnaire evaluating pain location, intensity, and interference with daily activities, between the experimental group and the control group at baseline (T0), 6 months (M6), and 12 months (M12).\n\nThis self-questionnaire allows you to evaluate various aspects of pain, such as its location, intensity, and frequency. Pain intensity is evaluated using a scale from 0 to 10, where 0 indicates no pain and 10 indicates the most severe pain imaginable.",
+          "timeFrame": "baseline (T0), 6 months (M6), and 12 months (M12)."
+        },
+        {
+          "measure": "dyspareunia and dysmenorrhea",
+          "description": "Change in pain scores related to dyspareunia and dysmenorrhea, assessed using a Visual Analogue Scale (VAS), between the experimental group and the control group at baseline (T0), 6 months (M6), and 12 months (M12).\n\nThis validated self-administered scale allows participants to rate the intensity of their pain along a continuous line, typically 0-10, where higher scores indicate greater pain.",
+          "timeFrame": "baseline (T0), 6 months (M6), and 12 months (M12)"
+        },
+        {
+          "measure": "Female Sexual Function",
+          "description": "Change in sexual function, assessed using the Female Sexual Function Index (FSFI), a validated self-administered questionnaire evaluating sexual function in women, between the experimental group and the control group at baseline (T0), 6 months (M6), and 12 months (M12).\n\nThis self-report questionnaire assesses sexual function in women. It contains 19 items, which are divided into six domains. Each item is rated on a scale from 0 to 6. The total score is obtained by adding together the scores for each domain. Higher scores indicate better sexual function and quality of life.",
+          "timeFrame": "baseline (T0), 6 months (M6), and 12 months (M12)."
+        },
+        {
+          "measure": "Sleep",
+          "description": "Change in sleep quality, assessed using the Pittsburgh Sleep Quality Index (PSQI), a validated self-administered questionnaire evaluating sleep disturbances and overall sleep quality, between the experimental group and the control group at baseline (T0), 6 months (M6), and 12 months (M12).\n\nPSQI is a validated, 19-item, self-administered questionnaire that measures sleep problems. A score of 5 or less indicates \"good sleepers,\" while a score strictly greater than 5 indicates \"poor sleepers.\"",
+          "timeFrame": "baseline (T0), 6 months (M6), and 12 months (M12)."
+        },
+        {
+          "measure": "Hormonal treatments",
+          "description": "Use of hormonal treatments, including information on the International Nonproprietary Name (INN), daily dosage, and duration of use, in the experimental group versus the control group from baseline (T0) to 12 months (M12)",
+          "timeFrame": "baseline (T0) to 12 months"
+        },
+        {
+          "measure": "Analgesic medications",
+          "description": "Use of analgesic medications, including the INN, daily dosage, and duration of use, in the experimental group versus the control group from baseline (T0) to 12 months (M12).",
+          "timeFrame": "baseline (T0) to 12 months"
+        },
+        {
+          "measure": "medical consultations, hospitalizations, and work absences",
+          "description": "Number of medical consultations, hospitalizations, and work absences related to endometriosis between the experimental group and the control group from baseline (T0) to 12 months (M12).",
+          "timeFrame": "baseline (T0) to 12 months (M12)"
+        },
+        {
+          "measure": "the type and frequency of supportive care interventions",
+          "description": "Type and frequency of supportive care interventions used by patients in the experimental group versus the control group between baseline (T0) and 12 months (M12).",
+          "timeFrame": "baseline (T0) and 12 months (M12)"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Signed informed consent,\n* Age ≥ 18 years,\n* Patient diagnosed with endometriosis confirmed by pelvic ultrasound and/or MRI,\n* Patient experiencing chronic pelvic-perineal pain (± dysmenorrhea, dyspareunia, etc.) for at least 3 months,\n* Ability to read and understand French,\n* Affiliation with a social security system or equivalent.\n\nExclusion Criteria:\n\n* Patient having already participated in an educational program or received multidisciplinary follow-up (involving at least 3 different healthcare professionals simultaneously within the same facility) in the past 12 months,\n* Patient in an emergency situation, or under legal protection measures (guardianship, curatorship, or judicial protection) and unable to give consent,\n* For patients at the experimental center only: inability to comply with study follow-up due to geographical, social, or psychological reasons.",
+      "healthyVolunteers": false,
+      "sex": "FEMALE",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "centralContacts": [
+        {
+          "name": "Emilie Gadéa, PhD",
+          "role": "CONTACT",
+          "phone": "+33 4 71 04 35 38",
+          "email": "petale@ch-lepuy.fr"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Clinique Axium",
+          "status": "RECRUITING",
+          "city": "Aix-en-Provence",
+          "zip": "13100",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Lola COURBON VENTRE",
+              "role": "CONTACT",
+              "phone": "+334 42 95 72 72"
+            }
+          ],
+          "geoPoint": {
+            "lat": 43.5283,
+            "lon": 5.44973
+          }
+        },
+        {
+          "facility": "Centre Hospitalier Emile Roux",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Le Puy-en-Velay",
+          "zip": "43000",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Eve DEFOUS",
+              "role": "CONTACT",
+              "phone": "+334.71.04.14.61"
+            }
+          ],
+          "geoPoint": {
+            "lat": 45.04366,
+            "lon": 3.88523
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO",
+      "description": "The study sponsor is the owner of the data and no use or transmission to a third party may be made without its prior consent. All information resulting from this clinical research protocol is considered confidential."
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-11-13"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D004715",
+          "term": "Endometriosis"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D010166",
+          "term": "Palliative Care"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005791",
+          "term": "Patient Care"
+        },
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        },
+        {
+          "id": "D006296",
+          "term": "Health Services"
+        },
+        {
+          "id": "D005159",
+          "term": "Health Care Facilities Workforce and Services"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

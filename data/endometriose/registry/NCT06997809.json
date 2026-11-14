@@ -1,0 +1,505 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06997809",
+      "orgStudyIdInfo": {
+        "id": "87RI23_0049 (ENDALGO)"
+      },
+      "organization": {
+        "fullName": "University Hospital, Limoges",
+        "class": "OTHER"
+      },
+      "briefTitle": "ENDometriosis: Evaluation of Detection and Need for ALGOlogic Care Before Surgery",
+      "officialTitle": "ENDometriosis: Evaluation of Detection and Need for ALGOlogic Care Before Surgery",
+      "acronym": "ENDALGO"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-09",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2026-08-05",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2030-12",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2030-12",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-02-05",
+      "studyFirstSubmitQcDate": "2025-05-22",
+      "studyFirstPostDateStruct": {
+        "date": "2025-05-30",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-09-01",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-09-04",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "University Hospital, Limoges",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Endometriosis surgery is required when medical treatment fails to release women from pain. However, complete surgery does not work every time to improve patients' symptoms. Algological care is one of the options to treat the pain before surgery and their related complications (neuropathy, sensitization, and catastrophism) that could be associated to nociceptive pain.\n\nBut not all patients could benefit from this pathway and no screening strategy does exist to detect these complications that could be treated prior to endometriosis surgery"
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Endometriosis, Pain"
+      ],
+      "keywords": [
+        "endometriosis, algologic care",
+        "pain, quality of life"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "DIAGNOSTIC",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 187,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Control",
+          "type": "NO_INTERVENTION",
+          "description": "Surgery without calculation of pain questionnaire scores"
+        },
+        {
+          "label": "group with adapted support",
+          "type": "EXPERIMENTAL",
+          "description": "The calculation of pain questionnaire scores is carried out to direct or not the patient towards pain consultations before surgery.\n\nOnly patients with at least one positive test benefit from an algology consultation before surgery.",
+          "interventionNames": [
+            "Other: pathway care"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "pathway care",
+          "description": "Group for whom the test results will be used to determine the management strategy. If one of the tests performed before randomization is positive an algological consultation before surgery will be performed with an adapted treatment. Then surgical treatment as planned.\n\nIf all tests are negative, surgical treatment is performed. The dedicated algology consultation must be done with an experienced practitioner different from the one who will perform the surgery. A rapid algological treatment circuit must be put in place to maintain the surgery date set.\n\nGroup without using the results of test for associated pain components. Standard surgical treatment as planned through dedicated staff on endometriosis treatment.",
+          "armGroupLabels": [
+            "group with adapted support"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Evaluation of quality of life",
+          "description": "Quality of life is assessed by the EHP5 score translated in French and validated in endometriosis. The primary endpoint is the comparison of EHP5 scores between the 2 groups (intervention vs. standard treatment) at 1 year after surgery for complete removal of deep endometriosis",
+          "timeFrame": "1 year after surgery"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Evaluation of satisfaction",
+          "description": "Evaluation of satisfaction according to the CGI (Clinical Global Impression), at 6 months and 1 year",
+          "timeFrame": "6 months and 1 year after surgery"
+        },
+        {
+          "measure": "Evaluation of endometriosis-specific pain",
+          "description": "Evaluation of endometriosis-specific pain according to the ENDOPAIN 4D score (which vary from 0 (no pain component) up to 110 (worst pain component)) before randomization and after surgery performed in all cases at 6 months and 1 year.",
+          "timeFrame": "From randomization to 6 months and 1 year"
+        },
+        {
+          "measure": "Evaluation of pain according to a Simple Numerical Scale (NSS)",
+          "description": "Evaluation of their score difference (2) and evaluation of pain according to a Simple Numerical Scale (NSS) ( from 0 (no pain) up to 10 (worst pain) before / after surgery at 6 months and 1 year",
+          "timeFrame": "6 months and 1 year after surgery"
+        },
+        {
+          "measure": "Improvement of EHP5 score",
+          "description": "Improvement of Endometriosis Health Profile (EHP5) score (from 0 (best quality of life) up to 100 (worst quality of life)) at 6 months and 1 year and difference between the beginning and between the two groups.",
+          "timeFrame": "6 months and 1 year after surgery"
+        },
+        {
+          "measure": "Assessment of prevalence of complex pain syndrome",
+          "description": "Assessment of prevalence of complex pain syndrome in the whole population included: neuropathic pain (DN4 (from 0 (no symptoms) up to 10 (the most symptoms)) and PainDETECT score (from 0 (no probability of neuropathic pain unlikely) up to 38 (probability of neuropathic pain more likely)), sensitization (peripheral and central with Perineal Pain Sensitization Criteria (PPSC) (from 0 (no criteri) up to 10 (all criteria)) and Central Sensitization Inventory (CSI) score (from 0 ( no component) up to 100 (always and all components), associated catastrophizing (Pain Catastrophizing Score (PCS) (from 0 (no catastrophizing compenent) up to 52 (always and all catastrophizing components).",
+          "timeFrame": "Baseline"
+        },
+        {
+          "measure": "Assessment of determinant of complex pain syndrom of endometriosis",
+          "description": "Assessment of determinants (previous medical conditions, demographical medical data and previous treatment before surgery) of complex pain syndrome of endometriosis (as describe in previous secondary outcome) with statistical modelization.",
+          "timeFrame": "Baseline"
+        },
+        {
+          "measure": "Calculation of the performance of the CSI test",
+          "description": "Calculation of the performance (sensitivity, specificity, prevalence, accuracy) of the CSI test within this population.",
+          "timeFrame": "Baseline"
+        },
+        {
+          "measure": "Calculation of performance of each test and correlation",
+          "description": "Calculation of the performance of each test proposed before randomization (DN4, PainDETECT, PPSC and PCS score) (prevalence) and correlation (kappa correlation) for neuropathic pain (DN4 and PainDETECT).",
+          "timeFrame": "Baseline"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion criteria:\n\n* Maternal age from 18 up to 50 years old (50 non included).\n* Women affiliated to social coverage insurance\n* Women who understand French\n* Women who signed the written consent\n* Women with impaired quality of life (pain) linked to endometriosis\n* Women with formal radiological signs of endometriosis (MRI lesions more than 5 mm or endometrioma more than 20 mm on radiological examinations).\n* Surgical indication for resection of lesions by laparoscopy or robotic surgery for management of pain or impairment of quality of life\n* Patients requiring complete conservative or radical resections of all lesions\n* Indication of surgery validated within dedicated meeting for endometriosis.\n* Purpose of pain associated or not with infertility\n* Date of surgery fixed with sufficient time for algological treatment. Maximum delay of 4 months between randomization and surgery\n\nExclusion criteria:\n\n* Women undergoing surgery for the purpose of infertility\n* Patient with previous surgery for removal of deep lesions of endometriosis or endometriotic cysts (history of exploratory laparoscopy accepted)\n* Patient with suspicious lesions on MRI or specialized ultrasound.\n* A patient who needs to be treated for another uterine pathology at the same time.\n* Pregnant women\n* Patient with a desire for pregnancy immediately and/or within one year after surgery\n* Women who refuse clinical examination (some algological tests couldn't be performed without clinical examination)\n* Patient who has already received algological treatment or who should receive it before surgery\n* Patient with previous other psychiatric disorders (depressive symptoms treated)\n* Women without rights",
+      "healthyVolunteers": false,
+      "sex": "FEMALE",
+      "minimumAge": "18 Years",
+      "maximumAge": "50 Years",
+      "stdAges": [
+        "ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "centralContacts": [
+        {
+          "name": "Safirah AKOWANOU",
+          "role": "CONTACT",
+          "phone": "+33555058755",
+          "email": "safirah.akowanou@chu-limoges.fr"
+        },
+        {
+          "name": "Abdeslam BEN TALEB",
+          "role": "CONTACT",
+          "phone": "+33555058616",
+          "email": "abdeslam.bentaleb@chu-limoges.fr"
+        }
+      ],
+      "overallOfficials": [
+        {
+          "name": "François Dr. Margueritte",
+          "affiliation": "University Hospital, Limoges",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Bordeaux University Hospital",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Bordeaux",
+          "state": "France",
+          "zip": "33000",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Valérie BERNARD",
+              "role": "CONTACT",
+              "phone": "05 57 62 34 72",
+              "email": "valerie.bernard@chu-bordeaux.fr"
+            },
+            {
+              "name": "Valérie BERNARD",
+              "role": "PRINCIPAL_INVESTIGATOR"
+            }
+          ],
+          "geoPoint": {
+            "lat": 44.84124,
+            "lon": -0.58046
+          }
+        },
+        {
+          "facility": "IFEMENDO",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Bordeaux",
+          "state": "France",
+          "zip": "33000",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Horace ROMAN",
+              "role": "CONTACT",
+              "phone": "06 50 13 92 54",
+              "email": "horace.roman@gmail.com"
+            },
+            {
+              "name": "Horace ROMAN",
+              "role": "PRINCIPAL_INVESTIGATOR"
+            }
+          ],
+          "geoPoint": {
+            "lat": 44.84124,
+            "lon": -0.58046
+          }
+        },
+        {
+          "facility": "Versailles Hospital",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Le Chesnay",
+          "state": "France",
+          "zip": "78150",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Pierre PANEL",
+              "role": "CONTACT",
+              "phone": "01 39 63 97 33",
+              "email": "ppanel@ght78sud.fr"
+            },
+            {
+              "name": "Pierre PANEL",
+              "role": "PRINCIPAL_INVESTIGATOR"
+            }
+          ],
+          "geoPoint": {
+            "lat": 48.8222,
+            "lon": 2.12213
+          }
+        },
+        {
+          "facility": "Saint-Vincent-de-Paul Hospital",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Lille",
+          "state": "France",
+          "zip": "59000",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Jean-Philippe LUCOT",
+              "role": "CONTACT",
+              "phone": "03 20 00 45 52",
+              "email": "lucot.jean-philippe@ghicl.net"
+            },
+            {
+              "name": "Jean-Philippe LUCOT",
+              "role": "PRINCIPAL_INVESTIGATOR"
+            }
+          ],
+          "geoPoint": {
+            "lat": 50.63391,
+            "lon": 3.05512
+          }
+        },
+        {
+          "facility": "Limoges University hospital",
+          "status": "RECRUITING",
+          "city": "Limoges",
+          "state": "France",
+          "zip": "87042",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Francois MARGUERITTE",
+              "role": "CONTACT",
+              "phone": "0555056164",
+              "email": "francois.margueritte@chu-limoges.fr"
+            },
+            {
+              "name": "Francois Margueritte",
+              "role": "PRINCIPAL_INVESTIGATOR"
+            }
+          ],
+          "geoPoint": {
+            "lat": 45.83362,
+            "lon": 1.24759
+          }
+        },
+        {
+          "facility": "Poissy-St-Germain Intercommunal hospital center",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Poissy",
+          "state": "France",
+          "zip": "78303",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Arnaud FAUCONNIER",
+              "role": "CONTACT",
+              "phone": "01 39 27 52 51",
+              "email": "arnaud.fauconnier@ght-yvelinesnord.fr"
+            },
+            {
+              "name": "Arnaud FAUCONNIER",
+              "role": "PRINCIPAL_INVESTIGATOR"
+            }
+          ],
+          "geoPoint": {
+            "lat": 48.92902,
+            "lon": 2.04952
+          }
+        },
+        {
+          "facility": "Poitiers University Hospital",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Poitiers",
+          "state": "France",
+          "zip": "86000",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Xavier FRITEL",
+              "role": "CONTACT",
+              "phone": "05 49 44 39 45",
+              "email": "xavier.fritel@univ-poitiers.fr"
+            },
+            {
+              "name": "Xavier FRITEL",
+              "role": "PRINCIPAL_INVESTIGATOR"
+            }
+          ],
+          "geoPoint": {
+            "lat": 46.58261,
+            "lon": 0.34348
+          }
+        },
+        {
+          "facility": "Mutual Clinic La Sagesse",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Rennes",
+          "state": "France",
+          "zip": "33043",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Claire-Marie ROGER",
+              "role": "CONTACT",
+              "phone": "02 99 85 77 92",
+              "email": "clairemarie.roger@hospigrandouest.fr"
+            },
+            {
+              "name": "Claire-Marie ROGER",
+              "role": "PRINCIPAL_INVESTIGATOR"
+            }
+          ],
+          "geoPoint": {
+            "lat": 48.11109,
+            "lon": -1.67431
+          }
+        },
+        {
+          "facility": "South Hospital Rennes University Hospital",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Rennes",
+          "state": "France",
+          "zip": "35203",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Krystel NYANGOH TIMOH",
+              "role": "CONTACT",
+              "phone": "06 72 13 60 50",
+              "email": "krystel.nyangoh.timoh@chu-rennes.fr"
+            },
+            {
+              "name": "Krystel NYANGOH TIMOH",
+              "role": "PRINCIPAL_INVESTIGATOR"
+            }
+          ],
+          "geoPoint": {
+            "lat": 48.11109,
+            "lon": -1.67431
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "UNDECIDED"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-11-13"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D004715",
+          "term": "Endometriosis"
+        },
+        {
+          "id": "D010146",
+          "term": "Pain"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        },
+        {
+          "id": "D009461",
+          "term": "Neurologic Manifestations"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D019091",
+          "term": "Critical Pathways"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D010347",
+          "term": "Patient Care Planning"
+        },
+        {
+          "id": "D003191",
+          "term": "Comprehensive Health Care"
+        },
+        {
+          "id": "D010346",
+          "term": "Patient Care Management"
+        },
+        {
+          "id": "D006298",
+          "term": "Health Services Administration"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

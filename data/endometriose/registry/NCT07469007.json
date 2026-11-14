@@ -1,0 +1,266 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07469007",
+      "orgStudyIdInfo": {
+        "id": "2023-A01489-36"
+      },
+      "organization": {
+        "fullName": "GCS Ramsay Santé pour l'Enseignement et la Recherche",
+        "class": "OTHER"
+      },
+      "briefTitle": "Impact of Surgery for Deep Posterior Endometriosis on Ovarian Reserve (ENDORO)",
+      "officialTitle": "Impact of Surgery for Deep Posterior Endometriosis on Ovarian Reserve",
+      "acronym": "ENDORO"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-07",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-02-11",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-01-01",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-02-11",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2026-03-09",
+      "studyFirstSubmitQcDate": "2026-03-09",
+      "studyFirstPostDateStruct": {
+        "date": "2026-03-13",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-07-15",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-07-16",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "GCS Ramsay Santé pour l'Enseignement et la Recherche",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Endometriosis is a chronic condition typically affecting women of reproductive age and often responsible for chronic pelvic pain and/or infertility.\n\nIts prevalence is estimated at 10% of the female population. Deep endometriosis is a specific phenotype of the disease, defined histologically by infiltration of the peritoneum exceeding 5 mm or by fibromuscular plaques infiltrating the muscularis propria of the abdominopelvic organs. It affects approximately 12 to 20% of patients with endometriosis.\n\nSurgery is one of the treatment options. Its aim is anatomical restoration, notably through complete macroscopic resection of the lesions and the release of adhesions, particularly those affecting the adnexa. While the negative impact of cystectomies on ovarian reserve is well known, the impact of surgery for severe deep endometriosis without ovarian involvement has never been studied. Yet, these procedures are regularly performed, and in the vast majority of cases on women of reproductive age. Moreover, the impression gathered in routine practice suggests a decrease in reserve parameters of around 5%. Therefore, understanding the actual impact of the procedure on ovarian reserve would, if it were concrete, allow for expanding the indications for preoperative fertility preservation to this subgroup of patients.\n\nThe main objective is to evaluate the impact of complete macroscopic resection of severe deep posterior pelvic endometriosis on the change in AMH levels at 12 months compared to an unexposed group."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Endometriosis",
+        "Ovarian Reserve"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "OTHER",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 100,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "¨Patients requiring complete macroscopic excision surgery",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Procedure: pelvic ultrasound",
+            "Procedure: Anti-Müllerian hormone assay",
+            "Other: Questionnaire"
+          ]
+        },
+        {
+          "label": "Patients without surgical intervention",
+          "type": "PLACEBO_COMPARATOR",
+          "interventionNames": [
+            "Procedure: pelvic ultrasound",
+            "Procedure: Anti-Müllerian hormone assay",
+            "Other: Questionnaire"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "PROCEDURE",
+          "name": "pelvic ultrasound",
+          "description": "Vaginal pelvic ultrasound. The examination is performed with an empty bladder using a 4-9 MHz vaginal probe positioned in a probe cover.",
+          "armGroupLabels": [
+            "Patients without surgical intervention",
+            "¨Patients requiring complete macroscopic excision surgery"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Anti-Müllerian hormone assay",
+          "description": "A minimum of 0.5 ml of blood is collected using a 0.8 mm diameter (21 G) hollow needle and collected in a dry SST tube with serum separation.",
+          "armGroupLabels": [
+            "Patients without surgical intervention",
+            "¨Patients requiring complete macroscopic excision surgery"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Questionnaire",
+          "description": "Visual Analogue Scale questionnaire Questionnaire EHP-5 (Endometriosis Health Profile) Questionnaire FSFI (Female Sexual Function Index)",
+          "armGroupLabels": [
+            "Patients without surgical intervention",
+            "¨Patients requiring complete macroscopic excision surgery"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Percentage change in AMH (anti-mullerian hormone) levels between day 0 and month 12.",
+          "timeFrame": "from enrollment to the end of the participation at 12 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Female, aged 18 to 39 years old;\n* Suspected severe deep posterior pelvic endometriosis on reference pelvic MRI (ovarian kissing, obliteration of the pouch of Douglas) with concordant clinical examination, or confirmed severe deep posterior pelvic endometriosis during exploratory laparoscopy;\n* Patient affiliated with or covered by a social security plan;\n* Patient having been informed and having given her free, informed, and written consent\n\nExclusion Criteria:\n\n* Presence of ovarian involvement defined by the presence of at least one endometrioma \\>5 mm;\n* History of surgery for severe deep endometriosis;\n* Severe preoperative premature ovarian insufficiency (defined by AMH \\<1ng/mL and antral follicle count \\<8);\n* Concurrent use of GnRH agonist therapy at or within the preceding 3 months of enrollment;\n* BMI \\>35 kg/m²;\n* Menopausal status;\n* Patient participating in another trial with an exclusion period that has not yet expired at the time of screening;\n* Protected patient: adult under guardianship, curatorship, or other legal protection, deprived of liberty by judicial or administrative decision;\n* Pregnant, breastfeeding, or postpartum woman.",
+      "healthyVolunteers": false,
+      "sex": "FEMALE",
+      "minimumAge": "18 Years",
+      "maximumAge": "39 Years",
+      "stdAges": [
+        "ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "centralContacts": [
+        {
+          "name": "Jean-François Oudet",
+          "role": "CONTACT",
+          "phone": "0033683346567",
+          "email": "jf.oudet@ecten.eu"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Clinique la croix du sud",
+          "status": "RECRUITING",
+          "city": "Quint-Fonsegrives",
+          "zip": "31130",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Fabien Vidal, Dr",
+              "role": "CONTACT",
+              "phone": "0033609334578",
+              "email": "drfabienvidal@gmail.com"
+            }
+          ],
+          "geoPoint": {
+            "lat": 43.5852,
+            "lon": 1.5272
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-11-13"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D004715",
+          "term": "Endometriosis"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D011795",
+          "term": "Surveys and Questionnaires"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D003625",
+          "term": "Data Collection"
+        },
+        {
+          "id": "D004812",
+          "term": "Epidemiologic Methods"
+        },
+        {
+          "id": "D008919",
+          "term": "Investigative Techniques"
+        },
+        {
+          "id": "D017531",
+          "term": "Health Care Evaluation Mechanisms"
+        },
+        {
+          "id": "D011787",
+          "term": "Quality of Health Care"
+        },
+        {
+          "id": "D017530",
+          "term": "Health Care Quality, Access, and Evaluation"
+        },
+        {
+          "id": "D011634",
+          "term": "Public Health"
+        },
+        {
+          "id": "D004778",
+          "term": "Environment and Public Health"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

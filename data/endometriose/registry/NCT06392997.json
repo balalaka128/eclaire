@@ -1,0 +1,515 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06392997",
+      "orgStudyIdInfo": {
+        "id": "ZWG-24-01"
+      },
+      "organization": {
+        "fullName": "ZIWIG",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Evaluation of Salivary RNA in Subjects Scheduled for Surgery for a Gynecologic Pathology",
+      "officialTitle": "Evaluation of Salivary RNA in Subjects Scheduled for Surgery for a Gynecologic Pathology",
+      "acronym": "GynRNA"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-01",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2024-12-05",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2026-12",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2026-12",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2024-04-09",
+      "studyFirstSubmitQcDate": "2024-04-25",
+      "studyFirstPostDateStruct": {
+        "date": "2024-05-01",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-01-20",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-01-23",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "ZIWIG",
+        "class": "INDUSTRY"
+      },
+      "collaborators": [
+        {
+          "name": "Monitoring Force Group",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false,
+      "isUsExport": false
+    },
+    "descriptionModule": {
+      "briefSummary": "GynRAN is an international, multicentre, transversal, diagnostic and non-interventional study carried out in gynecology-obstetrics/gynecological oncology departments that aims to identify a diagnostic signature for gynecological pathologies by analyzing of coding and non-coding RNA contained in patients saliva.\n\nThe study population consists of patients with clinically symptomatic females with one or more of the gynecological pathologies (endometriosis, adenomyosis, ovarian cysts, fibroids, ovarian/cervical/uterine cancer) and asymptomatic females.\n\nThe patients concerned by the study will be managed without modification of the care pathway, nor modification of the therapeutic indications, nor modification of the diagnostic or follow-up examinations necessary according to the context, which are carried out according to the local recommendations."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Gynecologic Disease",
+        "Gynecologic Cancer",
+        "Endometriosis",
+        "Ovarian Cancer",
+        "Cyst Ovary",
+        "Fibroid",
+        "Cervical Cancer",
+        "Uterine Cancer"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": false,
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "bioSpec": {
+        "retention": "SAMPLES_WITHOUT_DNA",
+        "description": "Salivary samples"
+      },
+      "enrollmentInfo": {
+        "count": 2500,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Symptomatic group",
+          "description": "Clinically symptomatic females with one or more of the following gynecological pathology:\n\n* Endometriosis,\n* Adenomyosis,\n* Ovarian cysts,\n* Fibroids,\n* Ovarian cancer,\n* Cervical cancer\n* Uterine cancer.",
+          "interventionNames": [
+            "Diagnostic Test: Saliva sample"
+          ]
+        },
+        {
+          "label": "Asymptomatic group",
+          "description": "Asymptomatic females with:\n\n* Cervical dysplasia or cancer\n* A normal pap-smear (control)",
+          "interventionNames": [
+            "Diagnostic Test: Saliva sample"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DIAGNOSTIC_TEST",
+          "name": "Saliva sample",
+          "description": "Saliva sample",
+          "armGroupLabels": [
+            "Asymptomatic group",
+            "Symptomatic group"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Area under the curve (AUC) of the Receiver Operating Curve (ROC)",
+          "description": "Identify a diagnostic signature for each pathology (Endometriosis / Adenomyosis / Ovarian cysts / Fibroids / Cervical Displasia / Ovarian cancer / Cervical cancer /Uterine cancer) by analyzing of coding and non-coding RNA contained in the saliva.",
+          "timeFrame": "Through the end of study inclusions, an average of 1 year"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Subject of legal age (according to local legislation) and at least 18 years old\n2. Subject (and if applicable her legal representative) having dated and signed the informed consent form\n3. Subject with a medical insurance policy\n4. Subject presenting to the department:\n\n   1. With Symptoms (bleeding and/or pain and/or clinically observed symptom) of one or more of the following pathologies (suspected undergoing diagnostic surgery/biopsy or diagnosed and before any curative treatment of the pathology):\n\n      * Endometriosis\n      * Adenomyosis,\n      * Ovarian cysts,\n      * Fibroids,\n      * Ovarian cancer,\n      * Cervical cancer,\n      * Uterine cancer.\n   2. Asymptomatic with pap smear positive for cervical dysplasia or cervical cancer and before any curative treatment.\n   3. Asymptomatic undergoing a pap smear for cervical cancer screening in a gynecological follow-up context.\n\nExclusion Criteria:\n\n1. Recent (\\<1 month) or ongoing bacterial or viral infection\n2. Known active oral or digestive mycosis\n3. Evolving oral pathology, symptomatic or obvious\n4. Known pregnancy\n5. Known current non-gynecological pelvic pathology\n6. Subject with a diagnosed breast cancer or cancer other than gynecological with the exception of basal cell carcinoma\n7. Subject with a history of treated cancer within the last 5 years with the exception of basal cell carcinoma\n8. Subject who has already received chemotherapy or radiotherapy or undergone complete or partial excision of the gynecological pathology of inclusion criterion\n9. Subject with significant difficulties reading or writing her language\n10. Subject unable to comply with study and/or follow-up procedures\n11. Participation in an interventional study with investigational drug or in the exclusion period of an interventional study.",
+      "healthyVolunteers": true,
+      "sex": "FEMALE",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "The study populations is constituted of s:\n\n1. Clinically symptomatic females with one or more of the following gynecological pathology:\n\n   * Endometriosis,\n   * Adenomyosis,\n   * Ovarian cysts,\n   * Fibroids,\n   * Ovarian cancer,\n   * Cervical cancer\n   * Uterine cancer.\n2. Asymptomatic females with:\n\n   * cervical dysplasia or cancer\n   * a normal pap-smear (control)",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "centralContacts": [
+        {
+          "name": "Sofiane Bendifallah, MD",
+          "role": "CONTACT",
+          "phone": "+33146412699",
+          "email": "sofiane.bendifallah@yahoo.fr"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "CHU d'Angers",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Angers",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Léa DELBOS, Dr",
+              "role": "CONTACT",
+              "phone": "+33 2 41 76 28 62",
+              "email": "lea.delbos@chu-angers.fr"
+            }
+          ],
+          "geoPoint": {
+            "lat": 47.47156,
+            "lon": -0.55202
+          }
+        },
+        {
+          "facility": "Clinique Tivoli Ducos - IFEMENDO",
+          "status": "RECRUITING",
+          "city": "Bordeaux",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Horace ROMAN, Pr",
+              "role": "CONTACT",
+              "phone": "+33 5 64 10 09 45",
+              "email": "horace.roman@gmail.com"
+            }
+          ],
+          "geoPoint": {
+            "lat": 44.84124,
+            "lon": -0.58046
+          }
+        },
+        {
+          "facility": "Institut Bergonié",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Bordeaux",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Frédéric GUYON, Dr",
+              "role": "CONTACT",
+              "phone": "+33 5 56 33 32 79",
+              "email": "f.guyon@bordeaux.unicancer.fr"
+            }
+          ],
+          "geoPoint": {
+            "lat": 44.84124,
+            "lon": -0.58046
+          }
+        },
+        {
+          "facility": "CHU Caen",
+          "status": "RECRUITING",
+          "city": "Caen",
+          "zip": "14033",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Raffaèle Fauvet, Pr",
+              "role": "CONTACT",
+              "phone": "+33 2 31 27 23 36",
+              "email": "fauvet-r@chu-caen.fr"
+            }
+          ],
+          "geoPoint": {
+            "lat": 49.18585,
+            "lon": -0.35912
+          }
+        },
+        {
+          "facility": "CGFL",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Dijon",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Hélène COSTAZ, Dr",
+              "role": "CONTACT",
+              "phone": "+33 6 66 35 55 33",
+              "email": "hcostaz@cgfl.fr"
+            }
+          ],
+          "geoPoint": {
+            "lat": 47.31344,
+            "lon": 5.01391
+          }
+        },
+        {
+          "facility": "CHU Lyon Sud",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Lyon",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "François GOLFIER, Pr",
+              "role": "CONTACT",
+              "phone": "+33 4 78 86 41 78",
+              "email": "françois.golfier@chu-lyon.fr"
+            }
+          ],
+          "geoPoint": {
+            "lat": 45.74906,
+            "lon": 4.84789
+          }
+        },
+        {
+          "facility": "American Hospital of Paris",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Neuilly-sur-Seine",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Sofiane Bendifallah, MD",
+              "role": "CONTACT",
+              "phone": "+33146412699",
+              "email": "sofiane.bendifallah@yahoo.fr"
+            }
+          ],
+          "geoPoint": {
+            "lat": 48.8846,
+            "lon": 2.26965
+          }
+        },
+        {
+          "facility": "CHU de Rennes Site Hôpital Sud",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Rennes",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Vincent LAVOUE, Pr",
+              "role": "CONTACT",
+              "phone": "+33 2 99 28 43 21",
+              "email": "vincent.lavoue@chu-rennes.fr"
+            }
+          ],
+          "geoPoint": {
+            "lat": 48.11109,
+            "lon": -1.67431
+          }
+        },
+        {
+          "facility": "Clinique La sagesse",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Rennes",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Claire Marie ROGER, Dr",
+              "role": "CONTACT",
+              "phone": "+33 2 99 85 75 14",
+              "email": "cmroger@lasagesse.fr"
+            }
+          ],
+          "geoPoint": {
+            "lat": 48.11109,
+            "lon": -1.67431
+          }
+        },
+        {
+          "facility": "CHU Rouen",
+          "status": "RECRUITING",
+          "city": "Rouen",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Morgane PERRIN, Dr",
+              "role": "CONTACT",
+              "phone": "+33 2 32 88 89 90",
+              "email": "Morganeperrin.mp@gmail.com"
+            }
+          ],
+          "geoPoint": {
+            "lat": 49.44313,
+            "lon": 1.09932
+          }
+        },
+        {
+          "facility": "Clinique Pasteur",
+          "status": "RECRUITING",
+          "city": "Toulouse",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Ludivine Genre, Dr",
+              "role": "CONTACT",
+              "phone": "+33 5 62 21 39 49",
+              "email": "lgenre@clinique-pasteur.com"
+            }
+          ],
+          "geoPoint": {
+            "lat": 43.60426,
+            "lon": 1.44367
+          }
+        },
+        {
+          "facility": "CHU Bretonneau-Tours",
+          "status": "RECRUITING",
+          "city": "Tours",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Lobna OULDAMER, Pr",
+              "role": "CONTACT",
+              "phone": "+33 2 47 47 47 41",
+              "email": "l.ouldamer@chu-tours.fr"
+            }
+          ],
+          "geoPoint": {
+            "lat": 47.39484,
+            "lon": 0.70398
+          }
+        },
+        {
+          "facility": "Institut Gustave Roussy",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Villejuif",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Alexandra LEARY, Dr",
+              "role": "CONTACT",
+              "phone": "+33 1 42 11 43 77",
+              "email": "alexandra.leary@gustaveroussy.fr"
+            }
+          ],
+          "geoPoint": {
+            "lat": 48.7939,
+            "lon": 2.35992
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-11-13"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D004715",
+          "term": "Endometriosis"
+        },
+        {
+          "id": "D010051",
+          "term": "Ovarian Neoplasms"
+        },
+        {
+          "id": "D010048",
+          "term": "Ovarian Cysts"
+        },
+        {
+          "id": "D007889",
+          "term": "Leiomyoma"
+        },
+        {
+          "id": "D002583",
+          "term": "Uterine Cervical Neoplasms"
+        },
+        {
+          "id": "D014594",
+          "term": "Uterine Neoplasms"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        },
+        {
+          "id": "D004701",
+          "term": "Endocrine Gland Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D010049",
+          "term": "Ovarian Diseases"
+        },
+        {
+          "id": "D000291",
+          "term": "Adnexal Diseases"
+        },
+        {
+          "id": "D005833",
+          "term": "Genital Neoplasms, Female"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D004700",
+          "term": "Endocrine System Diseases"
+        },
+        {
+          "id": "D006058",
+          "term": "Gonadal Disorders"
+        },
+        {
+          "id": "D003560",
+          "term": "Cysts"
+        },
+        {
+          "id": "D009379",
+          "term": "Neoplasms, Muscle Tissue"
+        },
+        {
+          "id": "D018204",
+          "term": "Neoplasms, Connective and Soft Tissue"
+        },
+        {
+          "id": "D009370",
+          "term": "Neoplasms by Histologic Type"
+        },
+        {
+          "id": "D002577",
+          "term": "Uterine Cervical Diseases"
+        },
+        {
+          "id": "D014591",
+          "term": "Uterine Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

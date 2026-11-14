@@ -1,0 +1,174 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07179419",
+      "orgStudyIdInfo": {
+        "id": "HIFU/F/21.04"
+      },
+      "organization": {
+        "fullName": "EDAP TMS S.A.",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Evaluation of the Long-term Therapeutic Effect of High-Intensity Focused Ultrasound (HIFU) Treatment in Patients With Rectal Endometriosis",
+      "officialTitle": "Evaluation of the Long-term Therapeutic Effect of High-Intensity Focused Ultrasound (HIFU) Treatment in Patients With Rectal Endometriosis",
+      "acronym": "ENDO HIFU FU"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-09",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2021-10-10",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2029-09-30",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2029-09-30",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-09-11",
+      "studyFirstSubmitQcDate": "2025-09-16",
+      "studyFirstPostDateStruct": {
+        "date": "2025-09-17",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-09-16",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-09-17",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "EDAP TMS S.A.",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Evaluate the long-term effects of HIFU treatment for rectal endometriosis.",
+      "detailedDescription": "This study evaluates the long-term effects of HIFU treatment on endometriosis symptoms in patients who have received this treatment. The patients included will have participated in the following studies: HIFU/F/13.12, ENDO HIFU R1, and ENDO HIFU R2.\n\nPatients will complete an electronic questionnaire and receive a telephone call to monitor these parameters."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Endometriosis"
+      ],
+      "keywords": [
+        "HIFU",
+        "FocalOne",
+        "Rectal Endometriosis"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": false,
+      "designInfo": {
+        "observationalModel": "OTHER",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 140,
+        "type": "ESTIMATED"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Compare the SF36 score assessed before HIFU treatment with that assessed in the long term after HIFU treatment.",
+          "timeFrame": "every year during 5 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients who have been treated with HIFU for rectal endometriosis included in study HIFU/F/13.12, study HIFU/F/20.01 (ENDO HIFU R1) or study HIFU/F/21.12 (ENDO HIFU R2)\n* Agreeing to participate in the study\n* Patients with internet access so that they can complete the questionnaires electronically.\n\nExclusion Criteria:\n\n* Patients deprived of their liberty following a judicial or administrative decision,\n* Patients under guardianship or conservatorship.",
+      "healthyVolunteers": false,
+      "sex": "FEMALE",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "All patients who received HIFU treatment for rectal endometriosis as part of studies HIFU/F/13.12, HIFU/F/20.01, and HIFU/F/21.12.",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "centralContacts": [
+        {
+          "name": "Djamila BENNAT",
+          "role": "CONTACT",
+          "phone": "+33 472 153 125",
+          "email": "affaires-cliniques@edap-tms.com"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Hopital de la Croix Rousse",
+          "status": "RECRUITING",
+          "city": "Lyon",
+          "zip": "69004",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Gil Pr Dubernard",
+              "role": "CONTACT",
+              "phone": "+334 72 11 80 88",
+              "email": "gil.dubernard@chu-lyon.fr"
+            }
+          ],
+          "geoPoint": {
+            "lat": 45.74906,
+            "lon": 4.84789
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-11-13"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D004715",
+          "term": "Endometriosis"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

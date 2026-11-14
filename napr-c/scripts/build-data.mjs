@@ -2,6 +2,8 @@ import { readdir, readFile, mkdir, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { join } from 'node:path';
 import vm from 'node:vm';
+import approvedCopy from '../src/copy.json' with { type: 'json' };
+import { buildSearchDocument } from '../src/search-index.mjs';
 import { diagnosisMatch, explicitDiagnosisExclusions, ended } from '../src/rules.mjs';
 import { nearestWorld, selectWorldStudies } from '../src/world-rules.mjs';
 
@@ -24,7 +26,7 @@ const age = value => {
   return /month/i.test(value) ? n / 12 : /week/i.test(value) ? n / 52.1775 : /day/i.test(value) ? n / 365.25 : n;
 };
 
-function normalize(registry, content, human = false) {
+function normalize(registry, content, human = false, disease = 'type2') {
   const p = registry.protocolSection;
   const d = p.designModule || {};
   const e = p.eligibilityModule || {};
@@ -39,8 +41,22 @@ function normalize(registry, content, human = false) {
   const fr = (loc.locations || []).filter(l => l.country === 'France');
   const contacts = [...fr.filter(l => l.status === 'RECRUITING').flatMap(l => l.contacts || []), ...(loc.centralContacts || [])];
   const allPhrases = human ? [] : [content.title, content.summary, ...content.sections.flatMap(s => [...(s.simple || []), ...(s.detailed || [])])].filter(Boolean);
-  return {
-    id, human, category: human ? content.category : 'Diabète',
+  const candidates = human ? [] : content.sections.flatMap(s => [...(s.simple || []), ...(s.detailed || [])])
+    .filter(p => isValid(p) && p.display_text !== content.summary?.display_text);
+  const simplePhrases = new Set(human ? [] : content.sections.flatMap(s => s.simple || []));
+  const activityScore = p => {
+    const text = p.display_text;
+    return (simplePhrases.has(p) ? 4 : 0)
+      + (/compar|test|observ|mesur|prélèv|questionnaire|reçoit|reçoivent|prennent|collect|recueil/i.test(text) ? 3 : 0)
+      + (!/^(?:Il |Elle |Ils |Elles |Ce |Cette maladie|Son |Ses )/.test(text) ? 2 : 0)
+      + (text.length <= 220 ? 1 : 0)
+      - (/[?]|espèr|pourrait|peut aider/i.test(text) ? 6 : 0);
+  };
+  const tested = ['armsInterventionsModule', 'descriptionModule'].map(module =>
+    candidates.filter(p => p.original?.some(q => q.quote && q.source_path?.includes(module)))
+      .sort((a,b) => activityScore(b)-activityScore(a))[0]).find(Boolean);
+  const study = {
+    id, human, disease: human ? null : disease, tested: tested ? phrase(tested) : null, category: human ? content.category : disease === 'endometriosis' ? approvedCopy.search.diseaseEndometriosis : 'Diabète',
     title: human ? { text: content.title, original: [] } : isValid(content.title) ? phrase(content.title) : { text: id, original: [] },
     summary: human ? { text: content.summary, original: [] } : isValid(content.summary) ? phrase(content.summary) : null,
     sections, type: d.studyType || '', purpose: d.designInfo?.primaryPurpose || '',
@@ -60,6 +76,8 @@ function normalize(registry, content, human = false) {
     editorialCount: allPhrases.filter(p => isValid(p) && !p.original?.some(q => q.quote && q.source_path)).length,
     omittedCount: allPhrases.filter(p => !isValid(p)).length,
   };
+  if (!human) study.search = buildSearchDocument(study, p.armsInterventionsModule?.interventions || []);
+  return study;
 }
 
 // World supplies recruitment and coordinates; the complete record adds card metadata.
@@ -136,6 +154,13 @@ for (const study of studies) {
   if (entry) { entry.frenchTitle = study.title.text; study.world = entry; }
 }
 if (world.some(s => s.france && !s.frenchTitle)) throw Error('A recruiting French study has no validated card');
+
+// Endometriosis cards deliberately enter AFTER world construction.
+for (const file of (await readdir(join(source, 'endometriose/pereskazy'))).filter(x => /^NCT\d+\.json$/.test(x)).sort()) {
+  const content = await read(join(source, 'endometriose/pereskazy', file));
+  const registry = await read(join(source, 'endometriose/registry', file));
+  studies.push({ ...normalize(registry, content, false, 'endometriosis'), retellingSource: 'endometriose', registryComplete: true });
+}
 
 const nadiaText = await readFile(join(source, 'nadia/studies.js'), 'utf8');
 const nadia = vm.runInNewContext(nadiaText + '\n;studies', Object.create(null), { timeout: 1000 });

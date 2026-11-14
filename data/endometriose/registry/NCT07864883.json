@@ -1,0 +1,182 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07864883",
+      "orgStudyIdInfo": {
+        "id": "RC25_0064"
+      },
+      "organization": {
+        "fullName": "University Hospital, Strasbourg, France",
+        "class": "OTHER"
+      },
+      "briefTitle": "3D Modeling of Deep Endometriosis From Pelvic MRI",
+      "officialTitle": "Three-Dimensional Modeling of Deep Endometriosis From Pelvic MRI",
+      "acronym": "ENDO-3D"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-10",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-10-27",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2026-12-27",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-02-27",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2026-10-02",
+      "studyFirstSubmitQcDate": "2026-10-02",
+      "studyFirstPostDateStruct": {
+        "date": "2026-10-08",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-02",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-08",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "University Hospital, Strasbourg, France",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "This retrospective monocentric study aims to assess the feasibility and clinical relevance of three-dimensional (3D) modeling of deep endometriosis lesions derived from pelvic MRI. The study evaluates whether 3D reconstruction improves surgical planning and multidisciplinary management."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Deep Endometriosis"
+      ],
+      "keywords": [
+        "Endometriosis",
+        "Magnetic Resonance Imaging",
+        "3D Modeling"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": false,
+      "designInfo": {
+        "observationalModel": "CASE_ONLY",
+        "timePerspective": "RETROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 60,
+        "type": "ESTIMATED"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Impact of 3D modeling on surgical planning",
+          "description": "Evaluation of whether 3D reconstruction modifies or confirms the surgical strategy compared to standard MRI interpretation",
+          "timeFrame": "From January 1, 2020 to December 31, 2022"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patient aged 18 years or older\n* Confirmed diagnosis of deep endometriosis\n* Available and interpretable preoperative pelvic MRI\n* Surgical management performed at Strasbourg University Hospital between 01/01/2020 and 12/31/2022\n* No documented opposition to reuse of medical data\n\nExclusion Criteria:\n\n* Patient opposition to data reuse\n* Patient younger than 18 years\n* Incomplete medical records preventing MRI-3D-surgery comparison\n* Poor quality or non-interpretable MRI",
+      "healthyVolunteers": false,
+      "sex": "FEMALE",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Women with surgically managed deep endometriosis and available preoperative pelvic MRI at Strasbourg University Hospital.",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "centralContacts": [
+        {
+          "name": "Lise Lecointre, MD, PhD",
+          "role": "CONTACT",
+          "phone": "33 3 88 12 74 72",
+          "email": "lise.lecointre@chru-strasbourg.fr"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Service de Gynécologie - CHU de Strasbourg - France",
+          "status": "RECRUITING",
+          "city": "Strasbourg",
+          "zip": "67091",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Lise Lecointre, MD, PhD",
+              "role": "CONTACT",
+              "phone": "33 3 88 12 74 72",
+              "email": "lise.lecointre@chru-strasbourg.fr"
+            },
+            {
+              "name": "Lise Lecointre, MD, PhD",
+              "role": "PRINCIPAL_INVESTIGATOR"
+            },
+            {
+              "name": "Claire ZHANG, MD",
+              "role": "SUB_INVESTIGATOR"
+            }
+          ],
+          "geoPoint": {
+            "lat": 48.58392,
+            "lon": 7.74553
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-11-13"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D004715",
+          "term": "Endometriosis"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

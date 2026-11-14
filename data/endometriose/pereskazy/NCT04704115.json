@@ -1,0 +1,2157 @@
+{
+  "title": {
+    "text": "Gros kyste sur un ovaire : le vider peut-il éviter qu'il revienne ?",
+    "fact_ids": [
+      "f1",
+      "f6",
+      "f11"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Gros kyste sur un ovaire : le vider peut-il éviter qu'il revienne ?",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "Evaluate the Therapy of Large Ovarian Endometrioma",
+        "source_path": "protocolSection.identificationModule.officialTitle"
+      },
+      {
+        "fact_id": "f6",
+        "quote": "The aim of this study is to assess if cyst drainage associated with GnRH agonist, could decrease endometrioma recurrences, deleterious effect on ovarian reserve and evaluate impact on anti-mullerian hormone",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      },
+      {
+        "fact_id": "f11",
+        "quote": "Endometrioma",
+        "source_path": "protocolSection.conditionsModule.conditions[0]"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Une étude en France suit des femmes ayant un gros kyste sur un ovaire.",
+    "fact_ids": [
+      "f7",
+      "f12",
+      "f36"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Une étude en France suit des femmes ayant un gros kyste sur un ovaire.",
+    "original": [
+      {
+        "fact_id": "f7",
+        "quote": "OBSERVATIONAL",
+        "source_path": "protocolSection.designModule.studyType"
+      },
+      {
+        "fact_id": "f12",
+        "quote": "Women presenting at a surgical consultation for the management of an endometrioma of 6cm or more",
+        "source_path": "protocolSection.eligibilityModule.studyPopulation"
+      },
+      {
+        "fact_id": "f36",
+        "quote": "France",
+        "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+      }
+    ]
+  },
+  "simple_title": {
+    "text": "Gros kyste sur un ovaire : le vider peut-il éviter qu'il revienne ?",
+    "fact_ids": [
+      "f1",
+      "f6",
+      "f11"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Gros kyste sur un ovaire : le vider peut-il éviter qu'il revienne ?",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "Evaluate the Therapy of Large Ovarian Endometrioma",
+        "source_path": "protocolSection.identificationModule.officialTitle"
+      },
+      {
+        "fact_id": "f6",
+        "quote": "The aim of this study is to assess if cyst drainage associated with GnRH agonist, could decrease endometrioma recurrences, deleterious effect on ovarian reserve and evaluate impact on anti-mullerian hormone",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      },
+      {
+        "fact_id": "f11",
+        "quote": "Endometrioma",
+        "source_path": "protocolSection.conditionsModule.conditions[0]"
+      }
+    ]
+  },
+  "simple_summary": {
+    "text": "Une étude en France suit des femmes ayant un gros kyste sur un ovaire.",
+    "fact_ids": [
+      "f7",
+      "f12",
+      "f36"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Une étude en France suit des femmes ayant un gros kyste sur un ovaire.",
+    "original": [
+      {
+        "fact_id": "f7",
+        "quote": "OBSERVATIONAL",
+        "source_path": "protocolSection.designModule.studyType"
+      },
+      {
+        "fact_id": "f12",
+        "quote": "Women presenting at a surgical consultation for the management of an endometrioma of 6cm or more",
+        "source_path": "protocolSection.eligibilityModule.studyPopulation"
+      },
+      {
+        "fact_id": "f36",
+        "quote": "France",
+        "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+      }
+    ]
+  },
+  "auto_reference_repairs": 0,
+  "simple_recovery_attempted": false,
+  "simple_recovery_corrected_sentences": 0,
+  "simple_recovery_error": null,
+  "correction_attempted": false,
+  "corrected_sentences": 0,
+  "initially_flagged_sentences": 0,
+  "correction_error": null,
+  "status": "validated",
+  "sections": [
+    {
+      "heading": "Explique-moi ce projet",
+      "simple": [
+        {
+          "text": "Un endométriome est une poche de liquide sur un ovaire, l'organe qui fabrique les ovules.",
+          "fact_ids": [
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un endométriome est une poche de liquide sur un ovaire, l'organe qui fabrique les ovules.",
+          "original": [
+            {
+              "fact_id": "f11",
+              "quote": "Endometrioma",
+              "source_path": "protocolSection.conditionsModule.conditions[0]"
+            }
+          ]
+        },
+        {
+          "text": "Pour les gros endométriomes, les médecins ne savent pas encore quel soin est le meilleur.",
+          "fact_ids": [
+            "f4"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pour les gros endométriomes, les médecins ne savent pas encore quel soin est le meilleur.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "Currently, there's no recommendation about large endometrioma's treatment and there's no information on the best treatment to limit recurrences, preserve fertility and ovarian reserve.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Le soin étudié consiste d'abord à vider le kyste pendant une opération.",
+          "fact_ids": [
+            "f5",
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le soin étudié consiste d'abord à vider le kyste pendant une opération.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "In Lille university hospital, simple laparoscopic drainage associated with hormonal therapy is practiced to reduce the risk of cystectomy.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f6",
+              "quote": "The aim of this study is to assess if cyst drainage associated with GnRH agonist, could decrease endometrioma recurrences, deleterious effect on ovarian reserve and evaluate impact on anti-mullerian hormone",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Ensuite, un traitement hormonal met les ovaires au repos.",
+          "fact_ids": [
+            "f5",
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ensuite, un traitement hormonal met les ovaires au repos.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "In Lille university hospital, simple laparoscopic drainage associated with hormonal therapy is practiced to reduce the risk of cystectomy.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f6",
+              "quote": "The aim of this study is to assess if cyst drainage associated with GnRH agonist, could decrease endometrioma recurrences, deleterious effect on ovarian reserve and evaluate impact on anti-mullerian hormone",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "L'équipe veut savoir si ce soin évite le retour du kyste et préserve la réserve d'ovules.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'équipe veut savoir si ce soin évite le retour du kyste et préserve la réserve d'ovules.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "The aim of this study is to assess if cyst drainage associated with GnRH agonist, could decrease endometrioma recurrences, deleterious effect on ovarian reserve and evaluate impact on anti-mullerian hormone",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude ENDOKYSTE porte sur la prise en charge des endométriomes ovariens volumineux, des kystes de l'ovaire liés à l'endométriose.",
+          "fact_ids": [
+            "f1",
+            "f2",
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude ENDOKYSTE porte sur la prise en charge des endométriomes ovariens volumineux, des kystes de l'ovaire liés à l'endométriose.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Evaluate the Therapy of Large Ovarian Endometrioma",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            },
+            {
+              "fact_id": "f2",
+              "quote": "ENDOKYSTE",
+              "source_path": "protocolSection.identificationModule.acronym"
+            },
+            {
+              "fact_id": "f11",
+              "quote": "Endometrioma",
+              "source_path": "protocolSection.conditionsModule.conditions[0]"
+            }
+          ]
+        },
+        {
+          "text": "La prévalence de l'endométriome est comprise entre 23 et 55 %.",
+          "fact_ids": [
+            "f3"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La prévalence de l'endométriome est comprise entre 23 et 55 %.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "Endometrioma's prevalence is between 23 and 55%.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Il n'existe actuellement aucune recommandation sur le traitement des endométriomes volumineux.",
+          "fact_ids": [
+            "f4"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il n'existe actuellement aucune recommandation sur le traitement des endométriomes volumineux.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "Currently, there's no recommendation about large endometrioma's treatment and there's no information on the best treatment to limit recurrences, preserve fertility and ovarian reserve.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "L'objectif est d'évaluer si le drainage du kyste, associé à un agoniste de la GnRH, diminue les récidives de l'endométriome et l'effet délétère sur la réserve ovarienne.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'objectif est d'évaluer si le drainage du kyste, associé à un agoniste de la GnRH, diminue les récidives de l'endométriome et l'effet délétère sur la réserve ovarienne.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "The aim of this study is to assess if cyst drainage associated with GnRH agonist, could decrease endometrioma recurrences, deleterious effect on ovarian reserve and evaluate impact on anti-mullerian hormone",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "L'étude évalue également l'impact de cette prise en charge sur l'hormone anti-müllérienne, appelée AMH.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude évalue également l'impact de cette prise en charge sur l'hormone anti-müllérienne, appelée AMH.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "The aim of this study is to assess if cyst drainage associated with GnRH agonist, could decrease endometrioma recurrences, deleterious effect on ovarian reserve and evaluate impact on anti-mullerian hormone",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Il s'agit d'une étude observationnelle de cohorte prospective, dans laquelle les participantes sont suivies dans le temps.",
+          "fact_ids": [
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il s'agit d'une étude observationnelle de cohorte prospective, dans laquelle les participantes sont suivies dans le temps.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "OBSERVATIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            },
+            {
+              "fact_id": "f8",
+              "quote": "COHORT",
+              "source_path": "protocolSection.designModule.designInfo.observationalModel"
+            },
+            {
+              "fact_id": "f9",
+              "quote": "PROSPECTIVE",
+              "source_path": "protocolSection.designModule.designInfo.timePerspective"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f11",
+          "quote": "Endometrioma",
+          "source_path": "protocolSection.conditionsModule.conditions[0]"
+        },
+        {
+          "fact_id": "f4",
+          "quote": "Currently, there's no recommendation about large endometrioma's treatment and there's no information on the best treatment to limit recurrences, preserve fertility and ovarian reserve.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f5",
+          "quote": "In Lille university hospital, simple laparoscopic drainage associated with hormonal therapy is practiced to reduce the risk of cystectomy.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f6",
+          "quote": "The aim of this study is to assess if cyst drainage associated with GnRH agonist, could decrease endometrioma recurrences, deleterious effect on ovarian reserve and evaluate impact on anti-mullerian hormone",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f1",
+          "quote": "Evaluate the Therapy of Large Ovarian Endometrioma",
+          "source_path": "protocolSection.identificationModule.officialTitle"
+        },
+        {
+          "fact_id": "f2",
+          "quote": "ENDOKYSTE",
+          "source_path": "protocolSection.identificationModule.acronym"
+        },
+        {
+          "fact_id": "f3",
+          "quote": "Endometrioma's prevalence is between 23 and 55%.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f7",
+          "quote": "OBSERVATIONAL",
+          "source_path": "protocolSection.designModule.studyType"
+        },
+        {
+          "fact_id": "f8",
+          "quote": "COHORT",
+          "source_path": "protocolSection.designModule.designInfo.observationalModel"
+        },
+        {
+          "fact_id": "f9",
+          "quote": "PROSPECTIVE",
+          "source_path": "protocolSection.designModule.designInfo.timePerspective"
+        }
+      ]
+    },
+    {
+      "heading": "Pour qui est-ce fait ?",
+      "simple": [
+        {
+          "text": "L'étude concerne des femmes de 18 à 40 ans.",
+          "fact_ids": [
+            "f16",
+            "f17",
+            "f18"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude concerne des femmes de 18 à 40 ans.",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "FEMALE",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "18 Years",
+              "source_path": "protocolSection.eligibilityModule.minimumAge"
+            },
+            {
+              "fact_id": "f18",
+              "quote": "40 Years",
+              "source_path": "protocolSection.eligibilityModule.maximumAge"
+            }
+          ]
+        },
+        {
+          "text": "Elles ont un endométriome de 6 cm ou plus, sur un ovaire ou sur les deux.",
+          "fact_ids": [
+            "f13",
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elles ont un endométriome de 6 cm ou plus, sur un ovaire ou sur les deux.",
+          "original": [
+            {
+              "fact_id": "f13",
+              "quote": "Endometrioma size ≥ 6cm determined by MRI or ultrasonography",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "Cyst single or bilateral",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Le kyste peut être seul ou aller avec d'autres zones malades dans le ventre.",
+          "fact_ids": [
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le kyste peut être seul ou aller avec d'autres zones malades dans le ventre.",
+          "original": [
+            {
+              "fact_id": "f14",
+              "quote": "Women with isolated endometrioma or other extraovarian endometriosis: peritoneal, infiltrating endometriotic lesions and adenomyosis.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ne peuvent pas participer les femmes enceintes ou dont le kyste paraît anormal aux examens.",
+          "fact_ids": [
+            "f19",
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ne peuvent pas participer les femmes enceintes ou dont le kyste paraît anormal aux examens.",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "Cyst with radiographic or macroscopic in laparoscopy atypia",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "Pregnancy",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Sont également exclues les femmes qui ne peuvent pas être endormies, opérées ou recevoir le traitement hormonal.",
+          "fact_ids": [
+            "f21",
+            "f22",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sont également exclues les femmes qui ne peuvent pas être endormies, opérées ou recevoir le traitement hormonal.",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "Patient with contraindication to GnRH agonist (Enantone® 3,75 mg et Decapeptyl® 3 mg)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "Patient with contraindication to laparoscopy",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "Patient with contraindication to general anesthesia",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude s'adresse aux femmes de 18 à 40 ans qui consultent en chirurgie pour un endométriome de 6 cm ou plus.",
+          "fact_ids": [
+            "f12",
+            "f16",
+            "f17",
+            "f18"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude s'adresse aux femmes de 18 à 40 ans qui consultent en chirurgie pour un endométriome de 6 cm ou plus.",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "Women presenting at a surgical consultation for the management of an endometrioma of 6cm or more",
+              "source_path": "protocolSection.eligibilityModule.studyPopulation"
+            },
+            {
+              "fact_id": "f16",
+              "quote": "FEMALE",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "18 Years",
+              "source_path": "protocolSection.eligibilityModule.minimumAge"
+            },
+            {
+              "fact_id": "f18",
+              "quote": "40 Years",
+              "source_path": "protocolSection.eligibilityModule.maximumAge"
+            }
+          ]
+        },
+        {
+          "text": "La taille du kyste doit être mesurée à l'IRM ou à l'échographie.",
+          "fact_ids": [
+            "f13"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La taille du kyste doit être mesurée à l'IRM ou à l'échographie.",
+          "original": [
+            {
+              "fact_id": "f13",
+              "quote": "Endometrioma size ≥ 6cm determined by MRI or ultrasonography",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Le kyste peut être unilatéral ou bilatéral, isolé ou associé à une endométriose en dehors de l'ovaire : péritonéale, lésions infiltrantes ou adénomyose.",
+          "fact_ids": [
+            "f14",
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le kyste peut être unilatéral ou bilatéral, isolé ou associé à une endométriose en dehors de l'ovaire : péritonéale, lésions infiltrantes ou adénomyose.",
+          "original": [
+            {
+              "fact_id": "f14",
+              "quote": "Women with isolated endometrioma or other extraovarian endometriosis: peritoneal, infiltrating endometriotic lesions and adenomyosis.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "Cyst single or bilateral",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Sont exclues les femmes enceintes et celles dont le kyste présente des atypies à l'imagerie ou à l'aspect lors de la cœlioscopie.",
+          "fact_ids": [
+            "f19",
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sont exclues les femmes enceintes et celles dont le kyste présente des atypies à l'imagerie ou à l'aspect lors de la cœlioscopie.",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "Cyst with radiographic or macroscopic in laparoscopy atypia",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "Pregnancy",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Sont également exclues les femmes ayant une contre-indication aux agonistes de la GnRH, comme Enantone 3,75 mg ou Decapeptyl 3 mg, à la cœlioscopie ou à l'anesthésie générale.",
+          "fact_ids": [
+            "f21",
+            "f22",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sont également exclues les femmes ayant une contre-indication aux agonistes de la GnRH, comme Enantone 3,75 mg ou Decapeptyl 3 mg, à la cœlioscopie ou à l'anesthésie générale.",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "Patient with contraindication to GnRH agonist (Enantone® 3,75 mg et Decapeptyl® 3 mg)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "Patient with contraindication to laparoscopy",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "Patient with contraindication to general anesthesia",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Une femme qui refuse de participer n'est pas incluse.",
+          "fact_ids": [
+            "f24"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une femme qui refuse de participer n'est pas incluse.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "Subject refusing to participate in the study",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f16",
+          "quote": "FEMALE",
+          "source_path": "protocolSection.eligibilityModule.sex"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "18 Years",
+          "source_path": "protocolSection.eligibilityModule.minimumAge"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "40 Years",
+          "source_path": "protocolSection.eligibilityModule.maximumAge"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "Endometrioma size ≥ 6cm determined by MRI or ultrasonography",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "Cyst single or bilateral",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f14",
+          "quote": "Women with isolated endometrioma or other extraovarian endometriosis: peritoneal, infiltrating endometriotic lesions and adenomyosis.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "Cyst with radiographic or macroscopic in laparoscopy atypia",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "Pregnancy",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "Patient with contraindication to GnRH agonist (Enantone® 3,75 mg et Decapeptyl® 3 mg)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "Patient with contraindication to laparoscopy",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "Patient with contraindication to general anesthesia",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f12",
+          "quote": "Women presenting at a surgical consultation for the management of an endometrioma of 6cm or more",
+          "source_path": "protocolSection.eligibilityModule.studyPopulation"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "Subject refusing to participate in the study",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        }
+      ]
+    },
+    {
+      "heading": "À quoi ressemblera ma participation ?",
+      "simple": [
+        {
+          "text": "Dans cette étude d'observation, l'équipe suit les femmes et note ce qui se passe.",
+          "fact_ids": [
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Dans cette étude d'observation, l'équipe suit les femmes et note ce qui se passe.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "OBSERVATIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            },
+            {
+              "fact_id": "f8",
+              "quote": "COHORT",
+              "source_path": "protocolSection.designModule.designInfo.observationalModel"
+            },
+            {
+              "fact_id": "f9",
+              "quote": "PROSPECTIVE",
+              "source_path": "protocolSection.designModule.designInfo.timePerspective"
+            }
+          ]
+        },
+        {
+          "text": "D'abord, une hormone liée à la réserve d'ovules est mesurée avant l'opération.",
+          "fact_ids": [
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'abord, une hormone liée à la réserve d'ovules est mesurée avant l'opération.",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "Compare the dosages of anti-mullerian hormone (AMH) preoperative and postoperative at 3 months",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Ensuite, le kyste est vidé pendant une opération faite par de petites ouvertures du ventre.",
+          "fact_ids": [
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ensuite, le kyste est vidé pendant une opération faite par de petites ouvertures du ventre.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "In Lille university hospital, simple laparoscopic drainage associated with hormonal therapy is practiced to reduce the risk of cystectomy.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Un traitement hormonal accompagne cette opération.",
+          "fact_ids": [
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un traitement hormonal accompagne cette opération.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "In Lille university hospital, simple laparoscopic drainage associated with hormonal therapy is practiced to reduce the risk of cystectomy.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Puis, 3 mois après l'opération, l'hormone liée aux ovules est mesurée de nouveau.",
+          "fact_ids": [
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Puis, 3 mois après l'opération, l'hormone liée aux ovules est mesurée de nouveau.",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "Compare the dosages of anti-mullerian hormone (AMH) preoperative and postoperative at 3 months",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "À 3 mois, une image du ventre montre si un kyste d'au moins 3 cm revient.",
+          "fact_ids": [
+            "f25",
+            "f26"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "À 3 mois, une image du ventre montre si un kyste d'au moins 3 cm revient.",
+          "original": [
+            {
+              "fact_id": "f25",
+              "quote": "Rate of Recurrence of cyst ≥ 3 cm determined by MRI or pelvic ultrasonography (US)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f26",
+              "quote": "at 3 months",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Enfin, à 4 mois, l'équipe compte les femmes qui ont dû être réopérées.",
+          "fact_ids": [
+            "f28",
+            "f29"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Enfin, à 4 mois, l'équipe compte les femmes qui ont dû être réopérées.",
+          "original": [
+            {
+              "fact_id": "f28",
+              "quote": "The number of re-operation",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+            },
+            {
+              "fact_id": "f29",
+              "quote": "at 4 months",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Les participantes sont suivies de façon prospective dans une étude observationnelle de cohorte.",
+          "fact_ids": [
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participantes sont suivies de façon prospective dans une étude observationnelle de cohorte.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "OBSERVATIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            },
+            {
+              "fact_id": "f8",
+              "quote": "COHORT",
+              "source_path": "protocolSection.designModule.designInfo.observationalModel"
+            },
+            {
+              "fact_id": "f9",
+              "quote": "PROSPECTIVE",
+              "source_path": "protocolSection.designModule.designInfo.timePerspective"
+            }
+          ]
+        },
+        {
+          "text": "La prise en charge étudiée associe un drainage du kyste par cœlioscopie à un traitement hormonal par agoniste de la GnRH.",
+          "fact_ids": [
+            "f5",
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La prise en charge étudiée associe un drainage du kyste par cœlioscopie à un traitement hormonal par agoniste de la GnRH.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "In Lille university hospital, simple laparoscopic drainage associated with hormonal therapy is practiced to reduce the risk of cystectomy.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f6",
+              "quote": "The aim of this study is to assess if cyst drainage associated with GnRH agonist, could decrease endometrioma recurrences, deleterious effect on ovarian reserve and evaluate impact on anti-mullerian hormone",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Le taux d'AMH est dosé avant l'opération puis 3 mois après, afin de mesurer l'impact postopératoire sur la réserve ovarienne.",
+          "fact_ids": [
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le taux d'AMH est dosé avant l'opération puis 3 mois après, afin de mesurer l'impact postopératoire sur la réserve ovarienne.",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "Compare the dosages of anti-mullerian hormone (AMH) preoperative and postoperative at 3 months",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Le critère principal prévu est le taux de récidive d'un kyste de 3 cm ou plus, recherché à l'IRM ou à l'échographie pelvienne à 3 mois.",
+          "fact_ids": [
+            "f25",
+            "f26"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le critère principal prévu est le taux de récidive d'un kyste de 3 cm ou plus, recherché à l'IRM ou à l'échographie pelvienne à 3 mois.",
+          "original": [
+            {
+              "fact_id": "f25",
+              "quote": "Rate of Recurrence of cyst ≥ 3 cm determined by MRI or pelvic ultrasonography (US)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f26",
+              "quote": "at 3 months",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Le nombre de réinterventions est relevé à 4 mois.",
+          "fact_ids": [
+            "f28",
+            "f29"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le nombre de réinterventions est relevé à 4 mois.",
+          "original": [
+            {
+              "fact_id": "f28",
+              "quote": "The number of re-operation",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+            },
+            {
+              "fact_id": "f29",
+              "quote": "at 4 months",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f7",
+          "quote": "OBSERVATIONAL",
+          "source_path": "protocolSection.designModule.studyType"
+        },
+        {
+          "fact_id": "f8",
+          "quote": "COHORT",
+          "source_path": "protocolSection.designModule.designInfo.observationalModel"
+        },
+        {
+          "fact_id": "f9",
+          "quote": "PROSPECTIVE",
+          "source_path": "protocolSection.designModule.designInfo.timePerspective"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "Compare the dosages of anti-mullerian hormone (AMH) preoperative and postoperative at 3 months",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f5",
+          "quote": "In Lille university hospital, simple laparoscopic drainage associated with hormonal therapy is practiced to reduce the risk of cystectomy.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f25",
+          "quote": "Rate of Recurrence of cyst ≥ 3 cm determined by MRI or pelvic ultrasonography (US)",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f26",
+          "quote": "at 3 months",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f28",
+          "quote": "The number of re-operation",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+        },
+        {
+          "fact_id": "f29",
+          "quote": "at 4 months",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
+        },
+        {
+          "fact_id": "f6",
+          "quote": "The aim of this study is to assess if cyst drainage associated with GnRH agonist, could decrease endometrioma recurrences, deleterious effect on ovarian reserve and evaluate impact on anti-mullerian hormone",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        }
+      ]
+    },
+    {
+      "heading": "Pourquoi participer ?",
+      "simple": [
+        {
+          "text": "Ce soin est pratiqué pour éviter, si possible, une opération qui enlève tout le kyste.",
+          "fact_ids": [
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ce soin est pratiqué pour éviter, si possible, une opération qui enlève tout le kyste.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "In Lille university hospital, simple laparoscopic drainage associated with hormonal therapy is practiced to reduce the risk of cystectomy.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Participer aide les médecins à mieux connaître ce soin pour les gros kystes de l'ovaire.",
+          "fact_ids": [
+            "f6",
+            "f12"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Participer aide les médecins à mieux connaître ce soin pour les gros kystes de l'ovaire.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "The aim of this study is to assess if cyst drainage associated with GnRH agonist, could decrease endometrioma recurrences, deleterious effect on ovarian reserve and evaluate impact on anti-mullerian hormone",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f12",
+              "quote": "Women presenting at a surgical consultation for the management of an endometrioma of 6cm or more",
+              "source_path": "protocolSection.eligibilityModule.studyPopulation"
+            }
+          ]
+        },
+        {
+          "text": "Il s'agit de questions posées par l'étude, pas encore de réponses.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il s'agit de questions posées par l'étude, pas encore de réponses.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "The aim of this study is to assess if cyst drainage associated with GnRH agonist, could decrease endometrioma recurrences, deleterious effect on ovarian reserve and evaluate impact on anti-mullerian hormone",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Au CHU de Lille, un simple drainage cœlioscopique associé à un traitement hormonal est pratiqué pour réduire le recours à la kystectomie, c'est-à-dire l'ablation du kyste.",
+          "fact_ids": [
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Au CHU de Lille, un simple drainage cœlioscopique associé à un traitement hormonal est pratiqué pour réduire le recours à la kystectomie, c'est-à-dire l'ablation du kyste.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "In Lille university hospital, simple laparoscopic drainage associated with hormonal therapy is practiced to reduce the risk of cystectomy.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Il manque aujourd'hui des informations sur le meilleur traitement pour limiter les récidives et préserver la fertilité et la réserve ovarienne.",
+          "fact_ids": [
+            "f4"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il manque aujourd'hui des informations sur le meilleur traitement pour limiter les récidives et préserver la fertilité et la réserve ovarienne.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "Currently, there's no recommendation about large endometrioma's treatment and there's no information on the best treatment to limit recurrences, preserve fertility and ovarian reserve.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Les effets sur les récidives, la réserve ovarienne et l'AMH sont des objectifs prévus par l'étude, et non des résultats observés.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les effets sur les récidives, la réserve ovarienne et l'AMH sont des objectifs prévus par l'étude, et non des résultats observés.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "The aim of this study is to assess if cyst drainage associated with GnRH agonist, could decrease endometrioma recurrences, deleterious effect on ovarian reserve and evaluate impact on anti-mullerian hormone",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Discutez de toute décision avec votre médecin.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Discutez de toute décision avec votre médecin.",
+          "original": []
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f5",
+          "quote": "In Lille university hospital, simple laparoscopic drainage associated with hormonal therapy is practiced to reduce the risk of cystectomy.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f6",
+          "quote": "The aim of this study is to assess if cyst drainage associated with GnRH agonist, could decrease endometrioma recurrences, deleterious effect on ovarian reserve and evaluate impact on anti-mullerian hormone",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f12",
+          "quote": "Women presenting at a surgical consultation for the management of an endometrioma of 6cm or more",
+          "source_path": "protocolSection.eligibilityModule.studyPopulation"
+        },
+        {
+          "fact_id": "f4",
+          "quote": "Currently, there's no recommendation about large endometrioma's treatment and there's no information on the best treatment to limit recurrences, preserve fertility and ovarian reserve.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        }
+      ]
+    },
+    {
+      "heading": "Que demander à votre médecin ?",
+      "simple": [
+        {
+          "text": "Quels effets gênants le traitement hormonal donné avec l'opération peut-il avoir ?",
+          "fact_ids": [
+            "f5",
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels effets gênants le traitement hormonal donné avec l'opération peut-il avoir ?",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "In Lille university hospital, simple laparoscopic drainage associated with hormonal therapy is practiced to reduce the risk of cystectomy.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f21",
+              "quote": "Patient with contraindication to GnRH agonist (Enantone® 3,75 mg et Decapeptyl® 3 mg)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Vider le kyste au lieu de l'enlever peut-il changer ma réserve d'ovules ?",
+          "fact_ids": [
+            "f5",
+            "f6",
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Vider le kyste au lieu de l'enlever peut-il changer ma réserve d'ovules ?",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "In Lille university hospital, simple laparoscopic drainage associated with hormonal therapy is practiced to reduce the risk of cystectomy.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f6",
+              "quote": "The aim of this study is to assess if cyst drainage associated with GnRH agonist, could decrease endometrioma recurrences, deleterious effect on ovarian reserve and evaluate impact on anti-mullerian hormone",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f27",
+              "quote": "Compare the dosages of anti-mullerian hormone (AMH) preoperative and postoperative at 3 months",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Quels examens d'images et quelles mesures d'hormone sont prévus après l'opération ?",
+          "fact_ids": [
+            "f25",
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels examens d'images et quelles mesures d'hormone sont prévus après l'opération ?",
+          "original": [
+            {
+              "fact_id": "f25",
+              "quote": "Rate of Recurrence of cyst ≥ 3 cm determined by MRI or pelvic ultrasonography (US)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f27",
+              "quote": "Compare the dosages of anti-mullerian hormone (AMH) preoperative and postoperative at 3 months",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        },
+        {
+          "text": "Comment organiser les déplacements et les rendez-vous ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "La taille de mon kyste, mesurée à l'IRM ou à l'échographie, correspond-elle au critère de 6 cm ou plus ?",
+          "fact_ids": [
+            "f13"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La taille de mon kyste, mesurée à l'IRM ou à l'échographie, correspond-elle au critère de 6 cm ou plus ?",
+          "original": [
+            {
+              "fact_id": "f13",
+              "quote": "Endometrioma size ≥ 6cm determined by MRI or ultrasonography",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ai-je une contre-indication aux agonistes de la GnRH, à la cœlioscopie ou à l'anesthésie générale ?",
+          "fact_ids": [
+            "f21",
+            "f22",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ai-je une contre-indication aux agonistes de la GnRH, à la cœlioscopie ou à l'anesthésie générale ?",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "Patient with contraindication to GnRH agonist (Enantone® 3,75 mg et Decapeptyl® 3 mg)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "Patient with contraindication to laparoscopy",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "Patient with contraindication to general anesthesia",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Quel impact le drainage associé à un agoniste de la GnRH peut-il avoir sur la réserve ovarienne et le taux d'AMH ?",
+          "fact_ids": [
+            "f6",
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quel impact le drainage associé à un agoniste de la GnRH peut-il avoir sur la réserve ovarienne et le taux d'AMH ?",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "The aim of this study is to assess if cyst drainage associated with GnRH agonist, could decrease endometrioma recurrences, deleterious effect on ovarian reserve and evaluate impact on anti-mullerian hormone",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f27",
+              "quote": "Compare the dosages of anti-mullerian hormone (AMH) preoperative and postoperative at 3 months",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Quelles autres possibilités puis-je envisager avec mon médecin ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quelles autres possibilités puis-je envisager avec mon médecin ?",
+          "original": []
+        },
+        {
+          "text": "Quand auront lieu le dosage de l'AMH et l'examen d'imagerie prévus à 3 mois ?",
+          "fact_ids": [
+            "f25",
+            "f26",
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quand auront lieu le dosage de l'AMH et l'examen d'imagerie prévus à 3 mois ?",
+          "original": [
+            {
+              "fact_id": "f25",
+              "quote": "Rate of Recurrence of cyst ≥ 3 cm determined by MRI or pelvic ultrasonography (US)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f26",
+              "quote": "at 3 months",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            },
+            {
+              "fact_id": "f27",
+              "quote": "Compare the dosages of anti-mullerian hormone (AMH) preoperative and postoperative at 3 months",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        },
+        {
+          "text": "Qui contacter en cas de problème pendant l'étude ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Qui contacter en cas de problème pendant l'étude ?",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f5",
+          "quote": "In Lille university hospital, simple laparoscopic drainage associated with hormonal therapy is practiced to reduce the risk of cystectomy.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "Patient with contraindication to GnRH agonist (Enantone® 3,75 mg et Decapeptyl® 3 mg)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f6",
+          "quote": "The aim of this study is to assess if cyst drainage associated with GnRH agonist, could decrease endometrioma recurrences, deleterious effect on ovarian reserve and evaluate impact on anti-mullerian hormone",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "Compare the dosages of anti-mullerian hormone (AMH) preoperative and postoperative at 3 months",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f25",
+          "quote": "Rate of Recurrence of cyst ≥ 3 cm determined by MRI or pelvic ultrasonography (US)",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "Endometrioma size ≥ 6cm determined by MRI or ultrasonography",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "Patient with contraindication to laparoscopy",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "Patient with contraindication to general anesthesia",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f26",
+          "quote": "at 3 months",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        }
+      ]
+    },
+    {
+      "heading": "Où ?",
+      "simple": [
+        {
+          "text": "L'étude a lieu en France.",
+          "fact_ids": [
+            "f36"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude a lieu en France.",
+          "original": [
+            {
+              "fact_id": "f36",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+            }
+          ]
+        },
+        {
+          "text": "Le recrutement des participantes est en cours.",
+          "fact_ids": [
+            "f30",
+            "f37"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le recrutement des participantes est en cours.",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            },
+            {
+              "fact_id": "f37",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
+            }
+          ]
+        },
+        {
+          "text": "Le premier jour de l'étude était le 21 janvier 2021.",
+          "fact_ids": [
+            "f31"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le premier jour de l'étude était le 21 janvier 2021.",
+          "original": [
+            {
+              "fact_id": "f31",
+              "quote": "2021-01-21",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "La fin est prévue en décembre 2026.",
+          "fact_ids": [
+            "f32",
+            "f33"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La fin est prévue en décembre 2026.",
+          "original": [
+            {
+              "fact_id": "f32",
+              "quote": "2026-12",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f33",
+              "quote": "2026-12",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude se déroule en France, à l'Hôpital Jeanne de Flandre du CHU de Lille.",
+          "fact_ids": [
+            "f34",
+            "f36"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude se déroule en France, à l'Hôpital Jeanne de Flandre du CHU de Lille.",
+          "original": [
+            {
+              "fact_id": "f34",
+              "quote": "Hop Jeanne de Flandre Chu Lille",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            },
+            {
+              "fact_id": "f36",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+            }
+          ]
+        },
+        {
+          "text": "Le recrutement est en cours dans ce centre.",
+          "fact_ids": [
+            "f30",
+            "f37"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le recrutement est en cours dans ce centre.",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            },
+            {
+              "fact_id": "f37",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
+            }
+          ]
+        },
+        {
+          "text": "L'étude a débuté le 21 janvier 2021.",
+          "fact_ids": [
+            "f31"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude a débuté le 21 janvier 2021.",
+          "original": [
+            {
+              "fact_id": "f31",
+              "quote": "2021-01-21",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "La fin de l'étude principale et la fin de l'étude sont toutes deux estimées à décembre 2026.",
+          "fact_ids": [
+            "f32",
+            "f33"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La fin de l'étude principale et la fin de l'étude sont toutes deux estimées à décembre 2026.",
+          "original": [
+            {
+              "fact_id": "f32",
+              "quote": "2026-12",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f33",
+              "quote": "2026-12",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f36",
+          "quote": "France",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.statusModule.overallStatus"
+        },
+        {
+          "fact_id": "f37",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
+        },
+        {
+          "fact_id": "f31",
+          "quote": "2021-01-21",
+          "source_path": "protocolSection.statusModule.startDateStruct.date"
+        },
+        {
+          "fact_id": "f32",
+          "quote": "2026-12",
+          "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+        },
+        {
+          "fact_id": "f33",
+          "quote": "2026-12",
+          "source_path": "protocolSection.statusModule.completionDateStruct.date"
+        },
+        {
+          "fact_id": "f34",
+          "quote": "Hop Jeanne de Flandre Chu Lille",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+        }
+      ]
+    }
+  ],
+  "flagged_sentences": 0,
+  "scope": "Contrôle automatique des citations, références, nombres et conseils génériques. Il ne prouve pas l'exactitude du sens médical ni l'exhaustivité du résumé.",
+  "registry_id": "NCT04704115",
+  "registry_url": "https://clinicaltrials.gov/study/NCT04704115",
+  "official_title": "The Therapy of Large Endometrioma",
+  "content_hash": "sha256:2030a5f15637abfd7b5219a1564dd79f6046372d105cf6c4cf929f65e8fbb5c3",
+  "version": "explanation-v4",
+  "label": "Résumé généré par IA — voir l'original",
+  "safety_notice": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude. Discutez de toute décision avec votre médecin.",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "identification",
+      "statement": "Étude ENDOKYSTE évaluant la prise en charge des endométriomes ovariens volumineux",
+      "value": null,
+      "quote": "Evaluate the Therapy of Large Ovarian Endometrioma",
+      "source_path": "protocolSection.identificationModule.officialTitle"
+    },
+    {
+      "id": "f2",
+      "category": "identification",
+      "statement": "Acronyme de l'étude : ENDOKYSTE",
+      "value": null,
+      "quote": "ENDOKYSTE",
+      "source_path": "protocolSection.identificationModule.acronym"
+    },
+    {
+      "id": "f3",
+      "category": "background",
+      "statement": "La prévalence de l'endométriome est comprise entre 23 et 55 %",
+      "value": null,
+      "quote": "Endometrioma's prevalence is between 23 and 55%.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f4",
+      "category": "background",
+      "statement": "Il n'existe actuellement aucune recommandation sur le traitement des endométriomes volumineux",
+      "value": null,
+      "quote": "Currently, there's no recommendation about large endometrioma's treatment and there's no information on the best treatment to limit recurrences, preserve fertility and ovarian reserve.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f5",
+      "category": "intervention",
+      "statement": "Au CHU de Lille, un simple drainage cœlioscopique associé à un traitement hormonal est pratiqué pour réduire le recours à la kystectomie",
+      "value": null,
+      "quote": "In Lille university hospital, simple laparoscopic drainage associated with hormonal therapy is practiced to reduce the risk of cystectomy.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f6",
+      "category": "purpose",
+      "statement": "Objectif : évaluer si le drainage du kyste associé à un agoniste de la GnRH diminue les récidives et l'effet délétère sur la réserve ovarienne, et évaluer l'impact sur l'AMH",
+      "value": null,
+      "quote": "The aim of this study is to assess if cyst drainage associated with GnRH agonist, could decrease endometrioma recurrences, deleterious effect on ovarian reserve and evaluate impact on anti-mullerian hormone",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f7",
+      "category": "design",
+      "statement": "Étude observationnelle",
+      "value": null,
+      "quote": "OBSERVATIONAL",
+      "source_path": "protocolSection.designModule.studyType"
+    },
+    {
+      "id": "f8",
+      "category": "design",
+      "statement": "Modèle de cohorte",
+      "value": null,
+      "quote": "COHORT",
+      "source_path": "protocolSection.designModule.designInfo.observationalModel"
+    },
+    {
+      "id": "f9",
+      "category": "design",
+      "statement": "Perspective temporelle prospective",
+      "value": null,
+      "quote": "PROSPECTIVE",
+      "source_path": "protocolSection.designModule.designInfo.timePerspective"
+    },
+    {
+      "id": "f10",
+      "category": "design",
+      "statement": "Échantillonnage probabiliste",
+      "value": null,
+      "quote": "PROBABILITY_SAMPLE",
+      "source_path": "protocolSection.eligibilityModule.samplingMethod"
+    },
+    {
+      "id": "f11",
+      "category": "population",
+      "statement": "Conditions étudiées : endométriome",
+      "value": null,
+      "quote": "Endometrioma",
+      "source_path": "protocolSection.conditionsModule.conditions[0]"
+    },
+    {
+      "id": "f12",
+      "category": "population",
+      "statement": "Population : femmes consultant en chirurgie pour un endométriome de 6 cm ou plus",
+      "value": null,
+      "quote": "Women presenting at a surgical consultation for the management of an endometrioma of 6cm or more",
+      "source_path": "protocolSection.eligibilityModule.studyPopulation"
+    },
+    {
+      "id": "f13",
+      "category": "inclusion",
+      "statement": "Inclusion : endométriome ≥ 6 cm à l'IRM ou l'échographie",
+      "value": "6 cm",
+      "quote": "Endometrioma size ≥ 6cm determined by MRI or ultrasonography",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f14",
+      "category": "inclusion",
+      "statement": "Inclusion : endométriome isolé ou associé à une endométriose extra-ovarienne (péritonéale, infiltrante, adénomyose)",
+      "value": null,
+      "quote": "Women with isolated endometrioma or other extraovarian endometriosis: peritoneal, infiltrating endometriotic lesions and adenomyosis.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f15",
+      "category": "inclusion",
+      "statement": "Inclusion : kyste unilatéral ou bilatéral",
+      "value": null,
+      "quote": "Cyst single or bilateral",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f16",
+      "category": "inclusion",
+      "statement": "Sexe : femmes uniquement",
+      "value": null,
+      "quote": "FEMALE",
+      "source_path": "protocolSection.eligibilityModule.sex"
+    },
+    {
+      "id": "f17",
+      "category": "inclusion",
+      "statement": "Âge minimum : 18 ans",
+      "value": "18 years",
+      "quote": "18 Years",
+      "source_path": "protocolSection.eligibilityModule.minimumAge"
+    },
+    {
+      "id": "f18",
+      "category": "inclusion",
+      "statement": "Âge maximum : 40 ans",
+      "value": "40 years",
+      "quote": "40 Years",
+      "source_path": "protocolSection.eligibilityModule.maximumAge"
+    },
+    {
+      "id": "f19",
+      "category": "exclusion",
+      "statement": "Exclusion : kyste présentant des atypies radiologiques ou macroscopiques en cœlioscopie",
+      "value": null,
+      "quote": "Cyst with radiographic or macroscopic in laparoscopy atypia",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f20",
+      "category": "exclusion",
+      "statement": "Exclusion : grossesse",
+      "value": null,
+      "quote": "Pregnancy",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f21",
+      "category": "exclusion",
+      "statement": "Exclusion : contre-indication aux agonistes de la GnRH (Enantone 3,75 mg, Decapeptyl 3 mg)",
+      "value": null,
+      "quote": "Patient with contraindication to GnRH agonist (Enantone® 3,75 mg et Decapeptyl® 3 mg)",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f22",
+      "category": "exclusion",
+      "statement": "Exclusion : contre-indication à la cœlioscopie",
+      "value": null,
+      "quote": "Patient with contraindication to laparoscopy",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f23",
+      "category": "exclusion",
+      "statement": "Exclusion : contre-indication à l'anesthésie générale",
+      "value": null,
+      "quote": "Patient with contraindication to general anesthesia",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f24",
+      "category": "exclusion",
+      "statement": "Exclusion : refus de participer à l'étude",
+      "value": null,
+      "quote": "Subject refusing to participate in the study",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f25",
+      "category": "outcome_primary",
+      "statement": "Critère principal prévu : taux de récidive d'un kyste ≥ 3 cm à l'IRM ou l'échographie pelvienne",
+      "value": "3 cm",
+      "quote": "Rate of Recurrence of cyst ≥ 3 cm determined by MRI or pelvic ultrasonography (US)",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+    },
+    {
+      "id": "f26",
+      "category": "outcome_primary",
+      "statement": "Critère principal évalué à 3 mois",
+      "value": "3 months",
+      "quote": "at 3 months",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+    },
+    {
+      "id": "f27",
+      "category": "outcome_secondary",
+      "statement": "Critère secondaire : impact postopératoire sur la réserve ovarienne, comparaison de l'AMH pré- et postopératoire à 3 mois",
+      "value": "3 months",
+      "quote": "Compare the dosages of anti-mullerian hormone (AMH) preoperative and postoperative at 3 months",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+    },
+    {
+      "id": "f28",
+      "category": "outcome_secondary",
+      "statement": "Critère secondaire : nombre de réinterventions",
+      "value": null,
+      "quote": "The number of re-operation",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+    },
+    {
+      "id": "f29",
+      "category": "outcome_secondary",
+      "statement": "Nombre de réinterventions évalué à 4 mois",
+      "value": "4 months",
+      "quote": "at 4 months",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
+    },
+    {
+      "id": "f30",
+      "category": "status",
+      "statement": "Statut : recrutement en cours",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.statusModule.overallStatus"
+    },
+    {
+      "id": "f31",
+      "category": "dates",
+      "statement": "Date de début effective : 21 janvier 2021",
+      "value": "2021-01-21",
+      "quote": "2021-01-21",
+      "source_path": "protocolSection.statusModule.startDateStruct.date"
+    },
+    {
+      "id": "f32",
+      "category": "dates",
+      "statement": "Fin estimée de l'étude principale : décembre 2026",
+      "value": "2026-12",
+      "quote": "2026-12",
+      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+    },
+    {
+      "id": "f33",
+      "category": "dates",
+      "statement": "Fin estimée de l'étude : décembre 2026",
+      "value": "2026-12",
+      "quote": "2026-12",
+      "source_path": "protocolSection.statusModule.completionDateStruct.date"
+    },
+    {
+      "id": "f34",
+      "category": "location",
+      "statement": "Site : Hôpital Jeanne de Flandre, CHU de Lille",
+      "value": null,
+      "quote": "Hop Jeanne de Flandre Chu Lille",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+    },
+    {
+      "id": "f35",
+      "category": "location",
+      "statement": "Ville indiquée dans le registre : Lisle-sur-Tarn (incohérente avec le CHU de Lille et le code postal 59037)",
+      "value": null,
+      "quote": "Lisle-sur-Tarn",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+    },
+    {
+      "id": "f36",
+      "category": "location",
+      "statement": "Pays : France",
+      "value": null,
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+    },
+    {
+      "id": "f37",
+      "category": "location",
+      "statement": "Statut du site : recrutement en cours",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
+    }
+  ],
+  "rejected_facts": [],
+  "readability": {
+    "original": {
+      "lang": "en",
+      "score": 6.72,
+      "raw_score": 6.72,
+      "level": "university_graduate",
+      "method": "flesch_reading_ease",
+      "approximate": true,
+      "words": 110
+    },
+    "simple": {
+      "lang": "fr",
+      "score": 59.49,
+      "raw_score": 59.49,
+      "level": "grade_10_12",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 375
+    },
+    "detailed": {
+      "lang": "fr",
+      "score": 46.27,
+      "raw_score": 46.27,
+      "level": "university",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 555
+    }
+  },
+  "verification": {
+    "simple": {
+      "fact_sentences_checked": 29,
+      "fact_sentences_validated": 29,
+      "fact_sentences_flagged": 0
+    },
+    "detailed": {
+      "fact_sentences_checked": 30,
+      "fact_sentences_validated": 30,
+      "fact_sentences_flagged": 0
+    },
+    "facts_extracted": 37,
+    "quotes_found_in_registry": 37
+  },
+  "hidden_simple_sentences": 0,
+  "simple_text_issues": [],
+  "sentence_lengths": {
+    "simple": {
+      "sentence_count": 32,
+      "mean_sentence_words": 11.72,
+      "max_sentence_words": 17,
+      "sentences_over_15_words": 2
+    },
+    "detailed": {
+      "sentence_count": 36,
+      "mean_sentence_words": 15.42,
+      "max_sentence_words": 28,
+      "sentences_over_15_words": 17
+    }
+  }
+}

@@ -11,10 +11,12 @@ export type StudyLight = {
 };
 export type Study = {
   id: string; human: boolean; category: string; title: Phrase; summary: Phrase|null; sections: Section[];
+  disease?: 'type2'|'endometriosis'|null; tested?: Phrase|null;
+  search?: { terms: Record<string,number>; length: number; drug: boolean; surgery: boolean };
   type: string; purpose: string; phase: string[]; placebo: boolean; status: string; updated: string;
   conditions: string[]; minAge: number|null; maxAge:number|null; sex:string; criteria:string;
   locations: Location[]; otherCountries:string[]; contacts:Contact[]; centralContacts:Contact[]; registryUrl:string;
   verifiedCount:number; omittedCount:number;
-  world?: StudyLight; retellingSource?: 'prostoy-uroven'|'nasha-versiya'|'nadia'; registryComplete?: boolean;
+  world?: StudyLight; retellingSource?: 'prostoy-uroven'|'nasha-versiya'|'nadia'|'endometriose'; registryComplete?: boolean;
 };
 export type Answers = { who: 'me'|'close'; diagnosis: string; age: string; city: string; preference: string };

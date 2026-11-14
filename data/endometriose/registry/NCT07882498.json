@@ -1,0 +1,341 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07882498",
+      "orgStudyIdInfo": {
+        "id": "PI2026_843_0027"
+      },
+      "organization": {
+        "fullName": "Centre Hospitalier Universitaire, Amiens",
+        "class": "OTHER"
+      },
+      "briefTitle": "Postoperative Pain Trajectories After Endometriosis Surgery",
+      "officialTitle": "Pain Trajectories After Surgery for Endometriosis: A 6-Month Prospective Monocentric Study",
+      "acronym": "TRACK-ENDO"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-09",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2026-07-07",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-07",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2029-01",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2026-09-29",
+      "studyFirstSubmitQcDate": "2026-10-12",
+      "studyFirstPostDateStruct": {
+        "date": "2026-10-20",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-10-12",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-10-20",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Centre Hospitalier Universitaire, Amiens",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The pain associated with endometriosis reflects a multifactorial pathophysiology combining peripheral nociception, central sensitisation and psychosocial factors. Although surgery is an integral part of treatment, a significant proportion of patients experience persistent pain several months after the procedure. To date, postoperative pain trajectories after endometriosis surgery remain poorly characterised, and there are no reliable predictors of chronic postoperative pain (CPP). This prospective, single-centre, longitudinal study aims to identify distinct postoperative pain trajectories and to assess whether perioperative quantitative sensory testing can predict the development of chronic postoperative pain at 3 and 6 months. Patients will undergo perioperative mechanical and pressure tests, including assessment of temporal summation and pressure pain thresholds, combined with validated measures of patient- reported outcomes. Follow-up assessments will be conducted on day 2, day 14, 1 month, 3 months, and 6 months after surgery to capture the dynamic evolution of pain, quality of life, fatigue, sexual function, and central sensitisation symptoms."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Endometriosis",
+        "Postoperative Pain",
+        "Pain Trajectories",
+        "Chronic Postsurgical Pain",
+        "Quantitative Sensory Testing",
+        "Central Sensitization"
+      ],
+      "keywords": [
+        "Endometriosis",
+        "Postoperative pain",
+        "Pain trajectories",
+        "Chronic postsurgical pain",
+        "Quantitative sensory testing",
+        "Central sensitization"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": true,
+      "targetDuration": "6 Months",
+      "designInfo": {
+        "observationalModel": "CASE_ONLY",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 150,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Perioperative quantitative sensory testing",
+          "description": "Perioperative quantitative sensory testing (mechanical temporal summation and pressure pain thresholds)"
+        },
+        {
+          "type": "OTHER",
+          "name": "questionnaire",
+          "description": "Repeated administration of validated patient-reported outcome questionnaires"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Brief Pain Inventory values for pain intensity and interference measurement",
+          "description": "Postoperative pain trajectories derived from repeated assessments of pain intensity and interference (Brief Pain Inventory) Brief Pain Inventory (BPI) is a questionnaire with 15 questions. For each question 0 is the smallest score and 10 is the highest score",
+          "timeFrame": "day 2"
+        },
+        {
+          "measure": "EHP-5 values for quality of life measurement",
+          "description": "Postoperative pain trajectories derived from quality of life (EHP-5) EHP-5 (Endometriosis health profile 5) is a questionnaire with 10 questions",
+          "timeFrame": "day 2"
+        },
+        {
+          "measure": "EHP-5 values for quality of life measurement",
+          "description": "Postoperative pain trajectories derived from quality of life (EHP-5) EHP-5 (Endometriosis health profile 5) is a questionnaire with 10 questions",
+          "timeFrame": "at 6 months"
+        },
+        {
+          "measure": "FSFI values for sexual function measurement",
+          "description": "Postoperative pain trajectories derived sexual function (FSFI), Female Sexual Function Index (FSFI) is a questionnaire with 4 questions",
+          "timeFrame": "day 2"
+        },
+        {
+          "measure": "FSFI values for sexual function measurement",
+          "description": "Postoperative pain trajectories derived sexual function (FSFI), Female Sexual Function Index (FSFI) is a questionnaire with 4 questions",
+          "timeFrame": "at 6 months"
+        },
+        {
+          "measure": "Brief Pain Inventory values for pain intensity and interference measurements",
+          "description": "Postoperative pain trajectories derived from repeated assessments of pain intensity and interference (Brief Pain Inventory)",
+          "timeFrame": "at 6 months"
+        },
+        {
+          "measure": "PROMIS Fatigue SF-6a values for fatigue measurement",
+          "description": "Postoperative pain trajectories derived from fatigue (PROMIS Fatigue SF-6a) PROMIS Fatigue SF-6a is a questionnaire with 6 questions",
+          "timeFrame": "day 2"
+        },
+        {
+          "measure": "PROMIS Fatigue SF-6a values for fatigue measurement",
+          "description": "Postoperative pain trajectories derived from fatigue (PROMIS Fatigue SF-6a) PROMIS Fatigue SF-6a is a questionnaire with 6 questions",
+          "timeFrame": "at 6 months"
+        },
+        {
+          "measure": "Convergences PP values for central sensitization symptoms measurement",
+          "description": "Postoperative pain trajectories derived from and central sensitization symptoms (Convergences PP) Score Convergence PP is a questionnaire with 4 questions",
+          "timeFrame": "day 2"
+        },
+        {
+          "measure": "Convergences PP values for central sensitization symptoms measurement",
+          "description": "Postoperative pain trajectories derived from and central sensitization symptoms (Convergences PP) Score Convergence PP is a questionnaire with 4 questions",
+          "timeFrame": "at 6 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Prevalence of chronic postsurgical pain",
+          "timeFrame": "at 3 months"
+        },
+        {
+          "measure": "Prevalence of chronic postsurgical pain",
+          "timeFrame": "at 6 months"
+        },
+        {
+          "measure": "Correlation between pain trajectories and CPSP",
+          "timeFrame": "at 3 months"
+        },
+        {
+          "measure": "Predictive value of perioperative QST parameters",
+          "description": "Predictive value of perioperative QST parameters (preoperative and postoperative day 2) for CPSP",
+          "timeFrame": "at 3 months"
+        },
+        {
+          "measure": "Predictive value of perioperative QST parameters",
+          "description": "Predictive value of perioperative QST parameters (preoperative and postoperative day 2) for CPSP",
+          "timeFrame": "at 6 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Age ≥ 18 years\n* Imaging-confirmed endometriosis\n* Scheduled surgical treatment for endometriosis\n* Affiliation to the French Social Security system\n* Written informed consent obtained\n\nExclusion Criteria:\n\n* Patients under legal protection (guardians or curators)\n* History of psychiatric disorders\n* Neurodegenerative diseases\n* Inability to self-assess pain using a numerical rating scale\n* Non-French-speaking patients\n* Pregnancy or breastfeeding\n* Refusal to participate",
+      "healthyVolunteers": false,
+      "sex": "FEMALE",
+      "genderBased": true,
+      "genderDescription": "woman with endometriosis",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Patients operated for endometriosis in CHRU Amiens",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "centralContacts": [
+        {
+          "name": "Paul Tarpin",
+          "role": "CONTACT",
+          "phone": "33+3.22.08.79.80",
+          "email": "Tarpin.paul@chu-amiens.fr"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "CHU Amiens-Picardie",
+          "status": "RECRUITING",
+          "city": "Amiens",
+          "zip": "80054",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Paul TARPIN, MD",
+              "role": "CONTACT",
+              "phone": "0322087980",
+              "email": "Tarpin.Paul@chu-amiens.fr"
+            }
+          ],
+          "geoPoint": {
+            "lat": 49.9,
+            "lon": 2.3
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-11-13"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D004715",
+          "term": "Endometriosis"
+        },
+        {
+          "id": "D010149",
+          "term": "Pain, Postoperative"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        },
+        {
+          "id": "D011183",
+          "term": "Postoperative Complications"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        },
+        {
+          "id": "D010146",
+          "term": "Pain"
+        },
+        {
+          "id": "D009461",
+          "term": "Neurologic Manifestations"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D011795",
+          "term": "Surveys and Questionnaires"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D003625",
+          "term": "Data Collection"
+        },
+        {
+          "id": "D004812",
+          "term": "Epidemiologic Methods"
+        },
+        {
+          "id": "D008919",
+          "term": "Investigative Techniques"
+        },
+        {
+          "id": "D017531",
+          "term": "Health Care Evaluation Mechanisms"
+        },
+        {
+          "id": "D011787",
+          "term": "Quality of Health Care"
+        },
+        {
+          "id": "D017530",
+          "term": "Health Care Quality, Access, and Evaluation"
+        },
+        {
+          "id": "D011634",
+          "term": "Public Health"
+        },
+        {
+          "id": "D004778",
+          "term": "Environment and Public Health"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

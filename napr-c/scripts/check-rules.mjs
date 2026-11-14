@@ -4,7 +4,7 @@ import { openInFrance, ageMatch, ageNeedsCheck, diagnosisMatch, findStudies, nea
 import {sectionLevels,evidenceCounts} from '../src/content.mjs';
 import {sourceLabel} from '../src/source-labels.mjs';
 const { studies } = JSON.parse(await readFile(new URL('../public/studies.json',import.meta.url),'utf8'));
-const main=studies.filter(s=>!s.human);
+const main=studies.filter(s=>!s.human && s.disease === 'type2');
 assert.equal(main.length,37);
 assert.equal(main.filter(openInFrance).length,32);
 for(const id of ['NCT05651724','NCT06579404','NCT07564414','NCT07784725']) assert.equal(openInFrance(main.find(s=>s.id===id)),false,id);

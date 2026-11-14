@@ -1,0 +1,308 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07471373",
+      "orgStudyIdInfo": {
+        "id": "PI2025_843_0212"
+      },
+      "organization": {
+        "fullName": "Centre Hospitalier Universitaire, Amiens",
+        "class": "OTHER"
+      },
+      "briefTitle": "Pesticides and Infertility: Oxidative Stress Via Circulating Cell-free DNA and Gut/Genital Microbiome Signatures in Women With Endometriosis",
+      "officialTitle": "Pesticides and Infertility: Oxidative Stress Via Circulating Cell-free DNA and Gut/Genital Microbiome Signatures in Women With Endometriosis",
+      "acronym": "PestiEndoMicro"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-03",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2026-02-27",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-02",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-05",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2026-03-10",
+      "studyFirstSubmitQcDate": "2026-03-10",
+      "studyFirstPostDateStruct": {
+        "date": "2026-03-13",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-05-12",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-05-15",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Centre Hospitalier Universitaire, Amiens",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "This project PestiEndoMicro aims to provide an innovative approach, studying endometriosis under the genital and gut microbiota scope. To realize this project, the investigators are planning to dose cfDNA to assess the oxidative stress caused by endometriosis and study its epigenetics. At the same time, the investigators will take a pragmatic approach by assessing pesticide exposure in these patients and estimate the correlation between gut or genital dysbiosis and chemical agent exposure. Also, the investigators will take the initiative to use classic culture, qPCR techniques, and NGS to establish signatures in vaginal, endometrial and gut microbiota in patients with endometriosis. With these approaches, the goal is to gain more knowledge about endometriosis and optimize early diagnosis by establishing a signature in the genital and gut microbiota, but also by dosing the cfDNA. By doing so the investigators could open new opportunities to develop new therapeutic strategies for endometriosis."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Endometriosis",
+        "Infertility",
+        "Female Fertility",
+        "Cell Free DNA",
+        "Genital Microbiota",
+        "Vaginal Microbiota",
+        "Endometrial Microbiota",
+        "Pesticides",
+        "Gut Microbiota",
+        "Epigenetics"
+      ],
+      "keywords": [
+        "Endometriosis",
+        "Infertility",
+        "Female fertility",
+        "cell free DNA",
+        "genital microbiota",
+        "vaginal microbiota",
+        "endometrial microbiota",
+        "pesticides",
+        "gut microbiota",
+        "epigenetics"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "SCREENING",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 160,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Case group",
+          "type": "EXPERIMENTAL",
+          "description": "The \"case\" group will include: Etude : PestiEndoMic. All women aged 18 to 43, with confirmed endometriosis and endometriosis grade 3 or 4 as defined by the 1985 revised version of the American Society of Reproductive Medicine.",
+          "interventionNames": [
+            "Biological: Circulating DNA analysis",
+            "Biological: Vaginal microbiota analysis",
+            "Biological: Endometrial microbiota analysis",
+            "Biological: Intestinal microbiota analysis",
+            "Biological: Exposure to endocrine disruptors analysis"
+          ]
+        },
+        {
+          "label": "Control group",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "The \"control\" group will include:\n\nAll women aged between 18 and 43, whose infertility problem is proven male infertility and who do not have endometriosis identified by biological, genetic and clinical tests.",
+          "interventionNames": [
+            "Biological: Circulating DNA analysis",
+            "Biological: Vaginal microbiota analysis",
+            "Biological: Endometrial microbiota analysis",
+            "Biological: Intestinal microbiota analysis",
+            "Biological: Exposure to endocrine disruptors analysis"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "Circulating DNA analysis",
+          "description": "Circulating DNA analysis : For this study, 2 supernumerary EDTA tubes (10mL) of blood samples will be taken as part of the infectious workup.",
+          "armGroupLabels": [
+            "Case group",
+            "Control group"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Vaginal microbiota analysis",
+          "description": "Vaginal microbiota analysis : In the study, a supernumerary vaginal sample from an endocervical smear will be taken as part of the biological workup.",
+          "armGroupLabels": [
+            "Case group",
+            "Control group"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Endometrial microbiota analysis",
+          "description": "Endometrial microbiota analysis : As part of the study, an endometrial sample from a uterine rinse will be required. This flushing is a medical procedure performed outside the standard infertility or MAP management procedure and will only be carried out by a gynecologist once the patient has been included in the study and written consent has been received from the patient.",
+          "armGroupLabels": [
+            "Case group",
+            "Control group"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Intestinal microbiota analysis",
+          "description": "Intestinal microbiota analysis (secondary objective): As part of the study, a fecal sample from a patient will be required. This donation is a voluntary act on the part of the patient, outside the standard procedure for infertility treatment or MAP, and will be requested after the patient has been informed of the purpose of the procedure.\n\nOnce the SHIME has been inoculated, patient donation will be no longer necessary and won't be requested from subsequent patients.",
+          "armGroupLabels": [
+            "Case group",
+            "Control group"
+          ]
+        },
+        {
+          "type": "BIOLOGICAL",
+          "name": "Exposure to endocrine disruptors analysis",
+          "description": "Exposure to endocrine disruptors analysis (secondary objective): The patient will be asked to donate a hair sample. This donation is a non-medical act performed outside the standard procedure for infertility management or MAP. In addition to hair sampling, a questionnaire on household characteristics, environment and possible exposure to endocrine disruptors will be given",
+          "armGroupLabels": [
+            "Case group",
+            "Control group"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "quantification of circulating free DNA (cfDNA) between both groups",
+          "description": "The primary outcome will be the evaluation of oxidative stress by quantification of circulating free DNA (cfDNA) between patients in the control group and patients with endometriosis and will be established in ng/mL of plasma.",
+          "timeFrame": "2 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Variation of Vaginal microbiota signature between both groups",
+          "description": "Vaginal microbiota signature analysis",
+          "timeFrame": "2 years"
+        },
+        {
+          "measure": "variation of Endometrial microbiota signature between both groups",
+          "description": "Endometrial microbiota signature analysis",
+          "timeFrame": "2 years"
+        },
+        {
+          "measure": "variation of Endocrine disruptors exposure between both groups",
+          "description": "Endocrine disruptors exposure study",
+          "timeFrame": "2 years"
+        },
+        {
+          "measure": "variation of Intestinal microbiota signature between both groups",
+          "description": "Intestinal microbiota signature analysis",
+          "timeFrame": "2 years"
+        },
+        {
+          "measure": "variation of DNA methylation analysis",
+          "description": "variation of DNA methylation analysis",
+          "timeFrame": "2 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* The \"case\" group will include:\n* All women aged 18 to 43, with confirmed endometriosis and endometriosis grade 3 or 4 as defined by the 1985 revised version of the American Society of Reproductive Medicine.\n* The \"control\" group will include:\n* All women aged between 18 and 43, whose infertility problem is proven male infertility and who do not have endometriosis identified by biological, genetic and clinical tests.\n* The following criteria will apply to both groups:\n* All women who have not received antibiotic treatment in the three months preceding inclusion and who are not participating in any pharmacological study.\n* All women who are covered under the national social security health insurance scheme.\n* All women who have signed a written informed consent form, thereby confirming their participation in the study after a period of free and informed reflection.\n\nExclusion Criteria:\n\n* All women aged 44 and over.\n* Women who are overweight, obese or anorexic.\n* Women taking antibiotics 3 months prior to inclusion, or participating in a drug study.\n* All women under anti-GnRH treatment, pregnant or suffering from a chronic inflammatory disease such as Crohn's disease, polycystic ovary syndrome, etc.\n* All women whose endometriosis has not been formally confirmed by the tests offered by the Reproductive Medicine and Biology Department, CECOS de Picardie, CHU Amiens-Picardie.\n* All patients under guardianship, curators or safeguard of justice.\n* All patients who have not signed the written consent confirming their participation in the study, after a period of free and informed reflection.\n* Any patient who withdraws her consent for participation in the study.",
+      "healthyVolunteers": true,
+      "sex": "FEMALE",
+      "genderBased": true,
+      "genderDescription": "women with endometriosis",
+      "minimumAge": "18 Years",
+      "maximumAge": "43 Years",
+      "stdAges": [
+        "ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "centralContacts": [
+        {
+          "name": "Moncef BENKHALIFA, Pr",
+          "role": "CONTACT",
+          "phone": "33+3 22 08 73 72",
+          "email": "benkhalifa.moncef@chu-amiens.fr"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "CHRU Amiens",
+          "status": "RECRUITING",
+          "city": "Salouël",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Moncef BENKHALIFA, Pr",
+              "role": "CONTACT",
+              "phone": "33+3 22 08 73 72",
+              "email": "benkhalifa.moncef@chu-amiens.fr"
+            },
+            {
+              "name": "Hafida KHORSI-CAUET, Pr",
+              "role": "SUB_INVESTIGATOR"
+            }
+          ],
+          "geoPoint": {
+            "lat": 49.86988,
+            "lon": 2.2434
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-11-13"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D004715",
+          "term": "Endometriosis"
+        },
+        {
+          "id": "D007246",
+          "term": "Infertility"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

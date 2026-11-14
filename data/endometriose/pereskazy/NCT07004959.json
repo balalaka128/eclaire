@@ -1,0 +1,2388 @@
+{
+  "title": {
+    "text": "Poche de liquide sur l'ovaire : alcool ou opération ?",
+    "fact_ids": [
+      "f1"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Poche de liquide sur l'ovaire : alcool ou opération ?",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "Randomised Controlled Non-inferiority Trial Comparing Vaginal Ultrasound-guided Ethanol Sclerotherapy and Laparoscopic Cystectomy for the Management of Ovarian Endometriomas",
+        "source_path": "protocolSection.identificationModule.officialTitle"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Une étude compare deux traitements d'une poche de liquide douloureuse sur un ovaire.",
+    "fact_ids": [
+      "f1",
+      "f33"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Une étude compare deux traitements d'une poche de liquide douloureuse sur un ovaire.",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "Randomised Controlled Non-inferiority Trial Comparing Vaginal Ultrasound-guided Ethanol Sclerotherapy and Laparoscopic Cystectomy for the Management of Ovarian Endometriomas",
+        "source_path": "protocolSection.identificationModule.officialTitle"
+      },
+      {
+        "fact_id": "f33",
+        "quote": "Pain (dysmenorrhoea or chronic pelvic pain) with a VAS greater than 30 millimetres",
+        "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+      }
+    ]
+  },
+  "simple_title": {
+    "text": "Poche de liquide sur l'ovaire : alcool ou opération ?",
+    "fact_ids": [
+      "f1"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Poche de liquide sur l'ovaire : alcool ou opération ?",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "Randomised Controlled Non-inferiority Trial Comparing Vaginal Ultrasound-guided Ethanol Sclerotherapy and Laparoscopic Cystectomy for the Management of Ovarian Endometriomas",
+        "source_path": "protocolSection.identificationModule.officialTitle"
+      }
+    ]
+  },
+  "simple_summary": {
+    "text": "Une étude compare deux traitements d'une poche de liquide douloureuse sur un ovaire.",
+    "fact_ids": [
+      "f1",
+      "f33"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Une étude compare deux traitements d'une poche de liquide douloureuse sur un ovaire.",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "Randomised Controlled Non-inferiority Trial Comparing Vaginal Ultrasound-guided Ethanol Sclerotherapy and Laparoscopic Cystectomy for the Management of Ovarian Endometriomas",
+        "source_path": "protocolSection.identificationModule.officialTitle"
+      },
+      {
+        "fact_id": "f33",
+        "quote": "Pain (dysmenorrhoea or chronic pelvic pain) with a VAS greater than 30 millimetres",
+        "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+      }
+    ]
+  },
+  "auto_reference_repairs": 2,
+  "simple_recovery_attempted": false,
+  "simple_recovery_corrected_sentences": 0,
+  "simple_recovery_error": null,
+  "correction_attempted": false,
+  "corrected_sentences": 0,
+  "initially_flagged_sentences": 0,
+  "correction_error": null,
+  "status": "validated",
+  "sections": [
+    {
+      "heading": "Explique-moi ce projet",
+      "simple": [
+        {
+          "text": "Un endométriome est une poche de liquide sur un ovaire, l'organe qui fabrique les ovules.",
+          "fact_ids": [
+            "f1",
+            "f32"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un endométriome est une poche de liquide sur un ovaire, l'organe qui fabrique les ovules.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Randomised Controlled Non-inferiority Trial Comparing Vaginal Ultrasound-guided Ethanol Sclerotherapy and Laparoscopic Cystectomy for the Management of Ovarian Endometriomas",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            },
+            {
+              "fact_id": "f32",
+              "quote": "Endometrioma diagnosed by endovaginal ultrasound or MRI (examinations carried out by a radiologist or gynaecologist) with a typical appearance and whose largest diameter is between 3 and 10 centimetres.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Le traitement habituel est une opération pour enlever cette poche.",
+          "fact_ids": [
+            "f9",
+            "f16"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le traitement habituel est une opération pour enlever cette poche.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "To date, there is no comparative trial between sclerotherapy and intraperitoneal cystectomy (reference treatment).",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            },
+            {
+              "fact_id": "f16",
+              "quote": "Intraperitoneal cystectomy",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
+            }
+          ]
+        },
+        {
+          "text": "Les chercheurs testent une autre méthode, avec une aiguille et de l'alcool.",
+          "fact_ids": [
+            "f14",
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les chercheurs testent une autre méthode, avec une aiguille et de l'alcool.",
+          "original": [
+            {
+              "fact_id": "f14",
+              "quote": "Sclerotherapy",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "The technique involves locating the endometriosis cyst, echo-guided drainage via the endovaginal route, sclerotherapy (replacement of 60% of the punctured volume with 95% ethanol left in place for 10 minutes) and then reaspiration of the ethanol.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Ils veulent savoir si cette méthode calme la douleur aussi bien que l'opération, un an après.",
+          "fact_ids": [
+            "f6",
+            "f18",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ils veulent savoir si cette méthode calme la douleur aussi bien que l'opération, un an après.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "The main hypothesis of the study is that sclerotherapy is not inferior to cystectomy in terms of reducing painful symptoms one year after the operation and that it is superior to cystectomy on one or more of the following criteria: preservation of ovarian reserve, operative complications, post-operative pain, patient acceptability/satisfaction.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f18",
+              "quote": "Difference in the number of millimetres of VAS for pain between the preoperative consultation and the consultation one year after the operation",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "At 12 months",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Cette étude compare deux façons de traiter les endométriomes ovariens, des kystes situés sur un ovaire.",
+          "fact_ids": [
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Cette étude compare deux façons de traiter les endométriomes ovariens, des kystes situés sur un ovaire.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Randomised Controlled Non-inferiority Trial Comparing Vaginal Ultrasound-guided Ethanol Sclerotherapy and Laparoscopic Cystectomy for the Management of Ovarian Endometriomas",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            }
+          ]
+        },
+        {
+          "text": "La première méthode est la sclérothérapie à l'éthanol : le kyste est vidé par une aiguille passée par le vagin, puis de l'alcool y est injecté temporairement.",
+          "fact_ids": [
+            "f14",
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La première méthode est la sclérothérapie à l'éthanol : le kyste est vidé par une aiguille passée par le vagin, puis de l'alcool y est injecté temporairement.",
+          "original": [
+            {
+              "fact_id": "f14",
+              "quote": "Sclerotherapy",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "The technique involves locating the endometriosis cyst, echo-guided drainage via the endovaginal route, sclerotherapy (replacement of 60% of the punctured volume with 95% ethanol left in place for 10 minutes) and then reaspiration of the ethanol.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Elle est comparée à la kystectomie intrapéritonéale, une chirurgie qui retire le kyste.",
+          "fact_ids": [
+            "f16",
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle est comparée à la kystectomie intrapéritonéale, une chirurgie qui retire le kyste.",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "Intraperitoneal cystectomy",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "The surgical technique may vary according to the patient and the surgeon's preferences or habits, but must necessarily include a cystectomy (cyst wall sent for anatomopathology).",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            }
+          ]
+        },
+        {
+          "text": "L'essai est randomisé et mené dans un seul centre : les patientes sont réparties par tirage au sort entre les deux méthodes.",
+          "fact_ids": [
+            "f5",
+            "f10"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'essai est randomisé et mené dans un seul centre : les patientes sont réparties par tirage au sort entre les deux méthodes.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "The aim of the study is to conduct a single-centre randomised controlled non-inferiority trial comparing sclerotherapy and intraperitoneal cystectomy for the treatment of endometriomas.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f10",
+              "quote": "RANDOMIZED",
+              "source_path": "protocolSection.designModule.designInfo.allocation"
+            }
+          ]
+        },
+        {
+          "text": "Il s'agit d'un essai de non-infériorité : il cherche à savoir si la sclérothérapie réduit la douleur au moins aussi bien que la kystectomie, un an après l'opération.",
+          "fact_ids": [
+            "f5",
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il s'agit d'un essai de non-infériorité : il cherche à savoir si la sclérothérapie réduit la douleur au moins aussi bien que la kystectomie, un an après l'opération.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "The aim of the study is to conduct a single-centre randomised controlled non-inferiority trial comparing sclerotherapy and intraperitoneal cystectomy for the treatment of endometriomas.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f6",
+              "quote": "The main hypothesis of the study is that sclerotherapy is not inferior to cystectomy in terms of reducing painful symptoms one year after the operation and that it is superior to cystectomy on one or more of the following criteria: preservation of ovarian reserve, operative complications, post-operative pain, patient acceptability/satisfaction.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f1",
+          "quote": "Randomised Controlled Non-inferiority Trial Comparing Vaginal Ultrasound-guided Ethanol Sclerotherapy and Laparoscopic Cystectomy for the Management of Ovarian Endometriomas",
+          "source_path": "protocolSection.identificationModule.officialTitle"
+        },
+        {
+          "fact_id": "f32",
+          "quote": "Endometrioma diagnosed by endovaginal ultrasound or MRI (examinations carried out by a radiologist or gynaecologist) with a typical appearance and whose largest diameter is between 3 and 10 centimetres.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f9",
+          "quote": "To date, there is no comparative trial between sclerotherapy and intraperitoneal cystectomy (reference treatment).",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "Intraperitoneal cystectomy",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
+        },
+        {
+          "fact_id": "f14",
+          "quote": "Sclerotherapy",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "The technique involves locating the endometriosis cyst, echo-guided drainage via the endovaginal route, sclerotherapy (replacement of 60% of the punctured volume with 95% ethanol left in place for 10 minutes) and then reaspiration of the ethanol.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f6",
+          "quote": "The main hypothesis of the study is that sclerotherapy is not inferior to cystectomy in terms of reducing painful symptoms one year after the operation and that it is superior to cystectomy on one or more of the following criteria: preservation of ovarian reserve, operative complications, post-operative pain, patient acceptability/satisfaction.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "Difference in the number of millimetres of VAS for pain between the preoperative consultation and the consultation one year after the operation",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "At 12 months",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "The surgical technique may vary according to the patient and the surgeon's preferences or habits, but must necessarily include a cystectomy (cyst wall sent for anatomopathology).",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+        },
+        {
+          "fact_id": "f5",
+          "quote": "The aim of the study is to conduct a single-centre randomised controlled non-inferiority trial comparing sclerotherapy and intraperitoneal cystectomy for the treatment of endometriomas.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f10",
+          "quote": "RANDOMIZED",
+          "source_path": "protocolSection.designModule.designInfo.allocation"
+        }
+      ]
+    },
+    {
+      "heading": "Pour qui est-ce fait ?",
+      "simple": [
+        {
+          "text": "L'étude concerne les femmes de 18 à 45 ans.",
+          "fact_ids": [
+            "f31",
+            "f34"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude concerne les femmes de 18 à 45 ans.",
+          "original": [
+            {
+              "fact_id": "f31",
+              "quote": "Patients aged between 18 and 45",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "FEMALE",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            }
+          ]
+        },
+        {
+          "text": "Elles ont un endométriome qui cause des douleurs importantes, par exemple pendant les règles.",
+          "fact_ids": [
+            "f32",
+            "f33"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elles ont un endométriome qui cause des douleurs importantes, par exemple pendant les règles.",
+          "original": [
+            {
+              "fact_id": "f32",
+              "quote": "Endometrioma diagnosed by endovaginal ultrasound or MRI (examinations carried out by a radiologist or gynaecologist) with a typical appearance and whose largest diameter is between 3 and 10 centimetres.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f33",
+              "quote": "Pain (dysmenorrhoea or chronic pelvic pain) with a VAS greater than 30 millimetres",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ne peuvent pas participer les femmes enceintes, en train d'accoucher ou qui allaitent.",
+          "fact_ids": [
+            "f42"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ne peuvent pas participer les femmes enceintes, en train d'accoucher ou qui allaitent.",
+          "original": [
+            {
+              "fact_id": "f42",
+              "quote": "Pregnant women, women in labour and nursing mothers",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Sont exclues les femmes allergiques à l'alcool ou qui ne peuvent pas être endormies complètement.",
+          "fact_ids": [
+            "f40",
+            "f41"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sont exclues les femmes allergiques à l'alcool ou qui ne peuvent pas être endormies complètement.",
+          "original": [
+            {
+              "fact_id": "f40",
+              "quote": "Contraindication to sclerotherapy : allergy to ethanol",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f41",
+              "quote": "Contraindications to general anaesthesia",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Une ancienne opération pour enlever un endométriome, ou une grosse opération du ventre, empêche de participer.",
+          "fact_ids": [
+            "f38",
+            "f39"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une ancienne opération pour enlever un endométriome, ou une grosse opération du ventre, empêche de participer.",
+          "original": [
+            {
+              "fact_id": "f38",
+              "quote": "Previous cystectomy",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f39",
+              "quote": "Previous major peritoneal surgery causing adhesions.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Il faut parler français et ne pas avoir plusieurs grands endométriomes.",
+          "fact_ids": [
+            "f35",
+            "f37"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il faut parler français et ne pas avoir plusieurs grands endométriomes.",
+          "original": [
+            {
+              "fact_id": "f35",
+              "quote": "Inability to speak French",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f37",
+              "quote": "Bilateral or multiple endometriomas (two or more endometriomas greater than 3 centimetres in diameter).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "D'autres conditions sont vérifiées par des examens avant l'entrée, par exemple une prise de sang.",
+          "fact_ids": [
+            "f32",
+            "f33",
+            "f36"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres conditions sont vérifiées par des examens avant l'entrée, par exemple une prise de sang.",
+          "original": [
+            {
+              "fact_id": "f32",
+              "quote": "Endometrioma diagnosed by endovaginal ultrasound or MRI (examinations carried out by a radiologist or gynaecologist) with a typical appearance and whose largest diameter is between 3 and 10 centimetres.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f33",
+              "quote": "Pain (dysmenorrhoea or chronic pelvic pain) with a VAS greater than 30 millimetres",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f36",
+              "quote": "Ovarian reserve already low (AMH \\<1,5ng/ml or Antral follicle count \\< 7 on the contralateral ovary",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude s'adresse aux femmes âgées de 18 à 45 ans.",
+          "fact_ids": [
+            "f31",
+            "f34"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude s'adresse aux femmes âgées de 18 à 45 ans.",
+          "original": [
+            {
+              "fact_id": "f31",
+              "quote": "Patients aged between 18 and 45",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "FEMALE",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            }
+          ]
+        },
+        {
+          "text": "Elles doivent avoir un endométriome d'aspect typique, diagnostiqué par échographie endovaginale ou IRM, dont le plus grand diamètre mesure entre 3 et 10 cm.",
+          "fact_ids": [
+            "f32"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elles doivent avoir un endométriome d'aspect typique, diagnostiqué par échographie endovaginale ou IRM, dont le plus grand diamètre mesure entre 3 et 10 cm.",
+          "original": [
+            {
+              "fact_id": "f32",
+              "quote": "Endometrioma diagnosed by endovaginal ultrasound or MRI (examinations carried out by a radiologist or gynaecologist) with a typical appearance and whose largest diameter is between 3 and 10 centimetres.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Elles doivent aussi avoir des douleurs, règles douloureuses (dysménorrhée) ou douleur pelvienne chronique, cotées à plus de 30 mm sur une échelle visuelle analogique (EVA).",
+          "fact_ids": [
+            "f33"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elles doivent aussi avoir des douleurs, règles douloureuses (dysménorrhée) ou douleur pelvienne chronique, cotées à plus de 30 mm sur une échelle visuelle analogique (EVA).",
+          "original": [
+            {
+              "fact_id": "f33",
+              "quote": "Pain (dysmenorrhoea or chronic pelvic pain) with a VAS greater than 30 millimetres",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ne peuvent pas participer les femmes enceintes, en travail ou qui allaitent, ni celles qui ont une allergie à l'éthanol ou une contre-indication à l'anesthésie générale.",
+          "fact_ids": [
+            "f42",
+            "f40",
+            "f41"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ne peuvent pas participer les femmes enceintes, en travail ou qui allaitent, ni celles qui ont une allergie à l'éthanol ou une contre-indication à l'anesthésie générale.",
+          "original": [
+            {
+              "fact_id": "f42",
+              "quote": "Pregnant women, women in labour and nursing mothers",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f40",
+              "quote": "Contraindication to sclerotherapy : allergy to ethanol",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f41",
+              "quote": "Contraindications to general anaesthesia",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Sont également exclues les femmes ayant déjà eu une kystectomie, une chirurgie importante du péritoine ayant causé des adhérences, ou des endométriomes des deux côtés ou multiples (au moins 2 de plus de 3 cm).",
+          "fact_ids": [
+            "f38",
+            "f39",
+            "f37",
+            "f26"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sont également exclues les femmes ayant déjà eu une kystectomie, une chirurgie importante du péritoine ayant causé des adhérences, ou des endométriomes des deux côtés ou multiples (au moins 2 de plus de 3 cm).",
+          "original": [
+            {
+              "fact_id": "f38",
+              "quote": "Previous cystectomy",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f39",
+              "quote": "Previous major peritoneal surgery causing adhesions.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f37",
+              "quote": "Bilateral or multiple endometriomas (two or more endometriomas greater than 3 centimetres in diameter).",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f26",
+              "quote": "Assessment of ovarian reserve at one year (defined by the AMH value one year after the procedure and by the antral follicle count between the 2nd and 5th day of the cycle one year after the procedure).",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].description"
+            }
+          ]
+        },
+        {
+          "text": "Une réserve ovarienne déjà basse (AMH inférieure à 1,5 ng/ml ou compte des follicules antraux inférieur à 7 sur l'autre ovaire) ou l'incapacité à parler français empêchent la participation.",
+          "fact_ids": [
+            "f36",
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une réserve ovarienne déjà basse (AMH inférieure à 1,5 ng/ml ou compte des follicules antraux inférieur à 7 sur l'autre ovaire) ou l'incapacité à parler français empêchent la participation.",
+          "original": [
+            {
+              "fact_id": "f36",
+              "quote": "Ovarian reserve already low (AMH \\<1,5ng/ml or Antral follicle count \\< 7 on the contralateral ovary",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "Inability to speak French",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "D'autres critères existent, le centre les vérifiera.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres critères existent, le centre les vérifiera.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f31",
+          "quote": "Patients aged between 18 and 45",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f34",
+          "quote": "FEMALE",
+          "source_path": "protocolSection.eligibilityModule.sex"
+        },
+        {
+          "fact_id": "f32",
+          "quote": "Endometrioma diagnosed by endovaginal ultrasound or MRI (examinations carried out by a radiologist or gynaecologist) with a typical appearance and whose largest diameter is between 3 and 10 centimetres.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f33",
+          "quote": "Pain (dysmenorrhoea or chronic pelvic pain) with a VAS greater than 30 millimetres",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f42",
+          "quote": "Pregnant women, women in labour and nursing mothers",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f40",
+          "quote": "Contraindication to sclerotherapy : allergy to ethanol",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f41",
+          "quote": "Contraindications to general anaesthesia",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f38",
+          "quote": "Previous cystectomy",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f39",
+          "quote": "Previous major peritoneal surgery causing adhesions.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f35",
+          "quote": "Inability to speak French",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f37",
+          "quote": "Bilateral or multiple endometriomas (two or more endometriomas greater than 3 centimetres in diameter).",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f36",
+          "quote": "Ovarian reserve already low (AMH \\<1,5ng/ml or Antral follicle count \\< 7 on the contralateral ovary",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f26",
+          "quote": "Assessment of ovarian reserve at one year (defined by the AMH value one year after the procedure and by the antral follicle count between the 2nd and 5th day of the cycle one year after the procedure).",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].description"
+        }
+      ]
+    },
+    {
+      "heading": "À quoi ressemblera ma participation ?",
+      "simple": [
+        {
+          "text": "D'abord, un tirage au sort choisira la méthode que vous recevrez.",
+          "fact_ids": [
+            "f10"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'abord, un tirage au sort choisira la méthode que vous recevrez.",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "RANDOMIZED",
+              "source_path": "protocolSection.designModule.designInfo.allocation"
+            }
+          ]
+        },
+        {
+          "text": "Vous et l'équipe saurez quelle méthode vous recevez.",
+          "fact_ids": [
+            "f12"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Vous et l'équipe saurez quelle méthode vous recevez.",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "NONE",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+            }
+          ]
+        },
+        {
+          "text": "Dans un groupe, une aiguille passée par le vagin vide la poche de son liquide.",
+          "fact_ids": [
+            "f14",
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Dans un groupe, une aiguille passée par le vagin vide la poche de son liquide.",
+          "original": [
+            {
+              "fact_id": "f14",
+              "quote": "Sclerotherapy",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "The technique involves locating the endometriosis cyst, echo-guided drainage via the endovaginal route, sclerotherapy (replacement of 60% of the punctured volume with 95% ethanol left in place for 10 minutes) and then reaspiration of the ethanol.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Ensuite, de l'alcool reste 10 minutes dans la poche, puis il est retiré.",
+          "fact_ids": [
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ensuite, de l'alcool reste 10 minutes dans la poche, puis il est retiré.",
+          "original": [
+            {
+              "fact_id": "f15",
+              "quote": "The technique involves locating the endometriosis cyst, echo-guided drainage via the endovaginal route, sclerotherapy (replacement of 60% of the punctured volume with 95% ethanol left in place for 10 minutes) and then reaspiration of the ethanol.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Pour l'autre groupe, une opération enlève la poche par de petites ouvertures dans le ventre.",
+          "fact_ids": [
+            "f16",
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pour l'autre groupe, une opération enlève la poche par de petites ouvertures dans le ventre.",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "Intraperitoneal cystectomy",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "The surgical technique may vary according to the patient and the surgeon's preferences or habits, but must necessarily include a cystectomy (cyst wall sent for anatomopathology).",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Enfin, vous noterez votre douleur avant le traitement, puis après 3 mois et après un an.",
+          "fact_ids": [
+            "f18",
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Enfin, vous noterez votre douleur avant le traitement, puis après 3 mois et après un an.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "Difference in the number of millimetres of VAS for pain between the preoperative consultation and the consultation one year after the operation",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "The evolution of the 3 components of endometriosis-related pain (chronic pelvic pain, dysmenorrhoea and dyspareunia) with a VAS evaluation at 3 months and one year.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Les deux groupes sont suivis en parallèle, et l'étude est ouverte : les patientes et l'équipe savent quel traitement est reçu.",
+          "fact_ids": [
+            "f11",
+            "f12"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les deux groupes sont suivis en parallèle, et l'étude est ouverte : les patientes et l'équipe savent quel traitement est reçu.",
+          "original": [
+            {
+              "fact_id": "f11",
+              "quote": "PARALLEL",
+              "source_path": "protocolSection.designModule.designInfo.interventionModel"
+            },
+            {
+              "fact_id": "f12",
+              "quote": "NONE",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+            }
+          ]
+        },
+        {
+          "text": "Dans le groupe sclérothérapie, le kyste est repéré puis drainé par voie vaginale sous échographie ; 60 % du volume ponctionné est remplacé par de l'éthanol à 95 %, laissé 10 minutes puis réaspiré.",
+          "fact_ids": [
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Dans le groupe sclérothérapie, le kyste est repéré puis drainé par voie vaginale sous échographie ; 60 % du volume ponctionné est remplacé par de l'éthanol à 95 %, laissé 10 minutes puis réaspiré.",
+          "original": [
+            {
+              "fact_id": "f15",
+              "quote": "The technique involves locating the endometriosis cyst, echo-guided drainage via the endovaginal route, sclerotherapy (replacement of 60% of the punctured volume with 95% ethanol left in place for 10 minutes) and then reaspiration of the ethanol.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Dans le groupe kystectomie, l'opération se fait par cœlioscopie conventionnelle, avec une incision de 10 mm au nombril et 2 à 3 incisions de 5 mm.",
+          "fact_ids": [
+            "f17",
+            "f15",
+            "f20",
+            "f26"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Dans le groupe kystectomie, l'opération se fait par cœlioscopie conventionnelle, avec une incision de 10 mm au nombril et 2 à 3 incisions de 5 mm.",
+          "original": [
+            {
+              "fact_id": "f17",
+              "quote": "The surgical technique may vary according to the patient and the surgeon's preferences or habits, but must necessarily include a cystectomy (cyst wall sent for anatomopathology).",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "The technique involves locating the endometriosis cyst, echo-guided drainage via the endovaginal route, sclerotherapy (replacement of 60% of the punctured volume with 95% ethanol left in place for 10 minutes) and then reaspiration of the ethanol.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "The evolution of the 3 components of endometriosis-related pain (chronic pelvic pain, dysmenorrhoea and dyspareunia) with a VAS evaluation at 3 months and one year.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+            },
+            {
+              "fact_id": "f26",
+              "quote": "Assessment of ovarian reserve at one year (defined by the AMH value one year after the procedure and by the antral follicle count between the 2nd and 5th day of the cycle one year after the procedure).",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].description"
+            }
+          ]
+        },
+        {
+          "text": "La technique chirurgicale peut varier selon la patiente et le chirurgien, mais elle comprend toujours une kystectomie avec analyse de la paroi du kyste.",
+          "fact_ids": [
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La technique chirurgicale peut varier selon la patiente et le chirurgien, mais elle comprend toujours une kystectomie avec analyse de la paroi du kyste.",
+          "original": [
+            {
+              "fact_id": "f17",
+              "quote": "The surgical technique may vary according to the patient and the surgeon's preferences or habits, but must necessarily include a cystectomy (cyst wall sent for anatomopathology).",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            }
+          ]
+        },
+        {
+          "text": "La mesure principale est la différence, en millimètres sur l'EVA, entre la douleur à la consultation avant l'opération et celle de la consultation un an après, soit à 12 mois.",
+          "fact_ids": [
+            "f18",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La mesure principale est la différence, en millimètres sur l'EVA, entre la douleur à la consultation avant l'opération et celle de la consultation un an après, soit à 12 mois.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "Difference in the number of millimetres of VAS for pain between the preoperative consultation and the consultation one year after the operation",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "At 12 months",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "À 3 mois et à un an, le suivi évalue les trois composantes de la douleur (douleur pelvienne chronique, dysménorrhée et dyspareunie), l'impression d'amélioration et la qualité de vie, à l'aide de questionnaires.",
+          "fact_ids": [
+            "f20",
+            "f21",
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "À 3 mois et à un an, le suivi évalue les trois composantes de la douleur (douleur pelvienne chronique, dysménorrhée et dyspareunie), l'impression d'amélioration et la qualité de vie, à l'aide de questionnaires.",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "The evolution of the 3 components of endometriosis-related pain (chronic pelvic pain, dysmenorrhoea and dyspareunia) with a VAS evaluation at 3 months and one year.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+            },
+            {
+              "fact_id": "f21",
+              "quote": "Subjective assessment of the evolution of treatment-related symptoms at 3 months and one year (based on self-assessment using the Clinical Global Impression Scale (CGI-S)).",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].description"
+            },
+            {
+              "fact_id": "f27",
+              "quote": "Changes in quality of life at 3 months and one year (based on responses to the SF-36 questionnaire)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].description"
+            }
+          ]
+        },
+        {
+          "text": "D'autres mesures sont prévues : satisfaction à 3 mois, récidive d'un endométriome de plus de 3 cm sur le même ovaire à un an (échographie ou IRM), grossesses dans l'année (hCG plasmatique supérieure à 100 UI/ml), réserve ovarienne à un an (AMH et compte des follicules antraux entre le 2e et le 5e jour du cycle), complications, durée de l'opération et durée d'hospitalisation.",
+          "fact_ids": [
+            "f22",
+            "f23",
+            "f24",
+            "f25",
+            "f26",
+            "f28",
+            "f30"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres mesures sont prévues : satisfaction à 3 mois, récidive d'un endométriome de plus de 3 cm sur le même ovaire à un an (échographie ou IRM), grossesses dans l'année (hCG plasmatique supérieure à 100 UI/ml), réserve ovarienne à un an (AMH et compte des follicules antraux entre le 2e et le 5e jour du cycle), complications, durée de l'opération et durée d'hospitalisation.",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "Patient satisfaction at 3 months (according to the SSQ-8 questionnaire)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].description"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "The rate of recurrence of endometriomas at one year (defined as the visualisation of an endometrioma with a maximum diameter greater than 3 cm on the same ovary on ultrasound or pelvic MRI one year after the operation).",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].description"
+            },
+            {
+              "fact_id": "f24",
+              "quote": "Pregnancy rate at one year for all patients (defined by at least one analysis of the quantitative plasma HCG level greater than 100 IU/ml in the year following the procedure).",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].description"
+            },
+            {
+              "fact_id": "f25",
+              "quote": "Pregnancy rate at one year for patients who have expressed a desire to become pregnant within the year (defined by at least one analysis of the quantitative plasma HCG level greater than 100 IU/ml in the year following the operation).",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].description"
+            },
+            {
+              "fact_id": "f26",
+              "quote": "Assessment of ovarian reserve at one year (defined by the AMH value one year after the procedure and by the antral follicle count between the 2nd and 5th day of the cycle one year after the procedure).",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].description"
+            },
+            {
+              "fact_id": "f28",
+              "quote": "The rate of intra- and post-operative complications.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[7].description"
+            },
+            {
+              "fact_id": "f30",
+              "quote": "Duration of the operation and length of post-operative hospitalisation.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f10",
+          "quote": "RANDOMIZED",
+          "source_path": "protocolSection.designModule.designInfo.allocation"
+        },
+        {
+          "fact_id": "f12",
+          "quote": "NONE",
+          "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+        },
+        {
+          "fact_id": "f14",
+          "quote": "Sclerotherapy",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "The technique involves locating the endometriosis cyst, echo-guided drainage via the endovaginal route, sclerotherapy (replacement of 60% of the punctured volume with 95% ethanol left in place for 10 minutes) and then reaspiration of the ethanol.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "Intraperitoneal cystectomy",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "The surgical technique may vary according to the patient and the surgeon's preferences or habits, but must necessarily include a cystectomy (cyst wall sent for anatomopathology).",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "Difference in the number of millimetres of VAS for pain between the preoperative consultation and the consultation one year after the operation",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "The evolution of the 3 components of endometriosis-related pain (chronic pelvic pain, dysmenorrhoea and dyspareunia) with a VAS evaluation at 3 months and one year.",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f11",
+          "quote": "PARALLEL",
+          "source_path": "protocolSection.designModule.designInfo.interventionModel"
+        },
+        {
+          "fact_id": "f26",
+          "quote": "Assessment of ovarian reserve at one year (defined by the AMH value one year after the procedure and by the antral follicle count between the 2nd and 5th day of the cycle one year after the procedure).",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].description"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "At 12 months",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "Subjective assessment of the evolution of treatment-related symptoms at 3 months and one year (based on self-assessment using the Clinical Global Impression Scale (CGI-S)).",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].description"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "Changes in quality of life at 3 months and one year (based on responses to the SF-36 questionnaire)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].description"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "Patient satisfaction at 3 months (according to the SSQ-8 questionnaire)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].description"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "The rate of recurrence of endometriomas at one year (defined as the visualisation of an endometrioma with a maximum diameter greater than 3 cm on the same ovary on ultrasound or pelvic MRI one year after the operation).",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].description"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "Pregnancy rate at one year for all patients (defined by at least one analysis of the quantitative plasma HCG level greater than 100 IU/ml in the year following the procedure).",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].description"
+        },
+        {
+          "fact_id": "f25",
+          "quote": "Pregnancy rate at one year for patients who have expressed a desire to become pregnant within the year (defined by at least one analysis of the quantitative plasma HCG level greater than 100 IU/ml in the year following the operation).",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].description"
+        },
+        {
+          "fact_id": "f28",
+          "quote": "The rate of intra- and post-operative complications.",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[7].description"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "Duration of the operation and length of post-operative hospitalisation.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        }
+      ]
+    },
+    {
+      "heading": "Pourquoi participer ?",
+      "simple": [
+        {
+          "text": "Aucune étude n'a encore comparé directement ces deux façons de soigner la poche.",
+          "fact_ids": [
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucune étude n'a encore comparé directement ces deux façons de soigner la poche.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "To date, there is no comparative trial between sclerotherapy and intraperitoneal cystectomy (reference treatment).",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Les chercheurs pensent que la méthode avec l'alcool pourrait mieux protéger les ovules, sans preuve pour l'instant.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les chercheurs pensent que la méthode avec l'alcool pourrait mieux protéger les ovules, sans preuve pour l'instant.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "The main hypothesis of the study is that sclerotherapy is not inferior to cystectomy in terms of reducing painful symptoms one year after the operation and that it is superior to cystectomy on one or more of the following criteria: preservation of ovarian reserve, operative complications, post-operative pain, patient acceptability/satisfaction.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "L'équipe suivra les problèmes pendant et après l'opération, les grossesses et la satisfaction des patientes.",
+          "fact_ids": [
+            "f28",
+            "f24",
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'équipe suivra les problèmes pendant et après l'opération, les grossesses et la satisfaction des patientes.",
+          "original": [
+            {
+              "fact_id": "f28",
+              "quote": "The rate of intra- and post-operative complications.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[7].description"
+            },
+            {
+              "fact_id": "f24",
+              "quote": "Pregnancy rate at one year for all patients (defined by at least one analysis of the quantitative plasma HCG level greater than 100 IU/ml in the year following the procedure).",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].description"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "Patient satisfaction at 3 months (according to the SSQ-8 questionnaire)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].description"
+            }
+          ]
+        },
+        {
+          "text": "Dans d'autres études sur l'alcool, 1,8 à 15,3 % des patientes ont eu mal au ventre passagèrement.",
+          "fact_ids": [
+            "f45"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Dans d'autres études sur l'alcool, 1,8 à 15,3 % des patientes ont eu mal au ventre passagèrement.",
+          "original": [
+            {
+              "fact_id": "f45",
+              "quote": "Low complication rate: transient abdominal pain (1.8 - 15.3%), transient alcohol intoxication (3.8%).",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Une ivresse passagère, comme après avoir bu, a touché 3,8 % des patientes de ces études.",
+          "fact_ids": [
+            "f45"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une ivresse passagère, comme après avoir bu, a touché 3,8 % des patientes de ces études.",
+          "original": [
+            {
+              "fact_id": "f45",
+              "quote": "Low complication rate: transient abdominal pain (1.8 - 15.3%), transient alcohol intoxication (3.8%).",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Cette étude cherche à savoir si la sclérothérapie soulage la douleur aussi bien que la kystectomie, considérée comme le traitement de référence.",
+          "fact_ids": [
+            "f6",
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Cette étude cherche à savoir si la sclérothérapie soulage la douleur aussi bien que la kystectomie, considérée comme le traitement de référence.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "The main hypothesis of the study is that sclerotherapy is not inferior to cystectomy in terms of reducing painful symptoms one year after the operation and that it is superior to cystectomy on one or more of the following criteria: preservation of ovarian reserve, operative complications, post-operative pain, patient acceptability/satisfaction.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f9",
+              "quote": "To date, there is no comparative trial between sclerotherapy and intraperitoneal cystectomy (reference treatment).",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Aucun essai n'a encore comparé directement ces deux méthodes ; les données disponibles viennent surtout d'études sans groupe de comparaison.",
+          "fact_ids": [
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun essai n'a encore comparé directement ces deux méthodes ; les données disponibles viennent surtout d'études sans groupe de comparaison.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "To date, there is no comparative trial between sclerotherapy and intraperitoneal cystectomy (reference treatment).",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Selon l'hypothèse des chercheurs, la sclérothérapie pourrait être supérieure sur au moins un point : préservation de la réserve ovarienne, complications opératoires, douleur après l'opération ou satisfaction des patientes, mais cela reste à démontrer.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Selon l'hypothèse des chercheurs, la sclérothérapie pourrait être supérieure sur au moins un point : préservation de la réserve ovarienne, complications opératoires, douleur après l'opération ou satisfaction des patientes, mais cela reste à démontrer.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "The main hypothesis of the study is that sclerotherapy is not inferior to cystectomy in terms of reducing painful symptoms one year after the operation and that it is superior to cystectomy on one or more of the following criteria: preservation of ovarian reserve, operative complications, post-operative pain, patient acceptability/satisfaction.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Dans la littérature médicale, et non dans cet essai, les complications décrites après sclérothérapie étaient une douleur abdominale passagère (1,8 à 15,3 %) et une intoxication alcoolique passagère (3,8 %).",
+          "fact_ids": [
+            "f45"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Dans la littérature médicale, et non dans cet essai, les complications décrites après sclérothérapie étaient une douleur abdominale passagère (1,8 à 15,3 %) et une intoxication alcoolique passagère (3,8 %).",
+          "original": [
+            {
+              "fact_id": "f45",
+              "quote": "Low complication rate: transient abdominal pain (1.8 - 15.3%), transient alcohol intoxication (3.8%).",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f9",
+          "quote": "To date, there is no comparative trial between sclerotherapy and intraperitoneal cystectomy (reference treatment).",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f6",
+          "quote": "The main hypothesis of the study is that sclerotherapy is not inferior to cystectomy in terms of reducing painful symptoms one year after the operation and that it is superior to cystectomy on one or more of the following criteria: preservation of ovarian reserve, operative complications, post-operative pain, patient acceptability/satisfaction.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f28",
+          "quote": "The rate of intra- and post-operative complications.",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[7].description"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "Pregnancy rate at one year for all patients (defined by at least one analysis of the quantitative plasma HCG level greater than 100 IU/ml in the year following the procedure).",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].description"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "Patient satisfaction at 3 months (according to the SSQ-8 questionnaire)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].description"
+        },
+        {
+          "fact_id": "f45",
+          "quote": "Low complication rate: transient abdominal pain (1.8 - 15.3%), transient alcohol intoxication (3.8%).",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        }
+      ]
+    },
+    {
+      "heading": "Que demander à votre médecin ?",
+      "simple": [
+        {
+          "text": "Comment se passe le geste avec l'aiguille passée par le vagin ?",
+          "fact_ids": [
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment se passe le geste avec l'aiguille passée par le vagin ?",
+          "original": [
+            {
+              "fact_id": "f15",
+              "quote": "The technique involves locating the endometriosis cyst, echo-guided drainage via the endovaginal route, sclerotherapy (replacement of 60% of the punctured volume with 95% ethanol left in place for 10 minutes) and then reaspiration of the ethanol.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Que se passe-t-il si je veux tomber enceinte pendant l'année de suivi ?",
+          "fact_ids": [
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Que se passe-t-il si je veux tomber enceinte pendant l'année de suivi ?",
+          "original": [
+            {
+              "fact_id": "f25",
+              "quote": "Pregnancy rate at one year for patients who have expressed a desire to become pregnant within the year (defined by at least one analysis of the quantitative plasma HCG level greater than 100 IU/ml in the year following the operation).",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].description"
+            }
+          ]
+        },
+        {
+          "text": "Combien de rendez-vous sont prévus à 3 mois et à un an ?",
+          "fact_ids": [
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Combien de rendez-vous sont prévus à 3 mois et à un an ?",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "The evolution of the 3 components of endometriosis-related pain (chronic pelvic pain, dysmenorrhoea and dyspareunia) with a VAS evaluation at 3 months and one year.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        },
+        {
+          "text": "Comment organiser les déplacements et les rendez-vous ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "La taille de mon endométriome et l'intensité de mes douleurs correspondent-elles aux critères de l'étude ?",
+          "fact_ids": [
+            "f32",
+            "f33"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La taille de mon endométriome et l'intensité de mes douleurs correspondent-elles aux critères de l'étude ?",
+          "original": [
+            {
+              "fact_id": "f32",
+              "quote": "Endometrioma diagnosed by endovaginal ultrasound or MRI (examinations carried out by a radiologist or gynaecologist) with a typical appearance and whose largest diameter is between 3 and 10 centimetres.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f33",
+              "quote": "Pain (dysmenorrhoea or chronic pelvic pain) with a VAS greater than 30 millimetres",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Quelles sont les différences pratiques entre la sclérothérapie et la kystectomie, et laquelle nécessite une anesthésie générale ?",
+          "fact_ids": [
+            "f15",
+            "f17",
+            "f41"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quelles sont les différences pratiques entre la sclérothérapie et la kystectomie, et laquelle nécessite une anesthésie générale ?",
+          "original": [
+            {
+              "fact_id": "f15",
+              "quote": "The technique involves locating the endometriosis cyst, echo-guided drainage via the endovaginal route, sclerotherapy (replacement of 60% of the punctured volume with 95% ethanol left in place for 10 minutes) and then reaspiration of the ethanol.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "The surgical technique may vary according to the patient and the surgeon's preferences or habits, but must necessarily include a cystectomy (cyst wall sent for anatomopathology).",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            },
+            {
+              "fact_id": "f41",
+              "quote": "Contraindications to general anaesthesia",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Si je souhaite une grossesse dans l'année, comment est-ce pris en compte dans le suivi ?",
+          "fact_ids": [
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Si je souhaite une grossesse dans l'année, comment est-ce pris en compte dans le suivi ?",
+          "original": [
+            {
+              "fact_id": "f25",
+              "quote": "Pregnancy rate at one year for patients who have expressed a desire to become pregnant within the year (defined by at least one analysis of the quantitative plasma HCG level greater than 100 IU/ml in the year following the operation).",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].description"
+            }
+          ]
+        },
+        {
+          "text": "Quelles consultations et quels questionnaires sont prévus à 3 mois et à un an ?",
+          "fact_ids": [
+            "f20",
+            "f22",
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quelles consultations et quels questionnaires sont prévus à 3 mois et à un an ?",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "The evolution of the 3 components of endometriosis-related pain (chronic pelvic pain, dysmenorrhoea and dyspareunia) with a VAS evaluation at 3 months and one year.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "Patient satisfaction at 3 months (according to the SSQ-8 questionnaire)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].description"
+            },
+            {
+              "fact_id": "f27",
+              "quote": "Changes in quality of life at 3 months and one year (based on responses to the SF-36 questionnaire)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].description"
+            }
+          ]
+        },
+        {
+          "text": "Combien de temps dure l'hospitalisation après chacune des deux méthodes ?",
+          "fact_ids": [
+            "f30"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Combien de temps dure l'hospitalisation après chacune des deux méthodes ?",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "Duration of the operation and length of post-operative hospitalisation.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        },
+        {
+          "text": "Qui contacter en cas de problème pendant l'étude ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Qui contacter en cas de problème pendant l'étude ?",
+          "original": []
+        },
+        {
+          "text": "Discutez de toute décision avec votre médecin.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Discutez de toute décision avec votre médecin.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f15",
+          "quote": "The technique involves locating the endometriosis cyst, echo-guided drainage via the endovaginal route, sclerotherapy (replacement of 60% of the punctured volume with 95% ethanol left in place for 10 minutes) and then reaspiration of the ethanol.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f25",
+          "quote": "Pregnancy rate at one year for patients who have expressed a desire to become pregnant within the year (defined by at least one analysis of the quantitative plasma HCG level greater than 100 IU/ml in the year following the operation).",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].description"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "The evolution of the 3 components of endometriosis-related pain (chronic pelvic pain, dysmenorrhoea and dyspareunia) with a VAS evaluation at 3 months and one year.",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f32",
+          "quote": "Endometrioma diagnosed by endovaginal ultrasound or MRI (examinations carried out by a radiologist or gynaecologist) with a typical appearance and whose largest diameter is between 3 and 10 centimetres.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f33",
+          "quote": "Pain (dysmenorrhoea or chronic pelvic pain) with a VAS greater than 30 millimetres",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "The surgical technique may vary according to the patient and the surgeon's preferences or habits, but must necessarily include a cystectomy (cyst wall sent for anatomopathology).",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+        },
+        {
+          "fact_id": "f41",
+          "quote": "Contraindications to general anaesthesia",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "Patient satisfaction at 3 months (according to the SSQ-8 questionnaire)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].description"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "Changes in quality of life at 3 months and one year (based on responses to the SF-36 questionnaire)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].description"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "Duration of the operation and length of post-operative hospitalisation.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        }
+      ]
+    },
+    {
+      "heading": "Où ?",
+      "simple": [
+        {
+          "text": "L'étude a lieu dans un seul centre, à Marseille.",
+          "fact_ids": [
+            "f5",
+            "f44"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude a lieu dans un seul centre, à Marseille.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "The aim of the study is to conduct a single-centre randomised controlled non-inferiority trial comparing sclerotherapy and intraperitoneal cystectomy for the treatment of endometriomas.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f44",
+              "quote": "Marseille",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+            }
+          ]
+        },
+        {
+          "text": "Elle a commencé en novembre 2024 et recrute en ce moment.",
+          "fact_ids": [
+            "f3",
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle a commencé en novembre 2024 et recrute en ce moment.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "2024-11-19",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            },
+            {
+              "fact_id": "f2",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            }
+          ]
+        },
+        {
+          "text": "La fin de l'étude principale est prévue vers mars 2028.",
+          "fact_ids": [
+            "f4"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La fin de l'étude principale est prévue vers mars 2028.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "2028-03-19",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude est menée dans un seul centre : le service de gynécologie de l'APHM, à Marseille.",
+          "fact_ids": [
+            "f5",
+            "f43",
+            "f44"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude est menée dans un seul centre : le service de gynécologie de l'APHM, à Marseille.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "The aim of the study is to conduct a single-centre randomised controlled non-inferiority trial comparing sclerotherapy and intraperitoneal cystectomy for the treatment of endometriomas.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f43",
+              "quote": "gynecology department APHM",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            },
+            {
+              "fact_id": "f44",
+              "quote": "Marseille",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+            }
+          ]
+        },
+        {
+          "text": "Elle recrute actuellement des participantes.",
+          "fact_ids": [
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle recrute actuellement des participantes.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            }
+          ]
+        },
+        {
+          "text": "Elle a commencé le 19 novembre 2024, et la fin de l'étude principale est estimée au 19 mars 2028.",
+          "fact_ids": [
+            "f3",
+            "f4"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle a commencé le 19 novembre 2024, et la fin de l'étude principale est estimée au 19 mars 2028.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "2024-11-19",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            },
+            {
+              "fact_id": "f4",
+              "quote": "2028-03-19",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "Il est prévu d'inclure 64 patientes, un nombre estimé et calculé pour pouvoir montrer la non-infériorité de la sclérothérapie sur la mesure principale.",
+          "fact_ids": [
+            "f7",
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il est prévu d'inclure 64 patientes, un nombre estimé et calculé pour pouvoir montrer la non-infériorité de la sclérothérapie sur la mesure principale.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "The number of patients to be included will be 64, calculated to demonstrate non-inferiority between sclerotherapy and cystectomy for the primary endpoint.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f8",
+              "quote": "ESTIMATED",
+              "source_path": "protocolSection.designModule.enrollmentInfo.type"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f5",
+          "quote": "The aim of the study is to conduct a single-centre randomised controlled non-inferiority trial comparing sclerotherapy and intraperitoneal cystectomy for the treatment of endometriomas.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f44",
+          "quote": "Marseille",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+        },
+        {
+          "fact_id": "f3",
+          "quote": "2024-11-19",
+          "source_path": "protocolSection.statusModule.startDateStruct.date"
+        },
+        {
+          "fact_id": "f2",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.statusModule.overallStatus"
+        },
+        {
+          "fact_id": "f4",
+          "quote": "2028-03-19",
+          "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+        },
+        {
+          "fact_id": "f43",
+          "quote": "gynecology department APHM",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+        },
+        {
+          "fact_id": "f7",
+          "quote": "The number of patients to be included will be 64, calculated to demonstrate non-inferiority between sclerotherapy and cystectomy for the primary endpoint.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f8",
+          "quote": "ESTIMATED",
+          "source_path": "protocolSection.designModule.enrollmentInfo.type"
+        }
+      ]
+    }
+  ],
+  "flagged_sentences": 0,
+  "scope": "Contrôle automatique des citations, références, nombres et conseils génériques. Il ne prouve pas l'exactitude du sens médical ni l'exhaustivité du résumé.",
+  "registry_id": "NCT07004959",
+  "registry_url": "https://clinicaltrials.gov/study/NCT07004959",
+  "official_title": "Non-inferiority Trial Comparing Vaginal Ultrasound-guided Ethanol Sclerotherapy and Laparoscopic Cystectomy for the Management of Ovarian Endometriomas (E-STEP)",
+  "content_hash": "sha256:da22abf1ff596ee7a54fdde7f5b1be118d6f852fa328c87f8aa6dbb3f3978d92",
+  "version": "explanation-v4",
+  "label": "Résumé généré par IA — voir l'original",
+  "safety_notice": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude. Discutez de toute décision avec votre médecin.",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "purpose",
+      "statement": "Essai de non-infériorité comparant la sclérothérapie à l'éthanol échoguidée par voie vaginale et la kystectomie laparoscopique pour les endométriomes ovariens.",
+      "value": null,
+      "quote": "Randomised Controlled Non-inferiority Trial Comparing Vaginal Ultrasound-guided Ethanol Sclerotherapy and Laparoscopic Cystectomy for the Management of Ovarian Endometriomas",
+      "source_path": "protocolSection.identificationModule.officialTitle"
+    },
+    {
+      "id": "f2",
+      "category": "recruitment_status",
+      "statement": "Statut global : en recrutement.",
+      "value": "RECRUITING",
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.statusModule.overallStatus"
+    },
+    {
+      "id": "f3",
+      "category": "dates",
+      "statement": "Date de début réelle : 2024-11-19.",
+      "value": "2024-11-19",
+      "quote": "2024-11-19",
+      "source_path": "protocolSection.statusModule.startDateStruct.date"
+    },
+    {
+      "id": "f4",
+      "category": "dates",
+      "statement": "Date estimée de fin de l'étude principale : 2028-03-19.",
+      "value": "2028-03-19",
+      "quote": "2028-03-19",
+      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+    },
+    {
+      "id": "f5",
+      "category": "design",
+      "statement": "Essai monocentrique randomisé contrôlé de non-infériorité.",
+      "value": null,
+      "quote": "The aim of the study is to conduct a single-centre randomised controlled non-inferiority trial comparing sclerotherapy and intraperitoneal cystectomy for the treatment of endometriomas.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f6",
+      "category": "purpose",
+      "statement": "Hypothèse : sclérothérapie non inférieure pour la réduction de la douleur à un an et supérieure sur au moins un critère secondaire.",
+      "value": null,
+      "quote": "The main hypothesis of the study is that sclerotherapy is not inferior to cystectomy in terms of reducing painful symptoms one year after the operation and that it is superior to cystectomy on one or more of the following criteria: preservation of ovarian reserve, operative complications, post-operative pain, patient acceptability/satisfaction.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f7",
+      "category": "enrollment",
+      "statement": "64 patientes prévues pour démontrer la non-infériorité.",
+      "value": 64,
+      "quote": "The number of patients to be included will be 64, calculated to demonstrate non-inferiority between sclerotherapy and cystectomy for the primary endpoint.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f8",
+      "category": "enrollment",
+      "statement": "Effectif estimé.",
+      "value": null,
+      "quote": "ESTIMATED",
+      "source_path": "protocolSection.designModule.enrollmentInfo.type"
+    },
+    {
+      "id": "f9",
+      "category": "limitations",
+      "statement": "Aucun essai comparatif antérieur entre sclérothérapie et kystectomie ; données surtout issues d'études non comparatives.",
+      "value": null,
+      "quote": "To date, there is no comparative trial between sclerotherapy and intraperitoneal cystectomy (reference treatment).",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f10",
+      "category": "design",
+      "statement": "Allocation randomisée.",
+      "value": null,
+      "quote": "RANDOMIZED",
+      "source_path": "protocolSection.designModule.designInfo.allocation"
+    },
+    {
+      "id": "f11",
+      "category": "design",
+      "statement": "Modèle en groupes parallèles.",
+      "value": null,
+      "quote": "PARALLEL",
+      "source_path": "protocolSection.designModule.designInfo.interventionModel"
+    },
+    {
+      "id": "f12",
+      "category": "design",
+      "statement": "Aucun masquage (ouvert).",
+      "value": null,
+      "quote": "NONE",
+      "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+    },
+    {
+      "id": "f13",
+      "category": "design",
+      "statement": "Objectif principal : traitement.",
+      "value": null,
+      "quote": "TREATMENT",
+      "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+    },
+    {
+      "id": "f14",
+      "category": "intervention",
+      "statement": "Bras expérimental : sclérothérapie.",
+      "value": null,
+      "quote": "Sclerotherapy",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+    },
+    {
+      "id": "f15",
+      "category": "intervention",
+      "statement": "Sclérothérapie : drainage échoguidé endovaginal, remplacement de 60 % du volume ponctionné par éthanol 95 % laissé 10 minutes, puis réaspiration.",
+      "value": null,
+      "quote": "The technique involves locating the endometriosis cyst, echo-guided drainage via the endovaginal route, sclerotherapy (replacement of 60% of the punctured volume with 95% ethanol left in place for 10 minutes) and then reaspiration of the ethanol.",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+    },
+    {
+      "id": "f16",
+      "category": "comparator",
+      "statement": "Bras comparateur actif : kystectomie intrapéritonéale.",
+      "value": null,
+      "quote": "Intraperitoneal cystectomy",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
+    },
+    {
+      "id": "f17",
+      "category": "comparator",
+      "statement": "Kystectomie par cœlioscopie conventionnelle (incision ombilicale 10 mm, 2-3 incisions 5 mm), technique variable mais incluant obligatoirement une kystectomie avec examen anatomopathologique.",
+      "value": null,
+      "quote": "The surgical technique may vary according to the patient and the surgeon's preferences or habits, but must necessarily include a cystectomy (cyst wall sent for anatomopathology).",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+    },
+    {
+      "id": "f18",
+      "category": "outcome_primary",
+      "statement": "Critère principal : différence en mm de l'EVA douleur entre la consultation préopératoire et un an après l'opération.",
+      "value": null,
+      "quote": "Difference in the number of millimetres of VAS for pain between the preoperative consultation and the consultation one year after the operation",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+    },
+    {
+      "id": "f19",
+      "category": "outcome_primary",
+      "statement": "Critère principal évalué à 12 mois.",
+      "value": "12 months",
+      "quote": "At 12 months",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+    },
+    {
+      "id": "f20",
+      "category": "outcome_secondary",
+      "statement": "Évolution des 3 composantes de la douleur (douleur pelvienne chronique, dysménorrhée, dyspareunie) par EVA à 3 mois et un an.",
+      "value": null,
+      "quote": "The evolution of the 3 components of endometriosis-related pain (chronic pelvic pain, dysmenorrhoea and dyspareunia) with a VAS evaluation at 3 months and one year.",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+    },
+    {
+      "id": "f21",
+      "category": "outcome_secondary",
+      "statement": "Amélioration subjective par CGI-S à 3 mois et un an.",
+      "value": null,
+      "quote": "Subjective assessment of the evolution of treatment-related symptoms at 3 months and one year (based on self-assessment using the Clinical Global Impression Scale (CGI-S)).",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].description"
+    },
+    {
+      "id": "f22",
+      "category": "outcome_secondary",
+      "statement": "Satisfaction des patientes à 3 mois (SSQ-8).",
+      "value": null,
+      "quote": "Patient satisfaction at 3 months (according to the SSQ-8 questionnaire)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].description"
+    },
+    {
+      "id": "f23",
+      "category": "outcome_secondary",
+      "statement": "Taux de récidive à un an : endométriome > 3 cm sur le même ovaire à l'échographie ou IRM.",
+      "value": null,
+      "quote": "The rate of recurrence of endometriomas at one year (defined as the visualisation of an endometrioma with a maximum diameter greater than 3 cm on the same ovary on ultrasound or pelvic MRI one year after the operation).",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].description"
+    },
+    {
+      "id": "f24",
+      "category": "outcome_secondary",
+      "statement": "Taux de grossesse à un an chez toutes les patientes (hCG plasmatique > 100 UI/ml).",
+      "value": null,
+      "quote": "Pregnancy rate at one year for all patients (defined by at least one analysis of the quantitative plasma HCG level greater than 100 IU/ml in the year following the procedure).",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].description"
+    },
+    {
+      "id": "f25",
+      "category": "outcome_secondary",
+      "statement": "Taux de grossesse à un an chez les patientes désirant une grossesse.",
+      "value": null,
+      "quote": "Pregnancy rate at one year for patients who have expressed a desire to become pregnant within the year (defined by at least one analysis of the quantitative plasma HCG level greater than 100 IU/ml in the year following the operation).",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].description"
+    },
+    {
+      "id": "f26",
+      "category": "outcome_secondary",
+      "statement": "Réserve ovarienne à un an : AMH et compte des follicules antraux (J2-J5).",
+      "value": null,
+      "quote": "Assessment of ovarian reserve at one year (defined by the AMH value one year after the procedure and by the antral follicle count between the 2nd and 5th day of the cycle one year after the procedure).",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].description"
+    },
+    {
+      "id": "f27",
+      "category": "outcome_secondary",
+      "statement": "Qualité de vie à 3 mois et un an (SF-36).",
+      "value": null,
+      "quote": "Changes in quality of life at 3 months and one year (based on responses to the SF-36 questionnaire)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].description"
+    },
+    {
+      "id": "f28",
+      "category": "outcome_secondary",
+      "statement": "Taux de complications per- et postopératoires.",
+      "value": null,
+      "quote": "The rate of intra- and post-operative complications.",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[7].description"
+    },
+    {
+      "id": "f30",
+      "category": "outcome_secondary",
+      "statement": "Durée de l'opération et durée d'hospitalisation postopératoire (objectif secondaire décrit).",
+      "value": null,
+      "quote": "Duration of the operation and length of post-operative hospitalisation.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f31",
+      "category": "population",
+      "statement": "Inclusion : patientes âgées de 18 à 45 ans.",
+      "value": null,
+      "quote": "Patients aged between 18 and 45",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f32",
+      "category": "population",
+      "statement": "Inclusion : endométriome typique diagnostiqué par échographie endovaginale ou IRM, plus grand diamètre 3 à 10 cm.",
+      "value": null,
+      "quote": "Endometrioma diagnosed by endovaginal ultrasound or MRI (examinations carried out by a radiologist or gynaecologist) with a typical appearance and whose largest diameter is between 3 and 10 centimetres.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f33",
+      "category": "population",
+      "statement": "Inclusion : douleur (dysménorrhée ou douleur pelvienne chronique) avec EVA > 30 mm.",
+      "value": "30 mm",
+      "quote": "Pain (dysmenorrhoea or chronic pelvic pain) with a VAS greater than 30 millimetres",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f34",
+      "category": "population",
+      "statement": "Population féminine uniquement.",
+      "value": null,
+      "quote": "FEMALE",
+      "source_path": "protocolSection.eligibilityModule.sex"
+    },
+    {
+      "id": "f35",
+      "category": "exclusion",
+      "statement": "Exclusion : incapacité à parler français ; refus de participer.",
+      "value": null,
+      "quote": "Inability to speak French",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f36",
+      "category": "exclusion",
+      "statement": "Exclusion : réserve ovarienne déjà basse (AMH < 1,5 ng/ml ou CFA < 7 sur l'ovaire controlatéral).",
+      "value": null,
+      "quote": "Ovarian reserve already low (AMH \\<1,5ng/ml or Antral follicle count \\< 7 on the contralateral ovary",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f37",
+      "category": "exclusion",
+      "statement": "Exclusion : endométriomes bilatéraux ou multiples (≥2 de plus de 3 cm).",
+      "value": null,
+      "quote": "Bilateral or multiple endometriomas (two or more endometriomas greater than 3 centimetres in diameter).",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f38",
+      "category": "exclusion",
+      "statement": "Exclusion : kystectomie antérieure.",
+      "value": null,
+      "quote": "Previous cystectomy",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f39",
+      "category": "exclusion",
+      "statement": "Exclusion : chirurgie péritonéale majeure antérieure source d'adhérences.",
+      "value": null,
+      "quote": "Previous major peritoneal surgery causing adhesions.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f40",
+      "category": "exclusion",
+      "statement": "Exclusion : allergie à l'éthanol (contre-indication à la sclérothérapie).",
+      "value": null,
+      "quote": "Contraindication to sclerotherapy : allergy to ethanol",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f41",
+      "category": "exclusion",
+      "statement": "Exclusion : contre-indications à l'anesthésie générale.",
+      "value": null,
+      "quote": "Contraindications to general anaesthesia",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f42",
+      "category": "exclusion",
+      "statement": "Exclusion : femmes enceintes, en travail ou allaitantes.",
+      "value": null,
+      "quote": "Pregnant women, women in labour and nursing mothers",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f43",
+      "category": "location",
+      "statement": "Site : service de gynécologie APHM, Marseille.",
+      "value": null,
+      "quote": "gynecology department APHM",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+    },
+    {
+      "id": "f44",
+      "category": "location",
+      "statement": "Ville du site : Marseille.",
+      "value": null,
+      "quote": "Marseille",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+    },
+    {
+      "id": "f45",
+      "category": "adverse_effects",
+      "statement": "Complications rapportées dans la littérature pour la sclérothérapie (contexte, non résultats de l'essai) : douleur abdominale transitoire 1,8-15,3 %, intoxication alcoolique transitoire 3,8 %.",
+      "value": null,
+      "quote": "Low complication rate: transient abdominal pain (1.8 - 15.3%), transient alcohol intoxication (3.8%).",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    }
+  ],
+  "rejected_facts": [
+    {
+      "fact": {
+        "id": "f29",
+        "category": "outcome_secondary",
+        "statement": "Complications évaluées à un mois.",
+        "value": "1 month",
+        "quote": "At one month",
+        "source_path": "protocolSection.outcomesModule.secondaryOutcomes[7].timeFrame"
+      },
+      "reasons": [
+        "normalized_value_not_in_quote"
+      ]
+    }
+  ],
+  "readability": {
+    "original": {
+      "lang": "en",
+      "score": 13.7,
+      "raw_score": 13.7,
+      "level": "university_graduate",
+      "method": "flesch_reading_ease",
+      "approximate": true,
+      "words": 276
+    },
+    "simple": {
+      "lang": "fr",
+      "score": 56.61,
+      "raw_score": 56.61,
+      "level": "grade_10_12",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 405
+    },
+    "detailed": {
+      "lang": "fr",
+      "score": 37.49,
+      "raw_score": 37.49,
+      "level": "university",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 751
+    }
+  },
+  "verification": {
+    "simple": {
+      "fact_sentences_checked": 30,
+      "fact_sentences_validated": 30,
+      "fact_sentences_flagged": 0
+    },
+    "detailed": {
+      "fact_sentences_checked": 33,
+      "fact_sentences_validated": 33,
+      "fact_sentences_flagged": 0
+    },
+    "facts_extracted": 45,
+    "quotes_found_in_registry": 45
+  },
+  "hidden_simple_sentences": 0,
+  "simple_text_issues": [],
+  "sentence_lengths": {
+    "simple": {
+      "sentence_count": 33,
+      "mean_sentence_words": 12.27,
+      "max_sentence_words": 17,
+      "sentences_over_15_words": 3
+    },
+    "detailed": {
+      "sentence_count": 38,
+      "mean_sentence_words": 19.76,
+      "max_sentence_words": 60,
+      "sentences_over_15_words": 24
+    }
+  }
+}

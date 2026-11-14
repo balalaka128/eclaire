@@ -1,0 +1,593 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06356831",
+      "orgStudyIdInfo": {
+        "id": "Endomecryo"
+      },
+      "organization": {
+        "fullName": "Centre Hospitalier Intercommunal Creteil",
+        "class": "OTHER"
+      },
+      "briefTitle": "National Registry of Surgical Treatment and Percutaneous Cryoablation of Parietal Endometriosis",
+      "officialTitle": "National Registry of Surgical Treatment and Percutaneous Cryoablation of Parietal Endometriosis",
+      "acronym": "Endomercyo"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2024-06-15",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-07-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-01-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2024-03-19",
+      "studyFirstSubmitQcDate": "2024-04-04",
+      "studyFirstPostDateStruct": {
+        "date": "2024-04-10",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-11-26",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-11-28",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Centre Hospitalier Intercommunal Creteil",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "National multicentric registry of a cohort of patient with suffering parietal endometriosis, carried out by a multidisciplinary radiosurgery team",
+      "detailedDescription": "Patient who suffering of parietal endometriosis treat by cryoablation or chirurgical will be recorded in national registry. the patient will be follow during 3 years after treatement."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Endometriosis",
+        "Cryotherapy Effect",
+        "Surgical",
+        "Radiology"
+      ],
+      "keywords": [
+        "endometriosis",
+        "Cryo ablation",
+        "Surgical operation",
+        "radiology"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": true,
+      "targetDuration": "3 Years",
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 300,
+        "type": "ESTIMATED"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "creation of a national registry for the removal of nodules by cryoablation or surgery for parietal endometriosis",
+          "description": "number of Endometriosis 's patient treat by cryoablation or surgical",
+          "timeFrame": "at inclusion"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Characterize the epidemiology of parietal endometriosis nodules",
+          "description": "average of parietal endometriosis nodules",
+          "timeFrame": "at 1 month, 6month 1year 2 years and 3 years after treatmeant"
+        },
+        {
+          "measure": "Characterize the epidemiology of parietal endometriosis nodules",
+          "description": "average of parietal endometriosis nodules",
+          "timeFrame": "at inclusion"
+        },
+        {
+          "measure": "To assess the impact of hormone treatment on parietal endometriosis",
+          "description": "number of hormone treatment on parietal endometriosis",
+          "timeFrame": "at 1 month, 6month 1year 2 years and 3 years after treatmeant"
+        },
+        {
+          "measure": "Assess the demographic distribution of parietal endometriosis",
+          "description": "compare the size of of endometriosis nodules pre- and post-treatment",
+          "timeFrame": "At inclusion"
+        },
+        {
+          "measure": "Evaluate pre- and post-treatment imaging characteristics of parietal endometriosis",
+          "description": "compare the size of of endometriosis nodules pre- and post-treatment",
+          "timeFrame": "through study completion average 3 years"
+        },
+        {
+          "measure": "Evaluate the aesthetic impact of the treatments",
+          "description": "number of complication",
+          "timeFrame": "at 1 month after treatmeant"
+        },
+        {
+          "measure": "Assess the complication rate between the two groups",
+          "description": "number of complication between the two groups",
+          "timeFrame": "at 1 month, 6month 1year 2 years and 3 years after treatmeant"
+        },
+        {
+          "measure": "Assess the Severity of Complications according to Society (SIR) of Interventional Radiology or Cardiovascular and Interventional Radiological Society of Europe ( CIRSE) for Radiologists",
+          "description": "average of Complications according to SIR or CIRSE for Radiologists",
+          "timeFrame": "at inclusion"
+        },
+        {
+          "measure": "Assess the Severity of Complications according to Clavien Dindo for the surgeon",
+          "description": "average of Complications according to Clavien Dindo for the surgeon",
+          "timeFrame": "at inclusion"
+        },
+        {
+          "measure": "Assess the recidivism rate at 3 years",
+          "description": "number of recidivism at 3 years",
+          "timeFrame": "at 3 years"
+        },
+        {
+          "measure": "Assess the quality of life between the two groups with PGIC-7 questionnaire",
+          "description": "average Patient Global Impression of Change PGIC-7 score : PGIC is a 7 point scale depicting a patient's rating of overall improvement. Patients rate their change as \"very much improved,\" \"much improved,\" \"minimally improved,\" \"no change,\" \"minimally worse,\" \"much worse,\" or \"very much worse.\"",
+          "timeFrame": "at inclusion,1 month, 6 months 1year 2 years and 3 years after treatmeant"
+        },
+        {
+          "measure": "Assess the quality of life between the two groups with asses EHP-5 questionnaire",
+          "description": "average EHP-5 score ( Endometriosis Health Profil -5). Each item is rated on a four-point scale (never = 0, rarely = 1, sometimes = 2, often = 3, always = 4 and not relevant if not applicable). Scores on the EHP-5 core and modular questionnaire then are transformed on a scale of 0 (indicating best possible health status) to 100 (indicating worst possible health status)",
+          "timeFrame": "at inclusion,1 month, 6 months 1year 2 years and 3 years after treatmeant"
+        },
+        {
+          "measure": "Assess the quality of life between the two groups with asses VAS questionnaire",
+          "description": "average VAS score ( Analog Visual Scale) : VAS measures pain intensity on a scale from 0 to 10 (or sometimes from 0 to 100)",
+          "timeFrame": "at inclusion,1 month, 6 months 1year 2 years and 3 years after treatmeant"
+        },
+        {
+          "measure": "Evaluate signal and morphology changes on imaging MRI of parietal endometriosis nodules after cryoablation treatment",
+          "description": "average of size of endometriosis nodules after cryoablation treatment",
+          "timeFrame": "at inclusion,1 month, 6 months 1year 2 years and 3 years after treatmeant"
+        },
+        {
+          "measure": "Evaluate signal and morphology changes on ultrasound imaging of parietal endometriosis nodules after cryoablation treatment",
+          "description": "average of size endometriosis nodules after cryoablation treatment",
+          "timeFrame": "at inclusion,1 month, 6 months 1year 2 years and 3 years after treatmeant"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Presence of parietal endometriosis: with suggestive clinical and imaging criteria (MRI and ultrasound)\n* Symptomatic parietal endometriosis (VAS \\> 3 OR bothersome bleeding OR reported impact on quality of life)\n\nExclusion Criteria:\n\n* Endometriosis not affecting the anterior wall of the abdomen (as deep pelvic muscle: ilio-psoas, obturators, perineal, ischio-anal fossa)\n* Minor patient (\\< 18 years)\n* Pregnant patient at any trimester\n* Patient with hemostasis disorders (constitutional or acquired)\n* Patient with systemic infection or localized scar infection upon inclusion.\n* Patient with contraindications to MRI\n* Female patient with a planned medical or surgical procedure for the duration of the study that may interfere with the proper conduct of the study.\n* Patient unable to understand the information provided\n* Patient who is not affiliated to the social security system\n* Patient under curatorship or tutorship\n* Patient with a nodule of primary or secondary malignant tumor origin",
+      "healthyVolunteers": false,
+      "sex": "FEMALE",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "patient with endomecriosis at least 18 years of age who will be oer are treate by cryo ablation or surgical treatement",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "centralContacts": [
+        {
+          "name": "Léo Razakamanantsoa, Dr",
+          "role": "CONTACT",
+          "phone": "0157023567",
+          "email": "Leo.Razakamanantsoa@chicreteil.fr"
+        }
+      ],
+      "overallOfficials": [
+        {
+          "name": "Léo RAZAKAMAMANTSOA",
+          "affiliation": "CHIC",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "CHU bordeaux",
+          "status": "RECRUITING",
+          "city": "Bordeau",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Clément MARCELIN, Dr",
+              "role": "CONTACT",
+              "phone": "05 56 79 56 79",
+              "email": "Clement.marcelin@chu-bordeaux.fr"
+            },
+            {
+              "name": "Jean-Luc BRUN, Dr",
+              "role": "CONTACT",
+              "phone": "05 56 79 59 85",
+              "email": "Jean-luc.brun@chu-bordeaux.fr"
+            }
+          ],
+          "geoPoint": {
+            "lat": 48.32158,
+            "lon": 3.20107
+          }
+        },
+        {
+          "facility": "Clinique Tivoli",
+          "status": "RECRUITING",
+          "city": "Bordeaux",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Horace ROMAN, Pr",
+              "role": "CONTACT",
+              "phone": "05 56 52 52 53",
+              "email": "Horace.roman@gmail.com"
+            }
+          ],
+          "geoPoint": {
+            "lat": 44.84124,
+            "lon": -0.58046
+          }
+        },
+        {
+          "facility": "CHU Clermont Ferrand",
+          "status": "RECRUITING",
+          "city": "Clermont-Ferrand",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Benoit Chauveau, Dr",
+              "role": "CONTACT",
+              "phone": "04 73 75 07 50",
+              "email": "b_chauveau@chu-clermontferrand.fr"
+            },
+            {
+              "name": "Michel CANIS, Dr",
+              "role": "CONTACT",
+              "phone": "04 73 31 60 53.",
+              "email": "mcanis@chu-clermontferrand.fr"
+            }
+          ],
+          "geoPoint": {
+            "lat": 45.77969,
+            "lon": 3.08682
+          }
+        },
+        {
+          "facility": "CHI Creteil",
+          "status": "RECRUITING",
+          "city": "Créteil",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Leo RAZAKAMANANTSOA, Dr",
+              "role": "CONTACT",
+              "phone": "0157023567",
+              "email": "leo.razakamanantsoa@chicreteil.fr"
+            },
+            {
+              "name": "Yann SALHI, Dr",
+              "role": "CONTACT",
+              "email": "yann.salhi@chicreteil.fr"
+            }
+          ],
+          "geoPoint": {
+            "lat": 48.79266,
+            "lon": 2.46569
+          }
+        },
+        {
+          "facility": "Lyon Hôpital La Croix Rousse",
+          "status": "RECRUITING",
+          "city": "Lyon",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Audrey HAQUIN, Dr",
+              "role": "CONTACT",
+              "phone": "04 72 07 15 07",
+              "email": "audrey.haquin@chu-lyon.fr"
+            },
+            {
+              "name": "Gil DUBERNARD",
+              "role": "CONTACT",
+              "email": "gil.dubernard@chu-lyon.fr"
+            }
+          ],
+          "geoPoint": {
+            "lat": 45.74906,
+            "lon": 4.84789
+          }
+        },
+        {
+          "facility": "Lyon Hôpital Sud",
+          "status": "RECRUITING",
+          "city": "Lyon",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Alexandre GALAN, Dr",
+              "role": "CONTACT",
+              "phone": "04 78 86 51 15",
+              "email": "alexandre.galant@chu-lyon.fr"
+            },
+            {
+              "name": "Pierre A BOLZE",
+              "role": "CONTACT",
+              "email": "pierre-adrien.bolze@chu-lyon.fr"
+            }
+          ],
+          "geoPoint": {
+            "lat": 45.74906,
+            "lon": 4.84789
+          }
+        },
+        {
+          "facility": "Lyon Louis Pradel",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Lyon",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.74906,
+            "lon": 4.84789
+          }
+        },
+        {
+          "facility": "APHM-Hôpital Nord",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Marseille",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.29695,
+            "lon": 5.38107
+          }
+        },
+        {
+          "facility": "APHP-Hôpital la Conception La Timone",
+          "status": "RECRUITING",
+          "city": "Marseille",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Lisa CALDERON",
+              "role": "CONTACT",
+              "email": "lisa.calderon@ap-hm.fr"
+            },
+            {
+              "name": "Aubert AGOSTINI, Pr",
+              "role": "CONTACT",
+              "phone": "0491383702",
+              "email": "aubert.agostini@ap-hm.fr"
+            }
+          ],
+          "geoPoint": {
+            "lat": 43.29695,
+            "lon": 5.38107
+          }
+        },
+        {
+          "facility": "CHU Montpellier",
+          "status": "RECRUITING",
+          "city": "Montpellier",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Cécile VERHEYDEN, Dr",
+              "role": "CONTACT",
+              "phone": "0467336733",
+              "email": "c-verheyden@chu-montpellier.fr"
+            },
+            {
+              "name": "Claire VINCENS, Dr",
+              "role": "CONTACT",
+              "email": "c-vincens@chu-montpellier.fr"
+            }
+          ],
+          "geoPoint": {
+            "lat": 43.61093,
+            "lon": 3.87635
+          }
+        },
+        {
+          "facility": "CHU Nime",
+          "status": "RECRUITING",
+          "city": "Nîmes",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Julien FRANDON, Dr",
+              "role": "CONTACT",
+              "phone": "04 66 76 60 63",
+              "email": "JULIEN.FRANDON@chu-nimes.fr"
+            }
+          ],
+          "geoPoint": {
+            "lat": 43.83665,
+            "lon": 4.35788
+          }
+        },
+        {
+          "facility": "AP-HP - Tenon",
+          "status": "RECRUITING",
+          "city": "Paris",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Alexis Nobileau, Dr",
+              "role": "CONTACT",
+              "phone": "01 56 01 70 88",
+              "email": "alexis.nobileau@aphp.fr"
+            },
+            {
+              "name": "Yohann DABI",
+              "role": "CONTACT",
+              "email": "Yohann.dabi@aphp.fr"
+            }
+          ],
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          }
+        },
+        {
+          "facility": "AP-HP Hôpital Européen Georges Pompidou",
+          "status": "RECRUITING",
+          "city": "Paris",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Tom BOEKEN, Dr",
+              "role": "CONTACT",
+              "phone": "01 56 09 23 20",
+              "email": "tom.boeken@aphp.fr"
+            },
+            {
+              "name": "Henri AZAIS, Dr",
+              "role": "CONTACT",
+              "email": "henri.azais@aphp.fr"
+            }
+          ],
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          }
+        },
+        {
+          "facility": "APHP Cochin-Port Royal",
+          "status": "RECRUITING",
+          "city": "Paris",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Maxime BARAT, Dr",
+              "role": "CONTACT",
+              "phone": "01 58 41 41 41",
+              "email": "maxime.barat@aphp.fr"
+            },
+            {
+              "name": "Anthony DOHAN, Pr",
+              "role": "CONTACT"
+            }
+          ],
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          }
+        },
+        {
+          "facility": "APHP-La Pitié",
+          "status": "RECRUITING",
+          "city": "Paris",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Charles Roux, Dr",
+              "role": "CONTACT",
+              "phone": "0142165530",
+              "email": "charles.roux@aphp.fr"
+            },
+            {
+              "name": "Geoffroy Canlorbe",
+              "role": "CONTACT",
+              "email": "geoffroy.canlorbe@aphp.fr"
+            }
+          ],
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          }
+        },
+        {
+          "facility": "CHU Strasbourg",
+          "status": "ENROLLING_BY_INVITATION",
+          "city": "Strasbourg",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.58392,
+            "lon": 7.74553
+          }
+        },
+        {
+          "facility": "CHU Toulouse",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "city": "Toulouse",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.60426,
+            "lon": 1.44367
+          }
+        },
+        {
+          "facility": "CH Valencienne",
+          "status": "RECRUITING",
+          "city": "Valenciennes",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Thibault POCLET, Dr",
+              "role": "CONTACT",
+              "phone": "0327143333",
+              "email": "Poclet-t@ch-valenciennes.fr"
+            }
+          ],
+          "geoPoint": {
+            "lat": 50.35909,
+            "lon": 3.52506
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-11-13"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D004715",
+          "term": "Endometriosis"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

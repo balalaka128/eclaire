@@ -1,0 +1,2181 @@
+{
+  "title": {
+    "text": "Observer comment bougent les organes du bas du ventre",
+    "fact_ids": [
+      "f1",
+      "f13"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Observer comment bougent les organes du bas du ventre",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "Study of Pelvic Organ Mobility by Dynamic MRI in Pelvic Endometriosis",
+        "source_path": "protocolSection.identificationModule.officialTitle"
+      },
+      {
+        "fact_id": "f13",
+        "quote": "Addition of a Dynamic MRI Sequence during the MRI examination performed in routine care",
+        "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Cette étude observe comment bougent les organes du bas du ventre chez certaines femmes.",
+    "fact_ids": [
+      "f1",
+      "f13"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Cette étude observe comment bougent les organes du bas du ventre chez certaines femmes.",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "Study of Pelvic Organ Mobility by Dynamic MRI in Pelvic Endometriosis",
+        "source_path": "protocolSection.identificationModule.officialTitle"
+      },
+      {
+        "fact_id": "f13",
+        "quote": "Addition of a Dynamic MRI Sequence during the MRI examination performed in routine care",
+        "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+      }
+    ]
+  },
+  "simple_title": {
+    "text": "Observer comment bougent les organes du bas du ventre",
+    "fact_ids": [
+      "f1",
+      "f13"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Observer comment bougent les organes du bas du ventre",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "Study of Pelvic Organ Mobility by Dynamic MRI in Pelvic Endometriosis",
+        "source_path": "protocolSection.identificationModule.officialTitle"
+      },
+      {
+        "fact_id": "f13",
+        "quote": "Addition of a Dynamic MRI Sequence during the MRI examination performed in routine care",
+        "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+      }
+    ]
+  },
+  "simple_summary": {
+    "text": "Cette étude observe comment bougent les organes du bas du ventre chez certaines femmes.",
+    "fact_ids": [
+      "f1",
+      "f13"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Cette étude observe comment bougent les organes du bas du ventre chez certaines femmes.",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "Study of Pelvic Organ Mobility by Dynamic MRI in Pelvic Endometriosis",
+        "source_path": "protocolSection.identificationModule.officialTitle"
+      },
+      {
+        "fact_id": "f13",
+        "quote": "Addition of a Dynamic MRI Sequence during the MRI examination performed in routine care",
+        "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+      }
+    ]
+  },
+  "auto_reference_repairs": 0,
+  "simple_recovery_attempted": false,
+  "simple_recovery_corrected_sentences": 0,
+  "simple_recovery_error": null,
+  "correction_attempted": false,
+  "corrected_sentences": 0,
+  "initially_flagged_sentences": 0,
+  "correction_error": null,
+  "status": "validated",
+  "sections": [
+    {
+      "heading": "Explique-moi ce projet",
+      "simple": [
+        {
+          "text": "Un tissu semblable à l'intérieur de l'utérus pousse parfois ailleurs dans le ventre : c'est l'endométriose.",
+          "fact_ids": [
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un tissu semblable à l'intérieur de l'utérus pousse parfois ailleurs dans le ventre : c'est l'endométriose.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "Endometriosis is a frequent pathology with an estimated prevalence of 10% of women of childbearing age.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Cette maladie touche souvent les femmes en âge d'avoir des enfants.",
+          "fact_ids": [
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Cette maladie touche souvent les femmes en âge d'avoir des enfants.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "Endometriosis is a frequent pathology with an estimated prevalence of 10% of women of childbearing age.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Peu de recherches ont étudié comment bougent les organes du bas du ventre.",
+          "fact_ids": [
+            "f3"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Peu de recherches ont étudié comment bougent les organes du bas du ventre.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "few studies have looked at this mobility, which could however have an implication in explaining the pathophysiology of the disease and the symptomatology of the patients, as well as in the detection of lesions preoperatively",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "L'équipe regarde ces mouvements avec une IRM, un examen qui photographie l'intérieur du corps.",
+          "fact_ids": [
+            "f1",
+            "f13"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'équipe regarde ces mouvements avec une IRM, un examen qui photographie l'intérieur du corps.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Study of Pelvic Organ Mobility by Dynamic MRI in Pelvic Endometriosis",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "Addition of a Dynamic MRI Sequence during the MRI examination performed in routine care",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Elle compare les femmes chez qui l'IRM montre une endométriose et celles sans endométriose.",
+          "fact_ids": [
+            "f11",
+            "f12"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle compare les femmes chez qui l'IRM montre une endométriose et celles sans endométriose.",
+          "original": [
+            {
+              "fact_id": "f11",
+              "quote": "Patients referred for suspected pelvic endometriosis, with pelvic endometriosis on initial MRI",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            },
+            {
+              "fact_id": "f12",
+              "quote": "Patients referred for suspected pelvic endometriosis but without endometriosis found on diagnostic MRI.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Le but est de voir si ces mouvements aident à comprendre la maladie et ses douleurs.",
+          "fact_ids": [
+            "f3",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le but est de voir si ces mouvements aident à comprendre la maladie et ses douleurs.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "few studies have looked at this mobility, which could however have an implication in explaining the pathophysiology of the disease and the symptomatology of the patients, as well as in the detection of lesions preoperatively",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "the statistical association between the symptoms of patients with endometriosis and the mean vertical displacement (in millimetres) on the wall of each pelvic organ at the push effort during dynamic MRI.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].measure"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'endométriose est une maladie fréquente : on estime qu'elle touche 10% des femmes en âge d'avoir des enfants.",
+          "fact_ids": [
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'endométriose est une maladie fréquente : on estime qu'elle touche 10% des femmes en âge d'avoir des enfants.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "Endometriosis is a frequent pathology with an estimated prevalence of 10% of women of childbearing age.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Peu d'études se sont intéressées à la mobilité des organes du pelvis, c'est-à-dire du bas du ventre.",
+          "fact_ids": [
+            "f3"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Peu d'études se sont intéressées à la mobilité des organes du pelvis, c'est-à-dire du bas du ventre.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "few studies have looked at this mobility, which could however have an implication in explaining the pathophysiology of the disease and the symptomatology of the patients, as well as in the detection of lesions preoperatively",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Cette mobilité pourrait pourtant aider à expliquer les mécanismes de la maladie, les symptômes des patientes et la détection des lésions avant une opération.",
+          "fact_ids": [
+            "f3"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Cette mobilité pourrait pourtant aider à expliquer les mécanismes de la maladie, les symptômes des patientes et la détection des lésions avant une opération.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "few studies have looked at this mobility, which could however have an implication in explaining the pathophysiology of the disease and the symptomatology of the patients, as well as in the detection of lesions preoperatively",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Il s'agit d'une étude observationnelle et prospective : elle ne teste pas de médicament et suit des patientes au fil de leurs soins.",
+          "fact_ids": [
+            "f8",
+            "f10"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il s'agit d'une étude observationnelle et prospective : elle ne teste pas de médicament et suit des patientes au fil de leurs soins.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "OBSERVATIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            },
+            {
+              "fact_id": "f10",
+              "quote": "PROSPECTIVE",
+              "source_path": "protocolSection.designModule.designInfo.timePerspective"
+            }
+          ]
+        },
+        {
+          "text": "Elle étudie la mobilité des organes pelviens grâce à une IRM dynamique, c'est-à-dire une série d'images en mouvement ajoutée à l'IRM réalisée dans le cadre des soins habituels.",
+          "fact_ids": [
+            "f1",
+            "f13"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle étudie la mobilité des organes pelviens grâce à une IRM dynamique, c'est-à-dire une série d'images en mouvement ajoutée à l'IRM réalisée dans le cadre des soins habituels.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Study of Pelvic Organ Mobility by Dynamic MRI in Pelvic Endometriosis",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "Addition of a Dynamic MRI Sequence during the MRI examination performed in routine care",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Elle compare deux groupes : des patientes chez qui l'IRM initiale montre une endométriose pelvienne, et des patientes adressées pour une suspicion d'endométriose mais chez qui l'IRM diagnostique n'en trouve pas.",
+          "fact_ids": [
+            "f11",
+            "f12"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle compare deux groupes : des patientes chez qui l'IRM initiale montre une endométriose pelvienne, et des patientes adressées pour une suspicion d'endométriose mais chez qui l'IRM diagnostique n'en trouve pas.",
+          "original": [
+            {
+              "fact_id": "f11",
+              "quote": "Patients referred for suspected pelvic endometriosis, with pelvic endometriosis on initial MRI",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            },
+            {
+              "fact_id": "f12",
+              "quote": "Patients referred for suspected pelvic endometriosis but without endometriosis found on diagnostic MRI.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f2",
+          "quote": "Endometriosis is a frequent pathology with an estimated prevalence of 10% of women of childbearing age.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f3",
+          "quote": "few studies have looked at this mobility, which could however have an implication in explaining the pathophysiology of the disease and the symptomatology of the patients, as well as in the detection of lesions preoperatively",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f1",
+          "quote": "Study of Pelvic Organ Mobility by Dynamic MRI in Pelvic Endometriosis",
+          "source_path": "protocolSection.identificationModule.officialTitle"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "Addition of a Dynamic MRI Sequence during the MRI examination performed in routine care",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f11",
+          "quote": "Patients referred for suspected pelvic endometriosis, with pelvic endometriosis on initial MRI",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+        },
+        {
+          "fact_id": "f12",
+          "quote": "Patients referred for suspected pelvic endometriosis but without endometriosis found on diagnostic MRI.",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "the statistical association between the symptoms of patients with endometriosis and the mean vertical displacement (in millimetres) on the wall of each pelvic organ at the push effort during dynamic MRI.",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].measure"
+        },
+        {
+          "fact_id": "f8",
+          "quote": "OBSERVATIONAL",
+          "source_path": "protocolSection.designModule.studyType"
+        },
+        {
+          "fact_id": "f10",
+          "quote": "PROSPECTIVE",
+          "source_path": "protocolSection.designModule.designInfo.timePerspective"
+        }
+      ]
+    },
+    {
+      "heading": "Pour qui est-ce fait ?",
+      "simple": [
+        {
+          "text": "L'étude concerne des femmes de 18 à 50 ans envoyées à l'hôpital pour une possible endométriose.",
+          "fact_ids": [
+            "f22",
+            "f23",
+            "f30",
+            "f31",
+            "f32"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude concerne des femmes de 18 à 50 ans envoyées à l'hôpital pour une possible endométriose.",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "Patient referred for suspected pelvic endometriosis requiring pelvic MRI",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "Female, nulliparous,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f30",
+              "quote": "18 Years",
+              "source_path": "protocolSection.eligibilityModule.minimumAge"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "50 Years",
+              "source_path": "protocolSection.eligibilityModule.maximumAge"
+            },
+            {
+              "fact_id": "f32",
+              "quote": "The population concerns patients referred to the Lille University Hospital for suspected pelvic endometriosis",
+              "source_path": "protocolSection.eligibilityModule.studyPopulation"
+            }
+          ]
+        },
+        {
+          "text": "Il faut avoir besoin d'une IRM du bas du ventre et n'avoir jamais accouché.",
+          "fact_ids": [
+            "f22",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il faut avoir besoin d'une IRM du bas du ventre et n'avoir jamais accouché.",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "Patient referred for suspected pelvic endometriosis requiring pelvic MRI",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "Female, nulliparous,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Certaines situations empêchent de participer, par exemple un poids très élevé pour la taille.",
+          "fact_ids": [
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Certaines situations empêchent de participer, par exemple un poids très élevé pour la taille.",
+          "original": [
+            {
+              "fact_id": "f25",
+              "quote": "BMI \\> 35,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Une maladie héréditaire qui fragilise les tissus de soutien du corps compte parmi ces situations.",
+          "fact_ids": [
+            "f26"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une maladie héréditaire qui fragilise les tissus de soutien du corps compte parmi ces situations.",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "history of hereditary collagen and elastic tissue disease,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Une ancienne infection grave du bas du ventre ou une grosse opération à cet endroit en font partie.",
+          "fact_ids": [
+            "f27",
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une ancienne infection grave du bas du ventre ou une grosse opération à cet endroit en font partie.",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "history of pelviperitonitis,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f28",
+              "quote": "history of major pelvic surgery,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Chaque participante doit avoir une assurance maladie et signer un accord écrit.",
+          "fact_ids": [
+            "f24",
+            "f29"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Chaque participante doit avoir une assurance maladie et signer un accord écrit.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "patient with signed written consent, patient with health insurance,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f29",
+              "quote": "inability to receive informed information,\n* inability to participate in the entire study,\n* lack of social security coverage,\n* refusal to sign consent",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude concerne des patientes adressées au CHU de Lille pour une suspicion d'endométriose pelvienne nécessitant une IRM du pelvis.",
+          "fact_ids": [
+            "f22",
+            "f32"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude concerne des patientes adressées au CHU de Lille pour une suspicion d'endométriose pelvienne nécessitant une IRM du pelvis.",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "Patient referred for suspected pelvic endometriosis requiring pelvic MRI",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f32",
+              "quote": "The population concerns patients referred to the Lille University Hospital for suspected pelvic endometriosis",
+              "source_path": "protocolSection.eligibilityModule.studyPopulation"
+            }
+          ]
+        },
+        {
+          "text": "Il doit s'agir de femmes âgées de 18 à 50 ans, nullipares, c'est-à-dire n'ayant jamais accouché.",
+          "fact_ids": [
+            "f23",
+            "f30",
+            "f31"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il doit s'agir de femmes âgées de 18 à 50 ans, nullipares, c'est-à-dire n'ayant jamais accouché.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "Female, nulliparous,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f30",
+              "quote": "18 Years",
+              "source_path": "protocolSection.eligibilityModule.minimumAge"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "50 Years",
+              "source_path": "protocolSection.eligibilityModule.maximumAge"
+            }
+          ]
+        },
+        {
+          "text": "Elles doivent avoir signé un consentement écrit et disposer d'une assurance maladie.",
+          "fact_ids": [
+            "f24"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elles doivent avoir signé un consentement écrit et disposer d'une assurance maladie.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "patient with signed written consent, patient with health insurance,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ne peuvent pas participer les personnes ayant un indice de masse corporelle (IMC) supérieur à 35, ou des antécédents de maladie héréditaire du collagène et du tissu élastique.",
+          "fact_ids": [
+            "f25",
+            "f26"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ne peuvent pas participer les personnes ayant un indice de masse corporelle (IMC) supérieur à 35, ou des antécédents de maladie héréditaire du collagène et du tissu élastique.",
+          "original": [
+            {
+              "fact_id": "f25",
+              "quote": "BMI \\> 35,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f26",
+              "quote": "history of hereditary collagen and elastic tissue disease,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Des antécédents de pelvipéritonite ou de chirurgie pelvienne majeure empêchent également de participer.",
+          "fact_ids": [
+            "f27",
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Des antécédents de pelvipéritonite ou de chirurgie pelvienne majeure empêchent également de participer.",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "history of pelviperitonitis,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f28",
+              "quote": "history of major pelvic surgery,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Sont enfin exclues les personnes qui ne peuvent pas recevoir une information éclairée ou participer à toute l'étude, qui n'ont pas de couverture sociale ou qui refusent de signer le consentement.",
+          "fact_ids": [
+            "f29"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sont enfin exclues les personnes qui ne peuvent pas recevoir une information éclairée ou participer à toute l'étude, qui n'ont pas de couverture sociale ou qui refusent de signer le consentement.",
+          "original": [
+            {
+              "fact_id": "f29",
+              "quote": "inability to receive informed information,\n* inability to participate in the entire study,\n* lack of social security coverage,\n* refusal to sign consent",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les participantes ne sont pas choisies au hasard : elles sont recrutées parmi les patientes adressées à l'hôpital.",
+          "fact_ids": [
+            "f32",
+            "f33"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participantes ne sont pas choisies au hasard : elles sont recrutées parmi les patientes adressées à l'hôpital.",
+          "original": [
+            {
+              "fact_id": "f32",
+              "quote": "The population concerns patients referred to the Lille University Hospital for suspected pelvic endometriosis",
+              "source_path": "protocolSection.eligibilityModule.studyPopulation"
+            },
+            {
+              "fact_id": "f33",
+              "quote": "NON_PROBABILITY_SAMPLE",
+              "source_path": "protocolSection.eligibilityModule.samplingMethod"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f22",
+          "quote": "Patient referred for suspected pelvic endometriosis requiring pelvic MRI",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "Female, nulliparous,",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "18 Years",
+          "source_path": "protocolSection.eligibilityModule.minimumAge"
+        },
+        {
+          "fact_id": "f31",
+          "quote": "50 Years",
+          "source_path": "protocolSection.eligibilityModule.maximumAge"
+        },
+        {
+          "fact_id": "f32",
+          "quote": "The population concerns patients referred to the Lille University Hospital for suspected pelvic endometriosis",
+          "source_path": "protocolSection.eligibilityModule.studyPopulation"
+        },
+        {
+          "fact_id": "f25",
+          "quote": "BMI \\> 35,",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f26",
+          "quote": "history of hereditary collagen and elastic tissue disease,",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "history of pelviperitonitis,",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f28",
+          "quote": "history of major pelvic surgery,",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "patient with signed written consent, patient with health insurance,",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f29",
+          "quote": "inability to receive informed information,\n* inability to participate in the entire study,\n* lack of social security coverage,\n* refusal to sign consent",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f33",
+          "quote": "NON_PROBABILITY_SAMPLE",
+          "source_path": "protocolSection.eligibilityModule.samplingMethod"
+        }
+      ]
+    },
+    {
+      "heading": "À quoi ressemblera ma participation ?",
+      "simple": [
+        {
+          "text": "D'abord, une IRM du bas du ventre est faite dans le cadre des soins habituels.",
+          "fact_ids": [
+            "f13",
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'abord, une IRM du bas du ventre est faite dans le cadre des soins habituels.",
+          "original": [
+            {
+              "fact_id": "f13",
+              "quote": "Addition of a Dynamic MRI Sequence during the MRI examination performed in routine care",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "Patient referred for suspected pelvic endometriosis requiring pelvic MRI",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ensuite, l'équipe ajoute à cet examen des images qui filment les organes en mouvement.",
+          "fact_ids": [
+            "f13"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ensuite, l'équipe ajoute à cet examen des images qui filment les organes en mouvement.",
+          "original": [
+            {
+              "fact_id": "f13",
+              "quote": "Addition of a Dynamic MRI Sequence during the MRI examination performed in routine care",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Pendant ces images, vous restez au repos, puis vous poussez le plus fort possible.",
+          "fact_ids": [
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pendant ces images, vous restez au repos, puis vous poussez le plus fort possible.",
+          "original": [
+            {
+              "fact_id": "f14",
+              "quote": "the mean vertical displacement (in millimeters) measured on the anterior wall of the vagina between rest and maximum pushing force during dynamic MRI",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            }
+          ]
+        },
+        {
+          "text": "Les médecins mesurent alors de combien de millimètres le vagin et l'entrée de l'utérus descendent.",
+          "fact_ids": [
+            "f14",
+            "f16",
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les médecins mesurent alors de combien de millimètres le vagin et l'entrée de l'utérus descendent.",
+          "original": [
+            {
+              "fact_id": "f14",
+              "quote": "the mean vertical displacement (in millimeters) measured on the anterior wall of the vagina between rest and maximum pushing force during dynamic MRI",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f16",
+              "quote": "the mean vertical displacement (in millimetres) measured on the cervix between rest and maximum thrust effort during dynamic MRI.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "the mean vertical displacement (in millimetres) measured on the posterior wall of the vagina between rest and maximum pushing force during dynamic MRI.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+            }
+          ]
+        },
+        {
+          "text": "Puis, une nouvelle IRM avec images en mouvement peut avoir lieu après le traitement.",
+          "fact_ids": [
+            "f18",
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Puis, une nouvelle IRM avec images en mouvement peut avoir lieu après le traitement.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "the measurement of variation in mean vertical displacement (in millimetres) on the wall of each pelvic organ at the push effort between the initial dynamic MRI of patients with",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+            },
+            {
+              "fact_id": "f21",
+              "quote": "Initial symptoms are associated with initial dynamic MRI data and post therapeutic symptoms are associated with post-therapeutic dynamic MRI data.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].description"
+            }
+          ]
+        },
+        {
+          "text": "Enfin, vos symptômes sont notés à chaque IRM, comme les règles douloureuses.",
+          "fact_ids": [
+            "f20",
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Enfin, vos symptômes sont notés à chaque IRM, comme les règles douloureuses.",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "The symptoms of interest are dysmenorrhea, non-cyclic pelvic pain, dysuria, dychesia, transit disorders (diarrhea/constipation), and dyspareunia.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].description"
+            },
+            {
+              "fact_id": "f21",
+              "quote": "Initial symptoms are associated with initial dynamic MRI data and post therapeutic symptoms are associated with post-therapeutic dynamic MRI data.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].description"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "La participation repose sur l'IRM du pelvis déjà prévue dans le cadre des soins habituels.",
+          "fact_ids": [
+            "f13",
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La participation repose sur l'IRM du pelvis déjà prévue dans le cadre des soins habituels.",
+          "original": [
+            {
+              "fact_id": "f13",
+              "quote": "Addition of a Dynamic MRI Sequence during the MRI examination performed in routine care",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "Patient referred for suspected pelvic endometriosis requiring pelvic MRI",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Pendant cet examen, une séquence d'IRM dynamique est ajoutée pour observer les organes en mouvement.",
+          "fact_ids": [
+            "f13"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pendant cet examen, une séquence d'IRM dynamique est ajoutée pour observer les organes en mouvement.",
+          "original": [
+            {
+              "fact_id": "f13",
+              "quote": "Addition of a Dynamic MRI Sequence during the MRI examination performed in routine care",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "La mesure principale prévue est le déplacement vertical moyen, en millimètres, de la paroi antérieure du vagin entre le repos et la poussée maximale, mesuré au début de l'étude.",
+          "fact_ids": [
+            "f14",
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La mesure principale prévue est le déplacement vertical moyen, en millimètres, de la paroi antérieure du vagin entre le repos et la poussée maximale, mesuré au début de l'étude.",
+          "original": [
+            {
+              "fact_id": "f14",
+              "quote": "the mean vertical displacement (in millimeters) measured on the anterior wall of the vagina between rest and maximum pushing force during dynamic MRI",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "Baseline",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Les chercheurs prévoient de mesurer également le déplacement vertical moyen, en millimètres, du col de l'utérus et de la paroi postérieure du vagin entre le repos et l'effort de poussée maximal.",
+          "fact_ids": [
+            "f16",
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les chercheurs prévoient de mesurer également le déplacement vertical moyen, en millimètres, du col de l'utérus et de la paroi postérieure du vagin entre le repos et l'effort de poussée maximal.",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "the mean vertical displacement (in millimetres) measured on the cervix between rest and maximum thrust effort during dynamic MRI.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "the mean vertical displacement (in millimetres) measured on the posterior wall of the vagina between rest and maximum pushing force during dynamic MRI.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+            }
+          ]
+        },
+        {
+          "text": "Ils prévoient aussi de mesurer la variation de ce déplacement sur la paroi de chaque organe pelvien par rapport à l'IRM dynamique initiale.",
+          "fact_ids": [
+            "f18"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ils prévoient aussi de mesurer la variation de ce déplacement sur la paroi de chaque organe pelvien par rapport à l'IRM dynamique initiale.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "the measurement of variation in mean vertical displacement (in millimetres) on the wall of each pelvic organ at the push effort between the initial dynamic MRI of patients with",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+            }
+          ]
+        },
+        {
+          "text": "Les symptômes initiaux sont mis en relation avec les données de l'IRM dynamique initiale, et les symptômes après traitement avec celles de l'IRM dynamique après traitement.",
+          "fact_ids": [
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les symptômes initiaux sont mis en relation avec les données de l'IRM dynamique initiale, et les symptômes après traitement avec celles de l'IRM dynamique après traitement.",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "Initial symptoms are associated with initial dynamic MRI data and post therapeutic symptoms are associated with post-therapeutic dynamic MRI data.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].description"
+            }
+          ]
+        },
+        {
+          "text": "Les symptômes étudiés sont les règles douloureuses, les douleurs pelviennes non liées au cycle, les douleurs en urinant, les douleurs à la défécation, les troubles du transit (diarrhée ou constipation) et les douleurs pendant les rapports sexuels.",
+          "fact_ids": [
+            "f19",
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les symptômes étudiés sont les règles douloureuses, les douleurs pelviennes non liées au cycle, les douleurs en urinant, les douleurs à la défécation, les troubles du transit (diarrhée ou constipation) et les douleurs pendant les rapports sexuels.",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "the statistical association between the symptoms of patients with endometriosis and the mean vertical displacement (in millimetres) on the wall of each pelvic organ at the push effort during dynamic MRI.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].measure"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "The symptoms of interest are dysmenorrhea, non-cyclic pelvic pain, dysuria, dychesia, transit disorders (diarrhea/constipation), and dyspareunia.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].description"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f13",
+          "quote": "Addition of a Dynamic MRI Sequence during the MRI examination performed in routine care",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "Patient referred for suspected pelvic endometriosis requiring pelvic MRI",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f14",
+          "quote": "the mean vertical displacement (in millimeters) measured on the anterior wall of the vagina between rest and maximum pushing force during dynamic MRI",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "the mean vertical displacement (in millimetres) measured on the cervix between rest and maximum thrust effort during dynamic MRI.",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "the mean vertical displacement (in millimetres) measured on the posterior wall of the vagina between rest and maximum pushing force during dynamic MRI.",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "the measurement of variation in mean vertical displacement (in millimetres) on the wall of each pelvic organ at the push effort between the initial dynamic MRI of patients with",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "Initial symptoms are associated with initial dynamic MRI data and post therapeutic symptoms are associated with post-therapeutic dynamic MRI data.",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].description"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "The symptoms of interest are dysmenorrhea, non-cyclic pelvic pain, dysuria, dychesia, transit disorders (diarrhea/constipation), and dyspareunia.",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].description"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "Baseline",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "the statistical association between the symptoms of patients with endometriosis and the mean vertical displacement (in millimetres) on the wall of each pelvic organ at the push effort during dynamic MRI.",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].measure"
+        }
+      ]
+    },
+    {
+      "heading": "Pourquoi participer ?",
+      "simple": [
+        {
+          "text": "L'étude ne teste pas de médicament, elle observe seulement des femmes pendant leurs soins.",
+          "fact_ids": [
+            "f8",
+            "f13"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude ne teste pas de médicament, elle observe seulement des femmes pendant leurs soins.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "OBSERVATIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "Addition of a Dynamic MRI Sequence during the MRI examination performed in routine care",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Elle peut aider les chercheurs à mieux comprendre l'endométriose et ses douleurs.",
+          "fact_ids": [
+            "f3"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle peut aider les chercheurs à mieux comprendre l'endométriose et ses douleurs.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "few studies have looked at this mobility, which could however have an implication in explaining the pathophysiology of the disease and the symptomatology of the patients, as well as in the detection of lesions preoperatively",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Les mesures pourraient un jour aider à repérer la maladie avant une opération.",
+          "fact_ids": [
+            "f3"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les mesures pourraient un jour aider à repérer la maladie avant une opération.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "few studies have looked at this mobility, which could however have an implication in explaining the pathophysiology of the disease and the symptomatology of the patients, as well as in the detection of lesions preoperatively",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Cette étude ne teste pas de nouveau traitement : elle observe la mobilité des organes pelviens chez des patientes adressées pour une suspicion d'endométriose.",
+          "fact_ids": [
+            "f1",
+            "f8",
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Cette étude ne teste pas de nouveau traitement : elle observe la mobilité des organes pelviens chez des patientes adressées pour une suspicion d'endométriose.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Study of Pelvic Organ Mobility by Dynamic MRI in Pelvic Endometriosis",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            },
+            {
+              "fact_id": "f8",
+              "quote": "OBSERVATIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "Patient referred for suspected pelvic endometriosis requiring pelvic MRI",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Elle compare cette mobilité entre les patientes avec et sans endométriose à l'IRM.",
+          "fact_ids": [
+            "f11",
+            "f12",
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle compare cette mobilité entre les patientes avec et sans endométriose à l'IRM.",
+          "original": [
+            {
+              "fact_id": "f11",
+              "quote": "Patients referred for suspected pelvic endometriosis, with pelvic endometriosis on initial MRI",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            },
+            {
+              "fact_id": "f12",
+              "quote": "Patients referred for suspected pelvic endometriosis but without endometriosis found on diagnostic MRI.",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+            },
+            {
+              "fact_id": "f14",
+              "quote": "the mean vertical displacement (in millimeters) measured on the anterior wall of the vagina between rest and maximum pushing force during dynamic MRI",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            }
+          ]
+        },
+        {
+          "text": "Elle cherche aussi à savoir si les symptômes des patientes atteintes d'endométriose sont liés au déplacement des organes pelviens.",
+          "fact_ids": [
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle cherche aussi à savoir si les symptômes des patientes atteintes d'endométriose sont liés au déplacement des organes pelviens.",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "the statistical association between the symptoms of patients with endometriosis and the mean vertical displacement (in millimetres) on the wall of each pelvic organ at the push effort during dynamic MRI.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].measure"
+            }
+          ]
+        },
+        {
+          "text": "Ces connaissances pourraient aider à expliquer la maladie et ses symptômes, ainsi qu'à détecter les lésions avant une opération.",
+          "fact_ids": [
+            "f3"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ces connaissances pourraient aider à expliquer la maladie et ses symptômes, ainsi qu'à détecter les lésions avant une opération.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "few studies have looked at this mobility, which could however have an implication in explaining the pathophysiology of the disease and the symptomatology of the patients, as well as in the detection of lesions preoperatively",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f8",
+          "quote": "OBSERVATIONAL",
+          "source_path": "protocolSection.designModule.studyType"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "Addition of a Dynamic MRI Sequence during the MRI examination performed in routine care",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f3",
+          "quote": "few studies have looked at this mobility, which could however have an implication in explaining the pathophysiology of the disease and the symptomatology of the patients, as well as in the detection of lesions preoperatively",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f1",
+          "quote": "Study of Pelvic Organ Mobility by Dynamic MRI in Pelvic Endometriosis",
+          "source_path": "protocolSection.identificationModule.officialTitle"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "Patient referred for suspected pelvic endometriosis requiring pelvic MRI",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f11",
+          "quote": "Patients referred for suspected pelvic endometriosis, with pelvic endometriosis on initial MRI",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+        },
+        {
+          "fact_id": "f12",
+          "quote": "Patients referred for suspected pelvic endometriosis but without endometriosis found on diagnostic MRI.",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+        },
+        {
+          "fact_id": "f14",
+          "quote": "the mean vertical displacement (in millimeters) measured on the anterior wall of the vagina between rest and maximum pushing force during dynamic MRI",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "the statistical association between the symptoms of patients with endometriosis and the mean vertical displacement (in millimetres) on the wall of each pelvic organ at the push effort during dynamic MRI.",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].measure"
+        }
+      ]
+    },
+    {
+      "heading": "Que demander à votre médecin ?",
+      "simple": [
+        {
+          "text": "Une ancienne opération ou infection du bas du ventre compte-t-elle pour cette étude ?",
+          "fact_ids": [
+            "f27",
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une ancienne opération ou infection du bas du ventre compte-t-elle pour cette étude ?",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "history of pelviperitonitis,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f28",
+              "quote": "history of major pelvic surgery,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Comment dois-je pousser pendant les images en mouvement ?",
+          "fact_ids": [
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment dois-je pousser pendant les images en mouvement ?",
+          "original": [
+            {
+              "fact_id": "f14",
+              "quote": "the mean vertical displacement (in millimeters) measured on the anterior wall of the vagina between rest and maximum pushing force during dynamic MRI",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            }
+          ]
+        },
+        {
+          "text": "Une autre IRM sera-t-elle prévue après mon traitement ?",
+          "fact_ids": [
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une autre IRM sera-t-elle prévue après mon traitement ?",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "Initial symptoms are associated with initial dynamic MRI data and post therapeutic symptoms are associated with post-therapeutic dynamic MRI data.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].description"
+            }
+          ]
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        },
+        {
+          "text": "Comment organiser les déplacements et les rendez-vous ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Mes antécédents, par exemple une chirurgie pelvienne ou une pelvipéritonite, sont-ils compatibles avec les conditions de l'étude ?",
+          "fact_ids": [
+            "f27",
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mes antécédents, par exemple une chirurgie pelvienne ou une pelvipéritonite, sont-ils compatibles avec les conditions de l'étude ?",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "history of pelviperitonitis,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f28",
+              "quote": "history of major pelvic surgery,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Mon indice de masse corporelle est-il compatible avec la limite de 35 fixée par l'étude ?",
+          "fact_ids": [
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mon indice de masse corporelle est-il compatible avec la limite de 35 fixée par l'étude ?",
+          "original": [
+            {
+              "fact_id": "f25",
+              "quote": "BMI \\> 35,",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Combien de temps la séquence d'IRM dynamique ajoute-t-elle à mon IRM habituelle ?",
+          "fact_ids": [
+            "f13"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Combien de temps la séquence d'IRM dynamique ajoute-t-elle à mon IRM habituelle ?",
+          "original": [
+            {
+              "fact_id": "f13",
+              "quote": "Addition of a Dynamic MRI Sequence during the MRI examination performed in routine care",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Comment se déroule l'effort de poussée demandé pendant l'IRM dynamique ?",
+          "fact_ids": [
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment se déroule l'effort de poussée demandé pendant l'IRM dynamique ?",
+          "original": [
+            {
+              "fact_id": "f14",
+              "quote": "the mean vertical displacement (in millimeters) measured on the anterior wall of the vagina between rest and maximum pushing force during dynamic MRI",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            }
+          ]
+        },
+        {
+          "text": "Une IRM dynamique après traitement est-elle prévue, et à quel moment ?",
+          "fact_ids": [
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une IRM dynamique après traitement est-elle prévue, et à quel moment ?",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "Initial symptoms are associated with initial dynamic MRI data and post therapeutic symptoms are associated with post-therapeutic dynamic MRI data.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].description"
+            }
+          ]
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        },
+        {
+          "text": "Comment organiser les déplacements et les rendez-vous ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
+          "original": []
+        },
+        {
+          "text": "Discutez de toute décision avec votre médecin.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Discutez de toute décision avec votre médecin.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f27",
+          "quote": "history of pelviperitonitis,",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f28",
+          "quote": "history of major pelvic surgery,",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f14",
+          "quote": "the mean vertical displacement (in millimeters) measured on the anterior wall of the vagina between rest and maximum pushing force during dynamic MRI",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "Initial symptoms are associated with initial dynamic MRI data and post therapeutic symptoms are associated with post-therapeutic dynamic MRI data.",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].description"
+        },
+        {
+          "fact_id": "f25",
+          "quote": "BMI \\> 35,",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "Addition of a Dynamic MRI Sequence during the MRI examination performed in routine care",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        }
+      ]
+    },
+    {
+      "heading": "Où ?",
+      "simple": [
+        {
+          "text": "L'étude se déroule à Lille, en France.",
+          "fact_ids": [
+            "f32",
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude se déroule à Lille, en France.",
+          "original": [
+            {
+              "fact_id": "f32",
+              "quote": "The population concerns patients referred to the Lille University Hospital for suspected pelvic endometriosis",
+              "source_path": "protocolSection.eligibilityModule.studyPopulation"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+            }
+          ]
+        },
+        {
+          "text": "Elle a commencé en mai 2023.",
+          "fact_ids": [
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle a commencé en mai 2023.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "2023-05-23",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "L'équipe cherche en ce moment des participantes.",
+          "fact_ids": [
+            "f4"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'équipe cherche en ce moment des participantes.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            }
+          ]
+        },
+        {
+          "text": "La fin est prévue en juillet 2026.",
+          "fact_ids": [
+            "f6",
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La fin est prévue en juillet 2026.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "2026-07",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f7",
+              "quote": "2026-07",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude se déroule en France, dans le service de chirurgie gynécologique de l'Hôpital Jeanne de Flandre, au CHU de Lille.",
+          "fact_ids": [
+            "f34",
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude se déroule en France, dans le service de chirurgie gynécologique de l'Hôpital Jeanne de Flandre, au CHU de Lille.",
+          "original": [
+            {
+              "fact_id": "f34",
+              "quote": "Service de chirurgie gynécologique Hôpital Jeanne de Flandre - CHU de LILLE",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+            }
+          ]
+        },
+        {
+          "text": "Elle a débuté le 23 mai 2023.",
+          "fact_ids": [
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle a débuté le 23 mai 2023.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "2023-05-23",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "Le recrutement des participantes est en cours.",
+          "fact_ids": [
+            "f4"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le recrutement des participantes est en cours.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            }
+          ]
+        },
+        {
+          "text": "La fin des mesures principales et la fin de l'étude sont toutes deux estimées à juillet 2026.",
+          "fact_ids": [
+            "f6",
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La fin des mesures principales et la fin de l'étude sont toutes deux estimées à juillet 2026.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "2026-07",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f7",
+              "quote": "2026-07",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f32",
+          "quote": "The population concerns patients referred to the Lille University Hospital for suspected pelvic endometriosis",
+          "source_path": "protocolSection.eligibilityModule.studyPopulation"
+        },
+        {
+          "fact_id": "f35",
+          "quote": "France",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+        },
+        {
+          "fact_id": "f5",
+          "quote": "2023-05-23",
+          "source_path": "protocolSection.statusModule.startDateStruct.date"
+        },
+        {
+          "fact_id": "f4",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.statusModule.overallStatus"
+        },
+        {
+          "fact_id": "f6",
+          "quote": "2026-07",
+          "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+        },
+        {
+          "fact_id": "f7",
+          "quote": "2026-07",
+          "source_path": "protocolSection.statusModule.completionDateStruct.date"
+        },
+        {
+          "fact_id": "f34",
+          "quote": "Service de chirurgie gynécologique Hôpital Jeanne de Flandre - CHU de LILLE",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+        }
+      ]
+    }
+  ],
+  "flagged_sentences": 0,
+  "scope": "Contrôle automatique des citations, références, nombres et conseils génériques. Il ne prouve pas l'exactitude du sens médical ni l'exhaustivité du résumé.",
+  "registry_id": "NCT05779462",
+  "registry_url": "https://clinicaltrials.gov/study/NCT05779462",
+  "official_title": "ENDOMETRIOSIS - MRI",
+  "content_hash": "sha256:37dcf3e4b23a1927ee18ad177986e0d465a79ef7b54f118f11a85cd7b50e6cee",
+  "version": "explanation-v4",
+  "label": "Résumé généré par IA — voir l'original",
+  "safety_notice": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude. Discutez de toute décision avec votre médecin.",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "purpose",
+      "statement": "Study of pelvic organ mobility by dynamic MRI in pelvic endometriosis",
+      "value": null,
+      "quote": "Study of Pelvic Organ Mobility by Dynamic MRI in Pelvic Endometriosis",
+      "source_path": "protocolSection.identificationModule.officialTitle"
+    },
+    {
+      "id": "f2",
+      "category": "background",
+      "statement": "Endometriosis estimated prevalence of 10% of women of childbearing age",
+      "value": "10%",
+      "quote": "Endometriosis is a frequent pathology with an estimated prevalence of 10% of women of childbearing age.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f3",
+      "category": "background",
+      "statement": "Few studies have looked at pelvic organ mobility, which could help explain pathophysiology, symptoms and preoperative lesion detection",
+      "value": null,
+      "quote": "few studies have looked at this mobility, which could however have an implication in explaining the pathophysiology of the disease and the symptomatology of the patients, as well as in the detection of lesions preoperatively",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f4",
+      "category": "recruitment_status",
+      "statement": "Study is recruiting",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.statusModule.overallStatus"
+    },
+    {
+      "id": "f5",
+      "category": "dates",
+      "statement": "Actual start date 2023-05-23",
+      "value": "2023-05-23",
+      "quote": "2023-05-23",
+      "source_path": "protocolSection.statusModule.startDateStruct.date"
+    },
+    {
+      "id": "f6",
+      "category": "dates",
+      "statement": "Estimated primary completion date 2026-07",
+      "value": "2026-07",
+      "quote": "2026-07",
+      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+    },
+    {
+      "id": "f7",
+      "category": "dates",
+      "statement": "Estimated study completion date 2026-07",
+      "value": "2026-07",
+      "quote": "2026-07",
+      "source_path": "protocolSection.statusModule.completionDateStruct.date"
+    },
+    {
+      "id": "f8",
+      "category": "design",
+      "statement": "Observational study",
+      "value": null,
+      "quote": "OBSERVATIONAL",
+      "source_path": "protocolSection.designModule.studyType"
+    },
+    {
+      "id": "f9",
+      "category": "design",
+      "statement": "Cohort model",
+      "value": null,
+      "quote": "COHORT",
+      "source_path": "protocolSection.designModule.designInfo.observationalModel"
+    },
+    {
+      "id": "f10",
+      "category": "design",
+      "statement": "Prospective time perspective",
+      "value": null,
+      "quote": "PROSPECTIVE",
+      "source_path": "protocolSection.designModule.designInfo.timePerspective"
+    },
+    {
+      "id": "f11",
+      "category": "arms",
+      "statement": "Group 1: patients referred for suspected pelvic endometriosis with endometriosis on initial MRI",
+      "value": null,
+      "quote": "Patients referred for suspected pelvic endometriosis, with pelvic endometriosis on initial MRI",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+    },
+    {
+      "id": "f12",
+      "category": "comparator",
+      "statement": "Group 2: patients referred for suspected endometriosis but without endometriosis on diagnostic MRI",
+      "value": null,
+      "quote": "Patients referred for suspected pelvic endometriosis but without endometriosis found on diagnostic MRI.",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+    },
+    {
+      "id": "f13",
+      "category": "intervention",
+      "statement": "Dynamic MRI sequence added to routine-care MRI examination",
+      "value": null,
+      "quote": "Addition of a Dynamic MRI Sequence during the MRI examination performed in routine care",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+    },
+    {
+      "id": "f14",
+      "category": "primary_outcome",
+      "statement": "Primary outcome: mean vertical displacement (mm) of anterior vaginal wall between rest and maximum pushing on dynamic MRI",
+      "value": null,
+      "quote": "the mean vertical displacement (in millimeters) measured on the anterior wall of the vagina between rest and maximum pushing force during dynamic MRI",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+    },
+    {
+      "id": "f15",
+      "category": "primary_outcome",
+      "statement": "Primary outcome time frame: baseline",
+      "value": null,
+      "quote": "Baseline",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+    },
+    {
+      "id": "f16",
+      "category": "secondary_outcome",
+      "statement": "Secondary outcome: mean vertical displacement (mm) of cervix between rest and maximum thrust",
+      "value": null,
+      "quote": "the mean vertical displacement (in millimetres) measured on the cervix between rest and maximum thrust effort during dynamic MRI.",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+    },
+    {
+      "id": "f17",
+      "category": "secondary_outcome",
+      "statement": "Secondary outcome: mean vertical displacement (mm) of posterior vaginal wall",
+      "value": null,
+      "quote": "the mean vertical displacement (in millimetres) measured on the posterior wall of the vagina between rest and maximum pushing force during dynamic MRI.",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+    },
+    {
+      "id": "f18",
+      "category": "secondary_outcome",
+      "statement": "Secondary outcome: variation in mean vertical displacement on each pelvic organ wall from initial dynamic MRI (description truncated in source)",
+      "value": null,
+      "quote": "the measurement of variation in mean vertical displacement (in millimetres) on the wall of each pelvic organ at the push effort between the initial dynamic MRI of patients with",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+    },
+    {
+      "id": "f19",
+      "category": "secondary_outcome",
+      "statement": "Secondary outcome: association between symptoms of endometriosis patients and mean vertical displacement of pelvic organs",
+      "value": null,
+      "quote": "the statistical association between the symptoms of patients with endometriosis and the mean vertical displacement (in millimetres) on the wall of each pelvic organ at the push effort during dynamic MRI.",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].measure"
+    },
+    {
+      "id": "f20",
+      "category": "secondary_outcome",
+      "statement": "Symptoms of interest: dysmenorrhea, non-cyclic pelvic pain, dysuria, dyschezia, transit disorders, dyspareunia",
+      "value": null,
+      "quote": "The symptoms of interest are dysmenorrhea, non-cyclic pelvic pain, dysuria, dychesia, transit disorders (diarrhea/constipation), and dyspareunia.",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].description"
+    },
+    {
+      "id": "f21",
+      "category": "visits",
+      "statement": "Initial and post-therapeutic dynamic MRI data are each associated with corresponding symptoms",
+      "value": null,
+      "quote": "Initial symptoms are associated with initial dynamic MRI data and post therapeutic symptoms are associated with post-therapeutic dynamic MRI data.",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].description"
+    },
+    {
+      "id": "f22",
+      "category": "inclusion",
+      "statement": "Inclusion: referred for suspected pelvic endometriosis requiring pelvic MRI",
+      "value": null,
+      "quote": "Patient referred for suspected pelvic endometriosis requiring pelvic MRI",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f23",
+      "category": "inclusion",
+      "statement": "Inclusion: female, nulliparous",
+      "value": null,
+      "quote": "Female, nulliparous,",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f24",
+      "category": "inclusion",
+      "statement": "Inclusion: signed written consent and health insurance",
+      "value": null,
+      "quote": "patient with signed written consent, patient with health insurance,",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f25",
+      "category": "exclusion",
+      "statement": "Exclusion: BMI > 35",
+      "value": 35,
+      "quote": "BMI \\> 35,",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f26",
+      "category": "exclusion",
+      "statement": "Exclusion: history of hereditary collagen and elastic tissue disease",
+      "value": null,
+      "quote": "history of hereditary collagen and elastic tissue disease,",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f27",
+      "category": "exclusion",
+      "statement": "Exclusion: history of pelviperitonitis",
+      "value": null,
+      "quote": "history of pelviperitonitis,",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f28",
+      "category": "exclusion",
+      "statement": "Exclusion: history of major pelvic surgery",
+      "value": null,
+      "quote": "history of major pelvic surgery,",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f29",
+      "category": "exclusion",
+      "statement": "Exclusion: inability to receive information, participate in entire study, lack of social security, refusal of consent",
+      "value": null,
+      "quote": "inability to receive informed information,\n* inability to participate in the entire study,\n* lack of social security coverage,\n* refusal to sign consent",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f30",
+      "category": "population",
+      "statement": "Minimum age 18 years",
+      "value": "18 years",
+      "quote": "18 Years",
+      "source_path": "protocolSection.eligibilityModule.minimumAge"
+    },
+    {
+      "id": "f31",
+      "category": "population",
+      "statement": "Maximum age 50 years",
+      "value": "50 years",
+      "quote": "50 Years",
+      "source_path": "protocolSection.eligibilityModule.maximumAge"
+    },
+    {
+      "id": "f32",
+      "category": "population",
+      "statement": "Patients referred to Lille University Hospital for suspected pelvic endometriosis",
+      "value": null,
+      "quote": "The population concerns patients referred to the Lille University Hospital for suspected pelvic endometriosis",
+      "source_path": "protocolSection.eligibilityModule.studyPopulation"
+    },
+    {
+      "id": "f33",
+      "category": "design",
+      "statement": "Non-probability sampling",
+      "value": null,
+      "quote": "NON_PROBABILITY_SAMPLE",
+      "source_path": "protocolSection.eligibilityModule.samplingMethod"
+    },
+    {
+      "id": "f34",
+      "category": "location",
+      "statement": "Site: Hôpital Jeanne de Flandre, CHU de Lille, gynecological surgery department",
+      "value": null,
+      "quote": "Service de chirurgie gynécologique Hôpital Jeanne de Flandre - CHU de LILLE",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+    },
+    {
+      "id": "f35",
+      "category": "location",
+      "statement": "Country: France",
+      "value": null,
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+    }
+  ],
+  "rejected_facts": [],
+  "readability": {
+    "original": {
+      "lang": "en",
+      "score": 13.81,
+      "raw_score": 13.81,
+      "level": "university_graduate",
+      "method": "flesch_reading_ease",
+      "approximate": true,
+      "words": 141
+    },
+    "simple": {
+      "lang": "fr",
+      "score": 57.19,
+      "raw_score": 57.19,
+      "level": "grade_10_12",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 401
+    },
+    "detailed": {
+      "lang": "fr",
+      "score": 41.82,
+      "raw_score": 41.82,
+      "level": "university",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 699
+    }
+  },
+  "verification": {
+    "simple": {
+      "fact_sentences_checked": 30,
+      "fact_sentences_validated": 30,
+      "fact_sentences_flagged": 0
+    },
+    "detailed": {
+      "fact_sentences_checked": 35,
+      "fact_sentences_validated": 35,
+      "fact_sentences_flagged": 0
+    },
+    "facts_extracted": 35,
+    "quotes_found_in_registry": 35
+  },
+  "hidden_simple_sentences": 0,
+  "simple_text_issues": [],
+  "sentence_lengths": {
+    "simple": {
+      "sentence_count": 33,
+      "mean_sentence_words": 12.15,
+      "max_sentence_words": 18,
+      "sentences_over_15_words": 2
+    },
+    "detailed": {
+      "sentence_count": 39,
+      "mean_sentence_words": 17.92,
+      "max_sentence_words": 37,
+      "sentences_over_15_words": 22
+    }
+  }
+}

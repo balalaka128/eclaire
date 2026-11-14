@@ -1,0 +1,355 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04481321",
+      "orgStudyIdInfo": {
+        "id": "NI18108"
+      },
+      "organization": {
+        "fullName": "Assistance Publique - Hôpitaux de Paris",
+        "class": "OTHER"
+      },
+      "briefTitle": "Clinical and Molecular Study of Endometriosis and Adenomyosis",
+      "officialTitle": "ENDOCHAP Monocentric Cohort: Clinical and Molecular Study of Endometriosis and Adenomyosis",
+      "acronym": "ENDOCHAP"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-09",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2006-05",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2040-06",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2040-12",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2020-07-17",
+      "studyFirstSubmitQcDate": "2020-07-17",
+      "studyFirstPostDateStruct": {
+        "date": "2020-07-22",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-11-17",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-11-20",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Assistance Publique - Hôpitaux de Paris",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "URC-CIC Paris Descartes Necker Cochin",
+          "class": "OTHER"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to determine whether endometriosis and adenomyosis are progressive diseases, in terms of symptoms (pain, abnormal uterine bleeding and infertility), anatomical lesions size, and recurrences. We also aimed to address molecular questions on immune dialogues between ectopic lesions and the eutopic endometrium, auto-immunity in endometriosis and adenomyosis and the role of the microbiota in their respective pathophysiologies.",
+      "detailedDescription": "Endometriosis and adenomyosis are benign gynecological conditions which affect more than 10% of women, that typically cause pain and / or infertility, thereby exerting a negative impact on the patients' quality of life.\n\nAlthough the pathogenesis of endometriosis and adenomyosis are controversial, both diseases are defined by the presence of endometrial tissue outside the uterine cavity. Endometriosis is a heterogeneous disease, with three phenotypes: superficial peritoneal endometriosis (SUP), ovarian endometrioma (OMA), and deep infiltrating endometriosis (DIE) The most widely accepted pathophysiological hypothesis for endometriosis is that of the implantation of ectopic endometrial cells following peritoneal reflux. Endometriosis can be associated with adenomyosis, also heterogeneous, characterized by the infiltration of endometrial tissue into the myometrium, presenting different forms: diffuse, focal or cystic.\n\nDue to diseases heterogeneity, the diagnosis of endometriosis and adenomyosis is difficult and affected patients are subject to a long delay for appropriate management.\n\nWe hypothesize that the disease may be progressive in terms of symptoms (pain, abnormal uterine bleeding and infertility), anatomical lesions and recurrences. Furthermore, highlighting specific clinical and molecular markers would shorten the diagnostic time."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Endometriosis",
+        "Adenomyosis"
+      ],
+      "keywords": [
+        "Endometriosis",
+        "Adenomyosis",
+        "pain",
+        "infertility",
+        "disease progressiveness"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": true,
+      "targetDuration": "10 Years",
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "bioSpec": {
+        "retention": "SAMPLES_WITH_DNA",
+        "description": "Peripheral blood, Vaginal and urinary swab, Endometriosis lesions,endometrial biopsies, Myometer biopsies, Peritoneal fluid, Follicular fluid biopsies"
+      },
+      "enrollmentInfo": {
+        "count": 5300,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Patient with benign gynaecologic disease",
+          "description": "Patients consulting for endometriosis, pelvic pain, abnormal uterine bleeding and/or infertility, or for a pelvic mass,",
+          "interventionNames": [
+            "Biological: Biological/Vaccine"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "Biological/Vaccine",
+          "armGroupLabels": [
+            "Patient with benign gynaecologic disease"
+          ],
+          "otherNames": [
+            "Peripheral blood,",
+            "Vaginal and urinary swab",
+            "Endometriosis lesions,endometrial biopsies",
+            "Myometer biopsies",
+            "Peritoneal fluid",
+            "Follicular fluid biopsies"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Pain scores (analog visual scale), quantification of uterine bleeding (number of towels or tampon/day/month) and live birth rates",
+          "description": "Composite outcome",
+          "timeFrame": "10 years"
+        },
+        {
+          "measure": "Changes in lesions or recurrences to imaging performed during the gynaecological follow-up of the patient",
+          "timeFrame": "10 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Pain scores (analog visual scale), quantification of uterine bleeding (number of towels or tampon/day/month) and live birth rates",
+          "timeFrame": "1 year"
+        },
+        {
+          "measure": "Pain scores (analog visual scale), quantification of uterine bleeding (number of towels or tampon/day/month) and live birth rates",
+          "timeFrame": "3 years"
+        },
+        {
+          "measure": "Pain scores (analog visual scale), quantification of uterine bleeding (number of towels or tampon/day/month) and live birth rates",
+          "timeFrame": "5 years"
+        },
+        {
+          "measure": "Pain scores (analog visual scale), quantification of uterine bleeding (number of towels or tampon/day/month) and live birth rates",
+          "timeFrame": "7 years"
+        },
+        {
+          "measure": "Delays between the onset of symptoms and post-operative or radiological histological diagnosis with specialized imaging (transvaginal ultrasound, endorectal ultrasound, magnetic resonance imagingI",
+          "timeFrame": "10 years"
+        },
+        {
+          "measure": "meeting specific criteria for endometriosis and adenomyosis lesions",
+          "timeFrame": "10 years"
+        },
+        {
+          "measure": "Association between clinical parameters of interrogation and clinical examination and the presence of endometriosis.",
+          "timeFrame": "10 years"
+        },
+        {
+          "measure": "Association between clinical parameters of interrogation and clinical examination and the presence of adenomyosis.",
+          "timeFrame": "10 years"
+        },
+        {
+          "measure": "Association between clinical data and the occurrence of the disease",
+          "timeFrame": "10 years"
+        },
+        {
+          "measure": "Creating a score on clinical diagnosis",
+          "timeFrame": "10 years"
+        },
+        {
+          "measure": "- Evaluation of individualized management: comparison between different management strategies on pain scores (analog visual scale), pregnancy-conception desire delay, live birth rate",
+          "timeFrame": "10 years"
+        },
+        {
+          "measure": "Serum dosage of circulating antibodies before and after surgical treatment of lesions",
+          "timeFrame": "10 years"
+        },
+        {
+          "measure": "Metabolic pathway exploration in adenomyosis lesions",
+          "timeFrame": "10 years"
+        },
+        {
+          "measure": "Study of the presence of autoantibodies in cases of endometriosis and adenomyosis",
+          "timeFrame": "10 years"
+        },
+        {
+          "measure": "Establish a genotype/phenotype correlation of the disease (endometriosis and adenomyosis)",
+          "timeFrame": "10 years"
+        },
+        {
+          "measure": "To study the natural history of deep endometriosis lesions and analysis of focused invasion processes, epithelio-mesenchymatous transitions, and fibrogenesis using molecular biology techniques",
+          "timeFrame": "10 years"
+        },
+        {
+          "measure": "Characterization of the microbiota in urine and vaginal samples.",
+          "timeFrame": "10 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Women of age between - 18 and 42 years old.\n* In-service care for one of the pelvic pain and/or infertility, or for a pelvic mass.\n* Having a radiological diagnosis made by a referral practitioner and/or operated in the department\n\nExclusion Criteria:\n\n* HIV-positive women, HBV and HCV\n* During pregnancy\n* Having a cancer diagnosis\n* Refusing to sign a consent.",
+      "sex": "FEMALE",
+      "minimumAge": "18 Years",
+      "maximumAge": "42 Years",
+      "stdAges": [
+        "ADULT"
+      ],
+      "studyPopulation": "Women of age between - 18 and 42 years old.\n\n* In-service care for one of the pelvic pain and/or infertility, or for a pelvic mass.\n* Having a radiological diagnosis made by a referral practitioner and/or operated in the department.",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "centralContacts": [
+        {
+          "name": "Charles Chapron, MD",
+          "role": "CONTACT",
+          "phone": "1 58 41 19 33",
+          "phoneExt": "+33",
+          "email": "charles.chapron@aphp.fr"
+        },
+        {
+          "name": "Laurence Lecomte, PhD",
+          "role": "CONTACT",
+          "phone": "1 58 41 34 78",
+          "phoneExt": "+33",
+          "email": "laurence.lecomte@aphp.fr"
+        }
+      ],
+      "overallOfficials": [
+        {
+          "name": "Louis Marcellin, MD, PhD",
+          "affiliation": "Assistance Publique - Hôpitaux de Paris",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Port Royal, hospital cochin",
+          "status": "RECRUITING",
+          "city": "Paris",
+          "zip": "75014",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Louis Marcellin, MD, PhD",
+              "role": "CONTACT",
+              "phone": "1 58415495",
+              "phoneExt": "+33",
+              "email": "louis.marcellin@aphp.fr"
+            }
+          ],
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-11-13"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D004715",
+          "term": "Endometriosis"
+        },
+        {
+          "id": "D062788",
+          "term": "Adenomyosis"
+        },
+        {
+          "id": "D010146",
+          "term": "Pain"
+        },
+        {
+          "id": "D007246",
+          "term": "Infertility"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        },
+        {
+          "id": "D014591",
+          "term": "Uterine Diseases"
+        },
+        {
+          "id": "D009461",
+          "term": "Neurologic Manifestations"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D001688",
+          "term": "Biological Products"
+        },
+        {
+          "id": "D014612",
+          "term": "Vaccines"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D045424",
+          "term": "Complex Mixtures"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

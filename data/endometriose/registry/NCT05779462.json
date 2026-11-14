@@ -1,0 +1,263 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05779462",
+      "orgStudyIdInfo": {
+        "id": "2022_0032"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2022-A02135-38",
+          "type": "OTHER",
+          "domain": "ID-RCB number, ANSM"
+        }
+      ],
+      "organization": {
+        "fullName": "University Hospital, Lille",
+        "class": "OTHER"
+      },
+      "briefTitle": "ENDOMETRIOSIS - MRI",
+      "officialTitle": "Study of Pelvic Organ Mobility by Dynamic MRI in Pelvic Endometriosis",
+      "acronym": "ENDO-MRI"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-12",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2023-05-23",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2026-07",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2026-07",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2023-03-09",
+      "studyFirstSubmitQcDate": "2023-03-09",
+      "studyFirstPostDateStruct": {
+        "date": "2023-03-22",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-12-18",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-12-26",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "University Hospital, Lille",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Endometriosis is a frequent pathology with an estimated prevalence of 10% of women of childbearing age. There is no exact correspondence between the symptoms described by the patients and the severity of the lesions, which makes clinical diagnosis difficult. It therefore seems important to improve the complementary examinations available to make the diagnosis more precise and to better study the effectiveness of the treatments implemented. The clinical examination and per-surgical findings of patients with deep pelvic endometriosis show a clear decrease in the mobility of the pelvic organs in relation to each other, but few studies have looked at this mobility, which could however have an implication in explaining the pathophysiology of the disease and the symptomatology of the patients, as well as in the detection of lesions preoperatively. The persistence of hypo-mobility could also help to understand treatment failures."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Endometriosis",
+        "Mobility Limitation",
+        "Magnetic Resonance Imaging",
+        "Diagnosis",
+        "Pelvis",
+        "Comparative Study"
+      ],
+      "keywords": [
+        "Endometriosis ;",
+        "Mobility Limitation",
+        "Magnetic Resonance Imaging, Cine",
+        "Pelvis",
+        "Comparative Study"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": false,
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 52,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "patients with pelvic endometriosis",
+          "description": "Patients referred for suspected pelvic endometriosis, with pelvic endometriosis on initial MRI",
+          "interventionNames": [
+            "Other: Dynamic MRI Sequence"
+          ]
+        },
+        {
+          "label": "patients without pelvic endometriosis",
+          "description": "Patients referred for suspected pelvic endometriosis but without endometriosis found on diagnostic MRI.",
+          "interventionNames": [
+            "Other: Dynamic MRI Sequence"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Dynamic MRI Sequence",
+          "description": "Addition of a Dynamic MRI Sequence during the MRI examination performed in routine care",
+          "armGroupLabels": [
+            "patients with pelvic endometriosis",
+            "patients without pelvic endometriosis"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "the mean vertical displacement (in millimeters) measured on the anterior wall of the vagina between rest and maximum pushing force during dynamic MRI",
+          "timeFrame": "Baseline"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "the mean vertical displacement (in millimetres) measured on the cervix between rest and maximum thrust effort during dynamic MRI.",
+          "timeFrame": "Baseline"
+        },
+        {
+          "measure": "the mean vertical displacement (in millimetres) measured on the posterior wall of the vagina between rest and maximum pushing force during dynamic MRI.",
+          "timeFrame": "Baseline"
+        },
+        {
+          "measure": "the measurement of variation in mean vertical displacement (in millimetres) on the wall of each pelvic organ at the push effort between the initial dynamic MRI of patients with",
+          "timeFrame": "Baseline"
+        },
+        {
+          "measure": "the statistical association between the symptoms of patients with endometriosis and the mean vertical displacement (in millimetres) on the wall of each pelvic organ at the push effort during dynamic MRI.",
+          "description": "Initial symptoms are associated with initial dynamic MRI data and post therapeutic symptoms are associated with post-therapeutic dynamic MRI data.\n\nThe symptoms of interest are dysmenorrhea, non-cyclic pelvic pain, dysuria, dychesia, transit disorders (diarrhea/constipation), and dyspareunia.",
+          "timeFrame": "Baseline"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patient referred for suspected pelvic endometriosis requiring pelvic MRI\n* Female, nulliparous,\n* patient with signed written consent, patient with health insurance,\n* patient willing to comply with all study procedures and duration\n\nExclusion Criteria:\n\n* BMI \\> 35,\n* history of hereditary collagen and elastic tissue disease,\n* history of pelviperitonitis,\n* history of major pelvic surgery,\n* inability to receive informed information,\n* inability to participate in the entire study,\n* lack of social security coverage,\n* refusal to sign consent",
+      "healthyVolunteers": false,
+      "sex": "FEMALE",
+      "genderBased": true,
+      "genderDescription": "Female, nulliparous",
+      "minimumAge": "18 Years",
+      "maximumAge": "50 Years",
+      "stdAges": [
+        "ADULT"
+      ],
+      "studyPopulation": "The population concerns patients referred to the Lille University Hospital for suspected pelvic endometriosis",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "centralContacts": [
+        {
+          "name": "Chrystele RUBOD, MD,PhD",
+          "role": "CONTACT",
+          "phone": "0320445962",
+          "email": "chrystele.rubod@chru-lille.fr"
+        }
+      ],
+      "overallOfficials": [
+        {
+          "name": "Chrystele RUBOD, MD,PhD",
+          "affiliation": "University Hospital, Lille",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Service de chirurgie gynécologique Hôpital Jeanne de Flandre - CHU de LILLE",
+          "status": "RECRUITING",
+          "city": "Lille",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "CHRYSTELE RUBOD DIT GUILLET,",
+              "role": "CONTACT",
+              "phone": "0320446757",
+              "email": "chrystele.rubod@chru-lille.fr"
+            }
+          ],
+          "geoPoint": {
+            "lat": 50.63391,
+            "lon": 3.05512
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-11-13"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D004715",
+          "term": "Endometriosis"
+        },
+        {
+          "id": "D051346",
+          "term": "Mobility Limitation"
+        },
+        {
+          "id": "D004194",
+          "term": "Disease"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

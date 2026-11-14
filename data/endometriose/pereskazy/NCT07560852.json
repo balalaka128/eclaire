@@ -1,0 +1,2497 @@
+{
+  "title": {
+    "text": "Un test de salive pour une maladie liée à l'utérus : quel effet au quotidien ?",
+    "fact_ids": [
+      "f7",
+      "f11"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Un test de salive pour une maladie liée à l'utérus : quel effet au quotidien ?",
+    "original": [
+      {
+        "fact_id": "f7",
+        "quote": "This medical device is based on Next-Generation Sequencing combined with analytical algorithms and enables the identification of endometriosis from a saliva sample.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      },
+      {
+        "fact_id": "f11",
+        "quote": "This cohort study aims to assess the impact of Endotest on patients' quality of life, primarily using validated self-report questionnaires and clinical data from medical records.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      }
+    ]
+  },
+  "summary": {
+    "text": "L'étude observe si un test de salive pour une maladie liée à l'utérus change la vie des femmes.",
+    "fact_ids": [
+      "f7",
+      "f11",
+      "f37"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "L'étude observe si un test de salive pour une maladie liée à l'utérus change la vie des femmes.",
+    "original": [
+      {
+        "fact_id": "f7",
+        "quote": "This medical device is based on Next-Generation Sequencing combined with analytical algorithms and enables the identification of endometriosis from a saliva sample.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      },
+      {
+        "fact_id": "f11",
+        "quote": "This cohort study aims to assess the impact of Endotest on patients' quality of life, primarily using validated self-report questionnaires and clinical data from medical records.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      },
+      {
+        "fact_id": "f37",
+        "quote": "FEMALE",
+        "source_path": "protocolSection.eligibilityModule.sex"
+      }
+    ]
+  },
+  "simple_title": {
+    "text": "Un test de salive pour une maladie liée à l'utérus : quel effet au quotidien ?",
+    "fact_ids": [
+      "f7",
+      "f11"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Un test de salive pour une maladie liée à l'utérus : quel effet au quotidien ?",
+    "original": [
+      {
+        "fact_id": "f7",
+        "quote": "This medical device is based on Next-Generation Sequencing combined with analytical algorithms and enables the identification of endometriosis from a saliva sample.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      },
+      {
+        "fact_id": "f11",
+        "quote": "This cohort study aims to assess the impact of Endotest on patients' quality of life, primarily using validated self-report questionnaires and clinical data from medical records.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      }
+    ]
+  },
+  "simple_summary": {
+    "text": "L'étude observe si un test de salive pour une maladie liée à l'utérus change la vie des femmes.",
+    "fact_ids": [
+      "f7",
+      "f11",
+      "f37"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "L'étude observe si un test de salive pour une maladie liée à l'utérus change la vie des femmes.",
+    "original": [
+      {
+        "fact_id": "f7",
+        "quote": "This medical device is based on Next-Generation Sequencing combined with analytical algorithms and enables the identification of endometriosis from a saliva sample.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      },
+      {
+        "fact_id": "f11",
+        "quote": "This cohort study aims to assess the impact of Endotest on patients' quality of life, primarily using validated self-report questionnaires and clinical data from medical records.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      },
+      {
+        "fact_id": "f37",
+        "quote": "FEMALE",
+        "source_path": "protocolSection.eligibilityModule.sex"
+      }
+    ]
+  },
+  "auto_reference_repairs": 4,
+  "simple_recovery_attempted": false,
+  "simple_recovery_corrected_sentences": 0,
+  "simple_recovery_error": null,
+  "correction_attempted": true,
+  "corrected_sentences": 1,
+  "initially_flagged_sentences": 1,
+  "correction_error": null,
+  "status": "validated",
+  "sections": [
+    {
+      "heading": "Explique-moi ce projet",
+      "simple": [
+        {
+          "text": "L'endométriose est une maladie où un tissu semblable à celui de l'utérus pousse ailleurs.",
+          "fact_ids": [
+            "f7",
+            "f40"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'endométriose est une maladie où un tissu semblable à celui de l'utérus pousse ailleurs.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "This medical device is based on Next-Generation Sequencing combined with analytical algorithms and enables the identification of endometriosis from a saliva sample.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f40",
+              "quote": "Patient with endometriosis for whom an Endotest is prescribed",
+              "source_path": "protocolSection.eligibilityModule.studyPopulation"
+            }
+          ]
+        },
+        {
+          "text": "L'Endotest est un test qui cherche cette maladie dans un peu de salive.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'Endotest est un test qui cherche cette maladie dans un peu de salive.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "This medical device is based on Next-Generation Sequencing combined with analytical algorithms and enables the identification of endometriosis from a saliva sample.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Mais on connaît encore mal son effet sur la vie et les émotions des patientes.",
+          "fact_ids": [
+            "f10"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mais on connaît encore mal son effet sur la vie et les émotions des patientes.",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "Despite the available data on its diagnostic performance, the impact of Endotest on patients' quality of life, their emotional experience, their coping strategies, and their care pathways remains insufficiently documented.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Les chercheurs veulent donc mesurer, avec des questionnaires, comment ces femmes se sentent au quotidien.",
+          "fact_ids": [
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les chercheurs veulent donc mesurer, avec des questionnaires, comment ces femmes se sentent au quotidien.",
+          "original": [
+            {
+              "fact_id": "f11",
+              "quote": "This cohort study aims to assess the impact of Endotest on patients' quality of life, primarily using validated self-report questionnaires and clinical data from medical records.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Ils observent seulement ce qui se passe, dans un seul groupe de femmes qui font le test.",
+          "fact_ids": [
+            "f12",
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ils observent seulement ce qui se passe, dans un seul groupe de femmes qui font le test.",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "OBSERVATIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "Endometriosis cohort performing Ziwig ENDOTEST®",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude ENDOLIFE est une étude de cohorte sur l'impact de l'Endotest sur la qualité de vie des patientes.",
+          "fact_ids": [
+            "f1",
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude ENDOLIFE est une étude de cohorte sur l'impact de l'Endotest sur la qualité de vie des patientes.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Impact of Endotest on Patients' Quality of Life: a Cohort Study",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            },
+            {
+              "fact_id": "f2",
+              "quote": "ENDOLIFE",
+              "source_path": "protocolSection.identificationModule.acronym"
+            }
+          ]
+        },
+        {
+          "text": "L'Endotest est un dispositif médical qui repose sur le séquençage de nouvelle génération et des algorithmes d'analyse, et permet d'identifier l'endométriose à partir d'un échantillon de salive.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'Endotest est un dispositif médical qui repose sur le séquençage de nouvelle génération et des algorithmes d'analyse, et permet d'identifier l'endométriose à partir d'un échantillon de salive.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "This medical device is based on Next-Generation Sequencing combined with analytical algorithms and enables the identification of endometriosis from a saliva sample.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Plusieurs centres français d'investigation clinique proposent l'Endotest dans le cadre du forfait innovation.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Plusieurs centres français d'investigation clinique proposent l'Endotest dans le cadre du forfait innovation.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "Since February 2025, several French clinical investigation sites have been offering Endotest, developed by Ziwig, under the innovation funding.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Ce financement a d'abord permis d'inclure 2 500 patientes dans l'essai ENDOBEST, puis il a été étendu à 22 500 patientes supplémentaires non incluses dans cet essai.",
+          "fact_ids": [
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ce financement a d'abord permis d'inclure 2 500 patientes dans l'essai ENDOBEST, puis il a été étendu à 22 500 patientes supplémentaires non incluses dans cet essai.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "Initially, this innovation funding enabled 2,500 patients to be included in a clinical trial (ENDOBEST: ID-RCB 2024-A02092-45). Since the end of December 2025, it has been expanded and now covers a further 22,500 patients whose are not included in the trial.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Pourtant, l'impact de l'Endotest sur la qualité de vie, le vécu émotionnel, les façons de faire face et les parcours de soins reste insuffisamment documenté.",
+          "fact_ids": [
+            "f10"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pourtant, l'impact de l'Endotest sur la qualité de vie, le vécu émotionnel, les façons de faire face et les parcours de soins reste insuffisamment documenté.",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "Despite the available data on its diagnostic performance, the impact of Endotest on patients' quality of life, their emotional experience, their coping strategies, and their care pathways remains insufficiently documented.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "L'étude vise donc à évaluer cet impact, principalement à l'aide d'auto-questionnaires validés et de données issues des dossiers médicaux.",
+          "fact_ids": [
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude vise donc à évaluer cet impact, principalement à l'aide d'auto-questionnaires validés et de données issues des dossiers médicaux.",
+          "original": [
+            {
+              "fact_id": "f11",
+              "quote": "This cohort study aims to assess the impact of Endotest on patients' quality of life, primarily using validated self-report questionnaires and clinical data from medical records.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Il s'agit d'une étude observationnelle et prospective : les participantes sont suivies dans le temps au sein d'un groupe unique.",
+          "fact_ids": [
+            "f12",
+            "f13",
+            "f14",
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il s'agit d'une étude observationnelle et prospective : les participantes sont suivies dans le temps au sein d'un groupe unique.",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "OBSERVATIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "COHORT",
+              "source_path": "protocolSection.designModule.designInfo.observationalModel"
+            },
+            {
+              "fact_id": "f14",
+              "quote": "PROSPECTIVE",
+              "source_path": "protocolSection.designModule.designInfo.timePerspective"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "Endometriosis cohort performing Ziwig ENDOTEST®",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f7",
+          "quote": "This medical device is based on Next-Generation Sequencing combined with analytical algorithms and enables the identification of endometriosis from a saliva sample.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f40",
+          "quote": "Patient with endometriosis for whom an Endotest is prescribed",
+          "source_path": "protocolSection.eligibilityModule.studyPopulation"
+        },
+        {
+          "fact_id": "f10",
+          "quote": "Despite the available data on its diagnostic performance, the impact of Endotest on patients' quality of life, their emotional experience, their coping strategies, and their care pathways remains insufficiently documented.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f11",
+          "quote": "This cohort study aims to assess the impact of Endotest on patients' quality of life, primarily using validated self-report questionnaires and clinical data from medical records.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f12",
+          "quote": "OBSERVATIONAL",
+          "source_path": "protocolSection.designModule.studyType"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "Endometriosis cohort performing Ziwig ENDOTEST®",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+        },
+        {
+          "fact_id": "f1",
+          "quote": "Impact of Endotest on Patients' Quality of Life: a Cohort Study",
+          "source_path": "protocolSection.identificationModule.officialTitle"
+        },
+        {
+          "fact_id": "f2",
+          "quote": "ENDOLIFE",
+          "source_path": "protocolSection.identificationModule.acronym"
+        },
+        {
+          "fact_id": "f8",
+          "quote": "Since February 2025, several French clinical investigation sites have been offering Endotest, developed by Ziwig, under the innovation funding.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f9",
+          "quote": "Initially, this innovation funding enabled 2,500 patients to be included in a clinical trial (ENDOBEST: ID-RCB 2024-A02092-45). Since the end of December 2025, it has been expanded and now covers a further 22,500 patients whose are not included in the trial.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "COHORT",
+          "source_path": "protocolSection.designModule.designInfo.observationalModel"
+        },
+        {
+          "fact_id": "f14",
+          "quote": "PROSPECTIVE",
+          "source_path": "protocolSection.designModule.designInfo.timePerspective"
+        }
+      ]
+    },
+    {
+      "heading": "Pour qui est-ce fait ?",
+      "simple": [
+        {
+          "text": "L'étude concerne des femmes de 18 à 43 ans à qui un médecin a prescrit l'Endotest.",
+          "fact_ids": [
+            "f34",
+            "f37",
+            "f38",
+            "f39",
+            "f40"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude concerne des femmes de 18 à 43 ans à qui un médecin a prescrit l'Endotest.",
+          "original": [
+            {
+              "fact_id": "f34",
+              "quote": "* Women with a prescription for Endotest\n* Women aged 18 to 43\n* Who have dated and signed the consent form\n* Affiliated with the French healthcare system or covered by health insurance abroad",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f37",
+              "quote": "FEMALE",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            },
+            {
+              "fact_id": "f38",
+              "quote": "18 Years",
+              "source_path": "protocolSection.eligibilityModule.minimumAge"
+            },
+            {
+              "fact_id": "f39",
+              "quote": "43 Years",
+              "source_path": "protocolSection.eligibilityModule.maximumAge"
+            },
+            {
+              "fact_id": "f40",
+              "quote": "Patient with endometriosis for whom an Endotest is prescribed",
+              "source_path": "protocolSection.eligibilityModule.studyPopulation"
+            }
+          ]
+        },
+        {
+          "text": "Elles doivent avoir une assurance maladie, en France ou à l'étranger.",
+          "fact_ids": [
+            "f34"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elles doivent avoir une assurance maladie, en France ou à l'étranger.",
+          "original": [
+            {
+              "fact_id": "f34",
+              "quote": "* Women with a prescription for Endotest\n* Women aged 18 to 43\n* Who have dated and signed the consent form\n* Affiliated with the French healthcare system or covered by health insurance abroad",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Chaque participante signe un accord écrit avant d'entrer dans l'étude.",
+          "fact_ids": [
+            "f34"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Chaque participante signe un accord écrit avant d'entrer dans l'étude.",
+          "original": [
+            {
+              "fact_id": "f34",
+              "quote": "* Women with a prescription for Endotest\n* Women aged 18 to 43\n* Who have dated and signed the consent form\n* Affiliated with the French healthcare system or covered by health insurance abroad",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ne peuvent pas participer les femmes enceintes, ou ayant eu un cancer ou le virus du sida.",
+          "fact_ids": [
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ne peuvent pas participer les femmes enceintes, ou ayant eu un cancer ou le virus du sida.",
+          "original": [
+            {
+              "fact_id": "f35",
+              "quote": "1. Current pregnancy;\n  2. Medical history of cancer or HIV infection;\n  3. Active infection at the time of saliva collection;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Une infection en cours le jour du prélèvement de salive empêche de participer.",
+          "fact_ids": [
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une infection en cours le jour du prélèvement de salive empêche de participer.",
+          "original": [
+            {
+              "fact_id": "f35",
+              "quote": "1. Current pregnancy;\n  2. Medical history of cancer or HIV infection;\n  3. Active infection at the time of saliva collection;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Il faut pouvoir lire et comprendre la langue du pays sans grande difficulté.",
+          "fact_ids": [
+            "f36"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il faut pouvoir lire et comprendre la langue du pays sans grande difficulté.",
+          "original": [
+            {
+              "fact_id": "f36",
+              "quote": "* Significant difficulty reading and understanding the language of the country in which the participant is located.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude concerne des patientes atteintes d'endométriose pour lesquelles un Endotest est prescrit.",
+          "fact_ids": [
+            "f40"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude concerne des patientes atteintes d'endométriose pour lesquelles un Endotest est prescrit.",
+          "original": [
+            {
+              "fact_id": "f40",
+              "quote": "Patient with endometriosis for whom an Endotest is prescribed",
+              "source_path": "protocolSection.eligibilityModule.studyPopulation"
+            }
+          ]
+        },
+        {
+          "text": "Peuvent être incluses les femmes de 18 à 43 ans ayant une prescription d'Endotest, ayant daté et signé le formulaire de consentement, et affiliées à la sécurité sociale française ou couvertes par une assurance maladie à l'étranger.",
+          "fact_ids": [
+            "f34",
+            "f37",
+            "f38",
+            "f39"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Peuvent être incluses les femmes de 18 à 43 ans ayant une prescription d'Endotest, ayant daté et signé le formulaire de consentement, et affiliées à la sécurité sociale française ou couvertes par une assurance maladie à l'étranger.",
+          "original": [
+            {
+              "fact_id": "f34",
+              "quote": "* Women with a prescription for Endotest\n* Women aged 18 to 43\n* Who have dated and signed the consent form\n* Affiliated with the French healthcare system or covered by health insurance abroad",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f37",
+              "quote": "FEMALE",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            },
+            {
+              "fact_id": "f38",
+              "quote": "18 Years",
+              "source_path": "protocolSection.eligibilityModule.minimumAge"
+            },
+            {
+              "fact_id": "f39",
+              "quote": "43 Years",
+              "source_path": "protocolSection.eligibilityModule.maximumAge"
+            }
+          ]
+        },
+        {
+          "text": "Les contre-indications à l'Endotest empêchent de participer : grossesse en cours, antécédent de cancer ou d'infection par le VIH, ou infection active au moment du prélèvement de salive.",
+          "fact_ids": [
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les contre-indications à l'Endotest empêchent de participer : grossesse en cours, antécédent de cancer ou d'infection par le VIH, ou infection active au moment du prélèvement de salive.",
+          "original": [
+            {
+              "fact_id": "f35",
+              "quote": "1. Current pregnancy;\n  2. Medical history of cancer or HIV infection;\n  3. Active infection at the time of saliva collection;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Une difficulté importante à lire et comprendre la langue du pays où se trouve la participante est également un motif d'exclusion.",
+          "fact_ids": [
+            "f36"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une difficulté importante à lire et comprendre la langue du pays où se trouve la participante est également un motif d'exclusion.",
+          "original": [
+            {
+              "fact_id": "f36",
+              "quote": "* Significant difficulty reading and understanding the language of the country in which the participant is located.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f34",
+          "quote": "* Women with a prescription for Endotest\n* Women aged 18 to 43\n* Who have dated and signed the consent form\n* Affiliated with the French healthcare system or covered by health insurance abroad",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f37",
+          "quote": "FEMALE",
+          "source_path": "protocolSection.eligibilityModule.sex"
+        },
+        {
+          "fact_id": "f38",
+          "quote": "18 Years",
+          "source_path": "protocolSection.eligibilityModule.minimumAge"
+        },
+        {
+          "fact_id": "f39",
+          "quote": "43 Years",
+          "source_path": "protocolSection.eligibilityModule.maximumAge"
+        },
+        {
+          "fact_id": "f40",
+          "quote": "Patient with endometriosis for whom an Endotest is prescribed",
+          "source_path": "protocolSection.eligibilityModule.studyPopulation"
+        },
+        {
+          "fact_id": "f35",
+          "quote": "1. Current pregnancy;\n  2. Medical history of cancer or HIV infection;\n  3. Active infection at the time of saliva collection;",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f36",
+          "quote": "* Significant difficulty reading and understanding the language of the country in which the participant is located.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        }
+      ]
+    },
+    {
+      "heading": "À quoi ressemblera ma participation ?",
+      "simple": [
+        {
+          "text": "D'abord, la participante donne un peu de salive pour l'Endotest.",
+          "fact_ids": [
+            "f7",
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'abord, la participante donne un peu de salive pour l'Endotest.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "This medical device is based on Next-Generation Sequencing combined with analytical algorithms and enables the identification of endometriosis from a saliva sample.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "1. Current pregnancy;\n  2. Medical history of cancer or HIV infection;\n  3. Active infection at the time of saliva collection;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ensuite, elle remplit des questionnaires sur sa vie quotidienne dès le premier jour.",
+          "fact_ids": [
+            "f18",
+            "f20",
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ensuite, elle remplit des questionnaires sur sa vie quotidienne dès le premier jour.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "EHP 5+6, RAND-36 et 6 and 12 months follow-up visits",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "Day 1, 6 months and 12 months.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "Day 1, 6 months and 12 months",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Au bout de 1 mois, un autre questionnaire porte sur ses émotions et son inquiétude.",
+          "fact_ids": [
+            "f28",
+            "f31",
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Au bout de 1 mois, un autre questionnaire porte sur ses émotions et son inquiétude.",
+          "original": [
+            {
+              "fact_id": "f28",
+              "quote": "Personalised questionnaire on immediate emotional reactions",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].description"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "Visual Analog Scale Anxiety Score Score goes from 0 to 100 Lower the score is, better the outcome is",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].description"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "Day 1, 6 months and 12 months.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Puis, des visites de suivi sont prévues à 6 mois et à 12 mois.",
+          "fact_ids": [
+            "f18"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Puis, des visites de suivi sont prévues à 6 mois et à 12 mois.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "EHP 5+6, RAND-36 et 6 and 12 months follow-up visits",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "À ces deux visites, elle remplit de nouveau les questionnaires sur sa vie quotidienne.",
+          "fact_ids": [
+            "f20",
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "À ces deux visites, elle remplit de nouveau les questionnaires sur sa vie quotidienne.",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "Day 1, 6 months and 12 months.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "Day 1, 6 months and 12 months",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Enfin, les chercheurs lisent son dossier médical, pendant un suivi prévu de 16 mois.",
+          "fact_ids": [
+            "f11",
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Enfin, les chercheurs lisent son dossier médical, pendant un suivi prévu de 16 mois.",
+          "original": [
+            {
+              "fact_id": "f11",
+              "quote": "This cohort study aims to assess the impact of Endotest on patients' quality of life, primarily using validated self-report questionnaires and clinical data from medical records.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "16 Months",
+              "source_path": "protocolSection.designModule.targetDuration"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Toutes les participantes font partie d'un groupe unique : une cohorte de patientes atteintes d'endométriose qui réalisent l'Endotest.",
+          "fact_ids": [
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Toutes les participantes font partie d'un groupe unique : une cohorte de patientes atteintes d'endométriose qui réalisent l'Endotest.",
+          "original": [
+            {
+              "fact_id": "f17",
+              "quote": "Endometriosis cohort performing Ziwig ENDOTEST®",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+            }
+          ]
+        },
+        {
+          "text": "Le test est réalisé à partir d'un échantillon de salive.",
+          "fact_ids": [
+            "f7",
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le test est réalisé à partir d'un échantillon de salive.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "This medical device is based on Next-Generation Sequencing combined with analytical algorithms and enables the identification of endometriosis from a saliva sample.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "1. Current pregnancy;\n  2. Medical history of cancer or HIV infection;\n  3. Active infection at the time of saliva collection;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "La participation comprend deux questionnaires de qualité de vie, l'EHP-5+6 et le RAND-36, remplis au jour 1, à 6 mois et à 12 mois, avec des visites de suivi à 6 et 12 mois.",
+          "fact_ids": [
+            "f18",
+            "f20",
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La participation comprend deux questionnaires de qualité de vie, l'EHP-5+6 et le RAND-36, remplis au jour 1, à 6 mois et à 12 mois, avec des visites de suivi à 6 et 12 mois.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "EHP 5+6, RAND-36 et 6 and 12 months follow-up visits",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "Day 1, 6 months and 12 months.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "Day 1, 6 months and 12 months",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "L'EHP-5+6 compte 11 questions propres à l'endométriose, avec un score de 0 à 44 où un score plus élevé signifie un moins bon résultat.",
+          "fact_ids": [
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'EHP-5+6 compte 11 questions propres à l'endométriose, avec un score de 0 à 44 où un score plus élevé signifie un moins bon résultat.",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "Endometriosis-specific quality of life score on the EHP-5 + 6 questionnaire (Endometriosis Health Profile - 11 items).\n\nScore goes from 0 to 44. Higher the score is, worse the outcome is.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Le RAND-36 mesure 8 dimensions de la qualité de vie générale, chacune notée de 0 à 100, un score plus élevé étant meilleur.",
+          "fact_ids": [
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le RAND-36 mesure 8 dimensions de la qualité de vie générale, chacune notée de 0 à 100, un score plus élevé étant meilleur.",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "Score for each of the 8 dimensions of quality of life on the RAND-36 questionnaire (declined version of the 36-Item Short Form Survey (SF-36)) Score goes from 0 to 100 for each ones of the 8 dimensions. Higher the score is, better the outocome is.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].description"
+            }
+          ]
+        },
+        {
+          "text": "À 1 mois, un questionnaire personnalisé porte sur les réactions émotionnelles immédiates, et une échelle visuelle analogique évalue l'anxiété de 0 à 100, un score plus bas étant meilleur.",
+          "fact_ids": [
+            "f28",
+            "f31",
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "À 1 mois, un questionnaire personnalisé porte sur les réactions émotionnelles immédiates, et une échelle visuelle analogique évalue l'anxiété de 0 à 100, un score plus bas étant meilleur.",
+          "original": [
+            {
+              "fact_id": "f28",
+              "quote": "Personalised questionnaire on immediate emotional reactions",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].description"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "Visual Analog Scale Anxiety Score Score goes from 0 to 100 Lower the score is, better the outcome is",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].description"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "Day 1, 6 months and 12 months.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "D'autres mesures portent sur les stratégies d'adaptation à 6 mois avec le Brief-COPE, et sur la douleur pelvi-périnéale au jour 1 et à 12 mois, notée de 0 à 10, un score plus bas étant meilleur.",
+          "fact_ids": [
+            "f25",
+            "f33",
+            "f18"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres mesures portent sur les stratégies d'adaptation à 6 mois avec le Brief-COPE, et sur la douleur pelvi-périnéale au jour 1 et à 12 mois, notée de 0 à 10, un score plus bas étant meilleur.",
+          "original": [
+            {
+              "fact_id": "f25",
+              "quote": "Brief-COPE score (Brief Coping Orientation to Problems Experienced) Score goes from 1 to 4 for the 3 subscales (Problem Focussed, Emotion Focussed, Avoidant) There is no direct correlation between higher/lower scores and better/worse outcomes",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+            },
+            {
+              "fact_id": "f33",
+              "quote": "Convergences Score for Pelvic-Perineal Pain Score goes from 0 to 10 Lower the score is, better the outcome is.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[8].description"
+            },
+            {
+              "fact_id": "f18",
+              "quote": "EHP 5+6, RAND-36 et 6 and 12 months follow-up visits",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "La durée cible est de 16 mois, et des données cliniques sont également recueillies dans les dossiers médicaux.",
+          "fact_ids": [
+            "f15",
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La durée cible est de 16 mois, et des données cliniques sont également recueillies dans les dossiers médicaux.",
+          "original": [
+            {
+              "fact_id": "f15",
+              "quote": "16 Months",
+              "source_path": "protocolSection.designModule.targetDuration"
+            },
+            {
+              "fact_id": "f11",
+              "quote": "This cohort study aims to assess the impact of Endotest on patients' quality of life, primarily using validated self-report questionnaires and clinical data from medical records.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f7",
+          "quote": "This medical device is based on Next-Generation Sequencing combined with analytical algorithms and enables the identification of endometriosis from a saliva sample.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f35",
+          "quote": "1. Current pregnancy;\n  2. Medical history of cancer or HIV infection;\n  3. Active infection at the time of saliva collection;",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "EHP 5+6, RAND-36 et 6 and 12 months follow-up visits",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "Day 1, 6 months and 12 months.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "Day 1, 6 months and 12 months",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].timeFrame"
+        },
+        {
+          "fact_id": "f28",
+          "quote": "Personalised questionnaire on immediate emotional reactions",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].description"
+        },
+        {
+          "fact_id": "f31",
+          "quote": "Visual Analog Scale Anxiety Score Score goes from 0 to 100 Lower the score is, better the outcome is",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].description"
+        },
+        {
+          "fact_id": "f11",
+          "quote": "This cohort study aims to assess the impact of Endotest on patients' quality of life, primarily using validated self-report questionnaires and clinical data from medical records.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "16 Months",
+          "source_path": "protocolSection.designModule.targetDuration"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "Endometriosis cohort performing Ziwig ENDOTEST®",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "Endometriosis-specific quality of life score on the EHP-5 + 6 questionnaire (Endometriosis Health Profile - 11 items).\n\nScore goes from 0 to 44. Higher the score is, worse the outcome is.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "Score for each of the 8 dimensions of quality of life on the RAND-36 questionnaire (declined version of the 36-Item Short Form Survey (SF-36)) Score goes from 0 to 100 for each ones of the 8 dimensions. Higher the score is, better the outocome is.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].description"
+        },
+        {
+          "fact_id": "f25",
+          "quote": "Brief-COPE score (Brief Coping Orientation to Problems Experienced) Score goes from 1 to 4 for the 3 subscales (Problem Focussed, Emotion Focussed, Avoidant) There is no direct correlation between higher/lower scores and better/worse outcomes",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f33",
+          "quote": "Convergences Score for Pelvic-Perineal Pain Score goes from 0 to 10 Lower the score is, better the outcome is.",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[8].description"
+        }
+      ]
+    },
+    {
+      "heading": "Pourquoi participer ?",
+      "simple": [
+        {
+          "text": "Le but est de mieux comprendre si l'Endotest change la vie des patientes.",
+          "fact_ids": [
+            "f10",
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le but est de mieux comprendre si l'Endotest change la vie des patientes.",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "Despite the available data on its diagnostic performance, the impact of Endotest on patients' quality of life, their emotional experience, their coping strategies, and their care pathways remains insufficiently documented.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f11",
+              "quote": "This cohort study aims to assess the impact of Endotest on patients' quality of life, primarily using validated self-report questionnaires and clinical data from medical records.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Les examens et traitements proposés après le test sont également notés.",
+          "fact_ids": [
+            "f29",
+            "f30"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les examens et traitements proposés après le test sont également notés.",
+          "original": [
+            {
+              "fact_id": "f29",
+              "quote": "Number and type of additional tests or procedures performed (ultrasound, MRI, laparoscopy, etc.).",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].description"
+            },
+            {
+              "fact_id": "f30",
+              "quote": "Initiation or modification of treatments (hormonal, pain relievers, etc.).",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].description"
+            }
+          ]
+        },
+        {
+          "text": "Par exemple, l'étude compte les femmes qui commencent une aide médicale pour avoir un enfant.",
+          "fact_ids": [
+            "f26"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Par exemple, l'étude compte les femmes qui commencent une aide médicale pour avoir un enfant.",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "Number of patients starting an assisted reproductive technology (ART) treatment programme",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Participer contribue à documenter l'impact de l'Endotest sur la qualité de vie, le vécu émotionnel et les parcours de soins, encore insuffisamment connu.",
+          "fact_ids": [
+            "f10",
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Participer contribue à documenter l'impact de l'Endotest sur la qualité de vie, le vécu émotionnel et les parcours de soins, encore insuffisamment connu.",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "Despite the available data on its diagnostic performance, the impact of Endotest on patients' quality of life, their emotional experience, their coping strategies, and their care pathways remains insufficiently documented.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f11",
+              "quote": "This cohort study aims to assess the impact of Endotest on patients' quality of life, primarily using validated self-report questionnaires and clinical data from medical records.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Les chercheurs prévoient de rechercher les facteurs associés au niveau de qualité de vie à 6 mois, mesuré par l'EHP-5+6 et par les 8 dimensions du RAND-36.",
+          "fact_ids": [
+            "f23",
+            "f24"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les chercheurs prévoient de rechercher les facteurs associés au niveau de qualité de vie à 6 mois, mesuré par l'EHP-5+6 et par les 8 dimensions du RAND-36.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "Factors associated with the level of endometriosis-specific quality of life (EHP-5+6 (Endometriosis Health Profile - 11 items)) at 6 months.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].description"
+            },
+            {
+              "fact_id": "f24",
+              "quote": "Factors associated with the level of each of the 8 dimensions of general quality of life (RAND-36 (declined version of the 36-Item Short Form Survey (SF-36)) at 6 months.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[3].description"
+            }
+          ]
+        },
+        {
+          "text": "Ils prévoient de compter les patientes qui débutent un programme d'assistance médicale à la procréation en environ 1 an, ainsi que celles dont le plan de traitement d'assistance médicale à la procréation est modifié.",
+          "fact_ids": [
+            "f26",
+            "f27",
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ils prévoient de compter les patientes qui débutent un programme d'assistance médicale à la procréation en environ 1 an, ainsi que celles dont le plan de traitement d'assistance médicale à la procréation est modifié.",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "Number of patients starting an assisted reproductive technology (ART) treatment programme",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].description"
+            },
+            {
+              "fact_id": "f27",
+              "quote": "Number of patients for whom the ART treatment plan is amended (e.g. switching from intrauterine insemination to IVF, surgery)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].description"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "Day 1, 6 months and 12 months.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "L'étude prévoit de relever le nombre et le type d'examens supplémentaires, comme l'échographie, l'IRM ou la cœlioscopie, ainsi que les traitements débutés ou modifiés, par exemple hormonaux ou antalgiques.",
+          "fact_ids": [
+            "f29",
+            "f30"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude prévoit de relever le nombre et le type d'examens supplémentaires, comme l'échographie, l'IRM ou la cœlioscopie, ainsi que les traitements débutés ou modifiés, par exemple hormonaux ou antalgiques.",
+          "original": [
+            {
+              "fact_id": "f29",
+              "quote": "Number and type of additional tests or procedures performed (ultrasound, MRI, laparoscopy, etc.).",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].description"
+            },
+            {
+              "fact_id": "f30",
+              "quote": "Initiation or modification of treatments (hormonal, pain relievers, etc.).",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].description"
+            }
+          ]
+        },
+        {
+          "text": "Elle prévoit enfin de comparer entre les pays participants la prise en charge des patientes ayant un Endotest positif, selon le type de couverture et le délai d'attente.",
+          "fact_ids": [
+            "f32"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle prévoit enfin de comparer entre les pays participants la prise en charge des patientes ayant un Endotest positif, selon le type de couverture et le délai d'attente.",
+          "original": [
+            {
+              "fact_id": "f32",
+              "quote": "Compare the care provided to patients with a positive Endotest result across participating countries.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[7].measure"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f10",
+          "quote": "Despite the available data on its diagnostic performance, the impact of Endotest on patients' quality of life, their emotional experience, their coping strategies, and their care pathways remains insufficiently documented.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f11",
+          "quote": "This cohort study aims to assess the impact of Endotest on patients' quality of life, primarily using validated self-report questionnaires and clinical data from medical records.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f29",
+          "quote": "Number and type of additional tests or procedures performed (ultrasound, MRI, laparoscopy, etc.).",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].description"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "Initiation or modification of treatments (hormonal, pain relievers, etc.).",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].description"
+        },
+        {
+          "fact_id": "f26",
+          "quote": "Number of patients starting an assisted reproductive technology (ART) treatment programme",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].description"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "Factors associated with the level of endometriosis-specific quality of life (EHP-5+6 (Endometriosis Health Profile - 11 items)) at 6 months.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].description"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "Factors associated with the level of each of the 8 dimensions of general quality of life (RAND-36 (declined version of the 36-Item Short Form Survey (SF-36)) at 6 months.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[3].description"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "Number of patients for whom the ART treatment plan is amended (e.g. switching from intrauterine insemination to IVF, surgery)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].description"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "Day 1, 6 months and 12 months.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f32",
+          "quote": "Compare the care provided to patients with a positive Endotest result across participating countries.",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[7].measure"
+        }
+      ]
+    },
+    {
+      "heading": "Que demander à votre médecin ?",
+      "simple": [
+        {
+          "text": "Une infection récente ou un ancien problème de santé gêne-t-il le test de salive ?",
+          "fact_ids": [
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une infection récente ou un ancien problème de santé gêne-t-il le test de salive ?",
+          "original": [
+            {
+              "fact_id": "f35",
+              "quote": "1. Current pregnancy;\n  2. Medical history of cancer or HIV infection;\n  3. Active infection at the time of saliva collection;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Combien de visites sont prévues, et où ont-elles lieu ?",
+          "fact_ids": [
+            "f18"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Combien de visites sont prévues, et où ont-elles lieu ?",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "EHP 5+6, RAND-36 et 6 and 12 months follow-up visits",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Combien de temps faut-il pour remplir les questionnaires ?",
+          "fact_ids": [
+            "f18",
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Combien de temps faut-il pour remplir les questionnaires ?",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "EHP 5+6, RAND-36 et 6 and 12 months follow-up visits",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "Day 1, 6 months and 12 months.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        },
+        {
+          "text": "Comment organiser les déplacements et les rendez-vous ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Une infection récente ou un antécédent médical peut-il empêcher le prélèvement de salive pour l'Endotest ?",
+          "fact_ids": [
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une infection récente ou un antécédent médical peut-il empêcher le prélèvement de salive pour l'Endotest ?",
+          "original": [
+            {
+              "fact_id": "f35",
+              "quote": "1. Current pregnancy;\n  2. Medical history of cancer or HIV infection;\n  3. Active infection at the time of saliva collection;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Le résultat de l'Endotest peut-il conduire à des examens supplémentaires, comme une échographie, une IRM ou une cœlioscopie ?",
+          "fact_ids": [
+            "f29"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le résultat de l'Endotest peut-il conduire à des examens supplémentaires, comme une échographie, une IRM ou une cœlioscopie ?",
+          "original": [
+            {
+              "fact_id": "f29",
+              "quote": "Number and type of additional tests or procedures performed (ultrasound, MRI, laparoscopy, etc.).",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].description"
+            }
+          ]
+        },
+        {
+          "text": "Comment les traitements hormonaux ou contre la douleur sont-ils suivis pendant l'étude ?",
+          "fact_ids": [
+            "f30"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment les traitements hormonaux ou contre la douleur sont-ils suivis pendant l'étude ?",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "Initiation or modification of treatments (hormonal, pain relievers, etc.).",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].description"
+            }
+          ]
+        },
+        {
+          "text": "Les visites de suivi à 6 et 12 mois se font-elles sur place ou à distance ?",
+          "fact_ids": [
+            "f18"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les visites de suivi à 6 et 12 mois se font-elles sur place ou à distance ?",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "EHP 5+6, RAND-36 et 6 and 12 months follow-up visits",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Combien de temps faut-il pour remplir les questionnaires au jour 1, à 1 mois, à 6 mois et à 12 mois ?",
+          "fact_ids": [
+            "f20",
+            "f22",
+            "f28",
+            "f31"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Combien de temps faut-il pour remplir les questionnaires au jour 1, à 1 mois, à 6 mois et à 12 mois ?",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "Day 1, 6 months and 12 months.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "Day 1, 6 months and 12 months",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].timeFrame"
+            },
+            {
+              "fact_id": "f28",
+              "quote": "Personalised questionnaire on immediate emotional reactions",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].description"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "Visual Analog Scale Anxiety Score Score goes from 0 to 100 Lower the score is, better the outcome is",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].description"
+            }
+          ]
+        },
+        {
+          "text": "Quelles autres possibilités puis-je envisager avec mon médecin ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quelles autres possibilités puis-je envisager avec mon médecin ?",
+          "original": []
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        },
+        {
+          "text": "Comment organiser les déplacements et les rendez-vous ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f35",
+          "quote": "1. Current pregnancy;\n  2. Medical history of cancer or HIV infection;\n  3. Active infection at the time of saliva collection;",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "EHP 5+6, RAND-36 et 6 and 12 months follow-up visits",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "Day 1, 6 months and 12 months.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f29",
+          "quote": "Number and type of additional tests or procedures performed (ultrasound, MRI, laparoscopy, etc.).",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].description"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "Initiation or modification of treatments (hormonal, pain relievers, etc.).",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].description"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "Day 1, 6 months and 12 months",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].timeFrame"
+        },
+        {
+          "fact_id": "f28",
+          "quote": "Personalised questionnaire on immediate emotional reactions",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].description"
+        },
+        {
+          "fact_id": "f31",
+          "quote": "Visual Analog Scale Anxiety Score Score goes from 0 to 100 Lower the score is, better the outcome is",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].description"
+        }
+      ]
+    },
+    {
+      "heading": "Où ?",
+      "simple": [
+        {
+          "text": "L'étude se déroule en France, dans plusieurs hôpitaux et cliniques.",
+          "fact_ids": [
+            "f42",
+            "f44",
+            "f45",
+            "f46",
+            "f47",
+            "f48",
+            "f49"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude se déroule en France, dans plusieurs hôpitaux et cliniques.",
+          "original": [
+            {
+              "fact_id": "f42",
+              "quote": "Clinique Tivoli Ducos",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            },
+            {
+              "fact_id": "f44",
+              "quote": "Hôpital privé Saint-Grégoire",
+              "source_path": "protocolSection.contactsLocationsModule.locations[1].facility"
+            },
+            {
+              "fact_id": "f45",
+              "quote": "Groupe Hospitalier Bretagne Sud - GHBS - Lorient",
+              "source_path": "protocolSection.contactsLocationsModule.locations[2].facility"
+            },
+            {
+              "fact_id": "f46",
+              "quote": "Hôpital de Mercy - CHR Metz Thionville",
+              "source_path": "protocolSection.contactsLocationsModule.locations[3].facility"
+            },
+            {
+              "fact_id": "f47",
+              "quote": "CHU de Saint Etienne",
+              "source_path": "protocolSection.contactsLocationsModule.locations[4].facility"
+            },
+            {
+              "fact_id": "f48",
+              "quote": "Centre Hospitalier de Pau",
+              "source_path": "protocolSection.contactsLocationsModule.locations[5].facility"
+            },
+            {
+              "fact_id": "f49",
+              "quote": "Hôpital Jacques Monod - GH du Havre",
+              "source_path": "protocolSection.contactsLocationsModule.locations[6].facility"
+            }
+          ]
+        },
+        {
+          "text": "Pour le moment, seul le centre de Bordeaux accueille de nouvelles participantes.",
+          "fact_ids": [
+            "f3",
+            "f42",
+            "f43"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pour le moment, seul le centre de Bordeaux accueille de nouvelles participantes.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            },
+            {
+              "fact_id": "f42",
+              "quote": "Clinique Tivoli Ducos",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            },
+            {
+              "fact_id": "f43",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
+            }
+          ]
+        },
+        {
+          "text": "D'autres centres ne recrutent pas encore, par exemple à Lorient, Saint-Étienne et Pau.",
+          "fact_ids": [
+            "f45",
+            "f47",
+            "f48"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres centres ne recrutent pas encore, par exemple à Lorient, Saint-Étienne et Pau.",
+          "original": [
+            {
+              "fact_id": "f45",
+              "quote": "Groupe Hospitalier Bretagne Sud - GHBS - Lorient",
+              "source_path": "protocolSection.contactsLocationsModule.locations[2].facility"
+            },
+            {
+              "fact_id": "f47",
+              "quote": "CHU de Saint Etienne",
+              "source_path": "protocolSection.contactsLocationsModule.locations[4].facility"
+            },
+            {
+              "fact_id": "f48",
+              "quote": "Centre Hospitalier de Pau",
+              "source_path": "protocolSection.contactsLocationsModule.locations[5].facility"
+            }
+          ]
+        },
+        {
+          "text": "Des centres près de Metz et du Havre attendent aussi de commencer.",
+          "fact_ids": [
+            "f46",
+            "f49"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Des centres près de Metz et du Havre attendent aussi de commencer.",
+          "original": [
+            {
+              "fact_id": "f46",
+              "quote": "Hôpital de Mercy - CHR Metz Thionville",
+              "source_path": "protocolSection.contactsLocationsModule.locations[3].facility"
+            },
+            {
+              "fact_id": "f49",
+              "quote": "Hôpital Jacques Monod - GH du Havre",
+              "source_path": "protocolSection.contactsLocationsModule.locations[6].facility"
+            }
+          ]
+        },
+        {
+          "text": "L'étude a commencé en mai 2026 et doit se terminer vers juillet 2029.",
+          "fact_ids": [
+            "f4",
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude a commencé en mai 2026 et doit se terminer vers juillet 2029.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "2026-05-06",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            },
+            {
+              "fact_id": "f6",
+              "quote": "2029-07-31",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude est en cours de recrutement ; elle a débuté le 6 mai 2026 et son achèvement est estimé au 31 juillet 2029.",
+          "fact_ids": [
+            "f3",
+            "f4",
+            "f5",
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude est en cours de recrutement ; elle a débuté le 6 mai 2026 et son achèvement est estimé au 31 juillet 2029.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            },
+            {
+              "fact_id": "f4",
+              "quote": "2026-05-06",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            },
+            {
+              "fact_id": "f5",
+              "quote": "2029-07-31",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f6",
+              "quote": "2029-07-31",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "La Clinique Tivoli Ducos, à Bordeaux, recrute actuellement.",
+          "fact_ids": [
+            "f42",
+            "f43"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La Clinique Tivoli Ducos, à Bordeaux, recrute actuellement.",
+          "original": [
+            {
+              "fact_id": "f42",
+              "quote": "Clinique Tivoli Ducos",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            },
+            {
+              "fact_id": "f43",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
+            }
+          ]
+        },
+        {
+          "text": "L'Hôpital privé Saint-Grégoire et le Groupe Hospitalier Bretagne Sud à Lorient ne recrutent pas encore.",
+          "fact_ids": [
+            "f44",
+            "f45"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'Hôpital privé Saint-Grégoire et le Groupe Hospitalier Bretagne Sud à Lorient ne recrutent pas encore.",
+          "original": [
+            {
+              "fact_id": "f44",
+              "quote": "Hôpital privé Saint-Grégoire",
+              "source_path": "protocolSection.contactsLocationsModule.locations[1].facility"
+            },
+            {
+              "fact_id": "f45",
+              "quote": "Groupe Hospitalier Bretagne Sud - GHBS - Lorient",
+              "source_path": "protocolSection.contactsLocationsModule.locations[2].facility"
+            }
+          ]
+        },
+        {
+          "text": "L'Hôpital de Mercy du CHR Metz Thionville, à Peltre, et le CHU de Saint-Étienne ne recrutent pas encore non plus.",
+          "fact_ids": [
+            "f46",
+            "f47"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'Hôpital de Mercy du CHR Metz Thionville, à Peltre, et le CHU de Saint-Étienne ne recrutent pas encore non plus.",
+          "original": [
+            {
+              "fact_id": "f46",
+              "quote": "Hôpital de Mercy - CHR Metz Thionville",
+              "source_path": "protocolSection.contactsLocationsModule.locations[3].facility"
+            },
+            {
+              "fact_id": "f47",
+              "quote": "CHU de Saint Etienne",
+              "source_path": "protocolSection.contactsLocationsModule.locations[4].facility"
+            }
+          ]
+        },
+        {
+          "text": "C'est également le cas du Centre Hospitalier de Pau et de l'Hôpital Jacques Monod du GH du Havre, à Montivilliers.",
+          "fact_ids": [
+            "f48",
+            "f49"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "C'est également le cas du Centre Hospitalier de Pau et de l'Hôpital Jacques Monod du GH du Havre, à Montivilliers.",
+          "original": [
+            {
+              "fact_id": "f48",
+              "quote": "Centre Hospitalier de Pau",
+              "source_path": "protocolSection.contactsLocationsModule.locations[5].facility"
+            },
+            {
+              "fact_id": "f49",
+              "quote": "Hôpital Jacques Monod - GH du Havre",
+              "source_path": "protocolSection.contactsLocationsModule.locations[6].facility"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f42",
+          "quote": "Clinique Tivoli Ducos",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+        },
+        {
+          "fact_id": "f44",
+          "quote": "Hôpital privé Saint-Grégoire",
+          "source_path": "protocolSection.contactsLocationsModule.locations[1].facility"
+        },
+        {
+          "fact_id": "f45",
+          "quote": "Groupe Hospitalier Bretagne Sud - GHBS - Lorient",
+          "source_path": "protocolSection.contactsLocationsModule.locations[2].facility"
+        },
+        {
+          "fact_id": "f46",
+          "quote": "Hôpital de Mercy - CHR Metz Thionville",
+          "source_path": "protocolSection.contactsLocationsModule.locations[3].facility"
+        },
+        {
+          "fact_id": "f47",
+          "quote": "CHU de Saint Etienne",
+          "source_path": "protocolSection.contactsLocationsModule.locations[4].facility"
+        },
+        {
+          "fact_id": "f48",
+          "quote": "Centre Hospitalier de Pau",
+          "source_path": "protocolSection.contactsLocationsModule.locations[5].facility"
+        },
+        {
+          "fact_id": "f49",
+          "quote": "Hôpital Jacques Monod - GH du Havre",
+          "source_path": "protocolSection.contactsLocationsModule.locations[6].facility"
+        },
+        {
+          "fact_id": "f3",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.statusModule.overallStatus"
+        },
+        {
+          "fact_id": "f43",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
+        },
+        {
+          "fact_id": "f4",
+          "quote": "2026-05-06",
+          "source_path": "protocolSection.statusModule.startDateStruct.date"
+        },
+        {
+          "fact_id": "f6",
+          "quote": "2029-07-31",
+          "source_path": "protocolSection.statusModule.completionDateStruct.date"
+        },
+        {
+          "fact_id": "f5",
+          "quote": "2029-07-31",
+          "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+        }
+      ]
+    }
+  ],
+  "flagged_sentences": 0,
+  "scope": "Contrôle automatique des citations, références, nombres et conseils génériques. Il ne prouve pas l'exactitude du sens médical ni l'exhaustivité du résumé.",
+  "registry_id": "NCT07560852",
+  "registry_url": "https://clinicaltrials.gov/study/NCT07560852",
+  "official_title": "Impact of Endotest on Patients' Quality of Life: a Cohort Study",
+  "content_hash": "sha256:82dc3f83dbc233a5955bfe43392bcfeb0a2155548fffcfb8182794763a4e3b70",
+  "version": "explanation-v4",
+  "label": "Résumé généré par IA — voir l'original",
+  "safety_notice": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude. Discutez de toute décision avec votre médecin.",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "identification",
+      "statement": "Étude ENDOLIFE : impact de l'Endotest sur la qualité de vie des patientes, étude de cohorte.",
+      "value": null,
+      "quote": "Impact of Endotest on Patients' Quality of Life: a Cohort Study",
+      "source_path": "protocolSection.identificationModule.officialTitle"
+    },
+    {
+      "id": "f2",
+      "category": "identification",
+      "statement": "Acronyme de l'étude : ENDOLIFE.",
+      "value": null,
+      "quote": "ENDOLIFE",
+      "source_path": "protocolSection.identificationModule.acronym"
+    },
+    {
+      "id": "f3",
+      "category": "recruitment_status",
+      "statement": "Statut global : en cours de recrutement.",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.statusModule.overallStatus"
+    },
+    {
+      "id": "f4",
+      "category": "dates",
+      "statement": "Date de début réelle : 6 mai 2026.",
+      "value": "2026-05-06",
+      "quote": "2026-05-06",
+      "source_path": "protocolSection.statusModule.startDateStruct.date"
+    },
+    {
+      "id": "f5",
+      "category": "dates",
+      "statement": "Date estimée d'achèvement primaire : 31 juillet 2029.",
+      "value": "2029-07-31",
+      "quote": "2029-07-31",
+      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+    },
+    {
+      "id": "f6",
+      "category": "dates",
+      "statement": "Date estimée d'achèvement de l'étude : 31 juillet 2029.",
+      "value": "2029-07-31",
+      "quote": "2029-07-31",
+      "source_path": "protocolSection.statusModule.completionDateStruct.date"
+    },
+    {
+      "id": "f7",
+      "category": "background",
+      "statement": "L'Endotest repose sur le séquençage de nouvelle génération et des algorithmes, permettant d'identifier l'endométriose à partir d'un échantillon de salive.",
+      "value": null,
+      "quote": "This medical device is based on Next-Generation Sequencing combined with analytical algorithms and enables the identification of endometriosis from a saliva sample.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f8",
+      "category": "background",
+      "statement": "Depuis février 2025, plusieurs centres français proposent l'Endotest dans le cadre du forfait innovation.",
+      "value": null,
+      "quote": "Since February 2025, several French clinical investigation sites have been offering Endotest, developed by Ziwig, under the innovation funding.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f9",
+      "category": "background",
+      "statement": "Le financement innovation a d'abord permis l'inclusion de 2 500 patientes dans l'essai ENDOBEST, puis a été étendu à 22 500 patientes supplémentaires non incluses dans l'essai.",
+      "value": null,
+      "quote": "Initially, this innovation funding enabled 2,500 patients to be included in a clinical trial (ENDOBEST: ID-RCB 2024-A02092-45). Since the end of December 2025, it has been expanded and now covers a further 22,500 patients whose are not included in the trial.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f10",
+      "category": "purpose",
+      "statement": "Limite : l'impact de l'Endotest sur la qualité de vie, le vécu émotionnel, les stratégies d'adaptation et les parcours de soins reste insuffisamment documenté.",
+      "value": null,
+      "quote": "Despite the available data on its diagnostic performance, the impact of Endotest on patients' quality of life, their emotional experience, their coping strategies, and their care pathways remains insufficiently documented.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f11",
+      "category": "purpose",
+      "statement": "Objectif : évaluer l'impact de l'Endotest sur la qualité de vie via des auto-questionnaires validés et des données des dossiers médicaux.",
+      "value": null,
+      "quote": "This cohort study aims to assess the impact of Endotest on patients' quality of life, primarily using validated self-report questionnaires and clinical data from medical records.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f12",
+      "category": "design",
+      "statement": "Type d'étude : observationnelle.",
+      "value": null,
+      "quote": "OBSERVATIONAL",
+      "source_path": "protocolSection.designModule.studyType"
+    },
+    {
+      "id": "f13",
+      "category": "design",
+      "statement": "Modèle observationnel : cohorte.",
+      "value": null,
+      "quote": "COHORT",
+      "source_path": "protocolSection.designModule.designInfo.observationalModel"
+    },
+    {
+      "id": "f14",
+      "category": "design",
+      "statement": "Perspective temporelle : prospective.",
+      "value": null,
+      "quote": "PROSPECTIVE",
+      "source_path": "protocolSection.designModule.designInfo.timePerspective"
+    },
+    {
+      "id": "f15",
+      "category": "duration",
+      "statement": "Durée cible : 16 mois.",
+      "value": "16 months",
+      "quote": "16 Months",
+      "source_path": "protocolSection.designModule.targetDuration"
+    },
+    {
+      "id": "f16",
+      "category": "design",
+      "statement": "Effectif de recrutement de type estimé (nombre non fourni).",
+      "value": null,
+      "quote": "ESTIMATED",
+      "source_path": "protocolSection.designModule.enrollmentInfo.type"
+    },
+    {
+      "id": "f17",
+      "category": "arms",
+      "statement": "Groupe unique : cohorte endométriose réalisant le Ziwig ENDOTEST®.",
+      "value": null,
+      "quote": "Endometriosis cohort performing Ziwig ENDOTEST®",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+    },
+    {
+      "id": "f18",
+      "category": "intervention",
+      "statement": "Intervention : questionnaires EHP 5+6, RAND-36 et visites de suivi à 6 et 12 mois.",
+      "value": null,
+      "quote": "EHP 5+6, RAND-36 et 6 and 12 months follow-up visits",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+    },
+    {
+      "id": "f19",
+      "category": "primary_outcome",
+      "statement": "Critère principal : score de qualité de vie spécifique à l'endométriose EHP-5+6 (11 items), de 0 à 44, score plus élevé = pire.",
+      "value": null,
+      "quote": "Endometriosis-specific quality of life score on the EHP-5 + 6 questionnaire (Endometriosis Health Profile - 11 items).\n\nScore goes from 0 to 44. Higher the score is, worse the outcome is.",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+    },
+    {
+      "id": "f20",
+      "category": "primary_outcome",
+      "statement": "Temps de mesure EHP-5+6 : J1, 6 mois et 12 mois.",
+      "value": null,
+      "quote": "Day 1, 6 months and 12 months.",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+    },
+    {
+      "id": "f21",
+      "category": "primary_outcome",
+      "statement": "Critère principal : score de chacune des 8 dimensions du RAND-36, de 0 à 100, score plus élevé = meilleur.",
+      "value": null,
+      "quote": "Score for each of the 8 dimensions of quality of life on the RAND-36 questionnaire (declined version of the 36-Item Short Form Survey (SF-36)) Score goes from 0 to 100 for each ones of the 8 dimensions. Higher the score is, better the outocome is.",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].description"
+    },
+    {
+      "id": "f22",
+      "category": "primary_outcome",
+      "statement": "Temps de mesure RAND-36 : J1, 6 mois et 12 mois.",
+      "value": null,
+      "quote": "Day 1, 6 months and 12 months",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].timeFrame"
+    },
+    {
+      "id": "f23",
+      "category": "primary_outcome",
+      "statement": "Critère principal : facteurs associés au niveau de qualité de vie EHP-5+6 à 6 mois.",
+      "value": null,
+      "quote": "Factors associated with the level of endometriosis-specific quality of life (EHP-5+6 (Endometriosis Health Profile - 11 items)) at 6 months.",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].description"
+    },
+    {
+      "id": "f24",
+      "category": "primary_outcome",
+      "statement": "Critère principal : facteurs associés au niveau des 8 dimensions de qualité de vie générale RAND-36 à 6 mois.",
+      "value": null,
+      "quote": "Factors associated with the level of each of the 8 dimensions of general quality of life (RAND-36 (declined version of the 36-Item Short Form Survey (SF-36)) at 6 months.",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[3].description"
+    },
+    {
+      "id": "f25",
+      "category": "secondary_outcome",
+      "statement": "Critère secondaire : score Brief-COPE (1 à 4 pour 3 sous-échelles), sans corrélation directe avec un meilleur/pire résultat, à 6 mois.",
+      "value": null,
+      "quote": "Brief-COPE score (Brief Coping Orientation to Problems Experienced) Score goes from 1 to 4 for the 3 subscales (Problem Focussed, Emotion Focussed, Avoidant) There is no direct correlation between higher/lower scores and better/worse outcomes",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+    },
+    {
+      "id": "f26",
+      "category": "secondary_outcome",
+      "statement": "Critère secondaire : nombre de patientes débutant un programme d'AMP (environ 1 an).",
+      "value": null,
+      "quote": "Number of patients starting an assisted reproductive technology (ART) treatment programme",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].description"
+    },
+    {
+      "id": "f27",
+      "category": "secondary_outcome",
+      "statement": "Critère secondaire : nombre de patientes dont le plan de traitement d'AMP est modifié.",
+      "value": null,
+      "quote": "Number of patients for whom the ART treatment plan is amended (e.g. switching from intrauterine insemination to IVF, surgery)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].description"
+    },
+    {
+      "id": "f28",
+      "category": "secondary_outcome",
+      "statement": "Critère secondaire : questionnaire personnalisé sur les réactions émotionnelles immédiates, à 1 mois.",
+      "value": null,
+      "quote": "Personalised questionnaire on immediate emotional reactions",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].description"
+    },
+    {
+      "id": "f29",
+      "category": "secondary_outcome",
+      "statement": "Critère secondaire : nombre et type d'examens ou procédures supplémentaires (échographie, IRM, cœlioscopie, etc.).",
+      "value": null,
+      "quote": "Number and type of additional tests or procedures performed (ultrasound, MRI, laparoscopy, etc.).",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].description"
+    },
+    {
+      "id": "f30",
+      "category": "secondary_outcome",
+      "statement": "Critère secondaire : initiation ou modification des traitements (hormonaux, antalgiques, etc.).",
+      "value": null,
+      "quote": "Initiation or modification of treatments (hormonal, pain relievers, etc.).",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].description"
+    },
+    {
+      "id": "f31",
+      "category": "secondary_outcome",
+      "statement": "Critère secondaire : score d'anxiété EVA de 0 à 100, score plus bas = meilleur, à 1 mois.",
+      "value": null,
+      "quote": "Visual Analog Scale Anxiety Score Score goes from 0 to 100 Lower the score is, better the outcome is",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[6].description"
+    },
+    {
+      "id": "f32",
+      "category": "secondary_outcome",
+      "statement": "Critère secondaire : comparer la prise en charge des patientes avec Endotest positif entre pays participants (type de couverture et délai d'attente).",
+      "value": null,
+      "quote": "Compare the care provided to patients with a positive Endotest result across participating countries.",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[7].measure"
+    },
+    {
+      "id": "f33",
+      "category": "secondary_outcome",
+      "statement": "Critère secondaire : score Convergences de douleur pelvi-périnéale de 0 à 10, plus bas = meilleur, à J1 et 12 mois.",
+      "value": null,
+      "quote": "Convergences Score for Pelvic-Perineal Pain Score goes from 0 to 10 Lower the score is, better the outcome is.",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[8].description"
+    },
+    {
+      "id": "f34",
+      "category": "inclusion",
+      "statement": "Inclusion : femmes avec prescription d'Endotest, âgées de 18 à 43 ans, ayant signé le consentement, affiliées à la sécurité sociale française ou assurées à l'étranger.",
+      "value": null,
+      "quote": "* Women with a prescription for Endotest\n* Women aged 18 to 43\n* Who have dated and signed the consent form\n* Affiliated with the French healthcare system or covered by health insurance abroad",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f35",
+      "category": "exclusion",
+      "statement": "Exclusion : contre-indications à l'Endotest (grossesse en cours, antécédent de cancer ou VIH, infection active lors du prélèvement de salive).",
+      "value": null,
+      "quote": "1. Current pregnancy;\n  2. Medical history of cancer or HIV infection;\n  3. Active infection at the time of saliva collection;",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f36",
+      "category": "exclusion",
+      "statement": "Exclusion : difficulté importante à lire et comprendre la langue du pays.",
+      "value": null,
+      "quote": "* Significant difficulty reading and understanding the language of the country in which the participant is located.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f37",
+      "category": "population",
+      "statement": "Sexe : féminin.",
+      "value": null,
+      "quote": "FEMALE",
+      "source_path": "protocolSection.eligibilityModule.sex"
+    },
+    {
+      "id": "f38",
+      "category": "population",
+      "statement": "Âge minimum : 18 ans.",
+      "value": "18 years",
+      "quote": "18 Years",
+      "source_path": "protocolSection.eligibilityModule.minimumAge"
+    },
+    {
+      "id": "f39",
+      "category": "population",
+      "statement": "Âge maximum : 43 ans.",
+      "value": "43 years",
+      "quote": "43 Years",
+      "source_path": "protocolSection.eligibilityModule.maximumAge"
+    },
+    {
+      "id": "f40",
+      "category": "population",
+      "statement": "Population : patientes atteintes d'endométriose pour lesquelles un Endotest est prescrit.",
+      "value": null,
+      "quote": "Patient with endometriosis for whom an Endotest is prescribed",
+      "source_path": "protocolSection.eligibilityModule.studyPopulation"
+    },
+    {
+      "id": "f41",
+      "category": "design",
+      "statement": "Méthode d'échantillonnage : probabiliste.",
+      "value": null,
+      "quote": "PROBABILITY_SAMPLE",
+      "source_path": "protocolSection.eligibilityModule.samplingMethod"
+    },
+    {
+      "id": "f42",
+      "category": "location",
+      "statement": "Centre : Clinique Tivoli Ducos, Bordeaux (France).",
+      "value": null,
+      "quote": "Clinique Tivoli Ducos",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+    },
+    {
+      "id": "f43",
+      "category": "location",
+      "statement": "Le centre de Bordeaux recrute.",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].status"
+    },
+    {
+      "id": "f44",
+      "category": "location",
+      "statement": "Centre : Hôpital privé Saint-Grégoire (pas encore en recrutement).",
+      "value": null,
+      "quote": "Hôpital privé Saint-Grégoire",
+      "source_path": "protocolSection.contactsLocationsModule.locations[1].facility"
+    },
+    {
+      "id": "f45",
+      "category": "location",
+      "statement": "Centre : GHBS Lorient (pas encore en recrutement).",
+      "value": null,
+      "quote": "Groupe Hospitalier Bretagne Sud - GHBS - Lorient",
+      "source_path": "protocolSection.contactsLocationsModule.locations[2].facility"
+    },
+    {
+      "id": "f46",
+      "category": "location",
+      "statement": "Centre : Hôpital de Mercy - CHR Metz Thionville, Peltre (pas encore en recrutement).",
+      "value": null,
+      "quote": "Hôpital de Mercy - CHR Metz Thionville",
+      "source_path": "protocolSection.contactsLocationsModule.locations[3].facility"
+    },
+    {
+      "id": "f47",
+      "category": "location",
+      "statement": "Centre : CHU de Saint Etienne (pas encore en recrutement).",
+      "value": null,
+      "quote": "CHU de Saint Etienne",
+      "source_path": "protocolSection.contactsLocationsModule.locations[4].facility"
+    },
+    {
+      "id": "f48",
+      "category": "location",
+      "statement": "Centre : Centre Hospitalier de Pau (pas encore en recrutement).",
+      "value": null,
+      "quote": "Centre Hospitalier de Pau",
+      "source_path": "protocolSection.contactsLocationsModule.locations[5].facility"
+    },
+    {
+      "id": "f49",
+      "category": "location",
+      "statement": "Centre : Hôpital Jacques Monod - GH du Havre, Montivilliers (pas encore en recrutement).",
+      "value": null,
+      "quote": "Hôpital Jacques Monod - GH du Havre",
+      "source_path": "protocolSection.contactsLocationsModule.locations[6].facility"
+    }
+  ],
+  "rejected_facts": [],
+  "readability": {
+    "original": {
+      "lang": "en",
+      "score": 19.31,
+      "raw_score": 19.31,
+      "level": "university_graduate",
+      "method": "flesch_reading_ease",
+      "approximate": true,
+      "words": 212
+    },
+    "simple": {
+      "lang": "fr",
+      "score": 64.3,
+      "raw_score": 64.3,
+      "level": "grade_8_9",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 419
+    },
+    "detailed": {
+      "lang": "fr",
+      "score": 44.69,
+      "raw_score": 44.69,
+      "level": "university",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 794
+    }
+  },
+  "verification": {
+    "simple": {
+      "fact_sentences_checked": 30,
+      "fact_sentences_validated": 30,
+      "fact_sentences_flagged": 0
+    },
+    "detailed": {
+      "fact_sentences_checked": 36,
+      "fact_sentences_validated": 36,
+      "fact_sentences_flagged": 0
+    },
+    "facts_extracted": 49,
+    "quotes_found_in_registry": 49
+  },
+  "hidden_simple_sentences": 0,
+  "simple_text_issues": [],
+  "sentence_lengths": {
+    "simple": {
+      "sentence_count": 33,
+      "mean_sentence_words": 12.7,
+      "max_sentence_words": 18,
+      "sentences_over_15_words": 4
+    },
+    "detailed": {
+      "sentence_count": 41,
+      "mean_sentence_words": 19.37,
+      "max_sentence_words": 35,
+      "sentences_over_15_words": 29
+    }
+  }
+}

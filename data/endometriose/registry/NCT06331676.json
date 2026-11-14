@@ -1,0 +1,350 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06331676",
+      "orgStudyIdInfo": {
+        "id": "69HCL23_1120"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2023-A02339-36",
+          "type": "OTHER",
+          "domain": "ID RCB"
+        }
+      ],
+      "organization": {
+        "fullName": "Hospices Civils de Lyon",
+        "class": "OTHER"
+      },
+      "briefTitle": "Developing a Complex ex Vivo Endometrial Tissue Model to Improve Endometriosis Care",
+      "officialTitle": "Developing a Complex ex Vivo Endometrial Tissue Model Based on Patient Biopsies to Assess and Optimise the Response to Current and Potential Treatments for Endometriosis",
+      "acronym": "OTEndo"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-01",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2024-06-21",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-03-21",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-03-21",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2024-02-09",
+      "studyFirstSubmitQcDate": "2024-03-19",
+      "studyFirstPostDateStruct": {
+        "date": "2024-03-26",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-01-28",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-01-30",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Hospices Civils de Lyon",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Endometriosis is a chronic gynaecological disease characterised by the growth of endometrium outside the uterus. It affects 10% of childbearing age women.\n\nThere is no cure for endometriosis. Hormonal treatments should be the first line therapy. The benefit-risk ratio of symptomatic treatment with hormone therapy varies greatly from one woman to another. The pathophysiology of endometriosis and the mechanisms of action of these treatments are still poorly understood. This may be due to the lack of an optimal experimental model for studying the disease.\n\nThe aim of this project is to develop a complex ex vivo endometrial model recapitulating the organisation and properties of the human endometrium using innovative tissue bioengineering methods. This model will make it possible to develop a pre-clinical approach that predicts individual response to different types of hormonal treatment in order to optimise therapeutic choices and provide a better understanding of the effects of these treatments."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Endometriosis"
+      ],
+      "keywords": [
+        "endometriosis",
+        "tissue bioengineering",
+        "hormonal therapies"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "interventionModelDescription": "Participants enrolled in this study will be given an eutopic and ectopic endometrium biopsies, blood and peritoneal fluid sampling and should answer to a questionnaire on menstrual health and history of hormone treatments for the research purpose..",
+        "primaryPurpose": "BASIC_SCIENCE",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 90,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Endometriosis",
+          "type": "EXPERIMENTAL",
+          "description": "Women with endometriosis who have an indication for gynaecological surgery",
+          "interventionNames": [
+            "Procedure: Tissue collection",
+            "Other: Data collection"
+          ]
+        },
+        {
+          "label": "Control",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "Women with no endometrial pathology who have an indication for gynaecological surgery",
+          "interventionNames": [
+            "Procedure: Tissue collection",
+            "Other: Data collection"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "PROCEDURE",
+          "name": "Tissue collection",
+          "description": "Eutopic and ectopic endometrium biopsies, additional blood and peritoneal fluid sampling",
+          "armGroupLabels": [
+            "Control",
+            "Endometriosis"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "Data collection",
+          "description": "Questionnaire on menstrual health and history of hormone treatments for the research purpose",
+          "armGroupLabels": [
+            "Control",
+            "Endometriosis"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Viability of all the cells forming the complex endometrial tissue generated ex vivo by tissue bioengineering.",
+          "description": "The viability of all the cells forming the complex endometrial tissue generated ex vivo by tissue bioengineering will be assessed either by flow cytometry (labelling with propidium iodide or 7-AAD) or by immunofluorescence (with lipophilic carbocyanine dyes). The scientists involved in the project reserve the right to modify these labelling techniques and the markers mentioned, depending on the technical and logistical challenges encountered during the tissue bioengineering stages.",
+          "timeFrame": "through study completion, an average of 18 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Change in protein expression",
+          "description": "Comparing changes in protein expression in the model of complex endometrial tissue generated ex vivo by tissue bioengineering (eutopic endometrium) in each donor, between control and endometriosis groups and between eutopic and ectopic endometrium in endometriosis group.",
+          "timeFrame": "through study completion, an average of 18 months"
+        },
+        {
+          "measure": "Change in gene expression",
+          "description": "Comparing changes in gene expression in the model of complex endometrial tissue generated ex vivo by tissue bioengineering (eutopic endometrium) in each donor, between control and endometriosis groups and between eutopic and ectopic endometrium in endometriosis group.",
+          "timeFrame": "through study completion, an average of 18 months"
+        },
+        {
+          "measure": "Change in inflammation",
+          "description": "The concentration (expressed in pg/gl) of the following cytokines will be measured using Luminex technology (Bio-Plex 200 analyser): Interleukin (IL) 1β, IL-1RA, IL-2, IL-2R, IL-4, IL-5, IL-6, IL-7, IL-8, IL-10, IL-12p40/p70, IL-13, IL-15, IL-17, Tumor Necrosis Factor TNFα, interferons (IFN) IFN-α, IFN-γ, Granulocyte-Macrophage Colony Stimulating Factor GM-CSF, Macrophage Inflammatory Protein MIP-1α, MIP-1β, Interferon gamma-induced protein 10 IP-10, Eotaxin, RANTES, and Monocyte Chemoattractant Protein-1 MCP-1.\n\nChanges in these inflammation markers concentration in the model of complex endometrial tissue generated ex vivo by tissue bioengineering (eutopic endometrium) in each donor, between control and endometriosis groups and between eutopic and ectopic endometrium in endometriosis group will be assessed.",
+          "timeFrame": "through study completion, an average of 18 months"
+        },
+        {
+          "measure": "Change in histological tissue structure",
+          "description": "Comparing changes in histological tissue structure (density of glands open to the lumen and glands located in the basal layer of the endometrium expressed in number of glands/cm3 of tissue, measured with an haematoxiline-eosin stainings and using Image J software) in the model of complex endometrial tissue generated ex vivo by tissue bioengineering (eutopic endometrium) in each donor, between control and endometriosis groups and between eutopic and ectopic endometrium in endometriosis group.",
+          "timeFrame": "through study completion, an average of 18 months"
+        },
+        {
+          "measure": "Change in histological tissue structure",
+          "description": "Comparing changes in histological tissue structure (thickness of the endometrium expressed in micrometer) in the model of complex endometrial tissue generated ex vivo by tissue bioengineering (eutopic endometrium) in each donor, between control and endometriosis groups and between eutopic and ectopic endometrium in endometriosis group.",
+          "timeFrame": "through study completion, an average of 18 months"
+        },
+        {
+          "measure": "Change in tissue elasticity",
+          "description": "Comparing changes in tissue elasticity by assessing the speed of shear waves in the model of complex endometrial tissue generated ex vivo by tissue bioengineering (eutopic endometrium) in each donor, between control and endometriosis groups and between eutopic and ectopic endometrium in endometriosis group.",
+          "timeFrame": "through study completion, an average of 18 months"
+        },
+        {
+          "measure": "Change in steroid hormone physiology",
+          "description": "Measurement of steroid hormones concentration levels in blood and comparison between control and endometriosis groups.\n\nSteroid hormones assays will be carried out using ELISA® technologies. The following hormones will be measured: prolactin, Luteinizing Hormone (LH), estradiol (E2), estrone, progesterone and Sex hormone-binding globulin SHBG. The unit of measurement is pg/ml for all hormones.",
+          "timeFrame": "At baseline"
+        },
+        {
+          "measure": "Steroid hormones in peritoneal fluid",
+          "description": "Measurement of steroid hormones concentration levels in peritoneal fluid and comparison between control and endometriosis groups.\n\nSteroid hormones assays will be carried out using ELISA® technologies. The following hormones will be measured: prolactin, Luteinizing Hormone (LH), estradiol (E2), estrone, progesterone and Sex hormone-binding globulin SHBG. The unit of measurement is pg/ml for all hormones.",
+          "timeFrame": "At baseline"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Female\n* People aged between 18 and 50\n* Person who has or has had hormonal contraceptive treatment\n* A person who has given written consent\n* Person diagnosed with a benign gynaecological pathology not affecting the endometrium and requiring hysterectomy, hysteroscopy or laparoscopy or with a diagnosis of endometriosis and requiring laparoscopy or hysterectomy\n* Person affiliated to the french social security\n\nExclusion Criteria:\n\n* Pregnant at the time of sampling or within 3 months prior to sampling\n* Breast-feeding women\n* Women undergoing physiological menopause\n* Anyone who has received hormonal treatment with hormones other than steroids in the three months prior to sampling\n* Anyone with a non-hormonal contraceptive intrauterine device (copper coil)\n* Anyone with a personal history of cancer of the breast, ovary, endometrium or cervix\n* People with Lynch syndrome\n* Persons under legal protection (guardianship, curatorship)\n* Persons deprived of their liberty by judicial or administrative decision\n* Persons with a body mass index (BMI) of less than 18.5 or more than 30",
+      "healthyVolunteers": false,
+      "sex": "FEMALE",
+      "minimumAge": "18 Years",
+      "maximumAge": "50 Years",
+      "stdAges": [
+        "ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "centralContacts": [
+        {
+          "name": "Charles-André PHILIP, M.D., PhD",
+          "role": "CONTACT",
+          "phone": "04 27 85 51 70",
+          "phoneExt": "+33",
+          "email": "charles-andre.philip01@chu-lyon.fr"
+        },
+        {
+          "name": "Axelle BRULPORT, PhD",
+          "role": "CONTACT",
+          "email": "axelle.brulport@inserm.fr"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Hôpital Femme Mère Enfant / GHE",
+          "status": "RECRUITING",
+          "city": "Bron",
+          "zip": "69500",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Charles-André PHILIP, MD, PhD",
+              "role": "CONTACT",
+              "phone": "04 27 85 51 70",
+              "phoneExt": "+33",
+              "email": "charles-andre.philip01@chu-lyon.fr"
+            }
+          ],
+          "geoPoint": {
+            "lat": 45.73865,
+            "lon": 4.91303
+          }
+        },
+        {
+          "facility": "Hôpital de la Croix-Rousse / GHN",
+          "status": "RECRUITING",
+          "city": "Lyon",
+          "zip": "69004",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Gil DUBERNARD, MD, PhD",
+              "role": "CONTACT",
+              "phone": "04 72 07 16 42",
+              "phoneExt": "+33",
+              "email": "gil.dubernard@chu-lyon.fr"
+            }
+          ],
+          "geoPoint": {
+            "lat": 45.74906,
+            "lon": 4.84789
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-11-13"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D004715",
+          "term": "Endometriosis"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D014015",
+          "term": "Tissue Banks"
+        },
+        {
+          "id": "D003625",
+          "term": "Data Collection"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D018070",
+          "term": "Biological Specimen Banks"
+        },
+        {
+          "id": "D006268",
+          "term": "Health Facilities"
+        },
+        {
+          "id": "D005159",
+          "term": "Health Care Facilities Workforce and Services"
+        },
+        {
+          "id": "D004812",
+          "term": "Epidemiologic Methods"
+        },
+        {
+          "id": "D008919",
+          "term": "Investigative Techniques"
+        },
+        {
+          "id": "D017531",
+          "term": "Health Care Evaluation Mechanisms"
+        },
+        {
+          "id": "D011787",
+          "term": "Quality of Health Care"
+        },
+        {
+          "id": "D017530",
+          "term": "Health Care Quality, Access, and Evaluation"
+        },
+        {
+          "id": "D011634",
+          "term": "Public Health"
+        },
+        {
+          "id": "D004778",
+          "term": "Environment and Public Health"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

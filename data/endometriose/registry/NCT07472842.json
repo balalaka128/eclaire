@@ -1,0 +1,254 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07472842",
+      "orgStudyIdInfo": {
+        "id": "ENDO URG"
+      },
+      "organization": {
+        "fullName": "Centre Hospitalier Intercommunal Creteil",
+        "class": "OTHER"
+      },
+      "briefTitle": "Study on the Outcomes of Patients Treated in Gynecological Emergency Departments for Pelvic Endometriosis or Suspected Pelvic Endometriosis",
+      "officialTitle": "Study on the Outcomes of Patients Treated in Gynecological Emergency Departments for Pelvic Endometriosis or Suspected Pelvic Endometriosis"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-08",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-10-16",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2026-01-15",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2026-11-15",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-08-25",
+      "studyFirstSubmitQcDate": "2026-03-12",
+      "studyFirstPostDateStruct": {
+        "date": "2026-03-16",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-08-25",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-08-26",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Centre Hospitalier Intercommunal Creteil",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Adult patients consulting the gynecological emergency department of CHI Créteil during the inclusion period for endometriosis or symptoms suggestive of endometriosis",
+      "detailedDescription": "Endometriosis is defined as the presence outside the uterine cavity of tissue similar to the uterine mucosa, which will be affected by hormonal changes during each subsequent menstrual cycle. Endometriosis is thus responsible for pelvic pain, which can be particularly incapacitating, as well as other symptoms depending on the location of the lesions. In some cases, endometriosis is also responsible for infertility. Symptoms have a considerable impact on the quality of life of sufferers, affecting not only their personal and marital lives, but also their professional and social lives."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Endometriosis",
+        "Pelvic Pain Syndrome",
+        "Chronic Gynaecological Disease"
+      ],
+      "keywords": [
+        "infertility",
+        "dysmenorrhea",
+        "pelvic pain"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "DIAGNOSTIC",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 200,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Impact of emergency room care on endometriosis or its diagnosis",
+          "type": "OTHER",
+          "interventionNames": [
+            "Diagnostic Test: Emergency care for endometriosis"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DIAGNOSTIC_TEST",
+          "name": "Emergency care for endometriosis",
+          "description": "Emergency care for endometriosis\n\n* Introduction of specific treatment for endometriosis\n* Scheduled or completed specialist consultation (gynecologist, surgeon, midwife, radiologist)\n* Pelvic imaging examination scheduled or completed since the gynecological emergency consultation",
+          "armGroupLabels": [
+            "Impact of emergency room care on endometriosis or its diagnosis"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Assessing the impact of treatment in gynecological emergency departments on patients with endometriosis or suspected endometriosis",
+          "description": "Composite criteria : number of specific hormonal or analgesic treatment introduiced for endometriosis according to ESHRE guideline endometriosis",
+          "timeFrame": "At 3 months"
+        },
+        {
+          "measure": "Assessing the impact of treatment in gynecological emergency departments on patients with endometriosis or suspected endometriosis",
+          "description": "Composite criteria : number of scheduled or completed specialist consultation (gynaecologist, surgeon, midwife, radiologist)",
+          "timeFrame": "At 3 months"
+        },
+        {
+          "measure": "Assessing the impact of treatment in gynecological emergency departments on patients endometriosis or suspected endometriosis",
+          "description": "Composite criteria : number of Pelvic imaging recommanded for diagnostic or follow up of endometriosis, according to ESHRE guideline, scheduled or completed since the gynecological emergency consultation",
+          "timeFrame": "At 3 months"
+        },
+        {
+          "measure": "Assessing the impact of deprivation on the future of patients after consultation at gynaecological emergency departments.",
+          "description": "EPICE Scores (Evaluation of Deprivation and Inequalities in Health Examination Centers)",
+          "timeFrame": "At 3 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria :\n\n* Adult patient (aged 18 or over)\n* Patient consulting the gynecological emergency department at Créteil Hospital for\n* Known endometriosis or\n* Symptoms suggestive of endometriosis: dysmenorrhea, pelvic pain, cyclic dysuria, dyspareunia, cyclic dyschezia, infertility, rectal bleeding, chest pain, catamenial hematuria\n* Patient who speaks French and is able to understand the information sheet\n\nExclusion Criteria:\n\n* Minor or menopausal patient\n* Pregnant and breastfeeding patient\n* Other reason for consultation\n* Patient refusal\n* Patient not affiliated with a social security system\n* Patient cannot be contacted for the 3-months questionnaire",
+      "healthyVolunteers": false,
+      "sex": "FEMALE",
+      "genderBased": true,
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "centralContacts": [
+        {
+          "name": "Yann SALHI, MD",
+          "role": "CONTACT",
+          "phone": "01 57 02 20 00",
+          "phoneExt": "8456",
+          "email": "yann.salhi@chicreteil.fr"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "CHI Créteil",
+          "status": "RECRUITING",
+          "city": "Créteil",
+          "zip": "94000",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Yann SAHLI, MD",
+              "role": "CONTACT",
+              "phone": "01 57 02 20 00",
+              "email": "yann.sahli@chicreteil.fr"
+            }
+          ],
+          "geoPoint": {
+            "lat": 48.79266,
+            "lon": 2.46569
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-11-13"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D004715",
+          "term": "Endometriosis"
+        },
+        {
+          "id": "D007246",
+          "term": "Infertility"
+        },
+        {
+          "id": "D004412",
+          "term": "Dysmenorrhea"
+        },
+        {
+          "id": "D017699",
+          "term": "Pelvic Pain"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        },
+        {
+          "id": "D008599",
+          "term": "Menstruation Disturbances"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        },
+        {
+          "id": "D010146",
+          "term": "Pain"
+        },
+        {
+          "id": "D009461",
+          "term": "Neurologic Manifestations"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

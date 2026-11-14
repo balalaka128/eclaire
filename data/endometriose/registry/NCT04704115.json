@@ -1,0 +1,219 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04704115",
+      "orgStudyIdInfo": {
+        "id": "2019_43"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2020-A02354-35",
+          "type": "OTHER",
+          "domain": "ID-RCB number,ANSM"
+        }
+      ],
+      "organization": {
+        "fullName": "University Hospital, Lille",
+        "class": "OTHER"
+      },
+      "briefTitle": "The Therapy of Large Endometrioma",
+      "officialTitle": "Evaluate the Therapy of Large Ovarian Endometrioma",
+      "acronym": "ENDOKYSTE"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-12",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2021-01-21",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2026-12",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2026-12",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2021-01-07",
+      "studyFirstSubmitQcDate": "2021-01-07",
+      "studyFirstPostDateStruct": {
+        "date": "2021-01-11",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-12-17",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-12-23",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "University Hospital, Lille",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Endometrioma's prevalence is between 23 and 55%. It causes pelvic pain, decrease fertility and ovarian reserve.\n\nCurrently, there's no recommendation about large endometrioma's treatment and there's no information on the best treatment to limit recurrences, preserve fertility and ovarian reserve.\n\nIn Lille university hospital, simple laparoscopic drainage associated with hormonal therapy is practiced to reduce the risk of cystectomy.\n\nThis protocol will be evaluated with an observational and prospective study, including women of childbearing age having endometrioma measuring 6 cm or above.\n\nThe aim of this study is to assess if cyst drainage associated with GnRH agonist, could decrease endometrioma recurrences, deleterious effect on ovarian reserve and evaluate impact on anti-mullerian hormone"
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Endometrioma",
+        "Endometriosis Ovary"
+      ],
+      "keywords": [
+        "Endometriomas measuring 6 cm or more",
+        "Ovarian Endometrioma",
+        "laparoscopic drainage",
+        "recurrence",
+        "AMH",
+        "GnRH agonist therapy"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": false,
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 62,
+        "type": "ESTIMATED"
+      }
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Rate of Recurrence of cyst ≥ 3 cm determined by MRI or pelvic ultrasonography (US)",
+          "timeFrame": "at 3 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "The impact of the ovarian reserve postoperative",
+          "description": "Compare the dosages of anti-mullerian hormone (AMH) preoperative and postoperative at 3 months",
+          "timeFrame": "at 3 months"
+        },
+        {
+          "measure": "The number of re-operation",
+          "timeFrame": "at 4 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Endometrioma size ≥ 6cm determined by MRI or ultrasonography\n* Women with isolated endometrioma or other extraovarian endometriosis: peritoneal, infiltrating endometriotic lesions and adenomyosis.\n* Cyst single or bilateral\n\nExclusion Criteria:\n\n* Cyst with radiographic or macroscopic in laparoscopy atypia\n* Pregnancy\n* Patient with contraindication to GnRH agonist (Enantone® 3,75 mg et Decapeptyl® 3 mg)\n* Patient with contraindication to laparoscopy\n* Patient with contraindication to general anesthesia\n* Subject refusing to participate in the study",
+      "healthyVolunteers": false,
+      "sex": "FEMALE",
+      "genderBased": true,
+      "genderDescription": "Women",
+      "minimumAge": "18 Years",
+      "maximumAge": "40 Years",
+      "stdAges": [
+        "ADULT"
+      ],
+      "studyPopulation": "Women presenting at a surgical consultation for the management of an endometrioma of 6cm or more",
+      "samplingMethod": "PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "centralContacts": [
+        {
+          "name": "Chrytèle RUBOD, MD,PhD",
+          "role": "CONTACT",
+          "phone": "0320445962",
+          "phoneExt": "+33",
+          "email": "chrystele.rubod@chru-lille.fr"
+        }
+      ],
+      "overallOfficials": [
+        {
+          "name": "Chrytèle RUBOD, MD,PhD",
+          "affiliation": "University Hospital, Lille",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Hop Jeanne de Flandre Chu Lille",
+          "status": "RECRUITING",
+          "city": "Lisle-sur-Tarn",
+          "zip": "59037",
+          "country": "France",
+          "contacts": [
+            {
+              "role": "CONTACT",
+              "phone": "0320445962"
+            }
+          ],
+          "geoPoint": {
+            "lat": 43.85347,
+            "lon": 1.80983
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-11-13"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D004715",
+          "term": "Endometriosis"
+        },
+        {
+          "id": "D012008",
+          "term": "Recurrence"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        },
+        {
+          "id": "D020969",
+          "term": "Disease Attributes"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

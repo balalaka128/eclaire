@@ -1,0 +1,278 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07243587",
+      "orgStudyIdInfo": {
+        "id": "Cli-Tiv-01-2021"
+      },
+      "organization": {
+        "fullName": "Clinique Tivoli Ducos",
+        "class": "OTHER"
+      },
+      "briefTitle": "Cohort of the Franco-European Multidisciplinary Institute of Endometriosis",
+      "officialTitle": "Cohort of the Franco-European Multidisciplinary Institute of Endometriosis",
+      "acronym": "IFEMEndo"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2021-02-01",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2036-02",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2036-02",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2021-06-17",
+      "studyFirstSubmitQcDate": "2025-11-17",
+      "studyFirstPostDateStruct": {
+        "date": "2025-11-24",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-11-17",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-11-24",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Clinique Tivoli Ducos",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Endometriosis is a chronic benign gynecological condition affecting 5 to 10% of women of reproductive age, often responsible for pelvic pain, digestive symptoms, and infertility, leading to a significant reduction in quality of life. Despite its high prevalence, the long-term outcomes of different medical and surgical treatments remain poorly documented.\n\nThe IFEMENDO study is a prospective, observational, single-center, non-interventional cohort conducted at the Endometriosis Center of Clinique Tivoli-Ducos in Bordeaux, France. The objective is to evaluate the long-term efficacy of various therapeutic strategies-both medical and surgical-in terms of symptom improvement, quality of life, recurrence, and fertility outcomes.\n\nWomen with histologically or radiologically confirmed pelvic endometriosis are invited to participate. Data are collected through standardized questionnaires at baseline and at 1, 3, 5, 7, and 10 years after inclusion, either via the secure NO ENDO online platform or in paper form. The study will contribute to a better understanding of the natural history of endometriosis and the long-term effectiveness of different treatment approaches, ultimately supporting improvements in clinical management and patient care.",
+      "detailedDescription": "Detailed Description\n\nThe IFEMENDO study is an observational, single-center, non-interventional, prospective cohort conducted at the Endometriosis Center of Clinique Tivoli-Ducos in Bordeaux, France. The study aims to evaluate the long-term efficacy of various medical and surgical treatments for deep pelvic endometriosis in terms of symptom improvement, quality of life, recurrence rate, and fertility outcomes.\n\nEndometriosis is a benign but chronic gynecological condition affecting 5 to 10% of women of reproductive age, most of whom are professionally active. It can cause pelvic pain of varying duration and intensity, digestive dysfunction, and infertility, leading to significant deterioration in quality of life and social well-being. Diagnosis is often delayed for several years after symptom onset, which explains the high prevalence of advanced stages and deep localizations at the time of diagnosis. Despite its frequency, the natural history of endometriosis and long-term outcomes after treatment remain poorly documented. Existing studies are mostly randomized trials with small sample sizes or retrospective series from single surgical teams, with follow-up rarely exceeding two or three years.\n\nThis study will include all women with histologically or radiologically confirmed pelvic endometriosis seen in consultation or operated on at the Endometriosis Center. After obtaining non-opposition consent, each participant will complete a baseline questionnaire including medical and surgical history, endometriosis-related symptoms, fertility status, and quality of life. In the case of surgery, the surgeon will complete a detailed form describing disease localization, surgical procedures performed, and any postoperative complications.\n\nParticipants will then be invited to complete follow-up questionnaires at 1, 3, 5, 7, and 10 years after inclusion. These follow-up questionnaires will cover the same domains: symptoms, fertility, and quality of life. Data will be collected through the secure NO ENDO online platform or, if preferred, on paper forms later transcribed into the electronic database by trained clinical research associates.\n\nRegistry Procedures and Quality Assurance\n\nA quality assurance plan has been implemented to ensure the validity, reliability, and completeness of data collected in the registry. Data validation procedures include automated range and consistency checks at the time of data entry, as well as periodic manual reviews. Source data verification will be performed by comparing data entered in the NO ENDO system against medical records and operative reports.\n\nStandard Operating Procedures are in place to guide all registry activities, including patient recruitment, informed consent documentation, data entry and management, monitoring, adverse event reporting, and database updates. The registry complies with French data protection regulations and the European General Data Protection Regulation.\n\nSample Size and Data Management\n\nAll eligible women consulting at the Endometriosis Center and meeting inclusion criteria will be invited to participate. The expected cohort size is several thousand patients, allowing robust statistical analyses over a 10-year follow-up period."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Endometriosis",
+        "Deep Endometriosis",
+        "Pelvic Pain"
+      ],
+      "keywords": [
+        "cohort",
+        "prospective"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": true,
+      "targetDuration": "10 Years",
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 15000,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "OBSERVATIONAL",
+          "description": "OBSERVATIONAL STUDY"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Efficacity of differents treatments",
+          "description": "The primary objective is to study the long-term efficacy of different treatments, both drug and surgical, in terms of symptom improvement: change in patient-reported symptom scores over time (unit: score on a validated symptom scale).",
+          "timeFrame": "Each patient fills out the questionnaires at inclusion, and then at 1 year, 3 years, 5 years, 7 years, and 10 years."
+        },
+        {
+          "measure": "Efficacity of differents treatments",
+          "description": "The primary objective is to study the long-term efficacy of different treatments, both drug and surgical, in terms of quality of life: changes in quality of life scores over time (unit: points on a validated QoL questionnaire).",
+          "timeFrame": "Each patient fills out the questionnaires at inclusion, and then at 1 year, 3 years, 5 years, 7 years, and 10 years."
+        },
+        {
+          "measure": "Efficacity of differents treatments",
+          "description": "The primary objective is to study the long-term efficacy of different treatments, both drug and surgical, in terms of recurrence rate: proportion of patients experiencing recurrence of the condition during follow-up (unit: percentage).",
+          "timeFrame": "Each patient fills out the questionnaires at inclusion, and then at 1 year, 3 years, 5 years, 7 years, and 10 years."
+        },
+        {
+          "measure": "Efficacity of differents treatments",
+          "description": "The primary objective is to study the long-term efficacy of different treatments, both drug and surgical, in terms of taux de grossesse : the proportion of patients who achieved a pregnancy during follow-up (unit: percentage).",
+          "timeFrame": "Each patient fills out the questionnaires at inclusion, and then at 1 year, 3 years, 5 years, 7 years, and 10 years."
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Evaluation of digestive function",
+          "description": "To evaluate digestive function, before and after treatment of digestive endometriosis compared to different colorectal surgery techniques in deep endometriosis",
+          "timeFrame": "Each patient fills out the questionnaires at inclusion, and then at 1 year, 3 years, 5 years, 7 years, and 10 years."
+        },
+        {
+          "measure": "Evaluation of the probability of pregnancy",
+          "description": "To evaluate the probability of pregnancy after different techniques of management of endometriosis of the ovaries, in order to assess their impact on ovarian reserve and the chances of pregnancy after treatment",
+          "timeFrame": "Each patient fills out the questionnaires at inclusion, and then at 1 year, 3 years, 5 years, 7 years, and 10 years."
+        },
+        {
+          "measure": "Evaluation of the risk factor",
+          "description": "To study the risk factors present in the patients' history and having a relationship with the appearance of different specific localizations of the disease",
+          "timeFrame": "Each patient fills out the questionnaires at inclusion, and then at 1 year, 3 years, 5 years, 7 years, and 10 years."
+        },
+        {
+          "measure": "Evaluation of evolution of endometriosis",
+          "description": "To study prospectively the evolution of endometriosis, with or without treatment, and the predictive factors for the development of severe forms and deep localizations of pelvic endometriosis",
+          "timeFrame": "Each patient fills out the questionnaires at inclusion, and then at 1 year, 3 years, 5 years, 7 years, and 10 years."
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Women aged \\>18 years\n* Women with histologically or radiologically confirmed deep endometriosis (and/or) infiltrating the colon and/or rectum\n* Women affiliated with the social security system\n\nExclusion Criteria:\n\n* Refusal to participate\n* Patients under guardianship or curatorship, or deprived of liberty",
+      "healthyVolunteers": false,
+      "sex": "FEMALE",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Women with deep endometriosis infiltrating the colon and / or the rectum",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "centralContacts": [
+        {
+          "name": "Horace ROMAN",
+          "role": "CONTACT",
+          "phone": "0556116000",
+          "email": "horace.roman@ifemendo.fr"
+        },
+        {
+          "name": "Clotilde HUET",
+          "role": "CONTACT",
+          "phone": "0556116000",
+          "email": "recherche@ifemendo.fr"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Clinique Tivoli Ducos",
+          "status": "RECRUITING",
+          "city": "Bordeaux",
+          "zip": "33000",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Horace ROMAN",
+              "role": "CONTACT",
+              "phone": "0556116000",
+              "email": "horace.roman@gmail.com"
+            }
+          ],
+          "geoPoint": {
+            "lat": 44.84124,
+            "lon": -0.58046
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "UNDECIDED"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-11-13"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D004715",
+          "term": "Endometriosis"
+        },
+        {
+          "id": "D017699",
+          "term": "Pelvic Pain"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        },
+        {
+          "id": "D010146",
+          "term": "Pain"
+        },
+        {
+          "id": "D009461",
+          "term": "Neurologic Manifestations"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D057832",
+          "term": "Watchful Waiting"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D017063",
+          "term": "Outcome Assessment, Health Care"
+        },
+        {
+          "id": "D010043",
+          "term": "Outcome and Process Assessment, Health Care"
+        },
+        {
+          "id": "D011787",
+          "term": "Quality of Health Care"
+        },
+        {
+          "id": "D006298",
+          "term": "Health Services Administration"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

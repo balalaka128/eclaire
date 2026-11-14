@@ -1,0 +1,273 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06820450",
+      "orgStudyIdInfo": {
+        "id": "RC24_0498"
+      },
+      "organization": {
+        "fullName": "Nantes University Hospital",
+        "class": "OTHER"
+      },
+      "briefTitle": "Pilot Study to Characterize the Endometriosis Steroidome and Its Link to Endocrine Disruptors and Vaginal Dysbiosis",
+      "officialTitle": "STERONLINE: Steroidome and Exposome of Endometriosis Single-center Case-control Study",
+      "acronym": "STERONLINE"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-06",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-07-01",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-07-01",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-07-01",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-02-05",
+      "studyFirstSubmitQcDate": "2025-02-05",
+      "studyFirstPostDateStruct": {
+        "date": "2025-02-11",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-06-23",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-06-24",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Nantes University Hospital",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Endometriosis is a systemic, steroid-dependent, inflammatory disease characterized by the growth of endometrial-like tissue outside the uterus, affecting approximately 10 % of women of childbearing age. The etiology and pathophysiology of endometriosis is not completely understood to support effective treatment and prevention strategies. Despite the steroid dependency, little is known concerning the underlying metabolism of estrogen and other tightly related steroids. Moreover, shortening the long diagnostic delays is a major priority in endometriosis research.",
+      "detailedDescription": "The main aim of the study will be to develop a global steroidomics analytical strategy \" fit-for-purpose\" to improve the knowledge of endometriosis pathophysiology and boost the identification of diagnostic biomarkers.\n\nTherefore, in a first step, a new analytical method will be developed adapting state-of-the-art liquid chromatography coupled to high resolution mass spectrometry (LC-HRMS) approaches for steroids and its metabolites towards endometriosis research. The investigators will ensure the characterization of established steroids and its metabolites known to be relevant to endometriosis, but also expand the panel with non-targeted methods to identify phase-1 and -2 metabolites potentially informing of novel steroidogenic pathways in serum and urine.\n\nIn a second phase, a case-control study will be conducted to apply the strategy in a sample of women with and without endometriosis. In a third step, the investigators will explore statistical differences in steroid profiles among endometriosis groups and evaluate the discriminative performance.\n\nThe proposed method has large applications in endometriosis research and large potential to provide novel clues about the still poorly understood steroid metabolism disruption undergoing in endometriosis. Ultimately, non-invasive biomarker discovery in urine could revolutionize endometriosis diagnosis and management, allowing for earlier detection and personalized treatment strategies, ultimately improving the lives of individuals affected by this often overlooked but debilitating condition.\n\nIn parallel, the role of dysbiosis of the vaginal microbiota on hormonal alterations linked to endometriosis will be studied."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Endometriosis"
+      ],
+      "keywords": [
+        "Steroidome",
+        "exposome",
+        "LC-HRMS"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": false,
+      "designInfo": {
+        "observationalModel": "CASE_CONTROL",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "bioSpec": {
+        "retention": "SAMPLES_WITHOUT_DNA",
+        "description": "A 10 ml blood sample (2 x 5 ml tubes) and a 20 ml urine sample for steroid profile analysis; A vaginal swab to characterise your microbiota."
+      },
+      "enrollmentInfo": {
+        "count": 135,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Group 1. Controls (n=45)",
+          "description": "* Women with no laparoscopically confirmed signs of deep endometriosis.\n* No clinico-biological criteria in favour of a diagnosis of endometriotic disease, nor any radiological signs (ultrasound or MRI) suggestive of endometriosis.\n\nA blood test (2 x 5 ml dry tubes) and a 20 ml urine sample will be taken to analyze steroid profiles, as well as a vaginal sample to characterize the microbiota.",
+          "interventionNames": [
+            "Other: Blood test",
+            "Other: urine sample",
+            "Other: vaginal sample"
+          ]
+        },
+        {
+          "label": "Group 2. Deep endometriosis (n = 90)",
+          "description": "* 45 patients with endometriome\n* 45 patients without endometriome Deep endometriosis confirmed by surgery or MRI Newly diagnosed women (less than 12 months).\n* Severe, deep-seated endometriotic pathology with surgical indication (clinical examination, imaging tests, pre-operative findings).\n\nA blood test (2 x 5 ml dry tubes) and a 20 ml urine sample will be taken to analyze steroid profiles, as well as a vaginal sample to characterize the microbiota.",
+          "interventionNames": [
+            "Other: Blood test",
+            "Other: urine sample",
+            "Other: vaginal sample"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Blood test",
+          "description": "A blood test (2 x 5 ml dry tubes) will be taken to analyze steroid profiles",
+          "armGroupLabels": [
+            "Group 1. Controls (n=45)",
+            "Group 2. Deep endometriosis (n = 90)"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "urine sample",
+          "description": "a 20 ml urine sample will be taken to analyze steroid profiles",
+          "armGroupLabels": [
+            "Group 1. Controls (n=45)",
+            "Group 2. Deep endometriosis (n = 90)"
+          ]
+        },
+        {
+          "type": "OTHER",
+          "name": "vaginal sample",
+          "description": "to characterize the microbiota.",
+          "armGroupLabels": [
+            "Group 1. Controls (n=45)",
+            "Group 2. Deep endometriosis (n = 90)"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Identify steroid profiles associated with endometriosis",
+          "description": "Statistical associations between steroids and the presence of endometriosis.",
+          "timeFrame": "Sampling at inclusion visit"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Identify biomarkers of environmental chemical exposure associated with endometriosis and steroid profiles.",
+          "description": "Statistical difference between environmental chemical and steroid exposure profiles between subgroups of the study populations.",
+          "timeFrame": "Sampling at inclusion visit"
+        },
+        {
+          "measure": "Identify the role of vaginal microbiota dysbiosis on hormonal alteration in endometriosis",
+          "description": "Presence of a specific bacterial community in the vaginal microbiota",
+          "timeFrame": "Sampling at inclusion visit"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Women aged 18 to 45\n* Free, informed and written consent from the patient to participate in the study\n* Good understanding of the French language\n* Patient affiliated to or benefiting from a social security or similar scheme\n\nSpecific inclusion criteria for each group:\n\nGroup 1. Controls.\n\n* Women with no laparoscopically confirmed signs suggestive of deep endometriosis.\n* No clinico-biological criteria in favour of a diagnosis of endometriotic disease, nor any radiological signs (ultrasound or MRI) suggestive of endometriosis.\n\nGroup 2. Cases of deep endometriosis.\n\n* Newly diagnosed women (less than 12 months).\n* Severe, deep endometriotic pathology with surgical indication (clinical examination, imaging tests, pre-operative findings).\n\nExclusion Criteria:\n\n* Intercurrent diagnosis of pregnancy.\n* Presence of other hormone-dependent pathologies (e.g. breast cancer, PCOS).\n* Acute infection.",
+      "healthyVolunteers": false,
+      "sex": "FEMALE",
+      "genderBased": true,
+      "minimumAge": "18 Years",
+      "maximumAge": "45 Years",
+      "stdAges": [
+        "ADULT"
+      ],
+      "studyPopulation": "The STERONLINE study population will be made up of women aged between 18 years and 45 years\n\n* 45 patients with endometrioma\n* 45 patients without endometrioma",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "centralContacts": [
+        {
+          "name": "Stéphane PLOTEAU, PU-PH",
+          "role": "CONTACT",
+          "phone": "02.40.08.76.84",
+          "phoneExt": "+33",
+          "email": "Stéphane.ploteau@chu-nantes.fr"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "CHU de Nantes",
+          "status": "RECRUITING",
+          "city": "Nantes",
+          "zip": "44093",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Stéphane PLOTEAU",
+              "role": "CONTACT",
+              "phone": "0240087684",
+              "email": "stephane.ploteau@chu-nantes.fr"
+            }
+          ],
+          "geoPoint": {
+            "lat": 47.21725,
+            "lon": -1.55336
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "YES"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-11-13"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D004715",
+          "term": "Endometriosis"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D006403",
+          "term": "Hematologic Tests"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D019411",
+          "term": "Clinical Laboratory Techniques"
+        },
+        {
+          "id": "D019937",
+          "term": "Diagnostic Techniques and Procedures"
+        },
+        {
+          "id": "D003933",
+          "term": "Diagnosis"
+        },
+        {
+          "id": "D008919",
+          "term": "Investigative Techniques"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

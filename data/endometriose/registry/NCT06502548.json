@@ -1,0 +1,289 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06502548",
+      "orgStudyIdInfo": {
+        "id": "RC31/23/0430"
+      },
+      "organization": {
+        "fullName": "University Hospital, Toulouse",
+        "class": "OTHER"
+      },
+      "briefTitle": "Endometriosis Transcriptomic Cell Atlas",
+      "officialTitle": "Establishing an Endometriosis Transcriptomic Cell Atlas to Decipher the Pathophysiological Role of Stem Cells and Estrogens in the Disease",
+      "acronym": "EDISON"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-11",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2024-09-27",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-09",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-09",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2024-06-28",
+      "studyFirstSubmitQcDate": "2024-07-08",
+      "studyFirstPostDateStruct": {
+        "date": "2024-07-16",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-11-02",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-11-05",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "University Hospital, Toulouse",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Institut National de la Santé Et de la Recherche Médicale, France",
+          "class": "OTHER_GOV"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Endometriosis is an estrogen-dependent, chronic inflammatory gynecologic disease affecting women of reproductive age, with a therapeutic wandering of 6 to 10 years. A better understanding of the initiation phase is a major challenge to improve diagnosis and treatment. The most widely accepted hypothesis to explain the formation of endometriotic lesions is the tubal retrograde reflux during menstruation. However, only 10% of the reproductive age women will develop endometriosis while 90% of women experience retrograde menstruation. This raises the question of the stem cells present in the endometrium and menstrual reflux of these patients, but also of both the peritoneal microenvironment and the estrogenic local signaling which allow the implantation of these lesions.",
+      "detailedDescription": "Using tissues collected at different phases of menstrual cycle in healthy women and patients operated for endometriotic lesions, 3 main objectives :\n\n1. To characterize cellular heterogeneity between eutopic endometrium and ectopic lesions in parallel with peritoneal fluid to identify potential stem cells and the immune microenvironment in order to find new biomarkers (using a combination of unbiased transcriptomic, spectral flow cytometry and multiplex imaging analysis)\n2. To develop organoid models that integrate peritoneal fluid elements (supernatant and/or cells) to clarify stem cell properties/characteristics and their supportive environment\n3. To leverage the use of these endometrial derived-organoids to functionally study the differential influence of estrogen signaling in women with or without endometriosis"
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Endometriosis",
+        "Infertility"
+      ],
+      "keywords": [
+        "Stem cells",
+        "Organoid",
+        "Estrogen Receptor ERα",
+        "immune cells",
+        "single cell transcriptomic"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "OTHER",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 92,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Patient with endometriosis",
+          "type": "OTHER",
+          "description": "Endometriosis patients will be operated on as part of their pathology.",
+          "interventionNames": [
+            "Procedure: Endometriosis"
+          ]
+        },
+        {
+          "label": "Healthy control patient",
+          "type": "OTHER",
+          "description": "Healthy patients will be operated for tubal ligation or hysterectomies.",
+          "interventionNames": [
+            "Procedure: Tubal ligation or Hysterectomy"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "PROCEDURE",
+          "name": "Endometriosis",
+          "description": "Anatomopathology waste will be recovered, i.e. the remainder of the endometriosis lesions and the remainder of the endometrial biopsy.\n\nA blood sample will be taken the day before surgery, as part of the treatment, for a hormonal check-up.",
+          "armGroupLabels": [
+            "Patient with endometriosis"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Tubal ligation or Hysterectomy",
+          "description": "During surgery, an endometrial biopsy will be taken for research purposes. A blood sample will be taken the day before surgery, as part of the treatment, for a hormonal check-up.",
+          "armGroupLabels": [
+            "Healthy control patient"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Analyze of the number of the different cell types (immune cells and endometrial stem cells) present in the endometrium of healthy control patients",
+          "timeFrame": "During surgery"
+        },
+        {
+          "measure": "Analyze of the number of the different cell types (immune cells and endometrial stem cells) present in the peritoneal fluid of healthy control patients",
+          "timeFrame": "During surgery"
+        },
+        {
+          "measure": "Analyze of the number of the different cell types (immune cells and endometrial stem cells) present in endometriosis lesions for endometriosis patients.",
+          "timeFrame": "During surgery"
+        },
+        {
+          "measure": "Analyze of the number of the different cell types (immune cells and endometrial stem cells) present in endometrium of endometriosis patients.",
+          "timeFrame": "During surgery"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients over 18 and under 45 years of age\n* Patients with multiple endometriosis sites (superficial, deep and endometriomas) with an indication for surgery to treat disabling painful symptoms and stage III or IV endometriosis in the context of infertility.\n* Healthy patients including those operated on between the ages of 18 and 45 for tubal ligation\n* Healthy patients operated on between the ages of 18 and 45 for hysterectomies for benign causes other than endometriosis or adenomyosis\n* Patients operated on strictly at the time of menstruation\n* Participants who have not been on hormonal treatment for 2 months\n* Participant having signed the free and informed consent form\n* Membership of a Social Security scheme or equivalent\n\nExclusion Criteria:\n\n* Patients with endometriosis non-surgically treated\n* Patients with endometriosis receiving hormonal treatment at the time of surgery or having received hormonal treatment in the 2 months prior to surgery\n* Patients with adenomyosis only\n* Healthy non-endometriotic patients undergoing hysterectomy for infectious or malignant causes\n* Patients benefiting from a legal protection measure (guardianship, curatorship, safeguard of justice)\n* Patients with positive serology for human immunodeficiency virus (HIV), human T-lymphotropic virus (HTLV), hepatitis B (HBV) and hepatitis C (HCV)",
+      "healthyVolunteers": false,
+      "sex": "FEMALE",
+      "minimumAge": "18 Years",
+      "maximumAge": "45 Years",
+      "stdAges": [
+        "ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "centralContacts": [
+        {
+          "name": "Elodie CHANTALAT, MD",
+          "role": "CONTACT",
+          "phone": "0561323953",
+          "phoneExt": "+33",
+          "email": "chantalat.e@chu-toulouse.fr"
+        },
+        {
+          "name": "Françoise LENFANT, PhD",
+          "role": "CONTACT",
+          "email": "francoise.lenfant@inserm.fr"
+        }
+      ],
+      "overallOfficials": [
+        {
+          "name": "Elodie CHANTALAT, MD",
+          "affiliation": "University Hospital, Toulouse",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "University Hospital Toulouse",
+          "status": "RECRUITING",
+          "city": "Toulouse",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Elodie CHANTALAT, MD",
+              "role": "CONTACT",
+              "email": "chantalat.e@chu-toulouse.fr"
+            },
+            {
+              "name": "Elodie CHANTALAT, MD",
+              "role": "PRINCIPAL_INVESTIGATOR"
+            }
+          ],
+          "geoPoint": {
+            "lat": 43.60426,
+            "lon": 1.44367
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-11-13"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D004715",
+          "term": "Endometriosis"
+        },
+        {
+          "id": "D007246",
+          "term": "Infertility"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D013246",
+          "term": "Sterilization, Tubal"
+        },
+        {
+          "id": "D007044",
+          "term": "Hysterectomy"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D013509",
+          "term": "Gynecologic Surgical Procedures"
+        },
+        {
+          "id": "D013519",
+          "term": "Urogenital Surgical Procedures"
+        },
+        {
+          "id": "D013514",
+          "term": "Surgical Procedures, Operative"
+        },
+        {
+          "id": "D013245",
+          "term": "Sterilization, Reproductive"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

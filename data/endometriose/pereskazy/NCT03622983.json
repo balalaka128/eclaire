@@ -1,0 +1,1943 @@
+{
+  "title": {
+    "text": "Cancer ou maladie du bas-ventre : garder des prélèvements pour la recherche",
+    "fact_ids": [
+      "f1",
+      "f8",
+      "f9"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Cancer ou maladie du bas-ventre : garder des prélèvements pour la recherche",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "Cohort of Patients With Pelvic Gynecological Cancer: Constitution of a Collection of Biological Samples With Radioclinical Characterization",
+        "source_path": "protocolSection.identificationModule.briefTitle"
+      },
+      {
+        "fact_id": "f8",
+        "quote": "Pelvic Neoplasms",
+        "source_path": "protocolSection.conditionsModule.conditions[0]"
+      },
+      {
+        "fact_id": "f9",
+        "quote": "Endometriosis",
+        "source_path": "protocolSection.conditionsModule.conditions[1]"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Des chercheurs rassemblent des morceaux de tissu et des informations médicales sur ces maladies.",
+    "fact_ids": [
+      "f1",
+      "f6",
+      "f15"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Des chercheurs rassemblent des morceaux de tissu et des informations médicales sur ces maladies.",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "Cohort of Patients With Pelvic Gynecological Cancer: Constitution of a Collection of Biological Samples With Radioclinical Characterization",
+        "source_path": "protocolSection.identificationModule.briefTitle"
+      },
+      {
+        "fact_id": "f6",
+        "quote": "This study will permit to collect biological samples and detailed clinical data that would allow to test hypotheses and develop a personalized medicine based on clinical and biological characteristics of patients.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      },
+      {
+        "fact_id": "f15",
+        "quote": "Recovery of surgical waste during surgery planned in the current care and clinical data collection",
+        "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+      }
+    ]
+  },
+  "simple_title": {
+    "text": "Cancer ou maladie du bas-ventre : garder des prélèvements pour la recherche",
+    "fact_ids": [
+      "f1",
+      "f8",
+      "f9"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Cancer ou maladie du bas-ventre : garder des prélèvements pour la recherche",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "Cohort of Patients With Pelvic Gynecological Cancer: Constitution of a Collection of Biological Samples With Radioclinical Characterization",
+        "source_path": "protocolSection.identificationModule.briefTitle"
+      },
+      {
+        "fact_id": "f8",
+        "quote": "Pelvic Neoplasms",
+        "source_path": "protocolSection.conditionsModule.conditions[0]"
+      },
+      {
+        "fact_id": "f9",
+        "quote": "Endometriosis",
+        "source_path": "protocolSection.conditionsModule.conditions[1]"
+      }
+    ]
+  },
+  "simple_summary": {
+    "text": "Des chercheurs rassemblent des morceaux de tissu et des informations médicales sur ces maladies.",
+    "fact_ids": [
+      "f1",
+      "f6",
+      "f15"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Des chercheurs rassemblent des morceaux de tissu et des informations médicales sur ces maladies.",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "Cohort of Patients With Pelvic Gynecological Cancer: Constitution of a Collection of Biological Samples With Radioclinical Characterization",
+        "source_path": "protocolSection.identificationModule.briefTitle"
+      },
+      {
+        "fact_id": "f6",
+        "quote": "This study will permit to collect biological samples and detailed clinical data that would allow to test hypotheses and develop a personalized medicine based on clinical and biological characteristics of patients.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      },
+      {
+        "fact_id": "f15",
+        "quote": "Recovery of surgical waste during surgery planned in the current care and clinical data collection",
+        "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+      }
+    ]
+  },
+  "auto_reference_repairs": 0,
+  "simple_recovery_attempted": false,
+  "simple_recovery_corrected_sentences": 0,
+  "simple_recovery_error": null,
+  "correction_attempted": true,
+  "corrected_sentences": 5,
+  "initially_flagged_sentences": 5,
+  "correction_error": null,
+  "status": "validated",
+  "sections": [
+    {
+      "heading": "Explique-moi ce projet",
+      "simple": [
+        {
+          "text": "Un cancer gynécologique du bassin est un cancer des organes féminins situés dans le bas-ventre.",
+          "fact_ids": [
+            "f8",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un cancer gynécologique du bassin est un cancer des organes féminins situés dans le bas-ventre.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "Pelvic Neoplasms",
+              "source_path": "protocolSection.conditionsModule.conditions[0]"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "Diagnosis of pelvic gynecological cancer posed on initial histological analysis or during recurrence;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "L'endométriose est une maladie où un tissu ressemblant à l'intérieur de l'utérus pousse ailleurs.",
+          "fact_ids": [
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'endométriose est une maladie où un tissu ressemblant à l'intérieur de l'utérus pousse ailleurs.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "Endometriosis",
+              "source_path": "protocolSection.conditionsModule.conditions[1]"
+            }
+          ]
+        },
+        {
+          "text": "Les chercheurs pensent que ces deux maladies ont beaucoup de points communs.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les chercheurs pensent que ces deux maladies ont beaucoup de points communs.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "There are many similarities between deep endometriosis and pelvic cancers, whether on a physiopathological, epidemiological or clinical level.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Ici, aucun nouveau traitement n'est testé : on observe et on rassemble des morceaux de tissu et des informations médicales.",
+          "fact_ids": [
+            "f10",
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ici, aucun nouveau traitement n'est testé : on observe et on rassemble des morceaux de tissu et des informations médicales.",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "OBSERVATIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "Recovery of surgical waste during surgery planned in the current care and clinical data collection",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Le but est de créer une réserve d'échantillons pour la recherche sur ces maladies.",
+          "fact_ids": [
+            "f1",
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le but est de créer une réserve d'échantillons pour la recherche sur ces maladies.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Cohort of Patients With Pelvic Gynecological Cancer: Constitution of a Collection of Biological Samples With Radioclinical Characterization",
+              "source_path": "protocolSection.identificationModule.briefTitle"
+            },
+            {
+              "fact_id": "f6",
+              "quote": "This study will permit to collect biological samples and detailed clinical data that would allow to test hypotheses and develop a personalized medicine based on clinical and biological characteristics of patients.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Cette étude, appelée PELVIMASS2, rassemble une cohorte de patientes atteintes d'un cancer gynécologique pelvien, c'est-à-dire touchant les organes féminins du bassin.",
+          "fact_ids": [
+            "f1",
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Cette étude, appelée PELVIMASS2, rassemble une cohorte de patientes atteintes d'un cancer gynécologique pelvien, c'est-à-dire touchant les organes féminins du bassin.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Cohort of Patients With Pelvic Gynecological Cancer: Constitution of a Collection of Biological Samples With Radioclinical Characterization",
+              "source_path": "protocolSection.identificationModule.briefTitle"
+            },
+            {
+              "fact_id": "f8",
+              "quote": "Pelvic Neoplasms",
+              "source_path": "protocolSection.conditionsModule.conditions[0]"
+            }
+          ]
+        },
+        {
+          "text": "Les patientes atteintes d'endométriose sont également concernées.",
+          "fact_ids": [
+            "f9",
+            "f24"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les patientes atteintes d'endométriose sont également concernées.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "Endometriosis",
+              "source_path": "protocolSection.conditionsModule.conditions[1]"
+            },
+            {
+              "fact_id": "f24",
+              "quote": "Or diagnosis of endometriosis on histology or imaging",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Il s'agit d'une étude observationnelle et prospective : aucun traitement n'est testé et les patientes sont suivies dans le temps.",
+          "fact_ids": [
+            "f10",
+            "f11",
+            "f12"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il s'agit d'une étude observationnelle et prospective : aucun traitement n'est testé et les patientes sont suivies dans le temps.",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "OBSERVATIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            },
+            {
+              "fact_id": "f11",
+              "quote": "COHORT",
+              "source_path": "protocolSection.designModule.designInfo.observationalModel"
+            },
+            {
+              "fact_id": "f12",
+              "quote": "PROSPECTIVE",
+              "source_path": "protocolSection.designModule.designInfo.timePerspective"
+            }
+          ]
+        },
+        {
+          "text": "L'objectif est de constituer une collection d'échantillons biologiques associée à des données cliniques et d'imagerie détaillées.",
+          "fact_ids": [
+            "f1",
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'objectif est de constituer une collection d'échantillons biologiques associée à des données cliniques et d'imagerie détaillées.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Cohort of Patients With Pelvic Gynecological Cancer: Constitution of a Collection of Biological Samples With Radioclinical Characterization",
+              "source_path": "protocolSection.identificationModule.briefTitle"
+            },
+            {
+              "fact_id": "f6",
+              "quote": "This study will permit to collect biological samples and detailed clinical data that would allow to test hypotheses and develop a personalized medicine based on clinical and biological characteristics of patients.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f8",
+          "quote": "Pelvic Neoplasms",
+          "source_path": "protocolSection.conditionsModule.conditions[0]"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "Diagnosis of pelvic gynecological cancer posed on initial histological analysis or during recurrence;",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f9",
+          "quote": "Endometriosis",
+          "source_path": "protocolSection.conditionsModule.conditions[1]"
+        },
+        {
+          "fact_id": "f7",
+          "quote": "There are many similarities between deep endometriosis and pelvic cancers, whether on a physiopathological, epidemiological or clinical level.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f10",
+          "quote": "OBSERVATIONAL",
+          "source_path": "protocolSection.designModule.studyType"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "Recovery of surgical waste during surgery planned in the current care and clinical data collection",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f1",
+          "quote": "Cohort of Patients With Pelvic Gynecological Cancer: Constitution of a Collection of Biological Samples With Radioclinical Characterization",
+          "source_path": "protocolSection.identificationModule.briefTitle"
+        },
+        {
+          "fact_id": "f6",
+          "quote": "This study will permit to collect biological samples and detailed clinical data that would allow to test hypotheses and develop a personalized medicine based on clinical and biological characteristics of patients.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "Or diagnosis of endometriosis on histology or imaging",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f11",
+          "quote": "COHORT",
+          "source_path": "protocolSection.designModule.designInfo.observationalModel"
+        },
+        {
+          "fact_id": "f12",
+          "quote": "PROSPECTIVE",
+          "source_path": "protocolSection.designModule.designInfo.timePerspective"
+        }
+      ]
+    },
+    {
+      "heading": "Pour qui est-ce fait ?",
+      "simple": [
+        {
+          "text": "L'étude concerne des femmes adultes, âgées de 18 ans ou plus.",
+          "fact_ids": [
+            "f25",
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude concerne des femmes adultes, âgées de 18 ans ou plus.",
+          "original": [
+            {
+              "fact_id": "f25",
+              "quote": "Age ≥ 18 years;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f28",
+              "quote": "FEMALE",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            }
+          ]
+        },
+        {
+          "text": "Elles ont un cancer des organes féminins du bas-ventre, découvert pour la première fois ou revenu.",
+          "fact_ids": [
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elles ont un cancer des organes féminins du bas-ventre, découvert pour la première fois ou revenu.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "Diagnosis of pelvic gynecological cancer posed on initial histological analysis or during recurrence;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Une endométriose repérée par l'analyse d'un tissu ou par des images du ventre est acceptée.",
+          "fact_ids": [
+            "f24"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une endométriose repérée par l'analyse d'un tissu ou par des images du ventre est acceptée.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "Or diagnosis of endometriosis on histology or imaging",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Il faut être affiliée à la Sécurité sociale et donner son accord par écrit.",
+          "fact_ids": [
+            "f26",
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il faut être affiliée à la Sécurité sociale et donner son accord par écrit.",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "* Affiliation to the general social security scheme;\n* Consent signed.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f27",
+              "quote": "* Refusal of the patient;\n* Non-affiliation to the general social security scheme.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude s'adresse aux femmes âgées de 18 ans ou plus.",
+          "fact_ids": [
+            "f25",
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude s'adresse aux femmes âgées de 18 ans ou plus.",
+          "original": [
+            {
+              "fact_id": "f25",
+              "quote": "Age ≥ 18 years;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f28",
+              "quote": "FEMALE",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            }
+          ]
+        },
+        {
+          "text": "Elles doivent avoir un cancer gynécologique pelvien diagnostiqué lors de la première analyse d'un tissu au microscope, ou lors d'une récidive.",
+          "fact_ids": [
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elles doivent avoir un cancer gynécologique pelvien diagnostiqué lors de la première analyse d'un tissu au microscope, ou lors d'une récidive.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "Diagnosis of pelvic gynecological cancer posed on initial histological analysis or during recurrence;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les femmes ayant une endométriose diagnostiquée par analyse de tissu ou par imagerie peuvent également être incluses.",
+          "fact_ids": [
+            "f24"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les femmes ayant une endométriose diagnostiquée par analyse de tissu ou par imagerie peuvent également être incluses.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "Or diagnosis of endometriosis on histology or imaging",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Il faut être affiliée au régime général de la Sécurité sociale et avoir signé un consentement ; un refus de la patiente ou l'absence d'affiliation empêche la participation.",
+          "fact_ids": [
+            "f26",
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il faut être affiliée au régime général de la Sécurité sociale et avoir signé un consentement ; un refus de la patiente ou l'absence d'affiliation empêche la participation.",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "* Affiliation to the general social security scheme;\n* Consent signed.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f27",
+              "quote": "* Refusal of the patient;\n* Non-affiliation to the general social security scheme.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les participantes ne sont pas sélectionnées par tirage au sort.",
+          "fact_ids": [
+            "f29"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participantes ne sont pas sélectionnées par tirage au sort.",
+          "original": [
+            {
+              "fact_id": "f29",
+              "quote": "NON_PROBABILITY_SAMPLE",
+              "source_path": "protocolSection.eligibilityModule.samplingMethod"
+            }
+          ]
+        },
+        {
+          "text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f25",
+          "quote": "Age ≥ 18 years;",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f28",
+          "quote": "FEMALE",
+          "source_path": "protocolSection.eligibilityModule.sex"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "Diagnosis of pelvic gynecological cancer posed on initial histological analysis or during recurrence;",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "Or diagnosis of endometriosis on histology or imaging",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f26",
+          "quote": "* Affiliation to the general social security scheme;\n* Consent signed.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "* Refusal of the patient;\n* Non-affiliation to the general social security scheme.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f29",
+          "quote": "NON_PROBABILITY_SAMPLE",
+          "source_path": "protocolSection.eligibilityModule.samplingMethod"
+        }
+      ]
+    },
+    {
+      "heading": "À quoi ressemblera ma participation ?",
+      "simple": [
+        {
+          "text": "D'abord, chaque participante a l'opération déjà prévue pour ses soins habituels.",
+          "fact_ids": [
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'abord, chaque participante a l'opération déjà prévue pour ses soins habituels.",
+          "original": [
+            {
+              "fact_id": "f15",
+              "quote": "Recovery of surgical waste during surgery planned in the current care and clinical data collection",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Pendant cette opération, les restes de tissu enlevés sont gardés pour la recherche.",
+          "fact_ids": [
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pendant cette opération, les restes de tissu enlevés sont gardés pour la recherche.",
+          "original": [
+            {
+              "fact_id": "f15",
+              "quote": "Recovery of surgical waste during surgery planned in the current care and clinical data collection",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Ensuite, des informations médicales sur la santé de chaque participante sont rassemblées.",
+          "fact_ids": [
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ensuite, des informations médicales sur la santé de chaque participante sont rassemblées.",
+          "original": [
+            {
+              "fact_id": "f15",
+              "quote": "Recovery of surgical waste during surgery planned in the current care and clinical data collection",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Les morceaux gardés contiennent de l'ADN, le support des informations héréditaires des cellules.",
+          "fact_ids": [
+            "f13"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les morceaux gardés contiennent de l'ADN, le support des informations héréditaires des cellules.",
+          "original": [
+            {
+              "fact_id": "f13",
+              "quote": "SAMPLES_WITH_DNA",
+              "source_path": "protocolSection.designModule.bioSpec.retention"
+            }
+          ]
+        },
+        {
+          "text": "Des éléments présents dans le sang sont aussi mesurés.",
+          "fact_ids": [
+            "f19",
+            "f20",
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Des éléments présents dans le sang sont aussi mesurés.",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "circulating tumor DNA",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "circulating Micro RNA",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+            },
+            {
+              "fact_id": "f21",
+              "quote": "circulating cytokines",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].measure"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "La participation repose sur une opération déjà prévue dans le cadre des soins courants.",
+          "fact_ids": [
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La participation repose sur une opération déjà prévue dans le cadre des soins courants.",
+          "original": [
+            {
+              "fact_id": "f15",
+              "quote": "Recovery of surgical waste during surgery planned in the current care and clinical data collection",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Pendant cette chirurgie, les déchets opératoires, c'est-à-dire les tissus retirés lors de l'intervention, sont récupérés et des données cliniques sont recueillies.",
+          "fact_ids": [
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pendant cette chirurgie, les déchets opératoires, c'est-à-dire les tissus retirés lors de l'intervention, sont récupérés et des données cliniques sont recueillies.",
+          "original": [
+            {
+              "fact_id": "f15",
+              "quote": "Recovery of surgical waste during surgery planned in the current care and clinical data collection",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Les échantillons comprennent des biomarqueurs et des prélèvements tumoraux, conservés avec leur ADN.",
+          "fact_ids": [
+            "f13",
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les échantillons comprennent des biomarqueurs et des prélèvements tumoraux, conservés avec leur ADN.",
+          "original": [
+            {
+              "fact_id": "f13",
+              "quote": "SAMPLES_WITH_DNA",
+              "source_path": "protocolSection.designModule.bioSpec.retention"
+            },
+            {
+              "fact_id": "f14",
+              "quote": "Biomarkers and tumoral samples",
+              "source_path": "protocolSection.designModule.bioSpec.description"
+            }
+          ]
+        },
+        {
+          "text": "Les mesures principales prévues portent sur les éléments tumoraux et l'ADN circulants à 2 ans, ainsi que sur la tumeur et l'ADN liés à l'endométriose.",
+          "fact_ids": [
+            "f16",
+            "f17",
+            "f18"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les mesures principales prévues portent sur les éléments tumoraux et l'ADN circulants à 2 ans, ainsi que sur la tumeur et l'ADN liés à l'endométriose.",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "circulating tumor and DNA",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "2 years",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            },
+            {
+              "fact_id": "f18",
+              "quote": "Endometriosis tumor and DNA",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].measure"
+            }
+          ]
+        },
+        {
+          "text": "D'autres mesures sont prévues dans le sang : l'ADN tumoral circulant, les micro-ARN circulants et les cytokines circulantes.",
+          "fact_ids": [
+            "f19",
+            "f20",
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres mesures sont prévues dans le sang : l'ADN tumoral circulant, les micro-ARN circulants et les cytokines circulantes.",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "circulating tumor DNA",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "circulating Micro RNA",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+            },
+            {
+              "fact_id": "f21",
+              "quote": "circulating cytokines",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].measure"
+            }
+          ]
+        },
+        {
+          "text": "L'ADN tumoral est également analysé sur les prélèvements du jour de l'opération.",
+          "fact_ids": [
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'ADN tumoral est également analysé sur les prélèvements du jour de l'opération.",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "Tumoral DNA",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[8].measure"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f15",
+          "quote": "Recovery of surgical waste during surgery planned in the current care and clinical data collection",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "SAMPLES_WITH_DNA",
+          "source_path": "protocolSection.designModule.bioSpec.retention"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "circulating tumor DNA",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "circulating Micro RNA",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "circulating cytokines",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].measure"
+        },
+        {
+          "fact_id": "f14",
+          "quote": "Biomarkers and tumoral samples",
+          "source_path": "protocolSection.designModule.bioSpec.description"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "circulating tumor and DNA",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "2 years",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "Endometriosis tumor and DNA",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].measure"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "Tumoral DNA",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[8].measure"
+        }
+      ]
+    },
+    {
+      "heading": "Pourquoi participer ?",
+      "simple": [
+        {
+          "text": "Les chercheurs veulent tester des idées grâce aux échantillons et aux informations rassemblés.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les chercheurs veulent tester des idées grâce aux échantillons et aux informations rassemblés.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "This study will permit to collect biological samples and detailed clinical data that would allow to test hypotheses and develop a personalized medicine based on clinical and biological characteristics of patients.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Plus tard, ils espèrent adapter les soins aux particularités de chaque patiente.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Plus tard, ils espèrent adapter les soins aux particularités de chaque patiente.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "This study will permit to collect biological samples and detailed clinical data that would allow to test hypotheses and develop a personalized medicine based on clinical and biological characteristics of patients.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "La collection doit permettre de tester des hypothèses scientifiques à partir d'échantillons biologiques et de données cliniques détaillées.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La collection doit permettre de tester des hypothèses scientifiques à partir d'échantillons biologiques et de données cliniques détaillées.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "This study will permit to collect biological samples and detailed clinical data that would allow to test hypotheses and develop a personalized medicine based on clinical and biological characteristics of patients.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "À terme, l'objectif est de développer une médecine personnalisée, c'est-à-dire adaptée aux caractéristiques cliniques et biologiques de chaque patiente.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "À terme, l'objectif est de développer une médecine personnalisée, c'est-à-dire adaptée aux caractéristiques cliniques et biologiques de chaque patiente.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "This study will permit to collect biological samples and detailed clinical data that would allow to test hypotheses and develop a personalized medicine based on clinical and biological characteristics of patients.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "L'endométriose profonde et les cancers pelviens présentent de nombreuses similitudes, dans le fonctionnement de la maladie, sa fréquence et ses manifestations, ce qui explique leur étude conjointe.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'endométriose profonde et les cancers pelviens présentent de nombreuses similitudes, dans le fonctionnement de la maladie, sa fréquence et ses manifestations, ce qui explique leur étude conjointe.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "There are many similarities between deep endometriosis and pelvic cancers, whether on a physiopathological, epidemiological or clinical level.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Discutez de toute décision avec votre médecin.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Discutez de toute décision avec votre médecin.",
+          "original": []
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f6",
+          "quote": "This study will permit to collect biological samples and detailed clinical data that would allow to test hypotheses and develop a personalized medicine based on clinical and biological characteristics of patients.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f7",
+          "quote": "There are many similarities between deep endometriosis and pelvic cancers, whether on a physiopathological, epidemiological or clinical level.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        }
+      ]
+    },
+    {
+      "heading": "Que demander à votre médecin ?",
+      "simple": [
+        {
+          "text": "Quels morceaux de tissu seraient gardés pendant mon opération prévue ?",
+          "fact_ids": [
+            "f14",
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels morceaux de tissu seraient gardés pendant mon opération prévue ?",
+          "original": [
+            {
+              "fact_id": "f14",
+              "quote": "Biomarkers and tumoral samples",
+              "source_path": "protocolSection.designModule.bioSpec.description"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "Recovery of surgical waste during surgery planned in the current care and clinical data collection",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Comment mes échantillons contenant de l'ADN seraient-ils conservés et utilisés ?",
+          "fact_ids": [
+            "f13"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment mes échantillons contenant de l'ADN seraient-ils conservés et utilisés ?",
+          "original": [
+            {
+              "fact_id": "f13",
+              "quote": "SAMPLES_WITH_DNA",
+              "source_path": "protocolSection.designModule.bioSpec.retention"
+            }
+          ]
+        },
+        {
+          "text": "Quels prélèvements de sang sont prévus pendant l'étude ?",
+          "fact_ids": [
+            "f19",
+            "f20",
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels prélèvements de sang sont prévus pendant l'étude ?",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "circulating tumor DNA",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "circulating Micro RNA",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+            },
+            {
+              "fact_id": "f21",
+              "quote": "circulating cytokines",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].measure"
+            }
+          ]
+        },
+        {
+          "text": "Comment organiser les déplacements et les rendez-vous ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
+          "original": []
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Mon diagnostic de cancer gynécologique pelvien ou d'endométriose correspond-il à ce que l'étude recherche ?",
+          "fact_ids": [
+            "f23",
+            "f24"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mon diagnostic de cancer gynécologique pelvien ou d'endométriose correspond-il à ce que l'étude recherche ?",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "Diagnosis of pelvic gynecological cancer posed on initial histological analysis or during recurrence;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f24",
+              "quote": "Or diagnosis of endometriosis on histology or imaging",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Quels tissus retirés lors de mon opération prévue seraient récupérés pour la recherche ?",
+          "fact_ids": [
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels tissus retirés lors de mon opération prévue seraient récupérés pour la recherche ?",
+          "original": [
+            {
+              "fact_id": "f15",
+              "quote": "Recovery of surgical waste during surgery planned in the current care and clinical data collection",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "À quoi serviront les analyses de l'ADN tumoral, des micro-ARN et des cytokines circulants ?",
+          "fact_ids": [
+            "f20",
+            "f21",
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "À quoi serviront les analyses de l'ADN tumoral, des micro-ARN et des cytokines circulants ?",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "circulating Micro RNA",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+            },
+            {
+              "fact_id": "f21",
+              "quote": "circulating cytokines",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].measure"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "Tumoral DNA",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[8].measure"
+            }
+          ]
+        },
+        {
+          "text": "Comment mes échantillons contenant de l'ADN seraient-ils conservés ?",
+          "fact_ids": [
+            "f13"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment mes échantillons contenant de l'ADN seraient-ils conservés ?",
+          "original": [
+            {
+              "fact_id": "f13",
+              "quote": "SAMPLES_WITH_DNA",
+              "source_path": "protocolSection.designModule.bioSpec.retention"
+            }
+          ]
+        },
+        {
+          "text": "Quels prélèvements de sang sont prévus, et faut-il se rendre au centre pour cela ?",
+          "fact_ids": [
+            "f19",
+            "f20",
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels prélèvements de sang sont prévus, et faut-il se rendre au centre pour cela ?",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "circulating tumor DNA",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "circulating Micro RNA",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+            },
+            {
+              "fact_id": "f21",
+              "quote": "circulating cytokines",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].measure"
+            }
+          ]
+        },
+        {
+          "text": "Quels risques faut-il prendre en compte ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels risques faut-il prendre en compte ?",
+          "original": []
+        },
+        {
+          "text": "Quelles autres possibilités puis-je envisager avec mon médecin ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quelles autres possibilités puis-je envisager avec mon médecin ?",
+          "original": []
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f14",
+          "quote": "Biomarkers and tumoral samples",
+          "source_path": "protocolSection.designModule.bioSpec.description"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "Recovery of surgical waste during surgery planned in the current care and clinical data collection",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "SAMPLES_WITH_DNA",
+          "source_path": "protocolSection.designModule.bioSpec.retention"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "circulating tumor DNA",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "circulating Micro RNA",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "circulating cytokines",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].measure"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "Diagnosis of pelvic gynecological cancer posed on initial histological analysis or during recurrence;",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "Or diagnosis of endometriosis on histology or imaging",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "Tumoral DNA",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[8].measure"
+        }
+      ]
+    },
+    {
+      "heading": "Où ?",
+      "simple": [
+        {
+          "text": "L'étude recrute actuellement des participantes en France.",
+          "fact_ids": [
+            "f2",
+            "f30",
+            "f31"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude recrute actuellement des participantes en France.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            },
+            {
+              "fact_id": "f30",
+              "quote": "CHI Creteil",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "CHU Tenon",
+              "source_path": "protocolSection.contactsLocationsModule.locations[1].facility"
+            }
+          ]
+        },
+        {
+          "text": "Les hôpitaux participants se trouvent à Créteil et à Paris.",
+          "fact_ids": [
+            "f30",
+            "f31"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les hôpitaux participants se trouvent à Créteil et à Paris.",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "CHI Creteil",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "CHU Tenon",
+              "source_path": "protocolSection.contactsLocationsModule.locations[1].facility"
+            }
+          ]
+        },
+        {
+          "text": "Elle a commencé en mai 2017.",
+          "fact_ids": [
+            "f3"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle a commencé en mai 2017.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "2017-05-01",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "Les mesures principales doivent se terminer vers août 2027.",
+          "fact_ids": [
+            "f4"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les mesures principales doivent se terminer vers août 2027.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "2027-08",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "La fin complète de l'étude est prévue vers août 2037.",
+          "fact_ids": [
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La fin complète de l'étude est prévue vers août 2037.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "2037-08",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude est actuellement en cours de recrutement.",
+          "fact_ids": [
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude est actuellement en cours de recrutement.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            }
+          ]
+        },
+        {
+          "text": "Les centres participants sont le CHI de Créteil, à Créteil, et le CHU Tenon, à Paris, en France, et tous deux recrutent.",
+          "fact_ids": [
+            "f30",
+            "f31"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les centres participants sont le CHI de Créteil, à Créteil, et le CHU Tenon, à Paris, en France, et tous deux recrutent.",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "CHI Creteil",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "CHU Tenon",
+              "source_path": "protocolSection.contactsLocationsModule.locations[1].facility"
+            }
+          ]
+        },
+        {
+          "text": "L'étude a débuté en mai 2017.",
+          "fact_ids": [
+            "f3"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude a débuté en mai 2017.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "2017-05-01",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "La fin des mesures principales est estimée à août 2027.",
+          "fact_ids": [
+            "f4"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La fin des mesures principales est estimée à août 2027.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "2027-08",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "La fin de l'étude est estimée à août 2037.",
+          "fact_ids": [
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La fin de l'étude est estimée à août 2037.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "2037-08",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f2",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.statusModule.overallStatus"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "CHI Creteil",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+        },
+        {
+          "fact_id": "f31",
+          "quote": "CHU Tenon",
+          "source_path": "protocolSection.contactsLocationsModule.locations[1].facility"
+        },
+        {
+          "fact_id": "f3",
+          "quote": "2017-05-01",
+          "source_path": "protocolSection.statusModule.startDateStruct.date"
+        },
+        {
+          "fact_id": "f4",
+          "quote": "2027-08",
+          "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+        },
+        {
+          "fact_id": "f5",
+          "quote": "2037-08",
+          "source_path": "protocolSection.statusModule.completionDateStruct.date"
+        }
+      ]
+    }
+  ],
+  "flagged_sentences": 0,
+  "scope": "Contrôle automatique des citations, références, nombres et conseils génériques. Il ne prouve pas l'exactitude du sens médical ni l'exhaustivité du résumé.",
+  "registry_id": "NCT03622983",
+  "registry_url": "https://clinicaltrials.gov/study/NCT03622983",
+  "official_title": "Cohort of Patients With Pelvic Gynecological Cancer: Constitution of a Collection of Biological Samples With Radioclinical Characterization",
+  "content_hash": "sha256:49610372393488350b5227c85ea799c504badeb3fe47db23be946f9c82053433",
+  "version": "explanation-v4",
+  "label": "Résumé généré par IA — voir l'original",
+  "safety_notice": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude. Discutez de toute décision avec votre médecin.",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "identification",
+      "statement": "PELVIMASS2: cohort of patients with pelvic gynecological cancer to constitute a biological sample collection with radioclinical characterization",
+      "value": null,
+      "quote": "Cohort of Patients With Pelvic Gynecological Cancer: Constitution of a Collection of Biological Samples With Radioclinical Characterization",
+      "source_path": "protocolSection.identificationModule.briefTitle"
+    },
+    {
+      "id": "f2",
+      "category": "status",
+      "statement": "Recruitment status: recruiting",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.statusModule.overallStatus"
+    },
+    {
+      "id": "f3",
+      "category": "dates",
+      "statement": "Actual start date May 1, 2017",
+      "value": "2017-05-01",
+      "quote": "2017-05-01",
+      "source_path": "protocolSection.statusModule.startDateStruct.date"
+    },
+    {
+      "id": "f4",
+      "category": "dates",
+      "statement": "Estimated primary completion August 2027",
+      "value": "2027-08",
+      "quote": "2027-08",
+      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+    },
+    {
+      "id": "f5",
+      "category": "dates",
+      "statement": "Estimated study completion August 2037",
+      "value": "2037-08",
+      "quote": "2037-08",
+      "source_path": "protocolSection.statusModule.completionDateStruct.date"
+    },
+    {
+      "id": "f6",
+      "category": "purpose",
+      "statement": "Study aims to collect biological samples and detailed clinical data to test hypotheses and develop personalized medicine",
+      "value": null,
+      "quote": "This study will permit to collect biological samples and detailed clinical data that would allow to test hypotheses and develop a personalized medicine based on clinical and biological characteristics of patients.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f7",
+      "category": "background",
+      "statement": "Endometriosis also studied due to similarities with deep endometriosis and pelvic cancers",
+      "value": null,
+      "quote": "There are many similarities between deep endometriosis and pelvic cancers, whether on a physiopathological, epidemiological or clinical level.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f8",
+      "category": "conditions",
+      "statement": "Condition: pelvic neoplasms",
+      "value": null,
+      "quote": "Pelvic Neoplasms",
+      "source_path": "protocolSection.conditionsModule.conditions[0]"
+    },
+    {
+      "id": "f9",
+      "category": "conditions",
+      "statement": "Condition: endometriosis",
+      "value": null,
+      "quote": "Endometriosis",
+      "source_path": "protocolSection.conditionsModule.conditions[1]"
+    },
+    {
+      "id": "f10",
+      "category": "design",
+      "statement": "Observational study",
+      "value": null,
+      "quote": "OBSERVATIONAL",
+      "source_path": "protocolSection.designModule.studyType"
+    },
+    {
+      "id": "f11",
+      "category": "design",
+      "statement": "Cohort model",
+      "value": null,
+      "quote": "COHORT",
+      "source_path": "protocolSection.designModule.designInfo.observationalModel"
+    },
+    {
+      "id": "f12",
+      "category": "design",
+      "statement": "Prospective time perspective",
+      "value": null,
+      "quote": "PROSPECTIVE",
+      "source_path": "protocolSection.designModule.designInfo.timePerspective"
+    },
+    {
+      "id": "f13",
+      "category": "biospecimen",
+      "statement": "Samples retained with DNA",
+      "value": null,
+      "quote": "SAMPLES_WITH_DNA",
+      "source_path": "protocolSection.designModule.bioSpec.retention"
+    },
+    {
+      "id": "f14",
+      "category": "biospecimen",
+      "statement": "Biospecimens: biomarkers and tumoral samples",
+      "value": null,
+      "quote": "Biomarkers and tumoral samples",
+      "source_path": "protocolSection.designModule.bioSpec.description"
+    },
+    {
+      "id": "f15",
+      "category": "intervention",
+      "statement": "Intervention: recovery of surgical waste during routine-care surgery and clinical data collection",
+      "value": null,
+      "quote": "Recovery of surgical waste during surgery planned in the current care and clinical data collection",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+    },
+    {
+      "id": "f16",
+      "category": "outcome",
+      "statement": "Primary outcome: circulating tumor and DNA at 2 years",
+      "value": null,
+      "quote": "circulating tumor and DNA",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+    },
+    {
+      "id": "f17",
+      "category": "outcome",
+      "statement": "Primary outcome time frame 2 years",
+      "value": "2 years",
+      "quote": "2 years",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+    },
+    {
+      "id": "f18",
+      "category": "outcome",
+      "statement": "Primary outcome: endometriosis tumor and DNA",
+      "value": null,
+      "quote": "Endometriosis tumor and DNA",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].measure"
+    },
+    {
+      "id": "f19",
+      "category": "outcome",
+      "statement": "Secondary outcome: circulating tumor DNA (5 and 10 years)",
+      "value": null,
+      "quote": "circulating tumor DNA",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+    },
+    {
+      "id": "f20",
+      "category": "outcome",
+      "statement": "Secondary outcome: circulating micro RNA (2, 5, 10 years)",
+      "value": null,
+      "quote": "circulating Micro RNA",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+    },
+    {
+      "id": "f21",
+      "category": "outcome",
+      "statement": "Secondary outcome: circulating cytokines (2, 5, 10 years)",
+      "value": null,
+      "quote": "circulating cytokines",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[5].measure"
+    },
+    {
+      "id": "f22",
+      "category": "outcome",
+      "statement": "Secondary outcome: tumoral DNA on day of surgery",
+      "value": null,
+      "quote": "Tumoral DNA",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[8].measure"
+    },
+    {
+      "id": "f23",
+      "category": "inclusion",
+      "statement": "Inclusion: pelvic gynecological cancer diagnosed initially or at recurrence",
+      "value": null,
+      "quote": "Diagnosis of pelvic gynecological cancer posed on initial histological analysis or during recurrence;",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f24",
+      "category": "inclusion",
+      "statement": "Inclusion: or endometriosis diagnosed by histology or imaging",
+      "value": null,
+      "quote": "Or diagnosis of endometriosis on histology or imaging",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f25",
+      "category": "inclusion",
+      "statement": "Inclusion: age ≥ 18 years",
+      "value": "≥18 years",
+      "quote": "Age ≥ 18 years;",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f26",
+      "category": "inclusion",
+      "statement": "Inclusion: affiliation to social security and signed consent",
+      "value": null,
+      "quote": "* Affiliation to the general social security scheme;\n* Consent signed.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f27",
+      "category": "exclusion",
+      "statement": "Exclusion: patient refusal; non-affiliation to social security",
+      "value": null,
+      "quote": "* Refusal of the patient;\n* Non-affiliation to the general social security scheme.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f28",
+      "category": "population",
+      "statement": "Female participants only",
+      "value": null,
+      "quote": "FEMALE",
+      "source_path": "protocolSection.eligibilityModule.sex"
+    },
+    {
+      "id": "f29",
+      "category": "population",
+      "statement": "Non-probability sample",
+      "value": null,
+      "quote": "NON_PROBABILITY_SAMPLE",
+      "source_path": "protocolSection.eligibilityModule.samplingMethod"
+    },
+    {
+      "id": "f30",
+      "category": "location",
+      "statement": "Site: CHI Creteil, Créteil, France (recruiting)",
+      "value": null,
+      "quote": "CHI Creteil",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+    },
+    {
+      "id": "f31",
+      "category": "location",
+      "statement": "Site: CHU Tenon, Paris, France (recruiting)",
+      "value": null,
+      "quote": "CHU Tenon",
+      "source_path": "protocolSection.contactsLocationsModule.locations[1].facility"
+    }
+  ],
+  "rejected_facts": [],
+  "readability": {
+    "original": {
+      "lang": "en",
+      "score": 21.18,
+      "raw_score": 21.18,
+      "level": "university_graduate",
+      "method": "flesch_reading_ease",
+      "approximate": true,
+      "words": 123
+    },
+    "simple": {
+      "lang": "fr",
+      "score": 53.62,
+      "raw_score": 53.62,
+      "level": "grade_10_12",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 334
+    },
+    "detailed": {
+      "lang": "fr",
+      "score": 41.56,
+      "raw_score": 41.56,
+      "level": "university",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 515
+    }
+  },
+  "verification": {
+    "simple": {
+      "fact_sentences_checked": 26,
+      "fact_sentences_validated": 26,
+      "fact_sentences_flagged": 0
+    },
+    "detailed": {
+      "fact_sentences_checked": 30,
+      "fact_sentences_validated": 30,
+      "fact_sentences_flagged": 0
+    },
+    "facts_extracted": 31,
+    "quotes_found_in_registry": 31
+  },
+  "hidden_simple_sentences": 0,
+  "simple_text_issues": [],
+  "sentence_lengths": {
+    "simple": {
+      "sentence_count": 29,
+      "mean_sentence_words": 11.52,
+      "max_sentence_words": 19,
+      "sentences_over_15_words": 3
+    },
+    "detailed": {
+      "sentence_count": 36,
+      "mean_sentence_words": 14.31,
+      "max_sentence_words": 27,
+      "sentences_over_15_words": 13
+    }
+  }
+}

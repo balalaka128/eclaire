@@ -1,0 +1,243 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07429773",
+      "orgStudyIdInfo": {
+        "id": "25-AOI-07"
+      },
+      "organization": {
+        "fullName": "Centre Hospitalier Universitaire de Nice",
+        "class": "OTHER"
+      },
+      "briefTitle": "Identify a Specific Immune Profile in Patients With Chronic Pelvic Pain Resistant to First-line Treatments by Measuring Th1, Th2, Th17, and Treg Cytokines Produced After Non-specific Functional Cell Stimulation - ImmunoCPP",
+      "officialTitle": "Identify a Specific Immune Profile in Patients With Chronic Pelvic Pain Resistant to First-line Treatments by Measuring Th1, Th2, Th17, and Treg Cytokines Produced After Non-specific Functional Cell Stimulation - ImmunoCPP",
+      "acronym": "ImmunoCPP"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-07",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2026-04-14",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2028-04",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-04",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2026-01-21",
+      "studyFirstSubmitQcDate": "2026-02-17",
+      "studyFirstPostDateStruct": {
+        "date": "2026-02-24",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-07-24",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-07-27",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Centre Hospitalier Universitaire de Nice",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Chronic pelvic pain (CPP) affects more than one in four women. An immune imbalance in the Th1/Th2 balance has been reported in multiple CPP situations, particularly in patients with endometriosis, but with mixed results. The use of a functional immune test, already validated in previous indications and particularly in infertility, could simulate an immune stimulation similar to that of painful attacks."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Endometriosis",
+        "Chronic Pelvic Pain Syndrome"
+      ],
+      "keywords": [
+        "Endometriosis",
+        "Chronic Pelvic Pain Syndrome",
+        "women"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "PREVENTION",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 120,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Group 1 : Patients with pelvic pain",
+          "type": "EXPERIMENTAL",
+          "description": "Patients with chronic pelvic pain resistant to hormone therapy",
+          "interventionNames": [
+            "Other: Immune profile"
+          ]
+        },
+        {
+          "label": "Group 2 : Asymptomatic patients",
+          "type": "EXPERIMENTAL",
+          "description": "Asymptomatic patients undergoing hormone therapy",
+          "interventionNames": [
+            "Other: Immune profile"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Immune profile",
+          "description": "The immune profile will be determined by measuring blood concentrations (in pg/mL) of pro-inflammatory and anti-inflammatory cytokines measured after non-specific stimulation of peripheral blood cells from each patient: IL4, IL5, IL12p70, 1L17A, IFNγ, IL1β, IL6, IL8, IL10, IL15, IL18, TNFα, TGFβ.",
+          "armGroupLabels": [
+            "Group 1 : Patients with pelvic pain",
+            "Group 2 : Asymptomatic patients"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Identify a specific immune profile in patients with chronic pelvic pain, with or without endometriosis, who have failed hormone treatment.",
+          "description": "Measurement of blood concentrations (in pg/mL) of pro-inflammatory and anti-inflammatory cytokines measured after non-specific stimulation of peripheral blood cells from each patient: IL4, IL5, IL12p70, 1L17A, IFNγ, IL1β, IL6, IL8, IL10, IL15, IL18, TNFα, TGFβ.",
+          "timeFrame": "24 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Identify a specific immune profile in patients with chronic pelvic pain associated with a neuropathic component of pain.",
+          "description": "As before, the immune profile will be determined by measuring the blood concentrations (in pg/mL) of pro-inflammatory and anti-inflammatory cytokines after non-specific stimulation of peripheral blood cells : IL4, IL5, IL12p70, 1L17A, IFNγ, IL1β, IL6, IL8, IL10, IL15, IL18, TNFα, TGFβ. We will then make comparison between the immune profiles of patients with chronic pelvic pain, whether or not associated with a DN4 score ≥4/10.",
+          "timeFrame": "24 months"
+        },
+        {
+          "measure": "Identify a specific immune profile in patients with chronic pelvic pain associated with pelvic pain sensitization.",
+          "description": "The immune profile will be determined by measuring the blood concentrations (in pg/mL) of pro-inflammatory and anti-inflammatory cytokines after non-specific stimulation of peripheral blood cells : IL4, IL5, IL12p70, 1L17A, IFNγ, IL1β, IL6, IL8, IL10, IL15, IL18, TNFα, TGFβ. We will then make comparisons between the different profiles studied: Compare the immune profiles of patients with chronic pelvic pain, whether or not associated with a Convergence PP score ≥ 5/10.",
+          "timeFrame": "24 months"
+        },
+        {
+          "measure": "Identify a specific immune profile in patients with chronic pelvic pain associated with infertility",
+          "description": "The immune profile will be determined by measuring the blood concentrations (in pg/mL) of pro-inflammatory and anti-inflammatory cytokines after non-specific stimulation of peripheral blood cells : IL4, IL5, IL12p70, 1L17A, IFNγ, IL1β, IL6, IL8, IL10, IL15, IL18, TNFα, TGFβ. . We will then make comparison between the different profiles studied: Compare the immune profiles of patients with chronic pelvic pain, with or without clinical infertility (no pregnancy after 12 months of unprotected intercourse).",
+          "timeFrame": "24 months"
+        },
+        {
+          "measure": "Identify a specific immune profile in patients with chronic pelvic pain associated with endometriosis",
+          "description": "The immune profile will be determined by measuring the blood concentrations (in pg/mL) of pro-inflammatory and anti-inflammatory cytokines after non-specific stimulation of peripheral blood cells : IL4, IL5, IL12p70, 1L17A, IFNγ, IL1β, IL6, IL8, IL10, IL15, IL18, TNFα, TGFβ. We will then make comparison between the immune profiles of patients with chronic pelvic pain, whether or not associated with endometriosis confirmed by imaging at a reference center (according to compliance with the positivity criteria of the protocol and the French ENDOVALIRM reference system (to characterize deep lesions on MRI) and/or the ESUR 2017 reference system (for ovarian lesions) and/or the SUR-US 2024 reference system (for ultrasound)).",
+          "timeFrame": "24 months"
+        },
+        {
+          "measure": "Identify a specific immune profile in patients with chronic pelvic pain based on symptom severity and the extent of endometriosis lesions on imaging.",
+          "description": "The immune profile will be determined by measuring the blood concentrations (in pg/mL) of pro-inflammatory and anti-inflammatory cytokines after non-specific stimulation of peripheral blood cells : IL4, IL5, IL12p70, 1L17A, IFNγ, IL1β, IL6, IL8, IL10, IL15, IL18, TNFα, TGFβ. . We will then make comparison between the immune profiles of patients with chronic pelvic pain in the context of endometriosis, according to the location of the lesions (ovarian, deep or superficial).",
+          "timeFrame": "24 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Aged between 18 and 40;\n2. Under continuous hormone treatment for at least 6 months;\n3. Imaging less than 12 months old: either normal or showing endometriosis and/or adenomyosis lesions, excluding any other abnormalities that could explain the PCOS;\n4. Affiliation with the French Social Security system;\n5. Signature of informed consent.\n\nExclusion Criteria:\n\n1. Pregnant or breastfeeding women;\n2. Autoimmune disease;\n3. History of cancer within the last 5 years or currently undergoing treatment;\n4. Current infectious syndrome;\n5. Person under guardianship or conservatorship.",
+      "healthyVolunteers": false,
+      "sex": "FEMALE",
+      "minimumAge": "18 Years",
+      "maximumAge": "40 Years",
+      "stdAges": [
+        "ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "centralContacts": [
+        {
+          "name": "Pierre-Alexis GAUCI, MD",
+          "role": "CONTACT",
+          "phone": "04 92 03 61 90",
+          "phoneExt": "+33",
+          "email": "gauci.pa@chu-nice.fr"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "CHU Nice - Hôpital de l'Archet 2",
+          "status": "RECRUITING",
+          "city": "Nice",
+          "state": "Alpes-Maritimes",
+          "zip": "06200",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Pierre-Alexis GAUCI, MD",
+              "role": "CONTACT",
+              "phone": "04 92 03 61 90",
+              "phoneExt": "+33",
+              "email": "gauci.pa@chu-nice.fr"
+            }
+          ],
+          "geoPoint": {
+            "lat": 43.70313,
+            "lon": 7.26608
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "UNDECIDED"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-11-13"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D004715",
+          "term": "Endometriosis"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

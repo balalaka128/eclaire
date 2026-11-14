@@ -1,0 +1,312 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04356664",
+      "orgStudyIdInfo": {
+        "id": "2019_0012"
+      },
+      "organization": {
+        "fullName": "Hopital Foch",
+        "class": "OTHER"
+      },
+      "briefTitle": "Benefit of GnRH Agonist Before Frozen Embryo Transfer in Patients With Endometriosis and/or Adenomyosis",
+      "officialTitle": "Benefit of Gonadotropin-releasing Hormone (GnRH) Agonist Before Frozen Embryo Transfer in Patients With Endometriosis and / or Adenomyosis: Randomized Prospective Study",
+      "acronym": "DECATEC"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-01",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2021-03-18",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2026-06-18",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2026-06-18",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2020-04-20",
+      "studyFirstSubmitQcDate": "2020-04-20",
+      "studyFirstPostDateStruct": {
+        "date": "2020-04-22",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-01-15",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-01-16",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Hopital Foch",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false,
+      "isUsExport": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Women suffering from endometriosis and/or adenomyosis may also suffer from infertility. GnRH agonist injection could improve implantation and therefore increase the pregnancy rate in these patients. This study was designed to evaluate effects of the additional of GnRH agonist (single or 2 doses) to the routine oestrogens and progestins use as support before Frozen Embryon Transfer as compared to oestrogens and progestins only.",
+      "detailedDescription": "Endometriosis reveals the presence of glands or endometrial stroma outside the uterus, responsible for pain and infertility. Adenomyosis illustrates an invagination of endometrial islets within the myometrium, leading to a disturbance of its contractile activity, also potentiated by local hyperestrogenism.\n\nThese two pathologies are often associated, and express an alteration of the eutopic endometrium by pro-inflammatory markers responsible for a lower implantation rate.\n\nGnRH agonists are known to decrease these pro-inflammatory markers (cytochrome P450 and Cox 2 aromatase) in the eutopic endometrium of women with endometriosis or adenomyosis.\n\nPatients will received 1 or 2 injection of GnRH delay agonist (Decapeptyl 3mg) approximately 1 month before the frozen embryo transfer."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Endometriosis",
+        "Adenomyosis",
+        "Infertility, Female"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2",
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 180,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Frozen embryo transfer with Hormonal Replacement Therapy (HRT)",
+          "type": "NO_INTERVENTION",
+          "description": "Patient will received usual Hormonal Replacement Therapy for a Frozen embryo transfer composed of estrogens and progestins."
+        },
+        {
+          "label": "Frozen embryo transfer with HRT and GnRH agonist",
+          "type": "EXPERIMENTAL",
+          "description": "Patient will received 1 or 2 injection of GnRH agonist priori to usual Hormonal Replacement Therapy for a Frozen embryo transfer composed of estrogens and progestins.",
+          "interventionNames": [
+            "Drug: GnRH agonist"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "GnRH agonist",
+          "description": "One or two intramuscular injections of Decapeptyl 3 mg",
+          "armGroupLabels": [
+            "Frozen embryo transfer with HRT and GnRH agonist"
+          ],
+          "otherNames": [
+            "Decapeptyl 3 mg"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Clinical pregnancy rate in both groups at last visit ultrasound",
+          "description": "Clinical pregnancy will be defined by any cardiac activity detected during the ultrasound performed at the last visit.",
+          "timeFrame": "3 months after frozen embryon transfer"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Successful implantation rate on the number of patients included",
+          "description": "The implantation rate will be evaluated by the number of successful implantations out of the total number of attempts.",
+          "timeFrame": "3 months after frozen embryon transfer"
+        },
+        {
+          "measure": "Rates of miscarriages on the number of patients included",
+          "description": "The miscarriage rate will be determined by the number of effective miscarriages over the number of successful implantations.",
+          "timeFrame": "3 months after frozen embryon transfer"
+        },
+        {
+          "measure": "Side effects related to treatment with Decapeptyl 3 mg",
+          "description": "Collection of side effects related to treatment with Decapeptyl 3 mg",
+          "timeFrame": "15 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Women aged 18 to 36 years (women ≥18 years to \\<36 years) with endometriosis and / or adenomyosis\n* Having benefited from In vitro fertilisation /intracytoplasmic micro-injection with freeze all and for whom the frozen embryon transfer of a blastocyst is planned\n* A normal uterine cavity\n* An MRI showing endometriosis and / or adenomyosis during the inclusion visit\n* Having signed a consent form\n* Being affiliated to a Health Insurance Plan.\n\nExclusion Criteria:\n\n* Patient aged \\<18 years and ≥ 36 years\n* BMI\\> 35\n* History of implantation failures (≥ 2)\n* Endometrial alterations: synechiae, polyps, myomas, hyperplasia, hematometra\n* known hydrosalpinx uni or bilateral\n* MRI showing no endometriosis or adenomyosis\n* Hypersensitivity to GnRH, GnRH analogues, or any of the excipients of Decapeptyl 3 mg\n* Known hypersensitivity to estradiol\n* Known hypersensitivity to progesterone\n* Known hypersensitivity to acetylsalicylic acid or other nonsteroidal anti-inflammatory drugs\n* Known hypersensitivity to folic acid\n* Known hypersensitivity to cefixime or an antibiotic in the cephalosporin group\n* Known hypersensitivity to levofloxacin or any other quinolone\n* History of tendinopathies related to the administration of fluoroquinolones\n* Epilepsy\n* Hypersensitivity to contrast agents for MRI\n* Known or suspected breast cancer or history of breast cancer\n* Known or suspected genital tract cancer or history of genital cancer\n* known or suspected estrogen-dependent malignant neoplasms\n* Undiagnosed genital haemorrhage\n* Untreated endometrial hyperplasia\n* History of idiopathic venous thrombo-embolic accident or evolving venous thrombo-embolic event (deep vein thrombosis, pulmonary embolism)\n* Recent or evolving arterial thromboembolic stroke (eg angina, myocardial infarction)\n* Acute liver disease or history of liver disease, until hepatic tests are normalized\n* Severe renal insufficiency\n* Severe, uncontrolled heart failure\n* Evolutionary gastroduodenal ulcer\n* History of asthma caused by the administration of salicylates or substances of similar activity, especially nonsteroidal anti-inflammatory drugs\n* GnRH Agonist Decapeptyl administered within 6 months prior to transfer\n* To be deprived of liberty or under guardianship\n* Pregnancy and breast feeding.",
+      "healthyVolunteers": false,
+      "sex": "FEMALE",
+      "genderBased": true,
+      "genderDescription": "Treatment of female infertility",
+      "minimumAge": "18 Years",
+      "maximumAge": "36 Years",
+      "stdAges": [
+        "ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "centralContacts": [
+        {
+          "name": "Elisabeth Hulier-Ammar, Dr",
+          "role": "CONTACT",
+          "phone": "0033146251175",
+          "phoneExt": "+33",
+          "email": "e.hulier-ammar@hopital-foch.com"
+        }
+      ],
+      "overallOfficials": [
+        {
+          "name": "Paul Pirtea, Dr",
+          "affiliation": "Hopital Foch",
+          "role": "STUDY_DIRECTOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Hopital Foch",
+          "status": "RECRUITING",
+          "city": "Suresnes",
+          "zip": "92150",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Paul Pirtea",
+              "role": "CONTACT",
+              "phone": "+331 46 25 35 20",
+              "email": "p.pirtea@hopital-foch.com"
+            }
+          ],
+          "geoPoint": {
+            "lat": 48.87143,
+            "lon": 2.22929
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-11-13"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D004715",
+          "term": "Endometriosis"
+        },
+        {
+          "id": "D062788",
+          "term": "Adenomyosis"
+        },
+        {
+          "id": "D007247",
+          "term": "Infertility, Female"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        },
+        {
+          "id": "D014591",
+          "term": "Uterine Diseases"
+        },
+        {
+          "id": "D007246",
+          "term": "Infertility"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D007987",
+          "term": "Gonadotropin-Releasing Hormone"
+        },
+        {
+          "id": "D017329",
+          "term": "Triptorelin Pamoate"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D010906",
+          "term": "Pituitary Hormone-Releasing Hormones"
+        },
+        {
+          "id": "D007028",
+          "term": "Hypothalamic Hormones"
+        },
+        {
+          "id": "D036361",
+          "term": "Peptide Hormones"
+        },
+        {
+          "id": "D006728",
+          "term": "Hormones"
+        },
+        {
+          "id": "D006730",
+          "term": "Hormones, Hormone Substitutes, and Hormone Antagonists"
+        },
+        {
+          "id": "D009479",
+          "term": "Neuropeptides"
+        },
+        {
+          "id": "D010455",
+          "term": "Peptides"
+        },
+        {
+          "id": "D000602",
+          "term": "Amino Acids, Peptides, and Proteins"
+        },
+        {
+          "id": "D009842",
+          "term": "Oligopeptides"
+        },
+        {
+          "id": "D009419",
+          "term": "Nerve Tissue Proteins"
+        },
+        {
+          "id": "D011506",
+          "term": "Proteins"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

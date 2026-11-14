@@ -1,0 +1,2642 @@
+{
+  "title": {
+    "text": "De petits courants électriques contre les douleurs du bas-ventre ?",
+    "fact_ids": [
+      "f1",
+      "f12"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "De petits courants électriques contre les douleurs du bas-ventre ?",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "Evaluation of the Efficacy and Tolerability of a Transcutaneous Electrical Nerve Stimulation (TENS) Device for the Management of Endometriosis-associated Pain",
+        "source_path": "protocolSection.identificationModule.officialTitle"
+      },
+      {
+        "fact_id": "f12",
+        "quote": "Pelvic Pain Associated With Endometriosis or Adenomyosis",
+        "source_path": "protocolSection.conditionsModule.conditions[0]"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Une étude compare deux réglages d'un appareil électrique contre des douleurs du bas-ventre.",
+    "fact_ids": [
+      "f1",
+      "f12",
+      "f18",
+      "f19"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Une étude compare deux réglages d'un appareil électrique contre des douleurs du bas-ventre.",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "Evaluation of the Efficacy and Tolerability of a Transcutaneous Electrical Nerve Stimulation (TENS) Device for the Management of Endometriosis-associated Pain",
+        "source_path": "protocolSection.identificationModule.officialTitle"
+      },
+      {
+        "fact_id": "f12",
+        "quote": "Pelvic Pain Associated With Endometriosis or Adenomyosis",
+        "source_path": "protocolSection.conditionsModule.conditions[0]"
+      },
+      {
+        "fact_id": "f18",
+        "quote": "Conventional TENS for 4 weeks",
+        "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+      },
+      {
+        "fact_id": "f19",
+        "quote": "Microstimulation TENS for 4 weeks",
+        "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+      }
+    ]
+  },
+  "simple_title": {
+    "text": "De petits courants électriques contre les douleurs du bas-ventre ?",
+    "fact_ids": [
+      "f1",
+      "f12"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "De petits courants électriques contre les douleurs du bas-ventre ?",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "Evaluation of the Efficacy and Tolerability of a Transcutaneous Electrical Nerve Stimulation (TENS) Device for the Management of Endometriosis-associated Pain",
+        "source_path": "protocolSection.identificationModule.officialTitle"
+      },
+      {
+        "fact_id": "f12",
+        "quote": "Pelvic Pain Associated With Endometriosis or Adenomyosis",
+        "source_path": "protocolSection.conditionsModule.conditions[0]"
+      }
+    ]
+  },
+  "simple_summary": {
+    "text": "Une étude compare deux réglages d'un appareil électrique contre des douleurs du bas-ventre.",
+    "fact_ids": [
+      "f1",
+      "f12",
+      "f18",
+      "f19"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Une étude compare deux réglages d'un appareil électrique contre des douleurs du bas-ventre.",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "Evaluation of the Efficacy and Tolerability of a Transcutaneous Electrical Nerve Stimulation (TENS) Device for the Management of Endometriosis-associated Pain",
+        "source_path": "protocolSection.identificationModule.officialTitle"
+      },
+      {
+        "fact_id": "f12",
+        "quote": "Pelvic Pain Associated With Endometriosis or Adenomyosis",
+        "source_path": "protocolSection.conditionsModule.conditions[0]"
+      },
+      {
+        "fact_id": "f18",
+        "quote": "Conventional TENS for 4 weeks",
+        "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+      },
+      {
+        "fact_id": "f19",
+        "quote": "Microstimulation TENS for 4 weeks",
+        "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+      }
+    ]
+  },
+  "auto_reference_repairs": 2,
+  "simple_recovery_attempted": false,
+  "simple_recovery_corrected_sentences": 0,
+  "simple_recovery_error": null,
+  "correction_attempted": true,
+  "corrected_sentences": 0,
+  "initially_flagged_sentences": 2,
+  "correction_error": null,
+  "status": "partially_validated",
+  "sections": [
+    {
+      "heading": "Explique-moi ce projet",
+      "simple": [
+        {
+          "text": "Un tissu semblable à l'intérieur de l'utérus pousse parfois hors de l'utérus : c'est l'endométriose.",
+          "fact_ids": [
+            "f12",
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un tissu semblable à l'intérieur de l'utérus pousse parfois hors de l'utérus : c'est l'endométriose.",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "Pelvic Pain Associated With Endometriosis or Adenomyosis",
+              "source_path": "protocolSection.conditionsModule.conditions[0]"
+            },
+            {
+              "fact_id": "f28",
+              "quote": "Endometriosis and/or adenomyosis diagnosed by imaging and/or histology",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Cette maladie provoque souvent des douleurs dans le bas-ventre, parfois pendant longtemps.",
+          "fact_ids": [
+            "f12",
+            "f13"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Cette maladie provoque souvent des douleurs dans le bas-ventre, parfois pendant longtemps.",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "Pelvic Pain Associated With Endometriosis or Adenomyosis",
+              "source_path": "protocolSection.conditionsModule.conditions[0]"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "Pelvic Pain Associated With Refractory Endometriosis",
+              "source_path": "protocolSection.conditionsModule.conditions[1]"
+            }
+          ]
+        },
+        {
+          "text": "Les chercheurs testent un appareil qui envoie de petits courants électriques à travers la peau.",
+          "fact_ids": [
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les chercheurs testent un appareil qui envoie de petits courants électriques à travers la peau.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Evaluation of the Efficacy and Tolerability of a Transcutaneous Electrical Nerve Stimulation (TENS) Device for the Management of Endometriosis-associated Pain",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            }
+          ]
+        },
+        {
+          "text": "Un groupe reçoit un réglage classique, l'autre un réglage à très petits courants, appelé microstimulation.",
+          "fact_ids": [
+            "f18",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un groupe reçoit un réglage classique, l'autre un réglage à très petits courants, appelé microstimulation.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "Conventional TENS for 4 weeks",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "Microstimulation TENS for 4 weeks",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Le but est de voir comment la douleur évolue, et si l'appareil est bien supporté.",
+          "fact_ids": [
+            "f1",
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le but est de voir comment la douleur évolue, et si l'appareil est bien supporté.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Evaluation of the Efficacy and Tolerability of a Transcutaneous Electrical Nerve Stimulation (TENS) Device for the Management of Endometriosis-associated Pain",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "Change in the mean value of average pain",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude ELECTRE évalue l'efficacité et la tolérance d'un appareil de neurostimulation électrique transcutanée, appelé TENS, contre les douleurs liées à l'endométriose.",
+          "fact_ids": [
+            "f1",
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude ELECTRE évalue l'efficacité et la tolérance d'un appareil de neurostimulation électrique transcutanée, appelé TENS, contre les douleurs liées à l'endométriose.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Evaluation of the Efficacy and Tolerability of a Transcutaneous Electrical Nerve Stimulation (TENS) Device for the Management of Endometriosis-associated Pain",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            },
+            {
+              "fact_id": "f2",
+              "quote": "ELECTRE",
+              "source_path": "protocolSection.identificationModule.acronym"
+            }
+          ]
+        },
+        {
+          "text": "Elle concerne les douleurs pelviennes associées à l'endométriose ou à l'adénomyose, y compris l'endométriose dite réfractaire, c'est-à-dire qui reste douloureuse malgré les traitements.",
+          "fact_ids": [
+            "f12",
+            "f13"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle concerne les douleurs pelviennes associées à l'endométriose ou à l'adénomyose, y compris l'endométriose dite réfractaire, c'est-à-dire qui reste douloureuse malgré les traitements.",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "Pelvic Pain Associated With Endometriosis or Adenomyosis",
+              "source_path": "protocolSection.conditionsModule.conditions[0]"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "Pelvic Pain Associated With Refractory Endometriosis",
+              "source_path": "protocolSection.conditionsModule.conditions[1]"
+            }
+          ]
+        },
+        {
+          "text": "Deux réglages sont comparés : une TENS conventionnelle dans le groupe expérimental et une TENS par microstimulation dans le groupe de comparaison, chacune pendant 4 semaines.",
+          "fact_ids": [
+            "f18",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Deux réglages sont comparés : une TENS conventionnelle dans le groupe expérimental et une TENS par microstimulation dans le groupe de comparaison, chacune pendant 4 semaines.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "Conventional TENS for 4 weeks",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "Microstimulation TENS for 4 weeks",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Les participantes sont réparties par tirage au sort, à parts égales selon un rapport 1:1, dans 2 groupes suivis en parallèle.",
+          "fact_ids": [
+            "f9",
+            "f14",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participantes sont réparties par tirage au sort, à parts égales selon un rapport 1:1, dans 2 groupes suivis en parallèle.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "Randomization will be balanced according to a 1:1 ratio.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f14",
+              "quote": "PARALLEL",
+              "source_path": "protocolSection.designModule.designInfo.interventionModel"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "Change in the mean value of average pain over the previous 24 hours, measured daily during the P1 investigation phase (between D1 and D28±2), compared with the run-in period (between D-35 and D-8).",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "L'étude est menée en simple aveugle : la participante ne sait pas quel réglage elle reçoit.",
+          "fact_ids": [
+            "f7",
+            "f16"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude est menée en simple aveugle : la participante ne sait pas quel réglage elle reçoit.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "ELECTRE is a single-center, randomized, prospective, longitudinal, controlled, two-arm, single-blind study lasting 4 weeks (P1 investigation phase) after a 4-week run-in period.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f16",
+              "quote": "PARTICIPANT",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[0]"
+            }
+          ]
+        },
+        {
+          "text": "La mesure principale prévue est l'évolution de la douleur moyenne quotidienne pendant la phase de traitement, comparée à une période de référence avant le traitement.",
+          "fact_ids": [
+            "f22",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La mesure principale prévue est l'évolution de la douleur moyenne quotidienne pendant la phase de traitement, comparée à une période de référence avant le traitement.",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "Change in the mean value of average pain",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "Change in the mean value of average pain over the previous 24 hours, measured daily during the P1 investigation phase (between D1 and D28±2), compared with the run-in period (between D-35 and D-8).",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f12",
+          "quote": "Pelvic Pain Associated With Endometriosis or Adenomyosis",
+          "source_path": "protocolSection.conditionsModule.conditions[0]"
+        },
+        {
+          "fact_id": "f28",
+          "quote": "Endometriosis and/or adenomyosis diagnosed by imaging and/or histology",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "Pelvic Pain Associated With Refractory Endometriosis",
+          "source_path": "protocolSection.conditionsModule.conditions[1]"
+        },
+        {
+          "fact_id": "f1",
+          "quote": "Evaluation of the Efficacy and Tolerability of a Transcutaneous Electrical Nerve Stimulation (TENS) Device for the Management of Endometriosis-associated Pain",
+          "source_path": "protocolSection.identificationModule.officialTitle"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "Conventional TENS for 4 weeks",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "Microstimulation TENS for 4 weeks",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "Change in the mean value of average pain",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f2",
+          "quote": "ELECTRE",
+          "source_path": "protocolSection.identificationModule.acronym"
+        },
+        {
+          "fact_id": "f9",
+          "quote": "Randomization will be balanced according to a 1:1 ratio.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f14",
+          "quote": "PARALLEL",
+          "source_path": "protocolSection.designModule.designInfo.interventionModel"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "Change in the mean value of average pain over the previous 24 hours, measured daily during the P1 investigation phase (between D1 and D28±2), compared with the run-in period (between D-35 and D-8).",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f7",
+          "quote": "ELECTRE is a single-center, randomized, prospective, longitudinal, controlled, two-arm, single-blind study lasting 4 weeks (P1 investigation phase) after a 4-week run-in period.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "PARTICIPANT",
+          "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[0]"
+        }
+      ]
+    },
+    {
+      "heading": "Pour qui est-ce fait ?",
+      "simple": [
+        {
+          "text": "L'étude concerne des femmes de 18 ans ou plus avec une endométriose confirmée par un examen.",
+          "fact_ids": [
+            "f27",
+            "f28",
+            "f50"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude concerne des femmes de 18 ans ou plus avec une endométriose confirmée par un examen.",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "Women aged ≥ 18 years",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f28",
+              "quote": "Endometriosis and/or adenomyosis diagnosed by imaging and/or histology",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f50",
+              "quote": "FEMALE",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            }
+          ]
+        },
+        {
+          "text": "L'adénomyose, quand ce tissu pousse dans le muscle de l'utérus, fait partie de l'étude.",
+          "fact_ids": [
+            "f12",
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'adénomyose, quand ce tissu pousse dans le muscle de l'utérus, fait partie de l'étude.",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "Pelvic Pain Associated With Endometriosis or Adenomyosis",
+              "source_path": "protocolSection.conditionsModule.conditions[0]"
+            },
+            {
+              "fact_id": "f28",
+              "quote": "Endometriosis and/or adenomyosis diagnosed by imaging and/or histology",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Il faut avoir des douleurs du bas-ventre au moins moyennes depuis plus de 6 mois.",
+          "fact_ids": [
+            "f31",
+            "f32"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il faut avoir des douleurs du bas-ventre au moins moyennes depuis plus de 6 mois.",
+          "original": [
+            {
+              "fact_id": "f31",
+              "quote": "Chronic pelvic pain for more than 6 months",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f32",
+              "quote": "Pelvic pain at least equal to 2 out of 3 (on the intensity scale: \"0 - None,\" \"1 - Mild,\" \"2 - Moderate,\" \"3 - Severe\")",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Le traitement par hormones, sans règles, doit être stable depuis au moins 2 mois.",
+          "fact_ids": [
+            "f29"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le traitement par hormones, sans règles, doit être stable depuis au moins 2 mois.",
+          "original": [
+            {
+              "fact_id": "f29",
+              "quote": "Undergoing continuous, stable, and functional hormone treatment (with no menstruation) for at least 2 months",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ne peuvent pas participer les femmes enceintes, qui allaitent, ménopausées ou ayant déjà essayé cet appareil.",
+          "fact_ids": [
+            "f35",
+            "f36",
+            "f44"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ne peuvent pas participer les femmes enceintes, qui allaitent, ménopausées ou ayant déjà essayé cet appareil.",
+          "original": [
+            {
+              "fact_id": "f35",
+              "quote": "Pregnant or breastfeeding women",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f36",
+              "quote": "Menopausal women",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f44",
+              "quote": "Women who have already tried TENS",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Certaines maladies l'empêchent : épilepsie, appareil implanté comme un stimulateur cardiaque, caillot de sang actuel ou cancer très grave.",
+          "fact_ids": [
+            "f39",
+            "f40",
+            "f41",
+            "f42"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Certaines maladies l'empêchent : épilepsie, appareil implanté comme un stimulateur cardiaque, caillot de sang actuel ou cancer très grave.",
+          "original": [
+            {
+              "fact_id": "f39",
+              "quote": "Patients with an implanted pacemaker or active implanted medical device.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f40",
+              "quote": "Epilepsy",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f41",
+              "quote": "Current thrombophlebitis or arterial thrombosis",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f42",
+              "quote": "Cancer or malignant disease with an expected survival of \\< 12 months",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Une opération du ventre récente ou prévue, ou un retrait de l'utérus, empêche la participation.",
+          "fact_ids": [
+            "f46",
+            "f47",
+            "f48"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une opération du ventre récente ou prévue, ou un retrait de l'utérus, empêche la participation.",
+          "original": [
+            {
+              "fact_id": "f46",
+              "quote": "Gynecological and/or endometriosis surgery planned within the next 3 months",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f47",
+              "quote": "History of endometriosis surgery within the last 6 months",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f48",
+              "quote": "Patient who has undergone a hysterectomy or bilateral oophorectomy",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude s'adresse aux femmes de 18 ans ou plus ayant une endométriose et/ou une adénomyose diagnostiquée par imagerie et/ou par histologie, c'est-à-dire l'analyse d'un tissu.",
+          "fact_ids": [
+            "f27",
+            "f28",
+            "f50"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude s'adresse aux femmes de 18 ans ou plus ayant une endométriose et/ou une adénomyose diagnostiquée par imagerie et/ou par histologie, c'est-à-dire l'analyse d'un tissu.",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "Women aged ≥ 18 years",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f28",
+              "quote": "Endometriosis and/or adenomyosis diagnosed by imaging and/or histology",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f50",
+              "quote": "FEMALE",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            }
+          ]
+        },
+        {
+          "text": "Elles doivent avoir une douleur pelvienne chronique depuis plus de 6 mois, au moins modérée, soit au moins 2 sur une échelle allant de 0 à 3.",
+          "fact_ids": [
+            "f31",
+            "f32"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elles doivent avoir une douleur pelvienne chronique depuis plus de 6 mois, au moins modérée, soit au moins 2 sur une échelle allant de 0 à 3.",
+          "original": [
+            {
+              "fact_id": "f31",
+              "quote": "Chronic pelvic pain for more than 6 months",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f32",
+              "quote": "Pelvic pain at least equal to 2 out of 3 (on the intensity scale: \"0 - None,\" \"1 - Mild,\" \"2 - Moderate,\" \"3 - Severe\")",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Elles suivent un traitement hormonal continu, stable et efficace, sans règles, depuis au moins 2 mois, sans changement prévu pendant l'étude.",
+          "fact_ids": [
+            "f29",
+            "f30"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elles suivent un traitement hormonal continu, stable et efficace, sans règles, depuis au moins 2 mois, sans changement prévu pendant l'étude.",
+          "original": [
+            {
+              "fact_id": "f29",
+              "quote": "Undergoing continuous, stable, and functional hormone treatment (with no menstruation) for at least 2 months",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f30",
+              "quote": "No change in hormone treatment planned for the duration of the study",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Elles acceptent de limiter leurs antidouleurs au paracétamol, au néfopam et au flurbiprofène, un anti-inflammatoire, et disposent d'un ordinateur, d'une tablette ou d'un téléphone connecté à internet.",
+          "fact_ids": [
+            "f33",
+            "f34"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elles acceptent de limiter leurs antidouleurs au paracétamol, au néfopam et au flurbiprofène, un anti-inflammatoire, et disposent d'un ordinateur, d'une tablette ou d'un téléphone connecté à internet.",
+          "original": [
+            {
+              "fact_id": "f33",
+              "quote": "Agrees to limit pain relief treatment during the study to level I painkillers paracetamol and Acupan® (nefopam), and the NSAID Antadys® (flurbiprofen)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "Has a computer, tablet, or cell phone with an internet connection",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Sont exclues les femmes enceintes, allaitantes ou ménopausées, celles qui ont déjà essayé la TENS, celles dont les symptômes se sont fortement aggravés dans les 28 derniers jours selon le médecin investigateur, et celles ayant pris plus de 90 équivalents morphine par jour au moins une fois dans les 28 derniers jours.",
+          "fact_ids": [
+            "f35",
+            "f36",
+            "f44",
+            "f37",
+            "f45"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sont exclues les femmes enceintes, allaitantes ou ménopausées, celles qui ont déjà essayé la TENS, celles dont les symptômes se sont fortement aggravés dans les 28 derniers jours selon le médecin investigateur, et celles ayant pris plus de 90 équivalents morphine par jour au moins une fois dans les 28 derniers jours.",
+          "original": [
+            {
+              "fact_id": "f35",
+              "quote": "Pregnant or breastfeeding women",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f36",
+              "quote": "Menopausal women",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f44",
+              "quote": "Women who have already tried TENS",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f37",
+              "quote": "Patients who, in the investigator's opinion, have experienced an acute worsening of endometriosis symptoms in the last 28 days",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f45",
+              "quote": "Patient using \\> 90 morphine equivalents/day (at least once in the last 28 days)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Sont aussi exclues les personnes ayant une épilepsie, un stimulateur cardiaque ou un dispositif médical actif implanté, une thrombophlébite ou une thrombose artérielle en cours, un cancer avec une espérance de vie de moins de 12 mois, une fibromyalgie, une sensibilité diminuée de la peau dans la zone de l'appareil, une allergie au gel ou aux électrodes, ou un problème de peau dans cette zone.",
+          "fact_ids": [
+            "f38",
+            "f39",
+            "f40",
+            "f41",
+            "f42",
+            "f43"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sont aussi exclues les personnes ayant une épilepsie, un stimulateur cardiaque ou un dispositif médical actif implanté, une thrombophlébite ou une thrombose artérielle en cours, un cancer avec une espérance de vie de moins de 12 mois, une fibromyalgie, une sensibilité diminuée de la peau dans la zone de l'appareil, une allergie au gel ou aux électrodes, ou un problème de peau dans cette zone.",
+          "original": [
+            {
+              "fact_id": "f38",
+              "quote": "Patients with altered sensitivity in the area where the device is applied (hypoesthesia)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f39",
+              "quote": "Patients with an implanted pacemaker or active implanted medical device.",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f40",
+              "quote": "Epilepsy",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f41",
+              "quote": "Current thrombophlebitis or arterial thrombosis",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f42",
+              "quote": "Cancer or malignant disease with an expected survival of \\< 12 months",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f43",
+              "quote": "Fibromyalgia",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Une chirurgie gynécologique ou de l'endométriose prévue dans les 3 mois, une chirurgie de l'endométriose dans les 6 derniers mois, une ablation de l'utérus ou des deux ovaires, ou l'incapacité à communiquer couramment en anglais empêchent également la participation.",
+          "fact_ids": [
+            "f46",
+            "f47",
+            "f48",
+            "f49"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une chirurgie gynécologique ou de l'endométriose prévue dans les 3 mois, une chirurgie de l'endométriose dans les 6 derniers mois, une ablation de l'utérus ou des deux ovaires, ou l'incapacité à communiquer couramment en anglais empêchent également la participation.",
+          "original": [
+            {
+              "fact_id": "f46",
+              "quote": "Gynecological and/or endometriosis surgery planned within the next 3 months",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f47",
+              "quote": "History of endometriosis surgery within the last 6 months",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f48",
+              "quote": "Patient who has undergone a hysterectomy or bilateral oophorectomy",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f49",
+              "quote": "Patients unable to understand and use the English language to communicate fluently",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "D'autres critères existent, le centre les vérifiera.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres critères existent, le centre les vérifiera.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f27",
+          "quote": "Women aged ≥ 18 years",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f28",
+          "quote": "Endometriosis and/or adenomyosis diagnosed by imaging and/or histology",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f50",
+          "quote": "FEMALE",
+          "source_path": "protocolSection.eligibilityModule.sex"
+        },
+        {
+          "fact_id": "f12",
+          "quote": "Pelvic Pain Associated With Endometriosis or Adenomyosis",
+          "source_path": "protocolSection.conditionsModule.conditions[0]"
+        },
+        {
+          "fact_id": "f31",
+          "quote": "Chronic pelvic pain for more than 6 months",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f32",
+          "quote": "Pelvic pain at least equal to 2 out of 3 (on the intensity scale: \"0 - None,\" \"1 - Mild,\" \"2 - Moderate,\" \"3 - Severe\")",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f29",
+          "quote": "Undergoing continuous, stable, and functional hormone treatment (with no menstruation) for at least 2 months",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f35",
+          "quote": "Pregnant or breastfeeding women",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f36",
+          "quote": "Menopausal women",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f44",
+          "quote": "Women who have already tried TENS",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f39",
+          "quote": "Patients with an implanted pacemaker or active implanted medical device.",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f40",
+          "quote": "Epilepsy",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f41",
+          "quote": "Current thrombophlebitis or arterial thrombosis",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f42",
+          "quote": "Cancer or malignant disease with an expected survival of \\< 12 months",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f46",
+          "quote": "Gynecological and/or endometriosis surgery planned within the next 3 months",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f47",
+          "quote": "History of endometriosis surgery within the last 6 months",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f48",
+          "quote": "Patient who has undergone a hysterectomy or bilateral oophorectomy",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "No change in hormone treatment planned for the duration of the study",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f33",
+          "quote": "Agrees to limit pain relief treatment during the study to level I painkillers paracetamol and Acupan® (nefopam), and the NSAID Antadys® (flurbiprofen)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f34",
+          "quote": "Has a computer, tablet, or cell phone with an internet connection",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f37",
+          "quote": "Patients who, in the investigator's opinion, have experienced an acute worsening of endometriosis symptoms in the last 28 days",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f45",
+          "quote": "Patient using \\> 90 morphine equivalents/day (at least once in the last 28 days)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f38",
+          "quote": "Patients with altered sensitivity in the area where the device is applied (hypoesthesia)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f43",
+          "quote": "Fibromyalgia",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f49",
+          "quote": "Patients unable to understand and use the English language to communicate fluently",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        }
+      ]
+    },
+    {
+      "heading": "À quoi ressemblera ma participation ?",
+      "simple": [
+        {
+          "text": "D'abord, une première période de 4 semaines a lieu avant le traitement.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'abord, une première période de 4 semaines a lieu avant le traitement.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "ELECTRE is a single-center, randomized, prospective, longitudinal, controlled, two-arm, single-blind study lasting 4 weeks (P1 investigation phase) after a 4-week run-in period.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Chaque jour, vous indiquez votre douleur des dernières 24 heures sur une ligne.",
+          "fact_ids": [
+            "f23",
+            "f24"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Chaque jour, vous indiquez votre douleur des dernières 24 heures sur une ligne.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "Change in the mean value of average pain over the previous 24 hours, measured daily during the P1 investigation phase (between D1 and D28±2), compared with the run-in period (between D-35 and D-8).",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            },
+            {
+              "fact_id": "f24",
+              "quote": "Participants will assess their average pain over the past 24 hours on a 100 mm visual analog scale (VAS) every day.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Ensuite, un tirage au sort choisit votre réglage, sans vous dire lequel.",
+          "fact_ids": [
+            "f9",
+            "f16",
+            "f18",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ensuite, un tirage au sort choisit votre réglage, sans vous dire lequel.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "Randomization will be balanced according to a 1:1 ratio.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f16",
+              "quote": "PARTICIPANT",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[0]"
+            },
+            {
+              "fact_id": "f18",
+              "quote": "Conventional TENS for 4 weeks",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "Microstimulation TENS for 4 weeks",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Vous utilisez ce réglage pendant 4 semaines, avec des séances de 45 minutes.",
+          "fact_ids": [
+            "f18",
+            "f19",
+            "f20",
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Vous utilisez ce réglage pendant 4 semaines, avec des séances de 45 minutes.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "Conventional TENS for 4 weeks",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "Microstimulation TENS for 4 weeks",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "Every TENS treatment lasts for 45 minutes",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f21",
+              "quote": "Every TENS treatment lasts for 45 minutes",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Puis toutes les participantes utilisent l'appareil en mode actif pendant 4 semaines de plus.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Puis toutes les participantes utilisent l'appareil en mode actif pendant 4 semaines de plus.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "The study is followed by a 4-week extension phase (P2) in which all participants will be treated with active TENS.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Pendant l'étude, seuls certains médicaments contre la douleur sont autorisés.",
+          "fact_ids": [
+            "f33"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pendant l'étude, seuls certains médicaments contre la douleur sont autorisés.",
+          "original": [
+            {
+              "fact_id": "f33",
+              "quote": "Agrees to limit pain relief treatment during the study to level I painkillers paracetamol and Acupan® (nefopam), and the NSAID Antadys® (flurbiprofen)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Un ordinateur, une tablette ou un téléphone connecté à internet est nécessaire.",
+          "fact_ids": [
+            "f34"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un ordinateur, une tablette ou un téléphone connecté à internet est nécessaire.",
+          "original": [
+            {
+              "fact_id": "f34",
+              "quote": "Has a computer, tablet, or cell phone with an internet connection",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude commence par une période préliminaire de 4 semaines, suivie d'une phase d'investigation de 4 semaines.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude commence par une période préliminaire de 4 semaines, suivie d'une phase d'investigation de 4 semaines.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "ELECTRE is a single-center, randomized, prospective, longitudinal, controlled, two-arm, single-blind study lasting 4 weeks (P1 investigation phase) after a 4-week run-in period.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Chaque jour, la participante évalue sa douleur moyenne des dernières 24 heures sur une échelle visuelle analogique de 100 mm, une ligne sur laquelle elle situe sa douleur.",
+          "fact_ids": [
+            "f24"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Chaque jour, la participante évalue sa douleur moyenne des dernières 24 heures sur une échelle visuelle analogique de 100 mm, une ligne sur laquelle elle situe sa douleur.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "Participants will assess their average pain over the past 24 hours on a 100 mm visual analog scale (VAS) every day.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "La douleur moyenne sur 24 heures, notée chaque jour entre le jour 1 et le jour 28±2, est comparée à celle de la période préliminaire, entre le jour -35 et le jour -8.",
+          "fact_ids": [
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "flagged",
+          "reasons": [
+            "unsupported_number"
+          ],
+          "display_text": "Change in the mean value of average pain over the previous 24 hours, measured daily during the P1 investigation phase (between D1 and D28±2), compared with the run-in period (between D-35 and D-8).",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "Change in the mean value of average pain over the previous 24 hours, measured daily during the P1 investigation phase (between D1 and D28±2), compared with the run-in period (between D-35 and D-8).",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Chaque séance de TENS dure 45 minutes, quel que soit le réglage reçu.",
+          "fact_ids": [
+            "f20",
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Chaque séance de TENS dure 45 minutes, quel que soit le réglage reçu.",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "Every TENS treatment lasts for 45 minutes",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f21",
+              "quote": "Every TENS treatment lasts for 45 minutes",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Une phase d'extension de 4 semaines suit, pendant laquelle toutes les participantes reçoivent une TENS active.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une phase d'extension de 4 semaines suit, pendant laquelle toutes les participantes reçoivent une TENS active.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "The study is followed by a 4-week extension phase (P2) in which all participants will be treated with active TENS.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Les moyennes de douleur sont aussi calculées pendant la phase d'extension, entre le jour 29±2 et le jour 56±2.",
+          "fact_ids": [
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "flagged",
+          "reasons": [
+            "unsupported_number"
+          ],
+          "display_text": "during the P2 extension phase (between D29±2 and D56±2)",
+          "original": [
+            {
+              "fact_id": "f25",
+              "quote": "during the P2 extension phase (between D29±2 and D56±2)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f7",
+          "quote": "ELECTRE is a single-center, randomized, prospective, longitudinal, controlled, two-arm, single-blind study lasting 4 weeks (P1 investigation phase) after a 4-week run-in period.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "Change in the mean value of average pain over the previous 24 hours, measured daily during the P1 investigation phase (between D1 and D28±2), compared with the run-in period (between D-35 and D-8).",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "Participants will assess their average pain over the past 24 hours on a 100 mm visual analog scale (VAS) every day.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f9",
+          "quote": "Randomization will be balanced according to a 1:1 ratio.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "PARTICIPANT",
+          "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[0]"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "Conventional TENS for 4 weeks",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "Microstimulation TENS for 4 weeks",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "Every TENS treatment lasts for 45 minutes",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "Every TENS treatment lasts for 45 minutes",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+        },
+        {
+          "fact_id": "f8",
+          "quote": "The study is followed by a 4-week extension phase (P2) in which all participants will be treated with active TENS.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f33",
+          "quote": "Agrees to limit pain relief treatment during the study to level I painkillers paracetamol and Acupan® (nefopam), and the NSAID Antadys® (flurbiprofen)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f34",
+          "quote": "Has a computer, tablet, or cell phone with an internet connection",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f25",
+          "quote": "during the P2 extension phase (between D29±2 and D56±2)",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        }
+      ]
+    },
+    {
+      "heading": "Pourquoi participer ?",
+      "simple": [
+        {
+          "text": "Environ 1 femme sur 3 avec une endométriose garde des douleurs malgré son traitement.",
+          "fact_ids": [
+            "f10",
+            "f9",
+            "f32"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Environ 1 femme sur 3 avec une endométriose garde des douleurs malgré son traitement.",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "Approximately one-third of women with endometriosis continue to suffer despite medical treatment.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            },
+            {
+              "fact_id": "f9",
+              "quote": "Randomization will be balanced according to a 1:1 ratio.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f32",
+              "quote": "Pelvic pain at least equal to 2 out of 3 (on the intensity scale: \"0 - None,\" \"1 - Mild,\" \"2 - Moderate,\" \"3 - Severe\")",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Des études passées laissent penser que l'appareil aide, mais leur qualité est inégale.",
+          "fact_ids": [
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Des études passées laissent penser que l'appareil aide, mais leur qualité est inégale.",
+          "original": [
+            {
+              "fact_id": "f11",
+              "quote": "Several studies have suggested the effectiveness of TENS in the management of pelvic pain related to endometriosis, but they are of uneven quality.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "L'appareil vise à mieux soulager, et le traitement par hormones ne change pas.",
+          "fact_ids": [
+            "f15",
+            "f30"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'appareil vise à mieux soulager, et le traitement par hormones ne change pas.",
+          "original": [
+            {
+              "fact_id": "f15",
+              "quote": "SUPPORTIVE_CARE",
+              "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+            },
+            {
+              "fact_id": "f30",
+              "quote": "No change in hormone treatment planned for the duration of the study",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Environ un tiers des femmes atteintes d'endométriose continuent à souffrir malgré un traitement médical.",
+          "fact_ids": [
+            "f10"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Environ un tiers des femmes atteintes d'endométriose continuent à souffrir malgré un traitement médical.",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "Approximately one-third of women with endometriosis continue to suffer despite medical treatment.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Plusieurs études ont suggéré que la TENS pouvait aider contre les douleurs pelviennes de l'endométriose, mais elles sont de qualité inégale.",
+          "fact_ids": [
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Plusieurs études ont suggéré que la TENS pouvait aider contre les douleurs pelviennes de l'endométriose, mais elles sont de qualité inégale.",
+          "original": [
+            {
+              "fact_id": "f11",
+              "quote": "Several studies have suggested the effectiveness of TENS in the management of pelvic pain related to endometriosis, but they are of uneven quality.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "L'étude relève des soins de support, c'est-à-dire qu'elle cherche à mieux soulager les symptômes, à côté du traitement hormonal qui reste inchangé.",
+          "fact_ids": [
+            "f15",
+            "f30"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude relève des soins de support, c'est-à-dire qu'elle cherche à mieux soulager les symptômes, à côté du traitement hormonal qui reste inchangé.",
+          "original": [
+            {
+              "fact_id": "f15",
+              "quote": "SUPPORTIVE_CARE",
+              "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+            },
+            {
+              "fact_id": "f30",
+              "quote": "No change in hormone treatment planned for the duration of the study",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Il s'agit d'une étude sur un dispositif médical, sans phase de développement comme pour un médicament.",
+          "fact_ids": [
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il s'agit d'une étude sur un dispositif médical, sans phase de développement comme pour un médicament.",
+          "original": [
+            {
+              "fact_id": "f17",
+              "quote": "NA",
+              "source_path": "protocolSection.designModule.phases[0]"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f10",
+          "quote": "Approximately one-third of women with endometriosis continue to suffer despite medical treatment.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f9",
+          "quote": "Randomization will be balanced according to a 1:1 ratio.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f32",
+          "quote": "Pelvic pain at least equal to 2 out of 3 (on the intensity scale: \"0 - None,\" \"1 - Mild,\" \"2 - Moderate,\" \"3 - Severe\")",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f11",
+          "quote": "Several studies have suggested the effectiveness of TENS in the management of pelvic pain related to endometriosis, but they are of uneven quality.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "SUPPORTIVE_CARE",
+          "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "No change in hormone treatment planned for the duration of the study",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "NA",
+          "source_path": "protocolSection.designModule.phases[0]"
+        }
+      ]
+    },
+    {
+      "heading": "Que demander à votre médecin ?",
+      "simple": [
+        {
+          "text": "Mon traitement par hormones et mes douleurs correspondent-ils aux conditions de l'étude ?",
+          "fact_ids": [
+            "f29",
+            "f31",
+            "f32"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mon traitement par hormones et mes douleurs correspondent-ils aux conditions de l'étude ?",
+          "original": [
+            {
+              "fact_id": "f29",
+              "quote": "Undergoing continuous, stable, and functional hormone treatment (with no menstruation) for at least 2 months",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "Chronic pelvic pain for more than 6 months",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f32",
+              "quote": "Pelvic pain at least equal to 2 out of 3 (on the intensity scale: \"0 - None,\" \"1 - Mild,\" \"2 - Moderate,\" \"3 - Severe\")",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Quels médicaments contre la douleur pourrai-je prendre pendant l'étude ?",
+          "fact_ids": [
+            "f33"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels médicaments contre la douleur pourrai-je prendre pendant l'étude ?",
+          "original": [
+            {
+              "fact_id": "f33",
+              "quote": "Agrees to limit pain relief treatment during the study to level I painkillers paracetamol and Acupan® (nefopam), and the NSAID Antadys® (flurbiprofen)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Comment se passent les séances de 45 minutes avec l'appareil ?",
+          "fact_ids": [
+            "f20",
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment se passent les séances de 45 minutes avec l'appareil ?",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "Every TENS treatment lasts for 45 minutes",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f21",
+              "quote": "Every TENS treatment lasts for 45 minutes",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Mon diagnostic d'endométriose ou d'adénomyose et mon traitement hormonal actuel correspondent-ils aux critères de l'étude ?",
+          "fact_ids": [
+            "f28",
+            "f29",
+            "f30"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mon diagnostic d'endométriose ou d'adénomyose et mon traitement hormonal actuel correspondent-ils aux critères de l'étude ?",
+          "original": [
+            {
+              "fact_id": "f28",
+              "quote": "Endometriosis and/or adenomyosis diagnosed by imaging and/or histology",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f29",
+              "quote": "Undergoing continuous, stable, and functional hormone treatment (with no menstruation) for at least 2 months",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f30",
+              "quote": "No change in hormone treatment planned for the duration of the study",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Mes antidouleurs actuels sont-ils compatibles avec la limitation au paracétamol, au néfopam et au flurbiprofène ?",
+          "fact_ids": [
+            "f33",
+            "f45"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mes antidouleurs actuels sont-ils compatibles avec la limitation au paracétamol, au néfopam et au flurbiprofène ?",
+          "original": [
+            {
+              "fact_id": "f33",
+              "quote": "Agrees to limit pain relief treatment during the study to level I painkillers paracetamol and Acupan® (nefopam), and the NSAID Antadys® (flurbiprofen)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f45",
+              "quote": "Patient using \\> 90 morphine equivalents/day (at least once in the last 28 days)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Un problème de peau, une allergie au gel ou une baisse de sensibilité dans la zone de stimulation poserait-il problème ?",
+          "fact_ids": [
+            "f38"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un problème de peau, une allergie au gel ou une baisse de sensibilité dans la zone de stimulation poserait-il problème ?",
+          "original": [
+            {
+              "fact_id": "f38",
+              "quote": "Patients with altered sensitivity in the area where the device is applied (hypoesthesia)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Comment noter ma douleur chaque jour sur l'échelle de 100 mm, et avec quel appareil connecté ?",
+          "fact_ids": [
+            "f24",
+            "f34"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment noter ma douleur chaque jour sur l'échelle de 100 mm, et avec quel appareil connecté ?",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "Participants will assess their average pain over the past 24 hours on a 100 mm visual analog scale (VAS) every day.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "Has a computer, tablet, or cell phone with an internet connection",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Où et à quel rythme se déroulent les séances de TENS de 45 minutes ?",
+          "fact_ids": [
+            "f20",
+            "f21"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Où et à quel rythme se déroulent les séances de TENS de 45 minutes ?",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "Every TENS treatment lasts for 45 minutes",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f21",
+              "quote": "Every TENS treatment lasts for 45 minutes",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        },
+        {
+          "text": "Comment organiser les déplacements et les rendez-vous ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f29",
+          "quote": "Undergoing continuous, stable, and functional hormone treatment (with no menstruation) for at least 2 months",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f31",
+          "quote": "Chronic pelvic pain for more than 6 months",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f32",
+          "quote": "Pelvic pain at least equal to 2 out of 3 (on the intensity scale: \"0 - None,\" \"1 - Mild,\" \"2 - Moderate,\" \"3 - Severe\")",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f33",
+          "quote": "Agrees to limit pain relief treatment during the study to level I painkillers paracetamol and Acupan® (nefopam), and the NSAID Antadys® (flurbiprofen)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "Every TENS treatment lasts for 45 minutes",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "Every TENS treatment lasts for 45 minutes",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+        },
+        {
+          "fact_id": "f28",
+          "quote": "Endometriosis and/or adenomyosis diagnosed by imaging and/or histology",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "No change in hormone treatment planned for the duration of the study",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f45",
+          "quote": "Patient using \\> 90 morphine equivalents/day (at least once in the last 28 days)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f38",
+          "quote": "Patients with altered sensitivity in the area where the device is applied (hypoesthesia)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "Participants will assess their average pain over the past 24 hours on a 100 mm visual analog scale (VAS) every day.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f34",
+          "quote": "Has a computer, tablet, or cell phone with an internet connection",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        }
+      ]
+    },
+    {
+      "heading": "Où ?",
+      "simple": [
+        {
+          "text": "L'étude a lieu dans un seul centre, à Bordeaux, en France.",
+          "fact_ids": [
+            "f7",
+            "f52",
+            "f53"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude a lieu dans un seul centre, à Bordeaux, en France.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "ELECTRE is a single-center, randomized, prospective, longitudinal, controlled, two-arm, single-blind study lasting 4 weeks (P1 investigation phase) after a 4-week run-in period.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f52",
+              "quote": "Bordeaux",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+            },
+            {
+              "fact_id": "f53",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+            }
+          ]
+        },
+        {
+          "text": "Elle recrute en ce moment des participantes.",
+          "fact_ids": [
+            "f3"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle recrute en ce moment des participantes.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            }
+          ]
+        },
+        {
+          "text": "Elle a commencé en mars 2026.",
+          "fact_ids": [
+            "f4"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle a commencé en mars 2026.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "2026-03-15",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "La partie principale doit se terminer vers juin 2027, et l'étude entière vers décembre 2027.",
+          "fact_ids": [
+            "f5",
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La partie principale doit se terminer vers juin 2027, et l'étude entière vers décembre 2027.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "2027-06-15",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f6",
+              "quote": "2027-12-31",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude se déroule dans un seul centre : IFEM Endo, Clinique Tivoli-Ducos, à Bordeaux, en France.",
+          "fact_ids": [
+            "f7",
+            "f51",
+            "f52",
+            "f53"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude se déroule dans un seul centre : IFEM Endo, Clinique Tivoli-Ducos, à Bordeaux, en France.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "ELECTRE is a single-center, randomized, prospective, longitudinal, controlled, two-arm, single-blind study lasting 4 weeks (P1 investigation phase) after a 4-week run-in period.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f51",
+              "quote": "IFEM Endo, Clinique Tivoli-Ducos",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            },
+            {
+              "fact_id": "f52",
+              "quote": "Bordeaux",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+            },
+            {
+              "fact_id": "f53",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+            }
+          ]
+        },
+        {
+          "text": "Le recrutement des participantes est en cours.",
+          "fact_ids": [
+            "f3"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le recrutement des participantes est en cours.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            }
+          ]
+        },
+        {
+          "text": "L'étude a débuté le 15 mars 2026.",
+          "fact_ids": [
+            "f4"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude a débuté le 15 mars 2026.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "2026-03-15",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "La fin de la partie principale est prévue vers le 15 juin 2027.",
+          "fact_ids": [
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La fin de la partie principale est prévue vers le 15 juin 2027.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "2027-06-15",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "La fin de l'ensemble de l'étude est prévue vers le 31 décembre 2027.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La fin de l'ensemble de l'étude est prévue vers le 31 décembre 2027.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "2027-12-31",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f7",
+          "quote": "ELECTRE is a single-center, randomized, prospective, longitudinal, controlled, two-arm, single-blind study lasting 4 weeks (P1 investigation phase) after a 4-week run-in period.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f52",
+          "quote": "Bordeaux",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+        },
+        {
+          "fact_id": "f53",
+          "quote": "France",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+        },
+        {
+          "fact_id": "f3",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.statusModule.overallStatus"
+        },
+        {
+          "fact_id": "f4",
+          "quote": "2026-03-15",
+          "source_path": "protocolSection.statusModule.startDateStruct.date"
+        },
+        {
+          "fact_id": "f5",
+          "quote": "2027-06-15",
+          "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+        },
+        {
+          "fact_id": "f6",
+          "quote": "2027-12-31",
+          "source_path": "protocolSection.statusModule.completionDateStruct.date"
+        },
+        {
+          "fact_id": "f51",
+          "quote": "IFEM Endo, Clinique Tivoli-Ducos",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+        }
+      ]
+    }
+  ],
+  "flagged_sentences": 2,
+  "scope": "Contrôle automatique des citations, références, nombres et conseils génériques. Il ne prouve pas l'exactitude du sens médical ni l'exhaustivité du résumé.",
+  "registry_id": "NCT07393295",
+  "registry_url": "https://clinicaltrials.gov/study/NCT07393295",
+  "official_title": "Efficacy and Tolerability of TENS in Endometriosis-related Pain",
+  "content_hash": "sha256:25d3dc4d80d192aeee449f5875ba619f24c2accfd938dd35f278a4b0ff9738f0",
+  "version": "explanation-v4",
+  "label": "Résumé généré par IA — voir l'original",
+  "safety_notice": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude. Discutez de toute décision avec votre médecin.",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "identification",
+      "statement": "Official title: evaluation of efficacy and tolerability of a TENS device for endometriosis-associated pain",
+      "value": null,
+      "quote": "Evaluation of the Efficacy and Tolerability of a Transcutaneous Electrical Nerve Stimulation (TENS) Device for the Management of Endometriosis-associated Pain",
+      "source_path": "protocolSection.identificationModule.officialTitle"
+    },
+    {
+      "id": "f2",
+      "category": "identification",
+      "statement": "Acronym ELECTRE",
+      "value": null,
+      "quote": "ELECTRE",
+      "source_path": "protocolSection.identificationModule.acronym"
+    },
+    {
+      "id": "f3",
+      "category": "status",
+      "statement": "Recruitment status: recruiting",
+      "value": null,
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.statusModule.overallStatus"
+    },
+    {
+      "id": "f4",
+      "category": "dates",
+      "statement": "Actual start date 2026-03-15",
+      "value": "2026-03-15",
+      "quote": "2026-03-15",
+      "source_path": "protocolSection.statusModule.startDateStruct.date"
+    },
+    {
+      "id": "f5",
+      "category": "dates",
+      "statement": "Estimated primary completion 2027-06-15",
+      "value": "2027-06-15",
+      "quote": "2027-06-15",
+      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+    },
+    {
+      "id": "f6",
+      "category": "dates",
+      "statement": "Estimated study completion 2027-12-31",
+      "value": "2027-12-31",
+      "quote": "2027-12-31",
+      "source_path": "protocolSection.statusModule.completionDateStruct.date"
+    },
+    {
+      "id": "f7",
+      "category": "design",
+      "statement": "Single-center, randomized, controlled, two-arm, single-blind study; 4-week P1 phase after a 4-week run-in",
+      "value": "4 weeks",
+      "quote": "ELECTRE is a single-center, randomized, prospective, longitudinal, controlled, two-arm, single-blind study lasting 4 weeks (P1 investigation phase) after a 4-week run-in period.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f8",
+      "category": "design",
+      "statement": "4-week extension phase (P2) where all participants receive active TENS",
+      "value": "4 weeks",
+      "quote": "The study is followed by a 4-week extension phase (P2) in which all participants will be treated with active TENS.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f9",
+      "category": "design",
+      "statement": "1:1 balanced randomization",
+      "value": "1:1",
+      "quote": "Randomization will be balanced according to a 1:1 ratio.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f10",
+      "category": "background",
+      "statement": "About one-third of women with endometriosis continue to suffer despite medical treatment",
+      "value": null,
+      "quote": "Approximately one-third of women with endometriosis continue to suffer despite medical treatment.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f11",
+      "category": "background",
+      "statement": "Prior studies suggesting TENS efficacy in endometriosis pain are of uneven quality",
+      "value": null,
+      "quote": "Several studies have suggested the effectiveness of TENS in the management of pelvic pain related to endometriosis, but they are of uneven quality.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f12",
+      "category": "condition",
+      "statement": "Condition: pelvic pain associated with endometriosis or adenomyosis",
+      "value": null,
+      "quote": "Pelvic Pain Associated With Endometriosis or Adenomyosis",
+      "source_path": "protocolSection.conditionsModule.conditions[0]"
+    },
+    {
+      "id": "f13",
+      "category": "condition",
+      "statement": "Condition: pelvic pain associated with refractory endometriosis",
+      "value": null,
+      "quote": "Pelvic Pain Associated With Refractory Endometriosis",
+      "source_path": "protocolSection.conditionsModule.conditions[1]"
+    },
+    {
+      "id": "f14",
+      "category": "design",
+      "statement": "Parallel intervention model",
+      "value": null,
+      "quote": "PARALLEL",
+      "source_path": "protocolSection.designModule.designInfo.interventionModel"
+    },
+    {
+      "id": "f15",
+      "category": "design",
+      "statement": "Primary purpose: supportive care",
+      "value": null,
+      "quote": "SUPPORTIVE_CARE",
+      "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+    },
+    {
+      "id": "f16",
+      "category": "design",
+      "statement": "Masked party: participant",
+      "value": null,
+      "quote": "PARTICIPANT",
+      "source_path": "protocolSection.designModule.designInfo.maskingInfo.whoMasked[0]"
+    },
+    {
+      "id": "f17",
+      "category": "design",
+      "statement": "Phase: not applicable (device study)",
+      "value": null,
+      "quote": "NA",
+      "source_path": "protocolSection.designModule.phases[0]"
+    },
+    {
+      "id": "f18",
+      "category": "intervention",
+      "statement": "Experimental arm: conventional TENS for 4 weeks",
+      "value": "4 weeks",
+      "quote": "Conventional TENS for 4 weeks",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].description"
+    },
+    {
+      "id": "f19",
+      "category": "comparator",
+      "statement": "Active comparator arm: microstimulation TENS for 4 weeks",
+      "value": "4 weeks",
+      "quote": "Microstimulation TENS for 4 weeks",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[1].description"
+    },
+    {
+      "id": "f20",
+      "category": "intervention",
+      "statement": "Each conventional TENS session lasts 45 minutes",
+      "value": "45 min",
+      "quote": "Every TENS treatment lasts for 45 minutes",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+    },
+    {
+      "id": "f21",
+      "category": "comparator",
+      "statement": "Each microstimulation TENS session lasts 45 minutes",
+      "value": "45 min",
+      "quote": "Every TENS treatment lasts for 45 minutes",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+    },
+    {
+      "id": "f22",
+      "category": "outcome",
+      "statement": "Primary outcome: change in mean value of average pain",
+      "value": null,
+      "quote": "Change in the mean value of average pain",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+    },
+    {
+      "id": "f23",
+      "category": "outcome",
+      "statement": "Primary outcome compares daily 24-h average pain during P1 (D1–D28±2) with run-in (D-35 to D-8)",
+      "value": null,
+      "quote": "Change in the mean value of average pain over the previous 24 hours, measured daily during the P1 investigation phase (between D1 and D28±2), compared with the run-in period (between D-35 and D-8).",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+    },
+    {
+      "id": "f24",
+      "category": "outcome",
+      "statement": "Pain assessed daily on a 100 mm VAS",
+      "value": "100 mm",
+      "quote": "Participants will assess their average pain over the past 24 hours on a 100 mm visual analog scale (VAS) every day.",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+    },
+    {
+      "id": "f25",
+      "category": "outcome",
+      "statement": "Averages also computed for P2 extension phase (D29±2 to D56±2)",
+      "value": null,
+      "quote": "during the P2 extension phase (between D29±2 and D56±2)",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+    },
+    {
+      "id": "f26",
+      "category": "outcome",
+      "statement": "Primary outcome time frame 56 days",
+      "value": "56 days",
+      "quote": "56 days",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+    },
+    {
+      "id": "f27",
+      "category": "inclusion",
+      "statement": "Women aged 18 years or older",
+      "value": "18 years",
+      "quote": "Women aged ≥ 18 years",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f28",
+      "category": "inclusion",
+      "statement": "Endometriosis and/or adenomyosis diagnosed by imaging and/or histology",
+      "value": null,
+      "quote": "Endometriosis and/or adenomyosis diagnosed by imaging and/or histology",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f29",
+      "category": "inclusion",
+      "statement": "Continuous stable hormone treatment without menstruation for at least 2 months",
+      "value": "2 months",
+      "quote": "Undergoing continuous, stable, and functional hormone treatment (with no menstruation) for at least 2 months",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f30",
+      "category": "inclusion",
+      "statement": "No planned hormone treatment change during study",
+      "value": null,
+      "quote": "No change in hormone treatment planned for the duration of the study",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f31",
+      "category": "inclusion",
+      "statement": "Chronic pelvic pain for more than 6 months",
+      "value": "6 months",
+      "quote": "Chronic pelvic pain for more than 6 months",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f32",
+      "category": "inclusion",
+      "statement": "Pelvic pain at least moderate (≥2 on 0–3 scale)",
+      "value": "2/3",
+      "quote": "Pelvic pain at least equal to 2 out of 3 (on the intensity scale: \"0 - None,\" \"1 - Mild,\" \"2 - Moderate,\" \"3 - Severe\")",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f33",
+      "category": "inclusion",
+      "statement": "Analgesia limited to paracetamol, nefopam and flurbiprofen during the study",
+      "value": null,
+      "quote": "Agrees to limit pain relief treatment during the study to level I painkillers paracetamol and Acupan® (nefopam), and the NSAID Antadys® (flurbiprofen)",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f34",
+      "category": "inclusion",
+      "statement": "Must have internet-connected computer, tablet or phone",
+      "value": null,
+      "quote": "Has a computer, tablet, or cell phone with an internet connection",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f35",
+      "category": "exclusion",
+      "statement": "Excluded: pregnant or breastfeeding women",
+      "value": null,
+      "quote": "Pregnant or breastfeeding women",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f36",
+      "category": "exclusion",
+      "statement": "Excluded: menopausal women",
+      "value": null,
+      "quote": "Menopausal women",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f37",
+      "category": "exclusion",
+      "statement": "Excluded: acute worsening of endometriosis symptoms in last 28 days",
+      "value": "28 days",
+      "quote": "Patients who, in the investigator's opinion, have experienced an acute worsening of endometriosis symptoms in the last 28 days",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f38",
+      "category": "exclusion",
+      "statement": "Excluded: hypoesthesia, skin allergy to gel/electrodes, dermatological problem in stimulation area",
+      "value": null,
+      "quote": "Patients with altered sensitivity in the area where the device is applied (hypoesthesia)",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f39",
+      "category": "exclusion",
+      "statement": "Excluded: implanted pacemaker or active implanted device",
+      "value": null,
+      "quote": "Patients with an implanted pacemaker or active implanted medical device.",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f40",
+      "category": "exclusion",
+      "statement": "Excluded: epilepsy",
+      "value": null,
+      "quote": "Epilepsy",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f41",
+      "category": "exclusion",
+      "statement": "Excluded: current thrombophlebitis or arterial thrombosis",
+      "value": null,
+      "quote": "Current thrombophlebitis or arterial thrombosis",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f42",
+      "category": "exclusion",
+      "statement": "Excluded: cancer with expected survival under 12 months",
+      "value": "12 months",
+      "quote": "Cancer or malignant disease with an expected survival of \\< 12 months",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f43",
+      "category": "exclusion",
+      "statement": "Excluded: fibromyalgia",
+      "value": null,
+      "quote": "Fibromyalgia",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f44",
+      "category": "exclusion",
+      "statement": "Excluded: women who already tried TENS",
+      "value": null,
+      "quote": "Women who have already tried TENS",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f45",
+      "category": "exclusion",
+      "statement": "Excluded: >90 morphine equivalents/day in last 28 days",
+      "value": "90 morphine equivalents/day",
+      "quote": "Patient using \\> 90 morphine equivalents/day (at least once in the last 28 days)",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f46",
+      "category": "exclusion",
+      "statement": "Excluded: gynecological/endometriosis surgery planned within 3 months",
+      "value": "3 months",
+      "quote": "Gynecological and/or endometriosis surgery planned within the next 3 months",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f47",
+      "category": "exclusion",
+      "statement": "Excluded: endometriosis surgery within last 6 months",
+      "value": "6 months",
+      "quote": "History of endometriosis surgery within the last 6 months",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f48",
+      "category": "exclusion",
+      "statement": "Excluded: hysterectomy or bilateral oophorectomy",
+      "value": null,
+      "quote": "Patient who has undergone a hysterectomy or bilateral oophorectomy",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f49",
+      "category": "exclusion",
+      "statement": "Excluded: unable to communicate fluently in English",
+      "value": null,
+      "quote": "Patients unable to understand and use the English language to communicate fluently",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f50",
+      "category": "population",
+      "statement": "Female participants only",
+      "value": null,
+      "quote": "FEMALE",
+      "source_path": "protocolSection.eligibilityModule.sex"
+    },
+    {
+      "id": "f51",
+      "category": "location",
+      "statement": "Site: IFEM Endo, Clinique Tivoli-Ducos",
+      "value": null,
+      "quote": "IFEM Endo, Clinique Tivoli-Ducos",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+    },
+    {
+      "id": "f52",
+      "category": "location",
+      "statement": "Site city Bordeaux",
+      "value": null,
+      "quote": "Bordeaux",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].city"
+    },
+    {
+      "id": "f53",
+      "category": "location",
+      "statement": "Country France",
+      "value": null,
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+    }
+  ],
+  "rejected_facts": [],
+  "readability": {
+    "original": {
+      "lang": "en",
+      "score": 37.26,
+      "raw_score": 37.26,
+      "level": "university",
+      "method": "flesch_reading_ease",
+      "approximate": true,
+      "words": 53
+    },
+    "simple": {
+      "lang": "fr",
+      "score": 52.35,
+      "raw_score": 52.35,
+      "level": "grade_10_12",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 407
+    },
+    "detailed": {
+      "lang": "fr",
+      "score": 39.69,
+      "raw_score": 39.69,
+      "level": "university",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 750
+    }
+  },
+  "verification": {
+    "simple": {
+      "fact_sentences_checked": 31,
+      "fact_sentences_validated": 31,
+      "fact_sentences_flagged": 0
+    },
+    "detailed": {
+      "fact_sentences_checked": 35,
+      "fact_sentences_validated": 33,
+      "fact_sentences_flagged": 2
+    },
+    "facts_extracted": 53,
+    "quotes_found_in_registry": 53
+  },
+  "hidden_simple_sentences": 0,
+  "simple_text_issues": [],
+  "sentence_lengths": {
+    "simple": {
+      "sentence_count": 33,
+      "mean_sentence_words": 12.33,
+      "max_sentence_words": 18,
+      "sentences_over_15_words": 2
+    },
+    "detailed": {
+      "sentence_count": 39,
+      "mean_sentence_words": 19.23,
+      "max_sentence_words": 64,
+      "sentences_over_15_words": 21
+    }
+  }
+}

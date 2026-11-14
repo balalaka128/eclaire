@@ -1,0 +1,400 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07151274",
+      "orgStudyIdInfo": {
+        "id": "2025/0124/OB"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2025-A00962-47",
+          "type": "OTHER",
+          "domain": "ANSM"
+        }
+      ],
+      "organization": {
+        "fullName": "University Hospital, Rouen",
+        "class": "OTHER"
+      },
+      "briefTitle": "Impact of Ehlers-Danlos Syndrome on Gynaecological Health",
+      "officialTitle": "Impact of Ehlers-Danlos Syndrome on Gynaecological Health: Focus on the Prevalence of Dysmenorrhoea",
+      "acronym": "GYNESED"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-06",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-07-07",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2026-07-01",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2026-08-01",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-08-21",
+      "studyFirstSubmitQcDate": "2025-08-28",
+      "studyFirstPostDateStruct": {
+        "date": "2025-09-03",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-06-08",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-06-10",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "University Hospital, Rouen",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Dysmenorrhea is a common problem in gynaecology, significantly impacting patients' quality of life. Ehlers-Danlos syndrome (EDS) is associated with joint hypermobility, tissue fragility and chronic pain. Some studies suggest an increased prevalence of gynaecological disorders, including dysmenorrhea, in patients with EDS. However, data remain limited and few studies have compared the intensity and characteristics of dysmenorrhea in women with EDS. There is also little data on the prevalence of other gynaecological conditions in women with EDS.\n\nThis study therefore aims to compare the severity of dysmenorrhea in patients with EDS and a control group in order to better characterise the gynaecological impact of EDS. It will also compare the prevalence of other gynaecological conditions between women with EDS and women without EDS.",
+      "detailedDescription": "Patients with SED report a high prevalence of gynaecological disorders, including severe dysmenorrhoea, menorrhagia and dyspareunia. Chronic pelvic pain and pelvic floor disorders are also common, impacting quality of life and reproductive function. Menorrhagia is common and may be due to capillary fragility and altered uterine connective tissue. The use of contraceptive hormones is often considered to reduce menstrual symptoms, although their effectiveness varies. A multidisciplinary approach is recommended to tailor treatments to the specific needs of patients.\n\nEpidemiological data on the prevalence of EDS and hypermobility spectrum disorder show an increase in diagnoses, highlighting the importance of better clinical recognition.\n\nPrimary dysmenorrhoea is generally linked to excessive production of prostaglandins, leading to uterine hypercontractility and transient myometrial ischaemia. In patients with EDS, several pathophysiological mechanisms could contribute to exacerbated menstrual pain:\n\n* Collagen dysregulation: fragility of uterine connective tissues that can alter myometrial contractility.\n* Frequent dysautonomia in SED: may alter uterine vascularisation and amplify pain.\n* Nociceptive hypersensitivity: described in patients with SED, increasing pain perception. This project hypothesises that patients with EDS experience more severe and/or more frequent dysmenorrhoea than the general population due to the tissue and neurological alterations specific to this syndrome.\n\nThus, evidence of increased dysmenorrhoea severity in EDS patients could justify better pain management and gynaecological care for these patients.\n\nBetter recognition of gynaecological disorders in EDS could prevent late diagnoses and therapeutic uncertainty.\n\nBetter recognition of gynaecological disorders in EDS could help to avoid late diagnoses and therapeutic uncertainty.\n\nThe prospects for this research are to show that a significant difference could be observed and to explore the underlying mechanisms (dysautonomia, local inflammation, myometrial abnormalities) in greater depth. The benefits of specialised gynaecological care with the introduction of hormone therapy could also be explored."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Ehlers-Danlos Syndrome (EDS)"
+      ],
+      "keywords": [
+        "gynaecological disorder",
+        "dysmenorrhea",
+        "menorrhagia",
+        "dyspareunia",
+        "endometriosis"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": false,
+      "designInfo": {
+        "observationalModel": "CASE_CONTROL",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 156,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Experimental group: women with Ehlers-Danlos syndrome (EDS)",
+          "description": "Women with Ehlers-Danlos syndrome (EDS) of all types diagnosed by a healthcare professional"
+        },
+        {
+          "label": "Comparator group: Women not affected by Ehlers-Danlos syndrome (EDS)",
+          "description": "Women without Ehlers-Danlos syndrome (EDS) (control group) from a healthy volunteer base"
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Assessment of the severity of dysmenorrhea by Numerical Pain Scale (NPS)",
+          "description": "The main objective of this study is to compare the severity of dysmenorrhea in patients with Ehlers-Danlos syndrome (EDS), all types combined, and a control group of patients without connective tissue disease. This comparison will determine whether EDS is a risk factor for more severe dysmenorrhea. The primary endpoint will be measured using the numerical pain scale (NPS), which assesses pain intensity on a scale of 0 to 10. A score of 10 corresponds to the \"maximum imaginable pain\"",
+          "timeFrame": "Day 1"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Analysis of clinical factors associated with the severity of dysmenorrhea (Age) using Numerical Pain Scale (NPS)",
+          "description": "Examine the impact of age on the intensity of dysmenorrhea, measured by the numerical pain scale (NPS). The outcome measure will be the Numerical Pain Scale (NPS), which rates pain intensity on a scale of 0 to 10. A score of 10 corresponds to the \"maximum imaginable pain.\"",
+          "timeFrame": "Day1"
+        },
+        {
+          "measure": "Analysis of clinical factors associated with the severity of dysmenorrhea (Body Mass Index (BMI)) using Numerical Pain Scale (NPS)",
+          "description": "Examine the impact of BMI on the intensity of dysmenorrhea, measured by the numerical pain scale (NPS). The outcome measure will be the Numerical Pain Scale (NPS), which rates pain intensity on a scale of 0 to 10. A score of 10 corresponds to the \"maximum imaginable pain.\"",
+          "timeFrame": "Day1"
+        },
+        {
+          "measure": "Analysis of clinical factors associated with the severity of dysmenorrhea (age of onset of dysmenorrhea,) using Numerical Pain Scale (NPS)",
+          "description": "Examine the impact of age of onset of dysmenorrhea, on the intensity of dysmenorrhea, measured by the numerical pain scale (NPS). The outcome measure will be the Numerical Pain Scale (NPS), which rates pain intensity on a scale of 0 to 10. A score of 10 corresponds to the \"maximum imaginable pain.\"",
+          "timeFrame": "Day1"
+        },
+        {
+          "measure": "Analysis of clinical factors associated with the severity of dysmenorrhea (presence of associated menorrhagia) using Numerical Pain Scale (NPS)",
+          "description": "Examine the impact of presence of associated menorrhagia on the intensity of dysmenorrhea, measured by the numerical pain scale (NPS). The outcome measure will be the Numerical Pain Scale (NPS), which rates pain intensity on a scale of 0 to 10. A score of 10 corresponds to the \"maximum imaginable pain.\".",
+          "timeFrame": "Day1"
+        },
+        {
+          "measure": "Analysis of clinical factors associated with the severity of dysmenorrhea (medical history) using Numerical Pain Scale (NPS)",
+          "description": "Examine the impact of medical history on the intensity of dysmenorrhea, measured by the numerical pain scale (NPS). The outcome measure will be the Numerical Pain Scale (NPS), which rates pain intensity on a scale of 0 to 10. A score of 10 corresponds to the \"maximum imaginable pain.\"",
+          "timeFrame": "Day1"
+        },
+        {
+          "measure": "Study of the prevalence of gynaecological conditions (menorrhagia)",
+          "description": "Evaluate the frequency of occurrence of a menorrhagia",
+          "timeFrame": "Day 1"
+        },
+        {
+          "measure": "Study of the prevalence of gynaecological conditions (endometriosis)",
+          "description": "Evaluate the frequency of occurrence of endometriosis",
+          "timeFrame": "Day 1"
+        },
+        {
+          "measure": "Study of the prevalence of gynaecological conditions (adenomyosis)",
+          "description": "Evaluate the frequency of occurrence of a adenomyosis",
+          "timeFrame": "Day 1"
+        },
+        {
+          "measure": "Study of the prevalence of gynaecological conditions (PolyCystic ovary syndrome (PCOS))",
+          "description": "Evaluate the frequency of occurrence of PCOS",
+          "timeFrame": "Day 1"
+        },
+        {
+          "measure": "Study of the prevalence of gynaecological conditions (abnormal cervical smear)",
+          "description": "Evaluate the frequency of occurrence of abnormal cervical smear",
+          "timeFrame": "Day 1"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Women aged 18 or over.\n* Willing to participate voluntarily in the study via an online questionnaire.\n* Of childbearing age.\n* Reporting a diagnosis of EDS (all types) or not having EDS (control group) and being part of a database of healthy volunteers.\n\nExclusion Criteria:\n\n* Minors (\\< 18 years old).\n* Menopausal women\n* People who do not understand French well enough to complete the questionnaire.\n* Uncertain diagnosis of EDS (exclusion of participants who suspect EDS but without medical confirmation).",
+      "healthyVolunteers": true,
+      "sex": "FEMALE",
+      "minimumAge": "18 Years",
+      "maximumAge": "50 Years",
+      "stdAges": [
+        "ADULT"
+      ],
+      "studyPopulation": "women diagnosed with Ehlers-Danlos syndrome (EDS)",
+      "samplingMethod": "PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "centralContacts": [
+        {
+          "name": "Mathilde ML LECOINTRE, Doctor",
+          "role": "CONTACT",
+          "phone": "02 32 88 07 89",
+          "phoneExt": "+33",
+          "email": "melodie.lecointre@chu-rouen.fr"
+        },
+        {
+          "name": "Constance CB BOHN, Doctor",
+          "role": "CONTACT",
+          "phone": "02 32 88 07 89",
+          "phoneExt": "+33",
+          "email": "constance.bohn@chu-rouen.fr"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "CHU de ROUEN",
+          "status": "RECRUITING",
+          "city": "Rouen",
+          "zip": "76031",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Melodie Lecointre",
+              "role": "CONTACT",
+              "phone": "02 32 88 07 89",
+              "email": "melodie.lecointre@chu-rouen.fr"
+            },
+            {
+              "name": "Melodie Lecointre",
+              "role": "PRINCIPAL_INVESTIGATOR"
+            }
+          ],
+          "geoPoint": {
+            "lat": 49.44313,
+            "lon": 1.09932
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO",
+      "description": "The data provided will be the property of the sponsor and will be used solely for its own research activities."
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-11-13"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D004535",
+          "term": "Ehlers-Danlos Syndrome"
+        },
+        {
+          "id": "D004412",
+          "term": "Dysmenorrhea"
+        },
+        {
+          "id": "D008595",
+          "term": "Menorrhagia"
+        },
+        {
+          "id": "D004414",
+          "term": "Dyspareunia"
+        },
+        {
+          "id": "D004715",
+          "term": "Endometriosis"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D020141",
+          "term": "Hemostatic Disorders"
+        },
+        {
+          "id": "D014652",
+          "term": "Vascular Diseases"
+        },
+        {
+          "id": "D002318",
+          "term": "Cardiovascular Diseases"
+        },
+        {
+          "id": "D006474",
+          "term": "Hemorrhagic Disorders"
+        },
+        {
+          "id": "D006402",
+          "term": "Hematologic Diseases"
+        },
+        {
+          "id": "D006425",
+          "term": "Hemic and Lymphatic Diseases"
+        },
+        {
+          "id": "D012868",
+          "term": "Skin Abnormalities"
+        },
+        {
+          "id": "D000013",
+          "term": "Congenital Abnormalities"
+        },
+        {
+          "id": "D009358",
+          "term": "Congenital, Hereditary, and Neonatal Diseases and Abnormalities"
+        },
+        {
+          "id": "D012873",
+          "term": "Skin Diseases, Genetic"
+        },
+        {
+          "id": "D030342",
+          "term": "Genetic Diseases, Inborn"
+        },
+        {
+          "id": "D003095",
+          "term": "Collagen Diseases"
+        },
+        {
+          "id": "D003240",
+          "term": "Connective Tissue Diseases"
+        },
+        {
+          "id": "D017437",
+          "term": "Skin and Connective Tissue Diseases"
+        },
+        {
+          "id": "D012871",
+          "term": "Skin Diseases"
+        },
+        {
+          "id": "D008599",
+          "term": "Menstruation Disturbances"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        },
+        {
+          "id": "D017699",
+          "term": "Pelvic Pain"
+        },
+        {
+          "id": "D010146",
+          "term": "Pain"
+        },
+        {
+          "id": "D009461",
+          "term": "Neurologic Manifestations"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        },
+        {
+          "id": "D014592",
+          "term": "Uterine Hemorrhage"
+        },
+        {
+          "id": "D014591",
+          "term": "Uterine Diseases"
+        },
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        },
+        {
+          "id": "D006470",
+          "term": "Hemorrhage"
+        },
+        {
+          "id": "D005832",
+          "term": "Genital Diseases, Male"
+        },
+        {
+          "id": "D012735",
+          "term": "Sexual Dysfunction, Physiological"
+        },
+        {
+          "id": "D052801",
+          "term": "Male Urogenital Diseases"
+        },
+        {
+          "id": "D020018",
+          "term": "Sexual Dysfunctions, Psychological"
+        },
+        {
+          "id": "D001523",
+          "term": "Mental Disorders"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

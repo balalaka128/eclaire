@@ -1,0 +1,368 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07119060",
+      "orgStudyIdInfo": {
+        "id": "CliTiv-01-2025"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2024-A01400-47",
+          "type": "OTHER",
+          "domain": "ANSM"
+        }
+      ],
+      "organization": {
+        "fullName": "Clinique Tivoli Ducos",
+        "class": "OTHER"
+      },
+      "briefTitle": "Ablative Technique For Ovarian Preservation In Endometrioma",
+      "officialTitle": "Monocentric, Controlled, Randomized Trial: Comparison of Pregnancy Rates in Women With One or More Endometriomas, Treated by Cystectomy, Plasma Vaporization, or Sclerotherapy",
+      "acronym": "ATOPE"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-08",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-09-18",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2034-07",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2035-01",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-07-23",
+      "studyFirstSubmitQcDate": "2025-08-11",
+      "studyFirstPostDateStruct": {
+        "date": "2025-08-12",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-03-17",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-03-19",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Clinique Tivoli Ducos",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The goal of this clinical trial is to compare pregnancy rates after different surgical treatments for endometriomas in adult women who have one or more ovarian cysts (endometriomas) larger than 2 cm requiring surgery. The main questions it aims to answer are:\n\nHow many women become pregnant within 24 months after surgery ? What are the birth rates and different types of pregnancies (natural, with fertility treatments, and those continuing beyond 12 weeks)? How often do the endometriomas come back after surgery? What surgery-related complications occur? How do pain levels change after treatment?\n\nResearchers will compare different surgical treatment groups to see if one approach results in better pregnancy outcomes and fewer complications.\n\nParticipants will:\n\nBe randomly assigned to different surgical treatment groups Undergo surgery for their endometriomas and endometriosis Attend follow-up visits at 3 months and 24 months after the procedure Have their pregnancy outcomes, pain levels, and potential complications monitored throughout the study period"
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Endometrioma",
+        "Fertility"
+      ],
+      "keywords": [
+        "surgery",
+        "endometrioma",
+        "endometriosis",
+        "kystectomy",
+        "sclerotherapy",
+        "plasma vaporization",
+        "fertility"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 332,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "cystectomy",
+          "type": "EXPERIMENTAL",
+          "description": "Surgical removal of the endometrioma by gently pulling the cyst wall away from the ovarian tissue (divergent traction technique)",
+          "interventionNames": [
+            "Procedure: Cystectomy"
+          ]
+        },
+        {
+          "label": "vaporization with plasma",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "It consists of destroying the cyst wall (vaporization) using plasma energy.",
+          "interventionNames": [
+            "Procedure: plasma vaporization"
+          ]
+        },
+        {
+          "label": "sclerotherapy",
+          "type": "OTHER",
+          "description": "Ethanol sclerotherapy destroys the endometriotic tissue lining the inner wall of the cyst through prolonged contact with 96% ethanol.",
+          "interventionNames": [
+            "Procedure: Sclerotherapy"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "PROCEDURE",
+          "name": "Cystectomy",
+          "description": "Surgical removal of the endometrioma by gently pulling the cyst wall away from the ovarian tissue (divergent traction technique)",
+          "armGroupLabels": [
+            "cystectomy"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "plasma vaporization",
+          "description": "It consists of destroying the cyst wall (vaporization) using plasma energy",
+          "armGroupLabels": [
+            "vaporization with plasma"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "Sclerotherapy",
+          "description": "Ethanol sclerotherapy destroys the endometriotic tissue lining the inner wall of the cyst through prolonged contact with 96% alcohol",
+          "armGroupLabels": [
+            "sclerotherapy"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "To compare pregnancy rates observed up to 24 months after surgery for endometriosis with endometrioma treatment",
+          "description": "A Pregnancy is considered if the CGH is \\>1000 UI/L or a intra uterine pregnancy after 5 weeks of amenorrhea",
+          "timeFrame": "From enrollment to 24 months after the surgery"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "To compare birth rates pregnancies",
+          "timeFrame": "From enrollment to 24 months after the surgery"
+        },
+        {
+          "measure": "To compare spontaneous pregnancy rates",
+          "timeFrame": "From enrollment to 24 months after the surgery"
+        },
+        {
+          "measure": "To compare pregnancies achieved through assisted reproductive technology (ART)",
+          "timeFrame": "From enrollment to 24 months after the surgery"
+        },
+        {
+          "measure": "To compare pregnancies progressing beyond 12 weeks of amenorrhea",
+          "timeFrame": "From enrollment to 24 months after the surgery"
+        },
+        {
+          "measure": "To compare the recurrence rate of endometriomas, defined as the appearance of an endometrioma larger than 2 cm on the same ovary.",
+          "timeFrame": "From enrollment to 24 months after the surgery"
+        },
+        {
+          "measure": "To compare postoperative complication rates",
+          "timeFrame": "During 3 months after the surgery"
+        },
+        {
+          "measure": "To compare pain scores using the Biberoglu and Behrman scale (Biberoglu and Behrman >4)",
+          "description": "Pelvic pain will be assessed using the Biberoglu and Behrman scale, which evaluates pain in three domains: dysmenorrhea, dyspareunia, and pelvic pain on palpation. Each domain is scored from 0 (no pain) to 3 (severe pain), with a total score ranging from 0 to 9.\n\nHigher scores indicate more severe pain (i.e., a worse outcome). A score greater than 4 is considered clinically significant.",
+          "timeFrame": "From enrollment to 24 months after the surgery"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patient aged between 18 and 43 years (inclusive)\n* Patient diagnosed with endometriosis (by histology or imaging) and symptomatic, requiring surgery (pelvic pain and/or infertility and/or risk to an organ)\n* Pelvic MRI or ultrasound performed within the last year showing at least one endometrioma larger than 20 mm in diameter\n* Patient with an intention to conceive (probable or certain) after surgery\n* Patient informed and having signed the consent form\n* Patient covered by a social security scheme\n\nExclusion Criteria:\n\n* Intraoperative finding that the cyst is not an endometrioma\n* Patient under guardianship, conservatorship, or incapable of giving consent\n* Patient without sufficient understanding of the French language\n* Patient under judicial protection measures\n* Patient who is pregnant or breastfeeding",
+      "healthyVolunteers": false,
+      "sex": "FEMALE",
+      "minimumAge": "18 Years",
+      "maximumAge": "43 Years",
+      "stdAges": [
+        "ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "centralContacts": [
+        {
+          "name": "Clotilde HUET",
+          "role": "CONTACT",
+          "phone": "+33 7 85 30 63 45",
+          "email": "recherche@ifemendo.fr"
+        },
+        {
+          "name": "Kristina ANANIAN",
+          "role": "CONTACT",
+          "phone": "+33 6 50 13 92 54",
+          "email": "arc@ifemendo.fr"
+        }
+      ],
+      "overallOfficials": [
+        {
+          "name": "Horace ROMAN",
+          "affiliation": "IFEMEndo - Clinique Tivoli",
+          "role": "STUDY_DIRECTOR"
+        },
+        {
+          "name": "Adrien CRESTANI",
+          "affiliation": "IFEMEndo - Clinique Tivoli",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "IFEMEndo - Clinique Tivoli",
+          "status": "RECRUITING",
+          "city": "Bordeaux",
+          "zip": "33000",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Clotilde HUET",
+              "role": "CONTACT",
+              "phone": "+33 7 85 30 63 45",
+              "email": "recherche@ifemendo.fr"
+            },
+            {
+              "name": "Kristina ANANIAN",
+              "role": "CONTACT",
+              "phone": "+33 6 50 13 92 54",
+              "email": "arc@ifemendo.fr"
+            },
+            {
+              "name": "Adrien CRESTANI",
+              "role": "PRINCIPAL_INVESTIGATOR"
+            },
+            {
+              "name": "Paul Henri GOUALARD",
+              "role": "SUB_INVESTIGATOR"
+            },
+            {
+              "name": "Thomas DENNIS",
+              "role": "SUB_INVESTIGATOR"
+            },
+            {
+              "name": "Benjamin MERLOT",
+              "role": "SUB_INVESTIGATOR"
+            },
+            {
+              "name": "Horace ROMAN",
+              "role": "SUB_INVESTIGATOR"
+            }
+          ],
+          "geoPoint": {
+            "lat": 44.84124,
+            "lon": -0.58046
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "42049313",
+          "type": "DERIVED",
+          "citation": "Crestani A, Merlot B, Chanavaz Lacheray I, Dennis T, Goualard PH, Roman H. ATOPE study protocol: a randomised controlled trial comparing cystectomy and plasma vapourisation in endometriomas under 6 cm, with an observational arm for sclerotherapy in larger cysts. BMJ Open. 2026 Apr 28;16(4):e112291. doi: 10.1136/bmjopen-2025-112291."
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "YES",
+      "description": "IPD that underlie the results reported in this study (after de-identification) will be shared.",
+      "timeFrame": "The data will be available beginning 12 months after publication of the primary results, for a period of 3 years.",
+      "accessCriteria": "Data will be shared with researchers who provide a methodologically sound proposal and whose aims are compatible with the original study objectives"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-11-13"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D004715",
+          "term": "Endometriosis"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D015653",
+          "term": "Cystectomy"
+        },
+        {
+          "id": "D015911",
+          "term": "Sclerotherapy"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D013520",
+          "term": "Urologic Surgical Procedures"
+        },
+        {
+          "id": "D013519",
+          "term": "Urogenital Surgical Procedures"
+        },
+        {
+          "id": "D013514",
+          "term": "Surgical Procedures, Operative"
+        },
+        {
+          "id": "D004358",
+          "term": "Drug Therapy"
+        },
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

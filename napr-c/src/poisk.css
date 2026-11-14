@@ -1,0 +1,49 @@
+/* The search is the first home block. All colours/type inherit the existing site. */
+.home-intro .search-cover {
+  display: flex; flex-direction: column; gap: 20px; min-height: 0;
+  padding: 30px; border-radius: 22px 22px 44px 22px;
+}
+.home-intro .search-cover h1 { font-size: clamp(34px, 4vw, 48px); line-height: 1.06; margin: 0; }
+.global-search { display: flex; flex-wrap: wrap; gap: 10px; }
+.global-search input {
+  width: 100%; min-width: 0; border: 1px solid var(--line); border-radius: 14px;
+  padding: 15px 14px; background: var(--paper); color: var(--ink); font-size: 16px;
+}
+.global-search .primary { width: 100%; min-height: 48px; }
+.search-examples { display: grid; gap: 8px; }
+.search-examples button {
+  text-align: left; text-wrap: initial; font-size: 15px; line-height: 1.35;
+  padding: 11px 13px; min-height: 44px; border: 1px solid #293b3540; border-radius: 12px;
+  background: #f7f5ed55;
+}
+.search-examples button:hover { background: #f7f5ed99; }
+.home-intro .search-cover .search-note { margin: 0; max-width: none; font-size: 13px; line-height: 1.5; }
+.search-results-header { margin: 14px 0 24px; }
+.search-results-header h1 { font-size: clamp(30px, 4vw, 46px); overflow-wrap: anywhere; }
+.search-results-header p { margin-top: 14px; font-weight: 600; }
+.study-card.search-study-card { gap: 18px; }
+.search-study-card h3 { max-width: none; }
+.card-phrase p { font-size: 16px; line-height: 1.5; }
+.card-fields { display: grid; gap: 16px; margin: 0; }
+.card-fields dt { font-size: 13px; font-weight: 650; margin-bottom: 4px; }
+.card-fields dd { margin: 0; font-size: 16px; line-height: 1.5; }
+.card-source {
+  position: relative; z-index: 2; min-height: 44px; padding: 8px 0;
+  font-size: 13px; text-align: left; text-decoration: underline; text-underline-offset: 3px;
+}
+.card-evidence { position: relative; z-index: 2; background: var(--paper); padding: 16px; border-radius: 12px; margin: 4px 0 8px; }
+.card-evidence[hidden] { display: none; }
+.card-evidence .source-note { font-size: 13px; margin-bottom: 14px; }
+.card-evidence .source-label { font-size: 12px; font-weight: 650; margin-top: 12px; }
+.card-evidence blockquote { margin: 6px 0 0; padding-left: 12px; border-left: 2px solid var(--ink); font-size: 14px; line-height: 1.5; overflow-wrap: anywhere; white-space: pre-wrap; }
+.search-study-card .study-bottom { margin-top: 0; padding-top: 0; }
+.search-study-card .study-bottom > span { display: block; min-width: 0; overflow-wrap: anywhere; line-height: 1.5; }
+.search-study-card .study-bottom > span > .icon { vertical-align: text-bottom; margin-right: 5px; }
+.search-study-card .study-meta { justify-content: flex-start; gap: 12px; flex-wrap: wrap; }
+.search-study-card .study-type { font-size: 14px; max-width: none; }
+@media (max-width: 767px) {
+  .home-intro .search-cover { padding: 22px; gap: 16px; }
+  .home-intro .search-cover h1 { font-size: 36px; }
+  .search-examples button { font-size: 14px; }
+  .study-card.search-study-card { padding: 22px; }
+}

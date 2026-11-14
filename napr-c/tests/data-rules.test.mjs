@@ -14,19 +14,20 @@ const readPublic = async name => JSON.parse(await readFile(new URL(`../public/${
 
 test('all French world studies have cards and every displayed AI phrase is validated', async () => {
   const { studies } = await readPublic('studies');
-  assert.equal(studies.filter(s => !s.human).length, 37);
+  assert.equal(studies.filter(s => !s.human).length, 74);
   assert.equal(studies.filter(s => s.human).length, 10);
   const { studies: world } = await readPublic('world');
   assert.equal(world.length, 886);
   assert.equal(new Set(world.map(s => s.id)).size, 886);
   assert.equal(world.filter(s => s.france).length, 32);
   for (const study of studies.filter(s => !s.human)) {
-    const source = study.retellingSource === 'prostoy-uroven' ? '../../data/pereskazy-prostoy/' : '../../data/pereskazy/';
+    const source = study.retellingSource === 'endometriose' ? '../../data/endometriose/pereskazy/' : study.retellingSource === 'prostoy-uroven' ? '../../data/pereskazy-prostoy/' : '../../data/pereskazy/';
     const raw = JSON.parse(await readFile(new URL(`${source}${study.id}.json`, import.meta.url), 'utf8'));
     const valid = new Set([raw.title, raw.summary, ...raw.sections.flatMap(s => [...(s.simple || []), ...(s.detailed || [])])].filter(p => p?.status === 'validated').map(p => p.display_text));
     const displayed = [study.title, study.summary, ...study.sections.flatMap(s => [...s.simple, ...s.detailed])].filter(Boolean);
     assert.ok(displayed.every(p => valid.has(p.text) || p === study.title && p.text === study.id), study.id);
-    assert.ok(study.world, study.id);
+    if (study.disease === 'endometriosis') assert.equal(study.world, undefined);
+    else assert.ok(study.world, study.id);
   }
   assert.equal(studies.find(s => s.id === 'NCT06630182').title.text, 'NCT06630182');
   assert.equal(studies.find(s => s.id === 'NCT06630182').summary, null);

@@ -1,0 +1,2172 @@
+{
+  "title": {
+    "text": "Douleurs du bas du ventre : quel suivi après les urgences ?",
+    "fact_ids": [
+      "f1",
+      "f8"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Douleurs du bas du ventre : quel suivi après les urgences ?",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "Study on the Outcomes of Patients Treated in Gynecological Emergency Departments for Pelvic Endometriosis or Suspected Pelvic Endometriosis",
+        "source_path": "protocolSection.identificationModule.briefTitle"
+      },
+      {
+        "fact_id": "f8",
+        "quote": "Pelvic Pain Syndrome",
+        "source_path": "protocolSection.conditionsModule.conditions[1]"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Une étude regarde ce qui se passe 3 mois après une visite aux urgences gynécologiques.",
+    "fact_ids": [
+      "f1",
+      "f19",
+      "f35"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Une étude regarde ce qui se passe 3 mois après une visite aux urgences gynécologiques.",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "Study on the Outcomes of Patients Treated in Gynecological Emergency Departments for Pelvic Endometriosis or Suspected Pelvic Endometriosis",
+        "source_path": "protocolSection.identificationModule.briefTitle"
+      },
+      {
+        "fact_id": "f19",
+        "quote": "At 3 months",
+        "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+      },
+      {
+        "fact_id": "f35",
+        "quote": "Patient cannot be contacted for the 3-months questionnaire",
+        "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+      }
+    ]
+  },
+  "simple_title": {
+    "text": "Douleurs du bas du ventre : quel suivi après les urgences ?",
+    "fact_ids": [
+      "f1",
+      "f8"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Douleurs du bas du ventre : quel suivi après les urgences ?",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "Study on the Outcomes of Patients Treated in Gynecological Emergency Departments for Pelvic Endometriosis or Suspected Pelvic Endometriosis",
+        "source_path": "protocolSection.identificationModule.briefTitle"
+      },
+      {
+        "fact_id": "f8",
+        "quote": "Pelvic Pain Syndrome",
+        "source_path": "protocolSection.conditionsModule.conditions[1]"
+      }
+    ]
+  },
+  "simple_summary": {
+    "text": "Une étude regarde ce qui se passe 3 mois après une visite aux urgences gynécologiques.",
+    "fact_ids": [
+      "f1",
+      "f19",
+      "f35"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Une étude regarde ce qui se passe 3 mois après une visite aux urgences gynécologiques.",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "Study on the Outcomes of Patients Treated in Gynecological Emergency Departments for Pelvic Endometriosis or Suspected Pelvic Endometriosis",
+        "source_path": "protocolSection.identificationModule.briefTitle"
+      },
+      {
+        "fact_id": "f19",
+        "quote": "At 3 months",
+        "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+      },
+      {
+        "fact_id": "f35",
+        "quote": "Patient cannot be contacted for the 3-months questionnaire",
+        "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+      }
+    ]
+  },
+  "auto_reference_repairs": 0,
+  "simple_recovery_attempted": false,
+  "simple_recovery_corrected_sentences": 0,
+  "simple_recovery_error": null,
+  "correction_attempted": false,
+  "corrected_sentences": 0,
+  "initially_flagged_sentences": 0,
+  "correction_error": null,
+  "status": "validated",
+  "sections": [
+    {
+      "heading": "Explique-moi ce projet",
+      "simple": [
+        {
+          "text": "L'endométriose est une maladie qui donne souvent de fortes douleurs dans le bas du ventre.",
+          "fact_ids": [
+            "f7",
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'endométriose est une maladie qui donne souvent de fortes douleurs dans le bas du ventre.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "Endometriosis",
+              "source_path": "protocolSection.conditionsModule.conditions[0]"
+            },
+            {
+              "fact_id": "f8",
+              "quote": "Pelvic Pain Syndrome",
+              "source_path": "protocolSection.conditionsModule.conditions[1]"
+            }
+          ]
+        },
+        {
+          "text": "Un tissu qui ressemble à l'intérieur de l'utérus, l'organe où grandit un bébé, pousse ailleurs.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un tissu qui ressemble à l'intérieur de l'utérus, l'organe où grandit un bébé, pousse ailleurs.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "Endometriosis",
+              "source_path": "protocolSection.conditionsModule.conditions[0]"
+            }
+          ]
+        },
+        {
+          "text": "Cette étude concerne des femmes venues aux urgences réservées aux problèmes des organes féminins.",
+          "fact_ids": [
+            "f1",
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Cette étude concerne des femmes venues aux urgences réservées aux problèmes des organes féminins.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Study on the Outcomes of Patients Treated in Gynecological Emergency Departments for Pelvic Endometriosis or Suspected Pelvic Endometriosis",
+              "source_path": "protocolSection.identificationModule.briefTitle"
+            },
+            {
+              "fact_id": "f6",
+              "quote": "Adult patients consulting the gynecological emergency department of CHI Créteil during the inclusion period for endometriosis or symptoms suggestive of endometriosis",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Les chercheurs veulent savoir quels soins elles reçoivent dans les 3 mois suivants.",
+          "fact_ids": [
+            "f15",
+            "f16",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les chercheurs veulent savoir quels soins elles reçoivent dans les 3 mois suivants.",
+          "original": [
+            {
+              "fact_id": "f15",
+              "quote": "Impact of emergency room care on endometriosis or its diagnosis",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+            },
+            {
+              "fact_id": "f16",
+              "quote": "Emergency care for endometriosis\n\n* Introduction of specific treatment for endometriosis\n* Scheduled or completed specialist consultation (gynecologist, surgeon, midwife, radiologist)\n* Pelvic imaging examination scheduled or completed since the gynecological emergency consultation",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "At 3 months",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Ils cherchent enfin à savoir si une situation sociale difficile change ce suivi.",
+          "fact_ids": [
+            "f24",
+            "f26"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ils cherchent enfin à savoir si une situation sociale difficile change ce suivi.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "Assessing the impact of deprivation on the future of patients after consultation at gynaecological emergency departments.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[3].measure"
+            },
+            {
+              "fact_id": "f26",
+              "quote": "At 3 months",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[3].timeFrame"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'endométriose est une maladie gynécologique chronique, étudiée ici avec le syndrome de douleur pelvienne, c'est-à-dire des douleurs dans le bas du ventre.",
+          "fact_ids": [
+            "f7",
+            "f8",
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'endométriose est une maladie gynécologique chronique, étudiée ici avec le syndrome de douleur pelvienne, c'est-à-dire des douleurs dans le bas du ventre.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "Endometriosis",
+              "source_path": "protocolSection.conditionsModule.conditions[0]"
+            },
+            {
+              "fact_id": "f8",
+              "quote": "Pelvic Pain Syndrome",
+              "source_path": "protocolSection.conditionsModule.conditions[1]"
+            },
+            {
+              "fact_id": "f9",
+              "quote": "Chronic Gynaecological Disease",
+              "source_path": "protocolSection.conditionsModule.conditions[2]"
+            }
+          ]
+        },
+        {
+          "text": "Cette étude porte sur le devenir des patientes prises en charge aux urgences gynécologiques pour une endométriose pelvienne connue ou suspectée.",
+          "fact_ids": [
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Cette étude porte sur le devenir des patientes prises en charge aux urgences gynécologiques pour une endométriose pelvienne connue ou suspectée.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Study on the Outcomes of Patients Treated in Gynecological Emergency Departments for Pelvic Endometriosis or Suspected Pelvic Endometriosis",
+              "source_path": "protocolSection.identificationModule.briefTitle"
+            }
+          ]
+        },
+        {
+          "text": "Il s'agit d'une étude interventionnelle à visée diagnostique, pour laquelle la notion de phase de développement d'un médicament ne s'applique pas.",
+          "fact_ids": [
+            "f10",
+            "f12",
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il s'agit d'une étude interventionnelle à visée diagnostique, pour laquelle la notion de phase de développement d'un médicament ne s'applique pas.",
+          "original": [
+            {
+              "fact_id": "f10",
+              "quote": "INTERVENTIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            },
+            {
+              "fact_id": "f12",
+              "quote": "DIAGNOSTIC",
+              "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+            },
+            {
+              "fact_id": "f14",
+              "quote": "NA",
+              "source_path": "protocolSection.designModule.phases[0]"
+            }
+          ]
+        },
+        {
+          "text": "Elle évalue l'impact de la prise en charge aux urgences sur l'endométriose ou sur son diagnostic.",
+          "fact_ids": [
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle évalue l'impact de la prise en charge aux urgences sur l'endométriose ou sur son diagnostic.",
+          "original": [
+            {
+              "fact_id": "f15",
+              "quote": "Impact of emergency room care on endometriosis or its diagnosis",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+            }
+          ]
+        },
+        {
+          "text": "Les mesures principales prévues à 3 mois sont le nombre de traitements hormonaux ou antidouleur spécifiques mis en place, le nombre de consultations spécialisées programmées ou réalisées et le nombre d'examens d'imagerie pelvienne programmés ou réalisés depuis la consultation aux urgences.",
+          "fact_ids": [
+            "f18",
+            "f19",
+            "f20",
+            "f21",
+            "f22",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les mesures principales prévues à 3 mois sont le nombre de traitements hormonaux ou antidouleur spécifiques mis en place, le nombre de consultations spécialisées programmées ou réalisées et le nombre d'examens d'imagerie pelvienne programmés ou réalisés depuis la consultation aux urgences.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "Composite criteria : number of specific hormonal or analgesic treatment introduiced for endometriosis according to ESHRE guideline endometriosis",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "At 3 months",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "Composite criteria : number of scheduled or completed specialist consultation (gynaecologist, surgeon, midwife, radiologist)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].description"
+            },
+            {
+              "fact_id": "f21",
+              "quote": "At 3 months",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].timeFrame"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "Composite criteria : number of Pelvic imaging recommanded for diagnostic or follow up of endometriosis, according to ESHRE guideline, scheduled or completed since the gynecological emergency consultation",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].description"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "At 3 months",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "L'étude évalue aussi, à 3 mois, l'impact de la précarité sur le devenir des patientes, mesurée par le score EPICE, qui évalue la précarité et les inégalités de santé.",
+          "fact_ids": [
+            "f24",
+            "f25",
+            "f26"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude évalue aussi, à 3 mois, l'impact de la précarité sur le devenir des patientes, mesurée par le score EPICE, qui évalue la précarité et les inégalités de santé.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "Assessing the impact of deprivation on the future of patients after consultation at gynaecological emergency departments.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[3].measure"
+            },
+            {
+              "fact_id": "f25",
+              "quote": "EPICE Scores (Evaluation of Deprivation and Inequalities in Health Examination Centers)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[3].description"
+            },
+            {
+              "fact_id": "f26",
+              "quote": "At 3 months",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[3].timeFrame"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f7",
+          "quote": "Endometriosis",
+          "source_path": "protocolSection.conditionsModule.conditions[0]"
+        },
+        {
+          "fact_id": "f8",
+          "quote": "Pelvic Pain Syndrome",
+          "source_path": "protocolSection.conditionsModule.conditions[1]"
+        },
+        {
+          "fact_id": "f1",
+          "quote": "Study on the Outcomes of Patients Treated in Gynecological Emergency Departments for Pelvic Endometriosis or Suspected Pelvic Endometriosis",
+          "source_path": "protocolSection.identificationModule.briefTitle"
+        },
+        {
+          "fact_id": "f6",
+          "quote": "Adult patients consulting the gynecological emergency department of CHI Créteil during the inclusion period for endometriosis or symptoms suggestive of endometriosis",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "Impact of emergency room care on endometriosis or its diagnosis",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "Emergency care for endometriosis\n\n* Introduction of specific treatment for endometriosis\n* Scheduled or completed specialist consultation (gynecologist, surgeon, midwife, radiologist)\n* Pelvic imaging examination scheduled or completed since the gynecological emergency consultation",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "At 3 months",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "Assessing the impact of deprivation on the future of patients after consultation at gynaecological emergency departments.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[3].measure"
+        },
+        {
+          "fact_id": "f26",
+          "quote": "At 3 months",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[3].timeFrame"
+        },
+        {
+          "fact_id": "f9",
+          "quote": "Chronic Gynaecological Disease",
+          "source_path": "protocolSection.conditionsModule.conditions[2]"
+        },
+        {
+          "fact_id": "f10",
+          "quote": "INTERVENTIONAL",
+          "source_path": "protocolSection.designModule.studyType"
+        },
+        {
+          "fact_id": "f12",
+          "quote": "DIAGNOSTIC",
+          "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+        },
+        {
+          "fact_id": "f14",
+          "quote": "NA",
+          "source_path": "protocolSection.designModule.phases[0]"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "Composite criteria : number of specific hormonal or analgesic treatment introduiced for endometriosis according to ESHRE guideline endometriosis",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "Composite criteria : number of scheduled or completed specialist consultation (gynaecologist, surgeon, midwife, radiologist)",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].description"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "At 3 months",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].timeFrame"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "Composite criteria : number of Pelvic imaging recommanded for diagnostic or follow up of endometriosis, according to ESHRE guideline, scheduled or completed since the gynecological emergency consultation",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].description"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "At 3 months",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].timeFrame"
+        },
+        {
+          "fact_id": "f25",
+          "quote": "EPICE Scores (Evaluation of Deprivation and Inequalities in Health Examination Centers)",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[3].description"
+        }
+      ]
+    },
+    {
+      "heading": "Pour qui est-ce fait ?",
+      "simple": [
+        {
+          "text": "L'étude est faite pour des femmes de 18 ans ou plus.",
+          "fact_ids": [
+            "f27",
+            "f36"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude est faite pour des femmes de 18 ans ou plus.",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "Adult patient (aged 18 or over)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f36",
+              "quote": "FEMALE",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            }
+          ]
+        },
+        {
+          "text": "Elles viennent aux urgences gynécologiques pour une endométriose déjà connue ou soupçonnée.",
+          "fact_ids": [
+            "f6",
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elles viennent aux urgences gynécologiques pour une endométriose déjà connue ou soupçonnée.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "Adult patients consulting the gynecological emergency department of CHI Créteil during the inclusion period for endometriosis or symptoms suggestive of endometriosis",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f28",
+              "quote": "* Known endometriosis or\n* Symptoms suggestive of endometriosis: dysmenorrhea, pelvic pain, cyclic dysuria, dyspareunia, cyclic dyschezia, infertility, rectal bleeding, chest pain, catamenial hematuria",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les signes possibles sont par exemple des règles très douloureuses ou des douleurs pendant les rapports.",
+          "fact_ids": [
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les signes possibles sont par exemple des règles très douloureuses ou des douleurs pendant les rapports.",
+          "original": [
+            {
+              "fact_id": "f28",
+              "quote": "* Known endometriosis or\n* Symptoms suggestive of endometriosis: dysmenorrhea, pelvic pain, cyclic dysuria, dyspareunia, cyclic dyschezia, infertility, rectal bleeding, chest pain, catamenial hematuria",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Il faut parler français, comprendre la feuille d'information et pouvoir être contactée après 3 mois.",
+          "fact_ids": [
+            "f29",
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il faut parler français, comprendre la feuille d'information et pouvoir être contactée après 3 mois.",
+          "original": [
+            {
+              "fact_id": "f29",
+              "quote": "Patient who speaks French and is able to understand the information sheet",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "Patient cannot be contacted for the 3-months questionnaire",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les femmes enceintes ou qui allaitent ne peuvent pas participer.",
+          "fact_ids": [
+            "f31"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les femmes enceintes ou qui allaitent ne peuvent pas participer.",
+          "original": [
+            {
+              "fact_id": "f31",
+              "quote": "Pregnant and breastfeeding patient",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "La ménopause, quand les règles s'arrêtent avec l'âge, empêche de participer.",
+          "fact_ids": [
+            "f30"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La ménopause, quand les règles s'arrêtent avec l'âge, empêche de participer.",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "Minor or menopausal patient",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Une visite aux urgences pour une autre raison ne permet pas d'entrer dans l'étude.",
+          "fact_ids": [
+            "f32"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une visite aux urgences pour une autre raison ne permet pas d'entrer dans l'étude.",
+          "original": [
+            {
+              "fact_id": "f32",
+              "quote": "Other reason for consultation",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude concerne des femmes adultes, âgées de 18 ans ou plus, qui consultent les urgences gynécologiques du CHI Créteil pendant la période d'inclusion pour une endométriose ou des symptômes évocateurs.",
+          "fact_ids": [
+            "f6",
+            "f27",
+            "f36"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude concerne des femmes adultes, âgées de 18 ans ou plus, qui consultent les urgences gynécologiques du CHI Créteil pendant la période d'inclusion pour une endométriose ou des symptômes évocateurs.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "Adult patients consulting the gynecological emergency department of CHI Créteil during the inclusion period for endometriosis or symptoms suggestive of endometriosis",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f27",
+              "quote": "Adult patient (aged 18 or over)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f36",
+              "quote": "FEMALE",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            }
+          ]
+        },
+        {
+          "text": "L'endométriose peut être déjà connue, ou suspectée devant des symptômes comme des règles douloureuses, des douleurs pelviennes, des douleurs en urinant au moment des règles, des douleurs pendant les rapports sexuels, des douleurs en allant à la selle au moment des règles, une infertilité, des saignements par l'anus, des douleurs dans la poitrine ou du sang dans les urines pendant les règles.",
+          "fact_ids": [
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'endométriose peut être déjà connue, ou suspectée devant des symptômes comme des règles douloureuses, des douleurs pelviennes, des douleurs en urinant au moment des règles, des douleurs pendant les rapports sexuels, des douleurs en allant à la selle au moment des règles, une infertilité, des saignements par l'anus, des douleurs dans la poitrine ou du sang dans les urines pendant les règles.",
+          "original": [
+            {
+              "fact_id": "f28",
+              "quote": "* Known endometriosis or\n* Symptoms suggestive of endometriosis: dysmenorrhea, pelvic pain, cyclic dysuria, dyspareunia, cyclic dyschezia, infertility, rectal bleeding, chest pain, catamenial hematuria",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "La patiente doit parler français et être capable de comprendre la feuille d'information.",
+          "fact_ids": [
+            "f29"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La patiente doit parler français et être capable de comprendre la feuille d'information.",
+          "original": [
+            {
+              "fact_id": "f29",
+              "quote": "Patient who speaks French and is able to understand the information sheet",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les patientes mineures, ménopausées, enceintes ou qui allaitent ne peuvent pas participer.",
+          "fact_ids": [
+            "f30",
+            "f31"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les patientes mineures, ménopausées, enceintes ou qui allaitent ne peuvent pas participer.",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "Minor or menopausal patient",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "Pregnant and breastfeeding patient",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Sont également exclues les patientes venues pour un autre motif, celles qui refusent, celles qui ne sont pas affiliées à un régime de sécurité sociale et celles qui ne peuvent pas être contactées pour le questionnaire à 3 mois.",
+          "fact_ids": [
+            "f32",
+            "f33",
+            "f34",
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sont également exclues les patientes venues pour un autre motif, celles qui refusent, celles qui ne sont pas affiliées à un régime de sécurité sociale et celles qui ne peuvent pas être contactées pour le questionnaire à 3 mois.",
+          "original": [
+            {
+              "fact_id": "f32",
+              "quote": "Other reason for consultation",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f33",
+              "quote": "Patient refusal",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "Patient not affiliated with a social security system",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "Patient cannot be contacted for the 3-months questionnaire",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f27",
+          "quote": "Adult patient (aged 18 or over)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f36",
+          "quote": "FEMALE",
+          "source_path": "protocolSection.eligibilityModule.sex"
+        },
+        {
+          "fact_id": "f6",
+          "quote": "Adult patients consulting the gynecological emergency department of CHI Créteil during the inclusion period for endometriosis or symptoms suggestive of endometriosis",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f28",
+          "quote": "* Known endometriosis or\n* Symptoms suggestive of endometriosis: dysmenorrhea, pelvic pain, cyclic dysuria, dyspareunia, cyclic dyschezia, infertility, rectal bleeding, chest pain, catamenial hematuria",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f29",
+          "quote": "Patient who speaks French and is able to understand the information sheet",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f35",
+          "quote": "Patient cannot be contacted for the 3-months questionnaire",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f31",
+          "quote": "Pregnant and breastfeeding patient",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "Minor or menopausal patient",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f32",
+          "quote": "Other reason for consultation",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f33",
+          "quote": "Patient refusal",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f34",
+          "quote": "Patient not affiliated with a social security system",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        }
+      ]
+    },
+    {
+      "heading": "À quoi ressemblera ma participation ?",
+      "simple": [
+        {
+          "text": "Toutes les participantes sont dans un seul et même groupe.",
+          "fact_ids": [
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Toutes les participantes sont dans un seul et même groupe.",
+          "original": [
+            {
+              "fact_id": "f11",
+              "quote": "SINGLE_GROUP",
+              "source_path": "protocolSection.designModule.designInfo.interventionModel"
+            }
+          ]
+        },
+        {
+          "text": "D'abord, l'étude s'intéresse aux soins reçus lors du passage aux urgences gynécologiques.",
+          "fact_ids": [
+            "f15",
+            "f16"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'abord, l'étude s'intéresse aux soins reçus lors du passage aux urgences gynécologiques.",
+          "original": [
+            {
+              "fact_id": "f15",
+              "quote": "Impact of emergency room care on endometriosis or its diagnosis",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+            },
+            {
+              "fact_id": "f16",
+              "quote": "Emergency care for endometriosis\n\n* Introduction of specific treatment for endometriosis\n* Scheduled or completed specialist consultation (gynecologist, surgeon, midwife, radiologist)\n* Pelvic imaging examination scheduled or completed since the gynecological emergency consultation",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Ensuite, ces soins peuvent inclure un traitement contre l'endométriose ou un rendez-vous avec un spécialiste.",
+          "fact_ids": [
+            "f16"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ensuite, ces soins peuvent inclure un traitement contre l'endométriose ou un rendez-vous avec un spécialiste.",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "Emergency care for endometriosis\n\n* Introduction of specific treatment for endometriosis\n* Scheduled or completed specialist consultation (gynecologist, surgeon, midwife, radiologist)\n* Pelvic imaging examination scheduled or completed since the gynecological emergency consultation",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Ce spécialiste peut être un gynécologue, un chirurgien, une sage-femme ou un médecin des images médicales.",
+          "fact_ids": [
+            "f16"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ce spécialiste peut être un gynécologue, un chirurgien, une sage-femme ou un médecin des images médicales.",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "Emergency care for endometriosis\n\n* Introduction of specific treatment for endometriosis\n* Scheduled or completed specialist consultation (gynecologist, surgeon, midwife, radiologist)\n* Pelvic imaging examination scheduled or completed since the gynecological emergency consultation",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Un examen qui prend des images de l'intérieur du bas du ventre peut aussi être prévu.",
+          "fact_ids": [
+            "f16"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un examen qui prend des images de l'intérieur du bas du ventre peut aussi être prévu.",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "Emergency care for endometriosis\n\n* Introduction of specific treatment for endometriosis\n* Scheduled or completed specialist consultation (gynecologist, surgeon, midwife, radiologist)\n* Pelvic imaging examination scheduled or completed since the gynecological emergency consultation",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Puis, 3 mois après les urgences, l'équipe vous contacte pour répondre à un questionnaire.",
+          "fact_ids": [
+            "f19",
+            "f22",
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Puis, 3 mois après les urgences, l'équipe vous contacte pour répondre à un questionnaire.",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "At 3 months",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "Composite criteria : number of Pelvic imaging recommanded for diagnostic or follow up of endometriosis, according to ESHRE guideline, scheduled or completed since the gynecological emergency consultation",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].description"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "Patient cannot be contacted for the 3-months questionnaire",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Toutes les participantes font partie d'un seul groupe, sans insu : chacune sait ce qui est fait, comme l'équipe.",
+          "fact_ids": [
+            "f11",
+            "f13"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Toutes les participantes font partie d'un seul groupe, sans insu : chacune sait ce qui est fait, comme l'équipe.",
+          "original": [
+            {
+              "fact_id": "f11",
+              "quote": "SINGLE_GROUP",
+              "source_path": "protocolSection.designModule.designInfo.interventionModel"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "NONE",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+            }
+          ]
+        },
+        {
+          "text": "La prise en charge étudiée comprend la mise en place d'un traitement spécifique de l'endométriose.",
+          "fact_ids": [
+            "f16"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La prise en charge étudiée comprend la mise en place d'un traitement spécifique de l'endométriose.",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "Emergency care for endometriosis\n\n* Introduction of specific treatment for endometriosis\n* Scheduled or completed specialist consultation (gynecologist, surgeon, midwife, radiologist)\n* Pelvic imaging examination scheduled or completed since the gynecological emergency consultation",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Elle comprend aussi une consultation spécialisée programmée ou réalisée, auprès d'un gynécologue, d'un chirurgien, d'une sage-femme ou d'un radiologue, ainsi qu'un examen d'imagerie pelvienne programmé ou réalisé depuis la consultation aux urgences.",
+          "fact_ids": [
+            "f16"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle comprend aussi une consultation spécialisée programmée ou réalisée, auprès d'un gynécologue, d'un chirurgien, d'une sage-femme ou d'un radiologue, ainsi qu'un examen d'imagerie pelvienne programmé ou réalisé depuis la consultation aux urgences.",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "Emergency care for endometriosis\n\n* Introduction of specific treatment for endometriosis\n* Scheduled or completed specialist consultation (gynecologist, surgeon, midwife, radiologist)\n* Pelvic imaging examination scheduled or completed since the gynecological emergency consultation",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Cette prise en charge est classée comme un test diagnostique.",
+          "fact_ids": [
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Cette prise en charge est classée comme un test diagnostique.",
+          "original": [
+            {
+              "fact_id": "f17",
+              "quote": "DIAGNOSTIC_TEST",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].type"
+            }
+          ]
+        },
+        {
+          "text": "Un questionnaire est prévu 3 mois plus tard, c'est pourquoi il faut pouvoir être contactée à ce moment-là.",
+          "fact_ids": [
+            "f19",
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un questionnaire est prévu 3 mois plus tard, c'est pourquoi il faut pouvoir être contactée à ce moment-là.",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "At 3 months",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "Patient cannot be contacted for the 3-months questionnaire",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f11",
+          "quote": "SINGLE_GROUP",
+          "source_path": "protocolSection.designModule.designInfo.interventionModel"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "Impact of emergency room care on endometriosis or its diagnosis",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "Emergency care for endometriosis\n\n* Introduction of specific treatment for endometriosis\n* Scheduled or completed specialist consultation (gynecologist, surgeon, midwife, radiologist)\n* Pelvic imaging examination scheduled or completed since the gynecological emergency consultation",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "At 3 months",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "Composite criteria : number of Pelvic imaging recommanded for diagnostic or follow up of endometriosis, according to ESHRE guideline, scheduled or completed since the gynecological emergency consultation",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].description"
+        },
+        {
+          "fact_id": "f35",
+          "quote": "Patient cannot be contacted for the 3-months questionnaire",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "NONE",
+          "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "DIAGNOSTIC_TEST",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].type"
+        }
+      ]
+    },
+    {
+      "heading": "Pourquoi participer ?",
+      "simple": [
+        {
+          "text": "L'étude veut mieux connaître le parcours des femmes après les urgences gynécologiques.",
+          "fact_ids": [
+            "f1",
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude veut mieux connaître le parcours des femmes après les urgences gynécologiques.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Study on the Outcomes of Patients Treated in Gynecological Emergency Departments for Pelvic Endometriosis or Suspected Pelvic Endometriosis",
+              "source_path": "protocolSection.identificationModule.briefTitle"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "Impact of emergency room care on endometriosis or its diagnosis",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+            }
+          ]
+        },
+        {
+          "text": "Elle compte les soins conseillés par des spécialistes européens de l'endométriose.",
+          "fact_ids": [
+            "f18",
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle compte les soins conseillés par des spécialistes européens de l'endométriose.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "Composite criteria : number of specific hormonal or analgesic treatment introduiced for endometriosis according to ESHRE guideline endometriosis",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "Composite criteria : number of Pelvic imaging recommanded for diagnostic or follow up of endometriosis, according to ESHRE guideline, scheduled or completed since the gynecological emergency consultation",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].description"
+            }
+          ]
+        },
+        {
+          "text": "Ces mesures sont prévues à 3 mois et ne sont pas encore connues.",
+          "fact_ids": [
+            "f19",
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ces mesures sont prévues à 3 mois et ne sont pas encore connues.",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "At 3 months",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            },
+            {
+              "fact_id": "f2",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Participer permet de contribuer à décrire ce que devient la prise en charge de l'endométriose après une consultation aux urgences gynécologiques.",
+          "fact_ids": [
+            "f1",
+            "f15"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Participer permet de contribuer à décrire ce que devient la prise en charge de l'endométriose après une consultation aux urgences gynécologiques.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Study on the Outcomes of Patients Treated in Gynecological Emergency Departments for Pelvic Endometriosis or Suspected Pelvic Endometriosis",
+              "source_path": "protocolSection.identificationModule.briefTitle"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "Impact of emergency room care on endometriosis or its diagnosis",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+            }
+          ]
+        },
+        {
+          "text": "Les traitements et les examens d'imagerie pris en compte sont ceux recommandés par les recommandations de l'ESHRE, une société savante européenne, pour l'endométriose.",
+          "fact_ids": [
+            "f18",
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les traitements et les examens d'imagerie pris en compte sont ceux recommandés par les recommandations de l'ESHRE, une société savante européenne, pour l'endométriose.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "Composite criteria : number of specific hormonal or analgesic treatment introduiced for endometriosis according to ESHRE guideline endometriosis",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "Composite criteria : number of Pelvic imaging recommanded for diagnostic or follow up of endometriosis, according to ESHRE guideline, scheduled or completed since the gynecological emergency consultation",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].description"
+            }
+          ]
+        },
+        {
+          "text": "Ces mesures sont des objectifs prévus à 3 mois, et non des résultats déjà observés, car l'étude recrute encore.",
+          "fact_ids": [
+            "f19",
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ces mesures sont des objectifs prévus à 3 mois, et non des résultats déjà observés, car l'étude recrute encore.",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "At 3 months",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            },
+            {
+              "fact_id": "f2",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            }
+          ]
+        },
+        {
+          "text": "Discutez de toute décision avec votre médecin.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Discutez de toute décision avec votre médecin.",
+          "original": []
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f1",
+          "quote": "Study on the Outcomes of Patients Treated in Gynecological Emergency Departments for Pelvic Endometriosis or Suspected Pelvic Endometriosis",
+          "source_path": "protocolSection.identificationModule.briefTitle"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "Impact of emergency room care on endometriosis or its diagnosis",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "Composite criteria : number of specific hormonal or analgesic treatment introduiced for endometriosis according to ESHRE guideline endometriosis",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "Composite criteria : number of Pelvic imaging recommanded for diagnostic or follow up of endometriosis, according to ESHRE guideline, scheduled or completed since the gynecological emergency consultation",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].description"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "At 3 months",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f2",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.statusModule.overallStatus"
+        }
+      ]
+    },
+    {
+      "heading": "Que demander à votre médecin ?",
+      "simple": [
+        {
+          "text": "Mes douleurs font-elles partie des signes d'endométriose pris en compte par l'étude ?",
+          "fact_ids": [
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mes douleurs font-elles partie des signes d'endométriose pris en compte par l'étude ?",
+          "original": [
+            {
+              "fact_id": "f28",
+              "quote": "* Known endometriosis or\n* Symptoms suggestive of endometriosis: dysmenorrhea, pelvic pain, cyclic dysuria, dyspareunia, cyclic dyschezia, infertility, rectal bleeding, chest pain, catamenial hematuria",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Quels traitements, rendez-vous ou examens pourraient être prévus après les urgences ?",
+          "fact_ids": [
+            "f16"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels traitements, rendez-vous ou examens pourraient être prévus après les urgences ?",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "Emergency care for endometriosis\n\n* Introduction of specific treatment for endometriosis\n* Scheduled or completed specialist consultation (gynecologist, surgeon, midwife, radiologist)\n* Pelvic imaging examination scheduled or completed since the gynecological emergency consultation",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Comment serai-je contactée pour le questionnaire, 3 mois après les urgences ?",
+          "fact_ids": [
+            "f35",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment serai-je contactée pour le questionnaire, 3 mois après les urgences ?",
+          "original": [
+            {
+              "fact_id": "f35",
+              "quote": "Patient cannot be contacted for the 3-months questionnaire",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "At 3 months",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Mes symptômes correspondent-ils aux signes évocateurs d'endométriose retenus par l'étude ?",
+          "fact_ids": [
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mes symptômes correspondent-ils aux signes évocateurs d'endométriose retenus par l'étude ?",
+          "original": [
+            {
+              "fact_id": "f28",
+              "quote": "* Known endometriosis or\n* Symptoms suggestive of endometriosis: dysmenorrhea, pelvic pain, cyclic dysuria, dyspareunia, cyclic dyschezia, infertility, rectal bleeding, chest pain, catamenial hematuria",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Quels traitements hormonaux ou antidouleur, consultations spécialisées ou examens d'imagerie pelvienne pourraient être discutés après mon passage aux urgences ?",
+          "fact_ids": [
+            "f16",
+            "f18",
+            "f20",
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels traitements hormonaux ou antidouleur, consultations spécialisées ou examens d'imagerie pelvienne pourraient être discutés après mon passage aux urgences ?",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "Emergency care for endometriosis\n\n* Introduction of specific treatment for endometriosis\n* Scheduled or completed specialist consultation (gynecologist, surgeon, midwife, radiologist)\n* Pelvic imaging examination scheduled or completed since the gynecological emergency consultation",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f18",
+              "quote": "Composite criteria : number of specific hormonal or analgesic treatment introduiced for endometriosis according to ESHRE guideline endometriosis",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "Composite criteria : number of scheduled or completed specialist consultation (gynaecologist, surgeon, midwife, radiologist)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].description"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "Composite criteria : number of Pelvic imaging recommanded for diagnostic or follow up of endometriosis, according to ESHRE guideline, scheduled or completed since the gynecological emergency consultation",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].description"
+            }
+          ]
+        },
+        {
+          "text": "Comment et par qui serai-je contactée pour le questionnaire à 3 mois ?",
+          "fact_ids": [
+            "f35",
+            "f19"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment et par qui serai-je contactée pour le questionnaire à 3 mois ?",
+          "original": [
+            {
+              "fact_id": "f35",
+              "quote": "Patient cannot be contacted for the 3-months questionnaire",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "At 3 months",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Quelles questions sur ma situation sociale le score EPICE comporte-t-il ?",
+          "fact_ids": [
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quelles questions sur ma situation sociale le score EPICE comporte-t-il ?",
+          "original": [
+            {
+              "fact_id": "f25",
+              "quote": "EPICE Scores (Evaluation of Deprivation and Inequalities in Health Examination Centers)",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[3].description"
+            }
+          ]
+        },
+        {
+          "text": "Qui contacter en cas de problème pendant l'étude ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Qui contacter en cas de problème pendant l'étude ?",
+          "original": []
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f28",
+          "quote": "* Known endometriosis or\n* Symptoms suggestive of endometriosis: dysmenorrhea, pelvic pain, cyclic dysuria, dyspareunia, cyclic dyschezia, infertility, rectal bleeding, chest pain, catamenial hematuria",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "Emergency care for endometriosis\n\n* Introduction of specific treatment for endometriosis\n* Scheduled or completed specialist consultation (gynecologist, surgeon, midwife, radiologist)\n* Pelvic imaging examination scheduled or completed since the gynecological emergency consultation",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f35",
+          "quote": "Patient cannot be contacted for the 3-months questionnaire",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "At 3 months",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "Composite criteria : number of specific hormonal or analgesic treatment introduiced for endometriosis according to ESHRE guideline endometriosis",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "Composite criteria : number of scheduled or completed specialist consultation (gynaecologist, surgeon, midwife, radiologist)",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].description"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "Composite criteria : number of Pelvic imaging recommanded for diagnostic or follow up of endometriosis, according to ESHRE guideline, scheduled or completed since the gynecological emergency consultation",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].description"
+        },
+        {
+          "fact_id": "f25",
+          "quote": "EPICE Scores (Evaluation of Deprivation and Inequalities in Health Examination Centers)",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[3].description"
+        }
+      ]
+    },
+    {
+      "heading": "Où ?",
+      "simple": [
+        {
+          "text": "L'étude a lieu dans un hôpital de Créteil, en France.",
+          "fact_ids": [
+            "f37",
+            "f38"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude a lieu dans un hôpital de Créteil, en France.",
+          "original": [
+            {
+              "fact_id": "f37",
+              "quote": "CHI Créteil",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            },
+            {
+              "fact_id": "f38",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+            }
+          ]
+        },
+        {
+          "text": "Elle recherche actuellement des participantes.",
+          "fact_ids": [
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle recherche actuellement des participantes.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            }
+          ]
+        },
+        {
+          "text": "Elle a commencé en octobre 2025.",
+          "fact_ids": [
+            "f3"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle a commencé en octobre 2025.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "2025-10-16",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "Sa fin est prévue vers novembre 2026.",
+          "fact_ids": [
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sa fin est prévue vers novembre 2026.",
+          "original": [
+            {
+              "fact_id": "f5",
+              "quote": "2026-11-15",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude se déroule au CHI Créteil, en France.",
+          "fact_ids": [
+            "f37",
+            "f38"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude se déroule au CHI Créteil, en France.",
+          "original": [
+            {
+              "fact_id": "f37",
+              "quote": "CHI Créteil",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            },
+            {
+              "fact_id": "f38",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+            }
+          ]
+        },
+        {
+          "text": "Les patientes sont incluses lorsqu'elles consultent aux urgences gynécologiques de ce centre pendant la période d'inclusion.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les patientes sont incluses lorsqu'elles consultent aux urgences gynécologiques de ce centre pendant la période d'inclusion.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "Adult patients consulting the gynecological emergency department of CHI Créteil during the inclusion period for endometriosis or symptoms suggestive of endometriosis",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Le recrutement est en cours.",
+          "fact_ids": [
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le recrutement est en cours.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            }
+          ]
+        },
+        {
+          "text": "L'étude a débuté le 16 octobre 2025 et sa fin est estimée au 15 novembre 2026.",
+          "fact_ids": [
+            "f3",
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude a débuté le 16 octobre 2025 et sa fin est estimée au 15 novembre 2026.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "2025-10-16",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            },
+            {
+              "fact_id": "f5",
+              "quote": "2026-11-15",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f37",
+          "quote": "CHI Créteil",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+        },
+        {
+          "fact_id": "f38",
+          "quote": "France",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+        },
+        {
+          "fact_id": "f2",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.statusModule.overallStatus"
+        },
+        {
+          "fact_id": "f3",
+          "quote": "2025-10-16",
+          "source_path": "protocolSection.statusModule.startDateStruct.date"
+        },
+        {
+          "fact_id": "f5",
+          "quote": "2026-11-15",
+          "source_path": "protocolSection.statusModule.completionDateStruct.date"
+        },
+        {
+          "fact_id": "f6",
+          "quote": "Adult patients consulting the gynecological emergency department of CHI Créteil during the inclusion period for endometriosis or symptoms suggestive of endometriosis",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        }
+      ]
+    }
+  ],
+  "flagged_sentences": 0,
+  "scope": "Contrôle automatique des citations, références, nombres et conseils génériques. Il ne prouve pas l'exactitude du sens médical ni l'exhaustivité du résumé.",
+  "registry_id": "NCT07472842",
+  "registry_url": "https://clinicaltrials.gov/study/NCT07472842",
+  "official_title": "Study on the Outcomes of Patients Treated in Gynecological Emergency Departments for Pelvic Endometriosis or Suspected Pelvic Endometriosis",
+  "content_hash": "sha256:cd64256be8385761df25ec771b214d5150560adc8755342e27ca4b90e4d892ef",
+  "version": "explanation-v4",
+  "label": "Résumé généré par IA — voir l'original",
+  "safety_notice": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude. Discutez de toute décision avec votre médecin.",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "purpose",
+      "statement": "Study on outcomes of patients treated in gynecological emergency departments for pelvic endometriosis or suspected pelvic endometriosis",
+      "value": null,
+      "quote": "Study on the Outcomes of Patients Treated in Gynecological Emergency Departments for Pelvic Endometriosis or Suspected Pelvic Endometriosis",
+      "source_path": "protocolSection.identificationModule.briefTitle"
+    },
+    {
+      "id": "f2",
+      "category": "recruitment_status",
+      "statement": "Overall status: recruiting",
+      "value": "RECRUITING",
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.statusModule.overallStatus"
+    },
+    {
+      "id": "f3",
+      "category": "dates",
+      "statement": "Actual start date 2025-10-16",
+      "value": "2025-10-16",
+      "quote": "2025-10-16",
+      "source_path": "protocolSection.statusModule.startDateStruct.date"
+    },
+    {
+      "id": "f4",
+      "category": "dates",
+      "statement": "Primary completion date (actual) 2026-01-15",
+      "value": "2026-01-15",
+      "quote": "2026-01-15",
+      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+    },
+    {
+      "id": "f5",
+      "category": "dates",
+      "statement": "Estimated study completion date 2026-11-15",
+      "value": "2026-11-15",
+      "quote": "2026-11-15",
+      "source_path": "protocolSection.statusModule.completionDateStruct.date"
+    },
+    {
+      "id": "f6",
+      "category": "population",
+      "statement": "Adult patients consulting the gynecological emergency department of CHI Créteil for endometriosis or suggestive symptoms",
+      "value": null,
+      "quote": "Adult patients consulting the gynecological emergency department of CHI Créteil during the inclusion period for endometriosis or symptoms suggestive of endometriosis",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f7",
+      "category": "conditions",
+      "statement": "Condition studied: endometriosis",
+      "value": null,
+      "quote": "Endometriosis",
+      "source_path": "protocolSection.conditionsModule.conditions[0]"
+    },
+    {
+      "id": "f8",
+      "category": "conditions",
+      "statement": "Condition studied: pelvic pain syndrome",
+      "value": null,
+      "quote": "Pelvic Pain Syndrome",
+      "source_path": "protocolSection.conditionsModule.conditions[1]"
+    },
+    {
+      "id": "f9",
+      "category": "conditions",
+      "statement": "Condition studied: chronic gynaecological disease",
+      "value": null,
+      "quote": "Chronic Gynaecological Disease",
+      "source_path": "protocolSection.conditionsModule.conditions[2]"
+    },
+    {
+      "id": "f10",
+      "category": "design",
+      "statement": "Interventional study type",
+      "value": null,
+      "quote": "INTERVENTIONAL",
+      "source_path": "protocolSection.designModule.studyType"
+    },
+    {
+      "id": "f11",
+      "category": "design",
+      "statement": "Single-group intervention model",
+      "value": null,
+      "quote": "SINGLE_GROUP",
+      "source_path": "protocolSection.designModule.designInfo.interventionModel"
+    },
+    {
+      "id": "f12",
+      "category": "design",
+      "statement": "Primary purpose: diagnostic",
+      "value": null,
+      "quote": "DIAGNOSTIC",
+      "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+    },
+    {
+      "id": "f13",
+      "category": "design",
+      "statement": "No masking (open label)",
+      "value": null,
+      "quote": "NONE",
+      "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+    },
+    {
+      "id": "f14",
+      "category": "design",
+      "statement": "Phase not applicable",
+      "value": null,
+      "quote": "NA",
+      "source_path": "protocolSection.designModule.phases[0]"
+    },
+    {
+      "id": "f15",
+      "category": "arm",
+      "statement": "Single arm: impact of emergency room care on endometriosis or its diagnosis",
+      "value": null,
+      "quote": "Impact of emergency room care on endometriosis or its diagnosis",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+    },
+    {
+      "id": "f16",
+      "category": "intervention",
+      "statement": "Intervention: emergency care for endometriosis, including introduction of specific treatment, specialist consultation, and pelvic imaging scheduled or completed",
+      "value": null,
+      "quote": "Emergency care for endometriosis\n\n* Introduction of specific treatment for endometriosis\n* Scheduled or completed specialist consultation (gynecologist, surgeon, midwife, radiologist)\n* Pelvic imaging examination scheduled or completed since the gynecological emergency consultation",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+    },
+    {
+      "id": "f17",
+      "category": "intervention",
+      "statement": "Intervention type: diagnostic test",
+      "value": null,
+      "quote": "DIAGNOSTIC_TEST",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[0].type"
+    },
+    {
+      "id": "f18",
+      "category": "primary_outcome",
+      "statement": "Primary outcome: number of specific hormonal or analgesic treatments introduced for endometriosis per ESHRE guideline",
+      "value": null,
+      "quote": "Composite criteria : number of specific hormonal or analgesic treatment introduiced for endometriosis according to ESHRE guideline endometriosis",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+    },
+    {
+      "id": "f19",
+      "category": "primary_outcome",
+      "statement": "Primary outcome timeframe: at 3 months",
+      "value": "3 months",
+      "quote": "At 3 months",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+    },
+    {
+      "id": "f20",
+      "category": "primary_outcome",
+      "statement": "Primary outcome: number of scheduled or completed specialist consultations",
+      "value": null,
+      "quote": "Composite criteria : number of scheduled or completed specialist consultation (gynaecologist, surgeon, midwife, radiologist)",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].description"
+    },
+    {
+      "id": "f21",
+      "category": "primary_outcome",
+      "statement": "Specialist consultation outcome assessed at 3 months",
+      "value": "3 months",
+      "quote": "At 3 months",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].timeFrame"
+    },
+    {
+      "id": "f22",
+      "category": "primary_outcome",
+      "statement": "Primary outcome: number of ESHRE-recommended pelvic imaging exams scheduled or completed since the emergency consultation",
+      "value": null,
+      "quote": "Composite criteria : number of Pelvic imaging recommanded for diagnostic or follow up of endometriosis, according to ESHRE guideline, scheduled or completed since the gynecological emergency consultation",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].description"
+    },
+    {
+      "id": "f23",
+      "category": "primary_outcome",
+      "statement": "Pelvic imaging outcome assessed at 3 months",
+      "value": "3 months",
+      "quote": "At 3 months",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[2].timeFrame"
+    },
+    {
+      "id": "f24",
+      "category": "primary_outcome",
+      "statement": "Primary outcome: impact of deprivation on patients' future after emergency consultation",
+      "value": null,
+      "quote": "Assessing the impact of deprivation on the future of patients after consultation at gynaecological emergency departments.",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[3].measure"
+    },
+    {
+      "id": "f25",
+      "category": "primary_outcome",
+      "statement": "Deprivation measured by EPICE score",
+      "value": null,
+      "quote": "EPICE Scores (Evaluation of Deprivation and Inequalities in Health Examination Centers)",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[3].description"
+    },
+    {
+      "id": "f26",
+      "category": "primary_outcome",
+      "statement": "EPICE outcome assessed at 3 months",
+      "value": "3 months",
+      "quote": "At 3 months",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[3].timeFrame"
+    },
+    {
+      "id": "f27",
+      "category": "inclusion",
+      "statement": "Inclusion: adult patient aged 18 or over",
+      "value": "18 years",
+      "quote": "Adult patient (aged 18 or over)",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f28",
+      "category": "inclusion",
+      "statement": "Inclusion: known endometriosis or suggestive symptoms",
+      "value": null,
+      "quote": "* Known endometriosis or\n* Symptoms suggestive of endometriosis: dysmenorrhea, pelvic pain, cyclic dysuria, dyspareunia, cyclic dyschezia, infertility, rectal bleeding, chest pain, catamenial hematuria",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f29",
+      "category": "inclusion",
+      "statement": "Inclusion: French-speaking patient able to understand information sheet",
+      "value": null,
+      "quote": "Patient who speaks French and is able to understand the information sheet",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f30",
+      "category": "exclusion",
+      "statement": "Exclusion: minor or menopausal patient",
+      "value": null,
+      "quote": "Minor or menopausal patient",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f31",
+      "category": "exclusion",
+      "statement": "Exclusion: pregnant and breastfeeding patient",
+      "value": null,
+      "quote": "Pregnant and breastfeeding patient",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f32",
+      "category": "exclusion",
+      "statement": "Exclusion: other reason for consultation",
+      "value": null,
+      "quote": "Other reason for consultation",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f33",
+      "category": "exclusion",
+      "statement": "Exclusion: patient refusal",
+      "value": null,
+      "quote": "Patient refusal",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f34",
+      "category": "exclusion",
+      "statement": "Exclusion: not affiliated with a social security system",
+      "value": null,
+      "quote": "Patient not affiliated with a social security system",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f35",
+      "category": "exclusion",
+      "statement": "Exclusion: cannot be contacted for the 3-month questionnaire",
+      "value": null,
+      "quote": "Patient cannot be contacted for the 3-months questionnaire",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f36",
+      "category": "population",
+      "statement": "Sex: female only",
+      "value": null,
+      "quote": "FEMALE",
+      "source_path": "protocolSection.eligibilityModule.sex"
+    },
+    {
+      "id": "f37",
+      "category": "location",
+      "statement": "Site: CHI Créteil",
+      "value": null,
+      "quote": "CHI Créteil",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+    },
+    {
+      "id": "f38",
+      "category": "location",
+      "statement": "Country: France",
+      "value": null,
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+    },
+    {
+      "id": "f39",
+      "category": "design",
+      "statement": "Enrollment type estimated (number not provided)",
+      "value": null,
+      "quote": "ESTIMATED",
+      "source_path": "protocolSection.designModule.enrollmentInfo.type"
+    }
+  ],
+  "rejected_facts": [],
+  "readability": {
+    "original": {
+      "lang": "en",
+      "score": 0.0,
+      "raw_score": -15.91,
+      "level": "university_graduate",
+      "method": "flesch_reading_ease",
+      "approximate": true,
+      "words": 21
+    },
+    "simple": {
+      "lang": "fr",
+      "score": 52.83,
+      "raw_score": 52.83,
+      "level": "grade_10_12",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 379
+    },
+    "detailed": {
+      "lang": "fr",
+      "score": 38.48,
+      "raw_score": 38.48,
+      "level": "university",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 623
+    }
+  },
+  "verification": {
+    "simple": {
+      "fact_sentences_checked": 30,
+      "fact_sentences_validated": 30,
+      "fact_sentences_flagged": 0
+    },
+    "detailed": {
+      "fact_sentences_checked": 29,
+      "fact_sentences_validated": 29,
+      "fact_sentences_flagged": 0
+    },
+    "facts_extracted": 39,
+    "quotes_found_in_registry": 39
+  },
+  "hidden_simple_sentences": 0,
+  "simple_text_issues": [],
+  "sentence_lengths": {
+    "simple": {
+      "sentence_count": 32,
+      "mean_sentence_words": 11.84,
+      "max_sentence_words": 17,
+      "sentences_over_15_words": 4
+    },
+    "detailed": {
+      "sentence_count": 34,
+      "mean_sentence_words": 18.32,
+      "max_sentence_words": 62,
+      "sentences_over_15_words": 17
+    }
+  }
+}

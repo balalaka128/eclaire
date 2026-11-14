@@ -1,0 +1,293 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06553989",
+      "orgStudyIdInfo": {
+        "id": "RBHP 2023 BOURDEL"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2023-A02653-42",
+          "type": "OTHER",
+          "domain": "2023-A02653-42"
+        }
+      ],
+      "organization": {
+        "fullName": "University Hospital, Clermont-Ferrand",
+        "class": "OTHER"
+      },
+      "briefTitle": "Impact on Quality of Life of Osteopathic Visceral Mobilizations After Endometriosis Surgery",
+      "officialTitle": "Impact on Quality of Life of Osteopathic Visceral Mobilizations in Patients Undergoing Post-operative ENDOmetriosis Surgery",
+      "acronym": "MOVENDOP"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-01",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-01-27",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-09",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-09",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2024-08-08",
+      "studyFirstSubmitQcDate": "2024-08-12",
+      "studyFirstPostDateStruct": {
+        "date": "2024-08-14",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-01-31",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-02-04",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "University Hospital, Clermont-Ferrand",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "One of the most common post-operative complications of gynaecological surgery, and in particular endometriosis surgery, is the formation of peritoneal adhesions. After laparotomy, it affects up to 90% of patients. Minimally invasive techniques (such as laparoscopy) reduce the risk of adhesion formation, but cannot totally prevent it. Adhesions can lead to chronic pelvic pain, dyspareunia, digestive disorders and infertility. Various strategies and devices have been developed to try and limit adhesion formation, but their effectiveness has not been fully proven in the literature. The only real treatment for adhesions is adhesiolysis, although adhesions often reform. The quality of surgery remains the best means of preventing adhesion formation. To reduce the morbidity associated with pelvic adhesions, it is essential to develop alternative, non-invasive, anti-adhesive methods such as manual osteopathic visceral mobilization."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Endometriosis",
+        "Osteopathy in Diseases Classified Elsewhere"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "OTHER",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 63,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Control group",
+          "type": "NO_INTERVENTION",
+          "description": "patients operated for endometriosis without osteopathic visceral mobilization"
+        },
+        {
+          "label": "Experimental group",
+          "type": "EXPERIMENTAL",
+          "description": "patients operated for endometriosis with osteopathic visceral mobilization",
+          "interventionNames": [
+            "Other: osteopatic visceral mobilization"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "osteopatic visceral mobilization",
+          "description": "a combination of breathing and visceral mobilizations",
+          "armGroupLabels": [
+            "Experimental group"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Quality of life with the EHP-30 questionnaire score",
+          "description": "Percentage change in baseline questionnaire score (EHP-30) between pre-operative visit and 1 year.\n\nThe EHP-30 contains 30 items and ranges from 0 (best health) to 100 (worst health). The items in the baseline questionnaire are grouped into 5 main sub-domains: pain, control and powerlessness, emotional well-being, social support and self-image.",
+          "timeFrame": "1 year"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "quality of life with score of the questionnaire EHP-30",
+          "description": "Compare changes in patients' quality of life between the control group and the experimental group with visceral mobilizations",
+          "timeFrame": "pre-operative, 6 months and 12 months"
+        },
+        {
+          "measure": "quality of life with score of the questionnaire GIQLI",
+          "description": "Compare changes in patients' quality of life between the control group and the experimental group with visceral mobilizations",
+          "timeFrame": "pre-operative, 6 months and 12 months"
+        },
+        {
+          "measure": "quality of life with score of the questionnaire FSFI",
+          "description": "Compare changes in patients' quality of life between the control group and the experimental group with visceral mobilizations",
+          "timeFrame": "pre-operative, 6 months and 12 months"
+        },
+        {
+          "measure": "quality of life with score of the questionnaire ICIQ-FLUTS",
+          "description": "Compare changes in patients' quality of life between the control group and the experimental group with visceral mobilizations",
+          "timeFrame": "pre-operative, 6 months and 12 months"
+        },
+        {
+          "measure": "quality of life with score of the questionnaire PCS",
+          "description": "Compare changes in patients' quality of life between the control group and the experimental group with visceral mobilizations",
+          "timeFrame": "pre-operative, 6 months and 12 months"
+        },
+        {
+          "measure": "pelvic pain",
+          "description": "Compare pelvic pain between the 2 groups using EVA Scale (Visual Analogic Scale (from 0 : no pain to 10 : worst pain possible)",
+          "timeFrame": "pre-operative, 6 hours after surgery, 1 day after surgery, 1 month after surgery, 6 months and 12 months"
+        },
+        {
+          "measure": "quality of life with the sub-domains of the EHP-30 questionnaire",
+          "description": "Compare changes in patients' quality of life between the 2 groups regarding the sub-domains the EHP-30 questionnaire",
+          "timeFrame": "pre-operative, 6 months and 12 months"
+        },
+        {
+          "measure": "evaluation of the cicatrisation",
+          "description": "Examination of scar appearance by the surgeon : acquired healing, healing in progress or disunion",
+          "timeFrame": "post operative, 6 months and 12 months"
+        },
+        {
+          "measure": "evaluation of the abdominal flexibility",
+          "description": "Evaluation of abdominal flexibility with an EVA scale in the regions: right and left iliac fossa, hypogastrium at one year assessed by an independent osteopath between 0 and 10 (0 corresponding to normal flexibility and 10 to total rigidity).",
+          "timeFrame": "1 year"
+        },
+        {
+          "measure": "Use of additional care",
+          "description": "Compare the use of additional care between the 2 groups by collecting data on the type of consultations (gynecologist, general practitioner, midwife, pain center doctor, emergency doctor, osteopath, physiotherapist, acupuncturist, magnetizer, hypnotherapist, healer, ...) and the number of visits",
+          "timeFrame": "1 year"
+        },
+        {
+          "measure": "consumption of analgesics and hormonal treatment",
+          "description": "Compare the consumption of analgesics and hormonal treatment (name and dose of the medication) between the 2 groups",
+          "timeFrame": "1 year"
+        },
+        {
+          "measure": "fertility",
+          "description": "Achieving pregnancy during the first postoperative year (yes or no)",
+          "timeFrame": "1 year"
+        },
+        {
+          "measure": "number of days of sick leave",
+          "description": "Compare the number of days of sick leave between the two groups",
+          "timeFrame": "1 year"
+        },
+        {
+          "measure": "compare patient profiles using the sub-domains of the EHP-30 questionnaire",
+          "description": "In the experimental group, identify patient profiles based on the sub-domains of quality of life assessed during the pre-operative visit, and compare these different groups according to the improvement in patients' post-operative quality of life at one year.",
+          "timeFrame": "1 year"
+        },
+        {
+          "measure": "patient compliance",
+          "description": "evaluate the impact of compliance of patients in the visceral mobilization group on improved quality of life and abdominal flexibility (by collecting the number of osteopathic self-mobilizations performed each month following surgery and during1 year)",
+          "timeFrame": "1 year"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Woman of legal age\n* Indication for surgery for infiltrating endometriosis\n* Able to give informed consent to participate in research\n* Patient included in NO ENDO (national endometriosis observatory promoted by Clermont-Ferrand University Hospital)\n\nExclusion Criteria:\n\n* Indication for surgery for superficial endometriosis\n* Patient of legal age, under guardianship or trusteeship\n* Pregnant or breast-feeding patient\n* Patients not affiliated to the social security system\n* Patients who do not speak French\n* Patients under court protection\n* Simultaneous participation in another study\n* Refusal to participate.",
+      "healthyVolunteers": false,
+      "sex": "FEMALE",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "centralContacts": [
+        {
+          "name": "Lise Laclautre",
+          "role": "CONTACT",
+          "phone": "334.73.754.963",
+          "email": "promo_interne_drci@chu-clermontferrand.fr"
+        }
+      ],
+      "overallOfficials": [
+        {
+          "name": "Nicolas Bourdel",
+          "affiliation": "University Hospital, Clermont-Ferrand",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "CHU de Clermont-Ferrand",
+          "status": "RECRUITING",
+          "city": "Clermont-Ferrand",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Lise Laclautre",
+              "role": "CONTACT"
+            },
+            {
+              "name": "Nicolas Bourdel",
+              "role": "PRINCIPAL_INVESTIGATOR"
+            }
+          ],
+          "geoPoint": {
+            "lat": 45.77969,
+            "lon": 3.08682
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-11-13"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D004715",
+          "term": "Endometriosis"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

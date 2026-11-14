@@ -1,0 +1,440 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT07560852",
+      "orgStudyIdInfo": {
+        "id": "2025ZW03"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2026-A00166-45",
+          "type": "OTHER",
+          "domain": "ANSM"
+        }
+      ],
+      "organization": {
+        "fullName": "ZIWIG",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Impact of Endotest on Patients' Quality of Life: a Cohort Study",
+      "officialTitle": "Impact of Endotest on Patients' Quality of Life: a Cohort Study",
+      "acronym": "ENDOLIFE"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-05",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2026-05-06",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2029-07-31",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2029-07-31",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2026-04-08",
+      "studyFirstSubmitQcDate": "2026-04-23",
+      "studyFirstPostDateStruct": {
+        "date": "2026-05-01",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-05-20",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-05-26",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "ZIWIG",
+        "class": "INDUSTRY"
+      },
+      "collaborators": [
+        {
+          "name": "Monitoring Force Group",
+          "class": "INDUSTRY"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Ziwig Endotest® ('Endotest') is marketed in several countries, including Switzerland, which was the first country to make it available in 2022. Since February 2025, several French clinical investigation sites have been offering Endotest, developed by Ziwig, under the innovation funding. Initially, this innovation funding enabled 2,500 patients to be included in a clinical trial (ENDOBEST: ID-RCB 2024-A02092-45). Since the end of December 2025, it has been expanded and now covers a further 22,500 patients whose are not included in the trial. This medical device is based on Next-Generation Sequencing combined with analytical algorithms and enables the identification of endometriosis from a saliva sample. This non-invasive test aims to improve patient care by reducing diagnostic delays and guiding treatment strategies.\n\nDespite the available data on its diagnostic performance, the impact of Endotest on patients' quality of life, their emotional experience, their coping strategies, and their care pathways remains insufficiently documented. Indeed, the Endotest result (positive or negative) can significantly influence these various aspects. This cohort study aims to assess the impact of Endotest on patients' quality of life, primarily using validated self-report questionnaires and clinical data from medical records. By including a large sample of patients, this study aims to provide robust and generalisable data that will be useful for clinicians and patients themselves."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Patient With a Prescribed Endotest",
+        "Endometriosis (Diagnosis)"
+      ],
+      "keywords": [
+        "endometriosis"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": true,
+      "targetDuration": "16 Months",
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 20000,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Endometriosis cohort performing Ziwig ENDOTEST®",
+          "interventionNames": [
+            "Other: Questionnaire"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Questionnaire",
+          "description": "EHP 5+6, RAND-36 et 6 and 12 months follow-up visits",
+          "armGroupLabels": [
+            "Endometriosis cohort performing Ziwig ENDOTEST®"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "To assess the impact of Endotest on quality of life and identify the factors associated with quality of life.",
+          "description": "Endometriosis-specific quality of life score on the EHP-5 + 6 questionnaire (Endometriosis Health Profile - 11 items).\n\nScore goes from 0 to 44. Higher the score is, worse the outcome is.",
+          "timeFrame": "Day 1, 6 months and 12 months."
+        },
+        {
+          "measure": "To assess the impact of Endotest on quality of life and identify the factors associated with quality of life.",
+          "description": "Score for each of the 8 dimensions of quality of life on the RAND-36 questionnaire (declined version of the 36-Item Short Form Survey (SF-36)) Score goes from 0 to 100 for each ones of the 8 dimensions. Higher the score is, better the outocome is.",
+          "timeFrame": "Day 1, 6 months and 12 months"
+        },
+        {
+          "measure": "To assess the impact of Endotest on quality of life and identify the factors associated with quality of life.",
+          "description": "Factors associated with the level of endometriosis-specific quality of life (EHP-5+6 (Endometriosis Health Profile - 11 items)) at 6 months.\n\nScore goes from 0 to 44. Higher the score is, worse the outcome is.",
+          "timeFrame": "6 months"
+        },
+        {
+          "measure": "To assess the impact of Endotest on quality of life and identify the factors associated with quality of life.",
+          "description": "Factors associated with the level of each of the 8 dimensions of general quality of life (RAND-36 (declined version of the 36-Item Short Form Survey (SF-36)) at 6 months.\n\nScore goes from 0 to 100 for each ones of the 8 dimensions. Higher the score is, better the outocome is.",
+          "timeFrame": "6 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Describe the impact of Endotest on adaptation strategies.",
+          "description": "Brief-COPE score (Brief Coping Orientation to Problems Experienced) Score goes from 1 to 4 for the 3 subscales (Problem Focussed, Emotion Focussed, Avoidant) There is no direct correlation between higher/lower scores and better/worse outcomes",
+          "timeFrame": "6 months"
+        },
+        {
+          "measure": "Describe the impact of Endotest on the assisted reproductive technology (ART) journey (including infertility assessment and fertility preservation).",
+          "description": "Number of patients starting an assisted reproductive technology (ART) treatment programme",
+          "timeFrame": "Through study completion, an average of 1 year"
+        },
+        {
+          "measure": "Describe the impact of Endotest on the assisted reproductive technology (ART) journey (including infertility assessment and fertility preservation).",
+          "description": "Number of patients for whom the ART treatment plan is amended (e.g. switching from intrauterine insemination to IVF, surgery)",
+          "timeFrame": "Through study completion, an average of 1 year"
+        },
+        {
+          "measure": "Describe the impact of Endotest's results immediately following the announcement.",
+          "description": "Personalised questionnaire on immediate emotional reactions",
+          "timeFrame": "1 month"
+        },
+        {
+          "measure": "Describe the impact of Endotest on patient care: tests, treatments, and additional procedures (e.g., laparoscopy).",
+          "description": "Number and type of additional tests or procedures performed (ultrasound, MRI, laparoscopy, etc.).",
+          "timeFrame": "Through study completion, an average of 1 year"
+        },
+        {
+          "measure": "Describe the impact of Endotest on patient care: tests, treatments, and additional procedures (e.g., laparoscopy).",
+          "description": "Initiation or modification of treatments (hormonal, pain relievers, etc.).",
+          "timeFrame": "Through study completion, an average of 1 year"
+        },
+        {
+          "measure": "To assess the impact of Endotest on anxiety levels.",
+          "description": "Visual Analog Scale Anxiety Score Score goes from 0 to 100 Lower the score is, better the outcome is",
+          "timeFrame": "1 month"
+        },
+        {
+          "measure": "Compare the care provided to patients with a positive Endotest result across participating countries.",
+          "description": "Type of coverage and waiting period",
+          "timeFrame": "Through study completion, an average of 1 year"
+        },
+        {
+          "measure": "Compare pelvic sensitivity based on Endotest results",
+          "description": "Convergences Score for Pelvic-Perineal Pain Score goes from 0 to 10 Lower the score is, better the outcome is.",
+          "timeFrame": "Day 1 and 12 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Women with a prescription for Endotest\n* Women aged 18 to 43\n* Who have dated and signed the consent form\n* Affiliated with the French healthcare system or covered by health insurance abroad\n\nExclusion Criteria:\n\n* Contraindications for the use of Endotest:\n\n  1. Current pregnancy;\n  2. Medical history of cancer or HIV infection;\n  3. Active infection at the time of saliva collection;\n* Significant difficulty reading and understanding the language of the country in which the participant is located.",
+      "healthyVolunteers": false,
+      "sex": "FEMALE",
+      "minimumAge": "18 Years",
+      "maximumAge": "43 Years",
+      "stdAges": [
+        "ADULT"
+      ],
+      "studyPopulation": "Patient with endometriosis for whom an Endotest is prescribed",
+      "samplingMethod": "PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "centralContacts": [
+        {
+          "name": "Fabien Le Floc'h, Project Manager",
+          "role": "CONTACT",
+          "phone": "+330630447709",
+          "email": "fabien.lefloch@monitoring-force.fr"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Clinique Tivoli Ducos",
+          "status": "RECRUITING",
+          "city": "Bordeaux",
+          "state": "Gironde",
+          "zip": "33000",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Horace ROMAN, Physician",
+              "role": "CONTACT",
+              "phone": "+330677651269",
+              "email": "horace.roman@gmail.com"
+            }
+          ],
+          "geoPoint": {
+            "lat": 44.84124,
+            "lon": -0.58046
+          }
+        },
+        {
+          "facility": "Hôpital privé Saint-Grégoire",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Saint-Grégoire",
+          "state": "Ille-et-Vilaine",
+          "zip": "35760",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Sophie LORAND, Physician",
+              "role": "CONTACT",
+              "phone": "+330299239368",
+              "email": "slorand@vivalto-sante.com"
+            }
+          ],
+          "geoPoint": {
+            "lat": 48.15101,
+            "lon": -1.68579
+          }
+        },
+        {
+          "facility": "Groupe Hospitalier Bretagne Sud - GHBS - Lorient",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Lorient",
+          "state": "Morbihan",
+          "zip": "56100",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Antoine SCATTARELLI, Physician",
+              "role": "CONTACT",
+              "phone": "+330297067437",
+              "email": "a.scattarelli@ghbs.bzh"
+            }
+          ],
+          "geoPoint": {
+            "lat": 47.74817,
+            "lon": -3.37177
+          }
+        },
+        {
+          "facility": "Hôpital de Mercy - CHR Metz Thionville",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Peltre",
+          "state": "Moselle",
+          "zip": "57245",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Laurianne BOUSCHBACHER, Physician",
+              "role": "CONTACT",
+              "phone": "+330387186426",
+              "email": "laurianne.bouschbacher@chr-metz-thionville.fr"
+            }
+          ],
+          "geoPoint": {
+            "lat": 49.0748,
+            "lon": 6.22721
+          }
+        },
+        {
+          "facility": "CHU de Saint Etienne",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Saint-Priest-en-Jarez",
+          "state": "Pays de la Loire Region",
+          "zip": "42270",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Céline CHAULEUR, Physician",
+              "role": "CONTACT",
+              "phone": "+330477828383",
+              "email": "celine.chauleur@chu-st-etienne.fr"
+            }
+          ]
+        },
+        {
+          "facility": "Centre Hospitalier de Pau",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Pau",
+          "state": "Pyrénées Atlantiques",
+          "zip": "64000",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Aurélie CHIROL, Physician",
+              "role": "CONTACT",
+              "phone": "+330559726998",
+              "email": "aurelie.chirol@ch-pau.fr"
+            }
+          ],
+          "geoPoint": {
+            "lat": 43.31117,
+            "lon": -0.35583
+          }
+        },
+        {
+          "facility": "Hôpital Jacques Monod - GH du Havre",
+          "status": "NOT_YET_RECRUITING",
+          "city": "Montivilliers",
+          "state": "Seine-maritime",
+          "zip": "76290",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Adnene TRIMECH, Physician",
+              "role": "CONTACT",
+              "phone": "+330621581730",
+              "email": "agnene.trimech@ch-havre.fr"
+            }
+          ],
+          "geoPoint": {
+            "lat": 49.54518,
+            "lon": 0.18769
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-11-13"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D004715",
+          "term": "Endometriosis"
+        },
+        {
+          "id": "D004194",
+          "term": "Disease"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        },
+        {
+          "id": "D010335",
+          "term": "Pathologic Processes"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D011795",
+          "term": "Surveys and Questionnaires"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D003625",
+          "term": "Data Collection"
+        },
+        {
+          "id": "D004812",
+          "term": "Epidemiologic Methods"
+        },
+        {
+          "id": "D008919",
+          "term": "Investigative Techniques"
+        },
+        {
+          "id": "D017531",
+          "term": "Health Care Evaluation Mechanisms"
+        },
+        {
+          "id": "D011787",
+          "term": "Quality of Health Care"
+        },
+        {
+          "id": "D017530",
+          "term": "Health Care Quality, Access, and Evaluation"
+        },
+        {
+          "id": "D011634",
+          "term": "Public Health"
+        },
+        {
+          "id": "D004778",
+          "term": "Environment and Public Health"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

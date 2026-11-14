@@ -1,0 +1,2520 @@
+{
+  "title": {
+    "text": "Un nouvel examen pour repérer l'endométriose, une maladie douloureuse du ventre ?",
+    "fact_ids": [
+      "f1",
+      "f6",
+      "f35"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Un nouvel examen pour repérer l'endométriose, une maladie douloureuse du ventre ?",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "18F]-FES PET in the Detection and Characterization of Endometriosis Lesions",
+        "source_path": "protocolSection.identificationModule.officialTitle"
+      },
+      {
+        "fact_id": "f6",
+        "quote": "[18F\\]-FES PET/CT could on the one hand improve diagnosis by showing greater sensitivity than MRI and on the other hand make it possible to quantify and characterize the expression of ER from diagnosis and thus helping to guide therapeutic care.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      },
+      {
+        "fact_id": "f35",
+        "quote": "Painful patients with a VAS ≥ 4 treated surgically for painful symptoms related to endometriosis;",
+        "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Des chercheurs testent un examen d'images avant une opération de l'endométriose.",
+    "fact_ids": [
+      "f1",
+      "f17"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Des chercheurs testent un examen d'images avant une opération de l'endométriose.",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "18F]-FES PET in the Detection and Characterization of Endometriosis Lesions",
+        "source_path": "protocolSection.identificationModule.officialTitle"
+      },
+      {
+        "fact_id": "f17",
+        "quote": "This study includes preoperative \\[18F\\]-FES PET/CT imaging to assess estrogen receptor expression in endometriosis patients undergoing laparoscopic or robot-assisted surgery.",
+        "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+      }
+    ]
+  },
+  "simple_title": {
+    "text": "Un nouvel examen pour repérer l'endométriose, une maladie douloureuse du ventre ?",
+    "fact_ids": [
+      "f1",
+      "f6",
+      "f35"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Un nouvel examen pour repérer l'endométriose, une maladie douloureuse du ventre ?",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "18F]-FES PET in the Detection and Characterization of Endometriosis Lesions",
+        "source_path": "protocolSection.identificationModule.officialTitle"
+      },
+      {
+        "fact_id": "f6",
+        "quote": "[18F\\]-FES PET/CT could on the one hand improve diagnosis by showing greater sensitivity than MRI and on the other hand make it possible to quantify and characterize the expression of ER from diagnosis and thus helping to guide therapeutic care.",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      },
+      {
+        "fact_id": "f35",
+        "quote": "Painful patients with a VAS ≥ 4 treated surgically for painful symptoms related to endometriosis;",
+        "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+      }
+    ]
+  },
+  "simple_summary": {
+    "text": "Des chercheurs testent un examen d'images avant une opération de l'endométriose.",
+    "fact_ids": [
+      "f1",
+      "f17"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Des chercheurs testent un examen d'images avant une opération de l'endométriose.",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "18F]-FES PET in the Detection and Characterization of Endometriosis Lesions",
+        "source_path": "protocolSection.identificationModule.officialTitle"
+      },
+      {
+        "fact_id": "f17",
+        "quote": "This study includes preoperative \\[18F\\]-FES PET/CT imaging to assess estrogen receptor expression in endometriosis patients undergoing laparoscopic or robot-assisted surgery.",
+        "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+      }
+    ]
+  },
+  "auto_reference_repairs": 1,
+  "simple_recovery_attempted": false,
+  "simple_recovery_corrected_sentences": 0,
+  "simple_recovery_error": null,
+  "correction_attempted": false,
+  "corrected_sentences": 0,
+  "initially_flagged_sentences": 0,
+  "correction_error": null,
+  "status": "validated",
+  "sections": [
+    {
+      "heading": "Explique-moi ce projet",
+      "simple": [
+        {
+          "text": "Un tissu proche de l'intérieur de l'utérus pousse parfois ailleurs dans le ventre : c'est l'endométriose.",
+          "fact_ids": [
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un tissu proche de l'intérieur de l'utérus pousse parfois ailleurs dans le ventre : c'est l'endométriose.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "18F]-FES PET in the Detection and Characterization of Endometriosis Lesions",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            }
+          ]
+        },
+        {
+          "text": "Cette maladie peut causer de fortes douleurs ou des difficultés à avoir un enfant.",
+          "fact_ids": [
+            "f35",
+            "f36"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Cette maladie peut causer de fortes douleurs ou des difficultés à avoir un enfant.",
+          "original": [
+            {
+              "fact_id": "f35",
+              "quote": "Painful patients with a VAS ≥ 4 treated surgically for painful symptoms related to endometriosis;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f36",
+              "quote": "Patient with a VAS \\< 4 treated surgically for endometriosis in the context of infertility;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "L'IRM, l'examen d'images habituel pour la trouver, ne repère pas toujours toutes les zones malades.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'IRM, l'examen d'images habituel pour la trouver, ne repère pas toujours toutes les zones malades.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "MRI, the reference examination for diagnosis but operator dependent, shows imperfect sensitivity.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "Les chercheurs testent donc un nouvel examen d'images qui montre où les hormones féminines se fixent.",
+          "fact_ids": [
+            "f6",
+            "f17",
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les chercheurs testent donc un nouvel examen d'images qui montre où les hormones féminines se fixent.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "[18F\\]-FES PET/CT could on the one hand improve diagnosis by showing greater sensitivity than MRI and on the other hand make it possible to quantify and characterize the expression of ER from diagnosis and thus helping to guide therapeutic care.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "This study includes preoperative \\[18F\\]-FES PET/CT imaging to assess estrogen receptor expression in endometriosis patients undergoing laparoscopic or robot-assisted surgery.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f22",
+              "quote": "ER overexpression is defined as increased \\[18F\\]-FES uptake compared to background levels.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Ils veulent savoir s'il repère la maladie mieux que l'IRM.",
+          "fact_ids": [
+            "f6",
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ils veulent savoir s'il repère la maladie mieux que l'IRM.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "[18F\\]-FES PET/CT could on the one hand improve diagnosis by showing greater sensitivity than MRI and on the other hand make it possible to quantify and characterize the expression of ER from diagnosis and thus helping to guide therapeutic care.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f27",
+              "quote": "Sensitivity of [18F]-FES PET/CT Compared to MRI for Diagnosing Superficial and Deep Endometriotic Lesions by Anatomical Location.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude ENDO-TEP évalue la TEP-scanner au [18F]-FES, un examen d'imagerie, chez des femmes atteintes d'endométriose.",
+          "fact_ids": [
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude ENDO-TEP évalue la TEP-scanner au [18F]-FES, un examen d'imagerie, chez des femmes atteintes d'endométriose.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "18F]-FES PET in the Detection and Characterization of Endometriosis Lesions",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            }
+          ]
+        },
+        {
+          "text": "L'IRM est l'examen de référence pour le diagnostic, mais son résultat dépend de la personne qui la réalise et elle ne repère pas toutes les lésions.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'IRM est l'examen de référence pour le diagnostic, mais son résultat dépend de la personne qui la réalise et elle ne repère pas toutes les lésions.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "MRI, the reference examination for diagnosis but operator dependent, shows imperfect sensitivity.",
+              "source_path": "protocolSection.descriptionModule.detailedDescription"
+            }
+          ]
+        },
+        {
+          "text": "L'objectif principal est de mesurer sur les images, avant l'opération, la fixation du traceur par chaque lésion, afin de quantifier une surexpression des récepteurs aux œstrogènes.",
+          "fact_ids": [
+            "f20",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'objectif principal est de mesurer sur les images, avant l'opération, la fixation du traceur par chaque lésion, afin de quantifier une surexpression des récepteurs aux œstrogènes.",
+          "original": [
+            {
+              "fact_id": "f20",
+              "quote": "Quantification of Estrogen Receptor Overexpression in Endometriotic Lesions Using SUV on [18F]-FES PET/CT",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "Preoperative assessment at mid-cycle, before surgery and without concurrent hormonal treatment.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Cette surexpression est définie comme une fixation du [18F]-FES plus forte que le niveau de fond.",
+          "fact_ids": [
+            "f22"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Cette surexpression est définie comme une fixation du [18F]-FES plus forte que le niveau de fond.",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "ER overexpression is defined as increased \\[18F\\]-FES uptake compared to background levels.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Les chercheurs compareront cette mesure entre les lésions d'une même patiente, et entre les patientes ayant une douleur d'au moins 4 sur 10 et celles ayant une douleur inférieure à 4.",
+          "fact_ids": [
+            "f21",
+            "f31"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les chercheurs compareront cette mesure entre les lésions d'une même patiente, et entre les patientes ayant une douleur d'au moins 4 sur 10 et celles ayant une douleur inférieure à 4.",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "Each lesion's SUV will be quantified and compared within patients and between groups with high pain levels (VAS ≥ 4) and low or no pain (VAS \\< 4).",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "Pain severity will be assessed using the Visual Analog Scale (VAS), ranging from 0 (no pain) to 10 (worst possible pain).",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].description"
+            }
+          ]
+        },
+        {
+          "text": "Ils compareront aussi la sensibilité de cet examen à celle de l'IRM pour les lésions superficielles et profondes selon leur localisation, en prenant les constatations de l'opération et l'analyse des tissus comme référence.",
+          "fact_ids": [
+            "f27",
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ils compareront aussi la sensibilité de cet examen à celle de l'IRM pour les lésions superficielles et profondes selon leur localisation, en prenant les constatations de l'opération et l'analyse des tissus comme référence.",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "Sensitivity of [18F]-FES PET/CT Compared to MRI for Diagnosing Superficial and Deep Endometriotic Lesions by Anatomical Location.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+            },
+            {
+              "fact_id": "f28",
+              "quote": "Sensitivity will be calculated as the proportion of true positive lesions detected by each imaging modality, using surgical and histopathological findings as the reference standard.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Il s'agit d'une étude à visée diagnostique, sans insu : les participantes et l'équipe savent quel examen est réalisé.",
+          "fact_ids": [
+            "f13",
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il s'agit d'une étude à visée diagnostique, sans insu : les participantes et l'équipe savent quel examen est réalisé.",
+          "original": [
+            {
+              "fact_id": "f13",
+              "quote": "DIAGNOSTIC",
+              "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+            },
+            {
+              "fact_id": "f14",
+              "quote": "NONE",
+              "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f1",
+          "quote": "18F]-FES PET in the Detection and Characterization of Endometriosis Lesions",
+          "source_path": "protocolSection.identificationModule.officialTitle"
+        },
+        {
+          "fact_id": "f35",
+          "quote": "Painful patients with a VAS ≥ 4 treated surgically for painful symptoms related to endometriosis;",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f36",
+          "quote": "Patient with a VAS \\< 4 treated surgically for endometriosis in the context of infertility;",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f8",
+          "quote": "MRI, the reference examination for diagnosis but operator dependent, shows imperfect sensitivity.",
+          "source_path": "protocolSection.descriptionModule.detailedDescription"
+        },
+        {
+          "fact_id": "f6",
+          "quote": "[18F\\]-FES PET/CT could on the one hand improve diagnosis by showing greater sensitivity than MRI and on the other hand make it possible to quantify and characterize the expression of ER from diagnosis and thus helping to guide therapeutic care.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "This study includes preoperative \\[18F\\]-FES PET/CT imaging to assess estrogen receptor expression in endometriosis patients undergoing laparoscopic or robot-assisted surgery.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "ER overexpression is defined as increased \\[18F\\]-FES uptake compared to background levels.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "Sensitivity of [18F]-FES PET/CT Compared to MRI for Diagnosing Superficial and Deep Endometriotic Lesions by Anatomical Location.",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "Quantification of Estrogen Receptor Overexpression in Endometriotic Lesions Using SUV on [18F]-FES PET/CT",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "Preoperative assessment at mid-cycle, before surgery and without concurrent hormonal treatment.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "Each lesion's SUV will be quantified and compared within patients and between groups with high pain levels (VAS ≥ 4) and low or no pain (VAS \\< 4).",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f31",
+          "quote": "Pain severity will be assessed using the Visual Analog Scale (VAS), ranging from 0 (no pain) to 10 (worst possible pain).",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].description"
+        },
+        {
+          "fact_id": "f28",
+          "quote": "Sensitivity will be calculated as the proportion of true positive lesions detected by each imaging modality, using surgical and histopathological findings as the reference standard.",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].description"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "DIAGNOSTIC",
+          "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+        },
+        {
+          "fact_id": "f14",
+          "quote": "NONE",
+          "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+        }
+      ]
+    },
+    {
+      "heading": "Pour qui est-ce fait ?",
+      "simple": [
+        {
+          "text": "L'étude concerne des femmes de plus de 18 ans atteintes d'endométriose.",
+          "fact_ids": [
+            "f48",
+            "f37",
+            "f49"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude concerne des femmes de plus de 18 ans atteintes d'endométriose.",
+          "original": [
+            {
+              "fact_id": "f48",
+              "quote": "FEMALE",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            },
+            {
+              "fact_id": "f37",
+              "quote": "Age \\> 18 years;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f49",
+              "quote": "18 Years",
+              "source_path": "protocolSection.eligibilityModule.minimumAge"
+            }
+          ]
+        },
+        {
+          "text": "Elles doivent être opérées pour cette maladie.",
+          "fact_ids": [
+            "f35",
+            "f36",
+            "f41"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elles doivent être opérées pour cette maladie.",
+          "original": [
+            {
+              "fact_id": "f35",
+              "quote": "Painful patients with a VAS ≥ 4 treated surgically for painful symptoms related to endometriosis;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f36",
+              "quote": "Patient with a VAS \\< 4 treated surgically for endometriosis in the context of infertility;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f41",
+              "quote": "Patient treated for endometriosis without surgery;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Certaines ont de fortes douleurs, d'autres surtout des difficultés à avoir un enfant.",
+          "fact_ids": [
+            "f15",
+            "f16",
+            "f35",
+            "f36"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Certaines ont de fortes douleurs, d'autres surtout des difficultés à avoir un enfant.",
+          "original": [
+            {
+              "fact_id": "f15",
+              "quote": "Endometriosis Patients Undergoing Surgery for Severe Pain Management (EVA ≥ 4)",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+            },
+            {
+              "fact_id": "f16",
+              "quote": "Endometriosis Patients Undergoing Surgery for Infertility Without Severe Pain (EVA < 4)",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "Painful patients with a VAS ≥ 4 treated surgically for painful symptoms related to endometriosis;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f36",
+              "quote": "Patient with a VAS \\< 4 treated surgically for endometriosis in the context of infertility;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ne peuvent pas participer les femmes enceintes, ménopausées ou qui prennent un traitement hormonal.",
+          "fact_ids": [
+            "f42",
+            "f43",
+            "f44"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ne peuvent pas participer les femmes enceintes, ménopausées ou qui prennent un traitement hormonal.",
+          "original": [
+            {
+              "fact_id": "f42",
+              "quote": "Pregnant patient",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f43",
+              "quote": "Patient taking hormone therapy",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f44",
+              "quote": "Menopausal patient",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les personnes allergiques au produit de l'examen ou qui ont peur des lieux fermés sont exclues.",
+          "fact_ids": [
+            "f45",
+            "f47"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les personnes allergiques au produit de l'examen ou qui ont peur des lieux fermés sont exclues.",
+          "original": [
+            {
+              "fact_id": "f45",
+              "quote": "Hypersensitivity to the active substance (Fluoroestradiol (18F)) or to any of the excipients",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f47",
+              "quote": "Claustrophobic patient",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "D'autres conditions sont vérifiées avant l'entrée, par exemple une IRM faite avant l'opération.",
+          "fact_ids": [
+            "f38",
+            "f39",
+            "f40",
+            "f46"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres conditions sont vérifiées avant l'entrée, par exemple une IRM faite avant l'opération.",
+          "original": [
+            {
+              "fact_id": "f38",
+              "quote": "Patients who underwent a preoperative MRI and were not contraindicated for \\[18F\\]-FES PET/CT;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f39",
+              "quote": "Patient who underwent surgery mid-cycle;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f40",
+              "quote": "* Patient who provided informed consent;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f46",
+              "quote": "Patient under legal protection",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude concerne des femmes âgées de plus de 18 ans, atteintes d'endométriose et traitées par chirurgie pour cette maladie.",
+          "fact_ids": [
+            "f48",
+            "f37",
+            "f49",
+            "f41"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude concerne des femmes âgées de plus de 18 ans, atteintes d'endométriose et traitées par chirurgie pour cette maladie.",
+          "original": [
+            {
+              "fact_id": "f48",
+              "quote": "FEMALE",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            },
+            {
+              "fact_id": "f37",
+              "quote": "Age \\> 18 years;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f49",
+              "quote": "18 Years",
+              "source_path": "protocolSection.eligibilityModule.minimumAge"
+            },
+            {
+              "fact_id": "f41",
+              "quote": "Patient treated for endometriosis without surgery;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Un premier groupe réunit les patientes opérées pour des douleurs liées à l'endométriose, avec une douleur notée au moins 4 sur une échelle allant de 0 (aucune douleur) à 10 (pire douleur possible).",
+          "fact_ids": [
+            "f15",
+            "f35",
+            "f31"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un premier groupe réunit les patientes opérées pour des douleurs liées à l'endométriose, avec une douleur notée au moins 4 sur une échelle allant de 0 (aucune douleur) à 10 (pire douleur possible).",
+          "original": [
+            {
+              "fact_id": "f15",
+              "quote": "Endometriosis Patients Undergoing Surgery for Severe Pain Management (EVA ≥ 4)",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "Painful patients with a VAS ≥ 4 treated surgically for painful symptoms related to endometriosis;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "Pain severity will be assessed using the Visual Analog Scale (VAS), ranging from 0 (no pain) to 10 (worst possible pain).",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].description"
+            }
+          ]
+        },
+        {
+          "text": "Un second groupe réunit les patientes opérées dans un contexte d'infertilité, sans douleur sévère, avec une note inférieure à 4.",
+          "fact_ids": [
+            "f16",
+            "f36"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Un second groupe réunit les patientes opérées dans un contexte d'infertilité, sans douleur sévère, avec une note inférieure à 4.",
+          "original": [
+            {
+              "fact_id": "f16",
+              "quote": "Endometriosis Patients Undergoing Surgery for Infertility Without Severe Pain (EVA < 4)",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
+            },
+            {
+              "fact_id": "f36",
+              "quote": "Patient with a VAS \\< 4 treated surgically for endometriosis in the context of infertility;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les participantes doivent avoir eu une IRM avant l'opération, ne pas avoir de contre-indication à la TEP-scanner au [18F]-FES, être opérées en milieu de cycle, donner leur consentement et être affiliées à la sécurité sociale.",
+          "fact_ids": [
+            "f38",
+            "f39",
+            "f40"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participantes doivent avoir eu une IRM avant l'opération, ne pas avoir de contre-indication à la TEP-scanner au [18F]-FES, être opérées en milieu de cycle, donner leur consentement et être affiliées à la sécurité sociale.",
+          "original": [
+            {
+              "fact_id": "f38",
+              "quote": "Patients who underwent a preoperative MRI and were not contraindicated for \\[18F\\]-FES PET/CT;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f39",
+              "quote": "Patient who underwent surgery mid-cycle;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f40",
+              "quote": "* Patient who provided informed consent;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ne peuvent pas participer les femmes enceintes, ménopausées ou prenant un traitement hormonal, ni celles traitées pour l'endométriose sans chirurgie.",
+          "fact_ids": [
+            "f42",
+            "f44",
+            "f43",
+            "f41"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ne peuvent pas participer les femmes enceintes, ménopausées ou prenant un traitement hormonal, ni celles traitées pour l'endométriose sans chirurgie.",
+          "original": [
+            {
+              "fact_id": "f42",
+              "quote": "Pregnant patient",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f44",
+              "quote": "Menopausal patient",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f43",
+              "quote": "Patient taking hormone therapy",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f41",
+              "quote": "Patient treated for endometriosis without surgery;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Sont également exclues les personnes ayant une hypersensibilité au fluoroestradiol (18F) ou à l'un des excipients, les personnes claustrophobes et celles placées sous protection juridique.",
+          "fact_ids": [
+            "f45",
+            "f47",
+            "f46"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sont également exclues les personnes ayant une hypersensibilité au fluoroestradiol (18F) ou à l'un des excipients, les personnes claustrophobes et celles placées sous protection juridique.",
+          "original": [
+            {
+              "fact_id": "f45",
+              "quote": "Hypersensitivity to the active substance (Fluoroestradiol (18F)) or to any of the excipients",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f47",
+              "quote": "Claustrophobic patient",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f46",
+              "quote": "Patient under legal protection",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f48",
+          "quote": "FEMALE",
+          "source_path": "protocolSection.eligibilityModule.sex"
+        },
+        {
+          "fact_id": "f37",
+          "quote": "Age \\> 18 years;",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f49",
+          "quote": "18 Years",
+          "source_path": "protocolSection.eligibilityModule.minimumAge"
+        },
+        {
+          "fact_id": "f35",
+          "quote": "Painful patients with a VAS ≥ 4 treated surgically for painful symptoms related to endometriosis;",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f36",
+          "quote": "Patient with a VAS \\< 4 treated surgically for endometriosis in the context of infertility;",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f41",
+          "quote": "Patient treated for endometriosis without surgery;",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "Endometriosis Patients Undergoing Surgery for Severe Pain Management (EVA ≥ 4)",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "Endometriosis Patients Undergoing Surgery for Infertility Without Severe Pain (EVA < 4)",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
+        },
+        {
+          "fact_id": "f42",
+          "quote": "Pregnant patient",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f43",
+          "quote": "Patient taking hormone therapy",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f44",
+          "quote": "Menopausal patient",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f45",
+          "quote": "Hypersensitivity to the active substance (Fluoroestradiol (18F)) or to any of the excipients",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f47",
+          "quote": "Claustrophobic patient",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f38",
+          "quote": "Patients who underwent a preoperative MRI and were not contraindicated for \\[18F\\]-FES PET/CT;",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f39",
+          "quote": "Patient who underwent surgery mid-cycle;",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f40",
+          "quote": "* Patient who provided informed consent;",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f46",
+          "quote": "Patient under legal protection",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f31",
+          "quote": "Pain severity will be assessed using the Visual Analog Scale (VAS), ranging from 0 (no pain) to 10 (worst possible pain).",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].description"
+        }
+      ]
+    },
+    {
+      "heading": "À quoi ressemblera ma participation ?",
+      "simple": [
+        {
+          "text": "D'abord, une IRM est faite avant l'opération.",
+          "fact_ids": [
+            "f38",
+            "f29"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'abord, une IRM est faite avant l'opération.",
+          "original": [
+            {
+              "fact_id": "f38",
+              "quote": "Patients who underwent a preoperative MRI and were not contraindicated for \\[18F\\]-FES PET/CT;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f29",
+              "quote": "From completion of MRI and [18F]-FES PET/CT imaging (performed within 4 weeks prior to surgery) to histopathological analysis of lesions obtained during surgery (within 4 weeks post-imaging); total assessment period: up to 8 weeks per participant",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Ensuite, le nouvel examen d'images a lieu dans les 4 semaines avant l'opération.",
+          "fact_ids": [
+            "f17",
+            "f29"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ensuite, le nouvel examen d'images a lieu dans les 4 semaines avant l'opération.",
+          "original": [
+            {
+              "fact_id": "f17",
+              "quote": "This study includes preoperative \\[18F\\]-FES PET/CT imaging to assess estrogen receptor expression in endometriosis patients undergoing laparoscopic or robot-assisted surgery.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f29",
+              "quote": "From completion of MRI and [18F]-FES PET/CT imaging (performed within 4 weeks prior to surgery) to histopathological analysis of lesions obtained during surgery (within 4 weeks post-imaging); total assessment period: up to 8 weeks per participant",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Cet examen se fait au milieu du cycle des règles, sans traitement hormonal en même temps.",
+          "fact_ids": [
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Cet examen se fait au milieu du cycle des règles, sans traitement hormonal en même temps.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "Preoperative assessment at mid-cycle, before surgery and without concurrent hormonal treatment.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Des questionnaires mesurent votre douleur et votre qualité de vie.",
+          "fact_ids": [
+            "f18"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Des questionnaires mesurent votre douleur et votre qualité de vie.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "Pain levels will be evaluated using VAS, BPI, HADS, and SF-36 scales.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Puis l'opération se fait par de petites ouvertures du ventre, parfois avec l'aide d'un robot.",
+          "fact_ids": [
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Puis l'opération se fait par de petites ouvertures du ventre, parfois avec l'aide d'un robot.",
+          "original": [
+            {
+              "fact_id": "f17",
+              "quote": "This study includes preoperative \\[18F\\]-FES PET/CT imaging to assess estrogen receptor expression in endometriosis patients undergoing laparoscopic or robot-assisted surgery.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Enfin, les zones malades retirées sont analysées au laboratoire, environ 4 semaines après l'opération.",
+          "fact_ids": [
+            "f19",
+            "f26"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Enfin, les zones malades retirées sont analysées au laboratoire, environ 4 semaines après l'opération.",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "Immunohistochemistry and quantitative mRNA expression analysis (ESR1, ESR2, GPER) will be performed on excised lesions using Tissue Microarray.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f26",
+              "quote": "From tissue collection at surgery to completion of immunohistochemical and in situ hybridization analyses (approximately 4 weeks post-surgery).",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Au total, votre suivi dure jusqu'à 8 semaines.",
+          "fact_ids": [
+            "f29"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Au total, votre suivi dure jusqu'à 8 semaines.",
+          "original": [
+            {
+              "fact_id": "f29",
+              "quote": "From completion of MRI and [18F]-FES PET/CT imaging (performed within 4 weeks prior to surgery) to histopathological analysis of lesions obtained during surgery (within 4 weeks post-imaging); total assessment period: up to 8 weeks per participant",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Avant l'opération, une IRM est réalisée, ainsi qu'une TEP-scanner au [18F]-FES dans les 4 semaines précédant l'intervention.",
+          "fact_ids": [
+            "f29",
+            "f38",
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Avant l'opération, une IRM est réalisée, ainsi qu'une TEP-scanner au [18F]-FES dans les 4 semaines précédant l'intervention.",
+          "original": [
+            {
+              "fact_id": "f29",
+              "quote": "From completion of MRI and [18F]-FES PET/CT imaging (performed within 4 weeks prior to surgery) to histopathological analysis of lesions obtained during surgery (within 4 weeks post-imaging); total assessment period: up to 8 weeks per participant",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
+            },
+            {
+              "fact_id": "f38",
+              "quote": "Patients who underwent a preoperative MRI and were not contraindicated for \\[18F\\]-FES PET/CT;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "This study includes preoperative \\[18F\\]-FES PET/CT imaging to assess estrogen receptor expression in endometriosis patients undergoing laparoscopic or robot-assisted surgery.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "La TEP-scanner a lieu en milieu de cycle, sans traitement hormonal en cours.",
+          "fact_ids": [
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La TEP-scanner a lieu en milieu de cycle, sans traitement hormonal en cours.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "Preoperative assessment at mid-cycle, before surgery and without concurrent hormonal treatment.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Le niveau de douleur est évalué à l'aide des échelles EVA, BPI, HADS et SF-36.",
+          "fact_ids": [
+            "f18"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le niveau de douleur est évalué à l'aide des échelles EVA, BPI, HADS et SF-36.",
+          "original": [
+            {
+              "fact_id": "f18",
+              "quote": "Pain levels will be evaluated using VAS, BPI, HADS, and SF-36 scales.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "L'opération se fait par cœlioscopie ou avec l'assistance d'un robot.",
+          "fact_ids": [
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'opération se fait par cœlioscopie ou avec l'assistance d'un robot.",
+          "original": [
+            {
+              "fact_id": "f17",
+              "quote": "This study includes preoperative \\[18F\\]-FES PET/CT imaging to assess estrogen receptor expression in endometriosis patients undergoing laparoscopic or robot-assisted surgery.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Les lésions retirées sont analysées en laboratoire par immunohistochimie, hybridation in situ et mesure de l'ARN messager (ESR1, ESR2, GPER), sur des micro-réseaux de tissus.",
+          "fact_ids": [
+            "f19",
+            "f24"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les lésions retirées sont analysées en laboratoire par immunohistochimie, hybridation in situ et mesure de l'ARN messager (ESR1, ESR2, GPER), sur des micro-réseaux de tissus.",
+          "original": [
+            {
+              "fact_id": "f19",
+              "quote": "Immunohistochemistry and quantitative mRNA expression analysis (ESR1, ESR2, GPER) will be performed on excised lesions using Tissue Microarray.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f24",
+              "quote": "Characterization of Lesion Staining by Immunohistochemistry and In Situ Hybridization: Intensity and Receptor Expression by Anatomical Location.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+            }
+          ]
+        },
+        {
+          "text": "Ces analyses sont terminées environ 4 semaines après l'opération.",
+          "fact_ids": [
+            "f26"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ces analyses sont terminées environ 4 semaines après l'opération.",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "From tissue collection at surgery to completion of immunohistochemical and in situ hybridization analyses (approximately 4 weeks post-surgery).",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "La période d'évaluation dure au total jusqu'à 8 semaines par participante.",
+          "fact_ids": [
+            "f29"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La période d'évaluation dure au total jusqu'à 8 semaines par participante.",
+          "original": [
+            {
+              "fact_id": "f29",
+              "quote": "From completion of MRI and [18F]-FES PET/CT imaging (performed within 4 weeks prior to surgery) to histopathological analysis of lesions obtained during surgery (within 4 weeks post-imaging); total assessment period: up to 8 weeks per participant",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Il n'y a pas de tirage au sort : chaque participante fait partie du groupe douleur importante ou du groupe infertilité sans douleur sévère.",
+          "fact_ids": [
+            "f11",
+            "f15",
+            "f16"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il n'y a pas de tirage au sort : chaque participante fait partie du groupe douleur importante ou du groupe infertilité sans douleur sévère.",
+          "original": [
+            {
+              "fact_id": "f11",
+              "quote": "NON_RANDOMIZED",
+              "source_path": "protocolSection.designModule.designInfo.allocation"
+            },
+            {
+              "fact_id": "f15",
+              "quote": "Endometriosis Patients Undergoing Surgery for Severe Pain Management (EVA ≥ 4)",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+            },
+            {
+              "fact_id": "f16",
+              "quote": "Endometriosis Patients Undergoing Surgery for Infertility Without Severe Pain (EVA < 4)",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f38",
+          "quote": "Patients who underwent a preoperative MRI and were not contraindicated for \\[18F\\]-FES PET/CT;",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f29",
+          "quote": "From completion of MRI and [18F]-FES PET/CT imaging (performed within 4 weeks prior to surgery) to histopathological analysis of lesions obtained during surgery (within 4 weeks post-imaging); total assessment period: up to 8 weeks per participant",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "This study includes preoperative \\[18F\\]-FES PET/CT imaging to assess estrogen receptor expression in endometriosis patients undergoing laparoscopic or robot-assisted surgery.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "Preoperative assessment at mid-cycle, before surgery and without concurrent hormonal treatment.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "Pain levels will be evaluated using VAS, BPI, HADS, and SF-36 scales.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "Immunohistochemistry and quantitative mRNA expression analysis (ESR1, ESR2, GPER) will be performed on excised lesions using Tissue Microarray.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f26",
+          "quote": "From tissue collection at surgery to completion of immunohistochemical and in situ hybridization analyses (approximately 4 weeks post-surgery).",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f24",
+          "quote": "Characterization of Lesion Staining by Immunohistochemistry and In Situ Hybridization: Intensity and Receptor Expression by Anatomical Location.",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f11",
+          "quote": "NON_RANDOMIZED",
+          "source_path": "protocolSection.designModule.designInfo.allocation"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "Endometriosis Patients Undergoing Surgery for Severe Pain Management (EVA ≥ 4)",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "Endometriosis Patients Undergoing Surgery for Infertility Without Severe Pain (EVA < 4)",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
+        }
+      ]
+    },
+    {
+      "heading": "Pourquoi participer ?",
+      "simple": [
+        {
+          "text": "Participer aide les chercheurs à comprendre le rôle des hormones féminines dans la douleur.",
+          "fact_ids": [
+            "f7",
+            "f32",
+            "f34"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Participer aide les chercheurs à comprendre le rôle des hormones féminines dans la douleur.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "We will thus attempt to correlate the intensity of \\[18F\\]-FES PET/CT with the expression of estrogen receptors and the intensity of pain.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f32",
+              "quote": "Correlation Between Estrogen Receptor Expression in IHC/ISH and Pain Intensity (VAS) in Endometriosis",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].measure"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "Correlation Between Estrogen Receptor mRNA Expression and Pain Intensity (VAS) in Endometriosis",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].measure"
+            }
+          ]
+        },
+        {
+          "text": "Plus tard, ce nouvel examen pourrait aider les médecins à choisir les soins.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Plus tard, ce nouvel examen pourrait aider les médecins à choisir les soins.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "[18F\\]-FES PET/CT could on the one hand improve diagnosis by showing greater sensitivity than MRI and on the other hand make it possible to quantify and characterize the expression of ER from diagnosis and thus helping to guide therapeutic care.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Pour l'instant, on ne peut pas être sûr qu'il soit plus utile que l'IRM.",
+          "fact_ids": [
+            "f6",
+            "f27"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Pour l'instant, on ne peut pas être sûr qu'il soit plus utile que l'IRM.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "[18F\\]-FES PET/CT could on the one hand improve diagnosis by showing greater sensitivity than MRI and on the other hand make it possible to quantify and characterize the expression of ER from diagnosis and thus helping to guide therapeutic care.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f27",
+              "quote": "Sensitivity of [18F]-FES PET/CT Compared to MRI for Diagnosing Superficial and Deep Endometriotic Lesions by Anatomical Location.",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Les chercheurs pensent que la TEP-scanner au [18F]-FES pourrait améliorer le diagnostic et mesurer dès le diagnostic l'expression des récepteurs aux œstrogènes, pour aider à orienter les soins.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les chercheurs pensent que la TEP-scanner au [18F]-FES pourrait améliorer le diagnostic et mesurer dès le diagnostic l'expression des récepteurs aux œstrogènes, pour aider à orienter les soins.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "[18F\\]-FES PET/CT could on the one hand improve diagnosis by showing greater sensitivity than MRI and on the other hand make it possible to quantify and characterize the expression of ER from diagnosis and thus helping to guide therapeutic care.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "L'étude cherche aussi à relier l'intensité des images, l'expression des récepteurs dans les tissus retirés et l'intensité de la douleur.",
+          "fact_ids": [
+            "f7",
+            "f30",
+            "f32",
+            "f34"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude cherche aussi à relier l'intensité des images, l'expression des récepteurs dans les tissus retirés et l'intensité de la douleur.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "We will thus attempt to correlate the intensity of \\[18F\\]-FES PET/CT with the expression of estrogen receptors and the intensity of pain.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f30",
+              "quote": "Association Between [18F]-FES SUV Intensity, Estrogen Receptor Expression (IHC), and Pain Severity (VAS Score)",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+            },
+            {
+              "fact_id": "f32",
+              "quote": "Correlation Between Estrogen Receptor Expression in IHC/ISH and Pain Intensity (VAS) in Endometriosis",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].measure"
+            },
+            {
+              "fact_id": "f34",
+              "quote": "Correlation Between Estrogen Receptor mRNA Expression and Pain Intensity (VAS) in Endometriosis",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].measure"
+            }
+          ]
+        },
+        {
+          "text": "Il s'agit d'objectifs de recherche : l'intérêt de cet examen n'est pas encore démontré.",
+          "fact_ids": [
+            "f6",
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il s'agit d'objectifs de recherche : l'intérêt de cet examen n'est pas encore démontré.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "[18F\\]-FES PET/CT could on the one hand improve diagnosis by showing greater sensitivity than MRI and on the other hand make it possible to quantify and characterize the expression of ER from diagnosis and thus helping to guide therapeutic care.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f7",
+              "quote": "We will thus attempt to correlate the intensity of \\[18F\\]-FES PET/CT with the expression of estrogen receptors and the intensity of pain.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Discutez de toute décision avec votre médecin.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Discutez de toute décision avec votre médecin.",
+          "original": []
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f7",
+          "quote": "We will thus attempt to correlate the intensity of \\[18F\\]-FES PET/CT with the expression of estrogen receptors and the intensity of pain.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f32",
+          "quote": "Correlation Between Estrogen Receptor Expression in IHC/ISH and Pain Intensity (VAS) in Endometriosis",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].measure"
+        },
+        {
+          "fact_id": "f34",
+          "quote": "Correlation Between Estrogen Receptor mRNA Expression and Pain Intensity (VAS) in Endometriosis",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].measure"
+        },
+        {
+          "fact_id": "f6",
+          "quote": "[18F\\]-FES PET/CT could on the one hand improve diagnosis by showing greater sensitivity than MRI and on the other hand make it possible to quantify and characterize the expression of ER from diagnosis and thus helping to guide therapeutic care.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "Sensitivity of [18F]-FES PET/CT Compared to MRI for Diagnosing Superficial and Deep Endometriotic Lesions by Anatomical Location.",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "Association Between [18F]-FES SUV Intensity, Estrogen Receptor Expression (IHC), and Pain Severity (VAS Score)",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+        }
+      ]
+    },
+    {
+      "heading": "Que demander à votre médecin ?",
+      "simple": [
+        {
+          "text": "Mon traitement hormonal actuel est-il compatible avec cette étude ?",
+          "fact_ids": [
+            "f43",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mon traitement hormonal actuel est-il compatible avec cette étude ?",
+          "original": [
+            {
+              "fact_id": "f43",
+              "quote": "Patient taking hormone therapy",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "Preoperative assessment at mid-cycle, before surgery and without concurrent hormonal treatment.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Le produit utilisé pour l'examen peut-il provoquer une allergie ?",
+          "fact_ids": [
+            "f45"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le produit utilisé pour l'examen peut-il provoquer une allergie ?",
+          "original": [
+            {
+              "fact_id": "f45",
+              "quote": "Hypersensitivity to the active substance (Fluoroestradiol (18F)) or to any of the excipients",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Combien de rendez-vous faut-il prévoir pour les examens avant l'opération ?",
+          "fact_ids": [
+            "f29",
+            "f17"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Combien de rendez-vous faut-il prévoir pour les examens avant l'opération ?",
+          "original": [
+            {
+              "fact_id": "f29",
+              "quote": "From completion of MRI and [18F]-FES PET/CT imaging (performed within 4 weeks prior to surgery) to histopathological analysis of lesions obtained during surgery (within 4 weeks post-imaging); total assessment period: up to 8 weeks per participant",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
+            },
+            {
+              "fact_id": "f17",
+              "quote": "This study includes preoperative \\[18F\\]-FES PET/CT imaging to assess estrogen receptor expression in endometriosis patients undergoing laparoscopic or robot-assisted surgery.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        },
+        {
+          "text": "Comment organiser les déplacements et les rendez-vous ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Mon traitement hormonal actuel est-il compatible avec une TEP-scanner au [18F]-FES réalisée en milieu de cycle ?",
+          "fact_ids": [
+            "f23",
+            "f43",
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mon traitement hormonal actuel est-il compatible avec une TEP-scanner au [18F]-FES réalisée en milieu de cycle ?",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "Preoperative assessment at mid-cycle, before surgery and without concurrent hormonal treatment.",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+            },
+            {
+              "fact_id": "f43",
+              "quote": "Patient taking hormone therapy",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f1",
+              "quote": "18F]-FES PET in the Detection and Characterization of Endometriosis Lesions",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            }
+          ]
+        },
+        {
+          "text": "Ma situation, douleur importante ou infertilité sans douleur sévère, et mon IRM préopératoire correspondent-elles à l'un des deux groupes de l'étude ?",
+          "fact_ids": [
+            "f15",
+            "f16",
+            "f38"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ma situation, douleur importante ou infertilité sans douleur sévère, et mon IRM préopératoire correspondent-elles à l'un des deux groupes de l'étude ?",
+          "original": [
+            {
+              "fact_id": "f15",
+              "quote": "Endometriosis Patients Undergoing Surgery for Severe Pain Management (EVA ≥ 4)",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+            },
+            {
+              "fact_id": "f16",
+              "quote": "Endometriosis Patients Undergoing Surgery for Infertility Without Severe Pain (EVA < 4)",
+              "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
+            },
+            {
+              "fact_id": "f38",
+              "quote": "Patients who underwent a preoperative MRI and were not contraindicated for \\[18F\\]-FES PET/CT;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Existe-t-il dans mon cas une contre-indication ou un risque d'hypersensibilité au fluoroestradiol (18F) ?",
+          "fact_ids": [
+            "f45",
+            "f38"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Existe-t-il dans mon cas une contre-indication ou un risque d'hypersensibilité au fluoroestradiol (18F) ?",
+          "original": [
+            {
+              "fact_id": "f45",
+              "quote": "Hypersensitivity to the active substance (Fluoroestradiol (18F)) or to any of the excipients",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f38",
+              "quote": "Patients who underwent a preoperative MRI and were not contraindicated for \\[18F\\]-FES PET/CT;",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Combien de rendez-vous sur place faut-il prévoir pour l'IRM, la TEP-scanner et les questionnaires dans les 4 semaines avant l'opération ?",
+          "fact_ids": [
+            "f29",
+            "f18"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Combien de rendez-vous sur place faut-il prévoir pour l'IRM, la TEP-scanner et les questionnaires dans les 4 semaines avant l'opération ?",
+          "original": [
+            {
+              "fact_id": "f29",
+              "quote": "From completion of MRI and [18F]-FES PET/CT imaging (performed within 4 weeks prior to surgery) to histopathological analysis of lesions obtained during surgery (within 4 weeks post-imaging); total assessment period: up to 8 weeks per participant",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
+            },
+            {
+              "fact_id": "f18",
+              "quote": "Pain levels will be evaluated using VAS, BPI, HADS, and SF-36 scales.",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        },
+        {
+          "text": "Quels risques faut-il prendre en compte ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels risques faut-il prendre en compte ?",
+          "original": []
+        },
+        {
+          "text": "Quelles autres possibilités puis-je envisager avec mon médecin ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quelles autres possibilités puis-je envisager avec mon médecin ?",
+          "original": []
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f43",
+          "quote": "Patient taking hormone therapy",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "Preoperative assessment at mid-cycle, before surgery and without concurrent hormonal treatment.",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+        },
+        {
+          "fact_id": "f45",
+          "quote": "Hypersensitivity to the active substance (Fluoroestradiol (18F)) or to any of the excipients",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f29",
+          "quote": "From completion of MRI and [18F]-FES PET/CT imaging (performed within 4 weeks prior to surgery) to histopathological analysis of lesions obtained during surgery (within 4 weeks post-imaging); total assessment period: up to 8 weeks per participant",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "This study includes preoperative \\[18F\\]-FES PET/CT imaging to assess estrogen receptor expression in endometriosis patients undergoing laparoscopic or robot-assisted surgery.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f1",
+          "quote": "18F]-FES PET in the Detection and Characterization of Endometriosis Lesions",
+          "source_path": "protocolSection.identificationModule.officialTitle"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "Endometriosis Patients Undergoing Surgery for Severe Pain Management (EVA ≥ 4)",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "Endometriosis Patients Undergoing Surgery for Infertility Without Severe Pain (EVA < 4)",
+          "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
+        },
+        {
+          "fact_id": "f38",
+          "quote": "Patients who underwent a preoperative MRI and were not contraindicated for \\[18F\\]-FES PET/CT;",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "Pain levels will be evaluated using VAS, BPI, HADS, and SF-36 scales.",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        }
+      ]
+    },
+    {
+      "heading": "Où ?",
+      "simple": [
+        {
+          "text": "L'étude se déroule en France, dans un hôpital de Toulouse.",
+          "fact_ids": [
+            "f50",
+            "f51"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude se déroule en France, dans un hôpital de Toulouse.",
+          "original": [
+            {
+              "fact_id": "f50",
+              "quote": "Toulouse, Rangueil Hospital",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            },
+            {
+              "fact_id": "f51",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+            }
+          ]
+        },
+        {
+          "text": "Elle recrute en ce moment des participantes.",
+          "fact_ids": [
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle recrute en ce moment des participantes.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            }
+          ]
+        },
+        {
+          "text": "Elle a commencé en mars 2026.",
+          "fact_ids": [
+            "f3"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle a commencé en mars 2026.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "2026-03-23",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "Sa fin est prévue vers mars 2028.",
+          "fact_ids": [
+            "f4",
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sa fin est prévue vers mars 2028.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "2028-03",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f5",
+              "quote": "2028-03",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude se déroule en France, à l'hôpital Rangueil de Toulouse.",
+          "fact_ids": [
+            "f50",
+            "f51"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude se déroule en France, à l'hôpital Rangueil de Toulouse.",
+          "original": [
+            {
+              "fact_id": "f50",
+              "quote": "Toulouse, Rangueil Hospital",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            },
+            {
+              "fact_id": "f51",
+              "quote": "France",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+            }
+          ]
+        },
+        {
+          "text": "Elle recrute actuellement des participantes.",
+          "fact_ids": [
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle recrute actuellement des participantes.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            }
+          ]
+        },
+        {
+          "text": "Elle a débuté le 23 mars 2026.",
+          "fact_ids": [
+            "f3"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle a débuté le 23 mars 2026.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "2026-03-23",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "La fin des mesures principales et la fin de l'étude sont toutes deux prévues pour mars 2028.",
+          "fact_ids": [
+            "f4",
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La fin des mesures principales et la fin de l'étude sont toutes deux prévues pour mars 2028.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "2028-03",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f5",
+              "quote": "2028-03",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f50",
+          "quote": "Toulouse, Rangueil Hospital",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+        },
+        {
+          "fact_id": "f51",
+          "quote": "France",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+        },
+        {
+          "fact_id": "f2",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.statusModule.overallStatus"
+        },
+        {
+          "fact_id": "f3",
+          "quote": "2026-03-23",
+          "source_path": "protocolSection.statusModule.startDateStruct.date"
+        },
+        {
+          "fact_id": "f4",
+          "quote": "2028-03",
+          "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+        },
+        {
+          "fact_id": "f5",
+          "quote": "2028-03",
+          "source_path": "protocolSection.statusModule.completionDateStruct.date"
+        }
+      ]
+    }
+  ],
+  "flagged_sentences": 0,
+  "scope": "Contrôle automatique des citations, références, nombres et conseils génériques. Il ne prouve pas l'exactitude du sens médical ni l'exhaustivité du résumé.",
+  "registry_id": "NCT07053982",
+  "registry_url": "https://clinicaltrials.gov/study/NCT07053982",
+  "official_title": "Use of a New Diagnostic Tool in the Detection and Characterization of Endometriosis Lesions",
+  "content_hash": "sha256:bc96bf875382e3969de68303f9729d11aeaf2c85f5d9dfa97e96362b56c071a3",
+  "version": "explanation-v4",
+  "label": "Résumé généré par IA — voir l'original",
+  "safety_notice": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude. Discutez de toute décision avec votre médecin.",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "identification",
+      "statement": "Official title: [18F]-FES PET for detection and characterization of endometriosis lesions (ENDO-TEP).",
+      "value": null,
+      "quote": "18F]-FES PET in the Detection and Characterization of Endometriosis Lesions",
+      "source_path": "protocolSection.identificationModule.officialTitle"
+    },
+    {
+      "id": "f2",
+      "category": "recruitment_status",
+      "statement": "Study is recruiting.",
+      "value": "RECRUITING",
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.statusModule.overallStatus"
+    },
+    {
+      "id": "f3",
+      "category": "dates",
+      "statement": "Actual start date 2026-03-23.",
+      "value": "2026-03-23",
+      "quote": "2026-03-23",
+      "source_path": "protocolSection.statusModule.startDateStruct.date"
+    },
+    {
+      "id": "f4",
+      "category": "dates",
+      "statement": "Estimated primary completion date 2028-03.",
+      "value": "2028-03",
+      "quote": "2028-03",
+      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+    },
+    {
+      "id": "f5",
+      "category": "dates",
+      "statement": "Estimated study completion date 2028-03.",
+      "value": "2028-03",
+      "quote": "2028-03",
+      "source_path": "protocolSection.statusModule.completionDateStruct.date"
+    },
+    {
+      "id": "f6",
+      "category": "purpose",
+      "statement": "[18F]-FES PET/CT could improve diagnosis with greater sensitivity than MRI and quantify ER expression to guide care.",
+      "value": null,
+      "quote": "[18F\\]-FES PET/CT could on the one hand improve diagnosis by showing greater sensitivity than MRI and on the other hand make it possible to quantify and characterize the expression of ER from diagnosis and thus helping to guide therapeutic care.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f7",
+      "category": "purpose",
+      "statement": "Aim to correlate PET/CT intensity with estrogen receptor expression and pain intensity.",
+      "value": null,
+      "quote": "We will thus attempt to correlate the intensity of \\[18F\\]-FES PET/CT with the expression of estrogen receptors and the intensity of pain.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f8",
+      "category": "background",
+      "statement": "MRI is the reference diagnostic exam but is operator dependent with imperfect sensitivity.",
+      "value": null,
+      "quote": "MRI, the reference examination for diagnosis but operator dependent, shows imperfect sensitivity.",
+      "source_path": "protocolSection.descriptionModule.detailedDescription"
+    },
+    {
+      "id": "f9",
+      "category": "design",
+      "statement": "Interventional study.",
+      "value": "INTERVENTIONAL",
+      "quote": "INTERVENTIONAL",
+      "source_path": "protocolSection.designModule.studyType"
+    },
+    {
+      "id": "f10",
+      "category": "design",
+      "statement": "Phase not applicable.",
+      "value": null,
+      "quote": "NA",
+      "source_path": "protocolSection.designModule.phases[0]"
+    },
+    {
+      "id": "f11",
+      "category": "design",
+      "statement": "Non-randomized allocation.",
+      "value": null,
+      "quote": "NON_RANDOMIZED",
+      "source_path": "protocolSection.designModule.designInfo.allocation"
+    },
+    {
+      "id": "f12",
+      "category": "design",
+      "statement": "Parallel intervention model.",
+      "value": null,
+      "quote": "PARALLEL",
+      "source_path": "protocolSection.designModule.designInfo.interventionModel"
+    },
+    {
+      "id": "f13",
+      "category": "design",
+      "statement": "Primary purpose diagnostic.",
+      "value": null,
+      "quote": "DIAGNOSTIC",
+      "source_path": "protocolSection.designModule.designInfo.primaryPurpose"
+    },
+    {
+      "id": "f14",
+      "category": "design",
+      "statement": "No masking (open label).",
+      "value": null,
+      "quote": "NONE",
+      "source_path": "protocolSection.designModule.designInfo.maskingInfo.masking"
+    },
+    {
+      "id": "f15",
+      "category": "arms",
+      "statement": "Experimental arm 1: endometriosis patients undergoing surgery for severe pain (VAS ≥ 4).",
+      "value": null,
+      "quote": "Endometriosis Patients Undergoing Surgery for Severe Pain Management (EVA ≥ 4)",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+    },
+    {
+      "id": "f16",
+      "category": "arms",
+      "statement": "Experimental arm 2: endometriosis patients undergoing surgery for infertility without severe pain (VAS < 4).",
+      "value": null,
+      "quote": "Endometriosis Patients Undergoing Surgery for Infertility Without Severe Pain (EVA < 4)",
+      "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
+    },
+    {
+      "id": "f17",
+      "category": "intervention",
+      "statement": "Preoperative [18F]-FES PET/CT to assess ER expression in patients undergoing laparoscopic or robot-assisted surgery.",
+      "value": null,
+      "quote": "This study includes preoperative \\[18F\\]-FES PET/CT imaging to assess estrogen receptor expression in endometriosis patients undergoing laparoscopic or robot-assisted surgery.",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+    },
+    {
+      "id": "f18",
+      "category": "intervention",
+      "statement": "Pain evaluated with VAS, BPI, HADS and SF-36.",
+      "value": null,
+      "quote": "Pain levels will be evaluated using VAS, BPI, HADS, and SF-36 scales.",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+    },
+    {
+      "id": "f19",
+      "category": "intervention",
+      "statement": "IHC and quantitative mRNA analysis (ESR1, ESR2, GPER) on excised lesions via tissue microarray.",
+      "value": null,
+      "quote": "Immunohistochemistry and quantitative mRNA expression analysis (ESR1, ESR2, GPER) will be performed on excised lesions using Tissue Microarray.",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+    },
+    {
+      "id": "f20",
+      "category": "primary_outcome",
+      "statement": "Primary outcome: quantification of ER overexpression in lesions using SUV on [18F]-FES PET/CT.",
+      "value": null,
+      "quote": "Quantification of Estrogen Receptor Overexpression in Endometriotic Lesions Using SUV on [18F]-FES PET/CT",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+    },
+    {
+      "id": "f21",
+      "category": "primary_outcome",
+      "statement": "Each lesion SUV compared within patients and between VAS ≥ 4 and VAS < 4 groups.",
+      "value": null,
+      "quote": "Each lesion's SUV will be quantified and compared within patients and between groups with high pain levels (VAS ≥ 4) and low or no pain (VAS \\< 4).",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+    },
+    {
+      "id": "f22",
+      "category": "primary_outcome",
+      "statement": "ER overexpression defined as increased uptake vs background.",
+      "value": null,
+      "quote": "ER overexpression is defined as increased \\[18F\\]-FES uptake compared to background levels.",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+    },
+    {
+      "id": "f23",
+      "category": "primary_outcome",
+      "statement": "Primary outcome timeframe: preoperative, mid-cycle, without concurrent hormonal treatment.",
+      "value": null,
+      "quote": "Preoperative assessment at mid-cycle, before surgery and without concurrent hormonal treatment.",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].timeFrame"
+    },
+    {
+      "id": "f24",
+      "category": "secondary_outcome",
+      "statement": "Secondary outcome: lesion staining characterization by IHC and ISH by anatomical location.",
+      "value": null,
+      "quote": "Characterization of Lesion Staining by Immunohistochemistry and In Situ Hybridization: Intensity and Receptor Expression by Anatomical Location.",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+    },
+    {
+      "id": "f25",
+      "category": "secondary_outcome",
+      "statement": "Description states tissue microarrays from 20 patients were used (past tense in planned outcome).",
+      "value": 20,
+      "quote": "Tissue microarrays (TMA) from 20 patients were used to standardize analysis.",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].description"
+    },
+    {
+      "id": "f26",
+      "category": "secondary_outcome",
+      "statement": "IHC/ISH analyses completed approximately 4 weeks post-surgery.",
+      "value": "4 weeks",
+      "quote": "From tissue collection at surgery to completion of immunohistochemical and in situ hybridization analyses (approximately 4 weeks post-surgery).",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].timeFrame"
+    },
+    {
+      "id": "f27",
+      "category": "secondary_outcome",
+      "statement": "Secondary outcome: sensitivity of [18F]-FES PET/CT vs MRI for superficial and deep lesions by location.",
+      "value": null,
+      "quote": "Sensitivity of [18F]-FES PET/CT Compared to MRI for Diagnosing Superficial and Deep Endometriotic Lesions by Anatomical Location.",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].measure"
+    },
+    {
+      "id": "f28",
+      "category": "secondary_outcome",
+      "statement": "Surgical and histopathological findings serve as reference standard.",
+      "value": null,
+      "quote": "Sensitivity will be calculated as the proportion of true positive lesions detected by each imaging modality, using surgical and histopathological findings as the reference standard.",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].description"
+    },
+    {
+      "id": "f29",
+      "category": "visits_duration",
+      "statement": "Imaging within 4 weeks before surgery; total assessment up to 8 weeks per participant.",
+      "value": "8 weeks",
+      "quote": "From completion of MRI and [18F]-FES PET/CT imaging (performed within 4 weeks prior to surgery) to histopathological analysis of lesions obtained during surgery (within 4 weeks post-imaging); total assessment period: up to 8 weeks per participant",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[1].timeFrame"
+    },
+    {
+      "id": "f30",
+      "category": "secondary_outcome",
+      "statement": "Secondary outcome: association between SUV intensity, ER expression (IHC) and pain severity (VAS).",
+      "value": null,
+      "quote": "Association Between [18F]-FES SUV Intensity, Estrogen Receptor Expression (IHC), and Pain Severity (VAS Score)",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+    },
+    {
+      "id": "f31",
+      "category": "secondary_outcome",
+      "statement": "VAS ranges 0 (no pain) to 10 (worst possible pain).",
+      "value": null,
+      "quote": "Pain severity will be assessed using the Visual Analog Scale (VAS), ranging from 0 (no pain) to 10 (worst possible pain).",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].description"
+    },
+    {
+      "id": "f32",
+      "category": "secondary_outcome",
+      "statement": "Secondary outcome: correlation between ER expression by IHC/ISH and VAS pain.",
+      "value": null,
+      "quote": "Correlation Between Estrogen Receptor Expression in IHC/ISH and Pain Intensity (VAS) in Endometriosis",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].measure"
+    },
+    {
+      "id": "f33",
+      "category": "secondary_outcome",
+      "statement": "Staining intensity scored semi-quantitatively (e.g., 0 to 3).",
+      "value": null,
+      "quote": "Staining intensity will be scored semi-quantitatively (e.g., 0 to 3).",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].description"
+    },
+    {
+      "id": "f34",
+      "category": "secondary_outcome",
+      "statement": "Secondary outcome: correlation between ER mRNA expression and VAS pain.",
+      "value": null,
+      "quote": "Correlation Between Estrogen Receptor mRNA Expression and Pain Intensity (VAS) in Endometriosis",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[4].measure"
+    },
+    {
+      "id": "f35",
+      "category": "inclusion",
+      "statement": "Cases: painful patients with VAS ≥ 4 treated surgically for endometriosis-related pain.",
+      "value": null,
+      "quote": "Painful patients with a VAS ≥ 4 treated surgically for painful symptoms related to endometriosis;",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f36",
+      "category": "inclusion",
+      "statement": "Controls: VAS < 4 treated surgically for endometriosis in infertility context.",
+      "value": null,
+      "quote": "Patient with a VAS \\< 4 treated surgically for endometriosis in the context of infertility;",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f37",
+      "category": "inclusion",
+      "statement": "Age > 18 years.",
+      "value": "18 years",
+      "quote": "Age \\> 18 years;",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f38",
+      "category": "inclusion",
+      "statement": "Preoperative MRI and no contraindication to [18F]-FES PET/CT required.",
+      "value": null,
+      "quote": "Patients who underwent a preoperative MRI and were not contraindicated for \\[18F\\]-FES PET/CT;",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f39",
+      "category": "inclusion",
+      "statement": "Surgery mid-cycle required.",
+      "value": null,
+      "quote": "Patient who underwent surgery mid-cycle;",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f40",
+      "category": "inclusion",
+      "statement": "Informed consent and social security affiliation required.",
+      "value": null,
+      "quote": "* Patient who provided informed consent;",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f41",
+      "category": "exclusion",
+      "statement": "Excluded: endometriosis treated without surgery.",
+      "value": null,
+      "quote": "Patient treated for endometriosis without surgery;",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f42",
+      "category": "exclusion",
+      "statement": "Excluded: pregnant patients.",
+      "value": null,
+      "quote": "Pregnant patient",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f43",
+      "category": "exclusion",
+      "statement": "Excluded: patients taking hormone therapy.",
+      "value": null,
+      "quote": "Patient taking hormone therapy",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f44",
+      "category": "exclusion",
+      "statement": "Excluded: menopausal patients.",
+      "value": null,
+      "quote": "Menopausal patient",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f45",
+      "category": "exclusion",
+      "statement": "Excluded: hypersensitivity to fluoroestradiol (18F) or excipients.",
+      "value": null,
+      "quote": "Hypersensitivity to the active substance (Fluoroestradiol (18F)) or to any of the excipients",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f46",
+      "category": "exclusion",
+      "statement": "Excluded: patients under legal protection.",
+      "value": null,
+      "quote": "Patient under legal protection",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f47",
+      "category": "exclusion",
+      "statement": "Excluded: claustrophobic patients.",
+      "value": null,
+      "quote": "Claustrophobic patient",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f48",
+      "category": "population",
+      "statement": "Female participants only.",
+      "value": null,
+      "quote": "FEMALE",
+      "source_path": "protocolSection.eligibilityModule.sex"
+    },
+    {
+      "id": "f49",
+      "category": "population",
+      "statement": "Minimum age 18 years.",
+      "value": "18 years",
+      "quote": "18 Years",
+      "source_path": "protocolSection.eligibilityModule.minimumAge"
+    },
+    {
+      "id": "f50",
+      "category": "location",
+      "statement": "Site: Toulouse, Rangueil Hospital.",
+      "value": null,
+      "quote": "Toulouse, Rangueil Hospital",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+    },
+    {
+      "id": "f51",
+      "category": "location",
+      "statement": "Country: France.",
+      "value": null,
+      "quote": "France",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].country"
+    }
+  ],
+  "rejected_facts": [],
+  "readability": {
+    "original": {
+      "lang": "en",
+      "score": 24.11,
+      "raw_score": 24.11,
+      "level": "university_graduate",
+      "method": "flesch_reading_ease",
+      "approximate": true,
+      "words": 90
+    },
+    "simple": {
+      "lang": "fr",
+      "score": 53.5,
+      "raw_score": 53.5,
+      "level": "grade_10_12",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 372
+    },
+    "detailed": {
+      "lang": "fr",
+      "score": 43.73,
+      "raw_score": 43.73,
+      "level": "university",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 692
+    }
+  },
+  "verification": {
+    "simple": {
+      "fact_sentences_checked": 30,
+      "fact_sentences_validated": 30,
+      "fact_sentences_flagged": 0
+    },
+    "detailed": {
+      "fact_sentences_checked": 34,
+      "fact_sentences_validated": 34,
+      "fact_sentences_flagged": 0
+    },
+    "facts_extracted": 51,
+    "quotes_found_in_registry": 51
+  },
+  "hidden_simple_sentences": 0,
+  "simple_text_issues": [],
+  "sentence_lengths": {
+    "simple": {
+      "sentence_count": 33,
+      "mean_sentence_words": 11.27,
+      "max_sentence_words": 16,
+      "sentences_over_15_words": 3
+    },
+    "detailed": {
+      "sentence_count": 40,
+      "mean_sentence_words": 17.3,
+      "max_sentence_words": 38,
+      "sentences_over_15_words": 23
+    }
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT03555903",
+      "orgStudyIdInfo": {
+        "id": "69HCL17_0813"
+      },
+      "organization": {
+        "fullName": "Hospices Civils de Lyon",
+        "class": "OTHER"
+      },
+      "briefTitle": "Quality of Life and Fertility of Patient With Deep Surgical Endometriosis: a Prospective Cohort",
+      "officialTitle": "Quality of Life and Fertility of Patient With Deep Surgical Endometriosis: a Prospective Cohort",
+      "acronym": "ENDORAA"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2021-07",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2018-05-01",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2023-02",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2028-02",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2018-01-23",
+      "studyFirstSubmitQcDate": "2018-06-01",
+      "studyFirstPostDateStruct": {
+        "date": "2018-06-14",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2021-07-26",
+      "lastUpdatePostDateStruct": {
+        "date": "2021-07-27",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Hospices Civils de Lyon",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Endometriosis is a common gynaecologic disease affecting 5 to 15% women of reproductive age and up to 40% of infertile women. It is characterized by the presence of active endometrial tissue outside the uterine cavity, potentially causing invalidating chronic pelvic pain and infertility. It is therefore crucial to limit the progression and/or recurrence of the disease, and to improve the quality of life of affected women.\n\nDeep infiltrating endometriosis (DIE), an advanced form of the disease, is defined by the invasion of an anatomical structure and organ close to the uterus (i.e. uterosacral ligament, rectovaginal space, recto-sigmoidal colon or bladder), or by a peritoneal invasion greater than 5mm. The management of DIE is unfortunately not yet based on high-level evidence data; it mainly depends on the localization of the disease, the extend of the invasion and the severity of the symptoms. In the absence of clear guidelines based on empirical data, the choice between surgical or medical treatment remains difficult and controversial.\n\nTo improve optimal DIE management, the investigators aim to create a prospective database reporting on DIE surgically treated in a teaching hospital in Lyon/France (Centre hospitalier universitaire Lyon Sud)\n\nData on known risks factors, symptoms (pain), quality of life, infertility history and disease management will be obtained using self-questionnaires, clinic, paraclinic, surgical and histological records as follow.\n\n1. Each patient will be asked to fill in electronics protected on-line forms: the first one before surgery, followed by three follow-up forms at 1, 2 and 5 years after surgery.\n2. The surgeon will be asked to fill in two electronic protected on-line forms: the first one at the time of surgery and the second one during a post-operative consultation (one month after surgery).\n\nThe questionnaires used in this study are similar to those used for the Endometriosis database \"CIRENDO\" (explain briefly what it is), which will ultimately allow us to pool the data from the 2 databases.\n\nThis French prospective study will advance the scientific knowledge on DIE surgical treatment and, by helping evaluate the impact of the surgery on the quality of life and fertility of affected women, will guide future recommendations for an optimal management of this invalidating disease."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Deep Infiltrating Endometriosis"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": true,
+      "targetDuration": "5 Years",
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 500,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Endometriosis cohort",
+          "description": "The aim of the study is to advance the scientific knowledge of deep infiltrating endometriosis (DIE) and to evaluate the impact of surgery on the quality of life and the fertility of affected women.",
+          "interventionNames": [
+            "Other: Endometriosis cohort"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Endometriosis cohort",
+          "description": "The investigator record data on risks factors, symptoms (pain), quality of life (using standardized quality of life questionnaires), infertility history, and management of the disease with a 5-years follow up.\n\nDifferent surgical procedures exist to treat DIE and are they are described in the database, to allow comparison.",
+          "armGroupLabels": [
+            "Endometriosis cohort"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "The impact of the management of deep endometriosis on the quality of life",
+          "description": "Evolution of SF 36 quality of life scores.",
+          "timeFrame": "5 years"
+        },
+        {
+          "measure": "The impact of the management of deep endometriosis on the quality of life",
+          "description": "Evolution of EHP-30 quality of life scores.",
+          "timeFrame": "5 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Describe endometriosis",
+          "description": "Description of the study population : Socio-demographic data",
+          "timeFrame": "5 years"
+        },
+        {
+          "measure": "Describe risk factors of the disease.",
+          "description": "Postoperative complications (DINDO classification)",
+          "timeFrame": "5 years"
+        },
+        {
+          "measure": "Describe diagnostic delay of the disease.",
+          "description": "Description of diagnostic.",
+          "timeFrame": "5 years"
+        },
+        {
+          "measure": "Describe diagnostic management of the disease.",
+          "description": "Description of therapeutic management : Diagnostic loadings",
+          "timeFrame": "5 years"
+        },
+        {
+          "measure": "Impact of the management of deep endometriosis on the use of assisted reproductive therapy.",
+          "description": "Impact on fertility.",
+          "timeFrame": "5 years"
+        },
+        {
+          "measure": "Describe risk factors of the disease.",
+          "description": "Recurrence of endometriosis.",
+          "timeFrame": "5 years"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* surgically management for deep endometriosis\n\nExclusion Criteria:\n\n* No surgical management necessary\n* Isolated Adenomyosis",
+      "healthyVolunteers": false,
+      "sex": "FEMALE",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Patients surgically managed for deep endometriosis in Centre hospitalier Lyon sud, Lyon, France",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "centralContacts": [
+        {
+          "name": "François GOLFIER, MD",
+          "role": "CONTACT",
+          "phone": "0478864179",
+          "phoneExt": "+33",
+          "email": "francois.golfier@chu-lyon.fr"
+        },
+        {
+          "name": "Alix SESQUES, MD",
+          "role": "CONTACT",
+          "email": "alix.sesques@chu-lyon.fr"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Centre hospitalier Lyon sud",
+          "status": "RECRUITING",
+          "city": "Pierre-Bénite",
+          "zip": "69495",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "François GOLFIER, MD",
+              "role": "CONTACT",
+              "phone": "0478864179",
+              "phoneExt": "+33",
+              "email": "francois.golfier@chu-lyon.fr"
+            },
+            {
+              "name": "Alix SESQUES, MD",
+              "role": "CONTACT",
+              "email": "alix.sesques@chu-lyon.fr"
+            },
+            {
+              "name": "François GOLFIER, MD",
+              "role": "PRINCIPAL_INVESTIGATOR"
+            },
+            {
+              "name": "Alix SESQUES, MD",
+              "role": "SUB_INVESTIGATOR"
+            },
+            {
+              "name": "Pierre-Adrien BOLZE, MD",
+              "role": "SUB_INVESTIGATOR"
+            }
+          ],
+          "geoPoint": {
+            "lat": 45.70359,
+            "lon": 4.82424
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-11-13"
+    }
+  },
+  "hasResults": false
+}

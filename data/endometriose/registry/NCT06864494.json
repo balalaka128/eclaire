@@ -1,0 +1,286 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT06864494",
+      "orgStudyIdInfo": {
+        "id": "NIMAO/2024-1/SH01"
+      },
+      "organization": {
+        "fullName": "Centre Hospitalier Universitaire de Nīmes",
+        "class": "OTHER"
+      },
+      "briefTitle": "Determination of Lipocalin Type-prostaglandin (L-PGDS) in Blood, Urine, Vaginal Samples and Endometrial Ablation by Enzyme-linked Immunosorbent Assay",
+      "officialTitle": "L-PGDS (Lipocalin Type- Prostaglandin) Quantification in Genital, Blood and Urine Samples From Adenomyosis Patients Compared to 2 Control Groups.",
+      "acronym": "ADENO-L"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-03",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2025-06-25",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-06",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2027-06",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2025-03-03",
+      "studyFirstSubmitQcDate": "2025-03-03",
+      "studyFirstPostDateStruct": {
+        "date": "2025-03-07",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2026-03-17",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-03-18",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Centre Hospitalier Universitaire de Nīmes",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Prostaglandin D2 (PGD2) has anti-inflammatory activity, particularly via Lipocalin type-prostaglandin (L-PGDS). L-PGDS has been studied in pathologies such as sleep apnea, rheumatoid arthritis, asthma and allergic phenomena, but never in adenomyosis. Adenomyosis is a estrogen-dependent multifactorial pathology whose pathophysiology is still poorly defined. This hyperestrogenism causes chronic inflammation, particularly via the activation of the prostaglandin H2 (PGH2) signaling pathway. This would lead to the excess production of prostaglandins E2 (PGE2) and F2a (PGF2a) and the decrease of PGD2 and therefore of L-PGDS, leading to the proliferation of endometrial cells in the myometrium by the epithelial-mesenchymal transition via aromatase. A preliminary study comparing the expression of L-PGDS found a significant decrease in L-PGDS in the uterus of women with adenomyosis lesions versus healthy controls. However, during this study, some information was not collected, including the patients' symptoms, preoperative radiological data and surgical indication. The study authors hypothesize that L-PGDS could be a potential tissue and circulating diagnostic marker of adenomyosis in its early stages. L-PGDS appears to be a good candidate to aid in the diagnosis of adenomyosis via a minimally invasive assay for patients (blood or urine)."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Adenomyosis",
+        "Endometriosis"
+      ],
+      "keywords": [
+        "lipocalin-Type Prostaglandin D2 Synthase"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": false,
+      "designInfo": {
+        "observationalModel": "CASE_CONTROL",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "bioSpec": {
+        "retention": "SAMPLES_WITH_DNA",
+        "description": "Vaginal swabs, endometrial ablation samples, urine, blood"
+      },
+      "enrollmentInfo": {
+        "count": 60,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Patients with adenomyosis (Adenomyosis +)",
+          "interventionNames": [
+            "Procedure: Endometrial ablation"
+          ]
+        },
+        {
+          "label": "Patients with an endometrial pathology other than adenomyosis (Adenomyosis -)",
+          "interventionNames": [
+            "Procedure: Endometrial ablation"
+          ]
+        },
+        {
+          "label": "Patients without uterine pathology (control)"
+        }
+      ],
+      "interventions": [
+        {
+          "type": "PROCEDURE",
+          "name": "Endometrial ablation",
+          "description": "Performed using a transfer catheter (used for embryo transfers) positioned at the level of the internal cervical orifice in the uterine cavity. Five ml of saline will be injected and collected in a dry tube",
+          "armGroupLabels": [
+            "Patients with adenomyosis (Adenomyosis +)",
+            "Patients with an endometrial pathology other than adenomyosis (Adenomyosis -)"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Concentration of L-PGDS in vaginal swabs between groups",
+          "description": "Assessed with immunoenzymatic ELISA (µg/ml)",
+          "timeFrame": "Day 0"
+        },
+        {
+          "measure": "Concentration of L-PGDS in endometrial ablation sample in Adenomyosis - and + groups",
+          "description": "Assessed with immunoenzymatic ELISA (µg/ml) Day 0",
+          "timeFrame": "Day 0"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Concentration of L-PGDS in blood between groups",
+          "description": "Assessed with immunoenzymatic ELISA (µg/ml) Day 0",
+          "timeFrame": "Day 0"
+        },
+        {
+          "measure": "Concentration of L-PGDS in blood between groups",
+          "description": "Assessed with immunoenzymatic ELISA (µg/ml) Day 0",
+          "timeFrame": "7 weeks (range 6 to 8 weeks)"
+        },
+        {
+          "measure": "Concentration of L-PGDS in urine between groups",
+          "description": "Assessed with immunoenzymatic ELISA (µg/ml) Day 0",
+          "timeFrame": "Day 0"
+        },
+        {
+          "measure": "Concentration of L-PGDS in urine between groups",
+          "description": "Assessed with immunoenzymatic ELISA (µg/ml) Day 0",
+          "timeFrame": "7 weeks (range 6 to 8 weeks)"
+        },
+        {
+          "measure": "Adenomyosis severity grade",
+          "description": "Measured by MRI. Severity grade: minimal (\\<25%), moderate (25-50%) or severe (\\>50%) uterine involvement.",
+          "timeFrame": "Day 0"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\nCommon inclusion criteria:\n\n* The patient must have given their free and informed consent and signed the consent form\n* The patient must be a member or beneficiary of a health insurance plan\n\nAdenomyosis + group:\n\n* Female.\n* Aged 28 (≥) to 57 (≤) years.\n* Non-menopausal.\n* Having an indication for a total inter-ovarian hysterectomy (excluding oncology).\n* Suffering from adenomyosis.\n\nAdenomyosis - group:\n\n* Female.\n* Aged 28 (≥) to 57 (≤) years.\n* Non-menopausal.\n* Having an indication for a total inter-ovarian hysterectomy (excluding oncology).\n* Suffering from a functional pathology other than adenomyosis.\n\nControl Group:\n\n* Female.\n* Aged 18 (≥) to 57 (≤) years.\n* Asymptomatic: absence of menometrorrhagia and pelvic pain.\n* Support at the medically assisted procreation (MAP) center of the Nîmes University Hospital for male or idiopathic infertility.\n* Indication to perform an endovaginal ultrasound as part of MAP management.\n* Absence of uterine pathology visualized on endovaginal ultrasound.\n\nExclusion Criteria:\n\n* History of autoinflammatory or autoimmune disease.\n* History of atopic or asthmatic conditions.\n* History of sleep apnea syndrome.\n* Chronic or acute renal failure.\n* Liver failure\n* History of active neoplasia or cancer.\n* Taking nonsteroidal anti-inflammatory drugs (NSAIDs), corticosteroids, or aspirin in the 15 days prior to L-PGDS concentration measurement\n* Undergoing estrogen-progestin hormonal contraception.\n\nAdenomyosis groups:\n\n\\- Contraindication to MRI.\n\nControl Group:\n\n* Endovaginal ultrasound refused by the patient.\n* Presence of a functional-looking ovarian cyst on imaging (endovaginal ultrasound and/or pelvic MRI).",
+      "sex": "FEMALE",
+      "minimumAge": "18 Years",
+      "maximumAge": "57 Years",
+      "stdAges": [
+        "ADULT"
+      ],
+      "studyPopulation": "Multiparous, non-menopausal patients aged between 40 and 55 consulting the gynecology-obstetrics department of the CHU de Nîmes for menometrorrhagia and/or pelvic pain and having an indication for total inter-ovarian hysterectomy plus healthy controls aged between 18 and 43, nulliparous, without uterine pathologies treated at the Nîmes University Hospital's assisted reproduction center for male or idiopathic infertility.",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "centralContacts": [
+        {
+          "name": "Stéphanie HUBERLANT",
+          "role": "CONTACT",
+          "phone": "04.66.68.32.20",
+          "email": "stephanie.huberlant@chu-nimes.fr"
+        }
+      ],
+      "overallOfficials": [
+        {
+          "name": "Stéphanie HUBERLANT",
+          "affiliation": "Centre Hospitalier Universitaire de Nīmes",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "CHU de Nimes",
+          "status": "RECRUITING",
+          "city": "Nîmes",
+          "zip": "30029",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Anissa Megzari",
+              "role": "CONTACT",
+              "phone": "04.66.68.42.36",
+              "email": "drc@chu-nimes.fr"
+            },
+            {
+              "name": "Stéphanie HUBERLANT",
+              "role": "PRINCIPAL_INVESTIGATOR"
+            },
+            {
+              "name": "Pascal PHILIBERT",
+              "role": "PRINCIPAL_INVESTIGATOR"
+            }
+          ],
+          "geoPoint": {
+            "lat": 43.83665,
+            "lon": 4.35788
+          }
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-11-13"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D062788",
+          "term": "Adenomyosis"
+        },
+        {
+          "id": "D004715",
+          "term": "Endometriosis"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D014591",
+          "term": "Uterine Diseases"
+        },
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D055356",
+          "term": "Endometrial Ablation Techniques"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D055011",
+          "term": "Ablation Techniques"
+        },
+        {
+          "id": "D013514",
+          "term": "Surgical Procedures, Operative"
+        },
+        {
+          "id": "D013509",
+          "term": "Gynecologic Surgical Procedures"
+        },
+        {
+          "id": "D013519",
+          "term": "Urogenital Surgical Procedures"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

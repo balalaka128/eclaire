@@ -1,0 +1,2189 @@
+{
+  "title": {
+    "text": "Comment évolue la douleur après une opération pour une maladie douloureuse du ventre ?",
+    "fact_ids": [
+      "f1",
+      "f6"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Comment évolue la douleur après une opération pour une maladie douloureuse du ventre ?",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "Pain Trajectories After Surgery for Endometriosis: A 6-Month Prospective Monocentric Study",
+        "source_path": "protocolSection.identificationModule.officialTitle"
+      },
+      {
+        "fact_id": "f6",
+        "quote": "Although surgery is an integral part of treatment, a significant proportion of patients experience persistent pain several months after the procedure. To date, postoperative pain trajectories after endometriosis surgery remain poorly characterised, and there are no reliable predictors of chronic postoperative pain (CPP).",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      }
+    ]
+  },
+  "summary": {
+    "text": "Une étude suit pendant 6 mois la douleur de femmes opérées d'endométriose.",
+    "fact_ids": [
+      "f1",
+      "f12",
+      "f36"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Une étude suit pendant 6 mois la douleur de femmes opérées d'endométriose.",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "Pain Trajectories After Surgery for Endometriosis: A 6-Month Prospective Monocentric Study",
+        "source_path": "protocolSection.identificationModule.officialTitle"
+      },
+      {
+        "fact_id": "f12",
+        "quote": "6 Months",
+        "source_path": "protocolSection.designModule.targetDuration"
+      },
+      {
+        "fact_id": "f36",
+        "quote": "FEMALE",
+        "source_path": "protocolSection.eligibilityModule.sex"
+      }
+    ]
+  },
+  "simple_title": {
+    "text": "Comment évolue la douleur après une opération pour une maladie douloureuse du ventre ?",
+    "fact_ids": [
+      "f1",
+      "f6"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Comment évolue la douleur après une opération pour une maladie douloureuse du ventre ?",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "Pain Trajectories After Surgery for Endometriosis: A 6-Month Prospective Monocentric Study",
+        "source_path": "protocolSection.identificationModule.officialTitle"
+      },
+      {
+        "fact_id": "f6",
+        "quote": "Although surgery is an integral part of treatment, a significant proportion of patients experience persistent pain several months after the procedure. To date, postoperative pain trajectories after endometriosis surgery remain poorly characterised, and there are no reliable predictors of chronic postoperative pain (CPP).",
+        "source_path": "protocolSection.descriptionModule.briefSummary"
+      }
+    ]
+  },
+  "simple_summary": {
+    "text": "Une étude suit pendant 6 mois la douleur de femmes opérées d'endométriose.",
+    "fact_ids": [
+      "f1",
+      "f12",
+      "f36"
+    ],
+    "kind": "fact",
+    "audience": null,
+    "status": "validated",
+    "reasons": [],
+    "display_text": "Une étude suit pendant 6 mois la douleur de femmes opérées d'endométriose.",
+    "original": [
+      {
+        "fact_id": "f1",
+        "quote": "Pain Trajectories After Surgery for Endometriosis: A 6-Month Prospective Monocentric Study",
+        "source_path": "protocolSection.identificationModule.officialTitle"
+      },
+      {
+        "fact_id": "f12",
+        "quote": "6 Months",
+        "source_path": "protocolSection.designModule.targetDuration"
+      },
+      {
+        "fact_id": "f36",
+        "quote": "FEMALE",
+        "source_path": "protocolSection.eligibilityModule.sex"
+      }
+    ]
+  },
+  "auto_reference_repairs": 2,
+  "simple_recovery_attempted": false,
+  "simple_recovery_corrected_sentences": 0,
+  "simple_recovery_error": null,
+  "correction_attempted": false,
+  "corrected_sentences": 0,
+  "initially_flagged_sentences": 0,
+  "correction_error": null,
+  "status": "validated",
+  "sections": [
+    {
+      "heading": "Explique-moi ce projet",
+      "simple": [
+        {
+          "text": "L'endométriose est une maladie où un tissu proche de l'intérieur de l'utérus pousse ailleurs dans le ventre.",
+          "fact_ids": [
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'endométriose est une maladie où un tissu proche de l'intérieur de l'utérus pousse ailleurs dans le ventre.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Pain Trajectories After Surgery for Endometriosis: A 6-Month Prospective Monocentric Study",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            }
+          ]
+        },
+        {
+          "text": "Une opération fait partie du traitement, mais beaucoup de femmes ont encore mal des mois après.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une opération fait partie du traitement, mais beaucoup de femmes ont encore mal des mois après.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "Although surgery is an integral part of treatment, a significant proportion of patients experience persistent pain several months after the procedure. To date, postoperative pain trajectories after endometriosis surgery remain poorly characterised, and there are no reliable predictors of chronic postoperative pain (CPP).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Aujourd'hui, les médecins ne savent pas prévoir qui gardera une douleur durable.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aujourd'hui, les médecins ne savent pas prévoir qui gardera une douleur durable.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "Although surgery is an integral part of treatment, a significant proportion of patients experience persistent pain several months after the procedure. To date, postoperative pain trajectories after endometriosis surgery remain poorly characterised, and there are no reliable predictors of chronic postoperative pain (CPP).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Les chercheurs veulent donc suivre comment la douleur change après l'opération.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les chercheurs veulent donc suivre comment la douleur change après l'opération.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "This prospective, single-centre, longitudinal study aims to identify distinct postoperative pain trajectories and to assess whether perioperative quantitative sensory testing can predict the development of chronic postoperative pain at 3 and 6 months.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Ils regardent aussi si des tests de sensibilité à la douleur peuvent prévoir une douleur durable à 3 et 6 mois.",
+          "fact_ids": [
+            "f7",
+            "f13"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ils regardent aussi si des tests de sensibilité à la douleur peuvent prévoir une douleur durable à 3 et 6 mois.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "This prospective, single-centre, longitudinal study aims to identify distinct postoperative pain trajectories and to assess whether perioperative quantitative sensory testing can predict the development of chronic postoperative pain at 3 and 6 months.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "Perioperative quantitative sensory testing (mechanical temporal summation and pressure pain thresholds)",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "La chirurgie fait partie intégrante du traitement de l'endométriose, mais une part importante des patientes ont encore des douleurs plusieurs mois après l'intervention.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La chirurgie fait partie intégrante du traitement de l'endométriose, mais une part importante des patientes ont encore des douleurs plusieurs mois après l'intervention.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "Although surgery is an integral part of treatment, a significant proportion of patients experience persistent pain several months after the procedure. To date, postoperative pain trajectories after endometriosis surgery remain poorly characterised, and there are no reliable predictors of chronic postoperative pain (CPP).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "À ce jour, l'évolution de la douleur après cette chirurgie est mal décrite, et aucun facteur fiable ne permet de prévoir une douleur postopératoire chronique.",
+          "fact_ids": [
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "À ce jour, l'évolution de la douleur après cette chirurgie est mal décrite, et aucun facteur fiable ne permet de prévoir une douleur postopératoire chronique.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "Although surgery is an integral part of treatment, a significant proportion of patients experience persistent pain several months after the procedure. To date, postoperative pain trajectories after endometriosis surgery remain poorly characterised, and there are no reliable predictors of chronic postoperative pain (CPP).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "L'étude TRACK-ENDO est une étude observationnelle et prospective : elle suit des patientes dans le temps, sans leur attribuer de traitement.",
+          "fact_ids": [
+            "f1",
+            "f9",
+            "f11"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude TRACK-ENDO est une étude observationnelle et prospective : elle suit des patientes dans le temps, sans leur attribuer de traitement.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Pain Trajectories After Surgery for Endometriosis: A 6-Month Prospective Monocentric Study",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            },
+            {
+              "fact_id": "f9",
+              "quote": "OBSERVATIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            },
+            {
+              "fact_id": "f11",
+              "quote": "PROSPECTIVE",
+              "source_path": "protocolSection.designModule.designInfo.timePerspective"
+            }
+          ]
+        },
+        {
+          "text": "Elle vise à identifier différents profils d'évolution de la douleur après l'opération.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle vise à identifier différents profils d'évolution de la douleur après l'opération.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "This prospective, single-centre, longitudinal study aims to identify distinct postoperative pain trajectories and to assess whether perioperative quantitative sensory testing can predict the development of chronic postoperative pain at 3 and 6 months.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Elle cherche aussi à savoir si des tests sensoriels quantitatifs, réalisés autour de l'opération, peuvent prédire une douleur chronique à 3 et 6 mois.",
+          "fact_ids": [
+            "f7",
+            "f13"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle cherche aussi à savoir si des tests sensoriels quantitatifs, réalisés autour de l'opération, peuvent prédire une douleur chronique à 3 et 6 mois.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "This prospective, single-centre, longitudinal study aims to identify distinct postoperative pain trajectories and to assess whether perioperative quantitative sensory testing can predict the development of chronic postoperative pain at 3 and 6 months.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f13",
+              "quote": "Perioperative quantitative sensory testing (mechanical temporal summation and pressure pain thresholds)",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f1",
+          "quote": "Pain Trajectories After Surgery for Endometriosis: A 6-Month Prospective Monocentric Study",
+          "source_path": "protocolSection.identificationModule.officialTitle"
+        },
+        {
+          "fact_id": "f6",
+          "quote": "Although surgery is an integral part of treatment, a significant proportion of patients experience persistent pain several months after the procedure. To date, postoperative pain trajectories after endometriosis surgery remain poorly characterised, and there are no reliable predictors of chronic postoperative pain (CPP).",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f7",
+          "quote": "This prospective, single-centre, longitudinal study aims to identify distinct postoperative pain trajectories and to assess whether perioperative quantitative sensory testing can predict the development of chronic postoperative pain at 3 and 6 months.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "Perioperative quantitative sensory testing (mechanical temporal summation and pressure pain thresholds)",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f9",
+          "quote": "OBSERVATIONAL",
+          "source_path": "protocolSection.designModule.studyType"
+        },
+        {
+          "fact_id": "f11",
+          "quote": "PROSPECTIVE",
+          "source_path": "protocolSection.designModule.designInfo.timePerspective"
+        }
+      ]
+    },
+    {
+      "heading": "Pour qui est-ce fait ?",
+      "simple": [
+        {
+          "text": "L'étude concerne des femmes de 18 ans ou plus.",
+          "fact_ids": [
+            "f24",
+            "f36"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude concerne des femmes de 18 ans ou plus.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "Age ≥ 18 years",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f36",
+              "quote": "FEMALE",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            }
+          ]
+        },
+        {
+          "text": "Leur endométriose doit être confirmée par imagerie, c'est-à-dire des images de l'intérieur du corps.",
+          "fact_ids": [
+            "f25"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Leur endométriose doit être confirmée par imagerie, c'est-à-dire des images de l'intérieur du corps.",
+          "original": [
+            {
+              "fact_id": "f25",
+              "quote": "Imaging-confirmed endometriosis",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Une opération pour soigner l'endométriose doit déjà être prévue.",
+          "fact_ids": [
+            "f26"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une opération pour soigner l'endométriose doit déjà être prévue.",
+          "original": [
+            {
+              "fact_id": "f26",
+              "quote": "Scheduled surgical treatment for endometriosis",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ne peuvent pas participer les femmes enceintes ou qui allaitent.",
+          "fact_ids": [
+            "f34"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ne peuvent pas participer les femmes enceintes ou qui allaitent.",
+          "original": [
+            {
+              "fact_id": "f34",
+              "quote": "Pregnancy or breastfeeding",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Une maladie mentale passée empêche de participer, comme une maladie qui abîme lentement le cerveau.",
+          "fact_ids": [
+            "f30",
+            "f31"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Une maladie mentale passée empêche de participer, comme une maladie qui abîme lentement le cerveau.",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "History of psychiatric disorders",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "Neurodegenerative diseases",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Il faut parler français et pouvoir noter soi-même sa douleur avec un chiffre.",
+          "fact_ids": [
+            "f32",
+            "f33"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il faut parler français et pouvoir noter soi-même sa douleur avec un chiffre.",
+          "original": [
+            {
+              "fact_id": "f32",
+              "quote": "Inability to self-assess pain using a numerical rating scale",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f33",
+              "quote": "Non-French-speaking patients",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "D'autres conditions administratives sont vérifiées avant l'entrée, par exemple être affiliée à la Sécurité sociale française.",
+          "fact_ids": [
+            "f27",
+            "f29"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'autres conditions administratives sont vérifiées avant l'entrée, par exemple être affiliée à la Sécurité sociale française.",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "Affiliation to the French Social Security system",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f29",
+              "quote": "Patients under legal protection (guardians or curators)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude concerne des femmes âgées de 18 ans ou plus, opérées pour une endométriose au CHU Amiens-Picardie.",
+          "fact_ids": [
+            "f24",
+            "f36",
+            "f37"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude concerne des femmes âgées de 18 ans ou plus, opérées pour une endométriose au CHU Amiens-Picardie.",
+          "original": [
+            {
+              "fact_id": "f24",
+              "quote": "Age ≥ 18 years",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f36",
+              "quote": "FEMALE",
+              "source_path": "protocolSection.eligibilityModule.sex"
+            },
+            {
+              "fact_id": "f37",
+              "quote": "Patients operated for endometriosis in CHRU Amiens",
+              "source_path": "protocolSection.eligibilityModule.studyPopulation"
+            }
+          ]
+        },
+        {
+          "text": "L'endométriose doit être confirmée par imagerie et un traitement chirurgical doit être programmé.",
+          "fact_ids": [
+            "f25",
+            "f26"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'endométriose doit être confirmée par imagerie et un traitement chirurgical doit être programmé.",
+          "original": [
+            {
+              "fact_id": "f25",
+              "quote": "Imaging-confirmed endometriosis",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f26",
+              "quote": "Scheduled surgical treatment for endometriosis",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Les participantes doivent être affiliées à la Sécurité sociale française et donner leur consentement écrit.",
+          "fact_ids": [
+            "f27",
+            "f28"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les participantes doivent être affiliées à la Sécurité sociale française et donner leur consentement écrit.",
+          "original": [
+            {
+              "fact_id": "f27",
+              "quote": "Affiliation to the French Social Security system",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f28",
+              "quote": "Written informed consent obtained",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Ne peuvent pas participer les femmes enceintes ou qui allaitent, ni celles qui ont des antécédents de troubles psychiatriques ou une maladie neurodégénérative.",
+          "fact_ids": [
+            "f34",
+            "f30",
+            "f31"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ne peuvent pas participer les femmes enceintes ou qui allaitent, ni celles qui ont des antécédents de troubles psychiatriques ou une maladie neurodégénérative.",
+          "original": [
+            {
+              "fact_id": "f34",
+              "quote": "Pregnancy or breastfeeding",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f30",
+              "quote": "History of psychiatric disorders",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "Neurodegenerative diseases",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Sont également exclues les patientes sous protection juridique, comme une tutelle ou une curatelle, celles qui ne parlent pas français, celles qui ne peuvent pas évaluer elles-mêmes leur douleur avec une échelle numérique et celles qui refusent de participer.",
+          "fact_ids": [
+            "f29",
+            "f33",
+            "f32",
+            "f35"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Sont également exclues les patientes sous protection juridique, comme une tutelle ou une curatelle, celles qui ne parlent pas français, celles qui ne peuvent pas évaluer elles-mêmes leur douleur avec une échelle numérique et celles qui refusent de participer.",
+          "original": [
+            {
+              "fact_id": "f29",
+              "quote": "Patients under legal protection (guardians or curators)",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f33",
+              "quote": "Non-French-speaking patients",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f32",
+              "quote": "Inability to self-assess pain using a numerical rating scale",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f35",
+              "quote": "Refusal to participate",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Demandez à l'équipe de recherche de vérifier les conditions de participation.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f24",
+          "quote": "Age ≥ 18 years",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f36",
+          "quote": "FEMALE",
+          "source_path": "protocolSection.eligibilityModule.sex"
+        },
+        {
+          "fact_id": "f25",
+          "quote": "Imaging-confirmed endometriosis",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f26",
+          "quote": "Scheduled surgical treatment for endometriosis",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f34",
+          "quote": "Pregnancy or breastfeeding",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f30",
+          "quote": "History of psychiatric disorders",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f31",
+          "quote": "Neurodegenerative diseases",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f32",
+          "quote": "Inability to self-assess pain using a numerical rating scale",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f33",
+          "quote": "Non-French-speaking patients",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f27",
+          "quote": "Affiliation to the French Social Security system",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f29",
+          "quote": "Patients under legal protection (guardians or curators)",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f37",
+          "quote": "Patients operated for endometriosis in CHRU Amiens",
+          "source_path": "protocolSection.eligibilityModule.studyPopulation"
+        },
+        {
+          "fact_id": "f28",
+          "quote": "Written informed consent obtained",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f35",
+          "quote": "Refusal to participate",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        }
+      ]
+    },
+    {
+      "heading": "À quoi ressemblera ma participation ?",
+      "simple": [
+        {
+          "text": "L'étude observe seulement, sans donner de nouveau traitement.",
+          "fact_ids": [
+            "f9"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude observe seulement, sans donner de nouveau traitement.",
+          "original": [
+            {
+              "fact_id": "f9",
+              "quote": "OBSERVATIONAL",
+              "source_path": "protocolSection.designModule.studyType"
+            }
+          ]
+        },
+        {
+          "text": "D'abord, avant l'opération, l'équipe mesure à partir de quelle pression sur le corps vous ressentez une douleur.",
+          "fact_ids": [
+            "f13",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "D'abord, avant l'opération, l'équipe mesure à partir de quelle pression sur le corps vous ressentez une douleur.",
+          "original": [
+            {
+              "fact_id": "f13",
+              "quote": "Perioperative quantitative sensory testing (mechanical temporal summation and pressure pain thresholds)",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "Predictive value of perioperative QST parameters (preoperative and postoperative day 2) for CPSP",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].description"
+            }
+          ]
+        },
+        {
+          "text": "Ces tests de sensibilité sont refaits 2 jours après l'opération.",
+          "fact_ids": [
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ces tests de sensibilité sont refaits 2 jours après l'opération.",
+          "original": [
+            {
+              "fact_id": "f23",
+              "quote": "Predictive value of perioperative QST parameters (preoperative and postoperative day 2) for CPSP",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].description"
+            }
+          ]
+        },
+        {
+          "text": "Ensuite, vous répondez plusieurs fois à des questionnaires sur la douleur, la fatigue, la vie sexuelle et la qualité de vie.",
+          "fact_ids": [
+            "f14",
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ensuite, vous répondez plusieurs fois à des questionnaires sur la douleur, la fatigue, la vie sexuelle et la qualité de vie.",
+          "original": [
+            {
+              "fact_id": "f14",
+              "quote": "Repeated administration of validated patient-reported outcome questionnaires",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            },
+            {
+              "fact_id": "f8",
+              "quote": "Follow-up assessments will be conducted on day 2, day 14, 1 month, 3 months, and 6 months after surgery to capture the dynamic evolution of pain, quality of life, fatigue, sexual function, and central sensitisation symptoms.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Puis le suivi a lieu 14 jours, 1 mois, 3 mois et 6 mois après l'opération.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Puis le suivi a lieu 14 jours, 1 mois, 3 mois et 6 mois après l'opération.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "Follow-up assessments will be conducted on day 2, day 14, 1 month, 3 months, and 6 months after surgery to capture the dynamic evolution of pain, quality of life, fatigue, sexual function, and central sensitisation symptoms.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Enfin, la participation dure 6 mois en tout.",
+          "fact_ids": [
+            "f12"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Enfin, la participation dure 6 mois en tout.",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "6 Months",
+              "source_path": "protocolSection.designModule.targetDuration"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "La participation dure 6 mois après la chirurgie.",
+          "fact_ids": [
+            "f12",
+            "f1"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La participation dure 6 mois après la chirurgie.",
+          "original": [
+            {
+              "fact_id": "f12",
+              "quote": "6 Months",
+              "source_path": "protocolSection.designModule.targetDuration"
+            },
+            {
+              "fact_id": "f1",
+              "quote": "Pain Trajectories After Surgery for Endometriosis: A 6-Month Prospective Monocentric Study",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            }
+          ]
+        },
+        {
+          "text": "Des tests sensoriels quantitatifs sont réalisés avant l'opération puis 2 jours après : ils mesurent la sommation temporelle mécanique et les seuils de douleur à la pression.",
+          "fact_ids": [
+            "f13",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Des tests sensoriels quantitatifs sont réalisés avant l'opération puis 2 jours après : ils mesurent la sommation temporelle mécanique et les seuils de douleur à la pression.",
+          "original": [
+            {
+              "fact_id": "f13",
+              "quote": "Perioperative quantitative sensory testing (mechanical temporal summation and pressure pain thresholds)",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "Predictive value of perioperative QST parameters (preoperative and postoperative day 2) for CPSP",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].description"
+            }
+          ]
+        },
+        {
+          "text": "Des questionnaires validés sont remplis à plusieurs reprises.",
+          "fact_ids": [
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Des questionnaires validés sont remplis à plusieurs reprises.",
+          "original": [
+            {
+              "fact_id": "f14",
+              "quote": "Repeated administration of validated patient-reported outcome questionnaires",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Les évaluations de suivi ont lieu 2 jours, 14 jours, 1 mois, 3 mois et 6 mois après la chirurgie.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les évaluations de suivi ont lieu 2 jours, 14 jours, 1 mois, 3 mois et 6 mois après la chirurgie.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "Follow-up assessments will be conducted on day 2, day 14, 1 month, 3 months, and 6 months after surgery to capture the dynamic evolution of pain, quality of life, fatigue, sexual function, and central sensitisation symptoms.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Elles portent sur la douleur, la qualité de vie, la fatigue, la fonction sexuelle et les symptômes de sensibilisation centrale.",
+          "fact_ids": [
+            "f8"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elles portent sur la douleur, la qualité de vie, la fatigue, la fonction sexuelle et les symptômes de sensibilisation centrale.",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "Follow-up assessments will be conducted on day 2, day 14, 1 month, 3 months, and 6 months after surgery to capture the dynamic evolution of pain, quality of life, fatigue, sexual function, and central sensitisation symptoms.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "La douleur est évaluée avec le Brief Pain Inventory, un questionnaire de 15 questions notées de 0 à 10 sur l'intensité de la douleur et sa gêne au quotidien.",
+          "fact_ids": [
+            "f15",
+            "f16"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "La douleur est évaluée avec le Brief Pain Inventory, un questionnaire de 15 questions notées de 0 à 10 sur l'intensité de la douleur et sa gêne au quotidien.",
+          "original": [
+            {
+              "fact_id": "f15",
+              "quote": "Postoperative pain trajectories derived from repeated assessments of pain intensity and interference (Brief Pain Inventory) Brief Pain Inventory (BPI) is a questionnaire with 15 questions. For each question 0 is the smallest score and 10 is the highest score",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+            },
+            {
+              "fact_id": "f16",
+              "quote": "at 6 months",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[5].timeFrame"
+            }
+          ]
+        },
+        {
+          "text": "Les autres questionnaires sont l'EHP-5 sur la qualité de vie, le FSFI sur la fonction sexuelle, le PROMIS Fatigue SF-6a sur la fatigue et le score Convergences PP sur la sensibilisation centrale.",
+          "fact_ids": [
+            "f17",
+            "f18",
+            "f19",
+            "f20"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les autres questionnaires sont l'EHP-5 sur la qualité de vie, le FSFI sur la fonction sexuelle, le PROMIS Fatigue SF-6a sur la fatigue et le score Convergences PP sur la sensibilisation centrale.",
+          "original": [
+            {
+              "fact_id": "f17",
+              "quote": "Postoperative pain trajectories derived from quality of life (EHP-5) EHP-5 (Endometriosis health profile 5) is a questionnaire with 10 questions",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].description"
+            },
+            {
+              "fact_id": "f18",
+              "quote": "Postoperative pain trajectories derived sexual function (FSFI), Female Sexual Function Index (FSFI) is a questionnaire with 4 questions",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[3].description"
+            },
+            {
+              "fact_id": "f19",
+              "quote": "Postoperative pain trajectories derived from fatigue (PROMIS Fatigue SF-6a) PROMIS Fatigue SF-6a is a questionnaire with 6 questions",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[6].description"
+            },
+            {
+              "fact_id": "f20",
+              "quote": "Postoperative pain trajectories derived from and central sensitization symptoms (Convergences PP) Score Convergence PP is a questionnaire with 4 questions",
+              "source_path": "protocolSection.outcomesModule.primaryOutcomes[8].description"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f9",
+          "quote": "OBSERVATIONAL",
+          "source_path": "protocolSection.designModule.studyType"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "Perioperative quantitative sensory testing (mechanical temporal summation and pressure pain thresholds)",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "Predictive value of perioperative QST parameters (preoperative and postoperative day 2) for CPSP",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].description"
+        },
+        {
+          "fact_id": "f14",
+          "quote": "Repeated administration of validated patient-reported outcome questionnaires",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+        },
+        {
+          "fact_id": "f8",
+          "quote": "Follow-up assessments will be conducted on day 2, day 14, 1 month, 3 months, and 6 months after surgery to capture the dynamic evolution of pain, quality of life, fatigue, sexual function, and central sensitisation symptoms.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f12",
+          "quote": "6 Months",
+          "source_path": "protocolSection.designModule.targetDuration"
+        },
+        {
+          "fact_id": "f1",
+          "quote": "Pain Trajectories After Surgery for Endometriosis: A 6-Month Prospective Monocentric Study",
+          "source_path": "protocolSection.identificationModule.officialTitle"
+        },
+        {
+          "fact_id": "f15",
+          "quote": "Postoperative pain trajectories derived from repeated assessments of pain intensity and interference (Brief Pain Inventory) Brief Pain Inventory (BPI) is a questionnaire with 15 questions. For each question 0 is the smallest score and 10 is the highest score",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+        },
+        {
+          "fact_id": "f16",
+          "quote": "at 6 months",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[5].timeFrame"
+        },
+        {
+          "fact_id": "f17",
+          "quote": "Postoperative pain trajectories derived from quality of life (EHP-5) EHP-5 (Endometriosis health profile 5) is a questionnaire with 10 questions",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].description"
+        },
+        {
+          "fact_id": "f18",
+          "quote": "Postoperative pain trajectories derived sexual function (FSFI), Female Sexual Function Index (FSFI) is a questionnaire with 4 questions",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[3].description"
+        },
+        {
+          "fact_id": "f19",
+          "quote": "Postoperative pain trajectories derived from fatigue (PROMIS Fatigue SF-6a) PROMIS Fatigue SF-6a is a questionnaire with 6 questions",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[6].description"
+        },
+        {
+          "fact_id": "f20",
+          "quote": "Postoperative pain trajectories derived from and central sensitization symptoms (Convergences PP) Score Convergence PP is a questionnaire with 4 questions",
+          "source_path": "protocolSection.outcomesModule.primaryOutcomes[8].description"
+        }
+      ]
+    },
+    {
+      "heading": "Pourquoi participer ?",
+      "simple": [
+        {
+          "text": "Votre participation peut aider à comprendre comment la douleur évolue après cette opération.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Votre participation peut aider à comprendre comment la douleur évolue après cette opération.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "This prospective, single-centre, longitudinal study aims to identify distinct postoperative pain trajectories and to assess whether perioperative quantitative sensory testing can predict the development of chronic postoperative pain at 3 and 6 months.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Les chercheurs espèrent trouver des signes pour prévoir une douleur qui dure.",
+          "fact_ids": [
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les chercheurs espèrent trouver des signes pour prévoir une douleur qui dure.",
+          "original": [
+            {
+              "fact_id": "f7",
+              "quote": "This prospective, single-centre, longitudinal study aims to identify distinct postoperative pain trajectories and to assess whether perioperative quantitative sensory testing can predict the development of chronic postoperative pain at 3 and 6 months.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "On ne peut pas être sûr que les tests de sensibilité pourront vraiment la prévoir.",
+          "fact_ids": [
+            "f6",
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "On ne peut pas être sûr que les tests de sensibilité pourront vraiment la prévoir.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "Although surgery is an integral part of treatment, a significant proportion of patients experience persistent pain several months after the procedure. To date, postoperative pain trajectories after endometriosis surgery remain poorly characterised, and there are no reliable predictors of chronic postoperative pain (CPP).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f7",
+              "quote": "This prospective, single-centre, longitudinal study aims to identify distinct postoperative pain trajectories and to assess whether perioperative quantitative sensory testing can predict the development of chronic postoperative pain at 3 and 6 months.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Les mesures décrites ici sont prévues et non observées : l'étude est en cours et ses résultats ne sont pas encore disponibles.",
+          "fact_ids": [
+            "f2",
+            "f4"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les mesures décrites ici sont prévues et non observées : l'étude est en cours et ses résultats ne sont pas encore disponibles.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            },
+            {
+              "fact_id": "f4",
+              "quote": "2028-07",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "Les chercheurs prévoient de mesurer la fréquence de la douleur chronique post-chirurgicale à 3 et 6 mois.",
+          "fact_ids": [
+            "f21",
+            "f1",
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les chercheurs prévoient de mesurer la fréquence de la douleur chronique post-chirurgicale à 3 et 6 mois.",
+          "original": [
+            {
+              "fact_id": "f21",
+              "quote": "Prevalence of chronic postsurgical pain",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+            },
+            {
+              "fact_id": "f1",
+              "quote": "Pain Trajectories After Surgery for Endometriosis: A 6-Month Prospective Monocentric Study",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            },
+            {
+              "fact_id": "f7",
+              "quote": "This prospective, single-centre, longitudinal study aims to identify distinct postoperative pain trajectories and to assess whether perioperative quantitative sensory testing can predict the development of chronic postoperative pain at 3 and 6 months.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Ils étudieront aussi le lien entre les profils d'évolution de la douleur et la douleur chronique post-chirurgicale à 3 mois.",
+          "fact_ids": [
+            "f22",
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Ils étudieront aussi le lien entre les profils d'évolution de la douleur et la douleur chronique post-chirurgicale à 3 mois.",
+          "original": [
+            {
+              "fact_id": "f22",
+              "quote": "Correlation between pain trajectories and CPSP",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+            },
+            {
+              "fact_id": "f7",
+              "quote": "This prospective, single-centre, longitudinal study aims to identify distinct postoperative pain trajectories and to assess whether perioperative quantitative sensory testing can predict the development of chronic postoperative pain at 3 and 6 months.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Il n'est pas encore établi que les tests sensoriels permettent réellement de prédire une douleur chronique.",
+          "fact_ids": [
+            "f6",
+            "f7"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Il n'est pas encore établi que les tests sensoriels permettent réellement de prédire une douleur chronique.",
+          "original": [
+            {
+              "fact_id": "f6",
+              "quote": "Although surgery is an integral part of treatment, a significant proportion of patients experience persistent pain several months after the procedure. To date, postoperative pain trajectories after endometriosis surgery remain poorly characterised, and there are no reliable predictors of chronic postoperative pain (CPP).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f7",
+              "quote": "This prospective, single-centre, longitudinal study aims to identify distinct postoperative pain trajectories and to assess whether perioperative quantitative sensory testing can predict the development of chronic postoperative pain at 3 and 6 months.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f7",
+          "quote": "This prospective, single-centre, longitudinal study aims to identify distinct postoperative pain trajectories and to assess whether perioperative quantitative sensory testing can predict the development of chronic postoperative pain at 3 and 6 months.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f6",
+          "quote": "Although surgery is an integral part of treatment, a significant proportion of patients experience persistent pain several months after the procedure. To date, postoperative pain trajectories after endometriosis surgery remain poorly characterised, and there are no reliable predictors of chronic postoperative pain (CPP).",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f2",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.statusModule.overallStatus"
+        },
+        {
+          "fact_id": "f4",
+          "quote": "2028-07",
+          "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+        },
+        {
+          "fact_id": "f21",
+          "quote": "Prevalence of chronic postsurgical pain",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+        },
+        {
+          "fact_id": "f1",
+          "quote": "Pain Trajectories After Surgery for Endometriosis: A 6-Month Prospective Monocentric Study",
+          "source_path": "protocolSection.identificationModule.officialTitle"
+        },
+        {
+          "fact_id": "f22",
+          "quote": "Correlation between pain trajectories and CPSP",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+        }
+      ]
+    },
+    {
+      "heading": "Que demander à votre médecin ?",
+      "simple": [
+        {
+          "text": "Mes problèmes de santé passés me permettent-ils de participer ?",
+          "fact_ids": [
+            "f30",
+            "f31"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mes problèmes de santé passés me permettent-ils de participer ?",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "History of psychiatric disorders",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "Neurodegenerative diseases",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Que faire si ma douleur augmente entre deux rendez-vous de suivi ?",
+          "fact_ids": [
+            "f8",
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Que faire si ma douleur augmente entre deux rendez-vous de suivi ?",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "Follow-up assessments will be conducted on day 2, day 14, 1 month, 3 months, and 6 months after surgery to capture the dynamic evolution of pain, quality of life, fatigue, sexual function, and central sensitisation symptoms.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f6",
+              "quote": "Although surgery is an integral part of treatment, a significant proportion of patients experience persistent pain several months after the procedure. To date, postoperative pain trajectories after endometriosis surgery remain poorly characterised, and there are no reliable predictors of chronic postoperative pain (CPP).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Combien de temps durent les tests de sensibilité à la douleur avant l'opération ?",
+          "fact_ids": [
+            "f13",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Combien de temps durent les tests de sensibilité à la douleur avant l'opération ?",
+          "original": [
+            {
+              "fact_id": "f13",
+              "quote": "Perioperative quantitative sensory testing (mechanical temporal summation and pressure pain thresholds)",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "Predictive value of perioperative QST parameters (preoperative and postoperative day 2) for CPSP",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].description"
+            }
+          ]
+        },
+        {
+          "text": "Comment organiser les déplacements et les rendez-vous ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment organiser les déplacements et les rendez-vous ?",
+          "original": []
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        }
+      ],
+      "detailed": [
+        {
+          "text": "Mes antécédents de santé, par exemple psychiatriques ou neurologiques, sont-ils compatibles avec l'étude ?",
+          "fact_ids": [
+            "f30",
+            "f31"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Mes antécédents de santé, par exemple psychiatriques ou neurologiques, sont-ils compatibles avec l'étude ?",
+          "original": [
+            {
+              "fact_id": "f30",
+              "quote": "History of psychiatric disorders",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            },
+            {
+              "fact_id": "f31",
+              "quote": "Neurodegenerative diseases",
+              "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+            }
+          ]
+        },
+        {
+          "text": "Que faire si ma douleur persiste ou augmente entre deux évaluations de suivi ?",
+          "fact_ids": [
+            "f8",
+            "f6"
+          ],
+          "kind": "fact",
+          "audience": "doctor",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Que faire si ma douleur persiste ou augmente entre deux évaluations de suivi ?",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "Follow-up assessments will be conducted on day 2, day 14, 1 month, 3 months, and 6 months after surgery to capture the dynamic evolution of pain, quality of life, fatigue, sexual function, and central sensitisation symptoms.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f6",
+              "quote": "Although surgery is an integral part of treatment, a significant proportion of patients experience persistent pain several months after the procedure. To date, postoperative pain trajectories after endometriosis surgery remain poorly characterised, and there are no reliable predictors of chronic postoperative pain (CPP).",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            }
+          ]
+        },
+        {
+          "text": "Comment se déroulent les tests de pression et de sommation mécanique, avant l'opération et 2 jours après ?",
+          "fact_ids": [
+            "f13",
+            "f23"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Comment se déroulent les tests de pression et de sommation mécanique, avant l'opération et 2 jours après ?",
+          "original": [
+            {
+              "fact_id": "f13",
+              "quote": "Perioperative quantitative sensory testing (mechanical temporal summation and pressure pain thresholds)",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+            },
+            {
+              "fact_id": "f23",
+              "quote": "Predictive value of perioperative QST parameters (preoperative and postoperative day 2) for CPSP",
+              "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].description"
+            }
+          ]
+        },
+        {
+          "text": "Les évaluations à 1, 3 et 6 mois ont-elles lieu sur place, ou les questionnaires peuvent-ils être remplis à distance ?",
+          "fact_ids": [
+            "f8",
+            "f14"
+          ],
+          "kind": "fact",
+          "audience": "centre",
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les évaluations à 1, 3 et 6 mois ont-elles lieu sur place, ou les questionnaires peuvent-ils être remplis à distance ?",
+          "original": [
+            {
+              "fact_id": "f8",
+              "quote": "Follow-up assessments will be conducted on day 2, day 14, 1 month, 3 months, and 6 months after surgery to capture the dynamic evolution of pain, quality of life, fatigue, sexual function, and central sensitisation symptoms.",
+              "source_path": "protocolSection.descriptionModule.briefSummary"
+            },
+            {
+              "fact_id": "f14",
+              "quote": "Repeated administration of validated patient-reported outcome questionnaires",
+              "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+            }
+          ]
+        },
+        {
+          "text": "Quels frais resteraient à ma charge ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Quels frais resteraient à ma charge ?",
+          "original": []
+        },
+        {
+          "text": "Qui contacter en cas de problème pendant l'étude ?",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Qui contacter en cas de problème pendant l'étude ?",
+          "original": []
+        },
+        {
+          "text": "Discutez de toute décision avec votre médecin.",
+          "fact_ids": [],
+          "kind": "guidance",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Discutez de toute décision avec votre médecin.",
+          "original": []
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f30",
+          "quote": "History of psychiatric disorders",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f31",
+          "quote": "Neurodegenerative diseases",
+          "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+        },
+        {
+          "fact_id": "f8",
+          "quote": "Follow-up assessments will be conducted on day 2, day 14, 1 month, 3 months, and 6 months after surgery to capture the dynamic evolution of pain, quality of life, fatigue, sexual function, and central sensitisation symptoms.",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f6",
+          "quote": "Although surgery is an integral part of treatment, a significant proportion of patients experience persistent pain several months after the procedure. To date, postoperative pain trajectories after endometriosis surgery remain poorly characterised, and there are no reliable predictors of chronic postoperative pain (CPP).",
+          "source_path": "protocolSection.descriptionModule.briefSummary"
+        },
+        {
+          "fact_id": "f13",
+          "quote": "Perioperative quantitative sensory testing (mechanical temporal summation and pressure pain thresholds)",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+        },
+        {
+          "fact_id": "f23",
+          "quote": "Predictive value of perioperative QST parameters (preoperative and postoperative day 2) for CPSP",
+          "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].description"
+        },
+        {
+          "fact_id": "f14",
+          "quote": "Repeated administration of validated patient-reported outcome questionnaires",
+          "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+        }
+      ]
+    },
+    {
+      "heading": "Où ?",
+      "simple": [
+        {
+          "text": "L'étude a lieu dans un seul hôpital, à Amiens, en France.",
+          "fact_ids": [
+            "f1",
+            "f39"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude a lieu dans un seul hôpital, à Amiens, en France.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Pain Trajectories After Surgery for Endometriosis: A 6-Month Prospective Monocentric Study",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            },
+            {
+              "fact_id": "f39",
+              "quote": "CHU Amiens-Picardie",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            }
+          ]
+        },
+        {
+          "text": "En ce moment, l'équipe recrute des participantes.",
+          "fact_ids": [
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "En ce moment, l'équipe recrute des participantes.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            }
+          ]
+        },
+        {
+          "text": "Le début date de juillet 2026.",
+          "fact_ids": [
+            "f3"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Le début date de juillet 2026.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "2026-07-07",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "Les principales mesures devraient finir vers juillet 2028, et l'étude entière vers janvier 2029.",
+          "fact_ids": [
+            "f4",
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les principales mesures devraient finir vers juillet 2028, et l'étude entière vers janvier 2029.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "2028-07",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f5",
+              "quote": "2029-01",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "detailed": [
+        {
+          "text": "L'étude se déroule dans un seul centre, le CHU Amiens-Picardie, à Amiens, en France.",
+          "fact_ids": [
+            "f1",
+            "f39"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "L'étude se déroule dans un seul centre, le CHU Amiens-Picardie, à Amiens, en France.",
+          "original": [
+            {
+              "fact_id": "f1",
+              "quote": "Pain Trajectories After Surgery for Endometriosis: A 6-Month Prospective Monocentric Study",
+              "source_path": "protocolSection.identificationModule.officialTitle"
+            },
+            {
+              "fact_id": "f39",
+              "quote": "CHU Amiens-Picardie",
+              "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+            }
+          ]
+        },
+        {
+          "text": "Elle recrute actuellement des participantes.",
+          "fact_ids": [
+            "f2"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle recrute actuellement des participantes.",
+          "original": [
+            {
+              "fact_id": "f2",
+              "quote": "RECRUITING",
+              "source_path": "protocolSection.statusModule.overallStatus"
+            }
+          ]
+        },
+        {
+          "text": "Elle a débuté le 7 juillet 2026.",
+          "fact_ids": [
+            "f3"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Elle a débuté le 7 juillet 2026.",
+          "original": [
+            {
+              "fact_id": "f3",
+              "quote": "2026-07-07",
+              "source_path": "protocolSection.statusModule.startDateStruct.date"
+            }
+          ]
+        },
+        {
+          "text": "Les principales mesures devraient être terminées vers juillet 2028, et l'étude entière vers janvier 2029.",
+          "fact_ids": [
+            "f4",
+            "f5"
+          ],
+          "kind": "fact",
+          "audience": null,
+          "status": "validated",
+          "reasons": [],
+          "display_text": "Les principales mesures devraient être terminées vers juillet 2028, et l'étude entière vers janvier 2029.",
+          "original": [
+            {
+              "fact_id": "f4",
+              "quote": "2028-07",
+              "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+            },
+            {
+              "fact_id": "f5",
+              "quote": "2029-01",
+              "source_path": "protocolSection.statusModule.completionDateStruct.date"
+            }
+          ]
+        }
+      ],
+      "original": [
+        {
+          "fact_id": "f1",
+          "quote": "Pain Trajectories After Surgery for Endometriosis: A 6-Month Prospective Monocentric Study",
+          "source_path": "protocolSection.identificationModule.officialTitle"
+        },
+        {
+          "fact_id": "f39",
+          "quote": "CHU Amiens-Picardie",
+          "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+        },
+        {
+          "fact_id": "f2",
+          "quote": "RECRUITING",
+          "source_path": "protocolSection.statusModule.overallStatus"
+        },
+        {
+          "fact_id": "f3",
+          "quote": "2026-07-07",
+          "source_path": "protocolSection.statusModule.startDateStruct.date"
+        },
+        {
+          "fact_id": "f4",
+          "quote": "2028-07",
+          "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+        },
+        {
+          "fact_id": "f5",
+          "quote": "2029-01",
+          "source_path": "protocolSection.statusModule.completionDateStruct.date"
+        }
+      ]
+    }
+  ],
+  "flagged_sentences": 0,
+  "scope": "Contrôle automatique des citations, références, nombres et conseils génériques. Il ne prouve pas l'exactitude du sens médical ni l'exhaustivité du résumé.",
+  "registry_id": "NCT07882498",
+  "registry_url": "https://clinicaltrials.gov/study/NCT07882498",
+  "official_title": "Postoperative Pain Trajectories After Endometriosis Surgery",
+  "content_hash": "sha256:d315061278be7766f6aa2fccfa55bfa553007614e7634269ff7f25fe1303cec9",
+  "version": "explanation-v4",
+  "label": "Résumé généré par IA — voir l'original",
+  "safety_notice": "Aucun résultat ni bénéfice personnel ne peut être promis par cette étude. Discutez de toute décision avec votre médecin.",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "identification",
+      "statement": "Étude TRACK-ENDO : trajectoires de douleur après chirurgie de l'endométriose, étude prospective monocentrique de 6 mois",
+      "value": null,
+      "quote": "Pain Trajectories After Surgery for Endometriosis: A 6-Month Prospective Monocentric Study",
+      "source_path": "protocolSection.identificationModule.officialTitle"
+    },
+    {
+      "id": "f2",
+      "category": "recruitment_status",
+      "statement": "Statut global : en recrutement",
+      "value": "RECRUITING",
+      "quote": "RECRUITING",
+      "source_path": "protocolSection.statusModule.overallStatus"
+    },
+    {
+      "id": "f3",
+      "category": "dates",
+      "statement": "Date de début réelle : 2026-07-07",
+      "value": "2026-07-07",
+      "quote": "2026-07-07",
+      "source_path": "protocolSection.statusModule.startDateStruct.date"
+    },
+    {
+      "id": "f4",
+      "category": "dates",
+      "statement": "Fin primaire estimée : 2028-07",
+      "value": "2028-07",
+      "quote": "2028-07",
+      "source_path": "protocolSection.statusModule.primaryCompletionDateStruct.date"
+    },
+    {
+      "id": "f5",
+      "category": "dates",
+      "statement": "Fin d'étude estimée : 2029-01",
+      "value": "2029-01",
+      "quote": "2029-01",
+      "source_path": "protocolSection.statusModule.completionDateStruct.date"
+    },
+    {
+      "id": "f6",
+      "category": "background",
+      "statement": "Une proportion significative de patientes ont une douleur persistante plusieurs mois après la chirurgie ; aucun prédicteur fiable de douleur postopératoire chronique",
+      "value": null,
+      "quote": "Although surgery is an integral part of treatment, a significant proportion of patients experience persistent pain several months after the procedure. To date, postoperative pain trajectories after endometriosis surgery remain poorly characterised, and there are no reliable predictors of chronic postoperative pain (CPP).",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f7",
+      "category": "purpose",
+      "statement": "Objectif : identifier des trajectoires de douleur postopératoire distinctes et évaluer si les tests sensoriels quantitatifs périopératoires prédisent la douleur chronique à 3 et 6 mois",
+      "value": null,
+      "quote": "This prospective, single-centre, longitudinal study aims to identify distinct postoperative pain trajectories and to assess whether perioperative quantitative sensory testing can predict the development of chronic postoperative pain at 3 and 6 months.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f8",
+      "category": "visits",
+      "statement": "Suivi à J2, J14, 1 mois, 3 mois et 6 mois après chirurgie",
+      "value": null,
+      "quote": "Follow-up assessments will be conducted on day 2, day 14, 1 month, 3 months, and 6 months after surgery to capture the dynamic evolution of pain, quality of life, fatigue, sexual function, and central sensitisation symptoms.",
+      "source_path": "protocolSection.descriptionModule.briefSummary"
+    },
+    {
+      "id": "f9",
+      "category": "design",
+      "statement": "Étude observationnelle",
+      "value": null,
+      "quote": "OBSERVATIONAL",
+      "source_path": "protocolSection.designModule.studyType"
+    },
+    {
+      "id": "f10",
+      "category": "design",
+      "statement": "Modèle cas seuls",
+      "value": null,
+      "quote": "CASE_ONLY",
+      "source_path": "protocolSection.designModule.designInfo.observationalModel"
+    },
+    {
+      "id": "f11",
+      "category": "design",
+      "statement": "Perspective prospective",
+      "value": null,
+      "quote": "PROSPECTIVE",
+      "source_path": "protocolSection.designModule.designInfo.timePerspective"
+    },
+    {
+      "id": "f12",
+      "category": "duration",
+      "statement": "Durée cible : 6 mois",
+      "value": "6 months",
+      "quote": "6 Months",
+      "source_path": "protocolSection.designModule.targetDuration"
+    },
+    {
+      "id": "f13",
+      "category": "intervention",
+      "statement": "Tests sensoriels quantitatifs périopératoires (sommation temporelle mécanique et seuils de douleur à la pression)",
+      "value": null,
+      "quote": "Perioperative quantitative sensory testing (mechanical temporal summation and pressure pain thresholds)",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[0].description"
+    },
+    {
+      "id": "f14",
+      "category": "intervention",
+      "statement": "Administration répétée de questionnaires validés",
+      "value": null,
+      "quote": "Repeated administration of validated patient-reported outcome questionnaires",
+      "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+    },
+    {
+      "id": "f15",
+      "category": "outcome_primary",
+      "statement": "Critère principal : trajectoires de douleur dérivées du Brief Pain Inventory (intensité et interférence), 15 questions notées 0-10, à J2",
+      "value": null,
+      "quote": "Postoperative pain trajectories derived from repeated assessments of pain intensity and interference (Brief Pain Inventory) Brief Pain Inventory (BPI) is a questionnaire with 15 questions. For each question 0 is the smallest score and 10 is the highest score",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].description"
+    },
+    {
+      "id": "f16",
+      "category": "outcome_primary",
+      "statement": "BPI également évalué à 6 mois",
+      "value": null,
+      "quote": "at 6 months",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[5].timeFrame"
+    },
+    {
+      "id": "f17",
+      "category": "outcome_primary",
+      "statement": "Critère principal : qualité de vie EHP-5 (10 questions), à J2 et 6 mois",
+      "value": null,
+      "quote": "Postoperative pain trajectories derived from quality of life (EHP-5) EHP-5 (Endometriosis health profile 5) is a questionnaire with 10 questions",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[1].description"
+    },
+    {
+      "id": "f18",
+      "category": "outcome_primary",
+      "statement": "Critère principal : fonction sexuelle FSFI (décrit avec 4 questions), à J2 et 6 mois",
+      "value": null,
+      "quote": "Postoperative pain trajectories derived sexual function (FSFI), Female Sexual Function Index (FSFI) is a questionnaire with 4 questions",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[3].description"
+    },
+    {
+      "id": "f19",
+      "category": "outcome_primary",
+      "statement": "Critère principal : fatigue PROMIS Fatigue SF-6a (6 questions), à J2 et 6 mois",
+      "value": null,
+      "quote": "Postoperative pain trajectories derived from fatigue (PROMIS Fatigue SF-6a) PROMIS Fatigue SF-6a is a questionnaire with 6 questions",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[6].description"
+    },
+    {
+      "id": "f20",
+      "category": "outcome_primary",
+      "statement": "Critère principal : symptômes de sensibilisation centrale (Convergences PP, 4 questions), à J2 et 6 mois",
+      "value": null,
+      "quote": "Postoperative pain trajectories derived from and central sensitization symptoms (Convergences PP) Score Convergence PP is a questionnaire with 4 questions",
+      "source_path": "protocolSection.outcomesModule.primaryOutcomes[8].description"
+    },
+    {
+      "id": "f21",
+      "category": "outcome_secondary",
+      "statement": "Critère secondaire : prévalence de la douleur chronique post-chirurgicale à 3 et 6 mois",
+      "value": null,
+      "quote": "Prevalence of chronic postsurgical pain",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[0].measure"
+    },
+    {
+      "id": "f22",
+      "category": "outcome_secondary",
+      "statement": "Critère secondaire : corrélation entre trajectoires de douleur et DCPC à 3 mois",
+      "value": null,
+      "quote": "Correlation between pain trajectories and CPSP",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[2].measure"
+    },
+    {
+      "id": "f23",
+      "category": "outcome_secondary",
+      "statement": "Critère secondaire : valeur prédictive des paramètres QST (préopératoire et J2) pour la DCPC à 3 et 6 mois",
+      "value": null,
+      "quote": "Predictive value of perioperative QST parameters (preoperative and postoperative day 2) for CPSP",
+      "source_path": "protocolSection.outcomesModule.secondaryOutcomes[3].description"
+    },
+    {
+      "id": "f24",
+      "category": "inclusion",
+      "statement": "Inclusion : âge ≥ 18 ans",
+      "value": ">=18 years",
+      "quote": "Age ≥ 18 years",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f25",
+      "category": "inclusion",
+      "statement": "Inclusion : endométriose confirmée par imagerie",
+      "value": null,
+      "quote": "Imaging-confirmed endometriosis",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f26",
+      "category": "inclusion",
+      "statement": "Inclusion : traitement chirurgical programmé de l'endométriose",
+      "value": null,
+      "quote": "Scheduled surgical treatment for endometriosis",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f27",
+      "category": "inclusion",
+      "statement": "Inclusion : affiliation à la Sécurité sociale française",
+      "value": null,
+      "quote": "Affiliation to the French Social Security system",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f28",
+      "category": "inclusion",
+      "statement": "Inclusion : consentement éclairé écrit",
+      "value": null,
+      "quote": "Written informed consent obtained",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f29",
+      "category": "exclusion",
+      "statement": "Exclusion : patientes sous protection juridique",
+      "value": null,
+      "quote": "Patients under legal protection (guardians or curators)",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f30",
+      "category": "exclusion",
+      "statement": "Exclusion : antécédents de troubles psychiatriques",
+      "value": null,
+      "quote": "History of psychiatric disorders",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f31",
+      "category": "exclusion",
+      "statement": "Exclusion : maladies neurodégénératives",
+      "value": null,
+      "quote": "Neurodegenerative diseases",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f32",
+      "category": "exclusion",
+      "statement": "Exclusion : incapacité à auto-évaluer la douleur par échelle numérique",
+      "value": null,
+      "quote": "Inability to self-assess pain using a numerical rating scale",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f33",
+      "category": "exclusion",
+      "statement": "Exclusion : patientes non francophones",
+      "value": null,
+      "quote": "Non-French-speaking patients",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f34",
+      "category": "exclusion",
+      "statement": "Exclusion : grossesse ou allaitement",
+      "value": null,
+      "quote": "Pregnancy or breastfeeding",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f35",
+      "category": "exclusion",
+      "statement": "Exclusion : refus de participer",
+      "value": null,
+      "quote": "Refusal to participate",
+      "source_path": "protocolSection.eligibilityModule.eligibilityCriteria"
+    },
+    {
+      "id": "f36",
+      "category": "population",
+      "statement": "Population : femmes uniquement",
+      "value": null,
+      "quote": "FEMALE",
+      "source_path": "protocolSection.eligibilityModule.sex"
+    },
+    {
+      "id": "f37",
+      "category": "population",
+      "statement": "Patientes opérées pour endométriose au CHRU d'Amiens",
+      "value": null,
+      "quote": "Patients operated for endometriosis in CHRU Amiens",
+      "source_path": "protocolSection.eligibilityModule.studyPopulation"
+    },
+    {
+      "id": "f38",
+      "category": "population",
+      "statement": "Échantillonnage non probabiliste",
+      "value": null,
+      "quote": "NON_PROBABILITY_SAMPLE",
+      "source_path": "protocolSection.eligibilityModule.samplingMethod"
+    },
+    {
+      "id": "f39",
+      "category": "location",
+      "statement": "Site : CHU Amiens-Picardie (Amiens, France)",
+      "value": null,
+      "quote": "CHU Amiens-Picardie",
+      "source_path": "protocolSection.contactsLocationsModule.locations[0].facility"
+    },
+    {
+      "id": "f40",
+      "category": "enrollment",
+      "statement": "Effectif estimé (nombre non fourni)",
+      "value": null,
+      "quote": "ESTIMATED",
+      "source_path": "protocolSection.designModule.enrollmentInfo.type"
+    }
+  ],
+  "rejected_facts": [],
+  "readability": {
+    "original": {
+      "lang": "en",
+      "score": 0.0,
+      "raw_score": -6.31,
+      "level": "university_graduate",
+      "method": "flesch_reading_ease",
+      "approximate": true,
+      "words": 149
+    },
+    "simple": {
+      "lang": "fr",
+      "score": 54.08,
+      "raw_score": 54.08,
+      "level": "grade_10_12",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 397
+    },
+    "detailed": {
+      "lang": "fr",
+      "score": 44.53,
+      "raw_score": 44.53,
+      "level": "university",
+      "method": "kandel_moles",
+      "approximate": true,
+      "words": 586
+    }
+  },
+  "verification": {
+    "simple": {
+      "fact_sentences_checked": 30,
+      "fact_sentences_validated": 30,
+      "fact_sentences_flagged": 0
+    },
+    "detailed": {
+      "fact_sentences_checked": 31,
+      "fact_sentences_validated": 31,
+      "fact_sentences_flagged": 0
+    },
+    "facts_extracted": 40,
+    "quotes_found_in_registry": 40
+  },
+  "hidden_simple_sentences": 0,
+  "simple_text_issues": [],
+  "sentence_lengths": {
+    "simple": {
+      "sentence_count": 33,
+      "mean_sentence_words": 12.03,
+      "max_sentence_words": 21,
+      "sentences_over_15_words": 7
+    },
+    "detailed": {
+      "sentence_count": 36,
+      "mean_sentence_words": 16.28,
+      "max_sentence_words": 40,
+      "sentences_over_15_words": 17
+    }
+  }
+}

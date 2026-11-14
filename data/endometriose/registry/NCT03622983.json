@@ -1,0 +1,277 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT03622983",
+      "orgStudyIdInfo": {
+        "id": "PELVIMASS2"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2016-A00613-48",
+          "type": "OTHER",
+          "domain": "ID-RCB"
+        }
+      ],
+      "organization": {
+        "fullName": "Centre Hospitalier Intercommunal Creteil",
+        "class": "OTHER"
+      },
+      "briefTitle": "Cohort of Patients With Pelvic Gynecological Cancer: Constitution of a Collection of Biological Samples With Radioclinical Characterization",
+      "officialTitle": "Cohort of Patients With Pelvic Gynecological Cancer: Constitution of a Collection of Biological Samples With Radioclinical Characterization",
+      "acronym": "PELVIMASS2"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2022-12",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2017-05-01",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2027-08",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2037-08",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2018-08-01",
+      "studyFirstSubmitQcDate": "2018-08-06",
+      "studyFirstPostDateStruct": {
+        "date": "2018-08-09",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2022-12-20",
+      "lastUpdatePostDateStruct": {
+        "date": "2022-12-21",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Centre Hospitalier Intercommunal Creteil",
+        "class": "OTHER"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The management of pelvic gynecological cancers (PGC) is based on the determination of extension to guide treatments. The biology of the CGP is constantly evolving and personalized medicine adapted to this biology is currently in full development. For example, sequencing ovarian tumors can select patients who can benefit from anti-PARP therapy. There is therefore a need for patients to have biological samples of their tumor. Various studies on ovarian, endometrial and cervical cancer have sought to identify the factors predictive of recurrence of these cancers. The results obtained are very promising. This study will permit to collect biological samples and detailed clinical data that would allow to test hypotheses and develop a personalized medicine based on clinical and biological characteristics of patients.",
+      "detailedDescription": "The management of pelvic gynecological cancers (PGC) is based on the determination of the extension in order to guide the treatments. The biology of PGC is constantly evolving and personalized medicine adapted to this biology is currently in full development. For example, sequencing of ovarian tumors allows selection of patients who may benefit from anti-PARP therapy. There is therefore a need for patients to have biological samples of their tumor. Various studies on ovarian, endometrial and cervical cancer have sought to identify factors that predict recurrence of these cancers. The results have obtained are very promising, but if coordinator team have at our disposal fundamental and translational data related to the prognosis of PGCs, the coordinator team lack access to a biological collection of these cancers that would allow us to test our hypotheses and to develop personalized medicine related to the clinico-biological characteristics of the patients.\n\nEndometriosis is the 1st cause of chronic pelvic pain (25-40% of women suffering during sexual intercourse) and represents the 1st cause of school and work absenteeism. Unfortunately, it is under-diagnosed and too often inappropriately managed. It is considered that 10 to 15% of the female population of reproductive age has endometriosis. This incidence reaches 50% in women with infertility. There are many similarities between deep endometriosis and pelvic cancers, whether on a physiopathological, epidemiological or clinical level. There are therefore many similarities in the surgical management as well as in the research strategies."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Pelvic Neoplasms",
+        "Endometriosis"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": false,
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "bioSpec": {
+        "retention": "SAMPLES_WITH_DNA",
+        "description": "Biomarkers and tumoral samples"
+      },
+      "enrollmentInfo": {
+        "count": 500,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Collection of sample and data",
+          "description": "Collection of biological samples and clinical data",
+          "interventionNames": [
+            "Other: collection of sample and data"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "collection of sample and data",
+          "description": "Recovery of surgical waste during surgery planned in the current care and clinical data collection",
+          "armGroupLabels": [
+            "Collection of sample and data"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "circulating tumor and DNA",
+          "timeFrame": "2 years"
+        },
+        {
+          "measure": "Endometriosis tumor and DNA",
+          "timeFrame": "2 years"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "circulating tumor DNA",
+          "timeFrame": "5 years"
+        },
+        {
+          "measure": "circulating tumor DNA",
+          "timeFrame": "10 years"
+        },
+        {
+          "measure": "circulating Micro RNA",
+          "timeFrame": "2 years"
+        },
+        {
+          "measure": "circulating Micro RNA",
+          "timeFrame": "5 years"
+        },
+        {
+          "measure": "circulating Micro RNA",
+          "timeFrame": "10 years"
+        },
+        {
+          "measure": "circulating cytokines",
+          "timeFrame": "2 years"
+        },
+        {
+          "measure": "circulating cytokines",
+          "timeFrame": "5 years"
+        },
+        {
+          "measure": "circulating cytokines",
+          "timeFrame": "10 years"
+        },
+        {
+          "measure": "Tumoral DNA",
+          "timeFrame": "day of surgery"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Diagnosis of pelvic gynecological cancer posed on initial histological analysis or during recurrence;\n* Or diagnosis of endometriosis on histology or imaging\n* Age ≥ 18 years;\n* Affiliation to the general social security scheme;\n* Consent signed.\n\nExclusion Criteria:\n\n* Refusal of the patient;\n* Non-affiliation to the general social security scheme.",
+      "healthyVolunteers": false,
+      "sex": "FEMALE",
+      "minimumAge": "18 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "patients with pelvic gynecological cancer or with endometriosis",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "centralContacts": [
+        {
+          "name": "Cyril Touboul",
+          "role": "CONTACT",
+          "phone": "0156017000",
+          "phoneExt": "+33",
+          "email": "cyril.touboul@gmail.com"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "CHI Creteil",
+          "status": "RECRUITING",
+          "city": "Créteil",
+          "zip": "94000",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Gregoire Miailhe, MD",
+              "role": "CONTACT",
+              "email": "Gregoire.Miailhe@chicreteil.fr"
+            }
+          ],
+          "geoPoint": {
+            "lat": 48.79266,
+            "lon": 2.46569
+          }
+        },
+        {
+          "facility": "CHU Tenon",
+          "status": "RECRUITING",
+          "city": "Paris",
+          "zip": "75000",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Cyril Touboul",
+              "role": "CONTACT",
+              "email": "cyril.touboul@gmail.com"
+            }
+          ],
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          }
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-11-13"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D010386",
+          "term": "Pelvic Neoplasms"
+        },
+        {
+          "id": "D004715",
+          "term": "Endometriosis"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}

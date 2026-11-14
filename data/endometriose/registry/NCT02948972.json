@@ -1,0 +1,404 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT02948972",
+      "orgStudyIdInfo": {
+        "id": "2015_02"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2015 A01536-43",
+          "type": "OTHER",
+          "domain": "ID-RCB number, ANSM"
+        }
+      ],
+      "organization": {
+        "fullName": "University Hospital, Lille",
+        "class": "OTHER"
+      },
+      "briefTitle": "Impact of Complete Surgery of Colorectal Deep Infiltrating Endometriosis on Fertility",
+      "officialTitle": "Impact of Complete Surgery of Colorectal Deep Infiltrating Endometriosis on Fertility: Complete Surgery + IVF Versus IVF (ENDOFERT)",
+      "acronym": "ENDOFERT"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-04",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2016-11-17",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2026-05",
+        "type": "ESTIMATED"
+      },
+      "completionDateStruct": {
+        "date": "2026-05",
+        "type": "ESTIMATED"
+      },
+      "studyFirstSubmitDate": "2016-10-04",
+      "studyFirstSubmitQcDate": "2016-10-26",
+      "studyFirstPostDateStruct": {
+        "date": "2016-10-31",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2026-04-17",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-04-22",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "University Hospital, Lille",
+        "class": "OTHER"
+      },
+      "collaborators": [
+        {
+          "name": "Ministry of Health, France",
+          "class": "OTHER_GOV"
+        }
+      ]
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The ENDOFERT Study is an open, multicenter, randomized, parallel-group, controlled trial. This study includes patients presenting colorectal DIE and infertility. Patients will be randomized in two parallel-groups; one group underwent complete surgery of colorectal DIE prior to ART and the other group underwent ART alone (ratio 1:1)"
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Endometriosis",
+        "Infertility"
+      ],
+      "keywords": [
+        "deep infiltrating endometriosis",
+        "endometriosis surgery",
+        "In vitro fertilization"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "NA"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 120,
+        "type": "ESTIMATED"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "complete surgery",
+          "type": "EXPERIMENTAL",
+          "description": "Prior surgery 3 months before IVF followup 1, 6 12 and 24 month after surgery",
+          "interventionNames": [
+            "Procedure: complete surgery",
+            "Procedure: In vitro fertilization without surgery"
+          ]
+        },
+        {
+          "label": "In vitro fertilization without surgery",
+          "type": "ACTIVE_COMPARATOR",
+          "description": "IVF without endometriosis surgery follow up 6, 12 and 24 month after inclusion.",
+          "interventionNames": [
+            "Procedure: In vitro fertilization without surgery"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "PROCEDURE",
+          "name": "complete surgery",
+          "description": "complete surgery of colorectal deep infiltrating endometriosis",
+          "armGroupLabels": [
+            "complete surgery"
+          ]
+        },
+        {
+          "type": "PROCEDURE",
+          "name": "In vitro fertilization without surgery",
+          "description": "IVF without endometriosis surgery",
+          "armGroupLabels": [
+            "In vitro fertilization without surgery",
+            "complete surgery"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Clinical pregnancy after 2 IVF cycles",
+          "description": "Clinical pregnancy is defined as pregnancy at 6 weeks of gestation with ultrasound echographic confirmation.\n\nAn IVF cycle is defined as the transfer of all the embryos created via IVF after 1 oocytes puncture until a pregnancy confirmation or until the failure of the last embryo transfer. 2 embryos are transferred for each transfer steps.\n\nThe length of one cycle depend on the number of embryo transfer steps. It is usually between 2 and 9 months.",
+          "timeFrame": "At the end of the 2nd IVF cycle (therefore at 6 weeks after each embryo transfer)"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "predictive factors",
+          "description": "The expected predictive factors observed according to the fecundity status after 2 IVF cycles\n\nAn IVF cycle is defined as the transfer of all the embryos created via IVF after 1 oocytes puncture until a pregnancy confirmation or until the failure of the last embryo transfer. 2 embryos are transferred for each transfer steps.\n\nThe length of one cycle depend on the number of embryo transfer steps. It is usually between 2 and 9 months.",
+          "timeFrame": "At the end of the 2nd IVF cycle"
+        },
+        {
+          "measure": "Clinical pregnancy rate after 1st IVF cycle",
+          "description": "Clinical pregnancy is defined as pregnancy at 6 weeks of gestation with ultrasound echographic confirmation.\n\nAn IVF cycle is defined as the transfer of all the embryos created via IVF after 1 oocytes puncture until a pregnancy confirmation or until the failure of the last embryo transfer. 2 embryos are transferred for each transfer steps.\n\nThe length of one cycle depend on the number of embryo transfer steps. It is usually between 2 and 9 months.",
+          "timeFrame": "At the end of the 1st IVF cycle (therefore at 6 weeks after each embryo transfer)"
+        },
+        {
+          "measure": "Clinical pregnancy rate per embryo transferred",
+          "description": "Clinical pregnancy is defined as pregnancy at 6 weeks of gestation with ultrasound echographic confirmation.\n\nAn IVF cycle is defined as the transfer of all the embryos created via IVF after 1 oocytes puncture until a pregnancy confirmation or until the failure of the last embryo transfer. 2 embryos are transferred for each transfer steps.\n\nThe length of one cycle depend on the number of embryo transfer steps. It is usually between 2 and 9 months.",
+          "timeFrame": "At the end of the 2nd IVF cycle (therefore at 6 weeks after each embryo transfer)"
+        },
+        {
+          "measure": "The IVF complication",
+          "description": "rate of hyperstimulation, superinfection, worsening of pain and hospitalization related to IVF procedures in each group.",
+          "timeFrame": "24 months after surgery or inclusion in \"IVF without surgery\" group"
+        },
+        {
+          "measure": "perioperative complications",
+          "description": "Complications rate of perioperative surgical excision according to the CLAVIEN-DINDO grading system and to the Comprehensive Complication Index",
+          "timeFrame": "24 months after surgery"
+        },
+        {
+          "measure": "The cumulative IVF cycle cancellation rate",
+          "description": "The cumulative IVF cycle cancellation rate in each group.\n\nAn IVF cycle is defined as the transfer of all the embryos created via IVF after 1 oocytes puncture until a pregnancy confirmation or until the failure of the last embryo transfer. 2 embryos are transferred for each transfer steps.\n\nThe length of one cycle depend on the number of embryo transfer steps. It is usually between 2 and 9 months.",
+          "timeFrame": "At the end of the 2nd IVF cycle"
+        },
+        {
+          "measure": "Endometriosis Health Profile -5 (short form / EHP5)",
+          "description": "Evolution of quality life scores in each group",
+          "timeFrame": "during inclusion, 6, 12 and 24 months after surgery or inclusion in \"IVF without surgery\" group"
+        },
+        {
+          "measure": "Gastrointestinal Quality of Life Index. (GIQLI)",
+          "description": "Evolution of quality life scores in each group",
+          "timeFrame": "during inclusion, 6, 12 and 24 months after surgery or inclusion in \"IVF without surgery\" group"
+        },
+        {
+          "measure": "Short Form (36) Health Survey _ SF 36",
+          "description": "Evolution of quality life scores in each group",
+          "timeFrame": "during inclusion, 6, 12 and 24 months after surgery or inclusion in \"IVF without surgery\" group"
+        },
+        {
+          "measure": "Evaluation of hemorrhagic, digestive, urinary symptoms Dysmenorrhea and pains not related to menstruation",
+          "description": "* Dysmenorrhea and pains not related to menstruation will be evaluated by Visual Analog Scale (VAS)\n* Evolution of the hemorrhagic, digestive and urinary symptoms at 6, 12 and 24 months",
+          "timeFrame": "during inclusion, 6, 12 and 24 months after surgery or inclusion in \"IVF without surgery\" group"
+        },
+        {
+          "measure": "Knowles Eccersley Scott Symptom (KESS) score",
+          "description": "Evolution of the bowel function score KESS",
+          "timeFrame": "during inclusion, 6, 12 and 24 months after surgery or inclusion in \"IVF without surgery\" group"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Primary and secondary infertility\n* Indication for IVF\n* Persistent pain related to endometriosis with analgesic medical treatment failure\n* Persistent pain including at least one of the following digestive symptoms related to endometriosis: Dyschesia / Sub-occlusive syndrome / Rectal bleeding / Painful defecation\n* Colorectal deep infiltrating endometriosis : Whatever lesion size / With at least rectal serosal involvement / Confirmed by MRI and 1 different investigation: vaginal ultrasound echography or coloscopic CT scan or rectal endoscope ultrasound\n* Eligible for DIE surgery\n\nExclusion Criteria:\n\n* Contraindication to pregnancy or to IVF\n* Viral risk\n* Previous IVF cycle(s)\n* Previous colorectal surgery\n* Need of myomectomy during surgery\n* The use of oocytes donor",
+      "healthyVolunteers": false,
+      "sex": "FEMALE",
+      "minimumAge": "18 Years",
+      "maximumAge": "38 Years",
+      "stdAges": [
+        "ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "centralContacts": [
+        {
+          "name": "Pierre Collinet, MD,PhD",
+          "role": "CONTACT",
+          "phone": "+33 320444676",
+          "phoneExt": "+33",
+          "email": "pierre.collinet@chru-lille.fr"
+        }
+      ],
+      "overallOfficials": [
+        {
+          "name": "Pierre Collinet, MD, PhD",
+          "affiliation": "University Hospital, Lille",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "CHU",
+          "status": "RECRUITING",
+          "city": "Clermont-Ferrand",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Michel CANIS, MD",
+              "role": "PRINCIPAL_INVESTIGATOR"
+            }
+          ],
+          "geoPoint": {
+            "lat": 45.77969,
+            "lon": 3.08682
+          }
+        },
+        {
+          "facility": "Hôpital Jeanne de Flandres, CHRU",
+          "status": "RECRUITING",
+          "city": "Lille",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Pierre Collinet, MD,PhD",
+              "role": "PRINCIPAL_INVESTIGATOR"
+            }
+          ],
+          "geoPoint": {
+            "lat": 50.63391,
+            "lon": 3.05512
+          }
+        },
+        {
+          "facility": "AP-HP, Hôpital Tenon",
+          "status": "RECRUITING",
+          "city": "Paris",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Marcos BALLESTER, MD",
+              "role": "PRINCIPAL_INVESTIGATOR"
+            }
+          ],
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          }
+        },
+        {
+          "facility": "CHU",
+          "status": "RECRUITING",
+          "city": "Poissy",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Arnaud FAUCONNIER, MD",
+              "role": "PRINCIPAL_INVESTIGATOR"
+            }
+          ],
+          "geoPoint": {
+            "lat": 48.92902,
+            "lon": 2.04952
+          }
+        },
+        {
+          "facility": "CHU",
+          "status": "RECRUITING",
+          "city": "Rouen",
+          "country": "France",
+          "contacts": [
+            {
+              "name": "Horace ROMAN, MD",
+              "role": "PRINCIPAL_INVESTIGATOR"
+            }
+          ],
+          "geoPoint": {
+            "lat": 49.44313,
+            "lon": 1.09932
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "29097291",
+          "type": "RESULT",
+          "citation": "Ledu N, Rubod C, Piessen G, Roman H, Collinet P. Management of deep infiltrating endometriosis of the rectum: Is a systematic temporary stoma relevant? J Gynecol Obstet Hum Reprod. 2018 Jan;47(1):1-7. doi: 10.1016/j.jogoh.2017.10.005. Epub 2017 Oct 31."
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-11-13"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D004715",
+          "term": "Endometriosis"
+        },
+        {
+          "id": "D007246",
+          "term": "Infertility"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D005307",
+          "term": "Fertilization in Vitro"
+        },
+        {
+          "id": "D013514",
+          "term": "Surgical Procedures, Operative"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D027724",
+          "term": "Reproductive Techniques, Assisted"
+        },
+        {
+          "id": "D012099",
+          "term": "Reproductive Techniques"
+        },
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        },
+        {
+          "id": "D008919",
+          "term": "Investigative Techniques"
+        }
+      ]
+    }
+  },
+  "hasResults": false
+}
