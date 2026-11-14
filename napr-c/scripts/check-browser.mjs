@@ -28,7 +28,7 @@ for(const kind of process.argv.slice(2).length?process.argv.slice(2):['chromium'
   await page.locator('[data-action="intro"]').click();
   await page.locator('dialog [data-action="restart"]').click();
   assert.equal(await page.locator('dialog[open]').count(),0);
-  await answer(page,'me');await answer(page,'type2');await answer(page,'55–64');await answer(page,'Lyon');await answer(page,'near');
+  await page.locator('[data-action="start"][data-value="type2"]').click();await answer(page,'55–64');await answer(page,'Lyon');await answer(page,'near');
   const count=await page.locator('.study-list .study-card').count();
   assert.ok(count>0&&count<18,'Near preference narrows results');
   assert.equal(await page.locator('.waiting:not([open])').count(),1);

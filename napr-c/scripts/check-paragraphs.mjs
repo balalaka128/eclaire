@@ -25,7 +25,7 @@ try {
   await page.goto('http://127.0.0.1:4331', { waitUntil: 'networkidle' });
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.locator('[data-action="start"][data-value="type2"]').click();
-  for (const value of ['me', 'type2', '55–64', 'Lyon', 'any']) {
+  for (const value of ['55–64', 'Lyon', 'any']) {
     await page.locator(`[data-action="answer"][data-value="${value}"]`).click();
   }
   for (const id of ids) {

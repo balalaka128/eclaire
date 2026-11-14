@@ -1,6 +1,9 @@
 import {webkit,chromium} from 'playwright';
 import assert from 'node:assert/strict';
-import {mkdir,writeFile} from 'node:fs/promises';
+import {mkdir,writeFile,readFile} from 'node:fs/promises';
+const approvedCopy=JSON.parse(await readFile(new URL('../src/copy.json',import.meta.url),'utf8'));
+const closeCopy=JSON.parse(await readFile(new URL('../src/close-copy.json',import.meta.url),'utf8'));
+const clean=text=>text.replace(/[\u00a0\u202f]/g,' ');
 await mkdir('.tmp',{recursive:true});
 const results=[];
 for(const name of ['webkit','chromium']){
@@ -12,8 +15,8 @@ for(const name of ['webkit','chromium']){
  const fresh=async()=>{await page.goto('http://127.0.0.1:4331',{waitUntil:'networkidle'});};
  const answer=async v=>{await page.waitForTimeout(750);await page.locator(`[data-action="answer"][data-value="${v}"]`).click();};
  const journey=async(who='me',diagnosis='type2',city='Lyon',preference='any')=>{
-  await fresh();await page.locator(`[data-action="start"][data-value="${who==='me'?'type2':'close'}"]`).click();if(who==='me')await answer('me');
-  for(const v of [diagnosis,'55–64',city,preference])await answer(v);
+  await fresh();await page.locator(`[data-action="start"][data-value="${who==='me'?'type2':'close'}"]`).click();if(who==='me'&&diagnosis!=='type2'){await page.locator('[data-action="route"][data-value="0"]').click();await answer('me');}
+  for(const v of [...(who==='close'||diagnosis!=='type2'?[diagnosis]:[]),'55–64',city,preference])await answer(v);
  };
  // 1: explicit contradiction does not survive the full UI flow.
  await journey();assert.equal(await page.locator('.card-open[data-value="NCT05325710"]').count(),0);
@@ -31,15 +34,15 @@ for(const name of ['webkit','chromium']){
  await fresh();const question='est-ce que je peux arrêter la metformine ?';
  await page.locator('#message').fill(question);await page.locator('#composer .send').click();
  await page.locator('#reply [data-action="questions"]').click();assert.equal(await page.locator('.saved-study').count(),0);
- assert.ok((await page.locator('.questions-list').innerText()).replaceAll('\u00a0',' ').includes(question));
- await page.locator('[data-action="print"]').click();assert.ok((await page.locator('#print-sheet').innerText()).includes(question));
+ assert.ok((await page.locator('.questions-list').innerText()).replace(/[\u00a0\u202f]/g,' ').includes(question));
+ await page.locator('[data-action="print"]').click();assert.ok((await page.locator('#print-sheet').innerText()).replace(/[\u00a0\u202f]/g,' ').includes(question));
  await page.locator('[data-action="home"]').click();await page.locator('[data-action="unknown"]').click();
- await page.locator('[data-action="print-unknown"]').click();assert.ok((await page.locator('#print-sheet').innerText()).includes(question));
+ await page.locator('[data-action="print-unknown"]').click();assert.ok(!(await page.locator('#print-sheet').innerText()).replace(/[\u00a0\u202f]/g,' ').includes(question));assert.equal(await page.locator('#print-sheet li').count(),3);
  await page.waitForTimeout(700);await page.screenshot({path:`.tmp/${name}-round1-unknown.png`,scale:'css'});
  // 4, 5, 7, 10: relative-aware content, honest source counts, no repeated caveat, readable evidence.
  await journey('close');await page.locator('.card-open[data-value="NCT07064473"]').click();
  await page.locator('[data-action="term"][data-value="placebo"]').first().click();
- const placebo=await page.locator('.dialog-content').innerText();assert.ok(placebo.includes('votre proche'));assert.ok(!/Vous pourriez|vos soins habituels/.test(placebo));
+ const placebo=await page.locator('.dialog-content').innerText();assert.ok(placebo.includes('votre proche'));for(const text of approvedCopy.glossary.placebo)assert.ok(clean(placebo).includes(closeCopy[text]||text),'Use supplied glossary copy verbatim, including its approved relative variant when supplied');
  await page.waitForTimeout(700);await page.screenshot({path:`.tmp/${name}-round1-relative.png`,scale:'css'});await page.locator('dialog [data-action="close"]').click();
  const doctorSection=page.locator('.section-accordion').filter({has:page.locator('summary',{hasText:'Que demander'})});
  await doctorSection.locator(':scope>summary').click();
@@ -73,7 +76,7 @@ for(const name of ['webkit','chromium']){
  await page.locator('#tile-test .verified-phrase[data-cite]').first().click();assert.equal(await page.locator('dialog').evaluate(e=>getComputedStyle(e,'::backdrop').backgroundColor),'rgb(247, 245, 237)');assert.ok((await page.locator('dialog').evaluate(e=>getComputedStyle(e,'::backdrop').backgroundImage)).includes('rgba(25, 48, 78, 0.45)'));
  await page.waitForTimeout(700);await page.screenshot({path:`.tmp/${name}-round1-source.png`,scale:'css'});await page.locator('dialog [data-action="close"]').click();
  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
- await fresh();await page.locator('[data-action="start"][data-value="type2"]').click();await answer('me');await answer('type2');
+ await fresh();await page.locator('[data-action="start"][data-value="type2"]').click();
  assert.match(await page.locator('.counter-caption').innerText(),/^\d+ études/);assert.equal(await page.locator('.counter-line').count(),0);
  await page.waitForTimeout(700);await page.screenshot({path:`.tmp/${name}-round1-counter.png`,scale:'css'});
  for(const selector of ['.header-note','.question-tag','.talk-top>span'])assert.ok(await page.locator(selector).evaluate(e=>parseFloat(getComputedStyle(e).fontSize))>=13);
