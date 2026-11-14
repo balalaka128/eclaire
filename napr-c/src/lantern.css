@@ -10,6 +10,11 @@
 .lantern-answers .answer{color:#fff5db;background:#293b35e8;border:1px solid #e9d5a280;border-radius:8px;padding:12px 14px;min-height:48px;font-size:18px;line-height:1.15;animation:none;opacity:1}.lantern-answers .answer:hover{background:#496353}.lantern-answers .answer:focus-visible{outline:3px solid #f1c66d;outline-offset:2px}
 .lantern-pocket{position:absolute;bottom:12px;left:20px;right:20px}.shared-pocket{width:100%;min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;text-align:left;border-top:1px solid #e1d2aa66;font-size:18px;line-height:1.25}.shared-pocket>svg{width:35px;height:35px;flex-shrink:0}.shared-pocket>span{flex:1}.pocket-count{min-width:30px;height:30px;display:grid;place-items:center;border-radius:50%;background:#f1c66d;color:#293b35;font-size:17px}.lantern-pocket .shared-pocket{color:#fff5db}
 .lantern-final{padding-top:95px}.lantern-final .primary{background:#f1c66d;color:#293b35;width:100%;min-height:58px}.lantern-composer{margin:20px 0}.lantern-composer .small-note{margin-top:12px}
+/* Reclaim the scene inset for the question field without shrinking touch targets. */
+@media screen and (max-width:480px){
+  .lantern-composer{margin-inline:-12px}
+  .composer{padding-left:8px;gap:1px}
+}
 .flying-light{position:fixed;left:0;top:0;width:12px;height:12px;margin:-6px;border-radius:50%;background:#ffedb6;box-shadow:0 0 13px 7px #f1c66d88;pointer-events:none;z-index:200}
 @media(min-width:760px){.lantern-journey{height:720px;max-height:calc(100svh - 160px);min-height:660px}.lantern-question{left:calc(50% - 250px);right:auto;width:500px}.lantern-counter .digits{font-size:112px;height:112px}.lantern-discover{top:215px}.lantern-pocket{left:auto;width:330px;right:30px;bottom:20px}.lantern-counter .count-label{font-size:23px}.lantern-question h1{font-size:34px}.lantern-final{padding-top:50px}}
 @media(max-width:759px){.screen.talk{padding-top:10px}.screen.talk:has(.lantern-journey){padding-left:12px;padding-right:12px}.lantern-journey:has(.lantern-answers.two-columns){min-height:700px}.lantern-journey:has([data-value="Brest"]) .lantern-question{bottom:92px}.lantern-journey:has([data-value="Brest"]) .lantern-discover{top:130px}.lantern-journey:has([data-value="Brest"]) .lantern-meta{margin-bottom:2px}.lantern-journey:has([data-value="Brest"]) h1{margin-bottom:12px}}
