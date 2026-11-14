@@ -17,7 +17,7 @@ test('HTTP awaits asynchronous storage and preserves conflict/error responses',a
 });
 test('plain Node function: shared session, stale vote, dedup, hall-only reset and parsed Vercel body',async()=>{
  const server=createServer(handler);await new Promise(r=>server.listen(4341,'127.0.0.1',r));const origin=`http://127.0.0.1:${server.address().port}`;
- const request=async(action,body,host=false)=>{const r=await fetch(`${origin}/api/votes?session=test&action=${action}`,{method:body?'POST':'GET',headers:body?{'Content-Type':'application/json',...(host?{'X-Eclaire-Host':'salle',Referer:origin+'/salle?session=test',Origin:origin}:{})}:undefined,body:body?JSON.stringify(body):undefined});return {status:r.status,data:await r.json()};};
+ const request=async(action,body,host=false)=>{const r=await fetch(`${origin}/api/votes?session=test&action=${action}`,{method:body?'POST':'GET',headers:body?{'Content-Type':'application/json',...(host?{'X-Eclaire-Host':'salle',Referer:origin+'/salle?session=test',Origin:origin}:{Referer:origin+'/vote',Origin:origin})}:undefined,body:body?JSON.stringify(body):undefined});return {status:r.status,data:await r.json()};};
  try{
   const initial=(await request('summary')).data;
   const q=(await request('advance',{question:initial.question,choice:'michel'},true)).data.question;
@@ -30,14 +30,14 @@ test('plain Node function: shared session, stale vote, dedup, hall-only reset an
   assert.equal((await request('send',{question:q,choice:'type2',voterId:'b'})).status,409);
   assert.equal((await request('send',{question:'age:1',choice:'55',voterId:'a'})).status,200);
   const reset=await request('reset',{},true);assert.equal(reset.status,200);assert.equal(reset.data.total,0);
-  let result;await handler({url:'/api/votes?session=vercel&action=send',method:'POST',headers:{host:'test'},body:{question:'old',choice:'type2',voterId:'x'}},{writeHead(status){result=status;},end(){}});assert.equal(result,409);
+  let result;await handler({url:'/api/votes?session=vercel&action=send',method:'POST',headers:{host:'test',referer:'http://test/vote'},body:{question:'old',choice:'type2',voterId:'x'}},{writeHead(status){result=status;},end(){}});assert.equal(result,409);
  }finally{await new Promise(r=>server.close(r));}
 });
 test('HTTP restores the room and current-phone vote, with atomic concurrent host transitions',async()=>{
  const server=createServer(handler);await new Promise(resolve=>server.listen(4342,'127.0.0.1',resolve));
  const origin=`http://127.0.0.1:${server.address().port}`,session=`restore-${Date.now()}`;
  const request=async(action='summary',body,voterId)=>{
-  const response=await fetch(`${origin}/api/votes?session=${session}&action=${action}${voterId?'&voterId='+voterId:''}`,{method:body?'POST':'GET',headers:body?{'Content-Type':'application/json','X-Eclaire-Host':'salle',Referer:origin+'/salle',Origin:origin}:undefined,body:body?JSON.stringify(body):undefined});
+  const response=await fetch(`${origin}/api/votes?session=${session}&action=${action}${voterId?'&voterId='+voterId:''}`,{method:body?'POST':'GET',headers:body?{'Content-Type':'application/json','X-Eclaire-Host':'salle',Referer:origin+(action==='send'?'/vote':'/salle'),Origin:origin}:undefined,body:body?JSON.stringify(body):undefined});
   return {status:response.status,data:await response.json()};
  };
  try{
@@ -68,5 +68,24 @@ test('animateur can advance and reset; vote and foreign origins cannot control t
   const next=await request('/animateur','advance',{question:initial.data.question,choice:'michel'});assert.equal(next.status,200);assert.equal(next.data.room.stage,'diagnosis');
   assert.equal((await request('/vote','reset',{})).status,403);
   assert.equal((await request('/animateur','reset',{},'https://example.org')).status,403);
+ }finally{await new Promise(r=>server.close(r));}
+});
+
+test('join and send require same-origin vote referrer; join is idempotent',async()=>{
+ const server=createServer(handler);await new Promise(r=>server.listen(0,'127.0.0.1',r));
+ const origin=`http://127.0.0.1:${server.address().port}`;
+ const request=async(action,body,ref=origin+'/vote',requestOrigin=origin)=>{
+  const r=await fetch(`${origin}/api/votes?session=join-api&action=${action}`,{method:'POST',headers:{'Content-Type':'application/json',Referer:ref,Origin:requestOrigin},body:JSON.stringify(body)});
+  return {status:r.status,data:await r.json()};
+ };
+ try{
+  for(const action of ['join','send']){
+   for(const ref of ['https://example.org/vote',origin+'/salle',origin+'/animateur',origin+'/vote/other',''])assert.equal((await request(action,{voterId:'one'},ref)).status,403);
+   assert.equal((await request(action,{voterId:'one'},origin+'/vote','https://example.org')).status,403);
+  }
+  for(const voterId of ['', 'x'.repeat(121)])assert.equal((await request('join',{voterId})).status,400);
+  for(const ref of [origin+'/vote',origin+'/vote/?session=join-api']){
+   const result=await request('join',{voterId:'one'},ref);assert.equal(result.status,200);assert.equal(result.data.connected,1);assert.equal(result.data.chosen,0);
+  }
  }finally{await new Promise(r=>server.close(r));}
 });

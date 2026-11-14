@@ -8,9 +8,10 @@ const session=sessionName();
 let summary:VoteSummary|undefined,busy=false,disposed=false;
 let timer:ReturnType<typeof setTimeout>;
 document.title=t('title');document.body.classList.add('room-mode');
-$('#app').innerHTML=`<main class="animateur"><p class="host-stage" aria-live="polite"></p><button class="host-next primary" disabled>${t('hostNext')}</button><p class="connection" role="status">${t('connecting')}</p><button class="host-reset">${t('hostReset')}</button></main>`;
+$('#app').innerHTML=`<main class="animateur"><p class="host-stage" aria-live="polite"></p><button class="host-next primary" disabled>${t('hostNext')}</button><div class="session-counts" aria-live="polite"><div><strong data-connected>0</strong><small>${t('roomConnected')}</small></div><div><strong data-chosen>0</strong><small>${t('roomChosen')}</small></div></div><p class="connection" role="status">${t('connecting')}</p><button class="host-reset">${t('hostReset')}</button></main>`;
 const next=$<HTMLButtonElement>('.host-next'),restart=$<HTMLButtonElement>('.host-reset');
 function render(){
+ $('[data-connected]').textContent=String(summary?.connected||0);$('[data-chosen]').textContent=String(summary?.chosen||0);
  next.disabled=busy||!summary||summary.room.stage==='done';restart.disabled=busy;
  $('.host-stage').textContent=summary?(voteQuestion(summary.question)?.title||t(summary.room.stage==='intro'?'salleTitle':'voteFinalText')):'';
 }

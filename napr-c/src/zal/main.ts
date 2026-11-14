@@ -3,13 +3,13 @@ import qr from 'qrcode-generator';
 import approvedCopy from '../copy.json';
 import {t,$,brand,esc,fly,elementCenter,updateCounter,dialog,countText,playMotion,reduced} from '../ui';
 import {LanternScene} from '../igra/scene';import {Pocket} from '../igra/pocket';import {selectStudies,roomFilters} from '../world-rules.mjs';import {renderProductCards} from '../product-bridge';
-import {getSummary,reset,sessionName,type VoteSummary} from '../votes';import {voteQuestion} from '../questions';import {portrait} from './portraits';import type {Study,Filters} from '../game-types';
+import {getSummary,reset,sessionName,type VoteSummary} from '../votes';import {voteQuestion} from '../questions';import type {Study,Filters} from '../game-types';
 
 export async function mountSalle(app:HTMLElement=$('#app')){
 document.title=t('title');document.body.classList.add('room-mode','presentation-mode');
-const session=sessionName();let studies:Study[]=[],world:any,scene:LanternScene;let summary:VoteSummary={question:'',counts:{},total:0,room:{stage:'intro',hero:'michel',answers:{}}};let chosen='michel',kind='intro',filters:Filters={},busy=false,disposed=false,pollTimer:ReturnType<typeof setTimeout>;let lastCounts:Record<string,number>={};
+const session=sessionName();let studies:Study[]=[],world:any,scene:LanternScene;let summary:VoteSummary={question:'',counts:{},total:0,connected:0,chosen:0,room:{stage:'intro',hero:'michel',answers:{}}};let chosen='michel',kind='intro',filters:Filters={},busy=false,disposed=false,pollTimer:ReturnType<typeof setTimeout>;let lastCounts:Record<string,number>={};
 const url=new URL('/vote',location.origin);url.searchParams.set('session',session);
-app.innerHTML=`<main class="hall" inert><section class="journey"><div class="lantern-scene" data-phase="0"><canvas aria-label="${t('canvasLabel')}"></canvas></div><header>${brand()}<span>${t('subtitle')}</span></header><section class="hall-intro" hidden><h1>${t('salleTitle')}</h1><article class="michel-card"><span class="hero-portrait">${portrait('michel')}</span><p>${t('salleIntro')}</p></article></section><div class="counter-wrap" hidden><div class="counter" aria-live="polite"><div class="digits"></div><p class="count-label"></p></div><div class="chapter"><span></span><b>${t('lightHint')}</b><span></span></div></div><div class="hall-question" hidden></div><aside class="qr-panel"><div class="qr-code"></div><div><h3>${t('join')}</h3><p>${t('qrHint')}</p><a href="${esc(url.href)}" target="_blank" rel="noopener" aria-label="${t('qrLink')}">${esc(url.href)}</a><span class="vote-total">${countText(0,'room_votes')}</span></div></aside><div class="pocket-host"></div><div class="connection" role="status"></div></section><section class="results" hidden></section></main>`;
+app.innerHTML=`<main class="hall" inert><section class="journey"><div class="lantern-scene" data-phase="0"><canvas aria-label="${t('canvasLabel')}"></canvas></div><header>${brand()}<span>${t('subtitle')}</span></header><section class="hall-intro" hidden><h1>${t('salleTitle')}</h1><article class="michel-card"><span class="hero-portrait"><img src="/michel/smile.png" alt="${t('heroMichel')}" width="170" height="170"></span><p>${t('salleIntro')}</p></article></section><div class="counter-wrap" hidden><div class="counter" aria-live="polite"><div class="digits"></div><p class="count-label"></p></div><div class="chapter"><span></span><b>${t('lightHint')}</b><span></span></div></div><div class="hall-question" hidden></div><aside class="qr-panel"><div class="qr-code"></div><div><h3>${t('join')}</h3><p>${t('qrHint')}</p><a href="${esc(url.href)}" target="_blank" rel="noopener" aria-label="${t('qrLink')}">${esc(url.href)}</a><div class="session-counts" aria-live="polite"><div><strong data-connected>0</strong><small>${t('roomConnected')}</small></div><div><strong data-chosen>0</strong><small>${t('roomChosen')}</small></div></div></div></aside><div class="pocket-host"></div><div class="connection" role="status"></div></section><section class="results" hidden></section></main>`;
 const pocket=new Pocket($('.pocket-host'));pocket.button.hidden=true;$('.pocket-host').hidden=true;
 $('.connection').textContent=t('connecting');
 
@@ -24,7 +24,7 @@ function showVotes(next:VoteSummary,animate=false){
  }
  if(next.total>summary.total){const winner=Object.entries(next.counts).sort((a,b)=>b[1]-a[1])[0]?.[0];if(winner)choose(winner);}
  for(const answer of app.querySelectorAll<HTMLElement>('[data-answer]'))$('.answer-count',answer).textContent=String(next.counts[answer.dataset.answer!]||0);
- summary=next;lastCounts={...next.counts};$('.vote-total').textContent=countText(next.total,'room_votes','voteSingular');
+ summary=next;lastCounts={...next.counts}; $('[data-connected]').textContent=String(next.connected);$('[data-chosen]').textContent=String(next.chosen);
 
 }
 async function poll(){

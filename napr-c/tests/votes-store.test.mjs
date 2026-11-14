@@ -55,3 +55,28 @@ test('room result identifies a voted round for every phone, but not an empty rou
  assert.equal(s.answeredStage,undefined);
  assert.equal(store.reset('result').answeredStage,undefined);
 });
+
+test('connected phones are deduplicated, survive advance, and clear on reset',()=>{
+ const v=new VoteStore();
+ assert.equal(v.join('joined','one').connected,1);
+ assert.equal(v.join('joined','one').connected,1);
+ assert.equal(v.join('joined','two').chosen,0);
+ const q=v.advance('joined',v.summary('joined').question,'michel').question;
+ assert.equal(v.vote('joined',q,'type2','one').chosen,1);
+ const raced=v.vote('joined',q,'type2','without-join');
+ assert.equal(raced.connected,3);assert.equal(raced.chosen,2);
+ const advanced=v.advance('joined',q,'type2');
+ assert.equal(advanced.connected,3);assert.equal(advanced.chosen,0);
+ const reset=v.reset('joined');assert.equal(reset.connected,0);assert.equal(reset.chosen,0);
+ assert.equal(v.summary('other').connected,0);
+});
+test('connection IDs and capacity are bounded without rejecting existing phones',()=>{
+ const v=new VoteStore();
+ for(const id of ['', 'x'.repeat(121), undefined])assert.throws(()=>v.join('limit',id),/invalid_vote/);
+ for(let i=0;i<500;i++)v.join('limit',`phone-${i}`);
+ assert.equal(v.join('limit','phone-0').connected,500);
+ assert.throws(()=>v.join('limit','overflow'),/session_full/);
+ const q=v.advance('limit',v.summary('limit').question,'michel').question;
+ assert.throws(()=>v.vote('limit',q,'type2','overflow'),/session_full/);
+ assert.equal(v.vote('limit',q,'type2','phone-0').chosen,1);
+});

@@ -5,3 +5,5 @@ body.room-mode .animateur .host-next{width:100%;min-height:100px;font-size:32px;
 body.room-mode .animateur .host-next:disabled{opacity:.45}
 body.room-mode .animateur .connection{font-size:16px;min-height:24px}
 body.room-mode .animateur .host-reset{margin-top:auto;align-self:center;font-size:14px;text-decoration:underline;padding:16px;color:var(--paper)}
+
+body.room-mode .animateur .session-counts{justify-content:center;margin-top:0}

@@ -13,6 +13,10 @@ export default async function handler(req,res){
   if(req.method!=='POST')return send(405,{error:'method'});
   const host=req.headers.host;
   if(req.headers.origin&&new URL(req.headers.origin).host!==host)return send(403,{error:'origin'});
+  if(action==='join'||action==='send'){
+   let ref;try{ref=new URL(req.headers.referer);}catch{}
+   if(ref?.host!==host||!/^\/vote\/?$/.test(ref.pathname))return send(403,{error:'vote_only'});
+  }
   if(action==='reset'||action==='question'||action==='advance'){
    let ref;try{ref=new URL(req.headers.referer);}catch{}
    if(req.headers['x-eclaire-host']!=='salle'||ref?.host!==host||!/^\/(?:salle|animateur)\/?$/.test(ref.pathname))return send(403,{error:'hall_only'});
@@ -22,6 +26,10 @@ export default async function handler(req,res){
   if(data===undefined){let body='';for await(const chunk of req){body+=chunk;if(body.length>2048)return send(413,{error:'size'});}data=JSON.parse(body||'{}');}
   else if(typeof data==='string'||Buffer.isBuffer(data))data=JSON.parse(String(data));
   if(!data||typeof data!=='object')return send(400,{error:'invalid_body'});
+  if(action==='join'){
+   if(typeof data.voterId!=='string'||!data.voterId.length||data.voterId.length>120)return send(400,{error:'invalid_vote'});
+   return send(200,await store.join(session,data.voterId));
+  }
   if(action==='send'){
    if(![data.question,data.choice,data.voterId].every(v=>typeof v==='string'&&v.length>0&&v.length<=120))return send(400,{error:'invalid_vote'});
    return send(200,await store.vote(session,data.question,data.choice,data.voterId));
@@ -30,5 +38,5 @@ export default async function handler(req,res){
   if(action==='question')return send(200,await store.question(session,data.question));
   if(action==='reset')return send(200,await store.reset(session));
   return send(400,{error:'invalid_action'});
- }catch(e){const message=e.message;send(/duplicate|stale/.test(message)?409:400,{error:message==='invalid_question'?message:/duplicate|stale|invalid_choice/.test(message)?message:'invalid_request'});}
+ }catch(e){const message=e.message;send(/duplicate|stale/.test(message)?409:400,{error:message==='invalid_question'?message:/duplicate|stale|invalid_choice|session_full/.test(message)?message:'invalid_request'});}
 }
