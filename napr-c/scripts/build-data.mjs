@@ -50,13 +50,34 @@ function normalize(registry, content, human = false, disease = 'type2') {
       + (/compar|test|observ|mesur|prélèv|questionnaire|reçoit|reçoivent|prennent|collect|recueil/i.test(text) ? 3 : 0)
       + (!/^(?:Il |Elle |Ils |Elles |Ce |Cette maladie|Son |Ses )/.test(text) ? 2 : 0)
       + (text.length <= 220 ? 1 : 0)
+      - (/tirage au sort|un seul groupe|l'autre groupe/i.test(text) ? 4 : 0)
       - (/[?]|espèr|pourrait|peut aider/i.test(text) ? 6 : 0);
   };
-  const tested = ['armsInterventionsModule', 'descriptionModule'].map(module =>
-    candidates.filter(p => p.original?.some(q => q.quote && q.source_path?.includes(module)))
-      .sort((a,b) => activityScore(b)-activityScore(a))[0]).find(Boolean);
+  const words = text => String(text).normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  // Generic registry labels (especially placebo) must not outrank the actual intervention.
+  const generic = new Set('the and with without for study intervention standard usual care control placebo observational other device treatment therapy group'.split(' '));
+  const interventionNames = (p.armsInterventionsModule?.interventions || []).map(i => words(i.name));
+  const nameTerms = [...new Set(interventionNames.flatMap(name => {
+    const notable = name.split(' ').filter(word => word.length >= 4 && !generic.has(word));
+    return notable.length || /[a-z].*\d|\d.*[a-z]/.test(name) ? [name, ...notable] : [];
+  }))];
+  const mentionsIntervention = candidate => {
+    const text = ` ${words(candidate.display_text)} `;
+    return nameTerms.some(name => text.includes(` ${name} `));
+  };
+  const groupsOnly = candidate => {
+    const text = words(candidate.display_text);
+    const grouping = /\bgroupes?\b|tirage au sort|randomis|reparti|compar.*(?:femmes|personnes|patients|participantes)|soins (?:habituels|conventionnels)/.test(text);
+    // A group sentence can still describe a concrete intervention or sample collection.
+    const concrete = /inject|comprime|gelule|chirurg|operat|ablation|prelev|echantillon|analys|questionnaire|infirmier|atelier|bilan|\bappels?\b|application|capteur|pompe|casque|electri|courant|stimulation|respiration|gestes manuels|\bkit\b/.test(text);
+    return grouping && !mentionsIntervention(candidate) && !concrete;
+  };
+  const tested = candidates.filter(candidate => candidate.original?.some(q => q.quote && q.source_path?.includes('armsInterventionsModule')))
+    .filter(candidate => !groupsOnly(candidate))
+    .sort((a,b) => Number(mentionsIntervention(b))-Number(mentionsIntervention(a)) || activityScore(b)-activityScore(a))[0];
   const study = {
-    id, human, disease: human ? null : disease, tested: tested ? phrase(tested) : null, category: human ? content.category : disease === 'endometriosis' ? approvedCopy.search.diseaseEndometriosis : 'Diabète',
+    id, human, disease: human ? null : disease, ...(tested ? { tested: phrase(tested) } : {}), category: human ? content.category : disease === 'endometriosis' ? approvedCopy.search.diseaseEndometriosis : 'Diabète',
     title: human ? { text: content.title, original: [] } : isValid(content.title) ? phrase(content.title) : { text: id, original: [] },
     summary: human ? { text: content.summary, original: [] } : isValid(content.summary) ? phrase(content.summary) : null,
     sections, type: d.studyType || '', purpose: d.designInfo?.primaryPurpose || '',

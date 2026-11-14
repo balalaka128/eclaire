@@ -22,9 +22,9 @@ test('tested phrases are validated, distinct from summary and preserve all origi
     const valid = raw.sections.flatMap(section => [...(section.simple || []), ...(section.detailed || [])])
       .filter(p => p.status === 'validated' && p.display_text && p.display_text !== s.summary?.text);
     const candidates = module => valid.filter(p => p.original?.some(q => q.quote && q.source_path.includes(module)));
-    const expected = candidates('armsInterventionsModule').length ? candidates('armsInterventionsModule') : candidates('descriptionModule');
-    if (!expected.length) { assert.equal(s.tested, null); continue; }
-    assert.ok(s.tested, s.id);
+    const expected = candidates('armsInterventionsModule');
+    if (!expected.length) { assert.equal(Object.hasOwn(s, 'tested'), false, s.id); continue; }
+    if (!s.tested) { assert.equal(Object.hasOwn(s, 'tested'), false, s.id); continue; }
     assert.ok(expected.some(p => p.display_text === s.tested.text), s.id);
     assert.deepEqual(s.tested.original, expected.find(p => p.display_text === s.tested.text).original);
   }
@@ -68,7 +68,11 @@ test('accent, patient vocabulary, cities, empty and unsupported searches', async
 });
 
 test('tested text describes the study activity rather than generic disease background', () => {
-  assert.match(studies.find(s => s.id === 'NCT07243587').tested.text, /observe|questionnaires|patientes/i);
+  assert.equal(Object.hasOwn(studies.find(s => s.id === 'NCT07243587'), 'tested'), false);
+  assert.equal(Object.hasOwn(studies.find(s => s.id === 'NCT06969391'), 'tested'), false);
+  assert.match(studies.find(s => s.id === 'NCT06864494').tested.text, /ablation/i);
+  assert.match(studies.find(s => s.id === 'NCT06738849').tested.text, /application EkiYou V2/i);
+  assert.match(studies.find(s => s.id === 'NCT07134023').tested.text, /infirmière|atelier|appel|bilan/i);
   assert.match(studies.find(s => s.id === 'NCT06047262').tested.text, /dapansutrile/i);
 });
 

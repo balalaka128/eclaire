@@ -26,7 +26,9 @@
 
 Города взяты из world-rules; Nice, Rennes, Clermont-Ferrand и Rouen добавлены только в расширение searchCities, чтобы не менять кнопки/поведение игры. Bordeaux, Lille, Toulouse, Nantes, Strasbourg и Montpellier уже присутствовали.
 
-`tested` выбирается только из validated разделов, с сохранением всего original, отдельно от summary. Сначала источники armsInterventionsModule, при их отсутствии descriptionModule. Среди подходящих фраз предпочтение отдаётся простому уровню и конкретному описанию наблюдения/вмешательства; вопросы и предположения получают меньший приоритет. Это выбор готового текста, генерации нет. Регрессия на общее описание болезни вместо наблюдения покрыта тестом.
+`tested` выбирается только из validated фраз разделов, отличающихся от summary и имеющих цитату из armsInterventionsModule. Запасной выбор из descriptionModule удалён. Приоритет получают фразы с названием вмешательства из interventions[].name или его заметным словом; сравнение не зависит от регистра и акцентов. Общие служебные названия, включая placebo, не повышают приоритет относительно самого вмешательства. После этого сохраняется предпочтение простого уровня и конкретного описания действия. Упоминания жеребьёвки и распределения групп понижаются; фразы только об устройстве групп, без конкретного вмешательства или действия, исключаются. Если подходящих фраз нет, свойства tested в JSON нет, поэтому строка карточки не показывается. Все original выбранной фразы сохраняются без изменений, новых формулировок нет.
+
+После этой правки tested есть у **62 из 74 ИИ-карточек**, включая **51 из 62 карточек глобального поиска**. У 12 ИИ-карточек поле отсутствует. Состав поиска по-прежнему 62 исследования; его код и вид интерфейса не изменены. Тест проверяет обязательный источник armsInterventionsModule, отсутствие поля при неподходящих источниках, исключение единственной строки об одной группе, выбор ablation и описания приложения EkiYou V2 вместо строки про другую группу.
 
 ## Файлы
 
@@ -92,8 +94,8 @@
 | NCT | Название | Центр / расстояние |
 |---|---|---|
 | NCT07243587 | Endométriose, une maladie qui touche le ventre : un suivi sur 10 ans | Bordeaux / 0 км |
-| NCT06356831 | Boules d'endométriose dans la paroi du ventre : suivre deux traitements | Bordeaux / 0 км |
 | NCT07393295 | De petits courants électriques contre les douleurs du bas-ventre ? | Bordeaux / 0 км |
+| NCT06356831 | Boules d'endométriose dans la paroi du ventre : suivre deux traitements | Bordeaux / 0 км |
 | NCT07119060 | Kyste de l'ovaire et désir d'enfant : 3 opérations comparées | Bordeaux / 0 км |
 | NCT07560852 | Un test de salive pour une maladie liée à l'utérus : quel effet au quotidien ? | Bordeaux / 0 км |
 
