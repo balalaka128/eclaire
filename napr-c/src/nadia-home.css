@@ -5,7 +5,7 @@
   display: grid;
   grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
   gap: 0 36px;
-  align-items: start;
+  align-items: stretch;
   padding: 32px 36px 28px;
   text-align: left;
   border-radius: 24px 24px 48px 24px;
@@ -23,10 +23,9 @@
   opacity: .3;
   transform: translateX(-15%);
 }
-.nadia-app .home .nadia-cover .search-badge { grid-column: 1 / -1; justify-self: start; }
+.home .nadia-search-intro, .home .nadia-search-actions { min-width: 0; }
+.home .nadia-search-actions { display: flex; flex-direction: column; justify-content: flex-end; }
 .nadia-app .home .nadia-cover h1 {
-  grid-column: 1;
-  grid-row: 2;
   margin: 20px 0 14px;
   font-size: 46px;
   line-height: 1.04;
@@ -34,22 +33,17 @@
   text-wrap: balance;
 }
 .nadia-app .home .nadia-cover .nadia-subtitle {
-  grid-column: 1;
-  grid-row: 3;
   font-size: 17px;
   max-width: 31ch;
   line-height: 1.5;
 }
 .nadia-app .home .global-search {
-  grid-column: 2;
-  grid-row: 2;
-  align-self: end;
   flex-direction: column;
   margin: 20px 0 14px;
   gap: 10px;
 }
 .home .nadia-search-field { position: relative; width: 100%; min-width: 0; }
-.nadia-app .home .global-search input { width: 100%; padding-inline: 16px; }
+.nadia-app .home .global-search input { width: 100%; padding-inline: 16px; font-size: 17px; }
 .nadia-app .home .global-search .primary { width: 100%; }
 .home .nadia-placeholder { position: absolute; inset: 0 36px 0 17px; pointer-events: none; color: #63705f; }
 .home .nadia-placeholder-example {
@@ -59,15 +53,15 @@
   align-items: center;
   opacity: 0;
   transform: translateY(7px);
-  font-size: 16px;
+  font-size: 17px;
   white-space: nowrap;
   transition: opacity 320ms ease, transform 320ms var(--curve);
 }
 .home .nadia-placeholder-example.is-current { opacity: 1; transform: translateY(0); }
 .home .has-value .nadia-placeholder { opacity: 0; }
 .nadia-app .home .has-placeholder input::placeholder { color: transparent; }
-.home .nadia-help { grid-column: 2; grid-row: 3; justify-content: flex-start; align-items: center; margin: 0; gap: 8px; }
-.home .nadia-help a { flex: 0 0 auto; font-size: 12px; white-space: nowrap; }
+.home .nadia-help { flex-wrap: wrap; justify-content: flex-start; align-items: center; margin: 0; gap: 0 8px; }
+.home .nadia-help a { flex: 0 1 auto; font-size: 12px; }
 .home .nadia-help > span { flex: none; align-self: center; line-height: 1; }
 .home .nadia-notes { margin: 22px 8px 0; gap: 8px; text-align: left; animation: none; }
 .home .nadia-notes p:first-child { justify-content: flex-start; }
@@ -112,6 +106,11 @@
   .nadia-app .home-arrival:focus-within { transform: translateY(0); }
 }
 
+@media (min-width: 768px) and (max-width: 959px) {
+  .home .nadia-help { flex-direction: column; flex-wrap: nowrap; align-items: flex-start; }
+  .home .nadia-help > span { display: none; }
+}
+
 @media (max-width: 767px) {
   .nadia-app .home .nadia-cover { display: flex; align-items: stretch; padding: 24px 22px 18px; gap: 0; }
   .nadia-app .home .nadia-cover .search-badge { align-self: flex-start; }
@@ -119,7 +118,7 @@
   .nadia-app .home .nadia-cover .nadia-subtitle { max-width: 29ch; font-size: 17px; }
   .nadia-app .home .global-search { align-self: stretch; margin: 22px 0 10px; }
   .nadia-app .home .global-search .primary { min-height: 50px; }
-  .home .nadia-help { flex-direction: column; align-items: flex-start; gap: 0; }
+  .home .nadia-help { flex-direction: column; flex-wrap: nowrap; align-items: flex-start; gap: 0; }
   .home .nadia-help a { justify-content: flex-start; }
   .home .nadia-help > span { display: none; }
   .home .nadia-notes { margin: 20px 2px 0; }

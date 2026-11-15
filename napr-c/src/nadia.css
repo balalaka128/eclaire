@@ -20,7 +20,7 @@
 .nadia-app .global-search input::placeholder { color: #63705f; opacity: 1; }
 .nadia-app .global-search .primary { width: auto; min-width: 116px; min-height: 56px; border-radius: 14px; }
 .nadia-help { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 12px; }
-.nadia-help a { display: inline-flex; align-items: center; min-height: 44px; font-size: 13px; line-height: 1.4; }
+.nadia-help a { display: inline-flex; align-items: center; min-height: 48px; font-size: 13px; line-height: 1.4; }
 .nadia-notes { display: grid; gap: 10px; margin: 22px 10px 0; text-align: center; color: #53604f; }
 .nadia-notes p { font-size: 13px; line-height: 1.5; }
 .nadia-notes p:first-child { display: flex; align-items: flex-start; justify-content: center; gap: 8px; }
@@ -31,31 +31,46 @@
 .nadia-examples-heading h2 { margin-top: 8px; font-size: 30px; line-height: 1.14; max-width: 440px; text-wrap: balance; }
 .nadia-examples-heading > p { max-width: 218px; font-size: 13px; line-height: 1.4; text-align: right; color: #53604f; }
 .nadia-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+/* Each flex line shares its available width, including the final single card. */
+.nadia-list { display: flex; flex-wrap: wrap; }
+.nadia-list > .nadia-card { flex: 1 1 calc((100% - 24px) / 2); }
 .nadia-card {
   display: flex; flex-direction: column; gap: 18px; min-width: 0;
   padding: 28px; border-radius: 22px; text-decoration: none;
+  container-type: inline-size;
   transition: transform 180ms var(--curve);
 }
+.nadia-card-layout, .nadia-card-copy, .nadia-card-meta { display: flex; flex-direction: column; gap: inherit; min-width: 0; }
+.nadia-card-layout { flex: 1; }
+.nadia-card-meta { margin-top: auto; }
 .nadia-card .type-label { font-size: 12px; letter-spacing: .07em; }
 .nadia-card h3 { font-size: 25px; line-height: 1.18; letter-spacing: -.035em; text-wrap: pretty; }
 .nadia-summary {
-  font-size: 16px; line-height: 1.55; display: -webkit-box;
+  font-size: 17px; line-height: 1.55; display: -webkit-box;
   -webkit-box-orient: vertical; -webkit-line-clamp: 4; line-clamp: 4; overflow: hidden;
 }
 .nadia-keep { white-space: nowrap; }
-.nadia-card-fields { padding: 16px 18px; border-radius: 14px; margin: auto 0 0; background: #fdfcf8c4; }
+.nadia-card-fields { padding: 16px 18px; border-radius: 14px; margin: 0; background: #fdfcf8c4; }
 .nadia-card-fields dt { font-size: 12px; font-weight: 650; margin-bottom: 5px; }
-.nadia-card-fields dd { margin: 0; font-size: 16px; line-height: 1.4; }
+.nadia-card-fields dd { margin: 0; font-size: 17px; line-height: 1.4; }
 .nadia-status { display: inline-block; align-self: flex-start; font-size: 13px; line-height: 1.45; font-weight: 550; }
 .nadia-card-bottom { display: flex; align-items: center; justify-content: space-between; gap: 12px; border-top: 1px solid #293b3521; padding-top: 16px; margin-top: 0; font-size: 13px; }
-.nadia-card .card-open { background: #fdfcf8; width: 44px; height: 44px; min-width: 44px; min-height: 44px; }
+.nadia-card .card-open { background: #fdfcf8; width: 48px; height: 48px; min-width: 48px; min-height: 48px; }
 .nadia-card .card-open .icon { width: 20px; height: 20px; }
 .nadia-examples > .link-button { margin-top: 18px; font-size: 15px; text-decoration: none; }
 .nadia-results-header { margin: 8px 0 32px; }
 .nadia-results-header h1 { font-size: clamp(32px, 4vw, 46px); overflow-wrap: anywhere; }
 .nadia-results-header p { margin-top: 16px; font-size: 17px; }
-.nadia-empty { padding: 32px; background: var(--sage); border-radius: 22px; }
+.nadia-empty { padding: 32px; background: var(--sage); border-radius: 22px; text-align: center; }
+.nadia-empty p { max-width: 50ch; margin-inline: auto; font-size: 17px; }
 .nadia-empty .primary { margin-top: 24px; }
+/* Wide cards use their own available width, also when a window is resized. */
+@container (min-width: 580px) {
+  .nadia-list .nadia-card-layout { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 28px; }
+  .nadia-list .nadia-card-copy, .nadia-list .nadia-card-meta { gap: 18px; }
+  .nadia-list .nadia-card-meta { margin-top: 0; padding-left: 28px; border-left: 1px solid #293b3521; }
+  .nadia-list .nadia-card-bottom { margin-top: auto; }
+}
 .nadia-study { max-width: 740px; margin: 0 auto; }
 .nadia-study-header { padding: 8px 0 28px; }
 .nadia-study h1 { font-size: clamp(32px, 4vw, 46px); line-height: 1.13; text-wrap: pretty; }
@@ -103,6 +118,7 @@
   .nadia-examples-heading h2 { font-size: 29px; }
   .nadia-examples-heading > p { text-align: left; max-width: none; margin-top: 12px; }
   .nadia-grid { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  .nadia-list > .nadia-card { flex-basis: 100%; }
   .nadia-card { padding: 24px; gap: 16px; }
   .nadia-card h3 { font-size: 26px; }
   .nadia-summary { -webkit-line-clamp: 5; line-clamp: 5; }

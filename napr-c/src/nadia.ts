@@ -68,12 +68,15 @@ function steps(stage: number) {
 
 function card(s: NadiaStudy, index: number) {
   return `<a class="nadia-card ${index % 2 ? 'lavender' : 'sage'}" href="${studyRoute(s.nct_id)}" data-study="${s.nct_id}" aria-labelledby="card-${s.nct_id}">
+    <div class="nadia-card-layout"><div class="nadia-card-copy">
     <span class="type-label">${icon(s.studyType === 'OBSERVATIONAL' ? 'leaf' : 'study')}${esc(s.studyType === 'OBSERVATIONAL' ? copy.observation : copy.treatment)}</span>
     <h3 id="card-${s.nct_id}">${verbatim(s.title_patient)}</h3>
     <p class="nadia-summary">${esc(s.summary)}</p>
+    </div><div class="nadia-card-meta">
     <dl class="nadia-card-fields"><div><dt>${interfaceText(copy.theme)}</dt><dd>${esc(s.title_patient.split(' : ')[0])}</dd></div></dl>
     <span class="nadia-status">${esc(status(s))}</span>
     <div class="nadia-card-bottom"><span>${esc(studyLabel(s.nct_id))}</span><span class="card-open" aria-hidden="true">${icon('arrow')}</span></div>
+    </div></div>
   </a>`;
 }
 
@@ -81,8 +84,10 @@ function home() {
   const previews = ['NCT00377858', 'NCT03559257'].map(id => studies.find(s => s.nct_id === id)!);
   return `<section class="nadia-search-block">
     <div class="cover ochre search-cover nadia-cover">
+      <div class="nadia-search-intro">
       <span class="search-badge">${icon('spark')}${interfaceText(approved.search.searchBadge)}<sup aria-hidden="true">*</sup></span>
       <h1>${interfaceText(copy.title)}</h1><p class="nadia-subtitle">${interfaceText(copy.subtitle)}</p>
+      </div><div class="nadia-search-actions">
       <form id="global-search" class="global-search" role="search">
         <label class="sr-only" for="search-query">${interfaceText(copy.title)}</label>
         <div class="nadia-search-field"><input id="search-query" name="q" type="search" value="${esc(lastQuery)}" placeholder="${interfaceText(copy.placeholder)}" aria-describedby="search-placeholder search-note search-disclaimer" maxlength="500" autocomplete="off"></div>
@@ -90,6 +95,7 @@ function home() {
         <button type="submit" class="primary" aria-label="${interfaceText(copy.searchAria)}">${interfaceText(copy.search)}</button>
       </form>
       <div class="nadia-help"><a href="#etudes/diagnostic">${interfaceText(copy.unknown)}</a><span aria-hidden="true">·</span><a href="#etudes/proche">${interfaceText(copy.relative)}</a></div>
+      </div>
     </div>
     <div class="nadia-notes"><p id="search-note">${icon('shield')}<span>${interfaceText(copy.privacy)}</span></p><p id="search-disclaimer">${interfaceText(copy.disclaimer)}</p></div>
   </section>
@@ -102,7 +108,7 @@ function listing(hash: string) {
   const intro = hash === '#etudes/diagnostic' ? copy.unknownIntro : hash === '#etudes/proche' ? copy.relativeIntro : '';
   const title = query === undefined ? copy.all : copy.results.replace('{q}', query);
   return `<header class="nadia-results-header"><h1>${interfaceText(title)}</h1>${intro ? `<p class="nadia-list-intro">${esc(intro)}</p>` : ''}${query !== undefined ? `<p role="status">${esc((list.length === 1 ? copy.countOne : copy.countMany).replace('{n}', String(list.length)))}</p>` : ''}</header>
-    ${list.length ? `<div class="nadia-grid">${list.map(card).join('')}</div>` : `<div class="nadia-empty"><p>${interfaceText(copy.empty)}</p><button type="button" class="primary" data-navigate="#etudes">${interfaceText(copy.seeAll)}</button></div>`}`;
+    ${list.length ? `<div class="nadia-grid nadia-list">${list.map(card).join('')}</div>` : `<div class="nadia-empty"><p>${interfaceText(copy.empty)}</p><button type="button" class="primary" data-navigate="#etudes">${interfaceText(copy.seeAll)}</button></div>`}`;
 }
 
 function study(s: NadiaStudy) {

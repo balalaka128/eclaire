@@ -59,10 +59,57 @@ async function search(q) {
   await page.getByRole('button', { name: 'Lancer la recherche', exact: true }).click();
   await page.locator('main.results').waitFor();
 }
+async function assertFilledRows(label) {
+  // Resizing can place a card underneath the pointer and trigger its hover lift.
+  await page.mouse.move(0, 0);
+  await page.locator('.nadia-card').evaluateAll(async cards => {
+    await Promise.all(cards.flatMap(card => card.getAnimations().map(animation => animation.finished.catch(() => {}))));
+  });
+  const gaps = await page.locator('.nadia-grid').evaluate(grid => {
+    const bounds = grid.getBoundingClientRect();
+    const rows = [];
+    for (const card of grid.children) {
+      const rect = card.getBoundingClientRect();
+      let row = rows.find(row => Math.abs(row.top - rect.top) < 2);
+      if (!row) rows.push(row = { top: rect.top, left: rect.left, right: rect.right, bottoms: [] });
+      row.left = Math.min(row.left, rect.left);
+      row.right = Math.max(row.right, rect.right);
+      row.bottoms.push(rect.bottom);
+    }
+    return rows.filter(row => Math.abs(row.left - bounds.left) > 2
+      || Math.abs(row.right - bounds.right) > 2
+      || Math.max(...row.bottoms) - Math.min(...row.bottoms) > 2);
+  });
+  assert.deepEqual(gaps, [], `${label}: every row fills the content column with equal card heights`);
+}
 try {
   await mkdir(out, { recursive: true });
+  // A fixed column count used to leave half the results column empty.
+  for (const [query, count] of [['migraine', 1], ['épilepsie', 2], ['diabète', 3], ['cancer', 7]]) {
+    await search(query);
+    assert.equal(await page.locator('[data-study]').count(), count);
+    for (const width of [390, 768, 1024, 1280, 1440]) {
+      await page.setViewportSize({ width, height: width === 390 ? 844 : 900 });
+      await assertFilledRows(`${query} at ${width}px`);
+      await assertLayout();
+    }
+  }
   await page.goto(origin);
   await page.locator('h1').waitFor();
+  for (const width of [390, 768, 1024, 1280, 1440]) {
+    await page.setViewportSize({ width, height: width === 390 ? 844 : 900 });
+    assert.equal(await page.locator('#global-search').evaluate(form => {
+      const rect = form.getBoundingClientRect();
+      return rect.top >= 0 && rect.bottom <= innerHeight && rect.left >= 0 && rect.right <= innerWidth;
+    }), true, `search remains on the first screen at ${width}px`);
+    assert.equal(await page.locator('.nadia-help').evaluate(help => {
+      const cover = help.closest('.nadia-cover').getBoundingClientRect();
+      return [...help.querySelectorAll('a')].every(link => {
+        const rect = link.getBoundingClientRect();
+        return rect.left >= cover.left && rect.right <= cover.right;
+      });
+    }), true, `home help links are not clipped at ${width}px`);
+  }
   bytes(await page.locator('h1').textContent(), 'Chercher une étude clinique', 'home title');
   assert.equal(await page.locator('.route [aria-current="step"]').textContent(), 'Répondre');
   assert.equal(await page.locator('[data-study]').count(), 2);
@@ -80,10 +127,12 @@ try {
   await page.locator('main.library').waitFor();
   bytes(await page.locator('.nadia-list-intro').textContent(), 'Parcourez les études par maladie.', 'diagnosis help');
   assert.equal(await page.locator('[data-study]').count(), 20);
+  await assertFilledRows('diagnosis list');
   await page.goBack();
   await page.getByRole('link', { name: 'Vous cherchez pour un proche ?', exact: true }).click();
   await page.locator('main.library').waitFor();
   bytes(await page.locator('.nadia-list-intro').textContent(), 'Les fiches se lisent de la même façon pour un proche.', 'relative help');
+  await assertFilledRows('relative list');
   for (const q of ['diabète', 'diabete', 'Diabète', 'migraine', 'épilepsie', 'cancer', 'cœur', 'coeur']) {
     await search(q);
     assert.ok(await page.locator('[data-study]').count() > 0, q);
@@ -125,6 +174,7 @@ try {
   bytes(await page.locator('.nadia-empty p').textContent(), 'Aucune étude ne correspond à ces mots. Essayez\u00a0: migraine, diabète, épilepsie, cancer.', 'empty search');
   await page.getByRole('button', { name: 'Voir les 20 études', exact: true }).click();
   assert.equal(await page.locator('[data-study]').count(), 20);
+  await assertFilledRows('all studies');
   await assertLayout();
 
   const fields = ['title_patient', 'summary', 'explain', 'who', 'participation', 'where_text', 'why'];
