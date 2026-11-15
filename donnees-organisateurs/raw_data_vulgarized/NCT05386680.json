@@ -1,0 +1,2157 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05386680",
+      "orgStudyIdInfo": {
+        "id": "COAV101B12302"
+      },
+      "organization": {
+        "fullName": "Novartis",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Phase IIIb, Open-label, Multi-center Study to Evaluate Safety, Tolerability and Efficacy of OAV101 Administered Intrathecally to Participants With SMA Who Discontinued Treatment With Nusinersen or Risdiplam",
+      "officialTitle": "Phase IIIb, Open-label, Single-arm, Multi-center Study to Evaluate the Safety, Tolerability and Efficacy of OAV101 Administered Intrathecally (1.2 x 10^14 Vector Genomes) to Participants 2 to < 18 Years of Age With Spinal Muscular Atrophy (SMA) Who Have Discontinued Treatment With Nusinersen (Spinraza®) or Risdiplam (Evrysdi®)",
+      "acronym": "STRENGTH"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-12",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2023-01-12",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2024-11-29",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2024-11-29",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2022-05-18",
+      "studyFirstSubmitQcDate": "2022-05-18",
+      "studyFirstPostDateStruct": {
+        "date": "2022-05-23",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2025-05-15",
+      "resultsFirstSubmitQcDate": "2025-05-15",
+      "resultsFirstPostDateStruct": {
+        "date": "2025-06-03",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2025-12-18",
+      "lastUpdatePostDateStruct": {
+        "date": "2026-01-13",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Novartis Pharmaceuticals",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": true,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "This was a Phase IIIb open-label, single arm, multi-center study to evaluate the safety, tolerability and efficacy of OAV101B in participants with SMA aged 2 to \\<18 years after the discontinuation of treatment with nusinersen or risdiplam. The study aimed to enroll approximately 28 participants across each of 2 age brackets (2 to \\<6 years, and 6 to \\<18 years).",
+      "detailedDescription": "Eligible participants received a single OAV101B administration of 1.2x1014 vector genomes on Day 1 (Treatment period) and were followed for a period of 52 weeks.\n\nParticipants were admitted to the hospital on Day -1 for pre-treatment baseline procedures. After receiving OAV101B on Day 1, participants underwent in-patient safety monitoring over the next 48 hours, after which the participant could be discharged, based on Investigator judgment."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Spinal Muscular Atrophy"
+      ],
+      "keywords": [
+        "Zolgensma",
+        "OAV101",
+        "AVXS 101",
+        "gene therapy",
+        "Muscle atrophy",
+        "SBMA",
+        "spinal and bulbar muscular atrophy",
+        "spinal muscular atrophy",
+        "bulbar muscular atrophy",
+        "muscle function",
+        "myopathy",
+        "muscle wasting",
+        "atrophied muscle",
+        "loss of muscle strength",
+        "SMA"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "NA",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 27,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "OAV-101",
+          "type": "EXPERIMENTAL",
+          "description": "Intrathecal administration of OAV101 at a dose of 1.2 x 10\\^14 vector genomes, one time dose",
+          "interventionNames": [
+            "Genetic: OAV101"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "GENETIC",
+          "name": "OAV101",
+          "description": "Intrathecal administration of OAV101 at a dose of 1.2 x 10\\^14 vector genomes, one time dose",
+          "armGroupLabels": [
+            "OAV-101"
+          ],
+          "otherNames": [
+            "AVXS-101",
+            "Zolgensma"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Overview of Treatment-emergent Adverse Events by Age Subgroup",
+          "description": "An adverse event (AE) is any untoward medical occurrence (e.g. any unfavorable and unintended sign \\[including abnormal laboratory findings\\], symptom or disease) in a clinical investigation participant after providing written informed consent for participation in the study. The occurrence of AEs must be sought by non-directive questioning of the participant at each visit during the study. Adverse events also may be detected when they are volunteered by the participant during or between visits or through physical examination findings, laboratory test findings, or other assessments.",
+          "timeFrame": "Adverse events were reported from single dose of study treatment plus 52 weeks, up to a maximum time period of 52 weeks."
+        },
+        {
+          "measure": "Treatment-emergent Adverse Events Related to Treatment by System Organ Class, Preferred Term, Age Subgroup (>= 10%)",
+          "description": "An adverse event (AE) is any untoward medical occurrence (e.g. any unfavorable and unintended sign \\[including abnormal laboratory findings\\], symptom or disease) in a clinical investigation participant after providing written informed consent for participation in the study. The occurrence of AEs must be sought by non-directive questioning of the participant at each visit during the study. Adverse events also may be detected when they are volunteered by the participant during or between visits or through physical examination findings, laboratory test findings, or other assessments.",
+          "timeFrame": "Adverse events were reported from single dose of study treatment plus 52 weeks, up to a maximum time period of 52 weeks."
+        },
+        {
+          "measure": "Adverse Events of Special Interest by System Organ Class, Preferred Term, Age Subgroup",
+          "description": "An adverse event (AE) is any untoward medical occurrence (e.g. any unfavorable and unintended sign \\[including abnormal laboratory findings\\], symptom or disease) in a clinical investigation participant after providing written informed consent for participation in the study. The occurrence of AEs must be sought by non-directive questioning of the participant at each visit during the study. Adverse events also may be detected when they are volunteered by the participant during or between visits or through physical examination findings, laboratory test findings, or other assessments.\n\nAn adverse event of special interest (AESI) is primarily defined by using standard Medical Dictionary for Regulatory Activities (MedDRA) queries, and identified as follows: Hepatotoxicity, Transient thrombocytopenia, Thrombotic microangiopathy, Cardiac adverse events, signs and symptoms that may be suggestive dorsal root ganglia toxicity, and new malignancies.",
+          "timeFrame": "Adverse events were reported from single dose of study treatment plus 52 weeks, up to a maximum time period of 52 weeks."
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Change From Baseline at Week 52 Visit in the HFMSE Total Score - Mean (SD)",
+          "description": "The Hammersmith Functional Motor Scale Expanded (HFMSE) is a SMA-specific 33-item assessment that is administered by qualified clinical evaluators. Each motor skill item is scored on a 3-point Likert scale from 0 (no response) to 2 (full response), with a total score range of 0 to 66. A higher score indicates a higher ability level.",
+          "timeFrame": "Baseline, Week 52"
+        },
+        {
+          "measure": "Change From Baseline at Week 52 Visit in the HFMSE Total Score - LS Means",
+          "description": "The Hammersmith Functional Motor Scale Expanded (HFMSE) is a SMA-specific 33-item assessment that is administered by qualified clinical evaluators. Each motor skill item is scored on a 3-point Likert scale from 0 (no response) to 2 (full response), with a total score range of 0 to 66. A higher score indicates a higher ability level.",
+          "timeFrame": "Baseline, Week 52"
+        },
+        {
+          "measure": "Change From Baseline at Week 52 Visit in the RULM Total Score - Mean (SD)",
+          "description": "The Revised Upper Limb Model (RULM) is a validated, SMA-specific assessment that measures motor performance in the upper limbs from childhood through adulthood in ambulatory and never ambulatory individuals with SMA. The revised version of the test consists of 19 scorable items: 18 items scored on a 0 (unable) to 2 (full achievement) scale, and one item that is scored from 0 (unable) to 1 (able). These item scores are summed to give a total score ranging from 0 to 37 points with lower scores reflecting poorer ability.",
+          "timeFrame": "Baseline, Week 52"
+        },
+        {
+          "measure": "Change From Baseline at Week 52 Visit in the RULM Total Score - LS Means",
+          "description": "The Revised Upper Limb Model (RULM) is a validated, SMA-specific assessment that measures motor performance in the upper limbs from childhood through adulthood in ambulatory and never ambulatory individuals with SMA. The revised version of the test consists of 19 scorable items: 18 items scored on a 0 (unable) to 2 (full achievement) scale, and one item that is scored from 0 (unable) to 1 (able). These item scores are summed to give a total score ranging from 0 to 37 points with lower scores reflecting poorer ability.",
+          "timeFrame": "Baseline, Week 52"
+        },
+        {
+          "measure": "Change From Baseline at Week 52 Visit in Assessment of Caregiver Experience in ACEND Instrument Score - Mean (SD)",
+          "description": "The Assessment of Caregiver Experience in Neuromuscular Disease (ACEND) instrument quantifies the caregiver impact experienced by parents/caregivers of children affected with severe neuromuscular diseases, including children with SMA. The total score is on a scale of 0 to 100 with a higher score indicating that caregivers experienced less intense caregiving impact.",
+          "timeFrame": "Baseline, Week 52"
+        },
+        {
+          "measure": "Change From Baseline at Week 52 Visit in Assessment of Caregiver Experience in ACEND Instrument Score - LS Means",
+          "description": "The Assessment of Caregiver Experience in Neuromuscular Disease (ACEND) instrument quantifies the caregiver impact experienced by parents/caregivers of children affected with severe neuromuscular diseases, including children with SMA. The total score is on a scale of 0 to 100 with a higher score indicating that caregivers experienced less intense caregiving impact.",
+          "timeFrame": "Baseline, Week 52"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria\n\n* SMA diagnosis\n* Aged 2 to \\< 18 years\n* Have had at least four loading doses of nusinersen (Spinraza®) or at least 3 months of treatment with risdiplam (Evrysdi®) at Screening\n* Must have symptoms of SMA as defined in the protocol\n\nExclusion Criteria:\n\n* Anti Adeno Associated Virus Serotype 9 (AAV9) antibody titer using an immunoassay is reported as elevated\n* Clinically significant abnormalities in test results during screening\n* Contraindications for lumbar puncture procedure\n* At Baseline, participants are excluded if they received:\n\n  * nusinersen (Spinraza®) or\n  * risdiplam (Evrysdi®) within a defined timeframe\n* Vaccinations 2 weeks prior to administration of OAV101\n* Hospitalization for a pulmonary event, or for nutritional support within 2 months prior to Screening or inpatient major surgery planned.\n* Presence of an infection or febrile illness up to 30 days prior to administration of OAV101\n* Requiring invasive ventilation",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "2 Years",
+      "maximumAge": "17 Years",
+      "stdAges": [
+        "CHILD"
+      ]
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "Boston Childrens Hospital",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "zip": "02215",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          }
+        },
+        {
+          "facility": "Child Hosp Of The Kings Daughters",
+          "city": "Norfolk",
+          "state": "Virginia",
+          "zip": "23507",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.84681,
+            "lon": -76.28522
+          }
+        },
+        {
+          "facility": "University of Wisconsin Madison Medical School",
+          "city": "Madison",
+          "state": "Wisconsin",
+          "zip": "53792-7375",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 43.07305,
+            "lon": -89.40123
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Parkville",
+          "state": "Victoria",
+          "zip": "3052",
+          "country": "Australia",
+          "geoPoint": {
+            "lat": -37.78333,
+            "lon": 144.95
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Leuven",
+          "zip": "3000",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 50.87959,
+            "lon": 4.70093
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Montreal",
+          "state": "Quebec",
+          "zip": "H4A 3J1",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 45.50884,
+            "lon": -73.58781
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Bron",
+          "zip": "69677",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.73865,
+            "lon": 4.91303
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Toulouse",
+          "zip": "31059",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.60426,
+            "lon": 1.44367
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Roma",
+          "state": "RM",
+          "zip": "00168",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 44.99364,
+            "lon": 11.10642
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Kurume",
+          "state": "Fukuoka",
+          "zip": "830-0011",
+          "country": "Japan",
+          "geoPoint": {
+            "lat": 33.31667,
+            "lon": 130.51667
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Shinjuku Ku",
+          "state": "Tokyo",
+          "zip": "162 8666",
+          "country": "Japan"
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Utrecht",
+          "zip": "3584",
+          "country": "Netherlands",
+          "geoPoint": {
+            "lat": 52.09083,
+            "lon": 5.12222
+          }
+        },
+        {
+          "facility": "Novartis Investigative Site",
+          "city": "Barcelona",
+          "state": "Catalonia",
+          "zip": "08035",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "41360995",
+          "type": "DERIVED",
+          "citation": "Kwon JM, Munell F, Le Goff L, Yuge K, Kato T, Cances C, De Waele L, Woodcock IR, Mercuri EM, Proud CM, Darras BT, Hayes LH, Oskoui M, Visootsak J, Williams G, Ilic A, Yang L, van der Pol WL. Intrathecal onasemnogene abeparvovec for treatment-experienced patients with spinal muscular atrophy: a phase 3b, open-label trial. Nat Med. 2026 Feb;32(2):488-493. doi: 10.1038/s41591-025-04119-2. Epub 2025 Dec 8."
+        }
+      ],
+      "seeAlsoLinks": [
+        {
+          "label": "A Plain Language Trial Summary is available on www.novctrd.com",
+          "url": "https://www.novctrd.com/ctrdweb/patientsummary/patientsummaries?patientSummaryId=2618"
+        },
+        {
+          "label": "A Pediatric Plain Language Trial Summary is available on www.novctrd.com",
+          "url": "https://www.novctrd.com/ctrdweb/ppatientsummary/ppatientsummaries?periodicPatientSummaryId=698"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "YES",
+      "description": "Novartis is committed to sharing with qualified external researchers, access to patient-level data and supporting clinical documents from eligible studies. These requests are reviewed and approved by an independent review panel on the basis of scientific merit. All data provided is anonymized to respect the privacy of patients who have participated in the trial in line with applicable laws and regulations. This trial data availability is according to the criteria and process described on https://www.clinicalstudydatarequest.com/.",
+      "url": "https://www.clinicalstudydatarequest.com/"
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "OAV101 1.2x1014 vg - All Participants",
+          "description": "Intrathecal administration of OAV101 at a dose of 1.2 x 10\\^14 vector genomes, one time dose"
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "27"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "25"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "2"
+                }
+              ]
+            }
+          ],
+          "dropWithdraws": [
+            {
+              "type": "Guardian decision",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "OAV101 1.2x1014 vg - All Participants",
+          "description": "Intrathecal administration of OAV101 at a dose of 1.2 x 10\\^14 vector genomes, one time dose"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "27"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "7.40",
+                      "spread": "3.348"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "12"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "15"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "American Indian or Alaska Native",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Asian",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "6"
+                    }
+                  ]
+                },
+                {
+                  "title": "Native Hawaiian or Other Pacific Islander",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Black or African American",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "White",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "13"
+                    }
+                  ]
+                },
+                {
+                  "title": "More than one race",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "7"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Overview of Treatment-emergent Adverse Events by Age Subgroup",
+          "description": "An adverse event (AE) is any untoward medical occurrence (e.g. any unfavorable and unintended sign \\[including abnormal laboratory findings\\], symptom or disease) in a clinical investigation participant after providing written informed consent for participation in the study. The occurrence of AEs must be sought by non-directive questioning of the participant at each visit during the study. Adverse events also may be detected when they are volunteered by the participant during or between visits or through physical examination findings, laboratory test findings, or other assessments.",
+          "populationDescription": "Full analysis set - all treated participants",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Adverse events were reported from single dose of study treatment plus 52 weeks, up to a maximum time period of 52 weeks.",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "OAV101 1.2x1014 vg - All Participants",
+              "description": "Intrathecal administration of OAV101 at a dose of 1.2 x 10\\^14 vector genomes, one time dose"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "27"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Any treatment-emergent adverse event",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "27"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Any treatment-emergent adverse event related to study treatment",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "13"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Any serious treatment-emergent adverse event",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "4"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Any serious treatment-emergent adverse event related to study treatment",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Any severe treatment-emergent adverse event",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Any treatment-emergent adverse event leading to study discontinuation",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Any treatment-emergent adverse event leading to death",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Any treatment-emergent adverse event of special interest",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "13"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Treatment-emergent Adverse Events Related to Treatment by System Organ Class, Preferred Term, Age Subgroup (>= 10%)",
+          "description": "An adverse event (AE) is any untoward medical occurrence (e.g. any unfavorable and unintended sign \\[including abnormal laboratory findings\\], symptom or disease) in a clinical investigation participant after providing written informed consent for participation in the study. The occurrence of AEs must be sought by non-directive questioning of the participant at each visit during the study. Adverse events also may be detected when they are volunteered by the participant during or between visits or through physical examination findings, laboratory test findings, or other assessments.",
+          "populationDescription": "Full analysis set - all treated participants",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Adverse events were reported from single dose of study treatment plus 52 weeks, up to a maximum time period of 52 weeks.",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "OAV101 1.2x1014 vg - All Participants",
+              "description": "Intrathecal administration of OAV101 at a dose of 1.2 x 10\\^14 vector genomes, one time dose"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "27"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Number of participants with at least one event",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "13"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Gastrointestinal disorders",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "7"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "-Vomiting",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "6"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "General disorders and administration site conditions",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "5"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "-Pyrexia",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Nervous system disorders",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "6"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "-Headache",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "4"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Adverse Events of Special Interest by System Organ Class, Preferred Term, Age Subgroup",
+          "description": "An adverse event (AE) is any untoward medical occurrence (e.g. any unfavorable and unintended sign \\[including abnormal laboratory findings\\], symptom or disease) in a clinical investigation participant after providing written informed consent for participation in the study. The occurrence of AEs must be sought by non-directive questioning of the participant at each visit during the study. Adverse events also may be detected when they are volunteered by the participant during or between visits or through physical examination findings, laboratory test findings, or other assessments.\n\nAn adverse event of special interest (AESI) is primarily defined by using standard Medical Dictionary for Regulatory Activities (MedDRA) queries, and identified as follows: Hepatotoxicity, Transient thrombocytopenia, Thrombotic microangiopathy, Cardiac adverse events, signs and symptoms that may be suggestive dorsal root ganglia toxicity, and new malignancies.",
+          "populationDescription": "Full analysis set - all treated participants",
+          "reportingStatus": "POSTED",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Adverse events were reported from single dose of study treatment plus 52 weeks, up to a maximum time period of 52 weeks.",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "OAV101 1.2x1014 vg - All Participants",
+              "description": "Intrathecal administration of OAV101 at a dose of 1.2 x 10\\^14 vector genomes, one time dose"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "27"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Hepatotoxicity - Number of participants with at least one event",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "4"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "-Hepatic enzyme increased",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "-Hypertransaminasaemia",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Transient thrombocytopenia - Number of participants with at least one event",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "8"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "-Epistaxis",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "-Contusion",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "-Bone contusion",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "-Gastric haemorrhage",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "-Lower gastrointestinal haemorrhage",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "-Petechiae",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Signs of dorsal root ganglia toxicity - No. of pts. with at least one event",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "-Paraesthesia",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "-Sensory disturbance",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Thrombotic microangiopathy - Number of participants with at least one event",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Cardiac adverse events - Number of participants with at least one event",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "New malignancies - Number of participants with at least one event",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Change From Baseline at Week 52 Visit in the HFMSE Total Score - Mean (SD)",
+          "description": "The Hammersmith Functional Motor Scale Expanded (HFMSE) is a SMA-specific 33-item assessment that is administered by qualified clinical evaluators. Each motor skill item is scored on a 3-point Likert scale from 0 (no response) to 2 (full response), with a total score range of 0 to 66. A higher score indicates a higher ability level.",
+          "populationDescription": "Full analysis set - for all treated participants with a valid measurement without a protocol deviation with impact",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "scores on a scale",
+          "timeFrame": "Baseline, Week 52",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "OAV101 1.2x1014 vg - All Participants",
+              "description": "Intrathecal administration of OAV101 at a dose of 1.2 x 10\\^14 vector genomes, one time dose"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "21"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.17",
+                      "spread": "2.878"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Change From Baseline at Week 52 Visit in the HFMSE Total Score - LS Means",
+          "description": "The Hammersmith Functional Motor Scale Expanded (HFMSE) is a SMA-specific 33-item assessment that is administered by qualified clinical evaluators. Each motor skill item is scored on a 3-point Likert scale from 0 (no response) to 2 (full response), with a total score range of 0 to 66. A higher score indicates a higher ability level.",
+          "populationDescription": "Full analysis set - for all treated participants with a valid measurement without a protocol deviation with impact",
+          "reportingStatus": "POSTED",
+          "paramType": "LEAST_SQUARES_MEAN",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "scores on a scale",
+          "timeFrame": "Baseline, Week 52",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "OAV101 1.2x1014 vg - All Participants",
+              "description": "Intrathecal administration of OAV101 at a dose of 1.2 x 10\\^14 vector genomes, one time dose"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "21"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1.05",
+                      "lowerLimit": "-0.21",
+                      "upperLimit": "2.32"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Change From Baseline at Week 52 Visit in the RULM Total Score - Mean (SD)",
+          "description": "The Revised Upper Limb Model (RULM) is a validated, SMA-specific assessment that measures motor performance in the upper limbs from childhood through adulthood in ambulatory and never ambulatory individuals with SMA. The revised version of the test consists of 19 scorable items: 18 items scored on a 0 (unable) to 2 (full achievement) scale, and one item that is scored from 0 (unable) to 1 (able). These item scores are summed to give a total score ranging from 0 to 37 points with lower scores reflecting poorer ability.",
+          "populationDescription": "Full analysis set - for all treated participants with a valid measurement without a protocol deviation with impact",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "scores on a scale",
+          "timeFrame": "Baseline, Week 52",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "OAV101 1.2x1014 vg - All Participants",
+              "description": "Intrathecal administration of OAV101 at a dose of 1.2 x 10\\^14 vector genomes, one time dose"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "21"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.29",
+                      "spread": "2.849"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Change From Baseline at Week 52 Visit in the RULM Total Score - LS Means",
+          "description": "The Revised Upper Limb Model (RULM) is a validated, SMA-specific assessment that measures motor performance in the upper limbs from childhood through adulthood in ambulatory and never ambulatory individuals with SMA. The revised version of the test consists of 19 scorable items: 18 items scored on a 0 (unable) to 2 (full achievement) scale, and one item that is scored from 0 (unable) to 1 (able). These item scores are summed to give a total score ranging from 0 to 37 points with lower scores reflecting poorer ability.",
+          "populationDescription": "Full analysis set - for all treated participants with a valid measurement without a protocol deviation with impact",
+          "reportingStatus": "POSTED",
+          "paramType": "LEAST_SQUARES_MEAN",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "scores on a scale",
+          "timeFrame": "Baseline, Week 52",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "OAV101 1.2x1014 vg - All Participants",
+              "description": "Intrathecal administration of OAV101 at a dose of 1.2 x 10\\^14 vector genomes, one time dose"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "21"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.59",
+                      "lowerLimit": "-0.56",
+                      "upperLimit": "1.73"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Change From Baseline at Week 52 Visit in Assessment of Caregiver Experience in ACEND Instrument Score - Mean (SD)",
+          "description": "The Assessment of Caregiver Experience in Neuromuscular Disease (ACEND) instrument quantifies the caregiver impact experienced by parents/caregivers of children affected with severe neuromuscular diseases, including children with SMA. The total score is on a scale of 0 to 100 with a higher score indicating that caregivers experienced less intense caregiving impact.",
+          "populationDescription": "Full analysis set - for all treated participants with a valid measurement without a protocol deviation with impact",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "scores on a scale",
+          "timeFrame": "Baseline, Week 52",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "OAV101 1.2x1014 vg - All Participants",
+              "description": "Intrathecal administration of OAV101 at a dose of 1.2 x 10\\^14 vector genomes, one time dose"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "24"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1.43",
+                      "spread": "9.318"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Change From Baseline at Week 52 Visit in Assessment of Caregiver Experience in ACEND Instrument Score - LS Means",
+          "description": "The Assessment of Caregiver Experience in Neuromuscular Disease (ACEND) instrument quantifies the caregiver impact experienced by parents/caregivers of children affected with severe neuromuscular diseases, including children with SMA. The total score is on a scale of 0 to 100 with a higher score indicating that caregivers experienced less intense caregiving impact.",
+          "populationDescription": "Full analysis set - for all treated participants with a valid measurement without a protocol deviation with impact",
+          "reportingStatus": "POSTED",
+          "paramType": "LEAST_SQUARES_MEAN",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "scores on a scale",
+          "timeFrame": "Baseline, Week 52",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "OAV101 1.2x1014 vg - All Participants",
+              "description": "Intrathecal administration of OAV101 at a dose of 1.2 x 10\\^14 vector genomes, one time dose"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "24"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1.06",
+                      "lowerLimit": "-2.90",
+                      "upperLimit": "5.02"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "5",
+      "timeFrame": "Adverse events were reported from single dose of study treatment plus 52 weeks, up to a maximum time period of 52 weeks.",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "OAV101 1.2x1014 vg - All Participants",
+          "description": "Intrathecal administration of OAV101 at a dose of 1.2 x 10\\^14 vector genomes, one time dose",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 27,
+          "seriousNumAffected": 4,
+          "seriousNumAtRisk": 27,
+          "otherNumAffected": 27,
+          "otherNumAtRisk": 27
+        }
+      ],
+      "seriousEvents": [
+        {
+          "term": "Cyclic vomiting syndrome",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Pyrexia",
+          "organSystem": "General disorders and administration site conditions",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Bronchitis viral",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "COVID-19",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Gastroenteritis",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Pneumonia",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Pneumonia aspiration",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Influenza virus test positive",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Headache",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Lung disorder",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Nasal congestion",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Respiratory distress",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 27
+            }
+          ]
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "Iron deficiency anaemia",
+          "organSystem": "Blood and lymphatic system disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Abdominal pain",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 4,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Abdominal pain upper",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 6,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Constipation",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Diarrhoea",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Dysphagia",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Nausea",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Toothache",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Vomiting",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 13,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Fatigue",
+          "organSystem": "General disorders and administration site conditions",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 4,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Pyrexia",
+          "organSystem": "General disorders and administration site conditions",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 13,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Swelling face",
+          "organSystem": "General disorders and administration site conditions",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "COVID-19",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 4,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Ear infection",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 4,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Influenza",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Nasopharyngitis",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 15,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Upper respiratory tract infection",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Contusion",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Fall",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Hepatic enzyme increased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Weight increased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 5,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Decreased appetite",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Increased appetite",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 5,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Back pain",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 4,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Muscular weakness",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Myalgia",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Pain in extremity",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 5,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Scoliosis",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Headache",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 8,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Tremor",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 4,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Affect lability",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Initial insomnia",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Irritability",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Cough",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 5,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Epistaxis",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Nasal congestion",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Oropharyngeal pain",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Productive cough",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 5,
+              "numAtRisk": 27
+            }
+          ]
+        },
+        {
+          "term": "Rhinorrhoea",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA (27.1)",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 27
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictionType": "OTHER",
+        "restrictiveAgreement": true,
+        "otherDetails": "The terms and conditions of Novartis' agreements with its investigators may vary. However, Novartis does not prohibit any investigator from publishing. Any publications from a single-site are postponed until the publication of the pooled data (i.e., data from all sites) in the clinical trial."
+      },
+      "pointOfContact": {
+        "title": "Study Director",
+        "organization": "Novartis Pharmaceuticals",
+        "email": "Novartis.email@Novartis.com",
+        "phone": "+ 1 862 778 8300"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot",
+          "hasProtocol": true,
+          "hasSap": false,
+          "hasIcf": false,
+          "label": "Study Protocol",
+          "date": "2023-05-17",
+          "uploadDate": "2025-05-15T09:37",
+          "filename": "Prot_000.pdf",
+          "size": 4340900
+        },
+        {
+          "typeAbbrev": "SAP",
+          "hasProtocol": false,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Statistical Analysis Plan",
+          "date": "2024-12-05",
+          "uploadDate": "2025-05-15T09:37",
+          "filename": "SAP_001.pdf",
+          "size": 1044291
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-11-13"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D009134",
+          "term": "Muscular Atrophy, Spinal"
+        },
+        {
+          "id": "D009133",
+          "term": "Muscular Atrophy"
+        },
+        {
+          "id": "D055534",
+          "term": "Bulbo-Spinal Atrophy, X-Linked"
+        },
+        {
+          "id": "D009135",
+          "term": "Muscular Diseases"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D013118",
+          "term": "Spinal Cord Diseases"
+        },
+        {
+          "id": "D002493",
+          "term": "Central Nervous System Diseases"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        },
+        {
+          "id": "D016472",
+          "term": "Motor Neuron Disease"
+        },
+        {
+          "id": "D019636",
+          "term": "Neurodegenerative Diseases"
+        },
+        {
+          "id": "D009468",
+          "term": "Neuromuscular Diseases"
+        },
+        {
+          "id": "D020879",
+          "term": "Neuromuscular Manifestations"
+        },
+        {
+          "id": "D009461",
+          "term": "Neurologic Manifestations"
+        },
+        {
+          "id": "D001284",
+          "term": "Atrophy"
+        },
+        {
+          "id": "D020763",
+          "term": "Pathological Conditions, Anatomical"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        },
+        {
+          "id": "D020271",
+          "term": "Heredodegenerative Disorders, Nervous System"
+        },
+        {
+          "id": "D040181",
+          "term": "Genetic Diseases, X-Linked"
+        },
+        {
+          "id": "D030342",
+          "term": "Genetic Diseases, Inborn"
+        },
+        {
+          "id": "D009358",
+          "term": "Congenital, Hereditary, and Neonatal Diseases and Abnormalities"
+        },
+        {
+          "id": "D009140",
+          "term": "Musculoskeletal Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C000710948",
+          "term": "Zolgensma"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

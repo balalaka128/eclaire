@@ -1,9 +1,15 @@
+import { fileURLToPath } from 'node:url';
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFile, readdir } from 'node:fs/promises';
+import { readFile, readdir, stat } from 'node:fs/promises';
 import { join } from 'node:path';
 
-const source = process.env.NADIA_SOURCE || '/home/claude/work/eclaire/dannye-org/essais-vulgarises';
+const source = process.env.NADIA_SOURCE || fileURLToPath(new URL('../../donnees-organisateurs', import.meta.url));
+const sourceInfo = await stat(source).catch(error => {
+  if (error.code === 'ENOENT' || error.code === 'ENOTDIR') return null;
+  throw error;
+});
+if (!sourceInfo?.isDirectory()) throw Error(`Organizer data directory not found: ${source}. Set NADIA_SOURCE to use another directory.`);
 const read = async path => JSON.parse(await readFile(path, 'utf8'));
 const { studies } = await read(new URL('../public/studies.json', import.meta.url));
 

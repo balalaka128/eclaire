@@ -1,0 +1,3904 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT03559257",
+      "orgStudyIdInfo": {
+        "id": "16670"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "I5Q-MC-CGAW",
+          "type": "OTHER",
+          "domain": "Eli Lilly and Company"
+        },
+        {
+          "id": "2018-000600-42",
+          "type": "EUDRACT_NUMBER"
+        },
+        {
+          "id": "2018",
+          "type": "NIH",
+          "link": "https://reporter.nih.gov/quickSearch/2018"
+        }
+      ],
+      "organization": {
+        "fullName": "Eli Lilly and Company",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "A Study of Galcanezumab (LY2951742) in Adults With Treatment-Resistant Migraine",
+      "officialTitle": "A Randomized, Double-Blind, Placebo-Controlled Study of Galcanezumab in Adults With Treatment-Resistant Migraine - the CONQUER Study",
+      "acronym": "CONQUER"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2019-10",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2018-07-31",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2019-06-19",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2019-09-19",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2018-06-06",
+      "studyFirstSubmitQcDate": "2018-06-06",
+      "studyFirstPostDateStruct": {
+        "date": "2018-06-18",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2020-06-19",
+      "resultsFirstSubmitQcDate": "2020-06-19",
+      "resultsFirstPostDateStruct": {
+        "date": "2020-07-08",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2020-06-19",
+      "lastUpdatePostDateStruct": {
+        "date": "2020-07-08",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Eli Lilly and Company",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false,
+      "isFdaRegulatedDrug": true,
+      "isFdaRegulatedDevice": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of this study is to assess the safety and efficacy of galcanezumab in people with treatment-resistant episodic or chronic migraine."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Migraine"
+      ],
+      "keywords": [
+        "prevention",
+        "prophylaxis",
+        "headache",
+        "treatment-resistant",
+        "treatment resistant"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "DOUBLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "INVESTIGATOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 463,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "Galcanezumab",
+          "type": "EXPERIMENTAL",
+          "description": "Galcanezumab administered subcutaneously (SC).",
+          "interventionNames": [
+            "Drug: Galcanezumab"
+          ]
+        },
+        {
+          "label": "Placebo",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "Placebo administered SC.",
+          "interventionNames": [
+            "Drug: Placebo"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Galcanezumab",
+          "description": "Administered SC.",
+          "armGroupLabels": [
+            "Galcanezumab"
+          ],
+          "otherNames": [
+            "LY2951742"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo",
+          "description": "Administered SC.",
+          "armGroupLabels": [
+            "Placebo"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Overall Mean Change From Baseline in the Number of Monthly Migraine Headache Days",
+          "description": "Migraine Headache Day (MHD): A calendar day on which a migraine headache or probable migraine headache occurred.\n\nOverall mean is derived from the average of months 1 to 3 from mixed model repeated measures (MMRM) model. Least square (LS) Mean was calculated using MMRM model with treatment, pooled country, month, treatment by month, baseline, and baseline by month as fixed effects.",
+          "timeFrame": "Baseline, Month 1 through Month 3"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Overall Mean Change From Baseline in the Number of Monthly Migraine Headache Days in Participants With Episodic Migraine",
+          "description": "MHD: A calendar day on which a migraine headache or probable migraine headache occurred.\n\nOverall mean is derived from the average of months 1 to 3 from MMRM model. Least square (LS) Mean was calculated using MMRM model with treatment, pooled country, month, treatment by month, baseline, and baseline by month as fixed effects.",
+          "timeFrame": "Baseline, Month 1 through Month 3"
+        },
+        {
+          "measure": "Percentage of Participants With ≥50% Reduction From Baseline in Monthly Migraine Headache Days",
+          "description": "MHD: A calendar day on which a migraine headache or probable migraine headache occurred.\n\nOverall mean percentage across months 1 through 3 of patients with at least a 50% reduction in monthly MHDs from baseline using a categorical pseudo likelihood-based repeated measures model for binary responder indicator with fixed, categorical effects of treatment, month, treatment by month, and continuous, fixed covariate of baseline monthly MHD.",
+          "timeFrame": "Baseline, Month 1 through Month 3"
+        },
+        {
+          "measure": "Percentage of Participants With Episodic Migraine With ≥50% Reduction From Baseline in Monthly Migraine Headache Days",
+          "description": "MHD: A calendar day on which a migraine headache or probable migraine headache occurred.\n\nOverall mean percentage across months 1 through 3 of patients with at least a 50% reduction in monthly MHDs from baseline using a categorical pseudo likelihood-based repeated measures model for binary responder indicator with fixed, categorical effects of treatment, month, treatment by month, and continuous, fixed covariate of baseline monthly MHD.",
+          "timeFrame": "Baseline, Month 1 through Month 3"
+        },
+        {
+          "measure": "Mean Change From Baseline in the Role Function-Restrictive Domain Score of the Migraine-Specific Quality of Life Questionnaire Version 2.1 (MSQ v2.1)",
+          "description": "MSQ v2.1 is a health status instrument, with a 4-week recall period, developed to address physical and emotional limitations of specific concern to individuals with migraine. Addressing the impact of migraine on work or daily activities, relationships with family \\& friends, leisure time, productivity, concentration, energy, tiredness \\& feelings. It consists of 14 items that address 3 domains:(1) Role Function-Restrictive (items 1-7);(2) Role Function- Preventive (items 8-11);\\&(3) Emotional Function (items 12-14).Response options range from \"none of the time\" (value 1) to \"all of the time\" (value 6),\\& are reverse-recoded (value 6 to 1) before the domain scores are calculated. Total raw scores for each domain is the sum of the final item value for all of the items in that domain. After the total raw score is computed for each domain, they are transformed to a 0-100 scale with higher scores indicating a better health status \\& a positive change in scores reflecting functional improvement.",
+          "timeFrame": "Baseline, Month 3"
+        },
+        {
+          "measure": "Mean Change From Baseline in the Role Function-Restrictive Domain Score of the Migraine-Specific Quality of Life Questionnaire Version 2.1 (MSQ v2.1) in Participants With Episodic Migraine",
+          "description": "MSQ v2.1 is a health status instrument, with a 4-week recall period, developed to address physical and emotional limitations of specific concern to individuals with migraine. Addressing the impact of migraine on work or daily activities, relationships with family \\& friends, leisure time, productivity, concentration, energy, tiredness \\& feelings. It consists of 14 items that address 3 domains:(1) Role Function-Restrictive (items 1-7);(2) Role Function- Preventive (items 8-11);\\&(3) Emotional Function (items 12-14).Response options range from \"none of the time\" (value 1) to \"all of the time\" (value 6),\\& are reverse-recoded (value 6 to 1) before the domain scores are calculated. Total raw scores for each domain is the sum of the final item value for all of the items in that domain. After the total raw score is computed for each domain, they are transformed to a 0-100 scale with higher scores indicating a better health status \\& a positive change in scores reflecting functional improvement.",
+          "timeFrame": "Baseline, Month 3"
+        },
+        {
+          "measure": "Percentage of Participants With Episodic Migraine With ≥75% Reduction From Baseline in Monthly Migraine Headache Days",
+          "description": "MHD: A calendar day on which a migraine headache or probable migraine headache occurred.\n\nOverall mean percentage across months 1 through 3 of patients with at least a 75% reduction in monthly MHDs from baseline using a categorical pseudo likelihood-based repeated measures model for binary responder indicator with fixed, categorical effects of treatment, month, treatment by month, and continuous, fixed covariate of baseline monthly MHD.",
+          "timeFrame": "Baseline, Month 1 through Month 3"
+        },
+        {
+          "measure": "Percentage of Participants With Episodic Migraine With 100% Reduction From Baseline in Monthly Migraine Headache Days",
+          "description": "MHD: A calendar day on which a migraine headache or probable migraine headache occurred.\n\nOverall mean percentage across months 1 through 3 of patients with 100% reduction in monthly MHDs from baseline using a categorical pseudo likelihood-based repeated measures model for binary responder indicator with fixed, categorical effects of treatment, month, treatment by month, and continuous, fixed covariate of baseline monthly MHD.",
+          "timeFrame": "Baseline, Month 1 through Month 3"
+        },
+        {
+          "measure": "Percentage of Participants With ≥75% Reduction From Baseline in Monthly Migraine Headache Days",
+          "description": "MHD: A calendar day on which a migraine headache or probable migraine headache occurred.\n\nOverall mean percentage across months 1 through 3 of patients with at least a 75% reduction in monthly MHDs from baseline using a categorical pseudo likelihood-based repeated measures model for binary responder indicator with fixed, categorical effects of treatment, month, treatment by month, and continuous, fixed covariate of baseline monthly MHD.",
+          "timeFrame": "Baseline, Month 1 through Month 3"
+        },
+        {
+          "measure": "Percentage of Participants With 100% Reduction From Baseline in Monthly Migraine Headache Days",
+          "description": "MHD: A calendar day on which a migraine headache or probable migraine headache occurred.\n\nOverall mean percentage across months 1 through 3 of patients with 100% reduction in monthly MHDs from baseline using a categorical pseudo likelihood-based repeated measures model for binary responder indicator with fixed, categorical effects of treatment, month, treatment by month, and continuous, fixed covariate of baseline monthly MHD.",
+          "timeFrame": "Baseline, Month 1 through Month 3"
+        },
+        {
+          "measure": "Overall Mean Change From Baseline in the Number of Monthly Days With Acute Headache Medication Use",
+          "description": "Overall mean is derived from the average of months 1 to 3 from Mixed model repeated measures (MMRM) model. Least square (LS) Mean was calculated using MMRM model with treatment, pooled country, month, treatment by month, baseline, and baseline by month as fixed effects.",
+          "timeFrame": "Baseline, Month 1 through Month 3"
+        },
+        {
+          "measure": "Overall Mean Change From Baseline in the Number of Monthly Headache Days",
+          "description": "Headache Day: A calendar day on which any type of headache occurred (including migraine, probable migraine, and non-migraine headache).\n\nOverall mean is derived from the average of months 1 to 3 from MMRM model. Least square (LS) Mean was calculated using MMRM model with treatment, pooled country, month, treatment by month, baseline, and baseline by month as fixed effects.",
+          "timeFrame": "Baseline, Month 1 through Month 3"
+        },
+        {
+          "measure": "Mean Change From Baseline in the Migraine Disability Assessment Test (MIDAS) Total Score",
+          "description": "The MIDAS is a participant-rated scale which was designed to quantify headache-related disability over a 3-month period. This instrument consists of five items that reflect the number of days reported as missed or with reduced productivity at work or home, and the number of days of missed social events. Each item has a numeric response range from 0 to 90 days, if days are missed from work or home they are not counted as days with reduced productivity at work or home. The numeric responses are summed to produce a total score ranging from 0 to 270, in which a higher value is indicative of more disability. LS mean was calculated using analysis of covariance (ANCOVA) with last observation carried forward (LOCF), with baseline, pooled country, baseline migraine frequency category, and treatment as fixed effects.",
+          "timeFrame": "Baseline, Month 3"
+        },
+        {
+          "measure": "Mean Change From Baseline in the 4-item Migraine Interictal Burden Scale (MIBS-4)",
+          "description": "MIBS-4 is a self-administered scale that measures the burden related to headache in the time between attacks. The instrument consists of 4 items that address disruption at work and school, diminished family and social life, difficulty planning, and emotional difficulty. The questionnaire specifically asks about the effect of the disease over the past 4 weeks on days without a headache attack. Response options include: don't know/not applicable (0), never (0), rarely (1), some of the time (2), much of the time (3), or most or all of the time (3). Each responses associated numerical score are summed across all 4 items resulting in a total score ranging from 0 to 12, and the level of interictal burden being categorized into the following: 0 for none, 1-2 mild, 3-4 moderate, and \\>5 severe. LS mean was calculated using MMRM model with fixed effects of treatment, pooled country, baseline migraine frequency category, month, treatment by month as fixed effects.",
+          "timeFrame": "Baseline, Month 3"
+        },
+        {
+          "measure": "Mean Change From Baseline in the Work Productivity and Activity Impairment Questionnaire (WPAI)",
+          "description": "The WPAI Questionnaire is a patient-reported instrument developed to measure the impact on work productivity and regular activities attributable to a specific health problem (migraine). Recall period is the past 7 days. It contains 6 items that measure: 1) employment status, 2) hours missed from work due to the specific health problem, 3) hours missed from work for other reasons, 4) hours actually worked, 5) degree health affected productivity while working, and 6) degree health affected productivity in regular unpaid activities. Four scores are calculated from the responses to these 6 items: absenteeism, presenteeism, work productivity loss, and activity impairment. Scores are calculated as impairment percentages (0-100%), with higher numbers indicating greater impairment and less productivity, i.e, worse outcomes. LS mean was calculated using ANCOVA with LOCF with baseline, pooled country, baseline migraine frequency category, and treatment as fixed effects.",
+          "timeFrame": "Baseline, Month 3"
+        },
+        {
+          "measure": "Mean Change From Baseline in the Patient Global Impression of Severity (PGI-S)",
+          "description": "The PGI-S is a patient-rated instrument that measures illness severity. For this study, the patient was instructed as follows: \"Considering migraine as a chronic condition, how would you rate your level of illness?\" The PGI-S includes a range of possible responses, from 1 (\"normal, not at all ill\") to 7 (\"extremely ill\"). LS mean was calculated using ANCOVA with LOCF with baseline, pooled country, baseline migraine frequency category, and treatment as fixed effects.",
+          "timeFrame": "Baseline, Month 3"
+        },
+        {
+          "measure": "Mean Change From Baseline in the European Quality of Life Questionnaire 5 Dimensions 5 Levels (EQ-5D-5L) - Health State Index (US)",
+          "description": "EQ-5D-5L is a 2-part questionnaire that assesses general health status for 'today'. The first part is comprised of the following 5 participant-reported dimensions: mobility, self-care, usual activities, pain/discomfort, and anxiety/depression. Each dimension has 5 levels: no problems, slight problems, moderate problems, severe problems, and extreme problems. The responses are used to derive the health state index scores using country-specific algorithms, with scores ranging from less than 0 (where zero is a health state equivalent to death; negative values are valued as worse than dead) to 1 (perfect health). Index values were calculated using the US algorithm (-0.109 to 1). A higher score indicates better health state. LS mean was calculated using ANCOVA with LOCF with baseline, pooled country, baseline migraine frequency category, and treatment as fixed effects.",
+          "timeFrame": "Baseline, Month 3"
+        },
+        {
+          "measure": "Mean Change From Baseline in the European Quality of Life Questionnaire 5 Dimensions 5 Levels (EQ-5D-5L) - Health State Index (UK)",
+          "description": "EQ-5D-5L is a 2-part questionnaire that assesses general health status for 'today'. The first part is comprised of the following 5 participant-reported dimensions: mobility, self-care, usual activities, pain/discomfort, and anxiety/depression. Each dimension has 5 levels: no problems, slight problems, moderate problems, severe problems, and extreme problems. The responses are used to derive the health state index scores using country-specific algorithms, with scores ranging from less than 0 (where zero is a health state equivalent to death; negative values are valued as worse than dead) to 1 (perfect health). Index values were calculated using the UK algorithm (-0.594 to 1). LS mean was calculated using ANCOVA with LOCF with baseline, pooled country, baseline migraine frequency category, and treatment as fixed effects.",
+          "timeFrame": "Baseline, Month 3"
+        },
+        {
+          "measure": "Mean Change From Baseline in the European Quality of Life Questionnaire 5 Dimensions 5 Levels (EQ-5D-5L) - VAS Score",
+          "description": "EQ-5D-5L is a 2-part questionnaire that assesses general health status 'today'. . The second part is assessed using a visual analog scale (VAS) on which the patient rates their perceived health state, ranging from 0 (the worst health you can imagine) to 100 (the best health you can imagine). LS mean was calculated using ANCOVA with LOCF with baseline, pooled country, baseline migraine frequency category, and treatment as fixed effects.",
+          "timeFrame": "Baseline, Month 3"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Have a diagnosis of migraine or chronic migraine.\n* History of migraine headaches at least 1 year prior to screening, with onset prior to age 50.\n* History of at least 4 migraine headache days and at, with at least 1 headache-free day per month on average within the past 3 months.\n* Have documentation of 2 to 4 migraine preventive medication category failures due to inadequate efficacy or tolerability, in the past 10 years.\n\nExclusion Criteria:\n\n* Are currently enrolled in or have participated within the last 30 days or within 5 half-lives (whichever is longer) in a clinical trial involving an investigational product.\n* Current use or prior exposure to galcanezumab or another calcitonin gene-related peptide (CGRP) antibody.\n* History of persistent daily headache, cluster headache or migraine subtypes including hemiplegic (sporadic or familial) migraine, ophthalmoplegic migraine, and migraine with brainstem aura (basilar-type migraine).\n* Pregnant or nursing.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "75 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Call 1-877-CTLILLY (1-877-285-4559) or 1-317-615-4559 Mon - Fri 9 AM - 5 PM Eastern time (UTC/GMT - 5 hours, EST)",
+          "affiliation": "Eli Lilly and Company",
+          "role": "STUDY_DIRECTOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "21st Century Neurology",
+          "city": "Phoenix",
+          "state": "Arizona",
+          "zip": "85004",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.44838,
+            "lon": -112.07404
+          }
+        },
+        {
+          "facility": "Medical Center for Clinical Research",
+          "city": "San Diego",
+          "state": "California",
+          "zip": "92108",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.71571,
+            "lon": -117.16472
+          }
+        },
+        {
+          "facility": "Sensible Healthcare",
+          "city": "Ocoee",
+          "state": "Florida",
+          "zip": "34761",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 28.56917,
+            "lon": -81.54396
+          }
+        },
+        {
+          "facility": "University of South Florida",
+          "city": "Tampa",
+          "state": "Florida",
+          "zip": "33612",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 27.94752,
+            "lon": -82.45843
+          }
+        },
+        {
+          "facility": "Renstar Medical Research",
+          "city": "Wesley Chapel",
+          "state": "Florida",
+          "zip": "33544",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 28.23973,
+            "lon": -82.32787
+          }
+        },
+        {
+          "facility": "Boston Clinical Trials",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "zip": "02131",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          }
+        },
+        {
+          "facility": "Michigan Head, Pain and Neurological Institute",
+          "city": "Ann Arbor",
+          "state": "Michigan",
+          "zip": "48104",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.27756,
+            "lon": -83.74088
+          }
+        },
+        {
+          "facility": "Clinical Research Institute",
+          "city": "Minneapolis",
+          "state": "Minnesota",
+          "zip": "55402",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 44.97997,
+            "lon": -93.26384
+          }
+        },
+        {
+          "facility": "Healthy Perspectives Innovative Mental Health Services, PL",
+          "city": "Nashua",
+          "state": "New Hampshire",
+          "zip": "03060",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.76537,
+            "lon": -71.46757
+          }
+        },
+        {
+          "facility": "Bio Behavioral Health",
+          "city": "Toms River",
+          "state": "New Jersey",
+          "zip": "08755",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.95373,
+            "lon": -74.19792
+          }
+        },
+        {
+          "facility": "Albuquerque Clinical Trials",
+          "city": "Albuquerque",
+          "state": "New Mexico",
+          "zip": "87102",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.08449,
+            "lon": -106.65114
+          }
+        },
+        {
+          "facility": "Rochester Clinical Research, Inc.",
+          "city": "Rochester",
+          "state": "New York",
+          "zip": "14609",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 43.15478,
+            "lon": -77.61556
+          }
+        },
+        {
+          "facility": "PharmQuest",
+          "city": "Greensboro",
+          "state": "North Carolina",
+          "zip": "27408",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.07264,
+            "lon": -79.79198
+          }
+        },
+        {
+          "facility": "Lehigh Center for Clinical Research",
+          "city": "Allentown",
+          "state": "Pennsylvania",
+          "zip": "18104",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.60843,
+            "lon": -75.49018
+          }
+        },
+        {
+          "facility": "Coastal Carolina Research Center, Inc.",
+          "city": "Mt. Pleasant",
+          "state": "South Carolina",
+          "zip": "29464",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.79407,
+            "lon": -79.86259
+          }
+        },
+        {
+          "facility": "Foothill Family Clinic",
+          "city": "Salt Lake City",
+          "state": "Utah",
+          "zip": "84109",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.76078,
+            "lon": -111.89105
+          }
+        },
+        {
+          "facility": "Health Research of Hampton Roads Inc",
+          "city": "Newport News",
+          "state": "Virginia",
+          "zip": "23606",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.98038,
+            "lon": -76.42975
+          }
+        },
+        {
+          "facility": "Northwest Clinical Research Center",
+          "city": "Bellevue",
+          "state": "Washington",
+          "zip": "98007-4209",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 47.61038,
+            "lon": -122.20068
+          }
+        },
+        {
+          "facility": "Algemeen Ziekenhuis St Jan Brugge",
+          "city": "Bruges",
+          "zip": "8000",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 51.20892,
+            "lon": 3.22424
+          }
+        },
+        {
+          "facility": "Universitair Ziekenhuis Brussel",
+          "city": "Brussels",
+          "zip": "1090",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 50.85045,
+            "lon": 4.34878
+          }
+        },
+        {
+          "facility": "Universitair Ziekenhuis Gent",
+          "city": "Ghent",
+          "zip": "B-9000",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 51.05,
+            "lon": 3.71667
+          }
+        },
+        {
+          "facility": "Okanagan Clinical Trials",
+          "city": "Kelowna",
+          "state": "British Columbia",
+          "zip": "V1Y 1Z9",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 49.88307,
+            "lon": -119.48568
+          }
+        },
+        {
+          "facility": "Aggarwal and Associates Ltd",
+          "city": "Brampton",
+          "state": "Ontario",
+          "zip": "L6T 0G1",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 43.68341,
+            "lon": -79.76633
+          }
+        },
+        {
+          "facility": "DIEX Recherche Sherbrooke, Inc",
+          "city": "Sherbrooke",
+          "state": "Quebec",
+          "zip": "J1H 1Z1",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 45.40008,
+            "lon": -71.89908
+          }
+        },
+        {
+          "facility": "Clintrial, s.r.o.",
+          "city": "Prague",
+          "state": "Hl. M. Praha",
+          "zip": "100 00",
+          "country": "Czechia",
+          "geoPoint": {
+            "lat": 50.08804,
+            "lon": 14.42076
+          }
+        },
+        {
+          "facility": "Neurologicka ambulance, Neurologie Brno s.r.o.",
+          "city": "Brno",
+          "zip": "616 00",
+          "country": "Czechia",
+          "geoPoint": {
+            "lat": 49.19522,
+            "lon": 16.60796
+          }
+        },
+        {
+          "facility": "Brain-Soultherapy s.r.o",
+          "city": "Kladno",
+          "zip": "27201",
+          "country": "Czechia",
+          "geoPoint": {
+            "lat": 50.14734,
+            "lon": 14.10285
+          }
+        },
+        {
+          "facility": "DADO MEDICAL, s.r.o.",
+          "city": "Prague",
+          "zip": "120 00",
+          "country": "Czechia",
+          "geoPoint": {
+            "lat": 50.08804,
+            "lon": 14.42076
+          }
+        },
+        {
+          "facility": "Neurologicka ordinace",
+          "city": "Prague",
+          "zip": "160 00",
+          "country": "Czechia",
+          "geoPoint": {
+            "lat": 50.08804,
+            "lon": 14.42076
+          }
+        },
+        {
+          "facility": "Institut Neuropsychiatricke Pece",
+          "city": "Prague",
+          "zip": "18600",
+          "country": "Czechia",
+          "geoPoint": {
+            "lat": 50.08804,
+            "lon": 14.42076
+          }
+        },
+        {
+          "facility": "CHRU de Lille- Hôpital Roger Salengro",
+          "city": "Lille",
+          "state": "Cedex",
+          "zip": "59037",
+          "country": "France",
+          "geoPoint": {
+            "lat": 50.63391,
+            "lon": 3.05512
+          }
+        },
+        {
+          "facility": "Hôpital de Cimiez",
+          "city": "Nice",
+          "zip": "06000",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.70313,
+            "lon": 7.26608
+          }
+        },
+        {
+          "facility": "CHU St Etienne Hopital Nord",
+          "city": "Saint-Etienne",
+          "zip": "42000",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.43389,
+            "lon": 4.39
+          }
+        },
+        {
+          "facility": "DRK-Kliniken Nordhessen",
+          "city": "Kassel",
+          "state": "Hesse",
+          "zip": "34121",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 51.31667,
+            "lon": 9.5
+          }
+        },
+        {
+          "facility": "Praxis Dr. Philipp Stude",
+          "city": "Bochum",
+          "state": "North Rhine-Westphalia",
+          "zip": "44787",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 51.48165,
+            "lon": 7.21648
+          }
+        },
+        {
+          "facility": "Universitätsklinikum Jena",
+          "city": "Jena",
+          "state": "Thuringia",
+          "zip": "07747",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 50.92878,
+            "lon": 11.5899
+          }
+        },
+        {
+          "facility": "Charité Universitätsmedizin Berlin",
+          "city": "Berlin",
+          "zip": "10117",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 52.52437,
+            "lon": 13.41053
+          }
+        },
+        {
+          "facility": "Universitätsklinikum Essen",
+          "city": "Essen",
+          "zip": "45147",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 51.45657,
+            "lon": 7.01228
+          }
+        },
+        {
+          "facility": "Valeomed Kft.",
+          "city": "Esztergom",
+          "state": "Komárom-Esztergom",
+          "zip": "2500",
+          "country": "Hungary",
+          "geoPoint": {
+            "lat": 47.7928,
+            "lon": 18.74148
+          }
+        },
+        {
+          "facility": "SE Neurologiai Klinika",
+          "city": "Budapest",
+          "zip": "1083",
+          "country": "Hungary",
+          "geoPoint": {
+            "lat": 47.49835,
+            "lon": 19.04045
+          }
+        },
+        {
+          "facility": "Orszagos Idegtudomanyi Intezet",
+          "city": "Budapest",
+          "zip": "1145",
+          "country": "Hungary",
+          "geoPoint": {
+            "lat": 47.49835,
+            "lon": 19.04045
+          }
+        },
+        {
+          "facility": "Higashi Sapporo Neurology and Neurosurgery Clinic",
+          "city": "Sapporo",
+          "state": "Hokkaido",
+          "zip": "003-0003",
+          "country": "Japan",
+          "geoPoint": {
+            "lat": 43.06667,
+            "lon": 141.35
+          }
+        },
+        {
+          "facility": "Medical corporation Shinmatsudakai Atago Hospital",
+          "city": "Kochi",
+          "state": "Kochi",
+          "zip": "780-0051",
+          "country": "Japan",
+          "geoPoint": {
+            "lat": 33.55,
+            "lon": 133.53333
+          }
+        },
+        {
+          "facility": "Sendai Headache and Neurology Clinic",
+          "city": "Sendai",
+          "state": "Miyagi",
+          "zip": "982-0014",
+          "country": "Japan",
+          "geoPoint": {
+            "lat": 38.26667,
+            "lon": 140.86667
+          }
+        },
+        {
+          "facility": "Takase internal medicine clinic",
+          "city": "Toyonaka-shi",
+          "state": "Osaka",
+          "zip": "560-0012",
+          "country": "Japan"
+        },
+        {
+          "facility": "Dokkyo Medical University Hospital",
+          "city": "Shimotsuga-Gun",
+          "state": "Tochigi",
+          "zip": "321 0293",
+          "country": "Japan"
+        },
+        {
+          "facility": "Fukuuchi Pain Clinic",
+          "city": "Shinjuku-ku",
+          "state": "Tokyo",
+          "zip": "160-0017",
+          "country": "Japan"
+        },
+        {
+          "facility": "Shimoda Neurology Clinic",
+          "city": "Tottori-shi",
+          "state": "Tottori",
+          "zip": "680-0045",
+          "country": "Japan",
+          "geoPoint": {
+            "lat": 35.5,
+            "lon": 134.23333
+          }
+        },
+        {
+          "facility": "Doi Clinic Internal Medicine Neurology",
+          "city": "Hiroshima",
+          "zip": "730-0031",
+          "country": "Japan",
+          "geoPoint": {
+            "lat": 34.4,
+            "lon": 132.45
+          }
+        },
+        {
+          "facility": "Tanaka neurosurgical clinic",
+          "city": "Kagoshima",
+          "zip": "892-0844",
+          "country": "Japan",
+          "geoPoint": {
+            "lat": 31.56667,
+            "lon": 130.55
+          }
+        },
+        {
+          "facility": "Tatsuoka Neurology Clinic",
+          "city": "Kyoto",
+          "zip": "600-8811",
+          "country": "Japan",
+          "geoPoint": {
+            "lat": 35.02107,
+            "lon": 135.75385
+          }
+        },
+        {
+          "facility": "Tominaga Hospital",
+          "city": "Osaka",
+          "zip": "5560017",
+          "country": "Japan",
+          "geoPoint": {
+            "lat": 34.69379,
+            "lon": 135.50107
+          }
+        },
+        {
+          "facility": "Ooba Clinic for Neurosurgery & Headache",
+          "city": "Ōita",
+          "zip": "870-0831",
+          "country": "Japan",
+          "geoPoint": {
+            "lat": 33.23333,
+            "lon": 131.6
+          }
+        },
+        {
+          "facility": "Canisius-Wilhelmina Ziekenhuis",
+          "city": "Nijmegen",
+          "state": "Gelderland",
+          "zip": "6532 SZ",
+          "country": "Netherlands",
+          "geoPoint": {
+            "lat": 51.8425,
+            "lon": 5.85278
+          }
+        },
+        {
+          "facility": "Isala Klinieken",
+          "city": "Zwolle",
+          "zip": "8025 AB",
+          "country": "Netherlands",
+          "geoPoint": {
+            "lat": 52.5125,
+            "lon": 6.09444
+          }
+        },
+        {
+          "facility": "Instituto de Neurologia Dra. Ivonne Fraga",
+          "city": "San Juan",
+          "state": "PR",
+          "zip": "00918",
+          "country": "Puerto Rico",
+          "geoPoint": {
+            "lat": 18.46633,
+            "lon": -66.10572
+          }
+        },
+        {
+          "facility": "Nowon Eulji Medical Center, Eulji University",
+          "city": "Seoul",
+          "zip": "01830",
+          "country": "South Korea",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          }
+        },
+        {
+          "facility": "Seoul National University Hospital",
+          "city": "Seoul",
+          "zip": "03080",
+          "country": "South Korea",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          }
+        },
+        {
+          "facility": "Kangbuk Samsung Hosp",
+          "city": "Seoul",
+          "zip": "03181",
+          "country": "South Korea",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          }
+        },
+        {
+          "facility": "Severance Hospital Yonsei University Health System",
+          "city": "Seoul",
+          "zip": "120-792",
+          "country": "South Korea",
+          "geoPoint": {
+            "lat": 37.566,
+            "lon": 126.9784
+          }
+        },
+        {
+          "facility": "Hospital Universitari de Bellvitge",
+          "city": "L'Hospitalet de Llobregat",
+          "state": "Barcelona",
+          "zip": "08907",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 41.35967,
+            "lon": 2.10028
+          }
+        },
+        {
+          "facility": "Hospital Universitario Marques De Valdecilla",
+          "city": "Santander",
+          "state": "Cantabria",
+          "zip": "39008",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 43.46589,
+            "lon": -3.80493
+          }
+        },
+        {
+          "facility": "Hospital Universitari Vall d'Hebron",
+          "city": "Barcelona",
+          "zip": "08035",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          }
+        },
+        {
+          "facility": "Hospital Clínico Universitario de Valencia",
+          "city": "Valencia",
+          "zip": "46010",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 39.47391,
+            "lon": -0.37966
+          }
+        },
+        {
+          "facility": "Hospital Universitario La Fe de Valencia",
+          "city": "Valencia",
+          "zip": "46026",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 39.47391,
+            "lon": -0.37966
+          }
+        },
+        {
+          "facility": "Hospital Clinico Universitario de Valladolid",
+          "city": "Valladolid",
+          "zip": "47010",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 41.65541,
+            "lon": -4.72353
+          }
+        },
+        {
+          "facility": "Hull Royal Infirmary",
+          "city": "Hull",
+          "state": "East Yorkshire",
+          "zip": "HU3 2JZ",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 53.7446,
+            "lon": -0.33525
+          }
+        },
+        {
+          "facility": "Kings College Hospital",
+          "city": "London",
+          "state": "Greater London",
+          "zip": "SE5 9RS",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 51.50853,
+            "lon": -0.12574
+          }
+        },
+        {
+          "facility": "St Thomas's Hospital",
+          "city": "London",
+          "zip": "SE1 7EH",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 51.50853,
+            "lon": -0.12574
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "42327799",
+          "type": "DERIVED",
+          "citation": "Lampl C, Lipton RB, Lipsius S, Ford JH, Dell'Agnello G, Viktrup L, Buse DC. Evaluating the relationship between the 4-item migraine interictal burden scale and other patient-reported outcome measures: a post hoc analysis from a phase 3 migraine prevention study. Front Neurol. 2026 Jun 5;17:1808619. doi: 10.3389/fneur.2026.1808619. eCollection 2026."
+        },
+        {
+          "pmid": "37016181",
+          "type": "DERIVED",
+          "citation": "Ford JH, Ye W, Ayer DW, Mi X, Bhandari S, Buse DC, Lipton RB. Validation and meaningful within-patient change in work productivity and activity impairment questionnaire (WPAI) for episodic or chronic migraine. J Patient Rep Outcomes. 2023 Apr 4;7(1):34. doi: 10.1186/s41687-023-00552-4."
+        },
+        {
+          "pmid": "35930126",
+          "type": "DERIVED",
+          "citation": "Ailani J, Andrews JS, Tockhorn-Heidenreich A, Wenzel R, Rettiganti M. Effect of Galcanezumab on Total Pain Burden in Patients Who Had Previously Not Benefited from Migraine Preventive Medication (CONQUER Trial): A Post Hoc Analysis. Adv Ther. 2022 Oct;39(10):4544-4555. doi: 10.1007/s12325-022-02233-y. Epub 2022 Aug 5."
+        },
+        {
+          "pmid": "35076090",
+          "type": "DERIVED",
+          "citation": "Ailani J, Kuruppu DK, Rettiganti M, Oakes T, Schroeder K, Wietecha L, Port M, Blumenfeld AM. Does \"wearing off\" of efficacy occur in galcanezumab-treated patients at the end of the monthly treatment cycle? Post hoc analyses of four phase III randomized trials. Headache. 2022 Feb;62(2):198-207. doi: 10.1111/head.14257. Epub 2022 Jan 25."
+        },
+        {
+          "pmid": "35041159",
+          "type": "DERIVED",
+          "citation": "Tepper SJ, Ailani J, Ford JH, Nichols RM, Li LQ, Kemmer P, Hand AL, Tockhorn-Heidenreich A. Effects of Galcanezumab on Health-Related Quality of Life and Disability in Patients with Previous Failure of 2-4 Migraine Preventive Medication Categories: Results from a Phase IIIb Randomized, Placebo-Controlled, Multicenter Clinical Trial (CONQUER). Clin Drug Investig. 2022 Mar;42(3):263-275. doi: 10.1007/s40261-021-01115-5. Epub 2022 Jan 18."
+        },
+        {
+          "pmid": "34592919",
+          "type": "DERIVED",
+          "citation": "Okonkwo R, Tockhorn-Heidenreich A, Stroud C, Paget MA, Matharu MS, Tassorelli C. Efficacy of galcanezumab in patients with migraine and history of failure to 3-4 preventive medication categories: subgroup analysis from CONQUER study. J Headache Pain. 2021 Sep 30;22(1):113. doi: 10.1186/s10194-021-01322-7."
+        },
+        {
+          "pmid": "34542830",
+          "type": "DERIVED",
+          "citation": "Reuter U, Lucas C, Dolezil D, Hand AL, Port MD, Nichols RM, Stroud C, Tockhorn-Heidenreich A, Detke HC. Galcanezumab in Patients with Multiple Previous Migraine Preventive Medication Category Failures: Results from the Open-Label Period of the CONQUER Trial. Adv Ther. 2021 Nov;38(11):5465-5483. doi: 10.1007/s12325-021-01911-7. Epub 2021 Sep 20."
+        },
+        {
+          "pmid": "34264500",
+          "type": "DERIVED",
+          "citation": "Citrome L, Sanchez Del Rio M, Dong Y, Nichols RM, Tockhorn-Heidenreich A, Foster SA, Stauffer VL. Benefit-Risk Assessment of Galcanezumab Versus Placebo for the Treatment of Episodic and Chronic Migraine Using the Metrics of Number Needed to Treat and Number Needed to Harm. Adv Ther. 2021 Aug;38(8):4442-4460. doi: 10.1007/s12325-021-01848-x. Epub 2021 Jul 15."
+        },
+        {
+          "pmid": "33892641",
+          "type": "DERIVED",
+          "citation": "Kuruppu DK, Tobin J, Dong Y, Aurora SK, Yunes-Medina L, Green AL. Efficacy of galcanezumab in patients with migraine who did not benefit from commonly prescribed preventive treatments. BMC Neurol. 2021 Apr 23;21(1):175. doi: 10.1186/s12883-021-02196-7."
+        },
+        {
+          "pmid": "33765912",
+          "type": "DERIVED",
+          "citation": "Schwedt TJ, Kuruppu DK, Dong Y, Standley K, Yunes-Medina L, Pearlman E. Early onset of effect following galcanezumab treatment in patients with previous preventive medication failures. J Headache Pain. 2021 Mar 25;22(1):15. doi: 10.1186/s10194-021-01230-w."
+        },
+        {
+          "pmid": "32949542",
+          "type": "DERIVED",
+          "citation": "Mulleners WM, Kim BK, Lainez MJA, Lanteri-Minet M, Pozo-Rosich P, Wang S, Tockhorn-Heidenreich A, Aurora SK, Nichols RM, Yunes-Medina L, Detke HC. Safety and efficacy of galcanezumab in patients for whom previous migraine preventive medication from two to four categories had failed (CONQUER): a multicentre, randomised, double-blind, placebo-controlled, phase 3b trial. Lancet Neurol. 2020 Oct;19(10):814-825. doi: 10.1016/S1474-4422(20)30279-9. Epub 2020 Sep 16."
+        }
+      ],
+      "seeAlsoLinks": [
+        {
+          "label": "A Study of Galcanezumab (LY2951742) in Adults With Treatment-Resistant Migraine",
+          "url": "https://www.lillytrialguide.com/en-US/studies/migraine/CGAW"
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "YES",
+      "description": "Anonymized individual patient level data will be provided in a secure access environment upon approval of a research proposal and a signed data sharing agreement.",
+      "infoTypes": [
+        "STUDY_PROTOCOL",
+        "SAP",
+        "CSR"
+      ],
+      "timeFrame": "Data are available 6 months after the primary publication and approval of the indication studied in the US and EU, whichever is later. Data will be indefinitely available for requesting.",
+      "accessCriteria": "A research proposal must be approved by an independent review panel and researchers must sign a data sharing agreement.",
+      "url": "https://vivli.org/"
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Placebo/Galcanezumab 120mg",
+          "description": "Participants received matching placebo every month for three months by subcutaneous injection (SC) during double blind treatment phase. Participants received initial loading dose of 240mg galcanezumab followed by 120mg every month for two months by SC injection during open label treatment period."
+        },
+        {
+          "id": "FG001",
+          "title": "Galcanezumab 120mg",
+          "description": "Participants received initial loading dose of 240mg of galcanezumab followed by 120mg galcanezumab every month for two months by SC injection during double blind treatment period. Participants received 120mg of galcanezumab every month for three months by SC injection during open label treatment period."
+        }
+      ],
+      "periods": [
+        {
+          "title": "Double Blind Treatment Period",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "230"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "233"
+                }
+              ]
+            },
+            {
+              "type": "Received at Least One Dose of Study Drug",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "230"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "232"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "226"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "225"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "4"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "8"
+                }
+              ]
+            }
+          ],
+          "dropWithdraws": [
+            {
+              "type": "Withdrawal by Subject",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "2"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "1"
+                }
+              ]
+            },
+            {
+              "type": "Protocol Violation",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "4"
+                }
+              ]
+            },
+            {
+              "type": "Lack of Efficacy",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "1"
+                }
+              ]
+            },
+            {
+              "type": "Adverse Event",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "1"
+                }
+              ]
+            },
+            {
+              "type": "Screen Failure",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Open-label Treatment Period",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "comment": "One participant who completed double blind period has withdrawn from the study.",
+                  "numSubjects": "225"
+                },
+                {
+                  "groupId": "FG001",
+                  "comment": "One participant who completed double blind period had discontinued due to adverse event.",
+                  "numSubjects": "224"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "215"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "217"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "10"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "7"
+                }
+              ]
+            }
+          ],
+          "dropWithdraws": [
+            {
+              "type": "Adverse Event",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "4"
+                }
+              ]
+            },
+            {
+              "type": "Lack of Efficacy",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "3"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "2"
+                }
+              ]
+            },
+            {
+              "type": "Withdrawal by Subject",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "3"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "Protocol Violation",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "2"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "Lost to Follow-up",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "Physician Decision",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "populationDescription": "All randomized participants who received at least one dose of study drug.",
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Placebo/Galcanezumab 120mg",
+          "description": "Participants received matching placebo every month for three months by subcutaneous injection (SC) during double blind treatment phase. Participants received initial loading dose of 240mg galcanezumab followed by 120mg every month for two months by SC injection during open label treatment period."
+        },
+        {
+          "id": "BG001",
+          "title": "Galcanezumab 120mg",
+          "description": "Participants received initial loading dose of 240mg of galcanezumab followed by 120mg galcanezumab every month for two months by SC injection during double blind treatment period. Participants received 120mg of galcanezumab every month for three months by SC injection during open label treatment period."
+        },
+        {
+          "id": "BG002",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "230"
+            },
+            {
+              "groupId": "BG001",
+              "value": "232"
+            },
+            {
+              "groupId": "BG002",
+              "value": "462"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "45.67",
+                      "spread": "12.33"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "45.87",
+                      "spread": "11.34"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "45.77",
+                      "spread": "11.83"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "calculatePct": false,
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "202"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "195"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "397"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "28"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "37"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "65"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ethnicity (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "calculatePct": false,
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "16"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "15"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "31"
+                    }
+                  ]
+                },
+                {
+                  "title": "Not Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "174"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "172"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "346"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "40"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "45"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "85"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "calculatePct": false,
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "American Indian or Alaska Native",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Asian",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "35"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "37"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "72"
+                    }
+                  ]
+                },
+                {
+                  "title": "Native Hawaiian or Other Pacific Islander",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "1"
+                    }
+                  ]
+                },
+                {
+                  "title": "Black or African American",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "2"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "5"
+                    }
+                  ]
+                },
+                {
+                  "title": "White",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "182"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "183"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "365"
+                    }
+                  ]
+                },
+                {
+                  "title": "More than one race",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "3"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "3"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "15"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Monthly Migraine Headache Days",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "Days",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "13.01",
+                      "spread": "5.73"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "13.44",
+                      "spread": "6.08"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "13.23",
+                      "spread": "5.91"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Overall Mean Change From Baseline in the Number of Monthly Migraine Headache Days",
+          "description": "Migraine Headache Day (MHD): A calendar day on which a migraine headache or probable migraine headache occurred.\n\nOverall mean is derived from the average of months 1 to 3 from mixed model repeated measures (MMRM) model. Least square (LS) Mean was calculated using MMRM model with treatment, pooled country, month, treatment by month, baseline, and baseline by month as fixed effects.",
+          "populationDescription": "All randomized participants who received at least one dose of study drug and had baseline and at least one post baseline value.",
+          "reportingStatus": "POSTED",
+          "paramType": "LEAST_SQUARES_MEAN",
+          "dispersionType": "Standard Error",
+          "unitOfMeasure": "Days",
+          "timeFrame": "Baseline, Month 1 through Month 3",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo - Double-Blind Treatment Phase",
+              "description": "Participants received matching placebo every month for three months by SC injection."
+            },
+            {
+              "id": "OG001",
+              "title": "Galcanezumab 120mg - Double-Blind Treatment Phase",
+              "description": "Participants received initial loading dose of 240 milligrams (mg) of galcanezumab followed by 120mg Galcanezumab every month for two months by SC injection."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "228"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "230"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-1.02",
+                      "spread": "0.32"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "-4.14",
+                      "spread": "0.32"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "<0.0001",
+              "statisticalMethod": "Mixed Models Analysis",
+              "paramType": "LSMean Difference",
+              "paramValue": "-3.12",
+              "ciPctValue": "95",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "-3.92",
+              "ciUpperLimit": "-2.32",
+              "dispersionType": "STANDARD_ERROR_OF_MEAN",
+              "dispersionValue": "0.41"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Overall Mean Change From Baseline in the Number of Monthly Migraine Headache Days in Participants With Episodic Migraine",
+          "description": "MHD: A calendar day on which a migraine headache or probable migraine headache occurred.\n\nOverall mean is derived from the average of months 1 to 3 from MMRM model. Least square (LS) Mean was calculated using MMRM model with treatment, pooled country, month, treatment by month, baseline, and baseline by month as fixed effects.",
+          "populationDescription": "All randomized episodic migraine participants who received at least one dose of study drug and had baseline and at least one post baseline value.",
+          "reportingStatus": "POSTED",
+          "paramType": "LEAST_SQUARES_MEAN",
+          "dispersionType": "Standard Error",
+          "unitOfMeasure": "Days",
+          "timeFrame": "Baseline, Month 1 through Month 3",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo - Double-Blind Treatment Phase",
+              "description": "Participants received matching placebo every month for three months by SC injection."
+            },
+            {
+              "id": "OG001",
+              "title": "Galcanezumab 120mg - Double-Blind Treatment Phase",
+              "description": "Participants received initial loading dose of 240 milligrams (mg) of galcanezumab followed by 120mg galcanezumab every month for two months by SC injection."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "132"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "137"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-0.31",
+                      "spread": "0.34"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "-2.88",
+                      "spread": "0.34"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "<0.0001",
+              "statisticalMethod": "Mixed Models Analysis",
+              "paramType": "LSMean Difference",
+              "paramValue": "-2.57",
+              "ciPctValue": "95",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "-3.41",
+              "ciUpperLimit": "-1.72",
+              "dispersionType": "STANDARD_ERROR_OF_MEAN",
+              "dispersionValue": "0.43"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Percentage of Participants With ≥50% Reduction From Baseline in Monthly Migraine Headache Days",
+          "description": "MHD: A calendar day on which a migraine headache or probable migraine headache occurred.\n\nOverall mean percentage across months 1 through 3 of patients with at least a 50% reduction in monthly MHDs from baseline using a categorical pseudo likelihood-based repeated measures model for binary responder indicator with fixed, categorical effects of treatment, month, treatment by month, and continuous, fixed covariate of baseline monthly MHD.",
+          "populationDescription": "All randomized participants who received at least one dose of study drug and had baseline and at least one post baseline value.",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "Percentage of Participants",
+          "timeFrame": "Baseline, Month 1 through Month 3",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo - Double-Blind Treatment Phase",
+              "description": "Participants received matching placebo every month for three months by SC injection."
+            },
+            {
+              "id": "OG001",
+              "title": "Galcanezumab 120mg - Double-Blind Treatment Phase",
+              "description": "Participants received initial loading dose of 240 milligrams (mg) of galcanezumab followed by 120mg galcanezumab every month for two months by SC injection."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "228"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "230"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "13.3",
+                      "lowerLimit": "10.2",
+                      "upperLimit": "17.3"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "37.7",
+                      "lowerLimit": "32.9",
+                      "upperLimit": "42.8"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "<0.0001",
+              "statisticalMethod": "pseudo likelihood-based repeated measure",
+              "paramType": "Odds Ratio (OR)",
+              "paramValue": "3.935",
+              "ciPctValue": "95",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "2.719",
+              "ciUpperLimit": "5.693"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Percentage of Participants With Episodic Migraine With ≥50% Reduction From Baseline in Monthly Migraine Headache Days",
+          "description": "MHD: A calendar day on which a migraine headache or probable migraine headache occurred.\n\nOverall mean percentage across months 1 through 3 of patients with at least a 50% reduction in monthly MHDs from baseline using a categorical pseudo likelihood-based repeated measures model for binary responder indicator with fixed, categorical effects of treatment, month, treatment by month, and continuous, fixed covariate of baseline monthly MHD.",
+          "populationDescription": "All randomized episodic migraine participants who received at least one dose of study drug and had baseline and at least one post baseline value.",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "Percentage of Participants",
+          "timeFrame": "Baseline, Month 1 through Month 3",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo - Double-Blind Treatment Phase",
+              "description": "Participants received matching placebo every month for three months by SC injection."
+            },
+            {
+              "id": "OG001",
+              "title": "Galcanezumab 120mg - Double-Blind Treatment Phase",
+              "description": "Participants received initial loading dose of 240 milligrams (mg) of galcanezumab followed by 120mg galcanezumab every month for two months by SC injection."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "132"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "137"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "17.1",
+                      "lowerLimit": "12.7",
+                      "upperLimit": "22.7"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "41.8",
+                      "lowerLimit": "35.7",
+                      "upperLimit": "48.1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "<0.0001",
+              "statisticalMethod": "Pseudo likelihood-based repeated measure",
+              "paramType": "Odds Ratio (OR)",
+              "paramValue": "3.481",
+              "ciPctValue": "95",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "2.252",
+              "ciUpperLimit": "5.381"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Mean Change From Baseline in the Role Function-Restrictive Domain Score of the Migraine-Specific Quality of Life Questionnaire Version 2.1 (MSQ v2.1)",
+          "description": "MSQ v2.1 is a health status instrument, with a 4-week recall period, developed to address physical and emotional limitations of specific concern to individuals with migraine. Addressing the impact of migraine on work or daily activities, relationships with family \\& friends, leisure time, productivity, concentration, energy, tiredness \\& feelings. It consists of 14 items that address 3 domains:(1) Role Function-Restrictive (items 1-7);(2) Role Function- Preventive (items 8-11);\\&(3) Emotional Function (items 12-14).Response options range from \"none of the time\" (value 1) to \"all of the time\" (value 6),\\& are reverse-recoded (value 6 to 1) before the domain scores are calculated. Total raw scores for each domain is the sum of the final item value for all of the items in that domain. After the total raw score is computed for each domain, they are transformed to a 0-100 scale with higher scores indicating a better health status \\& a positive change in scores reflecting functional improvement.",
+          "populationDescription": "All randomized participants who received at least one dose of study drug and had a post baseline value at Month 3.\n\nLS Mean was calculated using MMRM model with treatment, pooled country, month, treatment by month, baseline, and baseline by month as fixed effects.",
+          "reportingStatus": "POSTED",
+          "paramType": "LEAST_SQUARES_MEAN",
+          "dispersionType": "Standard Error",
+          "unitOfMeasure": "score on a scale",
+          "timeFrame": "Baseline, Month 3",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo - Double-Blind Treatment Phase",
+              "description": "Participants received matching placebo every month for three months by SC injection."
+            },
+            {
+              "id": "OG001",
+              "title": "Galcanezumab 120mg - Double-Blind Treatment Phase",
+              "description": "Participants received initial loading dose of 240 milligrams (mg) of galcanezumab followed by 120mg galcanezumab every month for two months by SC injection."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "222"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "223"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10.68",
+                      "spread": "1.34"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "23.21",
+                      "spread": "1.35"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "<0.0001",
+              "statisticalMethod": "Mixed Models Analysis",
+              "paramType": "LSMean Difference",
+              "paramValue": "12.53",
+              "ciPctValue": "95",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "9.19",
+              "ciUpperLimit": "15.87",
+              "dispersionType": "STANDARD_ERROR_OF_MEAN",
+              "dispersionValue": "1.70"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Mean Change From Baseline in the Role Function-Restrictive Domain Score of the Migraine-Specific Quality of Life Questionnaire Version 2.1 (MSQ v2.1) in Participants With Episodic Migraine",
+          "description": "MSQ v2.1 is a health status instrument, with a 4-week recall period, developed to address physical and emotional limitations of specific concern to individuals with migraine. Addressing the impact of migraine on work or daily activities, relationships with family \\& friends, leisure time, productivity, concentration, energy, tiredness \\& feelings. It consists of 14 items that address 3 domains:(1) Role Function-Restrictive (items 1-7);(2) Role Function- Preventive (items 8-11);\\&(3) Emotional Function (items 12-14).Response options range from \"none of the time\" (value 1) to \"all of the time\" (value 6),\\& are reverse-recoded (value 6 to 1) before the domain scores are calculated. Total raw scores for each domain is the sum of the final item value for all of the items in that domain. After the total raw score is computed for each domain, they are transformed to a 0-100 scale with higher scores indicating a better health status \\& a positive change in scores reflecting functional improvement.",
+          "populationDescription": "All randomized episodic migraine participants who received at least one dose of study drug and had a post baseline value at Month 3. LS Mean was calculated using MMRM model with treatment, pooled country, month, treatment by month, baseline, and baseline by month as fixed effects.",
+          "reportingStatus": "POSTED",
+          "paramType": "LEAST_SQUARES_MEAN",
+          "dispersionType": "Standard Error",
+          "unitOfMeasure": "score on a scale",
+          "timeFrame": "Baseline, Month 3",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo - Double-Blind Treatment Phase",
+              "description": "Participants received matching placebo every month for three months by SC injection."
+            },
+            {
+              "id": "OG001",
+              "title": "Galcanezumab 120mg - Double-Blind Treatment Phase",
+              "description": "Participants received initial loading dose of 240 milligrams (mg) of galcanezumab followed by 120mg galcanezumab every month for two months by SC injection."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "127"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "135"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "11.88",
+                      "spread": "1.80"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "23.39",
+                      "spread": "1.79"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "<0.0001",
+              "statisticalMethod": "Mixed Models Analysis",
+              "paramType": "LSMean Difference",
+              "paramValue": "11.51",
+              "ciPctValue": "95",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "7.14",
+              "ciUpperLimit": "15.89",
+              "dispersionType": "STANDARD_ERROR_OF_MEAN",
+              "dispersionValue": "2.22"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Percentage of Participants With Episodic Migraine With ≥75% Reduction From Baseline in Monthly Migraine Headache Days",
+          "description": "MHD: A calendar day on which a migraine headache or probable migraine headache occurred.\n\nOverall mean percentage across months 1 through 3 of patients with at least a 75% reduction in monthly MHDs from baseline using a categorical pseudo likelihood-based repeated measures model for binary responder indicator with fixed, categorical effects of treatment, month, treatment by month, and continuous, fixed covariate of baseline monthly MHD.",
+          "populationDescription": "All randomized episodic migraine participants who received at least one dose of study drug and had baseline and at least one post baseline value.",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "Percentage of Participants",
+          "timeFrame": "Baseline, Month 1 through Month 3",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo - Double-Blind Treatment Phase",
+              "description": "Participants received matching placebo every month for three months by SC injection."
+            },
+            {
+              "id": "OG001",
+              "title": "Galcanezumab 120mg - Double-Blind Treatment Phase",
+              "description": "Participants received initial loading dose of 240 milligrams (mg) of galcanezumab followed by 120mg galcanezumab every month for two months by SC injection."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "132"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "137"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3.7",
+                      "lowerLimit": "1.6",
+                      "upperLimit": "8.2"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "18.4",
+                      "lowerLimit": "13.9",
+                      "upperLimit": "23.9"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "0.0001",
+              "statisticalMethod": "Pseudo likelihood-based repeated measure",
+              "paramType": "Odds Ratio (OR)",
+              "paramValue": "5.878",
+              "ciPctValue": "95",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "2.374",
+              "ciUpperLimit": "14.554"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Percentage of Participants With Episodic Migraine With 100% Reduction From Baseline in Monthly Migraine Headache Days",
+          "description": "MHD: A calendar day on which a migraine headache or probable migraine headache occurred.\n\nOverall mean percentage across months 1 through 3 of patients with 100% reduction in monthly MHDs from baseline using a categorical pseudo likelihood-based repeated measures model for binary responder indicator with fixed, categorical effects of treatment, month, treatment by month, and continuous, fixed covariate of baseline monthly MHD.",
+          "populationDescription": "All randomized episodic migraine participants who received at least one dose of study drug and had baseline and at least one post baseline value.",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "Percentage of Participants",
+          "timeFrame": "Baseline, Month 1 through Month 3",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo - Double-Blind Treatment Phase",
+              "description": "Participants received matching placebo every month for three months by SC injection."
+            },
+            {
+              "id": "OG001",
+              "title": "Galcanezumab 120mg - Double-Blind Treatment Phase",
+              "description": "Participants received initial loading dose of 240 milligrams (mg) of galcanezumab followed by 120mg galcanezumab every month for two months by SC injection."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "132"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "137"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.00",
+                      "lowerLimit": "0.00",
+                      "upperLimit": "0.00"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "7.7",
+                      "lowerLimit": "4.7",
+                      "upperLimit": "12.3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "<0.0001",
+              "statisticalMethod": "Pseudo likelihood-based repeated measure",
+              "paramType": "Odds Ratio (OR)",
+              "paramValue": "999.999",
+              "ciPctValue": "95",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "548.706",
+              "ciUpperLimit": "999.999",
+              "estimateComment": "Estimated value and upper bound are \\>999.999"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Percentage of Participants With ≥75% Reduction From Baseline in Monthly Migraine Headache Days",
+          "description": "MHD: A calendar day on which a migraine headache or probable migraine headache occurred.\n\nOverall mean percentage across months 1 through 3 of patients with at least a 75% reduction in monthly MHDs from baseline using a categorical pseudo likelihood-based repeated measures model for binary responder indicator with fixed, categorical effects of treatment, month, treatment by month, and continuous, fixed covariate of baseline monthly MHD.",
+          "populationDescription": "All randomized participants who received at least one dose of study drug and had baseline and at least one post baseline value.",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "Percentage of Participants",
+          "timeFrame": "Baseline, Month 1 through Month 3",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo - Double-Blind Treatment Phase",
+              "description": "Participants received matching placebo every month for three months by SC injection."
+            },
+            {
+              "id": "OG001",
+              "title": "Galcanezumab 120mg - Double-Blind Treatment Phase",
+              "description": "Participants received initial loading dose of 240 milligrams (mg) of galcanezumab followed by 120mg galcanezumab every month for two months by SC injection."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "228"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "230"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3.3",
+                      "lowerLimit": "1.7",
+                      "upperLimit": "6.3"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "14.5",
+                      "lowerLimit": "10.9",
+                      "upperLimit": "19.0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "<0.0001",
+              "statisticalMethod": "pseudo likelihood-based repeated measure",
+              "paramType": "Odds Ratio (OR)",
+              "paramValue": "5.012",
+              "ciPctValue": "95",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "2.352",
+              "ciUpperLimit": "10.679"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Percentage of Participants With 100% Reduction From Baseline in Monthly Migraine Headache Days",
+          "description": "MHD: A calendar day on which a migraine headache or probable migraine headache occurred.\n\nOverall mean percentage across months 1 through 3 of patients with 100% reduction in monthly MHDs from baseline using a categorical pseudo likelihood-based repeated measures model for binary responder indicator with fixed, categorical effects of treatment, month, treatment by month, and continuous, fixed covariate of baseline monthly MHD.",
+          "populationDescription": "All randomized participants who received at least one dose of study drug and had baseline and at least one post baseline value.",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "Percentage of Participants",
+          "timeFrame": "Baseline, Month 1 through Month 3",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo - Double-Blind Treatment Phase",
+              "description": "Participants received matching placebo every month for three months by SC injection."
+            },
+            {
+              "id": "OG001",
+              "title": "Galcanezumab 120mg - Double-Blind Treatment Phase",
+              "description": "Participants received initial loading dose of 240 milligrams (mg) of galcanezumab followed by 120mg galcanezumab every month for two months by SC injection."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "228"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "230"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.000",
+                      "lowerLimit": "0.000",
+                      "upperLimit": "0.000"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "4.9",
+                      "lowerLimit": "2.8",
+                      "upperLimit": "8.6"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "<0.0001",
+              "statisticalMethod": "Pseudo likelihood-based repeated measure",
+              "paramType": "Odds Ratio (OR)",
+              "paramValue": "999.99",
+              "ciPctValue": "95",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "999.99",
+              "ciUpperLimit": "999.99",
+              "estimateComment": "Point estimate, upper limit and lower limit are \\>999.99"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Overall Mean Change From Baseline in the Number of Monthly Days With Acute Headache Medication Use",
+          "description": "Overall mean is derived from the average of months 1 to 3 from Mixed model repeated measures (MMRM) model. Least square (LS) Mean was calculated using MMRM model with treatment, pooled country, month, treatment by month, baseline, and baseline by month as fixed effects.",
+          "populationDescription": "All randomized participants who received at least one dose of study drug and had baseline and at least one post baseline value.",
+          "reportingStatus": "POSTED",
+          "paramType": "LEAST_SQUARES_MEAN",
+          "dispersionType": "Standard Error",
+          "unitOfMeasure": "Days",
+          "timeFrame": "Baseline, Month 1 through Month 3",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo - Double-Blind Treatment Phase",
+              "description": "Participants received matching placebo every month for three months by SC injection."
+            },
+            {
+              "id": "OG001",
+              "title": "Galcanezumab 120mg - Double-Blind Treatment Phase",
+              "description": "Participants received initial loading dose of 240 milligrams (mg) of galcanezumab followed by 120mg galcanezumab every month for two months by SC injection."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "228"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "230"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-0.80",
+                      "spread": "0.31"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "-4.19",
+                      "spread": "0.32"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "<0.0001",
+              "statisticalMethod": "Mixed Models Analysis",
+              "paramType": "LSMean Difference",
+              "paramValue": "-3.40",
+              "ciPctValue": "95",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "-4.14",
+              "ciUpperLimit": "-2.65",
+              "dispersionType": "STANDARD_ERROR_OF_MEAN",
+              "dispersionValue": "0.38"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Overall Mean Change From Baseline in the Number of Monthly Headache Days",
+          "description": "Headache Day: A calendar day on which any type of headache occurred (including migraine, probable migraine, and non-migraine headache).\n\nOverall mean is derived from the average of months 1 to 3 from MMRM model. Least square (LS) Mean was calculated using MMRM model with treatment, pooled country, month, treatment by month, baseline, and baseline by month as fixed effects.",
+          "populationDescription": "All randomized participants who received at least one dose of study drug and had baseline and at least one post baseline value.",
+          "reportingStatus": "POSTED",
+          "paramType": "LEAST_SQUARES_MEAN",
+          "dispersionType": "Standard Error",
+          "unitOfMeasure": "Days",
+          "timeFrame": "Baseline, Month 1 through Month 3",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo - Double-Blind Treatment Phase",
+              "description": "Participants received matching placebo every month for three months by SC injection."
+            },
+            {
+              "id": "OG001",
+              "title": "Galcanezumab 120mg - Double-Blind Treatment Phase",
+              "description": "Participants received initial loading dose of 240 milligrams (mg) of galcanezumab followed by 120mg galcanezumab every month for two months by SC injection."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "228"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "230"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-1.05",
+                      "spread": "0.36"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "-4.18",
+                      "spread": "0.35"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "<0.0001",
+              "statisticalMethod": "Mixed Models Analysis",
+              "paramType": "LSMean Difference",
+              "paramValue": "-3.13",
+              "ciPctValue": "95",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "-3.96",
+              "ciUpperLimit": "-2.29",
+              "dispersionType": "STANDARD_ERROR_OF_MEAN",
+              "dispersionValue": "0.42"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Mean Change From Baseline in the Migraine Disability Assessment Test (MIDAS) Total Score",
+          "description": "The MIDAS is a participant-rated scale which was designed to quantify headache-related disability over a 3-month period. This instrument consists of five items that reflect the number of days reported as missed or with reduced productivity at work or home, and the number of days of missed social events. Each item has a numeric response range from 0 to 90 days, if days are missed from work or home they are not counted as days with reduced productivity at work or home. The numeric responses are summed to produce a total score ranging from 0 to 270, in which a higher value is indicative of more disability. LS mean was calculated using analysis of covariance (ANCOVA) with last observation carried forward (LOCF), with baseline, pooled country, baseline migraine frequency category, and treatment as fixed effects.",
+          "populationDescription": "All randomized participants who received at least one dose of study drug and had a post baseline value at Month 3.",
+          "reportingStatus": "POSTED",
+          "paramType": "LEAST_SQUARES_MEAN",
+          "dispersionType": "Standard Error",
+          "unitOfMeasure": "score on a scale",
+          "timeFrame": "Baseline, Month 3",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo - Double-Blind Treatment Phase",
+              "description": "Participants received matching placebo every month for three months by SC injection."
+            },
+            {
+              "id": "OG001",
+              "title": "Galcanezumab 120mg - Double-Blind Treatment Phase",
+              "description": "Participants received initial loading dose of 240 milligrams (mg) of galcanezumab followed by 120mg galcanezumab every month for two months by SC injection."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "225"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "228"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-3.295",
+                      "spread": "3.2834"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "-21.097",
+                      "spread": "3.3164"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "<0.0001",
+              "statisticalMethod": "ANCOVA"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Mean Change From Baseline in the 4-item Migraine Interictal Burden Scale (MIBS-4)",
+          "description": "MIBS-4 is a self-administered scale that measures the burden related to headache in the time between attacks. The instrument consists of 4 items that address disruption at work and school, diminished family and social life, difficulty planning, and emotional difficulty. The questionnaire specifically asks about the effect of the disease over the past 4 weeks on days without a headache attack. Response options include: don't know/not applicable (0), never (0), rarely (1), some of the time (2), much of the time (3), or most or all of the time (3). Each responses associated numerical score are summed across all 4 items resulting in a total score ranging from 0 to 12, and the level of interictal burden being categorized into the following: 0 for none, 1-2 mild, 3-4 moderate, and \\>5 severe. LS mean was calculated using MMRM model with fixed effects of treatment, pooled country, baseline migraine frequency category, month, treatment by month as fixed effects.",
+          "populationDescription": "All randomized participants who received at least one dose of study drug and had a post baseline value at Month 3.",
+          "reportingStatus": "POSTED",
+          "paramType": "LEAST_SQUARES_MEAN",
+          "dispersionType": "Standard Error",
+          "unitOfMeasure": "score on a scale",
+          "timeFrame": "Baseline, Month 3",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo - Double-Blind Treatment Phase",
+              "description": "Participants received matching placebo every month for three months by SC injection."
+            },
+            {
+              "id": "OG001",
+              "title": "Galcanezumab 120mg - Double-Blind Treatment Phase",
+              "description": "Participants received initial loading dose of 240 milligrams (mg) of galcanezumab followed by 120mg galcanezumab every month for two months by SC injection."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "222"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "223"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-0.78",
+                      "spread": "0.21"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "-1.83",
+                      "spread": "0.21"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "<0.0001",
+              "statisticalMethod": "Mixed Models Analysis",
+              "paramType": "LSMean Difference",
+              "paramValue": "-1.06",
+              "ciPctValue": "95",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "-1.58",
+              "ciUpperLimit": "-0.54",
+              "dispersionType": "STANDARD_ERROR_OF_MEAN",
+              "dispersionValue": "0.27"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Mean Change From Baseline in the Work Productivity and Activity Impairment Questionnaire (WPAI)",
+          "description": "The WPAI Questionnaire is a patient-reported instrument developed to measure the impact on work productivity and regular activities attributable to a specific health problem (migraine). Recall period is the past 7 days. It contains 6 items that measure: 1) employment status, 2) hours missed from work due to the specific health problem, 3) hours missed from work for other reasons, 4) hours actually worked, 5) degree health affected productivity while working, and 6) degree health affected productivity in regular unpaid activities. Four scores are calculated from the responses to these 6 items: absenteeism, presenteeism, work productivity loss, and activity impairment. Scores are calculated as impairment percentages (0-100%), with higher numbers indicating greater impairment and less productivity, i.e, worse outcomes. LS mean was calculated using ANCOVA with LOCF with baseline, pooled country, baseline migraine frequency category, and treatment as fixed effects.",
+          "populationDescription": "All randomized participants who received at least one dose of study drug and had a post baseline value at Month 3.",
+          "reportingStatus": "POSTED",
+          "paramType": "LEAST_SQUARES_MEAN",
+          "dispersionType": "Standard Error",
+          "unitOfMeasure": "score on a scale",
+          "timeFrame": "Baseline, Month 3",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo - Double-Blind Treatment Phase",
+              "description": "Participants received matching placebo every month for three months by SC injection."
+            },
+            {
+              "id": "OG001",
+              "title": "Galcanezumab 120mg - Double-Blind Treatment Phase",
+              "description": "Participants received initial loading dose of 240 milligrams (mg) of galcanezumab followed by 120mg galcanezumab every month for two months by SC injection."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "225"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "227"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Activity Impairment",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "225"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "227"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-8.644",
+                      "spread": "1.9195"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "-20.713",
+                      "spread": "1.9537"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Absenteeism",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "145"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "148"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-2.900",
+                      "spread": "1.2436"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "-4.224",
+                      "spread": "1.2929"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Presenteeism",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "141"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "147"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-2.564",
+                      "spread": "2.3222"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "-12.504",
+                      "spread": "2.3705"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Work Impairment",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "OG000",
+                      "value": "145"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "148"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-3.457",
+                      "spread": "2.4098"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "-14.307",
+                      "spread": "2.5148"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "groupDescription": "Activity Impairment.",
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "<0.0001",
+              "statisticalMethod": "ANCOVA"
+            },
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "groupDescription": "Absenteeism.",
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "0.3880",
+              "statisticalMethod": "ANCOVA"
+            },
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "groupDescription": "Presenteeism.",
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "0.0004",
+              "statisticalMethod": "ANCOVA"
+            },
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "groupDescription": "Work impairment.",
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "0.0003",
+              "statisticalMethod": "ANCOVA"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Mean Change From Baseline in the Patient Global Impression of Severity (PGI-S)",
+          "description": "The PGI-S is a patient-rated instrument that measures illness severity. For this study, the patient was instructed as follows: \"Considering migraine as a chronic condition, how would you rate your level of illness?\" The PGI-S includes a range of possible responses, from 1 (\"normal, not at all ill\") to 7 (\"extremely ill\"). LS mean was calculated using ANCOVA with LOCF with baseline, pooled country, baseline migraine frequency category, and treatment as fixed effects.",
+          "populationDescription": "All randomized participants who received at least one dose of study drug and had a post baseline value at Month 3.",
+          "reportingStatus": "POSTED",
+          "paramType": "LEAST_SQUARES_MEAN",
+          "dispersionType": "Standard Error",
+          "unitOfMeasure": "score on a scale",
+          "timeFrame": "Baseline, Month 3",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo - Double-Blind Treatment Phase",
+              "description": "Participants received matching placebo every month for three months by SC injection."
+            },
+            {
+              "id": "OG001",
+              "title": "Galcanezumab 120mg - Double-Blind Treatment Phase",
+              "description": "Participants received initial loading dose of 240 milligrams (mg) of galcanezumab followed by 120mg galcanezumab every month for two months by SC injection."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "225"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "228"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-0.283",
+                      "spread": "0.0863"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "-0.664",
+                      "spread": "0.0873"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "0.0003",
+              "statisticalMethod": "ANCOVA"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Mean Change From Baseline in the European Quality of Life Questionnaire 5 Dimensions 5 Levels (EQ-5D-5L) - Health State Index (US)",
+          "description": "EQ-5D-5L is a 2-part questionnaire that assesses general health status for 'today'. The first part is comprised of the following 5 participant-reported dimensions: mobility, self-care, usual activities, pain/discomfort, and anxiety/depression. Each dimension has 5 levels: no problems, slight problems, moderate problems, severe problems, and extreme problems. The responses are used to derive the health state index scores using country-specific algorithms, with scores ranging from less than 0 (where zero is a health state equivalent to death; negative values are valued as worse than dead) to 1 (perfect health). Index values were calculated using the US algorithm (-0.109 to 1). A higher score indicates better health state. LS mean was calculated using ANCOVA with LOCF with baseline, pooled country, baseline migraine frequency category, and treatment as fixed effects.",
+          "populationDescription": "All randomized participants who received at least one dose of study drug and had a post baseline value at Month 3.",
+          "reportingStatus": "POSTED",
+          "paramType": "LEAST_SQUARES_MEAN",
+          "dispersionType": "Standard Error",
+          "unitOfMeasure": "score on a scale",
+          "timeFrame": "Baseline, Month 3",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo - Double-Blind Treatment Phase",
+              "description": "Participants received matching placebo every month for three months by SC injection."
+            },
+            {
+              "id": "OG001",
+              "title": "Galcanezumab 120mg - Double-Blind Treatment Phase",
+              "description": "Participants received initial loading dose of 240 milligrams (mg) of galcanezumab followed by 120mg galcanezumab every month for two months by SC injection."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "225"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "227"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-0.002",
+                      "spread": "0.0079"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0.013",
+                      "spread": "0.0080"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "0.1267",
+              "statisticalMethod": "ANCOVA"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Mean Change From Baseline in the European Quality of Life Questionnaire 5 Dimensions 5 Levels (EQ-5D-5L) - Health State Index (UK)",
+          "description": "EQ-5D-5L is a 2-part questionnaire that assesses general health status for 'today'. The first part is comprised of the following 5 participant-reported dimensions: mobility, self-care, usual activities, pain/discomfort, and anxiety/depression. Each dimension has 5 levels: no problems, slight problems, moderate problems, severe problems, and extreme problems. The responses are used to derive the health state index scores using country-specific algorithms, with scores ranging from less than 0 (where zero is a health state equivalent to death; negative values are valued as worse than dead) to 1 (perfect health). Index values were calculated using the UK algorithm (-0.594 to 1). LS mean was calculated using ANCOVA with LOCF with baseline, pooled country, baseline migraine frequency category, and treatment as fixed effects.",
+          "populationDescription": "All randomized participants who received at least one dose of study drug and had a post baseline value at Month 3.",
+          "reportingStatus": "POSTED",
+          "paramType": "LEAST_SQUARES_MEAN",
+          "dispersionType": "Standard Error",
+          "unitOfMeasure": "score on a scale",
+          "timeFrame": "Baseline, Month 3",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo - Double-Blind Treatment Phase",
+              "description": "Participants received matching placebo every month for three months by SC injection."
+            },
+            {
+              "id": "OG001",
+              "title": "Galcanezumab 120mg - Double-Blind Treatment Phase",
+              "description": "Participants received initial loading dose of 240 milligrams (mg) of galcanezumab followed by 120mg galcanezumab every month for two months by SC injection."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "225"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "227"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-0.001",
+                      "spread": "0.0109"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0.017",
+                      "spread": "0.0110"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "0.1630",
+              "statisticalMethod": "ANCOVA"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Mean Change From Baseline in the European Quality of Life Questionnaire 5 Dimensions 5 Levels (EQ-5D-5L) - VAS Score",
+          "description": "EQ-5D-5L is a 2-part questionnaire that assesses general health status 'today'. . The second part is assessed using a visual analog scale (VAS) on which the patient rates their perceived health state, ranging from 0 (the worst health you can imagine) to 100 (the best health you can imagine). LS mean was calculated using ANCOVA with LOCF with baseline, pooled country, baseline migraine frequency category, and treatment as fixed effects.",
+          "populationDescription": "All randomized participants who received at least one dose of study drug and had a post baseline value at Month 3.",
+          "reportingStatus": "POSTED",
+          "paramType": "LEAST_SQUARES_MEAN",
+          "dispersionType": "Standard Error",
+          "unitOfMeasure": "mm",
+          "timeFrame": "Baseline, Month 3",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Placebo - Double-Blind Treatment Phase",
+              "description": "Participants received matching placebo every month for three months by SC injection."
+            },
+            {
+              "id": "OG001",
+              "title": "Galcanezumab 120mg - Double-Blind Treatment Phase",
+              "description": "Participants received initial loading dose of 240 milligrams (mg) of galcanezumab followed by 120mg galcanezumab every month for two months by SC injection."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "225"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "227"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-0.086",
+                      "spread": "1.2916"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3.376",
+                      "spread": "1.3080"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "0.0277",
+              "statisticalMethod": "ANCOVA"
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "5",
+      "timeFrame": "Up to 6 months",
+      "description": "Gender specific events only occurring in male or female participants have had the number of participants at risk adjusted accordingly.",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Placebo - Double-Blind Treatment Phase",
+          "description": "Participants received matching placebo every month for three months by SC injection.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 230,
+          "seriousNumAffected": 2,
+          "seriousNumAtRisk": 230,
+          "otherNumAffected": 31,
+          "otherNumAtRisk": 230
+        },
+        {
+          "id": "EG001",
+          "title": "Galcanezumab 120mg - Double-Blind Treatment Phase",
+          "description": "Participants received initial loading dose of 240 milligrams (mg) of Galcanezumab followed by 120mg Galcanezumab every month for two months by SC injection.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 232,
+          "seriousNumAffected": 2,
+          "seriousNumAtRisk": 232,
+          "otherNumAffected": 21,
+          "otherNumAtRisk": 232
+        },
+        {
+          "id": "EG002",
+          "title": "Placebo/Galcanezumab 120mg - Open-Label Treatment Phase",
+          "description": "Participants received initial loading dose of 240mg Galcanezumab followed by 120mg every month for two months by SC injection.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 225,
+          "seriousNumAffected": 6,
+          "seriousNumAtRisk": 225,
+          "otherNumAffected": 19,
+          "otherNumAtRisk": 225
+        },
+        {
+          "id": "EG003",
+          "title": "Galcanezumab 120mg/Galcanezumab 120mg - Open-Label Treatment",
+          "description": "Participants received 120mg of Galcanezumab every month for three months by SC injection.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 224,
+          "seriousNumAffected": 3,
+          "seriousNumAtRisk": 224,
+          "otherNumAffected": 13,
+          "otherNumAtRisk": 224
+        }
+      ],
+      "seriousEvents": [
+        {
+          "term": "Haemorrhoids",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 230
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 232
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 225
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 224
+            }
+          ]
+        },
+        {
+          "term": "Inguinal hernia",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 230
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 232
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 225
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 224
+            }
+          ]
+        },
+        {
+          "term": "Asthenia",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 230
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 232
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 225
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 224
+            }
+          ]
+        },
+        {
+          "term": "Pain",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 230
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 232
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 225
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 224
+            }
+          ]
+        },
+        {
+          "term": "Pneumonia",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 230
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 232
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 225
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 224
+            }
+          ]
+        },
+        {
+          "term": "Tonsillitis",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 230
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 232
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 225
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 224
+            }
+          ]
+        },
+        {
+          "term": "Arthropod bite",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 230
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 232
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 225
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 224
+            }
+          ]
+        },
+        {
+          "term": "Injury",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 230
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 232
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 225
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 224
+            }
+          ]
+        },
+        {
+          "term": "Lower limb fracture",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 230
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 232
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 225
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 224
+            }
+          ]
+        },
+        {
+          "term": "Hemiplegia",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 230
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 232
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 225
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 224
+            }
+          ]
+        },
+        {
+          "term": "Ovarian cyst ruptured",
+          "organSystem": "Reproductive system and breast disorders",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 202
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 195
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 197
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 187
+            }
+          ]
+        },
+        {
+          "term": "Pulmonary embolism",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 230
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 232
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 225
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 224
+            }
+          ]
+        },
+        {
+          "term": "Behcet's syndrome",
+          "organSystem": "Vascular disorders",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 230
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 232
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 225
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 224
+            }
+          ]
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "Injection site pain",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 30,
+              "numAffected": 13,
+              "numAtRisk": 230
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 7,
+              "numAffected": 5,
+              "numAtRisk": 232
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 19,
+              "numAffected": 11,
+              "numAtRisk": 225
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 7,
+              "numAffected": 5,
+              "numAtRisk": 224
+            }
+          ]
+        },
+        {
+          "term": "Nasopharyngitis",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 22.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 24,
+              "numAffected": 21,
+              "numAtRisk": 230
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 17,
+              "numAffected": 16,
+              "numAtRisk": 232
+            },
+            {
+              "groupId": "EG002",
+              "numEvents": 11,
+              "numAffected": 11,
+              "numAtRisk": 225
+            },
+            {
+              "groupId": "EG003",
+              "numEvents": 9,
+              "numAffected": 8,
+              "numAtRisk": 224
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictionType": "GT60",
+        "restrictiveAgreement": true
+      },
+      "pointOfContact": {
+        "title": "Chief Medical Officer",
+        "organization": "Eli Lilly and Company",
+        "email": "ClinicalTrials.gov@lilly.com",
+        "phone": "800-545-5979"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot",
+          "hasProtocol": true,
+          "hasSap": false,
+          "hasIcf": false,
+          "label": "Study Protocol",
+          "date": "2018-03-22",
+          "uploadDate": "2020-06-09T03:28",
+          "filename": "Prot_000.pdf",
+          "size": 718033
+        },
+        {
+          "typeAbbrev": "SAP",
+          "hasProtocol": false,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Statistical Analysis Plan",
+          "date": "2019-07-08",
+          "uploadDate": "2020-06-09T03:29",
+          "filename": "SAP_001.pdf",
+          "size": 724689
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-11-13",
+      "removedCountries": [
+        "Denmark",
+        "Italy"
+      ]
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D008881",
+          "term": "Migraine Disorders"
+        },
+        {
+          "id": "D006261",
+          "term": "Headache"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D051270",
+          "term": "Headache Disorders, Primary"
+        },
+        {
+          "id": "D020773",
+          "term": "Headache Disorders"
+        },
+        {
+          "id": "D001927",
+          "term": "Brain Diseases"
+        },
+        {
+          "id": "D002493",
+          "term": "Central Nervous System Diseases"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        },
+        {
+          "id": "D010146",
+          "term": "Pain"
+        },
+        {
+          "id": "D009461",
+          "term": "Neurologic Manifestations"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C000628360",
+          "term": "galcanezumab"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

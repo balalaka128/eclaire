@@ -1,0 +1,1227 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04308291",
+      "orgStudyIdInfo": {
+        "id": "CIP328"
+      },
+      "organization": {
+        "fullName": "Medtronic MiniMed, Inc.",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "The MiniMed™ 780G Glycemic Control and Quality of Life Study for the Treatment of Pediatric and Adult Subjects With Type 1 Diabetes in France.",
+      "officialTitle": "The MiniMed™ 780G Glycemic Control and Quality of Life Study for the Treatment of Pediatric and Adult Subjects With Type 1 Diabetes in France (EQOL Study)"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2024-01",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2021-02-15",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2022-05-19",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2022-10-27",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2020-03-11",
+      "studyFirstSubmitQcDate": "2020-03-11",
+      "studyFirstPostDateStruct": {
+        "date": "2020-03-16",
+        "type": "ACTUAL"
+      },
+      "resultsFirstSubmitDate": "2023-05-19",
+      "resultsFirstSubmitQcDate": "2024-01-09",
+      "resultsFirstPostDateStruct": {
+        "date": "2024-07-08",
+        "type": "ACTUAL"
+      },
+      "lastUpdateSubmitDate": "2024-01-09",
+      "lastUpdatePostDateStruct": {
+        "date": "2024-07-08",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Medtronic MiniMed, Inc.",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "isFdaRegulatedDrug": false,
+      "isFdaRegulatedDevice": true,
+      "isUnapprovedDevice": true,
+      "isUsExport": true
+    },
+    "descriptionModule": {
+      "briefSummary": "The purpose of the study is to evaluate the efficacy in glycemic control and the impact on the quality of life of patients using the MiniMed™ 780G System for the treatment of Type 1 diabetes, in real life settings in France.",
+      "detailedDescription": "Local, post-market, non-interventional, prospective, single-arm, multi-center study of patients pediatric and adult.\n\nThe study is conducted according to the same schedule as the routine follow-up of patients:\n\n1. RUN-IN PHASE: Subject will start a run-in phase in an out of hospital setting, as per standard practice of the site. The objective of the run-in phase is to train the subjects on the MiniMed™ 780G insulin pump, assess subjects' compliance and ability to comprehend the study procedures and tolerance of wearing the sensor and transmitter continuously. It is expected that during the run-in phase the MiniMed™ 780G insulin pump will be set in Manual mode and all the algorithms are switched off, and baseline Continuous Glucose Monitoring (CGM) data will be collected. The expected duration of the run-in phase is approximately 2 weeks. At the end of the run-in phase the MiniMed™ 780G insulin pump will be set in Auto Mode and the date of activation will be collected and identified as a start of the study phase. Data from the MiniMed™ 780G insulin pump will be uploaded in the CareLink™ as per standard practice, before Auto Mode activation.\n2. 6 AND 12 MONTHS FOLLOW UP: Follow-up visits will be performed according to the therapy management standard of care at 6 and 12 months after Auto Mode activation in the study.\n\nApproximately 300 patients (children and adults) will be enrollment in the study in approximately 32 sites in France."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Type 1 Diabetes"
+      ],
+      "keywords": [
+        "780G, T1D"
+      ]
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL",
+      "patientRegistry": false,
+      "designInfo": {
+        "observationalModel": "COHORT",
+        "timePerspective": "PROSPECTIVE"
+      },
+      "enrollmentInfo": {
+        "count": 306,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "MiniMed™ 780G System",
+          "description": "Subject will use the MiniMed™ 780G System as per standard of care.",
+          "interventionNames": [
+            "Device: MiniMed™ 780G System"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "MiniMed™ 780G System",
+          "description": "Subject enrolled in the study will start using the MiniMed™ 780G pump in Auto Mode after a run-in period of two weeks in Manual Mode (with no SmartGuard™ functions). Study phase in Automode will follow a 6 and 12 months follow- up as per standard of care.",
+          "armGroupLabels": [
+            "MiniMed™ 780G System"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Time in Range 70-180 mg/dL (TIR)",
+          "description": "The change in (%) the time spent within range, defined as the proportion of sensor glucose concentration within the target range of 70-180 mg/dL, between baseline and 6 months.",
+          "timeFrame": "0-6 months"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Satisfaction Score",
+          "description": "To evaluate the change from baseline in satisfaction score based on the Diabetes Treatment Satisfaction Questionnaire change (DTSQc)",
+          "timeFrame": "0-6 months"
+        },
+        {
+          "measure": "Quality of Life Change",
+          "description": "To evaluate the change in quality of life based on the Diabetes Quality of life questionnaire (DQoL)",
+          "timeFrame": "0-6 months"
+        },
+        {
+          "measure": "Fear of Hypoglycemic Events Change",
+          "description": "To evaluate the change from baseline in the fear of hypoglycemic events based on the Hypoglycemia Fear Survey (HFS)",
+          "timeFrame": "0-6 months"
+        },
+        {
+          "measure": "Treatment Satisfaction Score",
+          "description": "To evaluate the treatment satisfaction score based on the Diabetes Treatment Satisfaction Questionnaire status (DTSQs)",
+          "timeFrame": "0-6 months"
+        },
+        {
+          "measure": "Glycemic Parameters Changes",
+          "description": "To evaluate the change in glycemic parameters: mean time of sensor glucose values below 70mg/dL",
+          "timeFrame": "0-6 months"
+        },
+        {
+          "measure": "Glycemic Parameters Changes",
+          "description": "To evaluate the change in glycemic parameters: mean time of sensor glucose values below 54mg/dL",
+          "timeFrame": "0-6 months"
+        },
+        {
+          "measure": "Glycemic Parameters Changes",
+          "description": "To evaluate the change in glycemic parameters: mean time of sensor glucose values above 180mg/dL",
+          "timeFrame": "0-6 months"
+        },
+        {
+          "measure": "Glycemic Parameters Changes",
+          "description": "To evaluate the change in glycemic parameters: mean time of sensor glucose values above above 250mg/dL",
+          "timeFrame": "0-6 months"
+        },
+        {
+          "measure": "HbA1c",
+          "description": "To evaluate the change in glycosylated haemoglobin (HbA1c), between baseline and 6 months.",
+          "timeFrame": "0-6 months"
+        },
+        {
+          "measure": "Time in Range of 70-180 mg/dL (TIR)",
+          "description": "The change in (%) the time spent within range, defined as the proportion of sensor glucose concentration within the target range of 70-180 mg/dL, between baseline and 12 months.",
+          "timeFrame": "0-12 months"
+        },
+        {
+          "measure": "HbA1c",
+          "description": "To evaluate the change in glycosylated haemoglobin (HbA1c), between baseline and 12 months.",
+          "timeFrame": "0-12 months"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n1. Subject is ≥7 years of age.\n2. Subject has a clinical diagnosis of type 1 diabetes for more than 1 year as determined via medical records or source documentation by an individual qualified to make a medical diagnosis.\n3. Subject has a HbA1c value greater than 6.5% and less than 12% at time of enrolment visit.\n4. Subject is under Continuous Subcutaneous Insulin Infusion (CSII) therapy (with or without Continuous Glucose Monitoring) ≥ 6 months before enrolment.\n5. Subject requires ≥8 units of insulin per day.\n6. Subjects and their parent(s)/guardian(s) must be able to speak and be literate in French as verified by the investigator.\n7. Subjects and their parent(s)/guardian(s) are willing to participate in the study and sign the Data Release Form (DRF).\n8. Subjects who are ≥18 years of age should be able to provide consent.\n\nExclusion Criteria:\n\n1. Subject has MiniMed™ 780G System IFU contraindication(s).\n2. Subject uses Predictive Low-Glucose Management (PLGM) System (i.e. MiniMed™ 640G with SmartGuard) in the last 6 months before the enrolment.\n3. Subject uses Low Glucose suspend (LGS) feature (i.e. MiniMed™ Paradigm Veo Pump) in the last 6 months before the enrolment.\n4. Subject under Multiple-Daily Injections (MDI) treatment in the 6 months before the enrolment.\n5. Subject has any unresolved adverse skin condition in the area of sensor placement (e.g., psoriasis, dermatitis herpetiformis, rash, Staphylococcus infection).",
+      "sex": "ALL",
+      "minimumAge": "7 Years",
+      "stdAges": [
+        "CHILD",
+        "ADULT",
+        "OLDER_ADULT"
+      ],
+      "studyPopulation": "Subjects 7 years of age or older with T1D and under Continuous Subcutaneous Insulin Infusion (CSII) therapy (with or without CGM)",
+      "samplingMethod": "NON_PROBABILITY_SAMPLE"
+    },
+    "contactsLocationsModule": {
+      "locations": [
+        {
+          "facility": "CHU Angers",
+          "city": "Angers",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.47156,
+            "lon": -0.55202
+          }
+        },
+        {
+          "facility": "CHU Besançon",
+          "city": "Besançon",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.24878,
+            "lon": 6.01815
+          }
+        },
+        {
+          "facility": "APHP Avicenne",
+          "city": "Bobigny",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.90982,
+            "lon": 2.45012
+          }
+        },
+        {
+          "facility": "CHU Bordeaux (Saint-André)",
+          "city": "Bordeaux",
+          "country": "France",
+          "geoPoint": {
+            "lat": 44.84124,
+            "lon": -0.58046
+          }
+        },
+        {
+          "facility": "CH Boulogne-Sur-Mer",
+          "city": "Boulogne-sur-Mer",
+          "country": "France",
+          "geoPoint": {
+            "lat": 50.72485,
+            "lon": 1.61373
+          }
+        },
+        {
+          "facility": "CHU Brest",
+          "city": "Brest",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.39029,
+            "lon": -4.48628
+          }
+        },
+        {
+          "facility": "HCL Groupement Hospitalier Est",
+          "city": "Bron",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.73865,
+            "lon": 4.91303
+          }
+        },
+        {
+          "facility": "CHU Caen",
+          "city": "Caen",
+          "country": "France",
+          "geoPoint": {
+            "lat": 49.18585,
+            "lon": -0.35912
+          }
+        },
+        {
+          "facility": "Ch Sud Francilien",
+          "city": "Corbeil-Essonnes",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.60603,
+            "lon": 2.48757
+          }
+        },
+        {
+          "facility": "CHU Dijon",
+          "city": "Dijon",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.31344,
+            "lon": 5.01391
+          }
+        },
+        {
+          "facility": "CHRU La Rochelle",
+          "city": "La Rochelle",
+          "country": "France",
+          "geoPoint": {
+            "lat": 46.16308,
+            "lon": -1.15222
+          }
+        },
+        {
+          "facility": "CHU Grenoble",
+          "city": "La Tronche",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.20507,
+            "lon": 5.74629
+          }
+        },
+        {
+          "facility": "CHU Lille",
+          "city": "Lille",
+          "country": "France",
+          "geoPoint": {
+            "lat": 50.63391,
+            "lon": 3.05512
+          }
+        },
+        {
+          "facility": "CHU Limoges",
+          "city": "Limoges",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.83362,
+            "lon": 1.24759
+          }
+        },
+        {
+          "facility": "HCL DIAB-eCARE",
+          "city": "Lyon",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.74906,
+            "lon": 4.84789
+          }
+        },
+        {
+          "facility": "IDNC Chartres",
+          "city": "Mainvilliers",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.45003,
+            "lon": 1.45607
+          }
+        },
+        {
+          "facility": "APHM Marseille (Hôpital de la Conception)",
+          "city": "Marseille",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.29695,
+            "lon": 5.38107
+          }
+        },
+        {
+          "facility": "APHM Marseille (La Timone)",
+          "city": "Marseille",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.29695,
+            "lon": 5.38107
+          }
+        },
+        {
+          "facility": "GHEF (Centre Hospitalier de Meaux)",
+          "city": "Meaux",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.96014,
+            "lon": 2.87885
+          }
+        },
+        {
+          "facility": "CHU Montpellier (Lapeyronie)",
+          "city": "Montpellier",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.61093,
+            "lon": 3.87635
+          }
+        },
+        {
+          "facility": "CHU Nantes",
+          "city": "Nantes",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.21725,
+            "lon": -1.55336
+          }
+        },
+        {
+          "facility": "CHU Nice",
+          "city": "Nice",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.70313,
+            "lon": 7.26608
+          }
+        },
+        {
+          "facility": "CHU Nîmes",
+          "city": "Nîmes",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.83665,
+            "lon": 4.35788
+          }
+        },
+        {
+          "facility": "APHP Bichat",
+          "city": "Paris",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          }
+        },
+        {
+          "facility": "APHP Cochin",
+          "city": "Paris",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          }
+        },
+        {
+          "facility": "Ch Lariboisiere",
+          "city": "Paris",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          }
+        },
+        {
+          "facility": "CH Perpignan",
+          "city": "Perpignan",
+          "country": "France",
+          "geoPoint": {
+            "lat": 42.69764,
+            "lon": 2.89541
+          }
+        },
+        {
+          "facility": "CH Périgueux",
+          "city": "Périgueux",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.18691,
+            "lon": 0.71439
+          }
+        },
+        {
+          "facility": "CHU Rennes",
+          "city": "Rennes",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.11109,
+            "lon": -1.67431
+          }
+        },
+        {
+          "facility": "CHU Strasbourg",
+          "city": "Strasbourg",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.58392,
+            "lon": 7.74553
+          }
+        },
+        {
+          "facility": "CHU Toulouse (Rangueil)",
+          "city": "Toulouse",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.60426,
+            "lon": 1.44367
+          }
+        },
+        {
+          "facility": "CHU Tours",
+          "city": "Tours",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.39484,
+            "lon": 0.70398
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "39688775",
+          "type": "DERIVED",
+          "citation": "Kessler L, Thivolet C, Penfornis A, Gouet D, Coffin C, Moret M, Borot S, Bekka S, Sonnet E, Joubert M, Lablanche S, Burtin G, Di Piazza F, van den Heuvel T, Cohen O. Advanced Hybrid Closed Loop Algorithm Use in Type 1 Diabetes: The French MiniMed Glycemic Control and Quality of Life Study. Diabetes Ther. 2025 Mar;16(3):413-427. doi: 10.1007/s13300-024-01673-9. Epub 2024 Dec 17."
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "NO"
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "preAssignmentDetails": "306 subjects with type 1 diabetes consented to participate in the study. Of them, 16 subjects are Screen Failure.",
+      "recruitmentDetails": "Date of first subject enrollment: 15-FEB-2021, Date of last data received: 23-NOV-2022",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "MiniMed™ 780G System",
+          "description": "Subject will use the MiniMed™ 780G System as per standard of care.\n\nMiniMed™ 780G System: Subject enrolled in the study will start using the MiniMed™ 780G pump in Auto Mode after a run-in period of two weeks in Manual Mode (with no SmartGuard™ functions). Study phase in Automode will follow a 6 and 12 months follow- up as per standard of care."
+        }
+      ],
+      "periods": [
+        {
+          "title": "Run-In Phase",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "290"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "286"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "4"
+                }
+              ]
+            }
+          ],
+          "dropWithdraws": [
+            {
+              "type": "Withdrawal by Subject",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "4"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Study Phase 6-M",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "286"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "270"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "16"
+                }
+              ]
+            }
+          ],
+          "dropWithdraws": [
+            {
+              "type": "Withdrawal by Subject",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "13"
+                }
+              ]
+            },
+            {
+              "type": "Physician Decision",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "2"
+                }
+              ]
+            },
+            {
+              "type": "Carelink uploading issues (Linux user)",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Study Phase 12-M",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "270"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "256"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "14"
+                }
+              ]
+            }
+          ],
+          "dropWithdraws": [
+            {
+              "type": "Withdrawal by Subject",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "11"
+                }
+              ]
+            },
+            {
+              "type": "Physician Decision",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "2"
+                }
+              ]
+            },
+            {
+              "type": "Hospitalization for cause not related to the study (Pancytopenia)",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "populationDescription": "All enrolled subjects, excluding Screen Failure",
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "MiniMed™ 780G System",
+          "description": "Subject will use the MiniMed™ 780G System as per standard of care.\n\nMiniMed™ 780G System: Subject enrolled in the study will start using the MiniMed™ 780G pump in Auto Mode after a run-in period of two weeks in Manual Mode (with no SmartGuard™ functions). Study phase in Automode will follow a 6 and 12 months follow- up as per standard of care."
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "290"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "290"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "38.9",
+                      "spread": "16.32"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "290"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "160"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "130"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race and Ethnicity Not Collected",
+          "populationDescription": "Race and Ethnicity were not collected from any participant.",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Region of Enrollment",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "France",
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "290"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "290"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "HbA1c",
+          "populationDescription": "2 subjects, out of 290, with missing HbA1c information at baseline",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "%",
+          "classes": [
+            {
+              "denoms": [
+                {
+                  "units": "Participants",
+                  "counts": [
+                    {
+                      "groupId": "BG000",
+                      "value": "288"
+                    }
+                  ]
+                }
+              ],
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "7.76",
+                      "spread": "0.818"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Time in Range 70-180 mg/dL (TIR)",
+          "description": "The change in (%) the time spent within range, defined as the proportion of sensor glucose concentration within the target range of 70-180 mg/dL, between baseline and 6 months.",
+          "populationDescription": "Out of 290 subjects enrolled (excluding screen failure), 263 subjects, with both baseline and 6-M Follow Up measurements available were included in the analysis",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "% of time",
+          "timeFrame": "0-6 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "MiniMed™ 780G System",
+              "description": "Subject will use the MiniMed™ 780G System as per standard of care.\n\nMiniMed™ 780G System: Subject enrolled in the study will start using the MiniMed™ 780G pump in Auto Mode after a run-in period of two weeks in Manual Mode (with no SmartGuard™ functions). Study phase in Automode will follow a 6 and 12 months follow- up as per standard of care."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "263"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "11.81",
+                      "lowerLimit": "10.72",
+                      "upperLimit": "12.90"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "<0.0001",
+              "statisticalMethod": "t-test, 2 sided",
+              "statisticalComment": "paired t-test"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Satisfaction Score",
+          "description": "To evaluate the change from baseline in satisfaction score based on the Diabetes Treatment Satisfaction Questionnaire change (DTSQc)",
+          "reportingStatus": "NOT_POSTED",
+          "timeFrame": "0-6 months",
+          "denomUnitsSelected": "Participants"
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Quality of Life Change",
+          "description": "To evaluate the change in quality of life based on the Diabetes Quality of life questionnaire (DQoL)",
+          "reportingStatus": "NOT_POSTED",
+          "timeFrame": "0-6 months",
+          "denomUnitsSelected": "Participants"
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Fear of Hypoglycemic Events Change",
+          "description": "To evaluate the change from baseline in the fear of hypoglycemic events based on the Hypoglycemia Fear Survey (HFS)",
+          "reportingStatus": "NOT_POSTED",
+          "timeFrame": "0-6 months",
+          "denomUnitsSelected": "Participants"
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Treatment Satisfaction Score",
+          "description": "To evaluate the treatment satisfaction score based on the Diabetes Treatment Satisfaction Questionnaire status (DTSQs)",
+          "reportingStatus": "NOT_POSTED",
+          "timeFrame": "0-6 months",
+          "denomUnitsSelected": "Participants"
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Glycemic Parameters Changes",
+          "description": "To evaluate the change in glycemic parameters: mean time of sensor glucose values below 70mg/dL",
+          "reportingStatus": "NOT_POSTED",
+          "timeFrame": "0-6 months",
+          "denomUnitsSelected": "Participants"
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Glycemic Parameters Changes",
+          "description": "To evaluate the change in glycemic parameters: mean time of sensor glucose values below 54mg/dL",
+          "reportingStatus": "NOT_POSTED",
+          "timeFrame": "0-6 months",
+          "denomUnitsSelected": "Participants"
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Glycemic Parameters Changes",
+          "description": "To evaluate the change in glycemic parameters: mean time of sensor glucose values above 180mg/dL",
+          "reportingStatus": "NOT_POSTED",
+          "timeFrame": "0-6 months",
+          "denomUnitsSelected": "Participants"
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Glycemic Parameters Changes",
+          "description": "To evaluate the change in glycemic parameters: mean time of sensor glucose values above above 250mg/dL",
+          "reportingStatus": "NOT_POSTED",
+          "timeFrame": "0-6 months",
+          "denomUnitsSelected": "Participants"
+        },
+        {
+          "type": "SECONDARY",
+          "title": "HbA1c",
+          "description": "To evaluate the change in glycosylated haemoglobin (HbA1c), between baseline and 6 months.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "Hba1c %",
+          "timeFrame": "0-6 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "MiniMed™ 780G System",
+              "description": "Subject will use the MiniMed™ 780G System as per standard of care.\n\nMiniMed™ 780G System: Subject enrolled in the study will start using the MiniMed™ 780G pump in Auto Mode after a run-in period of two weeks in Manual Mode (with no SmartGuard™ functions). Study phase in Automode will follow a 6 and 12 months follow- up as per standard of care."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "264"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-0.52",
+                      "spread": "0.719"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Time in Range of 70-180 mg/dL (TIR)",
+          "description": "The change in (%) the time spent within range, defined as the proportion of sensor glucose concentration within the target range of 70-180 mg/dL, between baseline and 12 months.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "% of time",
+          "timeFrame": "0-12 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "MiniMed™ 780G System",
+              "description": "Subject will use the MiniMed™ 780G System as per standard of care.\n\nMiniMed™ 780G System: Subject enrolled in the study will start using the MiniMed™ 780G pump in Auto Mode after a run-in period of two weeks in Manual Mode (with no SmartGuard™ functions). Study phase in Automode will follow a 6 and 12 months follow- up as per standard of care."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "256"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "11.09",
+                      "lowerLimit": "10.37",
+                      "upperLimit": "11.82"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "HbA1c",
+          "description": "To evaluate the change in glycosylated haemoglobin (HbA1c), between baseline and 12 months.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "Hba1c %",
+          "timeFrame": "0-12 months",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "MiniMed™ 780G System",
+              "description": "Subject will use the MiniMed™ 780G System as per standard of care.\n\nMiniMed™ 780G System: Subject enrolled in the study will start using the MiniMed™ 780G pump in Auto Mode after a run-in period of two weeks in Manual Mode (with no SmartGuard™ functions). Study phase in Automode will follow a 6 and 12 months follow- up as per standard of care."
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "251"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-0.42",
+                      "spread": "0.754"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "description": "Adverse Events were not collected. For this reason we reported 0/0 in the mandatory numeric fields below.",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "MiniMed™ 780G System",
+          "description": "Subject will use the MiniMed™ 780G System as per standard of care.\n\nMiniMed™ 780G System: Subject enrolled in the study will start using the MiniMed™ 780G pump in Auto Mode after a run-in period of two weeks in Manual Mode (with no SmartGuard™ functions). Study phase in Automode will follow a 6 and 12 months follow- up as per standard of care.",
+          "deathsNumAffected": 0,
+          "deathsNumAtRisk": 0,
+          "seriousNumAffected": 0,
+          "seriousNumAtRisk": 0,
+          "otherNumAffected": 0,
+          "otherNumAtRisk": 0
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictiveAgreement": false
+      },
+      "pointOfContact": {
+        "title": "Fabio Di Piazza",
+        "organization": "Medtronic Diabetes",
+        "email": "fabio.di.piazza@medtronic.com",
+        "phone": "+393456172157"
+      }
+    }
+  },
+  "documentSection": {
+    "largeDocumentModule": {
+      "largeDocs": [
+        {
+          "typeAbbrev": "Prot",
+          "hasProtocol": true,
+          "hasSap": false,
+          "hasIcf": false,
+          "label": "Study Protocol",
+          "date": "2020-10-22",
+          "uploadDate": "2023-05-18T04:20",
+          "filename": "Prot_000.pdf",
+          "size": 13723415
+        },
+        {
+          "typeAbbrev": "SAP",
+          "hasProtocol": false,
+          "hasSap": true,
+          "hasIcf": false,
+          "label": "Statistical Analysis Plan",
+          "date": "2022-11-08",
+          "uploadDate": "2023-05-18T04:21",
+          "filename": "SAP_001.pdf",
+          "size": 1943017
+        }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-11-13"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D003922",
+          "term": "Diabetes Mellitus, Type 1"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D003920",
+          "term": "Diabetes Mellitus"
+        },
+        {
+          "id": "D044882",
+          "term": "Glucose Metabolism Disorders"
+        },
+        {
+          "id": "D008659",
+          "term": "Metabolic Diseases"
+        },
+        {
+          "id": "D009750",
+          "term": "Nutritional and Metabolic Diseases"
+        },
+        {
+          "id": "D004700",
+          "term": "Endocrine System Diseases"
+        },
+        {
+          "id": "D001327",
+          "term": "Autoimmune Diseases"
+        },
+        {
+          "id": "D007154",
+          "term": "Immune System Diseases"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D016503",
+          "term": "Drug Delivery Systems"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D004358",
+          "term": "Drug Therapy"
+        },
+        {
+          "id": "D013812",
+          "term": "Therapeutics"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

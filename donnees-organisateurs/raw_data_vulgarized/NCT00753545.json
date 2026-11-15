@@ -1,0 +1,4993 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT00753545",
+      "orgStudyIdInfo": {
+        "id": "D0810C00019"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2008-003439-18",
+          "type": "EUDRACT_NUMBER"
+        },
+        {
+          "id": "2008",
+          "type": "NIH",
+          "link": "https://reporter.nih.gov/quickSearch/2008"
+        }
+      ],
+      "organization": {
+        "fullName": "AstraZeneca",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Assessment of Efficacy of AZD2281 in Platinum Sensitive Relapsed Serous Ovarian Cancer",
+      "officialTitle": "Phase II Randomised, Double Blind, Multicentre Study to Assess the Efficacy of AZD2281 in the Treatment of Patients With Platinum Sensitive Relapsed Serous Ovarian Cancer Following Treatment With Two or More Platinum Containing Regimens"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2025-01",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": true,
+        "nctId": "NCT03079687",
+        "statusForNctId": "APPROVED_FOR_MARKETING"
+      },
+      "startDateStruct": {
+        "date": "2008-08-28",
+        "type": "ACTUAL"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2010-06-30",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2023-10-12",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2008-09-12",
+      "studyFirstSubmitQcDate": "2008-09-15",
+      "studyFirstPostDateStruct": {
+        "date": "2008-09-16",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2012-12-07",
+      "resultsFirstSubmitQcDate": "2011-08-24",
+      "resultsFirstPostDateStruct": {
+        "date": "2011-09-29",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2025-01-30",
+      "lastUpdatePostDateStruct": {
+        "date": "2025-02-03",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "AstraZeneca",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "The primary purpose of this study to determine if AZD2281 is effective and well tolerated in maintaining the improvement in your cancer after previous platinum-based chemotherapy"
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Ovarian Cancer"
+      ],
+      "keywords": [
+        "Serous,",
+        "Ovarian cancer,",
+        "PARP,",
+        "BRCA1,",
+        "BRCA2,",
+        "Poly(ADP ribose) polymerases,",
+        "Platinum sensitive,",
+        "Homologous Recombination Deficiency (HRD)"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE2"
+      ],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "QUADRUPLE",
+          "whoMasked": [
+            "PARTICIPANT",
+            "CARE_PROVIDER",
+            "INVESTIGATOR",
+            "OUTCOMES_ASSESSOR"
+          ]
+        }
+      },
+      "enrollmentInfo": {
+        "count": 265,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "1",
+          "type": "EXPERIMENTAL",
+          "description": "AZD2281",
+          "interventionNames": [
+            "Drug: AZD2281"
+          ]
+        },
+        {
+          "label": "2",
+          "type": "PLACEBO_COMPARATOR",
+          "description": "matching placebo",
+          "interventionNames": [
+            "Drug: matching placebo"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "AZD2281",
+          "description": "Tablets Oral BID",
+          "armGroupLabels": [
+            "1"
+          ],
+          "otherNames": [
+            "Olaparib, Lynparza"
+          ]
+        },
+        {
+          "type": "DRUG",
+          "name": "matching placebo",
+          "description": "matching placebo bid",
+          "armGroupLabels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Progression Free Survival (PFS) (According to Response Evaluation Criteria in Solid Tumours [RECIST])",
+          "description": "PFS was defined as the time from randomisation to the earlier date of radiological progression (per RECIST criteria) or death by any cause in the absence of objective progression. \\[Full analysis set (FAS)\\]",
+          "timeFrame": "Radiologic scans performed at baseline then every 12 weeks (+/- 1 week) for the first 60 weeks, then every 24 weeks (+/-1 week) thereafter, assessed maximum up to 14 months."
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Overall Survival (OS)",
+          "description": "OS = time from randomisation to date of death from any cause. Patients who had not died at time of analysis were censored at last date patient was known to be alive.",
+          "timeFrame": "Follow up every 12 weeks post progression, assessed maximum up to 90 months."
+        },
+        {
+          "measure": "Objective Response Rate (ORR) (According to RECIST)",
+          "description": "For each treatment group, the ORR was the number of Complete Response (CR) and Partial Response (PR) divided by the number of patients in the group in the FAS with measurable disease at baseline (displayed as a percentage below). Evaluable for response set",
+          "timeFrame": "Radiologic scans performed at baseline then every 12 weeks (+/- 1 week) for the first 60 weeks, then every 24 weeks (+/-1 week) thereafter, assessed maximum up to 14 months."
+        },
+        {
+          "measure": "Disease Control Rate",
+          "description": "Disease control rate was defined as the percentage of patients who have at least 1 confirmed visit response of CR or PR or have demonstrated SD or NED for at least 23 weeks (ie, 24 weeks +/- 1 week) prior to any evidence of progression. \\[FAS\\]",
+          "timeFrame": "Assessed at 24 weeks. Radiologic scans performed at baseline, week 12 (+/- 1 week) and week 24 (+/- 1 week)."
+        },
+        {
+          "measure": "Duration of Response",
+          "description": "Duration of response = time from assessment prior to timepoint where PR or CR confirmed (i.e. initial assessment of PR/CR), until earliest date of objective progression or death. \\[Responding patients only\\]. There were insufficient responses to enable conclusions to be drawn.",
+          "timeFrame": "Radiologic scans performed at baseline then every 12 weeks (+/- 1 week) for the first 60 weeks, then every 24 weeks (+/-1 week) thereafter, assessed maximum up to 14 months."
+        },
+        {
+          "measure": "Percentage Change From Baseline in Tumour Size at Week 24",
+          "description": "Percentage change from baseline to Week 24 in target tumour size.",
+          "timeFrame": "Radiologic scans performed at baseline then every 12 weeks (+/- 1week) for the first 60 weeks, then every 24 weeks (+/-1 week) thereafter, assessed maximum up to 14 months."
+        },
+        {
+          "measure": "Best Percentage Change in Cancer Antigen 125 (CA-125) Levels",
+          "description": "Best percentage change from baseline in CA-125 level",
+          "timeFrame": "CA-125 was measured at baseline then every 28 days on treatment, assessed maximum up to 14 months."
+        },
+        {
+          "measure": "Best Objective Response",
+          "description": "Best overall response from radiologic assessments. \\[FAS\\]",
+          "timeFrame": "Radiologic scans performed at baseline then every 12 weeks (+/- 1week) for the first 60 weeks, then every 24 weeks (+/- 1 week) thereafter, assessed maximum up to 14 months."
+        },
+        {
+          "measure": "RECIST and CA-125 Response Separately and Combined",
+          "description": "RECIST and CA-125 response separately and combined \\[Patients evaluable for either CA-125 response or RECIST response\\]",
+          "timeFrame": "Radiologic scans performed at baseline then every 12 weeks (+/- 1week) for the first 60 weeks, then every 24 weeks (+/- 1 week) thereafter and monthly for CA-125 measurements, assessed maximum up to 14 months."
+        },
+        {
+          "measure": "Time to Earlier of CA-125 or RECIST Progression",
+          "description": "Time from randomisation to the earlier date of radiological progression (per RECIST criteria) or CA-125 or death by any cause in the absence of objective progression. \\[FAS\\]",
+          "timeFrame": "Radiologic scans performed at baseline then every 12 weeks (+/- 1 week) for the first 60 weeks, then every 24 weeks (+/- 1 week) thereafter and monthly for CA-125 measurements, assessed maximum up to 14 months."
+        },
+        {
+          "measure": "Improvement Rate for FACT-O Symptom Index (FOSI)",
+          "description": "The percentage of patients with an improvement in FOSI. Improvement was defined as a change from baseline of greater than or equal to +3. \\[Evaluable for FOSI set\\]",
+          "timeFrame": "Patient reported outcome questionnaire completed at baseline then every 28 days up to disease progression, assessed maximum up to 14 months."
+        },
+        {
+          "measure": "Improvement Rate for Trial Outcome Index (TOI)",
+          "description": "The percentage of patients with an improvement in TOI. Improvement was defined as a change from baseline of greater than or equal to +7. \\[Evaluable for TOI set\\]",
+          "timeFrame": "Patient reported outcome questionnaire completed at baseline then every 28 days up to disease progression, assessed maximum up to 14 months."
+        },
+        {
+          "measure": "Improvement Rate for Total Functional Analysis of Cancer Therapy - Ovarian (FACT-O)",
+          "description": "The percentage of patients with an improvement in total FACT-O. Improvement was defined as a change from baseline of greater than or equal to +9. \\[Evaluable for FACT-O set\\]",
+          "timeFrame": "Patient reported outcome questionnaire completed at baseline then every 28 days up to disease progression, assessed maximum up to 14 months."
+        },
+        {
+          "measure": "FACT-O Symptom Index (FOSI) Time to Worsening",
+          "description": "The time to worsening was compared between treatments for each of the TOI, FOSI and total FACT-O. \\[Evaluable for FOSI set\\]",
+          "timeFrame": "Patient reported outcome questionnaire completed at baseline then every 28 days up to disease progression, assessed maximum up to 14 months."
+        },
+        {
+          "measure": "Trial Outcome Index(TOI)Time to Worsening",
+          "description": "The time to worsening was compared between treatments for each of the TOI, FOSI and total FACT-O. \\[Evaluable for TOI set\\]",
+          "timeFrame": "Patient reported outcome questionnaire completed at baseline then every 28 days up to disease progression, assessed maximum up to 14 months."
+        },
+        {
+          "measure": "Functional Analysis of Cancer Therapy - Ovarian (FACT-O) Time to Worsening",
+          "description": "The time to worsening was compared between treatments for each of the TOI, FOSI and total FACT-O. \\[Evaluable for FACT-O set\\]",
+          "timeFrame": "Patient reported outcome questionnaire completed at baseline then every 28 days up to disease progression, assessed maximum up to 14 months."
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Female patients with histologically diagnosed serous ovarian cancer or recurrent serous ovarian cancer.\n* Patients must have completed at least 2 previous courses of platinum containing therapy; the patient must have been platinum sensitive to the penultimate chemo regimen.\n* For the last chemotherapy course prior to enrolment on the study, patients must have demonstrated an objective stable maintained response (partial or complete response) and this response needs to be maintained until completion of chemotherapy.\n* Patients must be treated on the study within 8 wks of completion of their final dose of the platinum containing regimen.\n\nExclusion Criteria:\n\n* Previous treatment with PARP inhibitors including AZD2281\n* Patients with low grade ovarian carcinoma.\n* Patients who have had drainage of their ascites during the final 2 cycles of their last chemotherapy regimen prior to enrolment on the study\n* Patients receiving any chemotherapy, radiotherapy (except for palliative reasons), within 2 weeks from the last dose prior to study entry (or a longer period depending on the defined characteristics of the agents used).",
+      "healthyVolunteers": false,
+      "sex": "FEMALE",
+      "minimumAge": "18 Years",
+      "maximumAge": "130 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Mika Sovak, BSc, MBCHB, MD",
+          "affiliation": "AstraZeneca",
+          "role": "STUDY_DIRECTOR"
+        },
+        {
+          "name": "Prof Jonathan A Lederman",
+          "affiliation": "University College, London",
+          "role": "PRINCIPAL_INVESTIGATOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Research Site",
+          "city": "Berkeley",
+          "state": "California",
+          "zip": "94704",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 37.87159,
+            "lon": -122.27275
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "San Francisco",
+          "state": "California",
+          "zip": "94115",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 37.77493,
+            "lon": -122.41942
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "West Hollywood",
+          "state": "California",
+          "zip": "90048",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.09001,
+            "lon": -118.36174
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Sunrise",
+          "state": "Florida",
+          "zip": "33027",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 26.13397,
+            "lon": -80.1131
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "West Palm Beach",
+          "state": "Florida",
+          "zip": "33401",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 26.71534,
+            "lon": -80.05337
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Indianapolis",
+          "state": "Indiana",
+          "zip": "46202",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.76838,
+            "lon": -86.15804
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "zip": "02114",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "zip": "02115",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "zip": "02215",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "New York",
+          "state": "New York",
+          "zip": "10016",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.71427,
+            "lon": -74.00597
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Providence",
+          "state": "Rhode Island",
+          "zip": "02905",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.82399,
+            "lon": -71.41283
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Adelaide",
+          "zip": "5000",
+          "country": "Australia",
+          "geoPoint": {
+            "lat": -34.92866,
+            "lon": 138.59863
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "East Bentleigh",
+          "zip": "3165",
+          "country": "Australia"
+        },
+        {
+          "facility": "Research Site",
+          "city": "Heidelberg",
+          "zip": "3084",
+          "country": "Australia",
+          "geoPoint": {
+            "lat": -37.75,
+            "lon": 145.06667
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Melbourne",
+          "zip": "3000",
+          "country": "Australia",
+          "geoPoint": {
+            "lat": -37.814,
+            "lon": 144.96332
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Nambour",
+          "zip": "4560",
+          "country": "Australia",
+          "geoPoint": {
+            "lat": -26.62613,
+            "lon": 152.95941
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Randwick",
+          "zip": "2031",
+          "country": "Australia",
+          "geoPoint": {
+            "lat": -33.91439,
+            "lon": 151.24895
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "South Brisbane",
+          "zip": "4101",
+          "country": "Australia",
+          "geoPoint": {
+            "lat": -27.48034,
+            "lon": 153.02049
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Toorak Gardens",
+          "zip": "5065",
+          "country": "Australia",
+          "geoPoint": {
+            "lat": -34.93478,
+            "lon": 138.63639
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Innsbruck",
+          "zip": "6020",
+          "country": "Austria",
+          "geoPoint": {
+            "lat": 47.26266,
+            "lon": 11.39454
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Vienna",
+          "zip": "1090",
+          "country": "Austria",
+          "geoPoint": {
+            "lat": 48.20849,
+            "lon": 16.37208
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Wein",
+          "zip": "1130",
+          "country": "Austria"
+        },
+        {
+          "facility": "Research Site",
+          "city": "Brussels",
+          "zip": "1090",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 50.85045,
+            "lon": 4.34878
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Leuven",
+          "zip": "3000",
+          "country": "Belgium",
+          "geoPoint": {
+            "lat": 50.87959,
+            "lon": 4.70093
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Vancouver",
+          "state": "British Columbia",
+          "zip": "V5Z 4E6",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 49.24966,
+            "lon": -123.11934
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Toronto",
+          "state": "Ontario",
+          "zip": "M5G 2M9",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 43.65333,
+            "lon": -79.38389
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Québec",
+          "state": "Quebec",
+          "zip": "G1R 2J6",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 46.81228,
+            "lon": -71.21454
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Sherbrooke",
+          "state": "Quebec",
+          "zip": "J1H 5N4",
+          "country": "Canada",
+          "geoPoint": {
+            "lat": 45.40008,
+            "lon": -71.89908
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Brno",
+          "zip": "625 00",
+          "country": "Czechia",
+          "geoPoint": {
+            "lat": 49.19522,
+            "lon": 16.60796
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Brno",
+          "zip": "656 53",
+          "country": "Czechia",
+          "geoPoint": {
+            "lat": 49.19522,
+            "lon": 16.60796
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Olomouc",
+          "zip": "775 20",
+          "country": "Czechia",
+          "geoPoint": {
+            "lat": 49.59552,
+            "lon": 17.25175
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Prague",
+          "zip": "100 34",
+          "country": "Czechia",
+          "geoPoint": {
+            "lat": 50.08804,
+            "lon": 14.42076
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Tallinn",
+          "zip": "11619",
+          "country": "Estonia",
+          "geoPoint": {
+            "lat": 59.43696,
+            "lon": 24.75353
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Tartu",
+          "zip": "51014",
+          "country": "Estonia",
+          "geoPoint": {
+            "lat": 58.38062,
+            "lon": 26.72509
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Bordeaux",
+          "zip": "33076",
+          "country": "France",
+          "geoPoint": {
+            "lat": 44.84124,
+            "lon": -0.58046
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Caen",
+          "zip": "14076",
+          "country": "France",
+          "geoPoint": {
+            "lat": 49.18585,
+            "lon": -0.35912
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Lyon",
+          "zip": "69373",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.74906,
+            "lon": 4.84789
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Nantes",
+          "zip": "44202",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.21725,
+            "lon": -1.55336
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Paris",
+          "zip": "75004",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Paris",
+          "zip": "75020",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.85341,
+            "lon": 2.3488
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Reims",
+          "zip": "51056",
+          "country": "France",
+          "geoPoint": {
+            "lat": 49.26526,
+            "lon": 4.02853
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Bonn",
+          "zip": "53105",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 50.73438,
+            "lon": 7.09549
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Düsseldorf",
+          "zip": "40217",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 51.22319,
+            "lon": 6.77927
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Essen",
+          "zip": "45147",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 51.45657,
+            "lon": 7.01228
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Freiburg im Breisgau",
+          "zip": "79106",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 47.9959,
+            "lon": 7.85222
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Göttingen",
+          "zip": "37075",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 51.53443,
+            "lon": 9.93228
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Hanover",
+          "zip": "30177",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 52.37052,
+            "lon": 9.73322
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Kiel",
+          "zip": "24105",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 54.32133,
+            "lon": 10.13489
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Marburg",
+          "zip": "35043",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 50.80904,
+            "lon": 8.77069
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "München",
+          "zip": "81675",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 51.60698,
+            "lon": 13.31243
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Rostock",
+          "zip": "18059",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 54.0887,
+            "lon": 12.14049
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Ulm",
+          "zip": "89081",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 48.39841,
+            "lon": 9.99155
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Wiesbaden",
+          "zip": "65199",
+          "country": "Germany",
+          "geoPoint": {
+            "lat": 50.08601,
+            "lon": 8.24435
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Haifa",
+          "zip": "31096",
+          "country": "Israel",
+          "geoPoint": {
+            "lat": 32.81303,
+            "lon": 34.99928
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Holon",
+          "zip": "58100",
+          "country": "Israel",
+          "geoPoint": {
+            "lat": 32.0122,
+            "lon": 34.77826
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Jerusalem",
+          "zip": "91031",
+          "country": "Israel",
+          "geoPoint": {
+            "lat": 31.76904,
+            "lon": 35.21633
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Jerusalem",
+          "zip": "91120",
+          "country": "Israel",
+          "geoPoint": {
+            "lat": 31.76904,
+            "lon": 35.21633
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Nahariya",
+          "zip": "22100",
+          "country": "Israel",
+          "geoPoint": {
+            "lat": 33.00892,
+            "lon": 35.09814
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Ramat Gan",
+          "zip": "52621",
+          "country": "Israel",
+          "geoPoint": {
+            "lat": 32.08227,
+            "lon": 34.81065
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Tel Aviv",
+          "zip": "64239",
+          "country": "Israel",
+          "geoPoint": {
+            "lat": 32.08088,
+            "lon": 34.78057
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Tsrifin",
+          "zip": "70300",
+          "country": "Israel",
+          "geoPoint": {
+            "lat": 31.95731,
+            "lon": 34.84852
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Amsterdam",
+          "zip": "1066 CX",
+          "country": "Netherlands",
+          "geoPoint": {
+            "lat": 52.37403,
+            "lon": 4.88969
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Amsterdam",
+          "zip": "1081 HV",
+          "country": "Netherlands",
+          "geoPoint": {
+            "lat": 52.37403,
+            "lon": 4.88969
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Bialystok",
+          "zip": "15-027",
+          "country": "Poland",
+          "geoPoint": {
+            "lat": 53.13333,
+            "lon": 23.16433
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Grzepnica",
+          "zip": "72-003",
+          "country": "Poland"
+        },
+        {
+          "facility": "Research Site",
+          "city": "Lublin",
+          "zip": "20 - 081",
+          "country": "Poland",
+          "geoPoint": {
+            "lat": 51.25058,
+            "lon": 22.57009
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Poznan",
+          "zip": "60-569",
+          "country": "Poland",
+          "geoPoint": {
+            "lat": 52.40692,
+            "lon": 16.92993
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Poznan",
+          "zip": "61-866",
+          "country": "Poland",
+          "geoPoint": {
+            "lat": 52.40692,
+            "lon": 16.92993
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Poznan",
+          "country": "Poland",
+          "geoPoint": {
+            "lat": 52.40692,
+            "lon": 16.92993
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Szczecin",
+          "zip": "70-111",
+          "country": "Poland",
+          "geoPoint": {
+            "lat": 53.42894,
+            "lon": 14.55302
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Warsaw",
+          "zip": "02-781",
+          "country": "Poland",
+          "geoPoint": {
+            "lat": 52.22977,
+            "lon": 21.01178
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Baia Mare",
+          "zip": "430222",
+          "country": "Romania",
+          "geoPoint": {
+            "lat": 47.65729,
+            "lon": 23.56808
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Cluj-Napoca",
+          "zip": "400015",
+          "country": "Romania",
+          "geoPoint": {
+            "lat": 46.76667,
+            "lon": 23.6
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Iași",
+          "zip": "700106",
+          "country": "Romania",
+          "geoPoint": {
+            "lat": 47.16667,
+            "lon": 27.6
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Suceava",
+          "zip": "720237",
+          "country": "Romania",
+          "geoPoint": {
+            "lat": 47.63333,
+            "lon": 26.25
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Barnaul",
+          "zip": "656049",
+          "country": "Russia",
+          "geoPoint": {
+            "lat": 53.36199,
+            "lon": 83.72786
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Obninsk",
+          "zip": "249036",
+          "country": "Russia",
+          "geoPoint": {
+            "lat": 55.10993,
+            "lon": 36.61238
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Orenburg",
+          "zip": "460021",
+          "country": "Russia",
+          "geoPoint": {
+            "lat": 51.76712,
+            "lon": 55.09883
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Perm",
+          "zip": "614066",
+          "country": "Russia",
+          "geoPoint": {
+            "lat": 58.01046,
+            "lon": 56.25017
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Pyatigorsk",
+          "zip": "357502",
+          "country": "Russia",
+          "geoPoint": {
+            "lat": 44.05,
+            "lon": 43.05036
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Saint Petersburg",
+          "zip": "197002",
+          "country": "Russia",
+          "geoPoint": {
+            "lat": 59.93863,
+            "lon": 30.31413
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Saint Petersburg",
+          "zip": "197758",
+          "country": "Russia",
+          "geoPoint": {
+            "lat": 59.93863,
+            "lon": 30.31413
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Voronezh",
+          "zip": "394000",
+          "country": "Russia",
+          "geoPoint": {
+            "lat": 51.66833,
+            "lon": 39.19204
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Yekaterinburg",
+          "zip": "620036",
+          "country": "Russia",
+          "geoPoint": {
+            "lat": 56.85733,
+            "lon": 60.61529
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Córdoba",
+          "zip": "14004",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 37.89155,
+            "lon": -4.77275
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Madrid",
+          "zip": "08035",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Madrid",
+          "zip": "28007",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Madrid",
+          "zip": "28041",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 40.4165,
+            "lon": -3.70256
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Valencia",
+          "zip": "46010",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 39.47391,
+            "lon": -0.37966
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Donetsk",
+          "zip": "83092",
+          "country": "Ukraine",
+          "geoPoint": {
+            "lat": 48.023,
+            "lon": 37.80224
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Kharkiv Region",
+          "zip": "61024",
+          "country": "Ukraine"
+        },
+        {
+          "facility": "Research Site",
+          "city": "Kyiv",
+          "zip": "03022",
+          "country": "Ukraine",
+          "geoPoint": {
+            "lat": 50.45466,
+            "lon": 30.5238
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Kyiv",
+          "zip": "03115",
+          "country": "Ukraine",
+          "geoPoint": {
+            "lat": 50.45466,
+            "lon": 30.5238
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Lutsk",
+          "zip": "43018",
+          "country": "Ukraine",
+          "geoPoint": {
+            "lat": 50.75784,
+            "lon": 25.35024
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Odesa",
+          "zip": "65009",
+          "country": "Ukraine",
+          "geoPoint": {
+            "lat": 46.48572,
+            "lon": 30.74383
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Odesa",
+          "zip": "65055",
+          "country": "Ukraine",
+          "geoPoint": {
+            "lat": 46.48572,
+            "lon": 30.74383
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Ternopil",
+          "zip": "46023",
+          "country": "Ukraine",
+          "geoPoint": {
+            "lat": 49.55404,
+            "lon": 25.59067
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Uzhhorod",
+          "zip": "88014",
+          "country": "Ukraine",
+          "geoPoint": {
+            "lat": 48.6242,
+            "lon": 22.2947
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Dundee",
+          "zip": "DD1 9SY",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 56.46913,
+            "lon": -2.97489
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Edinburgh",
+          "zip": "EH4 2XR",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 55.95206,
+            "lon": -3.19648
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "London",
+          "zip": "NW1 2PG",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 51.50853,
+            "lon": -0.12574
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "London",
+          "zip": "SW17 0QT",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 51.50853,
+            "lon": -0.12574
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "London",
+          "zip": "SW3 6JJ",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 51.50853,
+            "lon": -0.12574
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Manchester",
+          "zip": "M20 4BX",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 53.48095,
+            "lon": -2.23743
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Metropolitan Borough of Wirral",
+          "zip": "CH63 4JY",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 53.37616,
+            "lon": -3.10501
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Northwood",
+          "zip": "HA6 2RN",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 51.61162,
+            "lon": -0.42454
+          }
+        },
+        {
+          "facility": "Research Site",
+          "city": "Sutton",
+          "zip": "SM2 5PT",
+          "country": "United Kingdom",
+          "geoPoint": {
+            "lat": 51.35,
+            "lon": -0.2
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "39695768",
+          "type": "DERIVED",
+          "citation": "Barnicle A, Ray-Coquard I, Rouleau E, Cadoo K, Simpkins F, Aghajanian C, Leary A, Poveda A, Lheureux S, Pujade-Lauraine E, You B, Ledermann J, Matulonis U, Gourley C, Timms KM, Lai Z, Hodgson DR, Elks CE, Dearden S, Egile C, Lao-Sirieix P, Harrington EA, Brown JS. Patterns of genomic instability in > 2000 patients with ovarian cancer across six clinical trials evaluating olaparib. Genome Med. 2024 Dec 18;16(1):145. doi: 10.1186/s13073-024-01413-5."
+        },
+        {
+          "pmid": "35170751",
+          "type": "DERIVED",
+          "citation": "Tattersall A, Ryan N, Wiggans AJ, Rogozinska E, Morrison J. Poly(ADP-ribose) polymerase (PARP) inhibitors for the treatment of ovarian cancer. Cochrane Database Syst Rev. 2022 Feb 16;2(2):CD007929. doi: 10.1002/14651858.CD007929.pub4."
+        },
+        {
+          "pmid": "27824811",
+          "type": "DERIVED",
+          "citation": "Ledermann JA, Harter P, Gourley C, Friedlander M, Vergote I, Rustin G, Scott C, Meier W, Shapira-Frommer R, Safra T, Matei D, Fielding A, Bennett B, Parry D, Spencer S, Mann H, Matulonis U. Quality of life during olaparib maintenance therapy in platinum-sensitive relapsed serous ovarian cancer. Br J Cancer. 2016 Nov 22;115(11):1313-1320. doi: 10.1038/bjc.2016.348. Epub 2016 Nov 8."
+        },
+        {
+          "pmid": "27617661",
+          "type": "DERIVED",
+          "citation": "Ledermann JA, Harter P, Gourley C, Friedlander M, Vergote I, Rustin G, Scott C, Meier W, Shapira-Frommer R, Safra T, Matei D, Fielding A, Spencer S, Rowe P, Lowe E, Hodgson D, Sovak MA, Matulonis U. Overall survival in patients with platinum-sensitive recurrent serous ovarian cancer receiving olaparib maintenance monotherapy: an updated analysis from a randomised, placebo-controlled, double-blind, phase 2 trial. Lancet Oncol. 2016 Nov;17(11):1579-1589. doi: 10.1016/S1470-2045(16)30376-X. Epub 2016 Sep 9."
+        },
+        {
+          "pmid": "27062051",
+          "type": "DERIVED",
+          "citation": "Matulonis UA, Harter P, Gourley C, Friedlander M, Vergote I, Rustin G, Scott C, Meier W, Shapira-Frommer R, Safra T, Matei D, Fielding A, Spencer S, Parry D, Grinsted L, Ledermann JA. Olaparib maintenance therapy in patients with platinum-sensitive, relapsed serous ovarian cancer and a BRCA mutation: Overall survival adjusted for postprogression poly(adenosine diphosphate ribose) polymerase inhibitor therapy. Cancer. 2016 Jun 15;122(12):1844-52. doi: 10.1002/cncr.29995. Epub 2016 Apr 8."
+        },
+        {
+          "pmid": "24882434",
+          "type": "DERIVED",
+          "citation": "Ledermann J, Harter P, Gourley C, Friedlander M, Vergote I, Rustin G, Scott CL, Meier W, Shapira-Frommer R, Safra T, Matei D, Fielding A, Spencer S, Dougherty B, Orr M, Hodgson D, Barrett JC, Matulonis U. Olaparib maintenance therapy in patients with platinum-sensitive relapsed serous ovarian cancer: a preplanned retrospective analysis of outcomes by BRCA status in a randomised phase 2 trial. Lancet Oncol. 2014 Jul;15(8):852-61. doi: 10.1016/S1470-2045(14)70228-1. Epub 2014 May 31."
+        },
+        {
+          "pmid": "22452356",
+          "type": "DERIVED",
+          "citation": "Ledermann J, Harter P, Gourley C, Friedlander M, Vergote I, Rustin G, Scott C, Meier W, Shapira-Frommer R, Safra T, Matei D, Macpherson E, Watkins C, Carmichael J, Matulonis U. Olaparib maintenance therapy in platinum-sensitive relapsed ovarian cancer. N Engl J Med. 2012 Apr 12;366(15):1382-92. doi: 10.1056/NEJMoa1105535. Epub 2012 Mar 27."
+        },
+        {
+          "pmid": "19238149",
+          "type": "DERIVED",
+          "citation": "Yap TA, Carden CP, Kaye SB. Beyond chemotherapy: targeted therapies in ovarian cancer. Nat Rev Cancer. 2009 Mar;9(3):167-81. doi: 10.1038/nrc2583."
+        }
+      ],
+      "seeAlsoLinks": [
+        {
+          "label": "CSR\\_Synopsis\\_Redacted",
+          "url": "https://filehosting-v2.pharmacm.com/api/Attachment/Download?tenantId=80217111&amp;parentIdentifier=D0810C00019&amp;attachmentIdentifier=e1c8bfef-5d82-4db6-adaa-bd261623eaf8&amp;fileName=CSR_Synopsis_Redacted.pdf&amp;versionIdentifier="
+        }
+      ]
+    },
+    "ipdSharingStatementModule": {
+      "ipdSharing": "YES",
+      "description": "Qualified researchers can request access to anonymized individual patient-level data from AstraZeneca group of companies sponsored clinical trials via the request portal. All request will be evaluated as per the AZ disclosure commitment: https://astrazenecagrouptrials.pharmacm.com/ST/Submission/Disclosure.",
+      "infoTypes": [
+        "STUDY_PROTOCOL",
+        "SAP"
+      ],
+      "timeFrame": "AstraZeneca will meet or exceed data availability as per the commitments made to the EFPIA Pharma Data Sharing Principles. For details of our timelines, please rerefer to our disclosure commitment at https://astrazenecagrouptrials.pharmacm.com/ST/Submission/Disclosure.",
+      "accessCriteria": "When a request has been approved AstraZeneca will provide access to the de-identified individual patient-level data in an approved sponsored tool . Signed Data Sharing Agreement (non-negotiable contract for data accessors) must be in place before accessing requested information. Additionally, all users will need to accept the terms and conditions of the SAS MSE to gain access. For additional details, please review the Disclosure Statements at https://astrazenecagrouptrials.pharmacm.com/ST/Submission/Disclosure.",
+      "url": "https://astrazenecagroup-dt.pharmacm.com/DT/Home"
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "preAssignmentDetails": "It was planned that 250 women with advanced platinum sensitive serous ovarian cancer who had received 2 or more previous platinum-containing regimens and demonstrated an objective stable maintained response in the last platinum regimen prior to enrolment were to receive olaparib 400 mg bd or matching placebo in a 1:1 ratio. 265 randomised.",
+      "recruitmentDetails": "The first patient was enrolled on 28 August 2008 and the last patient was enrolled on 9 February 2010. Patients were enrolled at 82 centres in 16 countries. Of the 326 patients enrolled, 265 were randomized",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Olaparib 400 mg bd",
+          "description": "AZD2281 olaparib (AZD2281) 400 mg oral capsules twice daily"
+        },
+        {
+          "id": "FG001",
+          "title": "Placebo bd",
+          "description": "olaparib matching placebo oral capsules twice daily"
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "comment": "Patients randomized",
+                  "numSubjects": "136"
+                },
+                {
+                  "groupId": "FG001",
+                  "comment": "Patients randomized",
+                  "numSubjects": "129"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "comment": "Patients completing the Study",
+                  "numSubjects": "28"
+                },
+                {
+                  "groupId": "FG001",
+                  "comment": "Patients completing the Study",
+                  "numSubjects": "11"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "108"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "118"
+                }
+              ]
+            }
+          ],
+          "dropWithdraws": [
+            {
+              "type": "Death",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "98"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "112"
+                }
+              ]
+            },
+            {
+              "type": "Lost to Follow-up",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "2"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "3"
+                }
+              ]
+            },
+            {
+              "type": "Protocol Violation",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            },
+            {
+              "type": "Voluntary Discontinuation of Patient",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "7"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Olaparib 400 mg bd",
+          "description": "AZD2281 olaparib (AZD2281) 400 mg oral capsules twice daily"
+        },
+        {
+          "id": "BG001",
+          "title": "Placebo bd",
+          "description": "olaparib matching placebo oral capsules twice daily"
+        },
+        {
+          "id": "BG002",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "136"
+            },
+            {
+              "groupId": "BG001",
+              "value": "129"
+            },
+            {
+              "groupId": "BG002",
+              "value": "265"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "58.9",
+                      "spread": "10.95"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "58.5",
+                      "spread": "9.89"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "58.7",
+                      "spread": "10.43"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "136"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "129"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "265"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Time to progression",
+          "description": "The time to disease progression from the completion of the penultimate platinum containing therapy (last dose) prior to enrolment on the study.",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "classes": [
+            {
+              "title": ">6 to 12 months",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "53"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "54"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "107"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": ">12 months",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "83"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "75"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "158"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Objective response",
+          "description": "Objective response to the last platinum containing regimen prior to enrolment on the study:\n\n* CR-Complete Response (defined as normal radiological findings and CA-125 within the normal range)\n* PR-Partial Response (defined as a RECIST PR and/or GCIG CA-125 response)",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "title": "Complete response",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "57"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "63"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "120"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Partial response",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "79"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "66"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "145"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Progression Free Survival (PFS) (According to Response Evaluation Criteria in Solid Tumours [RECIST])",
+          "description": "PFS was defined as the time from randomisation to the earlier date of radiological progression (per RECIST criteria) or death by any cause in the absence of objective progression. \\[Full analysis set (FAS)\\]",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "Months",
+          "timeFrame": "Radiologic scans performed at baseline then every 12 weeks (+/- 1 week) for the first 60 weeks, then every 24 weeks (+/-1 week) thereafter, assessed maximum up to 14 months.",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Olaparib 400 mg bd",
+              "description": "AZD2281 olaparib (AZD2281) 400 mg oral capsules twice daily"
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo bd",
+              "description": "olaparib matching placebo oral capsules twice daily"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "136"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "129"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "8.4",
+                      "lowerLimit": "7.4",
+                      "upperLimit": "11.5"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "4.8",
+                      "lowerLimit": "4.0",
+                      "upperLimit": "5.5"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "groupDescription": "HR \\< 1 favours olaparib",
+              "nonInferiorityType": "SUPERIORITY_OR_OTHER_LEGACY",
+              "pValue": "<0.00001",
+              "statisticalMethod": "Regression, Cox",
+              "statisticalComment": "The model includes factors for treatment, ethnic descent, platinum sensitivity and response to final platinum therapy.",
+              "paramType": "Hazard Ratio (HR)",
+              "paramValue": "0.35",
+              "ciPctValue": "95",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "0.25",
+              "ciUpperLimit": "0.49"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Overall Survival (OS)",
+          "description": "OS = time from randomisation to date of death from any cause. Patients who had not died at time of analysis were censored at last date patient was known to be alive.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "Months",
+          "timeFrame": "Follow up every 12 weeks post progression, assessed maximum up to 90 months.",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Olaparib 400 mg bd",
+              "description": "AZD2281 olaparib (AZD2281) 400 mg oral capsules twice daily"
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo bd",
+              "description": "olaparib matching placebo oral capsules twice daily"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "136"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "129"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "29.8",
+                      "lowerLimit": "26.9",
+                      "upperLimit": "35.7"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "27.8",
+                      "lowerLimit": "24.9",
+                      "upperLimit": "33.7"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "groupDescription": "HR \\< 1 favours olaparib",
+              "nonInferiorityType": "SUPERIORITY_OR_OTHER_LEGACY",
+              "pValue": "0.02",
+              "statisticalMethod": "Regression, Cox",
+              "statisticalComment": "The model includes factors for treatment, ethnic descent, platinum sensitivity and response to final platinum therapy.",
+              "paramType": "Hazard Ratio (HR)",
+              "paramValue": "0.73",
+              "ciPctValue": "95",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "0.55",
+              "ciUpperLimit": "0.95"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Objective Response Rate (ORR) (According to RECIST)",
+          "description": "For each treatment group, the ORR was the number of Complete Response (CR) and Partial Response (PR) divided by the number of patients in the group in the FAS with measurable disease at baseline (displayed as a percentage below). Evaluable for response set",
+          "populationDescription": "Evaluable for response set - A subset of the full analysis set which includes patients with measurable disease at baseline",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "percentage of participants",
+          "timeFrame": "Radiologic scans performed at baseline then every 12 weeks (+/- 1 week) for the first 60 weeks, then every 24 weeks (+/-1 week) thereafter, assessed maximum up to 14 months.",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Olaparib 400 mg bd",
+              "description": "AZD2281 olaparib (AZD2281) 400 mg oral capsules twice daily"
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo bd",
+              "description": "olaparib matching placebo oral capsules twice daily"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "57"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "48"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "12.3"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "4.2"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Disease Control Rate",
+          "description": "Disease control rate was defined as the percentage of patients who have at least 1 confirmed visit response of CR or PR or have demonstrated SD or NED for at least 23 weeks (ie, 24 weeks +/- 1 week) prior to any evidence of progression. \\[FAS\\]",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "percentage of participants",
+          "timeFrame": "Assessed at 24 weeks. Radiologic scans performed at baseline, week 12 (+/- 1 week) and week 24 (+/- 1 week).",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Olaparib 400 mg bd",
+              "description": "AZD2281 olaparib (AZD2281) 400 mg oral capsules twice daily"
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo bd",
+              "description": "olaparib matching placebo oral capsules twice daily"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "136"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "129"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "53.7"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "25.6"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Duration of Response",
+          "description": "Duration of response = time from assessment prior to timepoint where PR or CR confirmed (i.e. initial assessment of PR/CR), until earliest date of objective progression or death. \\[Responding patients only\\]. There were insufficient responses to enable conclusions to be drawn.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "Months",
+          "timeFrame": "Radiologic scans performed at baseline then every 12 weeks (+/- 1 week) for the first 60 weeks, then every 24 weeks (+/-1 week) thereafter, assessed maximum up to 14 months.",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Olaparib 400 mg bd",
+              "description": "AZD2281 olaparib (AZD2281) 400 mg oral capsules twice daily"
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo bd",
+              "description": "olaparib matching placebo oral capsules twice daily"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "136"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "129"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "4.2",
+                      "lowerLimit": "2.8",
+                      "upperLimit": "5.6"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "2.3",
+                      "lowerLimit": "1.8",
+                      "upperLimit": "2.8"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Percentage Change From Baseline in Tumour Size at Week 24",
+          "description": "Percentage change from baseline to Week 24 in target tumour size.",
+          "populationDescription": "Evaluable for response set - A subset of the full analysis set which includes patients with measurable disease at baseline.",
+          "reportingStatus": "POSTED",
+          "paramType": "LEAST_SQUARES_MEAN",
+          "dispersionType": "Full Range",
+          "unitOfMeasure": "Percent change in tumour size",
+          "timeFrame": "Radiologic scans performed at baseline then every 12 weeks (+/- 1week) for the first 60 weeks, then every 24 weeks (+/-1 week) thereafter, assessed maximum up to 14 months.",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Olaparib 400 mg bd",
+              "description": "AZD2281 olaparib (AZD2281) 400 mg oral capsules twice daily"
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo bd",
+              "description": "olaparib matching placebo oral capsules twice daily"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "56"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "47"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-0.8",
+                      "lowerLimit": "-100.0",
+                      "upperLimit": "45.0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "26.4",
+                      "lowerLimit": "-36.4",
+                      "upperLimit": "39.4"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "groupDescription": "LS mean \\< 0 favours olaparib",
+              "nonInferiorityType": "SUPERIORITY_OR_OTHER_LEGACY",
+              "pValue": "0.03185",
+              "statisticalMethod": "ANCOVA",
+              "statisticalComment": "The model includes factors for treatment, ethnic descent, platinum sensitivity and response to final platinum therapy.",
+              "paramType": "Difference in LS means",
+              "paramValue": "-27.1",
+              "ciPctValue": "95",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "-51.9",
+              "ciUpperLimit": "-2.4"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Best Percentage Change in Cancer Antigen 125 (CA-125) Levels",
+          "description": "Best percentage change from baseline in CA-125 level",
+          "populationDescription": "A subset of the FAS with baseline and at least 1 follow-up value of CA-125",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "Full Range",
+          "unitOfMeasure": "percentage of change",
+          "timeFrame": "CA-125 was measured at baseline then every 28 days on treatment, assessed maximum up to 14 months.",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Olaparib 400 mg bd",
+              "description": "AZD2281 olaparib (AZD2281) 400 mg oral capsules twice daily"
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo bd",
+              "description": "olaparib matching placebo oral capsules twice daily"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "135"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "128"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-16.67",
+                      "lowerLimit": "-100.00",
+                      "upperLimit": "346.15"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0.00",
+                      "lowerLimit": "-99.50",
+                      "upperLimit": "1436.84"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Best Objective Response",
+          "description": "Best overall response from radiologic assessments. \\[FAS\\]",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Radiologic scans performed at baseline then every 12 weeks (+/- 1week) for the first 60 weeks, then every 24 weeks (+/- 1 week) thereafter, assessed maximum up to 14 months.",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Olaparib 400 mg bd",
+              "description": "AZD2281 olaparib (AZD2281) 400 mg oral capsules twice daily"
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo bd",
+              "description": "olaparib matching placebo oral capsules twice daily"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "136"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "129"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Complete Response",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Partial Response",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "No evidence of disease",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "49"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "42"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Stable Disease >= 11 weeks",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "46"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "25"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Disease Progression",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "24"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "55"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Not Evaluable",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "5"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "RECIST and CA-125 Response Separately and Combined",
+          "description": "RECIST and CA-125 response separately and combined \\[Patients evaluable for either CA-125 response or RECIST response\\]",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "Participants",
+          "timeFrame": "Radiologic scans performed at baseline then every 12 weeks (+/- 1week) for the first 60 weeks, then every 24 weeks (+/- 1 week) thereafter and monthly for CA-125 measurements, assessed maximum up to 14 months.",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Olaparib 400 mg bd",
+              "description": "AZD2281 olaparib (AZD2281) 400 mg oral capsules twice daily"
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo bd",
+              "description": "olaparib matching placebo oral capsules twice daily"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "61"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "53"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "RECIST Response",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "16"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Confirmed RECIST Response",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Unconfirmed RECIST response",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "9"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "CA-125 Response",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Confirmed RECIST or CA-125 Response",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "8"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Time to Earlier of CA-125 or RECIST Progression",
+          "description": "Time from randomisation to the earlier date of radiological progression (per RECIST criteria) or CA-125 or death by any cause in the absence of objective progression. \\[FAS\\]",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "Months",
+          "timeFrame": "Radiologic scans performed at baseline then every 12 weeks (+/- 1 week) for the first 60 weeks, then every 24 weeks (+/- 1 week) thereafter and monthly for CA-125 measurements, assessed maximum up to 14 months.",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Olaparib 400 mg bd",
+              "description": "AZD2281 olaparib (AZD2281) 400 mg oral capsules twice daily"
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo bd",
+              "description": "olaparib matching placebo oral capsules twice daily"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "136"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "129"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "8.3",
+                      "lowerLimit": "5.5",
+                      "upperLimit": "10.3"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3.7",
+                      "lowerLimit": "2.8",
+                      "upperLimit": "4.5"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "groupDescription": "HR \\< 1 favours olaparib",
+              "nonInferiorityType": "SUPERIORITY_OR_OTHER_LEGACY",
+              "pValue": "<0.00001",
+              "statisticalMethod": "Regression, Cox",
+              "statisticalComment": "The model includes factors for treatment, ethnic descent, platinum sensitivity and response to final platinum therapy.",
+              "paramType": "Hazard Ratio (HR)",
+              "paramValue": "0.35",
+              "ciPctValue": "95",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "0.25",
+              "ciUpperLimit": "0.47"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Improvement Rate for FACT-O Symptom Index (FOSI)",
+          "description": "The percentage of patients with an improvement in FOSI. Improvement was defined as a change from baseline of greater than or equal to +3. \\[Evaluable for FOSI set\\]",
+          "populationDescription": "Evaluable for FOSI set - A subset of the full analysis set which includes patients who have evaluable QoL/Symptom Endpoints at baseline",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "percentage of evaluable participants",
+          "timeFrame": "Patient reported outcome questionnaire completed at baseline then every 28 days up to disease progression, assessed maximum up to 14 months.",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Olaparib 400 mg bd",
+              "description": "AZD2281 olaparib (AZD2281) 400 mg oral capsules twice daily"
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo bd",
+              "description": "olaparib matching placebo oral capsules twice daily"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "117"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "115"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "17.1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "14.8"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Improvement Rate for Trial Outcome Index (TOI)",
+          "description": "The percentage of patients with an improvement in TOI. Improvement was defined as a change from baseline of greater than or equal to +7. \\[Evaluable for TOI set\\]",
+          "populationDescription": "Evaluable for TOI - a subset of the full analysis set which includes patients who have evaluable QoL/Symptom Endpoints at baseline",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "percentage of evaluable participants",
+          "timeFrame": "Patient reported outcome questionnaire completed at baseline then every 28 days up to disease progression, assessed maximum up to 14 months.",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Olaparib 400 mg bd",
+              "description": "AZD2281 olaparib (AZD2281) 400 mg oral capsules twice daily"
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo bd",
+              "description": "olaparib matching placebo oral capsules twice daily"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "115"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "111"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "20.0"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "18.0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Improvement Rate for Total Functional Analysis of Cancer Therapy - Ovarian (FACT-O)",
+          "description": "The percentage of patients with an improvement in total FACT-O. Improvement was defined as a change from baseline of greater than or equal to +9. \\[Evaluable for FACT-O set\\]",
+          "populationDescription": "Evaluable for Total Fact-O set - A subset of the full analysis set which includes patients who have evaluable QoL/Symptom Endpoints at baseline",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "percentage of evaluable participants",
+          "timeFrame": "Patient reported outcome questionnaire completed at baseline then every 28 days up to disease progression, assessed maximum up to 14 months.",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Olaparib 400 mg bd",
+              "description": "AZD2281 olaparib (AZD2281) 400 mg oral capsules twice daily"
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo bd",
+              "description": "olaparib matching placebo oral capsules twice daily"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "114"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "111"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "21.1"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "18.9"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "FACT-O Symptom Index (FOSI) Time to Worsening",
+          "description": "The time to worsening was compared between treatments for each of the TOI, FOSI and total FACT-O. \\[Evaluable for FOSI set\\]",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "Months",
+          "timeFrame": "Patient reported outcome questionnaire completed at baseline then every 28 days up to disease progression, assessed maximum up to 14 months.",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Olaparib 400 mg bd",
+              "description": "AZD2281 olaparib (AZD2281) 400 mg oral capsules twice daily"
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo bd",
+              "description": "olaparib matching placebo oral capsules twice daily"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "117"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "115"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2.8",
+                      "lowerLimit": "1.8",
+                      "upperLimit": "3.7"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "3.7",
+                      "lowerLimit": "3.3",
+                      "upperLimit": "5.6"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "groupDescription": "HR \\< 1 favours olaparib",
+              "nonInferiorityType": "SUPERIORITY_OR_OTHER_LEGACY",
+              "pValue": "0.22",
+              "statisticalMethod": "Regression, Cox",
+              "statisticalComment": "The model includes factors for treatment, ethnic descent, platinum sensitivity and response to final platinum therapy.",
+              "paramType": "Hazard Ratio (HR)",
+              "paramValue": "1.23",
+              "ciPctValue": "95",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "0.88",
+              "ciUpperLimit": "1.71"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Trial Outcome Index(TOI)Time to Worsening",
+          "description": "The time to worsening was compared between treatments for each of the TOI, FOSI and total FACT-O. \\[Evaluable for TOI set\\]",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "Months",
+          "timeFrame": "Patient reported outcome questionnaire completed at baseline then every 28 days up to disease progression, assessed maximum up to 14 months.",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Olaparib 400 mg bd",
+              "description": "AZD2281 olaparib (AZD2281) 400 mg oral capsules twice daily"
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo bd",
+              "description": "olaparib matching placebo oral capsules twice daily"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "115"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "111"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3.8",
+                      "lowerLimit": "2.8",
+                      "upperLimit": "7.4"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "4.6",
+                      "lowerLimit": "3.7",
+                      "upperLimit": "7.4"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "groupDescription": "HR \\< 1 favours olaparib",
+              "nonInferiorityType": "SUPERIORITY_OR_OTHER_LEGACY",
+              "pValue": "0.67",
+              "statisticalMethod": "Regression, Cox",
+              "statisticalComment": "The model includes factors for treatment, ethnic descent, platinum sensitivity and response to final platinum therapy.",
+              "paramType": "Hazard Ratio (HR)",
+              "paramValue": "1.08",
+              "ciPctValue": "95",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "0.75",
+              "ciUpperLimit": "1.56"
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Functional Analysis of Cancer Therapy - Ovarian (FACT-O) Time to Worsening",
+          "description": "The time to worsening was compared between treatments for each of the TOI, FOSI and total FACT-O. \\[Evaluable for FACT-O set\\]",
+          "reportingStatus": "POSTED",
+          "paramType": "MEDIAN",
+          "dispersionType": "95% Confidence Interval",
+          "unitOfMeasure": "Months",
+          "timeFrame": "Patient reported outcome questionnaire completed at baseline then every 28 days up to disease progression, assessed maximum up to 14 months.",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Olaparib 400 mg bd",
+              "description": "AZD2281 olaparib (AZD2281) 400 mg oral capsules twice daily"
+            },
+            {
+              "id": "OG001",
+              "title": "Placebo bd",
+              "description": "olaparib matching placebo oral capsules twice daily"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "114"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "111"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2.8",
+                      "lowerLimit": "1.9",
+                      "upperLimit": "4.7"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "4.6",
+                      "lowerLimit": "3.6",
+                      "upperLimit": "5.5"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "groupDescription": "HR \\< 1 favours olaparib",
+              "nonInferiorityType": "SUPERIORITY_OR_OTHER_LEGACY",
+              "pValue": "0.38",
+              "statisticalMethod": "Regression, Cox",
+              "statisticalComment": "The model includes factors for treatment, ethnic descent, platinum sensitivity and response to final platinum therapy.",
+              "paramType": "Hazard Ratio (HR)",
+              "paramValue": "1.16",
+              "ciPctValue": "95",
+              "ciNumSides": "TWO_SIDED",
+              "ciLowerLimit": "0.83",
+              "ciUpperLimit": "1.64"
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "5",
+      "description": "128 participants in Placebo as 1 participant withdrew consent prior to treatment",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Olaparib 400 mg bd",
+          "seriousNumAffected": 31,
+          "seriousNumAtRisk": 136,
+          "otherNumAffected": 129,
+          "otherNumAtRisk": 136
+        },
+        {
+          "id": "EG001",
+          "title": "Placebo",
+          "seriousNumAffected": 11,
+          "seriousNumAtRisk": 128,
+          "otherNumAffected": 111,
+          "otherNumAtRisk": 128
+        }
+      ],
+      "seriousEvents": [
+        {
+          "term": "ANAEMIA",
+          "organSystem": "Blood and lymphatic system disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 3,
+              "numAffected": 3,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "PANCYTOPENIA",
+          "organSystem": "Blood and lymphatic system disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "THROMBOCYTOPENIA",
+          "organSystem": "Blood and lymphatic system disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "CARDIOVASCULAR INSUFFICIENCY",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "ABDOMINAL INCARCERATED HERNIA",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "ABDOMINAL PAIN",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 2,
+              "numAffected": 1,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "CONSTIPATION",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "DIARRHOEA",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "GASTRITIS",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "IMPAIRED GASTRIC EMPTYING",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "INTESTINAL OBSTRUCTION",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "INTRA-ABDOMINAL HAEMORRHAGE",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "MELAENA",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "NAUSEA",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "SMALL INTESTINAL OBSTRUCTION",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 4,
+              "numAffected": 3,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "VOMITING",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "HERNIA PAIN",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "NON-CARDIAC CHEST PAIN",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "PYREXIA",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "IODINE ALLERGY",
+          "organSystem": "Immune system disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "APPENDICITIS",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "ENDOPHTHALMITIS",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "INFECTIVE EXACERBATION OF CHRONIC OBSTRUCTIVE AIRWAYS DISEASE",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "INFLUENZA",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "LIVER ABSCESS",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "PNEUMONIA",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "UPPER RESPIRATORY TRACT INFECTION",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "URINARY TRACT INFECTION",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "FEMUR FRACTURE",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "HIP FRACTURE",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "POST PROCEDURAL HAEMATOMA",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "DEHYDRATION",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "ARTHRALGIA",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "BACK PAIN",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "OSTEOPOROSIS",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "ACUTE LEUKAEMIA",
+          "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "BLADDER CANCER",
+          "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "INTRADUCTAL PROLIFERATIVE BREAST LESION",
+          "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "PAPILLARY THYROID CANCER",
+          "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "SQUAMOUS CELL CARCINOMA OF THE ORAL CAVITY",
+          "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "APHASIA",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "HAEMORRHAGIC STROKE",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "SYNCOPE",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "CONFUSIONAL STATE",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "ASTHMA",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "BRONCHIECTASIS",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "COUGH",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "DYSPNOEA",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "PULMONARY EMBOLISM",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 2,
+              "numAffected": 1,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "DEEP VEIN THROMBOSIS",
+          "organSystem": "Vascular disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "ESSENTIAL HYPERTENSION",
+          "organSystem": "Vascular disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "VENA CAVA THROMBOSIS",
+          "organSystem": "Vascular disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 128
+            }
+          ]
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "ANAEMIA",
+          "organSystem": "Blood and lymphatic system disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 32,
+              "numAffected": 26,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 8,
+              "numAffected": 7,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "NEUTROPENIA",
+          "organSystem": "Blood and lymphatic system disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 8,
+              "numAffected": 7,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 7,
+              "numAffected": 5,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "ABDOMINAL DISCOMFORT",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 7,
+              "numAffected": 6,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 7,
+              "numAffected": 7,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "ABDOMINAL DISTENSION",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 24,
+              "numAffected": 21,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 13,
+              "numAffected": 11,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "ABDOMINAL PAIN",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 44,
+              "numAffected": 35,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 51,
+              "numAffected": 34,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "ABDOMINAL PAIN LOWER",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 7,
+              "numAffected": 7,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 10,
+              "numAffected": 10,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "ABDOMINAL PAIN UPPER",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 28,
+              "numAffected": 25,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 11,
+              "numAffected": 11,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "CONSTIPATION",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 41,
+              "numAffected": 30,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 15,
+              "numAffected": 14,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "DIARRHOEA",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 62,
+              "numAffected": 36,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 39,
+              "numAffected": 31,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "DYSPEPSIA",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 34,
+              "numAffected": 27,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 11,
+              "numAffected": 11,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "NAUSEA",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 128,
+              "numAffected": 96,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 58,
+              "numAffected": 46,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "STOMATITIS",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 15,
+              "numAffected": 12,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 4,
+              "numAffected": 4,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "VOMITING",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 91,
+              "numAffected": 47,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 20,
+              "numAffected": 18,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "ASTHENIA",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 26,
+              "numAffected": 19,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 15,
+              "numAffected": 12,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "FATIGUE",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 92,
+              "numAffected": 73,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 57,
+              "numAffected": 50,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "OEDEMA PERIPHERAL",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 14,
+              "numAffected": 12,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 7,
+              "numAffected": 6,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "PYREXIA",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 16,
+              "numAffected": 13,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 4,
+              "numAffected": 4,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "NASOPHARYNGITIS",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 26,
+              "numAffected": 21,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 17,
+              "numAffected": 14,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "UPPER RESPIRATORY TRACT INFECTION",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 24,
+              "numAffected": 18,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 8,
+              "numAffected": 8,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "URINARY TRACT INFECTION",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 21,
+              "numAffected": 15,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 6,
+              "numAffected": 6,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "BLOOD CREATININE INCREASED",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 10,
+              "numAffected": 9,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "DECREASED APPETITE",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 34,
+              "numAffected": 29,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 22,
+              "numAffected": 17,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "HYPOMAGNESAEMIA",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 10,
+              "numAffected": 8,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 10,
+              "numAffected": 9,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "ARTHRALGIA",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 36,
+              "numAffected": 24,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 19,
+              "numAffected": 18,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "BACK PAIN",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 37,
+              "numAffected": 25,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 16,
+              "numAffected": 14,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "MUSCLE SPASMS",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 20,
+              "numAffected": 13,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 5,
+              "numAffected": 5,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "MUSCULOSKELETAL PAIN",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 10,
+              "numAffected": 10,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 8,
+              "numAffected": 8,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "MYALGIA",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 7,
+              "numAffected": 7,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 9,
+              "numAffected": 8,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "PAIN IN EXTREMITY",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 16,
+              "numAffected": 12,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 8,
+              "numAffected": 7,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "DIZZINESS",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 28,
+              "numAffected": 21,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 10,
+              "numAffected": 9,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "DYSGEUSIA",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 26,
+              "numAffected": 22,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 8,
+              "numAffected": 8,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "HEADACHE",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 47,
+              "numAffected": 29,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 20,
+              "numAffected": 17,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "NEUROPATHY PERIPHERAL",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 13,
+              "numAffected": 12,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 5,
+              "numAffected": 3,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "PARAESTHESIA",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 9,
+              "numAffected": 7,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 5,
+              "numAffected": 3,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "ANXIETY",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 8,
+              "numAffected": 8,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 6,
+              "numAffected": 5,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "DEPRESSION",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 11,
+              "numAffected": 11,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 10,
+              "numAffected": 9,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "INSOMNIA",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 9,
+              "numAffected": 9,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 10,
+              "numAffected": 9,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "COUGH",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 33,
+              "numAffected": 23,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 14,
+              "numAffected": 13,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "DYSPNOEA",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 20,
+              "numAffected": 17,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 8,
+              "numAffected": 8,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "DRY SKIN",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 3,
+              "numAffected": 3,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 7,
+              "numAffected": 7,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "PRURITUS",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 10,
+              "numAffected": 8,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 3,
+              "numAffected": 3,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "RASH",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 8,
+              "numAffected": 8,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 13,
+              "numAffected": 12,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "HOT FLUSH",
+          "organSystem": "Vascular disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 6,
+              "numAffected": 5,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 18,
+              "numAffected": 16,
+              "numAtRisk": 128
+            }
+          ]
+        },
+        {
+          "term": "HYPERTENSION",
+          "organSystem": "Vascular disorders",
+          "sourceVocabulary": "MedDRA 19.0",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 10,
+              "numAffected": 10,
+              "numAtRisk": 136
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 4,
+              "numAffected": 4,
+              "numAtRisk": 128
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "limitationsAndCaveats": {
+        "description": "For OM DoR: The subset of patients evaluable for response who responded to study treatment.Values in results table may be under-estimates as some patients had not progressed at final analysis,so true duration is likely to be greater than in database."
+      },
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictionType": "LTE60",
+        "restrictiveAgreement": true
+      },
+      "pointOfContact": {
+        "title": "Global Clinical Lead",
+        "organization": "AstraZeneca",
+        "email": "information.center@astrazeneca.com",
+        "phone": "1-877-240-9479"
+      }
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-11-13"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D010051",
+          "term": "Ovarian Neoplasms"
+        },
+        {
+          "id": "C563980",
+          "term": "Fanconi Anemia, Complementation Group D1"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D004701",
+          "term": "Endocrine Gland Neoplasms"
+        },
+        {
+          "id": "D009371",
+          "term": "Neoplasms by Site"
+        },
+        {
+          "id": "D009369",
+          "term": "Neoplasms"
+        },
+        {
+          "id": "D010049",
+          "term": "Ovarian Diseases"
+        },
+        {
+          "id": "D000291",
+          "term": "Adnexal Diseases"
+        },
+        {
+          "id": "D005831",
+          "term": "Genital Diseases, Female"
+        },
+        {
+          "id": "D052776",
+          "term": "Female Urogenital Diseases"
+        },
+        {
+          "id": "D005261",
+          "term": "Female Urogenital Diseases and Pregnancy Complications"
+        },
+        {
+          "id": "D000091642",
+          "term": "Urogenital Diseases"
+        },
+        {
+          "id": "D005833",
+          "term": "Genital Neoplasms, Female"
+        },
+        {
+          "id": "D014565",
+          "term": "Urogenital Neoplasms"
+        },
+        {
+          "id": "D000091662",
+          "term": "Genital Diseases"
+        },
+        {
+          "id": "D004700",
+          "term": "Endocrine System Diseases"
+        },
+        {
+          "id": "D006058",
+          "term": "Gonadal Disorders"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C531550",
+          "term": "olaparib"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

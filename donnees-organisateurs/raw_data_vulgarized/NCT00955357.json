@@ -1,0 +1,2990 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT00955357",
+      "orgStudyIdInfo": {
+        "id": "SP0954"
+      },
+      "secondaryIdInfos": [
+        {
+          "id": "2009-011181-28",
+          "type": "EUDRACT_NUMBER"
+        },
+        {
+          "id": "2009",
+          "type": "NIH",
+          "link": "https://reporter.nih.gov/quickSearch/2009"
+        }
+      ],
+      "organization": {
+        "fullName": "UCB Pharma",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Trial to Assess Lacosamide as the First add-on Anti-epileptic Drug Treatment in Patients With Partial-onset Seizures",
+      "officialTitle": "An Open-Label, Multicenter, Multinational Study of Lacosamide as First Add-On Anti-epileptic Drug (AED) Treatment in Subjects With Partial-Onset Seizures"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2017-07",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": true,
+        "nctId": "NCT03559673",
+        "statusForNctId": "NO_LONGER_AVAILABLE"
+      },
+      "startDateStruct": {
+        "date": "2009-08"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2013-04",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2013-08",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2009-08-06",
+      "studyFirstSubmitQcDate": "2009-08-07",
+      "studyFirstPostDateStruct": {
+        "date": "2009-08-10",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2014-03-28",
+      "resultsFirstSubmitQcDate": "2014-03-28",
+      "resultsFirstPostDateStruct": {
+        "date": "2014-05-01",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2018-06-20",
+      "lastUpdatePostDateStruct": {
+        "date": "2018-07-17",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "UCB Pharma",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "To evaluate the efficacy and safety of oral Lacosamide as first add on treatment in subjects with uncontrolled partial-onset seizures after prior treatment with a monotherapy Antiepileptic Drug (AED) regimen compared to subjects who have received treatment with at least 2 AEDs.",
+      "detailedDescription": "The study consisted of 3 Periods: Period 1: a 1-week Screening Phase, Period 2: a 30-week Treatment Phase (consisting of a 6-week Titration Phase and a 24-week Maintenance Phase), and Period 3: a 3-week Taper/Safety Follow-Up Phase."
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Partial Epilepsies"
+      ],
+      "keywords": [
+        "Epilepsy Treatment",
+        "Anti-epileptic drugs",
+        "Seizures",
+        "Vimpat"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE4"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 461,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "First Add-on",
+          "type": "EXPERIMENTAL",
+          "description": "Lacosamide added to first adequate monotherapy (no history of Antiepileptic Drug \\[AED\\] polytherapy) and epilepsy diagnosis \\< or = 24 months at Screening.",
+          "interventionNames": [
+            "Drug: Lacosamide"
+          ]
+        },
+        {
+          "label": "Later Add-on",
+          "type": "EXPERIMENTAL",
+          "description": "Lacosamide added to 1 to 3 Antiepileptic Drugs (AEDs) (with tentatives of at least 2 prior AED treatment regimens) and epilepsy diagnosis \\> or = 5 years at Screening.",
+          "interventionNames": [
+            "Drug: Lacosamide"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Lacosamide",
+          "description": "Oral Lacosamide:\n\nSubjects Titration Phase (6 Weeks):\n\nWeek 1 - 50 mg tablet Twice daily (bid); Week 2 - 100 mg tablet bid; Week 3 - 150 mg tablet bid; Week 4 - 200 mg tablet bid; Week 5 - 200 mg tablet bid; Week 6 - 150 mg tablet bid OR Week 6 - 200 mg tablet bid\n\nMaintenance Phase (24 Weeks):\n\n200 mg tablet bid OR 150 mg tablet bid\n\nTaper Phase (1 - 3 Weeks):\n\n50 mg tablet bid for 1 week OR 100 mg tablet bid for 1 week OR 150 mg tablet bid for 1 week",
+          "armGroupLabels": [
+            "First Add-on",
+            "Later Add-on"
+          ],
+          "otherNames": [
+            "SPM927",
+            "Harkoseride",
+            "Vimpat"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "The Proportion of Subjects Who Achieved \"Seizure-free Status\" During the First 12 Weeks of the Maintenance Phase",
+          "description": "A subject will be considered seizure-free if the subject completes the first 12 weeks of the Maintenance Phase, reports zero seizures, and has no seizure data missing for any day during the period of time.\n\nThis study was intended to assess the efficacy outcomes in the First Add-On Group and the Later Add-On Group individually relative to historical data. Comparisons between the 2 groups should not be attempted and conclusions should not be drawn.",
+          "timeFrame": "From Week 7 (end of Week 6) to end of Week 18"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\nGroup 1:\n\n* Subject has a diagnosis of epilepsy with simple partial seizures (motor component) and/or complex partial seizures with or without secondary generalization\n* Currently taking adequate monotherapy (defined as a single Antiepileptic Drug (AED) for at least 28 days prior to Screening) and has no history of AED polytherapy. Prior use of rescue medication (short-term intermittent use) is acceptable\n* Epilepsy diagnosis should be ≤24 months at the time of the Screening Visit\n* The minimum allowed seizure frequency at any time during the 12 weeks prior to the Screening Visit is ≥3 partial-onset seizures\n\nGroup 2:\n\n* Subject has a diagnosis of epilepsy with simple partial seizures (motor component) and/or complex partial seizures with or without secondary generalization\n* Currently taking 1 to 3 AEDs, and has tried at least 2 prior AED treatment regimens (concurrently or sequentially)\n* Epilepsy diagnosis should be ≥5 years at the time of the Screening Visit\n* The minimum allowed seizure frequency during the 12 weeks prior to the Screening Visit is ≥1 partial-onset seizure per 28 days\n\nExclusion Criteria:\n\n* Previous use of Lacosamide\n* History of seizure disorder characterized primarily by isolated auras\n* History of primary generalized seizures\n* History of status epilepticus within last 12-months\n* History of cluster seizures during the 12 week period prior to Visit 1\n* Nonepileptic events, including pseudoseizures that could be confused with seizure\n* Lifetime history of suicide attempt or suicidal ideation in the past 6 months\n* Hypersensitivity to any component of Lacosamide\n* History of drug or alcohol abuse\n* History of an acute or subacutely progressive Central Nervous System (CNS) disease\n* Undergone cranial surgery within the last year prior to study entry\n* Concomitant treatment of Felbamate or previous Felbamate therapy within the last 6 months\n* Prior or concomitant Vigabatrin use",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "17 Years",
+      "stdAges": [
+        "CHILD",
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "UCB Clinical Trial Call Center",
+          "affiliation": "+1 877 822 9493 (UCB)",
+          "role": "STUDY_DIRECTOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "103",
+          "city": "Irvine",
+          "state": "California",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.66946,
+            "lon": -117.82311
+          }
+        },
+        {
+          "facility": "123",
+          "city": "Rancho Mirage",
+          "state": "California",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.73974,
+            "lon": -116.41279
+          }
+        },
+        {
+          "facility": "156",
+          "city": "Clearwater",
+          "state": "Florida",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 27.96585,
+            "lon": -82.8001
+          }
+        },
+        {
+          "facility": "157",
+          "city": "Destin",
+          "state": "Florida",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 30.39353,
+            "lon": -86.49578
+          }
+        },
+        {
+          "facility": "140",
+          "city": "Hollywood",
+          "state": "Florida",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 26.0112,
+            "lon": -80.14949
+          }
+        },
+        {
+          "facility": "161",
+          "city": "Ocala",
+          "state": "Florida",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.1872,
+            "lon": -82.14009
+          }
+        },
+        {
+          "facility": "108",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.749,
+            "lon": -84.38798
+          }
+        },
+        {
+          "facility": "112",
+          "city": "Atlanta",
+          "state": "Georgia",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.749,
+            "lon": -84.38798
+          }
+        },
+        {
+          "facility": "124",
+          "city": "Augusta",
+          "state": "Georgia",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.47097,
+            "lon": -81.97484
+          }
+        },
+        {
+          "facility": "115",
+          "city": "Macon",
+          "state": "Georgia",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.84069,
+            "lon": -83.6324
+          }
+        },
+        {
+          "facility": "118",
+          "city": "Rome",
+          "state": "Georgia",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.25704,
+            "lon": -85.16467
+          }
+        },
+        {
+          "facility": "128",
+          "city": "Flossmoor",
+          "state": "Illinois",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.54281,
+            "lon": -87.68477
+          }
+        },
+        {
+          "facility": "130",
+          "city": "Des Moines",
+          "state": "Iowa",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.60054,
+            "lon": -93.60911
+          }
+        },
+        {
+          "facility": "102",
+          "city": "Bowling Green",
+          "state": "Kentucky",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.99032,
+            "lon": -86.4436
+          }
+        },
+        {
+          "facility": "117",
+          "city": "Paducah",
+          "state": "Kentucky",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 37.08339,
+            "lon": -88.60005
+          }
+        },
+        {
+          "facility": "107",
+          "city": "Houma",
+          "state": "Louisiana",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 29.59577,
+            "lon": -90.71953
+          }
+        },
+        {
+          "facility": "145",
+          "city": "Ruston",
+          "state": "Louisiana",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.52321,
+            "lon": -92.63793
+          }
+        },
+        {
+          "facility": "101",
+          "city": "Annapolis",
+          "state": "Maryland",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 38.97859,
+            "lon": -76.49184
+          }
+        },
+        {
+          "facility": "162",
+          "city": "Waldorf",
+          "state": "Maryland",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 38.62456,
+            "lon": -76.93914
+          }
+        },
+        {
+          "facility": "153",
+          "city": "Boston",
+          "state": "Massachusetts",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.35843,
+            "lon": -71.05977
+          }
+        },
+        {
+          "facility": "136",
+          "city": "Pittsfield",
+          "state": "Massachusetts",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.45008,
+            "lon": -73.24538
+          }
+        },
+        {
+          "facility": "144",
+          "city": "Springfield",
+          "state": "Massachusetts",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.10148,
+            "lon": -72.58981
+          }
+        },
+        {
+          "facility": "151",
+          "city": "Kansas City",
+          "state": "Missouri",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 39.09973,
+            "lon": -94.57857
+          }
+        },
+        {
+          "facility": "114",
+          "city": "Paterson",
+          "state": "New Jersey",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.91677,
+            "lon": -74.17181
+          }
+        },
+        {
+          "facility": "109",
+          "city": "Brooklyn",
+          "state": "New York",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.6501,
+            "lon": -73.94958
+          }
+        },
+        {
+          "facility": "133",
+          "city": "Brooklyn",
+          "state": "New York",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.6501,
+            "lon": -73.94958
+          }
+        },
+        {
+          "facility": "127",
+          "city": "West Seneca",
+          "state": "New York",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 42.85006,
+            "lon": -78.79975
+          }
+        },
+        {
+          "facility": "158",
+          "city": "Charlotte",
+          "state": "North Carolina",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 35.22709,
+            "lon": -80.84313
+          }
+        },
+        {
+          "facility": "139",
+          "city": "Bismarck",
+          "state": "North Dakota",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 46.80833,
+            "lon": -100.78374
+          }
+        },
+        {
+          "facility": "134",
+          "city": "Akron",
+          "state": "Ohio",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 41.08144,
+            "lon": -81.51901
+          }
+        },
+        {
+          "facility": "150",
+          "city": "Canton",
+          "state": "Ohio",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.79895,
+            "lon": -81.37845
+          }
+        },
+        {
+          "facility": "141",
+          "city": "Tulsa",
+          "state": "Oklahoma",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 36.15398,
+            "lon": -95.99277
+          }
+        },
+        {
+          "facility": "121",
+          "city": "Indiana",
+          "state": "Pennsylvania",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 40.62146,
+            "lon": -79.15253
+          }
+        },
+        {
+          "facility": "120",
+          "city": "Columbia",
+          "state": "South Carolina",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.00071,
+            "lon": -81.03481
+          }
+        },
+        {
+          "facility": "149",
+          "city": "Orangeburg",
+          "state": "South Carolina",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 33.49182,
+            "lon": -80.85565
+          }
+        },
+        {
+          "facility": "152",
+          "city": "Spartanburg",
+          "state": "South Carolina",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 34.94957,
+            "lon": -81.93205
+          }
+        },
+        {
+          "facility": "148",
+          "city": "Austin",
+          "state": "Texas",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 30.26715,
+            "lon": -97.74306
+          }
+        },
+        {
+          "facility": "154",
+          "city": "Dallas",
+          "state": "Texas",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 32.78306,
+            "lon": -96.80667
+          }
+        },
+        {
+          "facility": "146",
+          "city": "Tomball",
+          "state": "Texas",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 30.09716,
+            "lon": -95.61605
+          }
+        },
+        {
+          "facility": "119",
+          "city": "Fredericksburg",
+          "state": "Virginia",
+          "country": "United States",
+          "geoPoint": {
+            "lat": 38.30318,
+            "lon": -77.46054
+          }
+        },
+        {
+          "facility": "503",
+          "city": "Vienna",
+          "country": "Austria",
+          "geoPoint": {
+            "lat": 48.20849,
+            "lon": 16.37208
+          }
+        },
+        {
+          "facility": "703",
+          "city": "Blagoevrad",
+          "country": "Bulgaria"
+        },
+        {
+          "facility": "706",
+          "city": "Pleven",
+          "country": "Bulgaria",
+          "geoPoint": {
+            "lat": 43.41791,
+            "lon": 24.61666
+          }
+        },
+        {
+          "facility": "700",
+          "city": "Sofia",
+          "country": "Bulgaria",
+          "geoPoint": {
+            "lat": 42.69751,
+            "lon": 23.32415
+          }
+        },
+        {
+          "facility": "702",
+          "city": "Sofia",
+          "country": "Bulgaria",
+          "geoPoint": {
+            "lat": 42.69751,
+            "lon": 23.32415
+          }
+        },
+        {
+          "facility": "704",
+          "city": "Sofia",
+          "country": "Bulgaria",
+          "geoPoint": {
+            "lat": 42.69751,
+            "lon": 23.32415
+          }
+        },
+        {
+          "facility": "705",
+          "city": "Sofia",
+          "country": "Bulgaria",
+          "geoPoint": {
+            "lat": 42.69751,
+            "lon": 23.32415
+          }
+        },
+        {
+          "facility": "707",
+          "city": "Sofia",
+          "country": "Bulgaria",
+          "geoPoint": {
+            "lat": 42.69751,
+            "lon": 23.32415
+          }
+        },
+        {
+          "facility": "708",
+          "city": "Sofia",
+          "country": "Bulgaria",
+          "geoPoint": {
+            "lat": 42.69751,
+            "lon": 23.32415
+          }
+        },
+        {
+          "facility": "701",
+          "city": "Varna",
+          "country": "Bulgaria",
+          "geoPoint": {
+            "lat": 43.21912,
+            "lon": 27.91024
+          }
+        },
+        {
+          "facility": "736",
+          "city": "Hradec Králové",
+          "country": "Czechia",
+          "geoPoint": {
+            "lat": 50.20923,
+            "lon": 15.83277
+          }
+        },
+        {
+          "facility": "735",
+          "city": "Litoměřice",
+          "country": "Czechia",
+          "geoPoint": {
+            "lat": 50.53348,
+            "lon": 14.1318
+          }
+        },
+        {
+          "facility": "733",
+          "city": "Ostrava",
+          "country": "Czechia",
+          "geoPoint": {
+            "lat": 49.83465,
+            "lon": 18.28204
+          }
+        },
+        {
+          "facility": "732",
+          "city": "Ostrava-Hrabuvka",
+          "country": "Czechia"
+        },
+        {
+          "facility": "737",
+          "city": "Prague",
+          "country": "Czechia",
+          "geoPoint": {
+            "lat": 50.08804,
+            "lon": 14.42076
+          }
+        },
+        {
+          "facility": "734",
+          "city": "Trutnov",
+          "country": "Czechia",
+          "geoPoint": {
+            "lat": 50.56101,
+            "lon": 15.9127
+          }
+        },
+        {
+          "facility": "930",
+          "city": "Aarhus",
+          "country": "Denmark",
+          "geoPoint": {
+            "lat": 56.15674,
+            "lon": 10.21076
+          }
+        },
+        {
+          "facility": "400",
+          "city": "Helsinki",
+          "country": "Finland",
+          "geoPoint": {
+            "lat": 60.16952,
+            "lon": 24.93545
+          }
+        },
+        {
+          "facility": "402",
+          "city": "Oulu",
+          "country": "Finland",
+          "geoPoint": {
+            "lat": 65.01236,
+            "lon": 25.46816
+          }
+        },
+        {
+          "facility": "401",
+          "city": "Tampere",
+          "country": "Finland",
+          "geoPoint": {
+            "lat": 61.49911,
+            "lon": 23.78712
+          }
+        },
+        {
+          "facility": "610",
+          "city": "Strasbourg",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.58392,
+            "lon": 7.74553
+          }
+        },
+        {
+          "facility": "611",
+          "city": "Toulon",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.12442,
+            "lon": 5.92836
+          }
+        },
+        {
+          "facility": "521",
+          "city": "Athens",
+          "country": "Greece",
+          "geoPoint": {
+            "lat": 37.98376,
+            "lon": 23.72784
+          }
+        },
+        {
+          "facility": "520",
+          "city": "Thessaloniki",
+          "country": "Greece",
+          "geoPoint": {
+            "lat": 40.64072,
+            "lon": 22.93493
+          }
+        },
+        {
+          "facility": "552",
+          "city": "Faenza",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 44.29007,
+            "lon": 11.87948
+          }
+        },
+        {
+          "facility": "546",
+          "city": "Gallarate",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 45.66019,
+            "lon": 8.79164
+          }
+        },
+        {
+          "facility": "541",
+          "city": "Naples",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 40.85216,
+            "lon": 14.26811
+          }
+        },
+        {
+          "facility": "559",
+          "city": "Pietra Ligure",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 44.1492,
+            "lon": 8.28206
+          }
+        },
+        {
+          "facility": "557",
+          "city": "Prato",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 43.8805,
+            "lon": 11.09699
+          }
+        },
+        {
+          "facility": "540",
+          "city": "Roma",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 44.99364,
+            "lon": 11.10642
+          }
+        },
+        {
+          "facility": "549",
+          "city": "Roma",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 44.99364,
+            "lon": 11.10642
+          }
+        },
+        {
+          "facility": "542",
+          "city": "Taranto",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 40.46438,
+            "lon": 17.24707
+          }
+        },
+        {
+          "facility": "547",
+          "city": "Torino",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 44.88856,
+            "lon": 11.99138
+          }
+        },
+        {
+          "facility": "551",
+          "city": "Trieste",
+          "country": "Italy",
+          "geoPoint": {
+            "lat": 45.64953,
+            "lon": 13.77678
+          }
+        },
+        {
+          "facility": "180",
+          "city": "Aguascalientes",
+          "country": "Mexico",
+          "geoPoint": {
+            "lat": 21.88262,
+            "lon": -102.2843
+          }
+        },
+        {
+          "facility": "183",
+          "city": "Chihuahua City",
+          "country": "Mexico",
+          "geoPoint": {
+            "lat": 28.63528,
+            "lon": -106.08889
+          }
+        },
+        {
+          "facility": "185",
+          "city": "Chihuahua City",
+          "country": "Mexico",
+          "geoPoint": {
+            "lat": 28.63528,
+            "lon": -106.08889
+          }
+        },
+        {
+          "facility": "184",
+          "city": "Ciudad Juárez",
+          "country": "Mexico",
+          "geoPoint": {
+            "lat": 31.72024,
+            "lon": -106.46084
+          }
+        },
+        {
+          "facility": "189",
+          "city": "Guadalajara",
+          "country": "Mexico",
+          "geoPoint": {
+            "lat": 20.67738,
+            "lon": -103.34749
+          }
+        },
+        {
+          "facility": "181",
+          "city": "Mexico City",
+          "country": "Mexico",
+          "geoPoint": {
+            "lat": 19.42847,
+            "lon": -99.12766
+          }
+        },
+        {
+          "facility": "193",
+          "city": "Mexico City",
+          "country": "Mexico",
+          "geoPoint": {
+            "lat": 19.42847,
+            "lon": -99.12766
+          }
+        },
+        {
+          "facility": "195",
+          "city": "Mexico City",
+          "country": "Mexico",
+          "geoPoint": {
+            "lat": 19.42847,
+            "lon": -99.12766
+          }
+        },
+        {
+          "facility": "186",
+          "city": "Monterrey",
+          "country": "Mexico",
+          "geoPoint": {
+            "lat": 25.68435,
+            "lon": -100.31721
+          }
+        },
+        {
+          "facility": "187",
+          "city": "Monterrey",
+          "country": "Mexico",
+          "geoPoint": {
+            "lat": 25.68435,
+            "lon": -100.31721
+          }
+        },
+        {
+          "facility": "188",
+          "city": "Monterrey",
+          "country": "Mexico",
+          "geoPoint": {
+            "lat": 25.68435,
+            "lon": -100.31721
+          }
+        },
+        {
+          "facility": "182",
+          "city": "Polanco",
+          "country": "Mexico",
+          "geoPoint": {
+            "lat": 19.43332,
+            "lon": -99.19919
+          }
+        },
+        {
+          "facility": "815",
+          "city": "Bucharest",
+          "country": "Romania",
+          "geoPoint": {
+            "lat": 44.43225,
+            "lon": 26.10626
+          }
+        },
+        {
+          "facility": "810",
+          "city": "Cluj-Napoca",
+          "country": "Romania",
+          "geoPoint": {
+            "lat": 46.76667,
+            "lon": 23.6
+          }
+        },
+        {
+          "facility": "814",
+          "city": "Oradea",
+          "country": "Romania",
+          "geoPoint": {
+            "lat": 47.0458,
+            "lon": 21.91833
+          }
+        },
+        {
+          "facility": "813",
+          "city": "Târgu Mureş",
+          "country": "Romania",
+          "geoPoint": {
+            "lat": 46.54245,
+            "lon": 24.55747
+          }
+        },
+        {
+          "facility": "830",
+          "city": "Kazan'",
+          "country": "Russia",
+          "geoPoint": {
+            "lat": 55.78874,
+            "lon": 49.12214
+          }
+        },
+        {
+          "facility": "831",
+          "city": "Kazan'",
+          "country": "Russia",
+          "geoPoint": {
+            "lat": 55.78874,
+            "lon": 49.12214
+          }
+        },
+        {
+          "facility": "834",
+          "city": "Moscow",
+          "country": "Russia",
+          "geoPoint": {
+            "lat": 55.75204,
+            "lon": 37.61781
+          }
+        },
+        {
+          "facility": "833",
+          "city": "Novosibirsk",
+          "country": "Russia",
+          "geoPoint": {
+            "lat": 55.02259,
+            "lon": 82.93175
+          }
+        },
+        {
+          "facility": "598",
+          "city": "Terrassa",
+          "state": "Barcelona",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 41.56667,
+            "lon": 2.01667
+          }
+        },
+        {
+          "facility": "592",
+          "city": "Almería",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 36.83814,
+            "lon": -2.45974
+          }
+        },
+        {
+          "facility": "597",
+          "city": "Bajo Sevilla",
+          "country": "Spain"
+        },
+        {
+          "facility": "590",
+          "city": "Barcelona",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 41.38879,
+            "lon": 2.15899
+          }
+        },
+        {
+          "facility": "596",
+          "city": "Santiago de Compostela",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 42.88052,
+            "lon": -8.54569
+          }
+        },
+        {
+          "facility": "594",
+          "city": "Valencia",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 39.47391,
+            "lon": -0.37966
+          }
+        },
+        {
+          "facility": "599",
+          "city": "Valladolid",
+          "country": "Spain",
+          "geoPoint": {
+            "lat": 41.65541,
+            "lon": -4.72353
+          }
+        },
+        {
+          "facility": "892",
+          "city": "Lausanne",
+          "country": "Switzerland",
+          "geoPoint": {
+            "lat": 46.516,
+            "lon": 6.63282
+          }
+        },
+        {
+          "facility": "713",
+          "city": "Adana",
+          "country": "Turkey (Türkiye)",
+          "geoPoint": {
+            "lat": 36.98615,
+            "lon": 35.32531
+          }
+        },
+        {
+          "facility": "714",
+          "city": "Ankara",
+          "country": "Turkey (Türkiye)",
+          "geoPoint": {
+            "lat": 39.91987,
+            "lon": 32.85427
+          }
+        },
+        {
+          "facility": "710",
+          "city": "Eskişehir",
+          "country": "Turkey (Türkiye)",
+          "geoPoint": {
+            "lat": 39.77667,
+            "lon": 30.52056
+          }
+        },
+        {
+          "facility": "711",
+          "city": "Istanbul",
+          "country": "Turkey (Türkiye)",
+          "geoPoint": {
+            "lat": 41.01384,
+            "lon": 28.94966
+          }
+        },
+        {
+          "facility": "719",
+          "city": "Istanbul",
+          "country": "Turkey (Türkiye)",
+          "geoPoint": {
+            "lat": 41.01384,
+            "lon": 28.94966
+          }
+        },
+        {
+          "facility": "717",
+          "city": "Izmir",
+          "country": "Turkey (Türkiye)",
+          "geoPoint": {
+            "lat": 38.41273,
+            "lon": 27.13838
+          }
+        },
+        {
+          "facility": "718",
+          "city": "Trabzon",
+          "country": "Turkey (Türkiye)",
+          "geoPoint": {
+            "lat": 41.005,
+            "lon": 39.72694
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "seeAlsoLinks": [
+        {
+          "label": "FDA Safety Alerts and Recalls",
+          "url": "http://www.fda.gov/Safety/MedWatch/SafetyInformation/default.htm"
+        }
+      ]
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "preAssignmentDetails": "Overall 461 subjects were enrolled. The Participant Flow refers to the Safety Set (SS) which was defined as all enrolled subjects who took at least 1 dose of Lacosamide. Reasons for discontinuation were only calculated for the SS. 456 subjects were included in the Safety Set.",
+      "recruitmentDetails": "An estimated 656 subjects were to be enrolled in the study at approximately 130 sites in the US, Europe, and the rest of the world.",
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "First Add-on",
+          "description": "Lacosamide added to first adequate monotherapy (no history of Anti-Epileptic Drug \\[AED\\] polytherapy) and epilepsy diagnosis \\< or = 24 months at Screening.\n\nLacosamide: oral tablet\n\nSubjects Titration Phase (6 Weeks): Week 1 - 50 mg tablet twice daily (bid); Week 2 - 100 mg tablet bid; Week 3 - 150 mg tablet bid; Week 4 - 200 mg tablet bid; Week 5 - 200 mg tablet bid; Week 6 - 150 mg tablet bid OR Week 6 - 200 mg tablet bid\n\nMaintenance Phase (24 Weeks): 200 mg tablet bid OR 150 mg tablet bid\n\nTaper Phase (1 - 3 Weeks): 50 mg tablet bid for 1 week OR 100 mg tablet bid for 1 week OR 150 mg tablet bid for 1 week"
+        },
+        {
+          "id": "FG001",
+          "title": "Later Add-on",
+          "description": "Lacosamide added to 1 to 3 Anti-Epileptic Drugs (AEDs) (with tentatives of at least 2 prior AED treatment regimens) and epilepsy diagnosis \\> or = 5 years at Screening.\n\nLacosamide: oral tablet\n\nSubjects Titration Phase (6 Weeks): Week 1 - 50 mg tablet twice daily (bid); Week 2 - 100 mg tablet bid; Week 3 - 150 mg tablet bid; Week 4 - 200 mg tablet bid; Week 5 - 200 mg tablet bid; Week 6 - 150 mg tablet bid OR Week 6 - 200 mg tablet bid\n\nMaintenance Phase (24 Weeks): 200 mg tablet bid OR 150 mg tablet bid\n\nTaper Phase (1 - 3 Weeks): 50 mg tablet bid for 1 week OR 100 mg tablet bid for 1 week OR 150 mg tablet bid for 1 week"
+        }
+      ],
+      "periods": [
+        {
+          "title": "Titration Phase",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "96"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "360"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "80"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "294"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "16"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "66"
+                }
+              ]
+            }
+          ],
+          "dropWithdraws": [
+            {
+              "type": "Adverse Event",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "9"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "46"
+                }
+              ]
+            },
+            {
+              "type": "Lack of Efficacy",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "2"
+                }
+              ]
+            },
+            {
+              "type": "Protocol Violation",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "3"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "7"
+                }
+              ]
+            },
+            {
+              "type": "Lost to Follow-up",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "3"
+                }
+              ]
+            },
+            {
+              "type": "Withdrawal by Subject",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "3"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "5"
+                }
+              ]
+            },
+            {
+              "type": "Prohibited Antiepileptic Drug change",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "1"
+                }
+              ]
+            },
+            {
+              "type": "Study medication not tolerated",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "1"
+                }
+              ]
+            },
+            {
+              "type": "Non compliance to study procedures",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Maintenance Phase",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "80"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "294"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "68"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "249"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "12"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "45"
+                }
+              ]
+            }
+          ],
+          "dropWithdraws": [
+            {
+              "type": "Adverse Event",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "3"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "23"
+                }
+              ]
+            },
+            {
+              "type": "Lack of Efficacy",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "4"
+                }
+              ]
+            },
+            {
+              "type": "Protocol Violation",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "2"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "6"
+                }
+              ]
+            },
+            {
+              "type": "Lost to Follow-up",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "2"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "7"
+                }
+              ]
+            },
+            {
+              "type": "Withdrawal by Subject",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "4"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "4"
+                }
+              ]
+            },
+            {
+              "type": "Patient moving out of area",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "0"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "1"
+                }
+              ]
+            },
+            {
+              "type": "Non compliance to study procedures",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                },
+                {
+                  "groupId": "FG001",
+                  "numSubjects": "0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "populationDescription": "The Baseline Analysis Population refers to the Safety Set (SS) which includes all enrolled subjects who took at least one dose of study medication. 5 subjects at one site were excluded from the Safety Set due to significant study conduct deficiencies.",
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "First Add-on",
+          "description": "Lacosamide added to first adequate monotherapy (no history of AED polytherapy) and epilepsy diagnosis \\< or = 24 months at Screening.\n\nLacosamide: oral tablet\n\nSubjects Titration Phase (6 Weeks): Week 1 - 50 mg tablet twice daily (bid); Week 2 - 100 mg tablet bid; Week 3 - 150 mg tablet bid; Week 4 - 200 mg tablet bid; Week 5 - 200 mg tablet bid; Week 6 - 150 mg tablet bid OR Week 6 - 200 mg tablet bid\n\nMaintenance Phase (24 Weeks): 200 mg tablet bid OR 150 mg tablet bid\n\nTaper Phase (1 - 3 Weeks): 50 mg tablet bid for 1 week OR 100 mg tablet bid for 1 week OR 150 mg tablet bid for 1 week"
+        },
+        {
+          "id": "BG001",
+          "title": "Later-Add-on",
+          "description": "Lacosamide added to 1 to 3 AEDs (with tentatives of at least 2 prior AED treatment regimens) and epilepsy diagnosis \\> or = 5 years at Screening.\n\nLacosamide: oral tablet\n\nSubjects Titration Phase (6 Weeks): Week 1 - 50 mg tablet twice daily (bid); Week 2 - 100 mg tablet bid; Week 3 - 150 mg tablet bid; Week 4 - 200 mg tablet bid; Week 5 - 200 mg tablet bid; Week 6 - 150 mg tablet bid OR Week 6 - 200 mg tablet bid\n\nMaintenance Phase (24 Weeks): 200 mg tablet bid OR 150 mg tablet bid\n\nTaper Phase (1 - 3 Weeks): 50 mg tablet bid for 1 week OR 100 mg tablet bid for 1 week OR 150 mg tablet bid for 1 week"
+        },
+        {
+          "id": "BG002",
+          "title": "Total",
+          "description": "Total of all reporting groups"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "96"
+            },
+            {
+              "groupId": "BG001",
+              "value": "360"
+            },
+            {
+              "groupId": "BG002",
+              "value": "456"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEDIAN",
+          "dispersionType": "FULL_RANGE",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "37.5",
+                      "lowerLimit": "18.0",
+                      "upperLimit": "82.0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "38.0",
+                      "lowerLimit": "16.0",
+                      "upperLimit": "74.0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "38.0",
+                      "lowerLimit": "16.0",
+                      "upperLimit": "82.0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Age, Categorical",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "<=18 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "7"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "11"
+                    }
+                  ]
+                },
+                {
+                  "title": "Between 18 and 65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "82"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "349"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "431"
+                    }
+                  ]
+                },
+                {
+                  "title": ">=65 years",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "10"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "4"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "14"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "53"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "180"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "233"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "43"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "180"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "223"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Race (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "American Indian or Alaska Native",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "11"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "6"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "17"
+                    }
+                  ]
+                },
+                {
+                  "title": "Asian",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "12"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "12"
+                    }
+                  ]
+                },
+                {
+                  "title": "Native Hawaiian or Other Pacific Islander",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                },
+                {
+                  "title": "Black or African American",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "1"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "19"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "20"
+                    }
+                  ]
+                },
+                {
+                  "title": "White",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "79"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "278"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "357"
+                    }
+                  ]
+                },
+                {
+                  "title": "More than one race",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "5"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "45"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "50"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ethnicity (NIH/OMB)",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "24"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "99"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "123"
+                    }
+                  ]
+                },
+                {
+                  "title": "Not Hispanic or Latino",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "72"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "261"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "333"
+                    }
+                  ]
+                },
+                {
+                  "title": "Unknown or Not Reported",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Weight",
+          "paramType": "MEDIAN",
+          "dispersionType": "FULL_RANGE",
+          "unitOfMeasure": "kilogram",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "71.8",
+                      "lowerLimit": "42.0",
+                      "upperLimit": "132.9"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "73.0",
+                      "lowerLimit": "41.9",
+                      "upperLimit": "147.4"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "73.0",
+                      "lowerLimit": "41.9",
+                      "upperLimit": "147.4"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Height",
+          "paramType": "MEDIAN",
+          "dispersionType": "FULL_RANGE",
+          "unitOfMeasure": "centimeter",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "166.5",
+                      "lowerLimit": "149.0",
+                      "upperLimit": "186.0"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "167.6",
+                      "lowerLimit": "140.0",
+                      "upperLimit": "197.0"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "167.6",
+                      "lowerLimit": "140.0",
+                      "upperLimit": "197.0"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "BMI",
+          "paramType": "MEDIAN",
+          "dispersionType": "FULL_RANGE",
+          "unitOfMeasure": "kilogram per m^2",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "25.3",
+                      "lowerLimit": "14.5",
+                      "upperLimit": "42.5"
+                    },
+                    {
+                      "groupId": "BG001",
+                      "value": "25.5",
+                      "lowerLimit": "17.3",
+                      "upperLimit": "53.9"
+                    },
+                    {
+                      "groupId": "BG002",
+                      "value": "25.4",
+                      "lowerLimit": "14.5",
+                      "upperLimit": "53.9"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "The Proportion of Subjects Who Achieved \"Seizure-free Status\" During the First 12 Weeks of the Maintenance Phase",
+          "description": "A subject will be considered seizure-free if the subject completes the first 12 weeks of the Maintenance Phase, reports zero seizures, and has no seizure data missing for any day during the period of time.\n\nThis study was intended to assess the efficacy outcomes in the First Add-On Group and the Later Add-On Group individually relative to historical data. Comparisons between the 2 groups should not be attempted and conclusions should not be drawn.",
+          "populationDescription": "The Analysis Population refers to the Completer Set (CS) which includes all subjects who were enrolled, received at least one dose of Lacosamide and completed the first 12 weeks of the Maintenance Phase.",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "percentage of subjects",
+          "timeFrame": "From Week 7 (end of Week 6) to end of Week 18",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "First Add-on",
+              "description": "Lacosamide added to first adequate monotherapy (no history of AED polytherapy) and epilepsy diagnosis \\< or = 24 months at Screening.\n\nLacosamide: oral tablet\n\nSubjects Titration Phase (6 Weeks): Week 1 - 50 mg tablet twice daily (bid); Week 2 - 100 mg tablet bid; Week 3 - 150 mg tablet bid; Week 4 - 200 mg tablet bid; Week 5 - 200 mg tablet bid; Week 6 - 150 mg tablet bid OR Week 6 - 200 mg tablet bid\n\nMaintenance Phase (24 Weeks): 200 mg tablet bid OR 150 mg tablet bid\n\nTaper Phase (1 - 3 Weeks): 50 mg tablet bid for 1 week OR 100 mg tablet bid for 1 week OR 150 mg tablet bid for 1 week"
+            },
+            {
+              "id": "OG001",
+              "title": "Later Add-on",
+              "description": "Lacosamide added to 1 to 3 AEDs (with tentatives of at least 2 prior AED treatment regimens) and epilepsy diagnosis \\> or = 5 years at Screening.\n\nLacosamide: oral tablet\n\nSubjects Titration Phase (6 Weeks): Week 1 - 50 mg tablet twice daily (bid); Week 2 - 100 mg tablet bid; Week 3 - 150 mg tablet bid; Week 4 - 200 mg tablet bid; Week 5 - 200 mg tablet bid; Week 6 - 150 mg tablet bid OR Week 6 - 200 mg tablet bid\n\nMaintenance Phase (24 Weeks): 200 mg tablet bid OR 150 mg tablet bid\n\nTaper Phase (1 - 3 Weeks): 50 mg tablet bid for 1 week OR 100 mg tablet bid for 1 week OR 150 mg tablet bid for 1 week"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "72"
+                },
+                {
+                  "groupId": "OG001",
+                  "value": "261"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "37.5"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "14.9"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "5",
+      "timeFrame": "Treatment Emergent Adverse Events were collected from Screening (Week -1) until the end of the study ( up to Week 33).",
+      "description": "Treatment Emergent Adverse Events started on/after the date of first dose and within 30 days of the date of last dose.",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "First Add-on",
+          "description": "Lacosamide added to first adequate monotherapy (no history of AED polytherapy) and epilepsy diagnosis \\< or = 24 months at Screening.\n\nLacosamide: oral tablet\n\nSubjects Titration Phase (6 Weeks):\n\nWeek 1 - 50 mg tablet Twice daily (bid); Week 2 - 100 mg tablet bid; Week 3 - 150 mg tablet bid; Week 4 - 200 mg tablet bid; Week 5 - 200 mg tablet bid; Week 6 - 150 mg tablet bid OR Week 6 - 200 mg tablet bid\n\nMaintenance Phase (24 Weeks):\n\n200 mg tablet bid OR 150 mg tablet bid\n\nTaper Phase (1 - 3 Weeks):\n\n50 mg tablet bid for 1 week OR 100 mg tablet bid for 1 week OR 150 mg tablet bid for 1 week",
+          "seriousNumAffected": 8,
+          "seriousNumAtRisk": 96,
+          "otherNumAffected": 53,
+          "otherNumAtRisk": 96
+        },
+        {
+          "id": "EG001",
+          "title": "Later Add-on",
+          "description": "Lacosamide added to 1 to 3 AEDs (with tentatives of at least 2 prior AED treatment regimens) and epilepsy diagnosis \\> or = 5 years at Screening.\n\nLacosamide: oral tablet\n\nSubjects Titration Phase (6 Weeks):\n\nWeek 1 - 50 mg tablet Twice daily (bid); Week 2 - 100 mg tablet bid; Week 3 - 150 mg tablet bid; Week 4 - 200 mg tablet bid; Week 5 - 200 mg tablet bid; Week 6 - 150 mg tablet bid OR Week 6 - 200 mg tablet bid\n\nMaintenance Phase (24 Weeks):\n\n200 mg tablet bid OR 150 mg tablet bid\n\nTaper Phase (1 - 3 Weeks):\n\n50 mg tablet bid for 1 week OR 100 mg tablet bid for 1 week OR 150 mg tablet bid for 1 week",
+          "seriousNumAffected": 19,
+          "seriousNumAtRisk": 360,
+          "otherNumAffected": 212,
+          "otherNumAtRisk": 360
+        }
+      ],
+      "seriousEvents": [
+        {
+          "term": "Agranulocytosis",
+          "organSystem": "Blood and lymphatic system disorders",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 360
+            }
+          ]
+        },
+        {
+          "term": "Angina pectoris",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 360
+            }
+          ]
+        },
+        {
+          "term": "Diplopia",
+          "organSystem": "Eye disorders",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 360
+            }
+          ]
+        },
+        {
+          "term": "Pyrexia",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 360
+            }
+          ]
+        },
+        {
+          "term": "Chest discomfort",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 360
+            }
+          ]
+        },
+        {
+          "term": "Pneumonia",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 360
+            }
+          ]
+        },
+        {
+          "term": "Tooth abscess",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 360
+            }
+          ]
+        },
+        {
+          "term": "Urinary tract infection",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 360
+            }
+          ]
+        },
+        {
+          "term": "Arthropod bite",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 360
+            }
+          ]
+        },
+        {
+          "term": "Femoral neck fracture",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 360
+            }
+          ]
+        },
+        {
+          "term": "Hip fracture",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 360
+            }
+          ]
+        },
+        {
+          "term": "Humerus fracture",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 360
+            }
+          ]
+        },
+        {
+          "term": "Joint dislocation",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 360
+            }
+          ]
+        },
+        {
+          "term": "Subdural haematoma",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 360
+            }
+          ]
+        },
+        {
+          "term": "Electrocardiogram ST segment elevation",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 360
+            }
+          ]
+        },
+        {
+          "term": "Hypochloraemia",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 360
+            }
+          ]
+        },
+        {
+          "term": "Hyponatraemia",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 360
+            }
+          ]
+        },
+        {
+          "term": "Convulsion",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 360
+            }
+          ]
+        },
+        {
+          "term": "Dizziness",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 2,
+              "numAffected": 2,
+              "numAtRisk": 360
+            }
+          ]
+        },
+        {
+          "term": "Complex partial seizures",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 360
+            }
+          ]
+        },
+        {
+          "term": "Coordination abnormal",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 360
+            }
+          ]
+        },
+        {
+          "term": "Dysarthria",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 360
+            }
+          ]
+        },
+        {
+          "term": "Dyskinesia",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 360
+            }
+          ]
+        },
+        {
+          "term": "Epilepsy",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 360
+            }
+          ]
+        },
+        {
+          "term": "Grand mal convulsion",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 360
+            }
+          ]
+        },
+        {
+          "term": "Headache",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 360
+            }
+          ]
+        },
+        {
+          "term": "Lacunar infarction",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 360
+            }
+          ]
+        },
+        {
+          "term": "Partial seizures with secondary generalisation",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 360
+            }
+          ]
+        },
+        {
+          "term": "Panic attack",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 360
+            }
+          ]
+        },
+        {
+          "term": "Suicide attempt",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 0,
+              "numAffected": 0,
+              "numAtRisk": 360
+            }
+          ]
+        },
+        {
+          "term": "Abortion induced",
+          "organSystem": "Surgical and medical procedures",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 1,
+              "numAffected": 1,
+              "numAtRisk": 360
+            }
+          ]
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "Vertigo",
+          "organSystem": "Ear and labyrinth disorders",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 11,
+              "numAffected": 9,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 22,
+              "numAffected": 22,
+              "numAtRisk": 360
+            }
+          ]
+        },
+        {
+          "term": "Vision blurred",
+          "organSystem": "Eye disorders",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 3,
+              "numAffected": 2,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 28,
+              "numAffected": 24,
+              "numAtRisk": 360
+            }
+          ]
+        },
+        {
+          "term": "Diplopia",
+          "organSystem": "Eye disorders",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 7,
+              "numAffected": 7,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 17,
+              "numAffected": 17,
+              "numAtRisk": 360
+            }
+          ]
+        },
+        {
+          "term": "Nausea",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 8,
+              "numAffected": 8,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 27,
+              "numAffected": 24,
+              "numAtRisk": 360
+            }
+          ]
+        },
+        {
+          "term": "Influenza",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 5,
+              "numAffected": 5,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 4,
+              "numAffected": 4,
+              "numAtRisk": 360
+            }
+          ]
+        },
+        {
+          "term": "Dizziness",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 37,
+              "numAffected": 30,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 159,
+              "numAffected": 119,
+              "numAtRisk": 360
+            }
+          ]
+        },
+        {
+          "term": "Somnolence",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 8,
+              "numAffected": 6,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 65,
+              "numAffected": 54,
+              "numAtRisk": 360
+            }
+          ]
+        },
+        {
+          "term": "Headache",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 19,
+              "numAffected": 13,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 57,
+              "numAffected": 41,
+              "numAtRisk": 360
+            }
+          ]
+        },
+        {
+          "term": "Tremor",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 3,
+              "numAffected": 3,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 23,
+              "numAffected": 22,
+              "numAtRisk": 360
+            }
+          ]
+        },
+        {
+          "term": "Anxiety",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "MedDRA 9.1",
+          "assessmentType": "NON_SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numEvents": 6,
+              "numAffected": 6,
+              "numAtRisk": 96
+            },
+            {
+              "groupId": "EG001",
+              "numEvents": 4,
+              "numAffected": 4,
+              "numAtRisk": 360
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "limitationsAndCaveats": {
+        "description": "This study was intended to assess the efficacy outcomes in the First Add-On Group and the Later Add-On Group individually relative to historical data. Comparisons between the 2 groups should not be attempted and conclusions should not be drawn."
+      },
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictionType": "GT60",
+        "restrictiveAgreement": true
+      },
+      "pointOfContact": {
+        "title": "UCB Clinical Trial Call Center",
+        "organization": "UCB",
+        "phone": "+1 877 822 9493"
+      }
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-11-13",
+      "removedCountries": [
+        "Germany",
+        "Hungary"
+      ]
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D004828",
+          "term": "Epilepsies, Partial"
+        },
+        {
+          "id": "D012640",
+          "term": "Seizures"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D004827",
+          "term": "Epilepsy"
+        },
+        {
+          "id": "D001927",
+          "term": "Brain Diseases"
+        },
+        {
+          "id": "D002493",
+          "term": "Central Nervous System Diseases"
+        },
+        {
+          "id": "D009422",
+          "term": "Nervous System Diseases"
+        },
+        {
+          "id": "D009461",
+          "term": "Neurologic Manifestations"
+        },
+        {
+          "id": "D012816",
+          "term": "Signs and Symptoms"
+        },
+        {
+          "id": "D013568",
+          "term": "Pathological Conditions, Signs and Symptoms"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D000078334",
+          "term": "Lacosamide"
+        },
+        {
+          "id": "C476828",
+          "term": "2-(acetylamino)-3-methoxy-N-(phenylmethyl)-, (2R)-"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D000081",
+          "term": "Acetamides"
+        },
+        {
+          "id": "D000577",
+          "term": "Amides"
+        },
+        {
+          "id": "D009930",
+          "term": "Organic Chemicals"
+        },
+        {
+          "id": "D000085",
+          "term": "Acetates"
+        },
+        {
+          "id": "D000144",
+          "term": "Acids, Acyclic"
+        },
+        {
+          "id": "D002264",
+          "term": "Carboxylic Acids"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

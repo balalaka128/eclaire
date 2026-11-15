@@ -1,0 +1,2637 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT00174447",
+      "orgStudyIdInfo": {
+        "id": "A1281060"
+      },
+      "organization": {
+        "fullName": "Pfizer",
+        "class": "INDUSTRY"
+      },
+      "briefTitle": "Extension Study of Patients Successfully Treated by Ziprasidone in Study A1281031",
+      "officialTitle": "Open Extension Study Evaluating The Long Term Efficacy , Safety And Tolerability Of Oral Ziprasidone In The Treatment Of Patients Who Have Successfully Completed The Previous Ziprasidone Study A1281031"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2021-03",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": {
+        "hasExpandedAccess": false
+      },
+      "startDateStruct": {
+        "date": "2001-10"
+      },
+      "primaryCompletionDateStruct": {
+        "date": "2008-10",
+        "type": "ACTUAL"
+      },
+      "completionDateStruct": {
+        "date": "2008-10",
+        "type": "ACTUAL"
+      },
+      "studyFirstSubmitDate": "2005-09-12",
+      "studyFirstSubmitQcDate": "2005-09-12",
+      "studyFirstPostDateStruct": {
+        "date": "2005-09-15",
+        "type": "ESTIMATED"
+      },
+      "resultsFirstSubmitDate": "2009-10-15",
+      "resultsFirstSubmitQcDate": "2009-10-15",
+      "resultsFirstPostDateStruct": {
+        "date": "2009-11-17",
+        "type": "ESTIMATED"
+      },
+      "lastUpdateSubmitDate": "2021-03-02",
+      "lastUpdatePostDateStruct": {
+        "date": "2021-03-24",
+        "type": "ACTUAL"
+      }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": {
+        "type": "SPONSOR"
+      },
+      "leadSponsor": {
+        "name": "Pfizer's Upjohn has merged with Mylan to form Viatris Inc.",
+        "class": "INDUSTRY"
+      }
+    },
+    "oversightModule": {
+      "oversightHasDmc": false
+    },
+    "descriptionModule": {
+      "briefSummary": "Open label extension study of Ziprasidone, evaluation of safety of long term use of ziprasidone"
+    },
+    "conditionsModule": {
+      "conditions": [
+        "Schizophrenia"
+      ]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": [
+        "PHASE3"
+      ],
+      "designInfo": {
+        "allocation": "NON_RANDOMIZED",
+        "interventionModel": "SINGLE_GROUP",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": {
+          "masking": "NONE"
+        }
+      },
+      "enrollmentInfo": {
+        "count": 43,
+        "type": "ACTUAL"
+      }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        {
+          "label": "A1",
+          "type": "EXPERIMENTAL",
+          "interventionNames": [
+            "Drug: Ziprasidone"
+          ]
+        }
+      ],
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Ziprasidone",
+          "description": "Dosage may subsequently be adjusted according to clinical status, only at each protocol visit and step by step between 40, 60 and 80 mg bid",
+          "armGroupLabels": [
+            "A1"
+          ]
+        }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        {
+          "measure": "Number of Participants With Categorical Scores on Clinical Global Impression - Improvement (CGI-I)",
+          "description": "CGI-I consists of a 7-point clinician rated scale ranging from 1 (very much improved) to 7 (very much worse). Improvement is defined as a score of 1 (very much improved), 2 (much improved), or 3 (minimally improved) on the scale.",
+          "timeFrame": "Baseline, 3 months, 6 months, 1 year, 3 years, 5 years, End of Study [LOCF]"
+        },
+        {
+          "measure": "Change From Baseline in CGI-I at End of Study (up to 5 Years)",
+          "description": "CGI-I consists of a 7-point clinician rated scale ranging from 1 (very much improved) to 7 (very much worse). Improvement is defined as a score of 1 (very much improved), 2 (much improved), or 3 (minimally improved) on the scale. Change from baseline is score at observation minus score at baseline.",
+          "timeFrame": "Baseline, up to 5 years (End of Study [LOCF])"
+        },
+        {
+          "measure": "Number of Participants With Categorical Scores on Clinical Global Impression of Severity (CGI-S)",
+          "description": "CGI-S Scale: standardized assessment tool to rate severity of subject's illness; assessed investigator's impression of subject's current illness state. Score: 1 (normal - not ill at all) to 7 (among the most extremely ill patients).",
+          "timeFrame": "Baseline, 3 months, 6 months, 1 year, 3 years, 5 years, End of Study [LOCF]"
+        },
+        {
+          "measure": "Change From Baseline in CGI-S at End of Study (up to 5 Years)",
+          "description": "CGI-S Scale: standardized assessment tool to rate severity of subject's illness; assesses investigator's impression of subject's current illness state. Score: 1 (normal - not ill at all) to 7 (among the most extremely ill). Change: score at observation minus score at baseline.",
+          "timeFrame": "Baseline, up to 5 years (End of Study [LOCF])"
+        }
+      ],
+      "secondaryOutcomes": [
+        {
+          "measure": "Number of Participants With Scores on Patient Preference Scale (PPS)",
+          "description": "Patient rated satisfaction scale with responses: Much better, I prefer this medication, Slightly better, About the same, Slightly worse, and Much worse, I much preferred my previous medication.",
+          "timeFrame": "Baseline, up to 5 years (End of Study)"
+        },
+        {
+          "measure": "Change From Baseline in Drug Attitude Inventory (DAI) at End of Study (up to 5 Years)",
+          "description": "DAI, a 10-item scale to assess how the attitude of schizophrenia patients toward their medications may affect compliance. Respondents indicate 'true' or 'false' for each item. An overall calculated score ranges from -10 to 10, where a positive score indicated a positive subjective response (compliant), whilst a negative score indicated non-compliance. Change: score at observation minus score at baseline.",
+          "timeFrame": "Baseline, up to 5 years (End of Study)"
+        }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Patients who successfully completed study A1281031 (CGI score of 1 or 2 at final visit) or ZIP-NY-98035 and with QTc \\<= 500 msec.\n\nExclusion Criteria:\n\n* All other patients who do not fit the inclusion criteria as stated above.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "maximumAge": "70 Years",
+      "stdAges": [
+        "ADULT",
+        "OLDER_ADULT"
+      ]
+    },
+    "contactsLocationsModule": {
+      "overallOfficials": [
+        {
+          "name": "Pfizer CT.gov Call Center",
+          "affiliation": "Pfizer",
+          "role": "STUDY_DIRECTOR"
+        }
+      ],
+      "locations": [
+        {
+          "facility": "Pfizer Investigational Site",
+          "city": "Avignon",
+          "zip": "84000",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.94834,
+            "lon": 4.80892
+          }
+        },
+        {
+          "facility": "Pfizer Investigational Site",
+          "city": "DOLE Saint YLIE",
+          "zip": "39108",
+          "country": "France"
+        },
+        {
+          "facility": "Pfizer Investigational Site",
+          "city": "Liévin",
+          "zip": "62800",
+          "country": "France",
+          "geoPoint": {
+            "lat": 50.4198,
+            "lon": 2.78068
+          }
+        },
+        {
+          "facility": "Pfizer Investigational Site",
+          "city": "Lyon",
+          "zip": "69373",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.74906,
+            "lon": 4.84789
+          }
+        },
+        {
+          "facility": "Pfizer Investigational Site",
+          "city": "Montfavet",
+          "zip": "84143",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.93335,
+            "lon": 4.87342
+          }
+        },
+        {
+          "facility": "Pfizer Investigational Site",
+          "city": "Orvault",
+          "zip": "44700",
+          "country": "France",
+          "geoPoint": {
+            "lat": 47.27117,
+            "lon": -1.62361
+          }
+        },
+        {
+          "facility": "Pfizer Investigational Site",
+          "city": "Rennes",
+          "zip": "35000",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.11109,
+            "lon": -1.67431
+          }
+        },
+        {
+          "facility": "Pfizer Investigational Site",
+          "city": "Saint-Égrève",
+          "zip": "38521",
+          "country": "France",
+          "geoPoint": {
+            "lat": 45.23313,
+            "lon": 5.68154
+          }
+        },
+        {
+          "facility": "Pfizer Investigational Site",
+          "city": "Saint-Rémy",
+          "zip": "70160",
+          "country": "France",
+          "geoPoint": {
+            "lat": 46.76334,
+            "lon": 4.83928
+          }
+        },
+        {
+          "facility": "Pfizer Investigational Site",
+          "city": "Strasbourg",
+          "zip": "67100",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.58392,
+            "lon": 7.74553
+          }
+        },
+        {
+          "facility": "Pfizer Investigational Site",
+          "city": "Toulon",
+          "zip": "83056",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.12442,
+            "lon": 5.92836
+          }
+        },
+        {
+          "facility": "Pfizer Investigational Site",
+          "city": "Toulouse",
+          "zip": "31000",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.60426,
+            "lon": 1.44367
+          }
+        },
+        {
+          "facility": "Pfizer Investigational Site",
+          "city": "Toulouse",
+          "zip": "31200",
+          "country": "France",
+          "geoPoint": {
+            "lat": 43.60426,
+            "lon": 1.44367
+          }
+        },
+        {
+          "facility": "Pfizer Investigational Site",
+          "city": "Versailles",
+          "zip": "78000",
+          "country": "France",
+          "geoPoint": {
+            "lat": 48.80359,
+            "lon": 2.13424
+          }
+        }
+      ]
+    },
+    "referencesModule": {
+      "references": [
+        {
+          "pmid": "21796719",
+          "type": "DERIVED",
+          "citation": "Geier JL, Karayal ON, Lewis M, Camm JA, Keane M, Kremer CM, Kolluri S, Reynolds R, Eng S, Strom BL. Methodological challenges in the coding and adjudication of sudden deaths in a large simple trial with observational follow-up: the ziprasidone observational study of cardiac outcomes (ZODIAC). Pharmacoepidemiol Drug Saf. 2011 Nov;20(11):1192-8. doi: 10.1002/pds.2185. Epub 2011 Jul 27."
+        },
+        {
+          "pmid": "18312045",
+          "type": "DERIVED",
+          "citation": "Strom BL, Faich GA, Reynolds RF, Eng SM, D'Agostino RB, Ruskin JN, Kane JM. The Ziprasidone Observational Study of Cardiac Outcomes (ZODIAC): design and baseline subject characteristics. J Clin Psychiatry. 2008 Jan;69(1):114-21. doi: 10.4088/jcp.v69n0115."
+        }
+      ],
+      "seeAlsoLinks": [
+        {
+          "label": "To obtain contact information for a study center near you, click here.",
+          "url": "https://trialinfoemail.pfizer.com/pages/landing.aspx?StudyID=A1281060&StudyName=Extension%20Study%20of%20Patients%20Successfully%20Treated%20by%20Ziprasidone%20in%20Study%20A1281031%20"
+        }
+      ]
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "groups": [
+        {
+          "id": "FG000",
+          "title": "Ziprasidone",
+          "description": "Ziprasidone maintenance dosing of 40 to 80 milligrams twice daily"
+        }
+      ],
+      "periods": [
+        {
+          "title": "Overall Study",
+          "milestones": [
+            {
+              "type": "STARTED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "43"
+                }
+              ]
+            },
+            {
+              "type": "COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "5"
+                }
+              ]
+            },
+            {
+              "type": "NOT COMPLETED",
+              "achievements": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "38"
+                }
+              ]
+            }
+          ],
+          "dropWithdraws": [
+            {
+              "type": "Adverse Event",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "19"
+                }
+              ]
+            },
+            {
+              "type": "Withdrawal by Subject",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "15"
+                }
+              ]
+            },
+            {
+              "type": "Protocol Violation",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                }
+              ]
+            },
+            {
+              "type": "Lack of Efficacy",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "1"
+                }
+              ]
+            },
+            {
+              "type": "Administrative reason/Other",
+              "reasons": [
+                {
+                  "groupId": "FG000",
+                  "numSubjects": "2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "baselineCharacteristicsModule": {
+      "groups": [
+        {
+          "id": "BG000",
+          "title": "Ziprasidone",
+          "description": "Ziprasidone maintenance dosing of 40 to 80 milligrams twice daily"
+        }
+      ],
+      "denoms": [
+        {
+          "units": "Participants",
+          "counts": [
+            {
+              "groupId": "BG000",
+              "value": "43"
+            }
+          ]
+        }
+      ],
+      "measures": [
+        {
+          "title": "Age, Continuous",
+          "paramType": "MEAN",
+          "dispersionType": "STANDARD_DEVIATION",
+          "unitOfMeasure": "years",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "41.1",
+                      "spread": "13.3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sex: Female, Male",
+          "paramType": "COUNT_OF_PARTICIPANTS",
+          "unitOfMeasure": "Participants",
+          "classes": [
+            {
+              "categories": [
+                {
+                  "title": "Female",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "23"
+                    }
+                  ]
+                },
+                {
+                  "title": "Male",
+                  "measurements": [
+                    {
+                      "groupId": "BG000",
+                      "value": "20"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "outcomeMeasuresModule": {
+      "outcomeMeasures": [
+        {
+          "type": "PRIMARY",
+          "title": "Number of Participants With Categorical Scores on Clinical Global Impression - Improvement (CGI-I)",
+          "description": "CGI-I consists of a 7-point clinician rated scale ranging from 1 (very much improved) to 7 (very much worse). Improvement is defined as a score of 1 (very much improved), 2 (much improved), or 3 (minimally improved) on the scale.",
+          "populationDescription": "Intention to treat (ITT), all patients who received at least one dose of study medication and who have at least one post baseline efficacy evaluation. Imputation at Last Observation Carried Forward (LOCF).",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "timeFrame": "Baseline, 3 months, 6 months, 1 year, 3 years, 5 years, End of Study [LOCF]",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Ziprasidone",
+              "description": "Ziprasidone maintenance dosing of 40 to 80 milligrams twice daily"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "43"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Baseline (n=43): very much improved",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "13"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Baseline (n=43): much improved",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "30"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "3 months (n=35): very much improved",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "3 months (n=35): much improved",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "20"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "3 months (n=35): minimally improved",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "3 months (n=35): no change",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "6 months (n=34): very much improved",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "11"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "6 months (n=34): much improved",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "18"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "6 months (n=34): minimally improved",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "6 months (n=34): no change",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "6 months (n=34): minimally worsened",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "1 year (n=27): very much improved",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "7"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "1 year (n=27): much improved",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "16"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "1 year (n=27): minimally improved",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "1 year (n=27): no change",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "3 years (n=10): very much improved",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "3 years (n=10): much improved",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "5"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "3 years (n=10): no change",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "3 years (n=10): minimally worsened",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "5 years (n=7): very much improved",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "5 years (n=7): much improved",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "4"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "5 years (n=7): minimally improved",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "End of Study [LOCF] (n=43): very much improved",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "5"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "End of Study [LOCF] (n=43): much improved",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "17"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "End of Study [LOCF] (n=43): minimally improved",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "5"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "End of Study [LOCF] (n=43): no change",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "6"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "End of Study [LOCF] (n=43): minimally worsened",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "4"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "End of Study [LOCF] (n=43): much worsened",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "6"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Change From Baseline in CGI-I at End of Study (up to 5 Years)",
+          "description": "CGI-I consists of a 7-point clinician rated scale ranging from 1 (very much improved) to 7 (very much worse). Improvement is defined as a score of 1 (very much improved), 2 (much improved), or 3 (minimally improved) on the scale. Change from baseline is score at observation minus score at baseline.",
+          "populationDescription": "ITT. LOCF.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "score on a scale",
+          "timeFrame": "Baseline, up to 5 years (End of Study [LOCF])",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Ziprasidone",
+              "description": "Ziprasidone maintenance dosing of 40 to 80 milligrams twice daily"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "43"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1.4",
+                      "spread": "1.6"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Number of Participants With Scores on Patient Preference Scale (PPS)",
+          "description": "Patient rated satisfaction scale with responses: Much better, I prefer this medication, Slightly better, About the same, Slightly worse, and Much worse, I much preferred my previous medication.",
+          "populationDescription": "ITT",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "timeFrame": "Baseline, up to 5 years (End of Study)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Ziprasidone",
+              "description": "Ziprasidone maintenance dosing of 40 to 80 milligrams twice daily"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "43"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Baseline (n=43): much better",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "28"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Baseline (n=43): slightly better",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "13"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Baseline (n=43): about the same",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "End of study (n=28): much better",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "4"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "End of study (n=28): slightly better",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "8"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "End of study (n=28): about the same",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "8"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "End of study (n=28): slightly worse",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "End of study (n=28): much worse",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "5"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "SECONDARY",
+          "title": "Change From Baseline in Drug Attitude Inventory (DAI) at End of Study (up to 5 Years)",
+          "description": "DAI, a 10-item scale to assess how the attitude of schizophrenia patients toward their medications may affect compliance. Respondents indicate 'true' or 'false' for each item. An overall calculated score ranges from -10 to 10, where a positive score indicated a positive subjective response (compliant), whilst a negative score indicated non-compliance. Change: score at observation minus score at baseline.",
+          "populationDescription": "ITT. n= number of participants with analyzable data.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "score on a scale",
+          "timeFrame": "Baseline, up to 5 years (End of Study)",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Ziprasidone",
+              "description": "Ziprasidone maintenance dosing of 40 to 80 milligrams twice daily"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "24"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "-3.3",
+                      "spread": "4.6"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Number of Participants With Categorical Scores on Clinical Global Impression of Severity (CGI-S)",
+          "description": "CGI-S Scale: standardized assessment tool to rate severity of subject's illness; assessed investigator's impression of subject's current illness state. Score: 1 (normal - not ill at all) to 7 (among the most extremely ill patients).",
+          "populationDescription": "ITT. LOCF.",
+          "reportingStatus": "POSTED",
+          "paramType": "NUMBER",
+          "unitOfMeasure": "participants",
+          "timeFrame": "Baseline, 3 months, 6 months, 1 year, 3 years, 5 years, End of Study [LOCF]",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Ziprasidone",
+              "description": "Ziprasidone maintenance dosing of 40 to 80 milligrams twice daily"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "43"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "title": "Baseline (n=43): normal, not ill at all",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "4"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Baseline (n=43): borderline",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "20"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Baseline (n=43): mildly ill",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "14"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Baseline (n=43): moderately ill",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "4"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Baseline (n=43): markedly ill",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "3 months (n=35): normal, not ill at all",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "6"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "3 months (n=35): borderline",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "13"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "3 months (n=35): mildly ill",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "3 months (n=35): moderately ill",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "6"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "6 months (n=34): normal, not ill at all",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "8"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "6 months (n=34): borderline",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "6 months (n=34): mildly ill",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "11"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "6 months (n=34): moderately ill",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "5"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "1 year (n=27): normal, not ill at all",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "6"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "1 year (n=27): borderline",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "1 year (n=27): mildly ill",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "9"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "1 year (n=27): moderately ill",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "3 years (n=10): normal, not ill at all",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "3 years (n=10): borderline",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "5"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "3 years (n=10): mildly ill",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "3 years (n=10): moderately ill",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "5 years (n=7): normal, not ill at all",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "5 years (n=7): borderline",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "4"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "5 years (n=7): mildly ill",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "2"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "End of Study [LOCF] (n=43): normal, not ill at all",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "4"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "End of Study [LOCF] (n=43): borderline",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "9"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "End of Study [LOCF] (n=43): mildly ill",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "9"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "End of Study [LOCF] (n=43): moderately ill",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "10"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "End of Study [LOCF] (n=43):markedly ill",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "8"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "End of Study [LOCF] (n=43): severely ill",
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "3"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PRIMARY",
+          "title": "Change From Baseline in CGI-S at End of Study (up to 5 Years)",
+          "description": "CGI-S Scale: standardized assessment tool to rate severity of subject's illness; assesses investigator's impression of subject's current illness state. Score: 1 (normal - not ill at all) to 7 (among the most extremely ill). Change: score at observation minus score at baseline.",
+          "populationDescription": "ITT. LOCF.",
+          "reportingStatus": "POSTED",
+          "paramType": "MEAN",
+          "dispersionType": "Standard Deviation",
+          "unitOfMeasure": "score on a scale",
+          "timeFrame": "Baseline, up to 5 years (End of Study [LOCF])",
+          "groups": [
+            {
+              "id": "OG000",
+              "title": "Ziprasidone",
+              "description": "Ziprasidone maintenance dosing of 40 to 80 milligrams twice daily"
+            }
+          ],
+          "denoms": [
+            {
+              "units": "Participants",
+              "counts": [
+                {
+                  "groupId": "OG000",
+                  "value": "43"
+                }
+              ]
+            }
+          ],
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "0.9",
+                      "spread": "1.5"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "adverseEventsModule": {
+      "frequencyThreshold": "0",
+      "eventGroups": [
+        {
+          "id": "EG000",
+          "title": "Ziprasidone",
+          "description": "Ziprasidone maintenance dosing of 40 to 80 milligrams twice daily",
+          "seriousNumAffected": 13,
+          "seriousNumAtRisk": 43,
+          "otherNumAffected": 36,
+          "otherNumAtRisk": 43
+        }
+      ],
+      "seriousEvents": [
+        {
+          "term": "Schizophrenia",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 4,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Anxiety",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Depression",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Drug abuse",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Insomnia",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Panic attack",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Psychotic disorder",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Schizoaffective disorder",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Sleep disorder",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Urinary incontinence",
+          "organSystem": "Renal and urinary disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Faecal incontinence",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Type 2 diabetes mellitus",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Memory impairment",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        }
+      ],
+      "otherEvents": [
+        {
+          "term": "Anxiety",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 10,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Schizophrenia",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 6,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Insomnia",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 7,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Depression",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 5,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Depressed mood",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 5,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Panic attack",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Sleep disorder",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Hallucination",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Schizoaffective disorder",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Abulia",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Alcoholism",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Libido decreased",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Libido increased",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Middle insomnia",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Psychomotor retardation",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Reactive psychosis",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Stress",
+          "organSystem": "Psychiatric disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Headache",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 4,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Extrapyramidal disorder",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Parkinsonism",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Sensory disturbance",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Akathisia",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Dyskinesia",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Somnolence",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Tremor",
+          "organSystem": "Nervous system disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Weight decreased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 5,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Weight increased",
+          "organSystem": "Investigations",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 4,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Influenza",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Nasopharyngitis",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Bronchitis",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Folliculitis",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Gastroenteritis",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Pharyngitis",
+          "organSystem": "Infections and infestations",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Nausea",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Diarrhoea",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Gastric ulcer",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 2,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Abdominal pain",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Abdominal pain upper",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Gastrooesophageal reflux disease",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Tongue disorder",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Vomiting",
+          "organSystem": "Gastrointestinal disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Hypotension",
+          "organSystem": "Vascular disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 4,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Hot flush",
+          "organSystem": "Vascular disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Hypertension",
+          "organSystem": "Vascular disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Orthostatic hypotension",
+          "organSystem": "Vascular disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Drug dispensing error",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Facial bones fracture",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Joint sprain",
+          "organSystem": "Injury, poisoning and procedural complications",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Asthenia",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Chest discomfort",
+          "organSystem": "General disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Vertigo",
+          "organSystem": "Ear and labyrinth disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 3,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Deafness unilateral",
+          "organSystem": "Ear and labyrinth disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Myopia",
+          "organSystem": "Eye disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Visual disturbance",
+          "organSystem": "Eye disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Hypoglycaemic unconsciousness",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Iron deficiency",
+          "organSystem": "Metabolism and nutrition disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Breast cyst",
+          "organSystem": "Reproductive system and breast disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Erectile dysfunction",
+          "organSystem": "Reproductive system and breast disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Asthma",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Dyspnoea",
+          "organSystem": "Respiratory, thoracic and mediastinal disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Tachycardia",
+          "organSystem": "Cardiac disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Tendonitis",
+          "organSystem": "Musculoskeletal and connective tissue disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Langerhans' cell granulomatosis",
+          "organSystem": "Neoplasms benign, malignant and unspecified (incl cysts and polyps)",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        },
+        {
+          "term": "Hyperhidrosis",
+          "organSystem": "Skin and subcutaneous tissue disorders",
+          "sourceVocabulary": "WHO-ART",
+          "assessmentType": "SYSTEMATIC_ASSESSMENT",
+          "stats": [
+            {
+              "groupId": "EG000",
+              "numAffected": 1,
+              "numAtRisk": 43
+            }
+          ]
+        }
+      ]
+    },
+    "moreInfoModule": {
+      "certainAgreement": {
+        "piSponsorEmployee": false,
+        "restrictionType": "OTHER",
+        "restrictiveAgreement": true,
+        "otherDetails": "Pfizer has the right to review disclosures, requesting a delay of \\< 60 days. Investigator will postpone single center publications until after disclosure of pooled data (all sites), \\< 12 months from study completion/termination at all participating sites. Investigator may not disclose previously undisclosed confidential information other than study results."
+      },
+      "pointOfContact": {
+        "title": "Pfizer ClinicalTrials.gov Call Center",
+        "organization": "Pfizer, Inc.",
+        "email": "ClinicalTrials.govCallCenter@pfizer.com",
+        "phone": "1-800-718-1021"
+      }
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": {
+      "versionHolder": "2026-11-13"
+    },
+    "conditionBrowseModule": {
+      "meshes": [
+        {
+          "id": "D012559",
+          "term": "Schizophrenia"
+        }
+      ],
+      "ancestors": [
+        {
+          "id": "D019967",
+          "term": "Schizophrenia Spectrum and Other Psychotic Disorders"
+        },
+        {
+          "id": "D001523",
+          "term": "Mental Disorders"
+        }
+      ]
+    },
+    "interventionBrowseModule": {
+      "meshes": [
+        {
+          "id": "C092292",
+          "term": "ziprasidone"
+        }
+      ]
+    }
+  },
+  "hasResults": true
+}

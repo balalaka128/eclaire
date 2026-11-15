@@ -1,12 +1,18 @@
+import { homedir } from 'node:os';
 import assert from 'node:assert/strict';
-import { access, mkdir, readFile, readdir } from 'node:fs/promises';
+import { access, mkdir, readFile, readdir, stat } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { join } from 'node:path';
 import { webkit } from 'playwright';
 
 const origin = process.env.TEST_ORIGIN || 'http://127.0.0.1:4361';
-const source = process.env.NADIA_SOURCE || '/home/claude/work/eclaire/dannye-org/essais-vulgarises';
-const out = process.env.NADIA_SCREENSHOTS || '/home/claude/work/eclaire/glavnaya-20-zadachi/kadry-A';
+const source = process.env.NADIA_SOURCE || fileURLToPath(new URL('../../donnees-organisateurs', import.meta.url));
+const sourceInfo = await stat(source).catch(error => {
+  if (error.code === 'ENOENT' || error.code === 'ENOTDIR') return null;
+  throw error;
+});
+if (!sourceInfo?.isDirectory()) throw Error(`Organizer data directory not found: ${source}. Set NADIA_SOURCE to use another directory.`);
+const out = process.env.NADIA_SCREENSHOTS || fileURLToPath(new URL('../.tmp/nadia-screenshots', import.meta.url));
 const read = async path => JSON.parse(await readFile(path, 'utf8'));
 const { studies } = await read(new URL('../public/studies.json', import.meta.url));
 const files = (await readdir(join(source, 'studies_vulgarized_from_raw_data'))).filter(f => /^NCT\d+\.json$/.test(f)).sort();
@@ -15,7 +21,7 @@ assert.equal(studies.length, 20);
 assert.deepEqual(studies.map(s => s.nct_id), files.map(f => f.slice(0, -5)));
 let executablePath = webkit.executablePath();
 try { await access(executablePath); }
-catch { executablePath = '/home/claude/.cache/ms-playwright/webkit-2370/pw_run.sh'; }
+catch { executablePath = join(homedir(), '.cache/ms-playwright/webkit-2370/pw_run.sh'); }
 const browser = await webkit.launch({ headless: true, executablePath, env: {
   ...process.env, __EGL_VENDOR_LIBRARY_FILENAMES: fileURLToPath(new URL('../scripts/egl-mesa.json', import.meta.url)),
   EGL_PLATFORM: 'surfaceless', LIBGL_ALWAYS_SOFTWARE: '1',

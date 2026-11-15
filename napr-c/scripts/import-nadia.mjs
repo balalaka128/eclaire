@@ -1,7 +1,13 @@
-import { readdir, readFile, writeFile, rename } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+import { readdir, readFile, writeFile, rename, stat } from 'node:fs/promises';
 import { join } from 'node:path';
 
-const source = process.env.NADIA_SOURCE || '/home/claude/work/eclaire/dannye-org/essais-vulgarises';
+const source = process.env.NADIA_SOURCE || fileURLToPath(new URL('../../donnees-organisateurs', import.meta.url));
+const sourceInfo = await stat(source).catch(error => {
+  if (error.code === 'ENOENT' || error.code === 'ENOTDIR') return null;
+  throw error;
+});
+if (!sourceInfo?.isDirectory()) throw Error(`Organizer data directory not found: ${source}. Set NADIA_SOURCE to use another directory.`);
 const folder = join(source, 'studies_vulgarized_from_raw_data');
 const files = (await readdir(folder)).filter(file => /^NCT\d+\.json$/.test(file)).sort();
 if (files.length !== 20) throw Error(`Expected 20 Nadia studies, found ${files.length}`);
