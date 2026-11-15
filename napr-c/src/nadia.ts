@@ -6,7 +6,7 @@ import { mountHomeMotion } from './nadia-home';
 import { icon, mark } from './icons';
 import approved from './copy.json';
 import copy from './nadia-copy.json';
-import { searchNadia } from './nadia-search.mjs';
+import { searchNadiaAsync } from './nadia-search.mjs';
 
 interface NadiaStudy {
   nct_id: string;
@@ -46,7 +46,7 @@ const status = (s: NadiaStudy) => s.overallStatus === 'TERMINATED' ? copy.termin
 const studyLabel = (id: string) => copy.study.replace('{id}', id);
 const studyRoute = (id: string) => `#etude/${id}`;
 // Queries are held only in this tab's memory, never in URLs or browser storage.
-const searches = new Map<string, string>();
+const searches = new Map<string, { query: string; results: NadiaStudy[] }>();
 let searchNumber = 0;
 let studies: NadiaStudy[] = [];
 let lastResults = '#etudes';
@@ -92,7 +92,7 @@ function home() {
         <label class="sr-only" for="search-query">${interfaceText(copy.title)}</label>
         <div class="nadia-search-field"><input id="search-query" name="q" type="search" value="${esc(lastQuery)}" placeholder="${interfaceText(copy.placeholder)}" aria-describedby="search-placeholder search-note search-disclaimer" maxlength="500" autocomplete="off"></div>
         <span id="search-placeholder" class="sr-only">${interfaceText(copy.placeholder)}</span>
-        <button type="submit" class="primary" aria-label="${interfaceText(copy.searchAria)}">${interfaceText(copy.search)}</button>
+        <button type="submit" class="primary" aria-label="${interfaceText(copy.searchAria)}" aria-busy="false"><span class="nadia-search-label">${interfaceText(copy.search)}</span><span class="nadia-search-spinner" aria-hidden="true"></span></button>
       </form>
       <div class="nadia-help"><a href="#etudes/diagnostic">${interfaceText(copy.unknown)}</a><span aria-hidden="true">·</span><a href="#etudes/proche">${interfaceText(copy.relative)}</a></div>
       </div>
@@ -103,8 +103,9 @@ function home() {
 }
 
 function listing(hash: string) {
-  const query = searches.get(hash);
-  const list = query === undefined ? studies : searchNadia(studies, query);
+  const search = searches.get(hash);
+  const query = search?.query;
+  const list = search?.results ?? studies;
   const intro = hash === '#etudes/diagnostic' ? copy.unknownIntro : hash === '#etudes/proche' ? copy.relativeIntro : '';
   const title = query === undefined ? copy.all : copy.results.replace('{q}', query);
   return `<header class="nadia-results-header"><h1>${interfaceText(title)}</h1>${intro ? `<p class="nadia-list-intro">${esc(intro)}</p>` : ''}${query !== undefined ? `<p role="status">${esc((list.length === 1 ? copy.countOne : copy.countMany).replace('{n}', String(list.length)))}</p>` : ''}</header>
@@ -177,16 +178,30 @@ async function start() {
   if (requestedId && !studies.some(s => s.nct_id === requestedId)) { await import('./main'); return; }
   if (requestedId) history.replaceState(null, '', `/${studyRoute(requestedId)}`);
   app.classList.add('nadia-app');
-  app.addEventListener('submit', event => {
+  app.addEventListener('submit', async event => {
     const form = event.target as HTMLFormElement;
     if (form.id !== 'global-search') return;
     event.preventDefault();
+    const button = form.querySelector<HTMLButtonElement>('button[type="submit"]')!;
+    if (button.disabled) return;
     const query = form.querySelector('input')!.value.trim();
     lastQuery = query;
     if (!query) { navigate('#etudes'); return; }
-    const hash = `#recherche/${++searchNumber}`;
-    searches.set(hash, query);
-    navigate(hash);
+    button.disabled = true;
+    button.setAttribute('aria-busy', 'true');
+    document.querySelector('#announcer')!.textContent = copy.searching;
+    try {
+      const results = await searchNadiaAsync(studies, query);
+      // A navigation replaces the form; an old response must not reopen results.
+      if (!form.isConnected) return;
+      const hash = `#recherche/${++searchNumber}`;
+      searches.set(hash, { query, results });
+      navigate(hash);
+    } finally {
+      button.disabled = false;
+      button.setAttribute('aria-busy', 'false');
+      if (form.isConnected) document.querySelector('#announcer')!.textContent = '';
+    }
   });
   app.addEventListener('click', event => {
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;

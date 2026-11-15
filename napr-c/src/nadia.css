@@ -19,6 +19,21 @@
 .nadia-app .global-search input { flex: 1; min-width: 0; width: 0; min-height: 56px; transition: none; }
 .nadia-app .global-search input::placeholder { color: #63705f; opacity: 1; }
 .nadia-app .global-search .primary { width: auto; min-width: 116px; min-height: 56px; border-radius: 14px; }
+.nadia-app .global-search .primary { position: relative; }
+.nadia-search-spinner { display: none; }
+.nadia-app .global-search .primary[aria-busy="true"] { cursor: wait; transform: none; }
+.nadia-app .global-search [aria-busy="true"] .nadia-search-label { visibility: hidden; }
+.nadia-app .global-search [aria-busy="true"] .nadia-search-spinner {
+  display: block; position: absolute; inset: 0; margin: auto;
+  width: 20px; height: 20px; border: 2px solid var(--paper); border-right-color: transparent;
+  border-radius: 50%; animation: nadia-search-spin 850ms linear infinite;
+}
+@keyframes nadia-search-spin { to { transform: rotate(360deg); } }
+@keyframes nadia-search-pulse { 50% { opacity: .4; } }
+@media (prefers-reduced-motion: reduce) {
+  /* Override the site's blanket animation reset with opacity-only feedback. */
+  .nadia-app .global-search [aria-busy="true"] .nadia-search-spinner { animation: nadia-search-pulse 1200ms ease-in-out infinite !important; }
+}
 .nadia-help { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 12px; }
 .nadia-help a { display: inline-flex; align-items: center; min-height: 48px; font-size: 13px; line-height: 1.4; }
 .nadia-notes { display: grid; gap: 10px; margin: 22px 10px 0; text-align: center; color: #53604f; }

@@ -9,6 +9,16 @@ const synonyms = [
   ['cancer', 'cancers', 'carcinome', 'lymphome'],
 ];
 
+// Temporary latency: replace this wait with the model response when connected.
+const SEARCH_DELAY_MS = 1600;
+
+/** @template {Parameters<typeof searchNadia>[0][number]} T
+ * @param {T[]} studies @param {string} query @returns {Promise<T[]>} */
+export async function searchNadiaAsync(studies, query) {
+  await new Promise(resolve => setTimeout(resolve, SEARCH_DELAY_MS));
+  return searchNadia(studies, query);
+}
+
 /** @template {{ title_patient?: string, summary?: string, explain?: string, who?: string, participation?: string, conditions?: string[] }} T
  * @param {T[]} studies @param {string} query @returns {T[]} */
 export function searchNadia(studies, query) {

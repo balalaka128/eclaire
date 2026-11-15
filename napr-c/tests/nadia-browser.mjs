@@ -83,6 +83,7 @@ async function assertFilledRows(label) {
   assert.deepEqual(gaps, [], `${label}: every row fills the content column with equal card heights`);
 }
 try {
+  await import('./nadia-search-browser.mjs');
   await mkdir(out, { recursive: true });
   // A fixed column count used to leave half the results column empty.
   for (const [query, count] of [['migraine', 1], ['épilepsie', 2], ['diabète', 3], ['cancer', 7]]) {
