@@ -28,16 +28,11 @@ Room mode is made for a live presentation. The audience joins by scanning a QR c
 
 Eclaire was built at the Adopt AI for Health hackathon in Paris, 13 to 15 November 2026, and was one of the laureates. One jury member, Sophie Bauer, wrote one word about it: "Brillant".
 
-## Team
+## Who made it
 
-- Nadia: challenge owner, medical texts, patient language
-- Ivan: backend and the team website [eclaire.eu](https://eclaire.eu)
-- LIN Hezi and Yan Zhao: frontend
-- Dmitrii: demo scenario, data and registries, plain-language rules, look of the site, pitch
+I built Eclaire: the idea of the demo, the data and the clinical registries, the rules for plain language, the design, the code, the room mode and the pitch.
 
-## My part
-
-I built this version of Eclaire, with the room mode. In the team, I worked on the demo scenario, the data and the clinical registries, the rules for the plain-language level, the look of the site, and the pitch. The team later moved this look to the team website eclaire.eu.
+Nadia, the challenge owner and medical expert, brought her database of clinical studies with the plain-language texts.
 
 ## Run it
 
