@@ -19,6 +19,10 @@
     {
       "source": "/animateur",
       "destination": "/animateur/index.html"
+    },
+    {
+      "source": "/studies/(.*)",
+      "destination": "/index.html"
     }
   ]
 }

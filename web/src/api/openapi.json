@@ -1,0 +1,3235 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Éclaire",
+    "version": "0.1.0"
+  },
+  "paths": {
+    "/api/v1/studies": {
+      "get": {
+        "tags": [
+          "studies"
+        ],
+        "summary": "Search stored studies",
+        "operationId": "list_studies",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "maxLength": 200
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "Free text. Keeps studies whose title or a condition contains it, or whose registry text is close to it in meaning, closest first.",
+              "title": "Q"
+            },
+            "description": "Free text. Keeps studies whose title or a condition contains it, or whose registry text is close to it in meaning, closest first."
+          },
+          {
+            "name": "status",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "Registry overall status, for example RECRUITING.",
+              "title": "Status"
+            },
+            "description": "Registry overall status, for example RECRUITING."
+          },
+          {
+            "name": "phase",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "Registry phase, for example PHASE3.",
+              "title": "Phase"
+            },
+            "description": "Registry phase, for example PHASE3."
+          },
+          {
+            "name": "country",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "Keep studies with a site in this country (France).",
+              "title": "Country"
+            },
+            "description": "Keep studies with a site in this country (France)."
+          },
+          {
+            "name": "recruiting_in_country",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "boolean",
+              "description": "With `country`: the site there must itself be recruiting.",
+              "default": false,
+              "title": "Recruiting In Country"
+            },
+            "description": "With `country`: the site there must itself be recruiting."
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100,
+              "minimum": 1,
+              "default": 20,
+              "title": "Limit"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 0,
+              "default": 0,
+              "title": "Offset"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StudyListPage"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/studies/{registry_id}": {
+      "get": {
+        "tags": [
+          "studies"
+        ],
+        "summary": "One study, as the registry describes it",
+        "operationId": "get_study",
+        "parameters": [
+          {
+            "name": "registry_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Registry Id"
+            }
+          },
+          {
+            "name": "country",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "Adds `study.country_recruitment` and `next_step` for this country.",
+              "title": "Country"
+            },
+            "description": "Adds `study.country_recruitment` and `next_step` for this country."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StudyDetail"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No stored study has this registry ID."
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/studies/{registry_id}/explanation": {
+      "get": {
+        "tags": [
+          "studies"
+        ],
+        "summary": "The explanation of a study: two levels and the original passages",
+        "description": "Read-only. An explanation is generated by a background run, never by this request.",
+        "operationId": "get_explanation",
+        "parameters": [
+          {
+            "name": "registry_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Registry Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Explanation"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "The study is not stored, or it has no explanation for the current revision of its registry record."
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/studies/{registry_id}/card": {
+      "get": {
+        "tags": [
+          "studies"
+        ],
+        "summary": "Get Study Card",
+        "description": "Read-only. A card is stored by a command, never made by this request.",
+        "operationId": "get_study_card",
+        "parameters": [
+          {
+            "name": "registry_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Registry Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StudyCard"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No card for the current registry revision: the study is not stored, it has no card, or its card belongs to an earlier revision. Read `GET /studies/{registry_id}` instead."
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/assistant/messages": {
+      "post": {
+        "tags": [
+          "assistant"
+        ],
+        "summary": "Ask a source-grounded research question",
+        "description": "One English research question; retrieves current original registry passages without embeddings, extracts facts and independently checks an English answer. Patient text may reach the configured assistant model provider, but is not stored or logged.",
+        "operationId": "ask_assistant",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AssistantRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AssistantReply"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "The selected study is not stored."
+          },
+          "503": {
+            "description": "The database, generator or checker is unavailable."
+          },
+          "504": {
+            "description": "The request deadline was exceeded."
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/health": {
+      "get": {
+        "summary": "Health",
+        "operationId": "health",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": {
+                    "type": "string"
+                  },
+                  "type": "object",
+                  "title": "Response Health"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AssistantClarification": {
+        "properties": {
+          "field": {
+            "type": "string",
+            "const": "country",
+            "title": "Field"
+          },
+          "question": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Question"
+          }
+        },
+        "type": "object",
+        "required": [
+          "field",
+          "question"
+        ],
+        "title": "AssistantClarification",
+        "description": "Ask one optional location question only when it is necessary to answer."
+      },
+      "AssistantReply": {
+        "properties": {
+          "status": {
+            "type": "string",
+            "enum": [
+              "answered",
+              "insufficient_information",
+              "needs_clarification"
+            ],
+            "title": "Status"
+          },
+          "language": {
+            "type": "string",
+            "const": "en",
+            "title": "Language"
+          },
+          "sentences": {
+            "items": {
+              "$ref": "#/components/schemas/AssistantSentence"
+            },
+            "type": "array",
+            "maxItems": 12,
+            "title": "Sentences"
+          },
+          "sources": {
+            "items": {
+              "$ref": "#/components/schemas/AssistantSource"
+            },
+            "type": "array",
+            "maxItems": 10,
+            "title": "Sources"
+          },
+          "studies": {
+            "items": {
+              "$ref": "#/components/schemas/StudySummary"
+            },
+            "type": "array",
+            "maxItems": 5,
+            "title": "Studies",
+            "description": "Related study cards; not a claim of patient eligibility."
+          },
+          "notice": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Notice",
+            "description": "Server-owned status explanation. Insufficient stored evidence does not mean that no research exists. Never place rejected model output here."
+          },
+          "clarification": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/AssistantClarification"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "suggested_questions": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "maxItems": 3,
+            "title": "Suggested Questions",
+            "description": "Optional research follow-ups, not treatment recommendations."
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Label",
+            "description": "Visible AI-generated explanation label."
+          },
+          "safety_notice": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Safety Notice",
+            "description": "Informational only, not medical advice."
+          },
+          "scope": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Scope",
+            "description": "Limits of the available sources and automatic checks; not a guarantee of medical accuracy. Must also disclose partial coverage when relevant."
+          }
+        },
+        "type": "object",
+        "required": [
+          "status",
+          "language",
+          "sentences",
+          "sources",
+          "studies",
+          "notice",
+          "clarification",
+          "suggested_questions",
+          "label",
+          "safety_notice",
+          "scope"
+        ],
+        "title": "AssistantReply",
+        "description": "Checked patient-facing result. All response fields are always present."
+      },
+      "AssistantRequest": {
+        "properties": {
+          "messages": {
+            "items": {
+              "$ref": "#/components/schemas/ChatMessage"
+            },
+            "type": "array",
+            "maxItems": 1,
+            "minItems": 1,
+            "title": "Messages"
+          },
+          "registry_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^NCT\\d{8}$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Registry Id",
+            "description": "Optional current study: restrict retrieval to it, never silently broaden it."
+          },
+          "country": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 100,
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Country",
+            "description": "Explicit site-country filter, using the registry's English country name. Not a patient's location inferred from their question or IP address."
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "messages"
+        ],
+        "title": "AssistantRequest",
+        "description": "Single-turn research question. The server must not persist or log patient text.\n\nHistory is deliberately unsupported in the first version. A later contract can\nadd bounded history; previous assistant text must never become source evidence."
+      },
+      "AssistantSentence": {
+        "properties": {
+          "text": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Text"
+          },
+          "source_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "maxItems": 10,
+            "minItems": 1,
+            "title": "Source Ids"
+          }
+        },
+        "type": "object",
+        "required": [
+          "text",
+          "source_ids"
+        ],
+        "title": "AssistantSentence",
+        "description": "An English factual sentence that passed source and meaning checks.\n\nValid JSON and valid citation IDs alone do not establish medical faithfulness.\nRejected generated text must never be placed in this patient-facing model."
+      },
+      "AssistantSource": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^s[1-9]\\d*$",
+            "title": "Id"
+          },
+          "registry_id": {
+            "type": "string",
+            "title": "Registry Id"
+          },
+          "registry_url": {
+            "type": "string",
+            "title": "Registry Url"
+          },
+          "quote": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Quote",
+            "description": "Exact original passage, never translated."
+          },
+          "source_path": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Source Path"
+          },
+          "content_hash": {
+            "type": "string",
+            "title": "Content Hash",
+            "description": "Source revision used for retrieval and checking."
+          },
+          "as_of": {
+            "type": "string",
+            "format": "date-time",
+            "title": "As Of",
+            "description": "When the registry record was fetched, not generation time."
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "registry_id",
+          "registry_url",
+          "quote",
+          "source_path",
+          "content_hash",
+          "as_of"
+        ],
+        "title": "AssistantSource",
+        "description": "Server-owned evidence from the current registry revision, never model-authored."
+      },
+      "CardMeta": {
+        "properties": {
+          "content_hash": {
+            "type": "string",
+            "title": "Content Hash",
+            "description": "The registry revision the card belongs to. It must equal `study.content_hash` of `GET /studies/{registry_id}` before the card and the original are shown together."
+          },
+          "origin": {
+            "type": "string",
+            "enum": [
+              "reference",
+              "generated"
+            ],
+            "title": "Origin"
+          },
+          "language": {
+            "type": "string",
+            "const": "fr",
+            "title": "Language",
+            "description": "The language of the card text."
+          },
+          "status": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "validated",
+                  "partially_validated"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Status",
+            "description": "Null for a reference card, which Éclaire does not check."
+          },
+          "checks": {
+            "anyOf": [
+              {
+                "additionalProperties": {
+                  "$ref": "#/components/schemas/FieldCheck"
+                },
+                "propertyNames": {
+                  "enum": [
+                    "title_patient",
+                    "summary",
+                    "explain",
+                    "who",
+                    "participation",
+                    "participation_steps",
+                    "where_text",
+                    "why",
+                    "ask_doctor",
+                    "results.short",
+                    "results.detailed"
+                  ]
+                },
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Checks",
+            "description": "Per-field check outcomes. Null for a reference card."
+          },
+          "safety_notice": {
+            "type": "string",
+            "title": "Safety Notice",
+            "description": "Show it with every card."
+          }
+        },
+        "type": "object",
+        "required": [
+          "content_hash",
+          "origin",
+          "language",
+          "status",
+          "checks",
+          "safety_notice"
+        ],
+        "title": "CardMeta"
+      },
+      "CardResultsView": {
+        "properties": {
+          "short": {
+            "type": "string",
+            "title": "Short"
+          },
+          "detailed": {
+            "type": "string",
+            "title": "Detailed"
+          }
+        },
+        "type": "object",
+        "required": [
+          "short",
+          "detailed"
+        ],
+        "title": "CardResultsView"
+      },
+      "ChatMessage": {
+        "properties": {
+          "role": {
+            "type": "string",
+            "const": "user",
+            "title": "Role"
+          },
+          "content": {
+            "type": "string",
+            "maxLength": 200,
+            "minLength": 1,
+            "title": "Content"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "role",
+          "content"
+        ],
+        "title": "ChatMessage",
+        "description": "MVP accepts one user question, not conversation history."
+      },
+      "CountryRecruitment": {
+        "properties": {
+          "country": {
+            "type": "string",
+            "title": "Country"
+          },
+          "total_sites": {
+            "type": "integer",
+            "title": "Total Sites"
+          },
+          "recruiting_sites": {
+            "type": "integer",
+            "title": "Recruiting Sites"
+          },
+          "status_counts": {
+            "additionalProperties": {
+              "type": "integer"
+            },
+            "type": "object",
+            "title": "Status Counts"
+          },
+          "recruiting_in_country": {
+            "type": "boolean",
+            "title": "Recruiting In Country"
+          }
+        },
+        "type": "object",
+        "required": [
+          "country",
+          "total_sites",
+          "recruiting_sites",
+          "status_counts",
+          "recruiting_in_country"
+        ],
+        "title": "CountryRecruitment",
+        "description": "Site-level registry evidence, not confirmation of eligibility or availability."
+      },
+      "DateStruct": {
+        "properties": {
+          "date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Date"
+          },
+          "type": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Type"
+          }
+        },
+        "type": "object",
+        "required": [
+          "date",
+          "type"
+        ],
+        "title": "DateStruct",
+        "description": "A registry date, kept as the registry gives it: it can have month precision."
+      },
+      "EnrollmentInfo": {
+        "properties": {
+          "count": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Count"
+          },
+          "type": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Type"
+          }
+        },
+        "type": "object",
+        "required": [
+          "count",
+          "type"
+        ],
+        "title": "EnrollmentInfo"
+      },
+      "Explanation": {
+        "properties": {
+          "registry_id": {
+            "type": "string",
+            "title": "Registry Id"
+          },
+          "registry_url": {
+            "type": "string",
+            "title": "Registry Url"
+          },
+          "official_title": {
+            "type": "string",
+            "title": "Official Title"
+          },
+          "content_hash": {
+            "type": "string",
+            "title": "Content Hash",
+            "description": "The revision of the registry record the explanation was written from."
+          },
+          "version": {
+            "type": "string",
+            "title": "Version"
+          },
+          "language": {
+            "type": "string",
+            "const": "fr",
+            "title": "Language",
+            "default": "fr"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "validated",
+              "partially_validated"
+            ],
+            "title": "Status",
+            "description": "`partially_validated`: at least one sentence is `flagged`."
+          },
+          "label": {
+            "type": "string",
+            "title": "Label",
+            "description": "Show with every explanation: the text is AI-generated."
+          },
+          "safety_notice": {
+            "type": "string",
+            "title": "Safety Notice",
+            "description": "Show with every explanation."
+          },
+          "scope": {
+            "type": "string",
+            "title": "Scope",
+            "description": "What the automatic checks do and do not prove."
+          },
+          "title": {
+            "$ref": "#/components/schemas/ExplanationSentence",
+            "description": "When the generated title failed the checks its `text` is empty: show `official_title` instead."
+          },
+          "summary": {
+            "$ref": "#/components/schemas/ExplanationSentence",
+            "description": "When the generated summary failed the checks its `text` is empty: show no summary."
+          },
+          "sections": {
+            "items": {
+              "$ref": "#/components/schemas/ExplanationSection"
+            },
+            "type": "array",
+            "title": "Sections"
+          },
+          "readability": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Readability"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "verification": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Verification"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "registry_id",
+          "registry_url",
+          "official_title",
+          "content_hash",
+          "version",
+          "status",
+          "label",
+          "safety_notice",
+          "scope",
+          "title",
+          "summary",
+          "sections",
+          "readability",
+          "verification"
+        ],
+        "title": "Explanation",
+        "description": "Two generated levels and the original passages, for one revision of a study."
+      },
+      "ExplanationSection": {
+        "properties": {
+          "heading": {
+            "type": "string",
+            "title": "Heading"
+          },
+          "brief": {
+            "items": {
+              "$ref": "#/components/schemas/ExplanationSentence"
+            },
+            "type": "array",
+            "title": "Brief"
+          },
+          "standard": {
+            "items": {
+              "$ref": "#/components/schemas/ExplanationSentence"
+            },
+            "type": "array",
+            "title": "Standard"
+          },
+          "original": {
+            "items": {
+              "$ref": "#/components/schemas/SourceQuote"
+            },
+            "type": "array",
+            "title": "Original",
+            "description": "The passages this section was written from: the original view."
+          }
+        },
+        "type": "object",
+        "required": [
+          "heading",
+          "brief",
+          "standard",
+          "original"
+        ],
+        "title": "ExplanationSection"
+      },
+      "ExplanationSentence": {
+        "properties": {
+          "text": {
+            "type": "string",
+            "title": "Text"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "validated",
+              "flagged"
+            ],
+            "title": "Status"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "fact",
+              "guidance"
+            ],
+            "title": "Kind",
+            "description": "`fact` restates the registry record. `guidance` is fixed general advice and has no sources."
+          },
+          "audience": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "doctor",
+                  "centre"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Audience",
+            "description": "Who a guidance sentence suggests asking."
+          },
+          "sources": {
+            "items": {
+              "$ref": "#/components/schemas/SourceQuote"
+            },
+            "type": "array",
+            "title": "Sources"
+          }
+        },
+        "type": "object",
+        "required": [
+          "text",
+          "status",
+          "kind",
+          "audience",
+          "sources"
+        ],
+        "title": "ExplanationSentence",
+        "description": "Text that is safe to show.\n\nFor a `validated` sentence it is the generated text. For a `flagged` one the generated\ntext failed the checks and is not sent: `text` then holds the source passages\nthemselves, or a notice that none is available. The `title` and `summary` of an\nexplanation are the exception: their `text` is then empty."
+      },
+      "FieldCheck": {
+        "properties": {
+          "status": {
+            "type": "string",
+            "enum": [
+              "validated",
+              "partial",
+              "withheld"
+            ],
+            "title": "Status"
+          },
+          "removed": {
+            "type": "integer",
+            "title": "Removed",
+            "description": "How many sentences of the field were removed."
+          }
+        },
+        "type": "object",
+        "required": [
+          "status",
+          "removed"
+        ],
+        "title": "FieldCheck",
+        "description": "The outcome of the automatic checks for one text field of a generated card."
+      },
+      "GeoPoint": {
+        "properties": {
+          "lat": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Lat"
+          },
+          "lon": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Lon"
+          }
+        },
+        "type": "object",
+        "required": [
+          "lat",
+          "lon"
+        ],
+        "title": "GeoPoint"
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      },
+      "Intervention": {
+        "properties": {
+          "type": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Type"
+          },
+          "name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Name"
+          }
+        },
+        "type": "object",
+        "required": [
+          "type",
+          "name"
+        ],
+        "title": "Intervention"
+      },
+      "JsonValue": {},
+      "Location": {
+        "properties": {
+          "facility": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Facility"
+          },
+          "status": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Status"
+          },
+          "city": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "City"
+          },
+          "state": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "State"
+          },
+          "zip": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Zip"
+          },
+          "country": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Country"
+          },
+          "geo_point": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/GeoPoint"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "contacts": {
+            "items": {
+              "$ref": "#/components/schemas/RegistryContact"
+            },
+            "type": "array",
+            "title": "Contacts"
+          }
+        },
+        "type": "object",
+        "required": [
+          "facility",
+          "status",
+          "city",
+          "state",
+          "zip",
+          "country",
+          "geo_point",
+          "contacts"
+        ],
+        "title": "Location"
+      },
+      "NextStep": {
+        "properties": {
+          "registry_url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Registry Url"
+          },
+          "contacts": {
+            "items": {
+              "$ref": "#/components/schemas/StudyContact"
+            },
+            "type": "array",
+            "title": "Contacts"
+          },
+          "not_checked": {
+            "items": {
+              "$ref": "#/components/schemas/NotCheckedCode"
+            },
+            "type": "array",
+            "title": "Not Checked"
+          },
+          "as_of": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "As Of"
+          }
+        },
+        "type": "object",
+        "required": [
+          "registry_url",
+          "contacts",
+          "not_checked",
+          "as_of"
+        ],
+        "title": "NextStep"
+      },
+      "NormalizedStudy": {
+        "properties": {
+          "content_hash": {
+            "type": "string",
+            "title": "Content Hash"
+          },
+          "country_recruitment": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/CountryRecruitment"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "stale_record": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Stale Record"
+          },
+          "months_since_update": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Months Since Update"
+          },
+          "as_of": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "As Of"
+          },
+          "nct_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Nct Id"
+          },
+          "brief_title": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Brief Title"
+          },
+          "official_title": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Official Title"
+          },
+          "acronym": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Acronym"
+          },
+          "secondary_ids": {
+            "items": {
+              "$ref": "#/components/schemas/SecondaryId"
+            },
+            "type": "array",
+            "title": "Secondary Ids"
+          },
+          "overall_status": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Overall Status"
+          },
+          "why_stopped": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Why Stopped"
+          },
+          "has_results": {
+            "type": "boolean",
+            "title": "Has Results",
+            "description": "True when the registry reports results: its `hasResults`, or a nonempty `resultsSection` when the flag is absent. A record whose flag contradicts its results is never stored.",
+            "default": false
+          },
+          "start_date": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/DateStruct"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "primary_completion_date": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/DateStruct"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "completion_date": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/DateStruct"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "first_post_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "First Post Date"
+          },
+          "results_first_post_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Results First Post Date"
+          },
+          "last_update_post_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Last Update Post Date"
+          },
+          "status_verified_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Status Verified Date"
+          },
+          "brief_summary": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Brief Summary"
+          },
+          "conditions": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Conditions"
+          },
+          "study_type": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Study Type"
+          },
+          "phases": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Phases"
+          },
+          "enrollment_info": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/EnrollmentInfo"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "interventions": {
+            "items": {
+              "$ref": "#/components/schemas/Intervention"
+            },
+            "type": "array",
+            "title": "Interventions"
+          },
+          "primary_outcomes": {
+            "items": {
+              "$ref": "#/components/schemas/PrimaryOutcome"
+            },
+            "type": "array",
+            "title": "Primary Outcomes"
+          },
+          "eligibility_criteria": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Eligibility Criteria"
+          },
+          "sex": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "ALL",
+                  "FEMALE",
+                  "MALE"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Sex"
+          },
+          "minimum_age": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Minimum Age"
+          },
+          "maximum_age": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Maximum Age"
+          },
+          "lead_sponsor": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Sponsor"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "collaborators": {
+            "items": {
+              "$ref": "#/components/schemas/Sponsor"
+            },
+            "type": "array",
+            "title": "Collaborators"
+          },
+          "locations": {
+            "items": {
+              "$ref": "#/components/schemas/Location"
+            },
+            "type": "array",
+            "title": "Locations"
+          },
+          "central_contacts": {
+            "items": {
+              "$ref": "#/components/schemas/RegistryContact"
+            },
+            "type": "array",
+            "title": "Central Contacts"
+          },
+          "overall_officials": {
+            "items": {
+              "$ref": "#/components/schemas/OverallOfficial"
+            },
+            "type": "array",
+            "title": "Overall Officials"
+          },
+          "registry_url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Registry Url",
+            "readOnly": true
+          },
+          "eu_ct_number": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Eu Ct Number",
+            "description": "Prefer explicit CTIS metadata; legacy EudraCT IDs are never CTIS candidates.",
+            "readOnly": true
+          },
+          "minimum_age_years": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Minimum Age Years",
+            "readOnly": true
+          },
+          "maximum_age_years": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Maximum Age Years",
+            "readOnly": true
+          }
+        },
+        "type": "object",
+        "required": [
+          "content_hash",
+          "country_recruitment",
+          "stale_record",
+          "months_since_update",
+          "as_of",
+          "nct_id",
+          "brief_title",
+          "official_title",
+          "acronym",
+          "secondary_ids",
+          "overall_status",
+          "why_stopped",
+          "has_results",
+          "start_date",
+          "primary_completion_date",
+          "completion_date",
+          "first_post_date",
+          "results_first_post_date",
+          "last_update_post_date",
+          "status_verified_date",
+          "brief_summary",
+          "conditions",
+          "study_type",
+          "phases",
+          "enrollment_info",
+          "interventions",
+          "primary_outcomes",
+          "eligibility_criteria",
+          "sex",
+          "minimum_age",
+          "maximum_age",
+          "lead_sponsor",
+          "collaborators",
+          "locations",
+          "central_contacts",
+          "overall_officials",
+          "registry_url",
+          "eu_ct_number",
+          "minimum_age_years",
+          "maximum_age_years"
+        ],
+        "title": "NormalizedStudy",
+        "description": "Missing scalar facts stay None; empty lists mean no values were supplied.\n\nDates stay source strings because registry dates may have month precision.\nFields use registry aliases on input and snake_case on output."
+      },
+      "NormalizedStudyDetail": {
+        "properties": {
+          "content_hash": {
+            "type": "string",
+            "title": "Content Hash"
+          },
+          "country_recruitment": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/CountryRecruitment"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "stale_record": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Stale Record"
+          },
+          "months_since_update": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Months Since Update"
+          },
+          "as_of": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "As Of"
+          },
+          "nct_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Nct Id"
+          },
+          "brief_title": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Brief Title"
+          },
+          "official_title": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Official Title"
+          },
+          "acronym": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Acronym"
+          },
+          "secondary_ids": {
+            "items": {
+              "$ref": "#/components/schemas/SecondaryId"
+            },
+            "type": "array",
+            "title": "Secondary Ids"
+          },
+          "overall_status": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Overall Status"
+          },
+          "why_stopped": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Why Stopped"
+          },
+          "has_results": {
+            "type": "boolean",
+            "title": "Has Results",
+            "description": "True when the registry reports results: its `hasResults`, or a nonempty `resultsSection` when the flag is absent. A record whose flag contradicts its results is never stored.",
+            "default": false
+          },
+          "start_date": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/DateStruct"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "primary_completion_date": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/DateStruct"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "completion_date": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/DateStruct"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "first_post_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "First Post Date"
+          },
+          "results_first_post_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Results First Post Date"
+          },
+          "last_update_post_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Last Update Post Date"
+          },
+          "status_verified_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Status Verified Date"
+          },
+          "brief_summary": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Brief Summary"
+          },
+          "conditions": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Conditions"
+          },
+          "study_type": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Study Type"
+          },
+          "phases": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Phases"
+          },
+          "enrollment_info": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/EnrollmentInfo"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "interventions": {
+            "items": {
+              "$ref": "#/components/schemas/Intervention"
+            },
+            "type": "array",
+            "title": "Interventions"
+          },
+          "primary_outcomes": {
+            "items": {
+              "$ref": "#/components/schemas/PrimaryOutcome"
+            },
+            "type": "array",
+            "title": "Primary Outcomes"
+          },
+          "eligibility_criteria": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Eligibility Criteria"
+          },
+          "sex": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "ALL",
+                  "FEMALE",
+                  "MALE"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Sex"
+          },
+          "minimum_age": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Minimum Age"
+          },
+          "maximum_age": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Maximum Age"
+          },
+          "lead_sponsor": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Sponsor"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "collaborators": {
+            "items": {
+              "$ref": "#/components/schemas/Sponsor"
+            },
+            "type": "array",
+            "title": "Collaborators"
+          },
+          "locations": {
+            "items": {
+              "$ref": "#/components/schemas/Location"
+            },
+            "type": "array",
+            "title": "Locations"
+          },
+          "central_contacts": {
+            "items": {
+              "$ref": "#/components/schemas/RegistryContact"
+            },
+            "type": "array",
+            "title": "Central Contacts"
+          },
+          "overall_officials": {
+            "items": {
+              "$ref": "#/components/schemas/OverallOfficial"
+            },
+            "type": "array",
+            "title": "Overall Officials"
+          },
+          "detailed_description": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Detailed Description"
+          },
+          "results_source": {
+            "anyOf": [
+              {
+                "additionalProperties": {
+                  "$ref": "#/components/schemas/JsonValue"
+                },
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Results Source",
+            "description": "The registry's `resultsSection`; null when there are no results."
+          },
+          "registry_url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Registry Url",
+            "readOnly": true
+          },
+          "eu_ct_number": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Eu Ct Number",
+            "description": "Prefer explicit CTIS metadata; legacy EudraCT IDs are never CTIS candidates.",
+            "readOnly": true
+          },
+          "minimum_age_years": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Minimum Age Years",
+            "readOnly": true
+          },
+          "maximum_age_years": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Maximum Age Years",
+            "readOnly": true
+          }
+        },
+        "type": "object",
+        "required": [
+          "content_hash",
+          "country_recruitment",
+          "stale_record",
+          "months_since_update",
+          "as_of",
+          "nct_id",
+          "brief_title",
+          "official_title",
+          "acronym",
+          "secondary_ids",
+          "overall_status",
+          "why_stopped",
+          "has_results",
+          "start_date",
+          "primary_completion_date",
+          "completion_date",
+          "first_post_date",
+          "results_first_post_date",
+          "last_update_post_date",
+          "status_verified_date",
+          "brief_summary",
+          "conditions",
+          "study_type",
+          "phases",
+          "enrollment_info",
+          "interventions",
+          "primary_outcomes",
+          "eligibility_criteria",
+          "sex",
+          "minimum_age",
+          "maximum_age",
+          "lead_sponsor",
+          "collaborators",
+          "locations",
+          "central_contacts",
+          "overall_officials",
+          "detailed_description",
+          "results_source",
+          "registry_url",
+          "eu_ct_number",
+          "minimum_age_years",
+          "maximum_age_years"
+        ],
+        "title": "NormalizedStudyDetail",
+        "description": "Detail endpoint only; original sections in the registry's language, unchanged."
+      },
+      "NotCheckedCode": {
+        "type": "string",
+        "enum": [
+          "eligibility_not_checked",
+          "site_capacity_unknown",
+          "contact_details_from_registry",
+          "no_contact_listed",
+          "no_recruiting_site_in_country"
+        ]
+      },
+      "OverallOfficial": {
+        "properties": {
+          "name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Name"
+          },
+          "affiliation": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Affiliation"
+          },
+          "role": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Role"
+          }
+        },
+        "type": "object",
+        "required": [
+          "name",
+          "affiliation",
+          "role"
+        ],
+        "title": "OverallOfficial"
+      },
+      "PrimaryOutcome": {
+        "properties": {
+          "measure": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Measure"
+          }
+        },
+        "type": "object",
+        "required": [
+          "measure"
+        ],
+        "title": "PrimaryOutcome"
+      },
+      "Readability": {
+        "properties": {
+          "original": {
+            "$ref": "#/components/schemas/ReadabilityMetric"
+          },
+          "simple": {
+            "$ref": "#/components/schemas/ReadabilityMetric"
+          },
+          "detailed": {
+            "$ref": "#/components/schemas/ReadabilityMetric"
+          }
+        },
+        "type": "object",
+        "required": [
+          "original",
+          "simple",
+          "detailed"
+        ],
+        "title": "Readability"
+      },
+      "ReadabilityMetric": {
+        "properties": {
+          "lang": {
+            "type": "string",
+            "enum": [
+              "en",
+              "fr"
+            ],
+            "title": "Lang"
+          },
+          "score": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Score"
+          },
+          "raw_score": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Raw Score"
+          },
+          "level": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ReadingLevel"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "method": {
+            "type": "string",
+            "enum": [
+              "flesch_reading_ease",
+              "kandel_moles"
+            ],
+            "title": "Method"
+          },
+          "approximate": {
+            "type": "boolean",
+            "const": true,
+            "title": "Approximate",
+            "default": true
+          },
+          "words": {
+            "type": "integer",
+            "title": "Words"
+          }
+        },
+        "type": "object",
+        "required": [
+          "lang",
+          "score",
+          "level",
+          "method",
+          "words"
+        ],
+        "title": "ReadabilityMetric"
+      },
+      "ReadingLevel": {
+        "type": "string",
+        "enum": [
+          "grade_5",
+          "grade_6",
+          "grade_7",
+          "grade_8_9",
+          "grade_10_12",
+          "university",
+          "university_graduate"
+        ]
+      },
+      "RegistryContact": {
+        "properties": {
+          "name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Name"
+          },
+          "role": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Role"
+          },
+          "phone": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Phone"
+          },
+          "phone_ext": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Phone Ext"
+          },
+          "email": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Email"
+          }
+        },
+        "type": "object",
+        "required": [
+          "name",
+          "role",
+          "phone",
+          "phone_ext",
+          "email"
+        ],
+        "title": "RegistryContact"
+      },
+      "SecondaryId": {
+        "properties": {
+          "id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Id"
+          },
+          "type": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Type"
+          },
+          "domain": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Domain"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "type",
+          "domain"
+        ],
+        "title": "SecondaryId"
+      },
+      "SentenceVerification": {
+        "properties": {
+          "fact_sentences_checked": {
+            "type": "integer",
+            "title": "Fact Sentences Checked"
+          },
+          "fact_sentences_validated": {
+            "type": "integer",
+            "title": "Fact Sentences Validated"
+          },
+          "fact_sentences_flagged": {
+            "type": "integer",
+            "title": "Fact Sentences Flagged"
+          }
+        },
+        "type": "object",
+        "required": [
+          "fact_sentences_checked",
+          "fact_sentences_validated",
+          "fact_sentences_flagged"
+        ],
+        "title": "SentenceVerification"
+      },
+      "SourceQuote": {
+        "properties": {
+          "fact_id": {
+            "type": "string",
+            "title": "Fact Id"
+          },
+          "quote": {
+            "type": "string",
+            "title": "Quote"
+          },
+          "source_path": {
+            "type": "string",
+            "title": "Source Path",
+            "description": "Where the passage is in the registry record.",
+            "examples": [
+              "protocolSection.descriptionModule.briefSummary"
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "fact_id",
+          "quote",
+          "source_path"
+        ],
+        "title": "SourceQuote",
+        "description": "A passage of the registry record, in the registry's language, never translated."
+      },
+      "Sponsor": {
+        "properties": {
+          "name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Name"
+          },
+          "class": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Class"
+          }
+        },
+        "type": "object",
+        "required": [
+          "name",
+          "class"
+        ],
+        "title": "Sponsor"
+      },
+      "StudyCard": {
+        "properties": {
+          "nct_id": {
+            "type": "string",
+            "title": "Nct Id"
+          },
+          "title_patient": {
+            "type": "string",
+            "title": "Title Patient"
+          },
+          "summary": {
+            "type": "string",
+            "title": "Summary"
+          },
+          "explain": {
+            "type": "string",
+            "title": "Explain"
+          },
+          "who": {
+            "type": "string",
+            "title": "Who"
+          },
+          "participation": {
+            "type": "string",
+            "title": "Participation"
+          },
+          "participation_steps": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Participation Steps"
+          },
+          "where_text": {
+            "type": "string",
+            "title": "Where Text"
+          },
+          "why": {
+            "type": "string",
+            "title": "Why"
+          },
+          "ask_doctor": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Ask Doctor"
+          },
+          "results": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/CardResultsView"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "registry": {
+            "$ref": "#/components/schemas/NormalizedStudy"
+          },
+          "meta": {
+            "$ref": "#/components/schemas/CardMeta"
+          }
+        },
+        "type": "object",
+        "required": [
+          "nct_id",
+          "title_patient",
+          "summary",
+          "explain",
+          "who",
+          "participation",
+          "participation_steps",
+          "where_text",
+          "why",
+          "ask_doctor",
+          "results",
+          "registry",
+          "meta"
+        ],
+        "title": "StudyCard",
+        "description": "The patient text of a study, with the registry's own fields beside it.\n\n`origin: reference` is the organisers' text, published unchanged and not checked by\nÉclaire: never show it as validated. The original description and results are read from\n`GET /studies/{registry_id}`, whose `study.content_hash` must equal `meta.content_hash`\nbefore both are shown together. `results` is null for a study without results. Headings\ndepend on `registry.has_results`."
+      },
+      "StudyContact": {
+        "properties": {
+          "source": {
+            "type": "string",
+            "enum": [
+              "site",
+              "central",
+              "official"
+            ],
+            "title": "Source"
+          },
+          "name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Name"
+          },
+          "role": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Role"
+          },
+          "phone": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Phone"
+          },
+          "phone_ext": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Phone Ext"
+          },
+          "email": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Email"
+          },
+          "facility": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Facility"
+          },
+          "city": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "City"
+          },
+          "site_status": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Site Status"
+          },
+          "affiliation": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Affiliation"
+          }
+        },
+        "type": "object",
+        "required": [
+          "source",
+          "name",
+          "role",
+          "phone",
+          "phone_ext",
+          "email",
+          "facility",
+          "city",
+          "site_status",
+          "affiliation"
+        ],
+        "title": "StudyContact",
+        "description": "A registry contact with its source and, for site contacts, location context."
+      },
+      "StudyDetail": {
+        "properties": {
+          "study": {
+            "$ref": "#/components/schemas/NormalizedStudyDetail"
+          },
+          "next_step": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/NextStep"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Registry contacts for the requested country, and what was not checked. null when the request names no country."
+          }
+        },
+        "type": "object",
+        "required": [
+          "study",
+          "next_step"
+        ],
+        "title": "StudyDetail",
+        "description": "A stored registry record, read-only. Its texts are the registry's own, unchanged.\n\n`study.as_of` is when the record was fetched from the registry."
+      },
+      "StudyListItem": {
+        "properties": {
+          "registry_name": {
+            "type": "string",
+            "title": "Registry Name",
+            "examples": [
+              "clinicaltrials.gov"
+            ]
+          },
+          "registry_id": {
+            "type": "string",
+            "title": "Registry Id",
+            "examples": [
+              "NCT01234567"
+            ]
+          },
+          "registry_url": {
+            "type": "string",
+            "title": "Registry Url"
+          },
+          "brief_title": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Brief Title"
+          },
+          "overall_status": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Overall Status",
+            "description": "The registry's own value, as of the last fetch.",
+            "examples": [
+              "RECRUITING"
+            ]
+          },
+          "study_type": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Study Type",
+            "examples": [
+              "INTERVENTIONAL"
+            ]
+          },
+          "phases": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Phases",
+            "examples": [
+              [
+                "PHASE2",
+                "PHASE3"
+              ]
+            ]
+          },
+          "conditions": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Conditions"
+          },
+          "sex": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Sex",
+            "examples": [
+              "ALL"
+            ]
+          },
+          "minimum_age_years": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Minimum Age Years",
+            "description": "null: the registry states no lower bound. Unknown, not zero."
+          },
+          "maximum_age_years": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Maximum Age Years",
+            "description": "null: the registry states no upper bound. Unknown, not 'no limit'."
+          },
+          "title_patient": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Title Patient",
+            "description": "The French patient title of the study's current card, or null when the study has no current card. When set, show it as the item's title, in French, with brief_title as the original title."
+          }
+        },
+        "type": "object",
+        "required": [
+          "registry_name",
+          "registry_id",
+          "registry_url",
+          "brief_title",
+          "overall_status",
+          "study_type",
+          "phases",
+          "conditions",
+          "sex",
+          "minimum_age_years",
+          "maximum_age_years",
+          "title_patient"
+        ],
+        "title": "StudyListItem"
+      },
+      "StudyListPage": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/StudyListItem"
+            },
+            "type": "array",
+            "title": "Items"
+          },
+          "total": {
+            "type": "integer",
+            "title": "Total",
+            "description": "Studies matching the filters, across all pages."
+          },
+          "limit": {
+            "type": "integer",
+            "title": "Limit"
+          },
+          "offset": {
+            "type": "integer",
+            "title": "Offset"
+          }
+        },
+        "type": "object",
+        "required": [
+          "items",
+          "total",
+          "limit",
+          "offset"
+        ],
+        "title": "StudyListPage"
+      },
+      "StudySummary": {
+        "properties": {
+          "registry_name": {
+            "type": "string",
+            "title": "Registry Name",
+            "examples": [
+              "clinicaltrials.gov"
+            ]
+          },
+          "registry_id": {
+            "type": "string",
+            "title": "Registry Id",
+            "examples": [
+              "NCT01234567"
+            ]
+          },
+          "registry_url": {
+            "type": "string",
+            "title": "Registry Url"
+          },
+          "brief_title": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Brief Title"
+          },
+          "overall_status": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Overall Status",
+            "description": "The registry's own value, as of the last fetch.",
+            "examples": [
+              "RECRUITING"
+            ]
+          },
+          "study_type": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Study Type",
+            "examples": [
+              "INTERVENTIONAL"
+            ]
+          },
+          "phases": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Phases",
+            "examples": [
+              [
+                "PHASE2",
+                "PHASE3"
+              ]
+            ]
+          },
+          "conditions": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Conditions"
+          },
+          "sex": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Sex",
+            "examples": [
+              "ALL"
+            ]
+          },
+          "minimum_age_years": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Minimum Age Years",
+            "description": "null: the registry states no lower bound. Unknown, not zero."
+          },
+          "maximum_age_years": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Maximum Age Years",
+            "description": "null: the registry states no upper bound. Unknown, not 'no limit'."
+          }
+        },
+        "type": "object",
+        "required": [
+          "registry_name",
+          "registry_id",
+          "registry_url",
+          "brief_title",
+          "overall_status",
+          "study_type",
+          "phases",
+          "conditions",
+          "sex",
+          "minimum_age_years",
+          "maximum_age_years"
+        ],
+        "title": "StudySummary",
+        "description": "One study in a result list: the structured registry fields, without free text."
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "ctx": {
+            "type": "object",
+            "title": "Context"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      },
+      "Verification": {
+        "properties": {
+          "simple": {
+            "$ref": "#/components/schemas/SentenceVerification"
+          },
+          "detailed": {
+            "$ref": "#/components/schemas/SentenceVerification"
+          },
+          "facts_extracted": {
+            "type": "integer",
+            "title": "Facts Extracted"
+          },
+          "quotes_found_in_registry": {
+            "type": "integer",
+            "title": "Quotes Found In Registry"
+          }
+        },
+        "type": "object",
+        "required": [
+          "simple",
+          "detailed",
+          "facts_extracted",
+          "quotes_found_in_registry"
+        ],
+        "title": "Verification"
+      }
+    }
+  }
+}

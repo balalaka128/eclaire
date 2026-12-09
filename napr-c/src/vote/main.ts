@@ -50,11 +50,9 @@ function render(){
   }
   const filters=roomFilters(summary.room);
   content.innerHTML=`<h1>${t('voteFinalTitle').replace('{n}',String(count))}</h1><p class="vote-status">${t('voteFinalText')}</p><ul class="vote-study-list">${matches.map(study=>{
-   const params=new URLSearchParams({study:study.id});
-   if(filters.near)params.set('city','Lyon');
-   if(filters.age)params.set('age',filters.age[0]===75?'75 et plus':`${filters.age[0]}–${filters.age[1]}`);
+   const params=new URLSearchParams({country:'France'});
    const city=nearestWorld(study,filters.near?'Lyon':'')?.city||study.city;
-   return `<li><a data-study="${esc(study.id)}" href="/?${esc(params.toString())}"><span>${esc(study.frenchTitle||study.title)}</span><small>${esc(city)}</small><i aria-hidden="true">↗</i></a></li>`;
+   return `<li><a data-study="${esc(study.id)}" href="/studies/${esc(encodeURIComponent(study.id))}?${esc(params.toString())}"><span>${esc(study.frenchTitle||study.title)}</span><small>${esc(city)}</small><i aria-hidden="true">↗</i></a></li>`;
   }).join('')}</ul>`;
   return;
  }

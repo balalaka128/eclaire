@@ -1,0 +1,37 @@
+import type { text } from './en'
+
+export const frenchText: typeof text = {
+  allCountries: 'Tous les centres indiqués dans le registre',
+  heading: 'Lieux et contacts de l’étude',
+  country: (country: string) => `Centres de recherche\u00a0: ${country}`,
+  franceFirst: 'Les centres en France sont affichés en premier.',
+  noFrenchSites: 'Aucun centre n’est indiqué en France dans le registre.',
+  otherCountries: (n: number) => n === 1 ? 'Et 1 autre centre dans un autre pays' : `Et ${n} autres centres dans d’autres pays`,
+  otherSites: (n: number) => n === 1 ? 'Et 1 autre centre' : `Et ${n} autres centres`,
+  hideOtherSites: 'Masquer les autres centres',
+  noSitesAll: 'Aucun centre n’est indiqué dans les données disponibles du registre.',
+  noSites: 'Aucun centre n’est indiqué dans le registre pour ce pays.',
+  unnamedSite: 'Nom du centre non renseigné', unknownCity: 'Ville non renseignée',
+  unknownStatus: 'Statut de recrutement non renseigné', status: 'Recrutement du centre',
+  contacts: 'Contacts du registre',
+  noContacts: 'Aucun contact n’est indiqué pour ce pays ou pour l’étude dans son ensemble.',
+  noSiteContacts: 'Aucun contact local n’est indiqué. Des contacts pour l’ensemble de l’étude peuvent figurer ci-dessous.',
+  contactsUnavailable: 'Les contacts ne sont pas disponibles dans cette réponse. Consultez le registre original.',
+  unnamedContact: 'Nom du contact non renseigné', noDirectContact: 'Aucun téléphone ni courriel renseigné.',
+  sources: { site: 'Contact du centre local', central: 'Contact pour l’ensemble de l’étude', official: 'Responsable de l’étude' },
+  phone: 'Téléphone', email: 'Courriel', extension: 'Poste', fetched: 'Données du registre récupérées le',
+  unknownDate: 'Date de récupération non renseignée', source: 'Consulter le registre original',
+  safety: 'Seule l’équipe de recherche peut confirmer votre admissibilité et les places disponibles. Le statut de recrutement du registre ne confirme ni l’un ni l’autre.',
+  limits: {
+    eligibility_not_checked: 'Votre admissibilité n’a pas été évaluée.',
+    site_capacity_unknown: 'Les places disponibles au centre n’ont pas été vérifiées.',
+    contact_details_from_registry: 'Les coordonnées proviennent du registre et n’ont pas été vérifiées indépendamment.',
+    no_contact_listed: 'Le registre ne fournit aucun contact pour cette demande.',
+    no_recruiting_site_in_country: 'Aucun centre de ce pays n’est indiqué comme recrutant. Un statut absent reste inconnu.',
+  },
+  statuses: {
+    RECRUITING: 'Recrutement en cours', NOT_YET_RECRUITING: 'Recrutement non commencé',
+    ACTIVE_NOT_RECRUITING: 'Étude active, sans recrutement', ENROLLING_BY_INVITATION: 'Participation sur invitation',
+    COMPLETED: 'Terminée', SUSPENDED: 'Suspendue', TERMINATED: 'Arrêtée', WITHDRAWN: 'Retirée', UNKNOWN: 'Recrutement inconnu',
+  },
+}

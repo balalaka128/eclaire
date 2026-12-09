@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "node scripts/import-nadia.mjs && vite --configLoader runner --host 127.0.0.1",
-    "build": "node scripts/import-nadia.mjs && tsc --noEmit && vite build --configLoader runner",
+    "build": "node scripts/import-nadia.mjs && tsc --noEmit && vite build --configLoader runner && node scripts/merge-web.mjs",
     "import:nadia": "node scripts/import-nadia.mjs",
     "test:nadia": "node scripts/run-integration.mjs tests/nadia-browser.mjs",
     "preview": "vite preview --configLoader runner --host 127.0.0.1",

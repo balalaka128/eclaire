@@ -1,0 +1,31 @@
+/* Base utility fallbacks if Tailwind CDN is slow or offline */
+.bg-cream { background-color: var(--color-cream); }
+.text-forest { color: var(--color-forest); }
+.bg-forest { background-color: var(--color-forest); }
+.bg-forestHover:hover { background-color: var(--color-forest-hover); }
+.bg-amberCard { background-color: var(--color-amber-card); }
+.text-amberDot { color: var(--color-amber-dot); }
+.bg-amberDot { background-color: var(--color-amber-dot); }
+.bg-sage { background-color: var(--color-sage); }
+.bg-lavender { background-color: var(--color-lavender); }
+.text-mutedText { color: var(--color-muted-text); }
+.text-cream { color: var(--color-cream); }
+
+.font-display { font-family: 'Bricolage Grotesque Variable', sans-serif; }
+.font-sans { font-family: 'Figtree Variable', sans-serif; }
+
+.shadow-soft { box-shadow: 0 20px 45px -15px rgba(33, 53, 46, 0.08); }
+.shadow-cardHover:hover { box-shadow: 0 24px 48px -12px rgba(33, 53, 46, 0.12); }
+
+/* Step progress connecting track */
+.step-progress-track {
+  position: absolute;
+  left: 24px;
+  right: 24px;
+  top: 16px;
+  transform: translateY(-50%);
+  height: 2px;
+  background-color: rgba(33, 53, 46, 0.25);
+  z-index: 0;
+  pointer-events: none;
+}

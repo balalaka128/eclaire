@@ -1,0 +1,45 @@
+/* Card layout copied from the approved nadia.css. Scoped to search results. */
+.study-result-card.nadia-card {
+  align-self: start; display: flex; flex: 1 1 calc((100% - 24px) / 2); flex-direction: column; gap: 18px; min-width: 0;
+  padding: 28px; border-radius: 22px; text-decoration: none;
+  transition: transform 180ms var(--curve);
+}
+.study-result-card .nadia-card-copy, .study-result-card .nadia-card-meta { display: flex; flex-direction: column; gap: inherit; min-width: 0; }
+.study-result-card .nadia-card-meta { margin-top: 0; }
+.study-result-card .type-label { font-size: 12px; letter-spacing: .07em; }
+.study-result-card h3 { font-size: 25px; line-height: 1.18; letter-spacing: -.035em; text-wrap: pretty; }
+.study-result-card .nadia-summary { font-size: 17px; line-height: 1.55; }
+.study-result-card .nadia-keep { white-space: nowrap; }
+.study-result-card .nadia-card-fields { display: grid; gap: 16px; padding: 0; margin: 0; }
+.study-result-card .nadia-card-fields dt { font-size: 13px; font-weight: 650; margin-bottom: 4px; }
+.study-result-card .nadia-card-fields dd { margin: 0; font-size: 17px; line-height: 1.4; }
+.study-result-card .nadia-status { display: inline-block; align-self: flex-start; font-size: 13px; line-height: 1.45; font-weight: 550; }
+.study-result-card .nadia-card-bottom { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 0; margin-top: 0; font-size: 16px; }
+.study-result-card .card-open { position: relative; z-index: 1; color: inherit; background: #fdfcf8; width: 48px; height: 48px; min-width: 48px; min-height: 48px; margin-left: auto; }
+.study-result-card .card-open .icon { width: 20px; height: 20px; }
+
+.study-result-card { position: relative; color: var(--ink, #293b35); font-family: 'Figtree Variable', sans-serif; overflow-wrap: anywhere; }
+.study-result-card.sage { background: var(--sage, #d7e3c9); }
+.study-result-card.lavender { background: var(--lavender, #e0d9ee); }
+.study-result-card p, .study-result-card h3 { margin: 0; }
+.study-result-card h3 { font-family: 'Bricolage Grotesque Variable', sans-serif; font-weight: 600; }
+.study-result-card h3 a { color: inherit; text-decoration: none; }
+.study-result-card h3 a::after { content: ''; position: absolute; inset: 0; border-radius: 22px; }
+.study-result-card:focus-within { outline: 3px solid var(--blue, #293f54); outline-offset: 4px; }
+.study-result-card h3 a:focus-visible { outline: none; }
+.study-result-card .type-label { text-transform: uppercase; display: flex; align-items: center; gap: 7px; font-weight: 650; }
+.study-result-card .type-label .icon { width: 17px; height: 17px; flex-shrink: 0; }
+.study-result-card .card-open { border-radius: 50%; display: grid; place-items: center; flex-shrink: 0; }
+.study-result-card .nadia-status--closed { color: #53604f; }
+.study-result-card .nadia-status--recruiting { color: #293b35; }
+@media (hover: hover) { .study-result-card:hover { transform: translateY(-3px); } }
+.study-result-card:active { transform: scale(.99); }
+@media (max-width: 767px) {
+  .study-result-card.nadia-card { flex-basis: 100%; padding: 24px; gap: 16px; }
+  .study-result-card h3 { font-size: 26px; }
+}
+@media (prefers-reduced-motion: reduce) { .study-result-card { transition: none; } }
+
+.study-result-card .nadia-card-source { position: relative; z-index: 1; align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; color: inherit; font-size: 13px; text-decoration: underline; text-underline-offset: 3px; }
+.study-result-card .nadia-card-place { min-width: 0; line-height: 1.5; }
+.study-result-card .nadia-card-place .icon { display: inline-block; width: 18px; height: 18px; margin-right: 5px; vertical-align: text-bottom; }

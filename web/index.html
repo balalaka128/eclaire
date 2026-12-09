@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#f7f5ed" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Eclaire" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <title>Eclaire. — Trouver une étude clinique</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              cream: '#f7f5ed',
+              amberCard: '#f1c66d',
+              amberDot: '#D99B26',
+              forest: '#293b35',
+              forestHover: '#162520',
+              sage: '#d7e3c9',
+              lavender: '#e0d9ee',
+              mutedText: '#53604f',
+            },
+            fontFamily: {
+              sans: ['Figtree Variable', 'sans-serif'],
+              display: ['Bricolage Grotesque Variable', 'sans-serif'],
+            },
+            boxShadow: {
+              soft: '0 20px 45px -15px rgba(33, 53, 46, 0.08)',
+              cardHover: '0 24px 48px -12px rgba(33, 53, 46, 0.12)',
+            }
+          }
+        }
+      };
+    </script>
+  </head>
+  <body class="bg-cream text-forest font-sans antialiased selection:bg-forest selection:text-cream min-h-screen flex flex-col">
+    <div id="root" class="min-h-screen flex flex-col"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,235 @@
+{
+  "copy": {
+    "homeEyebrow": "Pour y voir plus clair",
+    "startLabel": "Par où commencer ?",
+    "localPrivacy": "Pas besoin de nom ni de coordonnées. Vos réponses restent sur cet appareil et s'effacent quand vous fermez la page.",
+    "previewEyebrow": "Deux vraies études",
+    "previewTitle": "À quoi ressemble une fiche",
+    "introBody": "Une étude clinique aide à mieux connaître une maladie ou à évaluer une façon de la soigner.",
+    "introChoice": "Participer est un choix libre. Avant toute décision, l'équipe vous explique ce qui est prévu.",
+    "unknownEyebrow": "D’abord, parler au médecin",
+    "unknownTitleMe": "Première étape : préciser votre diagnostic",
+    "unknownIntroMe": "La recherche d'études dépend du diagnostic. Voici 3 questions à poser à votre médecin.",
+    "unknownQ1": "Quel est exactement mon diagnostic ?",
+    "unknownQ2": "Quels examens pourraient aider à préciser le diagnostic ?",
+    "unknownQ3": "Quelles sont les prochaines étapes possibles ?",
+    "aboutTitle": "À propos d'Eclaire",
+    "aboutBody": "Eclaire vous aide à trouver des études cliniques, à les comprendre et à préparer l’échange avec votre médecin.",
+    "memoryBody": "Pas de compte, pas de cookies, pas de statistiques de visite. Vos réponses s'effacent quand vous rechargez ou fermez la page.",
+    "dataBody": "Les informations ont été copiées du registre officiel le 14 novembre 2026. Pour savoir si une étude recrute vraiment aujourd'hui, il faut le demander au centre.",
+    "brandNote": "Études cliniques, en clair",
+    "etiquette_observation": "Observation",
+    "etiquette_traitement": "Traitement"
+  },
+  "interface": {
+    "startDiabetes": "J'ai un diabète de type 2",
+    "startClose": "Je cherche pour un proche",
+    "startIntro": "C'est quoi, une étude clinique ?",
+    "startUnknown": "Je ne connais pas mon diagnostic",
+    "diagnosisClose": "Quel diagnostic a reçu votre proche ?",
+    "footerStep": "Un pas à la fois.",
+    "medicalNotice": "Ce n'est pas un avis médical.",
+    "aboutAria": "À propos d’Eclaire",
+    "homeAria": "Eclaire, accueil",
+    "brand": "eclaire",
+    "routeAria": "Votre parcours",
+    "introTitle": "Une étude clinique, c'est quoi ?",
+    "search": "Chercher une étude",
+    "studyOpenAria": "Comprendre : {title}"
+  },
+  "controls": {
+    "back": "Retour",
+    "close": "Fermer",
+    "otherDiseases": "Autres maladies",
+    "aboutPrivacy": "À propos et confidentialité",
+    "seeRegistry": "Voir le registre"
+  },
+  "search": {
+    "searchBadge": "Recherche IA",
+    "searchDisclaimer": "* L'IA peut se tromper. Ni avis médical ni garantie : seul le centre de l'étude confirme votre éligibilité.",
+    "searchTitle": "Cherchez une étude clinique",
+    "searchPlaceholder": "Ex. : diabète de type 2, à Lyon",
+    "searchNote": "Décrivez votre situation avec vos mots. L'IA cherche dans des registres publics internationaux.",
+    "searchButton": "Chercher",
+    "searchButtonAria": "Lancer la recherche",
+    "searchExamples": [
+      "Diabète de type 2, j'habite à Lyon",
+      "Endométriose, près de Bordeaux",
+      "Un nouveau médicament pour le diabète"
+    ],
+    "searchResultsTitle": "Résultats pour « {q} »",
+    "searchCountOne": "{n} étude trouvée",
+    "searchCountMany": "{n} études trouvées",
+    "searchEmpty": "Aucune étude ne correspond à ces mots. Essayez d'autres mots, ou laissez-vous guider pas à pas.",
+    "searchEmptyButton": "Répondre à quelques questions",
+    "fieldDisease": "Maladie",
+    "fieldTestedTreatment": "Ce qu'on teste",
+    "fieldTestedObservation": "Ce qu'on observe",
+    "fieldStatus": "Recrutement",
+    "statusRecruiting": "Recrute en ce moment",
+    "statusNotYet": "Ne recrute pas encore",
+    "statusClosed": "Ne recrute plus",
+    "sourceButton": "D'où ça vient ?",
+    "sourceHide": "Masquer",
+    "sourceNote": "Phrase exacte du registre officiel, en anglais",
+    "diseaseType2": "Diabète de type 2",
+    "diseaseEndometriosis": "Endométriose"
+  },
+  "routeLabels": [
+    "Répondre",
+    "Résultats",
+    "Comprendre",
+    "Préparer"
+  ],
+  "searching": "Recherche en cours…",
+  "previews": [
+    {
+      "id": "NCT05651919",
+      "title": {
+        "text": "Diabète et cœur : que peuvent révéler certains globules blancs ?",
+        "original": [
+          {
+            "fact_id": "f1",
+            "quote": "Use of Peripheral Blood Mononuclear Cells as biOmarkers of diaBetic cardIomyopathy",
+            "source_path": "protocolSection.identificationModule.officialTitle"
+          },
+          {
+            "fact_id": "f8",
+            "quote": "Peripheral blood mononuclear cells (PBMC) obtained from a peripheral blood sample can provide insights from calcic and inflammatory pathways, and may identify more specific molecular signatures shared between T2D+MS and HFpEF.",
+            "source_path": "protocolSection.descriptionModule.briefSummary"
+          }
+        ]
+      },
+      "summary": {
+        "text": "Une étude compare certains globules blancs selon le diabète et l'état du cœur.",
+        "original": [
+          {
+            "fact_id": "f8",
+            "quote": "Peripheral blood mononuclear cells (PBMC) obtained from a peripheral blood sample can provide insights from calcic and inflammatory pathways, and may identify more specific molecular signatures shared between T2D+MS and HFpEF.",
+            "source_path": "protocolSection.descriptionModule.briefSummary"
+          },
+          {
+            "fact_id": "f24",
+            "quote": "Comparison of Initial level of Ca2+ fluxes from T2D+MS patients vs non T2D+MS patients, according to the presence or not of HFpEF or HFmrEF",
+            "source_path": "protocolSection.outcomesModule.primaryOutcomes[0].measure"
+          },
+          {
+            "fact_id": "f30",
+            "quote": "Comparison of the inflammatory profile of PBMC from T2D+MS patients vs non T2D+MS patients, according to the presence or not of HFpEF or HFmrEF",
+            "source_path": "protocolSection.outcomesModule.primaryOutcomes[4].measure"
+          }
+        ]
+      },
+      "tested": {
+        "text": "Pendant la visite, un court questionnaire porte sur la qualité de vie : déplacements, douleur ou anxiété, par exemple.",
+        "original": [
+          {
+            "fact_id": "f20",
+            "quote": "During the routine medical visit, the patient will be asked to fill in a short questionnaire about quality of life.",
+            "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+          },
+          {
+            "fact_id": "f21",
+            "quote": "This is a descriptive system comprises the following five dimensions: mobility, self-care, usual activities, pain/discomfort and anxiety/depression. Each dimension has 3 levels: no problems, some problems, and extreme problems.",
+            "source_path": "protocolSection.armsInterventionsModule.interventions[1].description"
+          }
+        ]
+      },
+      "observation": true,
+      "place": "Hopital Louis Pradel · Bron"
+    },
+    {
+      "id": "NCT06600555",
+      "title": {
+        "text": "Sleeve ou bypass : quelle opération pour le diabète de type 2 ?",
+        "original": [
+          {
+            "fact_id": "f1",
+            "quote": "Evaluation of the Metabolic Surgery Technique for Glycemic Improvement in Type 2 Diabetes",
+            "source_path": "protocolSection.identificationModule.briefTitle"
+          },
+          {
+            "fact_id": "f18",
+            "quote": "metabolic surgery with SLEEVE technique",
+            "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+          },
+          {
+            "fact_id": "f19",
+            "quote": "metabolic surgery with BY-PASS technique",
+            "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
+          }
+        ]
+      },
+      "summary": {
+        "text": "Une étude compare 2 opérations chez des adultes avec un diabète de type 2 et une obésité.",
+        "original": [
+          {
+            "fact_id": "f1",
+            "quote": "Evaluation of the Metabolic Surgery Technique for Glycemic Improvement in Type 2 Diabetes",
+            "source_path": "protocolSection.identificationModule.briefTitle"
+          },
+          {
+            "fact_id": "f11",
+            "quote": "Diabetes Mellitus, Type 2",
+            "source_path": "protocolSection.conditionsModule.conditions[0]"
+          },
+          {
+            "fact_id": "f12",
+            "quote": "Obesity",
+            "source_path": "protocolSection.conditionsModule.conditions[1]"
+          },
+          {
+            "fact_id": "f18",
+            "quote": "metabolic surgery with SLEEVE technique",
+            "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+          },
+          {
+            "fact_id": "f19",
+            "quote": "metabolic surgery with BY-PASS technique",
+            "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
+          }
+        ]
+      },
+      "tested": {
+        "text": "L'étude CHANGE compare deux opérations : la sleeve et le bypass.",
+        "original": [
+          {
+            "fact_id": "f2",
+            "quote": "CHANGE",
+            "source_path": "protocolSection.identificationModule.acronym"
+          },
+          {
+            "fact_id": "f18",
+            "quote": "metabolic surgery with SLEEVE technique",
+            "source_path": "protocolSection.armsInterventionsModule.armGroups[0].label"
+          },
+          {
+            "fact_id": "f19",
+            "quote": "metabolic surgery with BY-PASS technique",
+            "source_path": "protocolSection.armsInterventionsModule.armGroups[1].label"
+          }
+        ]
+      },
+      "observation": false,
+      "place": "Medipole Lyon Villeurbanne · Villeurbanne"
+    }
+  ],
+  "sourceLabels": {
+    "officialTitle": "Titre officiel",
+    "summary": "Résumé",
+    "detailedDescription": "Description détaillée",
+    "eligibility": "Critères d'éligibilité",
+    "design": "Conception de l'étude",
+    "interventions": "Interventions",
+    "locations": "Lieux et contacts",
+    "briefTitle": "Titre de l'étude",
+    "identification": "Identification de l'étude",
+    "status": "Dates et avancement",
+    "conditions": "Maladies étudiées",
+    "outcomes": "Critères d'évaluation prévus",
+    "sponsors": "Promoteur et partenaires",
+    "oversight": "Supervision de l'étude",
+    "references": "Publications et références",
+    "registry": "Informations du registre"
+  }
+}

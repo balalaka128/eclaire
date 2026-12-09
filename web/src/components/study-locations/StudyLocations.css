@@ -1,0 +1,27 @@
+.study-locations {
+  min-width: 0;
+  padding: clamp(16px, 3vw, 24px);
+  border: 1px solid #dce7df;
+  border-radius: 16px;
+  background: #fff;
+  color: #243b30;
+  text-align: left;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.study-locations h2 { margin: 0 0 20px; font-size: 22px; }
+.study-locations h3 { margin: 24px 0 12px; font-size: 18px; }
+.study-locations h4 { margin: 0; font-size: 16px; }
+.study-locations p { margin: 8px 0; }
+.study-locations__list { display: grid; gap: 12px; list-style: none; padding: 0; }
+.study-locations__list[hidden] { display: none; }
+.study-locations__card { min-width: 0; padding: 16px; border: 1px solid #dce7df; border-radius: 12px; }
+.study-locations__contact-source { font-size: 13px; color: #477456; }
+.study-locations__status { font-size: 14px; }
+.study-locations a { color: #315b43; text-decoration: underline; text-underline-offset: 3px; }
+.study-locations__card a, .study-locations__source { display: inline-flex; align-items: center; min-height: 44px; max-width: 100%; }
+.study-locations a:focus-visible { outline: 2px solid #477456; outline-offset: 3px; }
+.study-locations__notice { margin-top: 24px; padding: 16px; background: #f0f5f1; border-radius: 12px; font-size: 14px; }
+.study-locations__notice ul { padding-left: 20px; }
+.study-locations__fetched { font-size: 13px; color: #64736b; }
